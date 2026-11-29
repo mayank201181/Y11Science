@@ -202,6 +202,56 @@ export function validateTopic(
     p.questions.forEach((q) => visitQa(q, `${t.id}.${p.id}[${q.id}]`)),
   );
 
+  // Practice-papers bar: >= 6 MCQ papers of >= 20 Qs, >= 4 QA papers of >= 10 Qs
+  if (t.questionBank.mcqPapers.length < 6) {
+    issues.push({
+      where: `${t.id}.questionBank.mcqPapers`,
+      problem: `expected >= 6 MCQ papers, got ${t.questionBank.mcqPapers.length}`,
+    });
+  }
+  for (const p of t.questionBank.mcqPapers) {
+    if (p.questions.length < 20) {
+      issues.push({
+        where: `${t.id}.${p.id}`,
+        problem: `expected >= 20 MCQs, got ${p.questions.length}`,
+      });
+    }
+  }
+  if (t.questionBank.qaPapers.length < 4) {
+    issues.push({
+      where: `${t.id}.questionBank.qaPapers`,
+      problem: `expected >= 4 QA papers, got ${t.questionBank.qaPapers.length}`,
+    });
+  }
+  for (const p of t.questionBank.qaPapers) {
+    if (p.questions.length < 10) {
+      issues.push({
+        where: `${t.id}.${p.id}`,
+        problem: `expected >= 10 QAs, got ${p.questions.length}`,
+      });
+    }
+  }
+
+  // Duplicate-stem check across all practice papers + quiz MCQs
+  const normStem = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const seenStems = new Map<string, string>();
+  const stemEntries: Array<[string, string]> = [
+    ...t.quiz.mcq.map((q) => [q.id, q.question] as [string, string]),
+    ...t.questionBank.mcqPapers.flatMap((p) => p.questions.map((q) => [q.id, q.question] as [string, string])),
+    ...t.questionBank.qaPapers.flatMap((p) => p.questions.map((q) => [q.id, q.question] as [string, string])),
+  ];
+  for (const [id, stem] of stemEntries) {
+    const k = normStem(stem);
+    if (seenStems.has(k)) {
+      issues.push({
+        where: `${t.id}[${id}]`,
+        problem: `duplicate question stem matches ${seenStems.get(k)}`,
+      });
+    } else {
+      seenStems.set(k, id);
+    }
+  }
+
   return { issues, counts: { mcqs, qas, answerIndexSpread: spread } };
 }
 

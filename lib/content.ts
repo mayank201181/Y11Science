@@ -35,12 +35,14 @@ export function subjectMeta(id: SubjectId): SubjectMeta {
 import { biologyTopics } from "./topics/biology";
 import { chemistryTopics } from "./topics/chemistry";
 import { physicsTopics } from "./topics/physics";
+import { EXTRA_MCQ_BY_TOPIC } from "./topics/extra";
+import { mergeExtraMcq } from "./topics/extra/merge";
 
 export const TOPICS: Topic[] = [
   ...biologyTopics,
   ...chemistryTopics,
   ...physicsTopics,
-];
+].map((t) => mergeExtraMcq(t, EXTRA_MCQ_BY_TOPIC[t.id]));
 
 export function topicsBySubject(subject: SubjectId): Topic[] {
   return TOPICS.filter((t) => t.subject === subject);
