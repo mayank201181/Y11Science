@@ -55,6 +55,7 @@ export interface ProgressDoc {
   guidesRead: string[]; // topic ids
   missed: string[]; // qids currently in the review pool (legacy / quick lookup)
   challengeBest: Record<string, number>; // topicId -> best challenge score
+  paperBest: Record<string, number>; // paperKey -> best percentage score (0-100)
   streak: { count: number; lastDay: string };
   srs: SrsItem[];
   goalMinutes: number; // daily goal
@@ -73,6 +74,7 @@ export function emptyProgress(profileId: string): ProgressDoc {
     guidesRead: [],
     missed: [],
     challengeBest: {},
+    paperBest: {},
     streak: { count: 0, lastDay: "" },
     srs: [],
     goalMinutes: 20,
@@ -97,6 +99,14 @@ export function normalizeProgress(raw: unknown, fallbackProfileId: string): Prog
     guidesRead: Array.isArray(r.guidesRead) ? r.guidesRead.filter((x): x is string => typeof x === "string") : [],
     missed: Array.isArray(r.missed) ? r.missed.filter((x): x is string => typeof x === "string") : [],
     challengeBest: r.challengeBest && typeof r.challengeBest === "object" ? { ...r.challengeBest } : {},
+    paperBest:
+      r.paperBest && typeof r.paperBest === "object"
+        ? Object.fromEntries(
+            Object.entries(r.paperBest)
+              .filter(([, v]) => typeof v === "number" && Number.isFinite(v))
+              .map(([k, v]) => [k, Math.max(0, Math.min(100, Math.round(v as number)))]),
+          )
+        : {},
     streak: {
       count: typeof streakRaw.count === "number" && Number.isFinite(streakRaw.count) ? Math.max(0, streakRaw.count) : 0,
       lastDay: typeof streakRaw.lastDay === "string" ? streakRaw.lastDay : "",

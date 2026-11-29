@@ -118,6 +118,24 @@ export default function ProgressPage() {
     [filter],
   );
 
+  const paperBestEntries = useMemo(() => {
+    const titleById = new Map<string, string>();
+    for (const t of TOPICS) {
+      titleById.set(`quiz:${t.id}`, `${t.title} · Quick Quiz`);
+      for (const p of [...t.questionBank.mcqPapers, ...t.questionBank.qaPapers]) {
+        titleById.set(p.id, `${t.title} · ${p.title}`);
+      }
+    }
+    return Object.entries(progress.paperBest || {})
+      .filter(([, pct]) => typeof pct === "number" && Number.isFinite(pct))
+      .map(([key, pct]) => ({
+        key,
+        label: titleById.get(key) || key.replace(/[-_:]+/g, " "),
+        pct,
+      }))
+      .sort((a, b) => a.label.localeCompare(b.label));
+  }, [progress.paperBest]);
+
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -183,6 +201,24 @@ export default function ProgressPage() {
           ))}
         </div>
       </section>
+
+      {/* Best Paper Scores */}
+      {paperBestEntries.length > 0 && (
+        <section className="space-y-3">
+          <h2 className="text-xl font-black">🏆 Best Paper Scores</h2>
+          <div className="grid sm:grid-cols-2 gap-2.5">
+            {paperBestEntries.map((entry) => (
+              <div
+                key={entry.key}
+                className="card px-4 py-3 flex items-center justify-between gap-2 text-sm"
+              >
+                <span className="font-semibold truncate">{entry.label}</span>
+                <span className="chip tone-amber shrink-0">{entry.pct}%</span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* 37-Topic Completion Matrix */}
       <section className="space-y-3">

@@ -32,9 +32,23 @@ export function PaperRunner(props: {
   items: QItem[];
   topicId?: string;
   storageKey: string;
+  bestKey?: string;
   guideHref?: string;
+  onReset?: () => void;
 }) {
   return <PaperRunnerInner key={props.storageKey} {...props} />;
+}
+
+function computeScorePct(items: QItem[], states: Record<string, QState>): number {
+  if (!items.length) return 0;
+  let pts = 0;
+  for (const it of items) {
+    const s = states[it.q.id];
+    if (!s?.recorded) continue;
+    if (s.selfVerdict === "correct") pts += 1;
+    else if (s.selfVerdict === "partial") pts += 0.5;
+  }
+  return Math.round((pts / items.length) * 100);
 }
 
 function PaperRunnerInner({
@@ -42,15 +56,21 @@ function PaperRunnerInner({
   items,
   topicId,
   storageKey,
+  bestKey,
   guideHref,
+  onReset,
 }: {
   title: string;
   items: QItem[];
   topicId?: string;
   storageKey: string;
+  bestKey?: string;
   guideHref?: string;
+  onReset?: () => void;
 }) {
-  const { recordResult } = useStore();
+  const { recordResult, recordPaperBest, progress } = useStore();
+  const paperBestKey = bestKey || storageKey;
+  const [confirmReset, setConfirmReset] = useState(false);
   const [idx, setIdx] = useState<number>(() => {
     try {
       if (typeof window === "undefined") return 0;
@@ -75,19 +95,15 @@ function PaperRunnerInner({
 
   useEffect(() => {
     try {
-      localStorage.setItem(storageKey, JSON.stringify(states));
-      localStorage.setItem(`${storageKey}.idx`, String(idx));
+      if (Object.keys(states).length > 0) {
+        localStorage.setItem(storageKey, JSON.stringify(states));
+        localStorage.setItem(`${storageKey}.idx`, String(idx));
+      } else {
+        localStorage.removeItem(storageKey);
+        localStorage.removeItem(`${storageKey}.idx`);
+      }
     } catch {}
   }, [states, idx, storageKey]);
-
-  function resetPaper() {
-    setStates({});
-    setIdx(0);
-    try {
-      localStorage.removeItem(storageKey);
-      localStorage.removeItem(`${storageKey}.idx`);
-    } catch {}
-  }
 
   const cur = items[idx];
   const st = states[cur.q.id] || { revealedHints: 0 };
@@ -106,6 +122,21 @@ function PaperRunnerInner({
       ).length,
     [items, states],
   );
+  const hasAnyWork = Object.keys(states).length > 0;
+
+  function confirmResetPaper() {
+    if (done > 0) {
+      recordPaperBest(paperBestKey, computeScorePct(items, states));
+    }
+    setStates({});
+    setIdx(0);
+    setConfirmReset(false);
+    try {
+      localStorage.removeItem(storageKey);
+      localStorage.removeItem(`${storageKey}.idx`);
+    } catch {}
+    onReset?.();
+  }
 
   function record(isCorrect: boolean, verdict: QState["selfVerdict"]) {
     if (st.recorded) return;
@@ -115,7 +146,12 @@ function PaperRunnerInner({
       topicId,
       kind: "quiz",
     });
-    setSt({ recorded: true, selfVerdict: verdict });
+    const nextStates: Record<string, QState> = {
+      ...states,
+      [cur.q.id]: { ...(states[cur.q.id] || { revealedHints: 0 }), recorded: true, selfVerdict: verdict },
+    };
+    setStates(nextStates);
+    recordPaperBest(paperBestKey, computeScorePct(items, nextStates));
   }
 
   // ---- MCQ check ----
@@ -123,43 +159,76 @@ function PaperRunnerInner({
     if (st.checked) return;
     const q = cur.q as MCQ;
     const isCorrect = optionIndex === q.answerIndex;
-    setSt({ selected: optionIndex, checked: true });
     recordResult(q.id, isCorrect, {
       difficulty: q.difficulty,
       hintsUsed: st.revealedHints,
       topicId,
       kind: "quiz",
     });
-    setStates((s) => ({
-      ...s,
+    const nextStates: Record<string, QState> = {
+      ...states,
       [q.id]: {
-        ...(s[q.id] || { revealedHints: 0 }),
+        ...(states[q.id] || { revealedHints: 0 }),
         selected: optionIndex,
         checked: true,
         recorded: true,
         selfVerdict: isCorrect ? "correct" : "needs-work",
       },
-    }));
+    };
+    setStates(nextStates);
+    recordPaperBest(paperBestKey, computeScorePct(items, nextStates));
   }
 
   const diff = cur.q.difficulty ? DIFF_BADGE[cur.q.difficulty] : null;
   const allDone = done === items.length;
+  const bestScore = progress.paperBest[paperBestKey];
 
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between gap-3 flex-wrap">
         <h2 className="text-xl font-black">{title}</h2>
-        <div className="flex items-center gap-2 text-sm text-ink-soft">
+        <div className="flex items-center gap-2 text-sm text-ink-soft flex-wrap">
+          {bestScore !== undefined && (
+            <span className="chip tone-amber">Best: {bestScore}%</span>
+          )}
           <span>
             {done}/{items.length} done · {correct} ⭐ correct
           </span>
-          {done > 0 && (
-            <button type="button" onClick={resetPaper} className="chip">
-              🔄 Reset paper
+          {hasAnyWork && !confirmReset && (
+            <button type="button" onClick={() => setConfirmReset(true)} className="chip">
+              ↺ Reset &amp; redo
             </button>
           )}
         </div>
       </div>
+
+      {confirmReset && (
+        <div
+          role="alertdialog"
+          aria-label="Confirm paper reset"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-sm"
+        >
+          <p className="min-w-0 flex-1">
+            Clear your answers for <strong>{title}</strong>? Your best score stays in My Progress.
+          </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={confirmResetPaper}
+              className="btn text-xs py-1.5 px-3 bg-rose-600 text-white hover:bg-rose-700"
+            >
+              Confirm reset
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirmReset(false)}
+              className="btn btn-ghost text-xs py-1.5 px-3"
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* navigator */}
       <div className="flex flex-wrap gap-1.5">
@@ -271,13 +340,18 @@ function PaperRunnerInner({
       </div>
 
       {allDone && (
-        <div className="card p-5 text-center">
+        <div className="card p-5 text-center space-y-2">
           <div className="text-3xl">🎉</div>
           <div className="font-black text-lg mt-1">Paper complete!</div>
           <p className="text-ink-soft text-sm">
             You got {correct} of {items.length} correct. Wrong answers will pop up again in your
             spaced-repetition review.
           </p>
+          {!confirmReset && (
+            <button type="button" onClick={() => setConfirmReset(true)} className="chip">
+              ↺ Reset &amp; redo
+            </button>
+          )}
         </div>
       )}
     </div>

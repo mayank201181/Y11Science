@@ -74,6 +74,7 @@ interface StoreValue {
   markGuideRead: (topicId: string) => void;
   awardActivity: (key: string, stars: number, detail?: string) => void;
   recordChallenge: (topicId: string, score: number) => void;
+  recordPaperBest: (paperKey: string, pct: number) => void;
   heartbeat: (minutes: number, topicId?: string) => void;
   setGoal: (minutes: number) => void;
   dueReviews: () => string[];
@@ -545,6 +546,19 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     [mutate],
   );
 
+  const recordPaperBest = useCallback(
+    (paperKey: string, pct: number) => {
+      if (!Number.isFinite(pct)) return;
+      const score = Math.max(0, Math.min(100, Math.round(pct)));
+      mutate((p) => {
+        const prev = p.paperBest[paperKey];
+        if (prev !== undefined && prev >= score) return p;
+        return { ...p, paperBest: { ...p.paperBest, [paperKey]: score } };
+      });
+    },
+    [mutate],
+  );
+
   const heartbeat = useCallback(
     (minutes: number, topicId?: string) => {
       mutate((p) => {
@@ -758,6 +772,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       markGuideRead,
       awardActivity,
       recordChallenge,
+      recordPaperBest,
       heartbeat,
       setGoal,
       dueReviews,
@@ -793,6 +808,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       markGuideRead,
       awardActivity,
       recordChallenge,
+      recordPaperBest,
       heartbeat,
       setGoal,
       dueReviews,
