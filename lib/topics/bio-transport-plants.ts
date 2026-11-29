@@ -535,7 +535,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
       },
       {
         id: "bio-transport-plants-mcq-q05",
-        question: "The diagram shows readings from a potometer. The capillary tube has an internal radius of 0.4 mm. The air bubble moved 25 mm in 10 minutes. What is the rate of water uptake?",
+        question: "A student takes readings from a potometer. The capillary tube has an internal radius of 0.4 mm. The air bubble moved 25 mm in 10 minutes. What is the rate of water uptake?",
         options: [
           "1.0 mm³ min⁻¹",
           "1.26 mm³ min⁻¹",
@@ -543,7 +543,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
           "0.5 mm³ min⁻¹",
         ],
         answerIndex: 1,
-        explanation: "Volume = π × r² × distance = π × 0.4² × 25 = π × 0.16 × 25 = 12.57 mm³ over 10 min. Rate = 12.57 / 10 ≈ 1.26 mm³ min⁻¹. ‘1.0 mm³ min⁻¹’ incorrectly uses r = 0.5 or omits π; ‘10.0 mm³ min⁻¹’ and ‘0.5 mm³ min⁻¹’ use wrong calculations.",
+        explanation: "Volume = π × r² × distance = π × 0.4² × 25 = π × 0.16 × 25 = 12.57 mm³ over 10 min. Rate = 12.57 / 10 ≈ 1.26 mm³ min⁻¹. ‘1.0 mm³ min⁻¹’ uses r instead of r² and omits π (0.4 × 25 ÷ 10); ‘10.0 mm³ min⁻¹’ and ‘0.5 mm³ min⁻¹’ use wrong calculations.",
         guideRef: "Investigating Transpiration with a Potometer",
         difficulty: "challenge",
         hints: [
@@ -573,7 +573,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
         id: "bio-transport-plants-qa-q01",
         question: "Describe how water moves from the soil into the xylem of a root. In your answer include the process involved and the structures the water passes through. [5]",
         marks: 5,
-        modelAnswer: "Water enters root hair cells by osmosis. The cell sap of root hair cells has a lower water potential (higher solute concentration) than the dilute soil water, so water moves from the soil into the root hair cell down a water potential gradient through the partially permeable cell membrane. Water then moves across the root cortex from cell to cell by osmosis (symplast through cytoplasm / apoplast through cell walls), always moving towards cells with lower water potential. At the endodermis the Casparian strip (a band of waterproof suberin) blocks the apoplast pathway, forcing water into endodermal cells. Water then passes by osmosis into the xylem, which has the lowest water potential in the root due to the tension created by the transpiration stream.",
+        modelAnswer: "Water enters root hair cells by osmosis. The cell sap of root hair cells has a lower water potential (higher solute concentration) than the dilute soil water, so water moves from the soil into the root hair cell down a water potential gradient through the partially permeable cell membrane. Water then moves across the root cortex, either from cell to cell by osmosis through the cytoplasm (symplast) or along the cell walls (apoplast), always moving towards cells with lower water potential. At the endodermis the Casparian strip (a band of waterproof suberin) blocks the apoplast pathway, forcing water into endodermal cells. Water then passes by osmosis into the xylem, which has the lowest water potential in the root due to the tension created by the transpiration stream.",
         markScheme: [
           "Water enters root hair cells by osmosis",
           "Root hair cell sap has lower water potential / higher solute concentration than soil water",
@@ -630,7 +630,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
         id: "bio-transport-plants-qa-q03",
         question: "Explain why plants wilt on a hot, dry, windy afternoon, and describe what happens at the stomata to limit further water loss. [4]",
         marks: 4,
-        modelAnswer: "On a hot, dry, windy afternoon, all four conditions increase transpiration rate: high temperature increases the rate of evaporation; dry air (low humidity) increases the water vapour concentration gradient out of stomata; wind removes the humid boundary layer, maintaining a steep gradient. As a result, water is lost faster than it can be absorbed through the roots. Cells, including mesophyll cells and guard cells, lose water by osmosis and become less turgid (flaccid). This causes the whole plant to droop — wilting. The guard cells, now flaccid, cannot maintain their curved shape and straighten, causing the stomatal pore to close. Closure reduces the rate of water vapour loss through stomata, limiting further wilting.",
+        modelAnswer: "On a hot, dry, windy afternoon, all three conditions increase transpiration rate: high temperature increases the rate of evaporation; dry air (low humidity) increases the water vapour concentration gradient out of stomata; wind removes the humid boundary layer, maintaining a steep gradient. As a result, water is lost faster than it can be absorbed through the roots. Cells, including mesophyll cells and guard cells, lose water by osmosis and become less turgid (flaccid). This causes the whole plant to droop — wilting. The guard cells, now flaccid, cannot maintain their curved shape and straighten, causing the stomatal pore to close. Closure reduces the rate of water vapour loss through stomata, limiting further wilting.",
         markScheme: [
           "High temperature / dry air / wind all increase transpiration rate (any two) [1]",
           "Transpiration rate exceeds rate of water uptake from roots [1]",
@@ -801,7 +801,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "Cortex"
             ],
             answerIndex: 1,
-            explanation: "In a dicot stem vascular bundle, phloem lies on the outer (abaxial) side and xylem on the inner side. This arrangement is consistent across all dicot stems.",
+            explanation: "In a dicot stem vascular bundle, phloem lies on the outer side (towards the cortex) and xylem on the inner side. This arrangement is consistent across all dicot stems.",
             guideRef: "Position of Vascular Tissue in Root, Stem and Leaf",
             difficulty: "core",
             hints: [
@@ -1057,20 +1057,20 @@ Note that the same plant carries out both at once: water travels up the xylem in
           },
           {
             id: "bio-transport-plants-bm3-04",
-            question: "Guard cells become turgid in the light. Which substance is produced in guard cells in the light that lowers their water potential?",
+            question: "Guard cells become turgid in the light. Which substance accumulates in guard cells in the light and lowers their water potential?",
             options: [
               "Insoluble starch (stored in granules)",
               "Cellulose (built into cell walls)",
-              "Sucrose (from conversion of starch)",
+              "Potassium ions (taken up by active transport)",
               "Lignin (deposited for wall strength)",
             ],
             answerIndex: 2,
-            explanation: "In light, guard cells photosynthesise and convert starch to sucrose. This lowers their water potential, drawing water in by osmosis and making them turgid, opening the stoma.",
+            explanation: "In light, guard cells actively take up potassium ions. This lowers their water potential, drawing water in by osmosis and making them turgid, opening the stoma.",
             guideRef: "Transpiration — Loss of Water Vapour",
             difficulty: "core",
             hints: [
-              "Guard cells contain chloroplasts — what can they therefore do in light?",
-              "Starch is insoluble and does not affect water potential; sucrose does."
+              "In light, guard cells use ATP to take up a particular mineral ion.",
+              "Starch is insoluble and does not lower water potential; dissolved ions do."
             ]
           },
           {
@@ -1078,12 +1078,12 @@ Note that the same plant carries out both at once: water travels up the xylem in
             question: "Why do most plants close their stomata in the dark?",
             options: [
               "To trap carbon dioxide produced by aerobic respiration so the leaf can photosynthesise without light",
-              "Photosynthesis stops, guard cells lose sucrose, water potential rises, water leaves and they become flaccid",
+              "Photosynthesis stops, guard cells lose potassium ions, water potential rises, water leaves and they become flaccid",
               "Because night-time air temperatures drop sharply, freezing water inside the guard cells until sunrise",
               "To prevent dissolved nitrate and magnesium ions from diffusing out of the spongy mesophyll into the air",
             ],
             answerIndex: 1,
-            explanation: "In darkness, guard cells stop photosynthesising. Sucrose is converted back to starch, raising their water potential. Water leaves by osmosis, guard cells become flaccid and the stoma closes.",
+            explanation: "In darkness, guard cells stop photosynthesising. Potassium ions leave the guard cells, raising their water potential. Water leaves by osmosis, guard cells become flaccid and the stoma closes.",
             guideRef: "Transpiration — Loss of Water Vapour",
             difficulty: "core",
             hints: [
@@ -1114,7 +1114,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             question: "A plant wilts when it loses too much water. What is happening at the cellular level when a plant wilts?",
             options: [
               "Cells become turgid, exerting pressure on each other",
-              "Cells become plasmolysed and lose turgor pressure",
+              "Cells lose water, become flaccid and lose turgor pressure",
               "Cell walls break down due to water loss",
               "Chloroplasts are destroyed by excessive heat"
             ],
@@ -1190,7 +1190,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
         questions: [
           {
             id: "bio-transport-plants-bm4-01",
-            question: "Which environmental factor increases the rate of transpiration by increasing the energy available to evaporate water?",
+            question: "Which environmental factor increases the rate of transpiration mainly by causing stomata to open wider?",
             options: [
               "High humidity",
               "Still air (no wind)",
@@ -1324,7 +1324,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bm4-09",
             question: "In a potometer investigation, a student wants to test the effect of temperature on transpiration rate. Which variable must she keep constant?",
             options: [
-              "Species of plant",
+              "Starting position of the air bubble on the scale",
               "Light intensity, humidity and wind speed",
               "Length of the capillary tube",
               "Volume of the reservoir"
@@ -1567,9 +1567,9 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-02",
             question: "Describe how guard cells control the opening and closing of stomata in response to light.",
             marks: 4,
-            modelAnswer: "In bright light, guard cells photosynthesise and convert starch into sucrose. This lowers the water potential of the guard cells. Water enters by osmosis from surrounding cells. Guard cells become turgid. Because their inner walls are thicker than their outer walls, they bow outward when turgid, opening the stomatal pore. In darkness, the process reverses: sucrose is converted back to starch, water potential rises, water leaves by osmosis, guard cells become flaccid, and the pore closes.",
+            modelAnswer: "In bright light, guard cells actively take up potassium ions (using ATP). This lowers the water potential of the guard cells. Water enters by osmosis from surrounding cells. Guard cells become turgid. Because their inner walls are thicker than their outer walls, they bow outward when turgid, opening the stomatal pore. In darkness, the process reverses: potassium ions leave the guard cells, water potential rises, water leaves by osmosis, guard cells become flaccid, and the pore closes.",
             markScheme: [
-              "Light causes starch to sucrose conversion — 1 mark.",
+              "Light causes active uptake of potassium ions into guard cells — 1 mark.",
               "Lower water potential, water enters by osmosis — 1 mark.",
               "Guard cells become turgid, bow apart — 1 mark.",
               "In dark, reverse: flaccid, pore closes — 1 mark."
@@ -1578,7 +1578,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             guideRef: "Transpiration — Loss of Water Vapour",
             difficulty: "core",
             hints: [
-              "Think starch (insoluble) to sucrose (soluble) — which lowers water potential?",
+              "Think about which ions guard cells take up in light — how does that change their water potential?",
               "Turgor pressure bows the guard cells apart because of their unequal wall thickness."
             ]
           },
@@ -1586,10 +1586,10 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-03",
             question: "Explain why a plant kept in a dark cupboard for 24 hours will have a lower transpiration rate than the same plant in a sunny windowsill.",
             marks: 3,
-            modelAnswer: "In the dark, guard cells cannot photosynthesise, so starch is not converted to sucrose. The water potential of guard cells does not fall, so water does not enter by osmosis. Guard cells remain flaccid and stomata are closed. With stomata closed, water vapour cannot diffuse out of the leaf, so transpiration rate is very low. In bright light, stomata open and allow water vapour to escape freely.",
+            modelAnswer: "In the dark, guard cells do not actively take up potassium ions. The water potential of guard cells does not fall, so water does not enter by osmosis. Guard cells remain flaccid and stomata are closed. With stomata closed, water vapour cannot diffuse out of the leaf, so transpiration rate is very low. In bright light, stomata open and allow water vapour to escape freely.",
             markScheme: [
               "In dark, stomata closed — 1 mark.",
-              "Because guard cells flaccid (no sucrose made) — 1 mark.",
+              "Because guard cells flaccid (no potassium ion uptake) — 1 mark.",
               "Water vapour cannot diffuse out through closed stomata — 1 mark."
             ],
             commonError: "Only stating 'stomata close in the dark' without explaining the mechanism.",
@@ -1657,7 +1657,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-07",
             question: "Describe an experiment you could carry out to show that most water is lost through the lower surface of a leaf. Include the method, expected result and conclusion.",
             marks: 4,
-            modelAnswer: "Method: Take two similar leaves. Cover the lower surface of leaf A with petroleum jelly. Cover the upper surface of leaf B with petroleum jelly. Attach each leaf to a plant and leave in the same conditions. Measure transpiration using cobalt chloride paper placed on each surface, or weigh leaves at intervals. Expected result: Leaf A (lower surface covered) loses much less water than leaf B (upper surface covered). Conclusion: Most water is lost from the lower surface, where stomata are more abundant.",
+            modelAnswer: "Method: Take two similar leaves. Cover the lower surface of leaf A with petroleum jelly. Cover the upper surface of leaf B with petroleum jelly. Hang both detached leaves side by side in the same conditions. Measure transpiration using cobalt chloride paper placed on each surface, or weigh leaves at intervals. Expected result: Leaf A (lower surface covered) loses much less water than leaf B (upper surface covered). Conclusion: Most water is lost from the lower surface, where stomata are more abundant.",
             markScheme: [
               "Apply petroleum jelly to one surface — 1 mark.",
               "Use a control or compare upper vs lower — 1 mark.",
@@ -1707,10 +1707,10 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-10",
             question: "A plant is placed in the dark overnight and then moved into bright light. Describe and explain what happens to the stomata and the rate of transpiration over the first two hours in the light.",
             marks: 4,
-            modelAnswer: "Initially (in the dark overnight), stomata are closed and transpiration rate is very low. When moved into bright light, guard cells begin photosynthesising and converting starch to sucrose. This lowers the water potential of guard cells. Water enters by osmosis, guard cells become turgid, and stomata open. As stomata open progressively over the first two hours, water vapour can now diffuse out of the leaf, and transpiration rate increases until stomata are fully open.",
+            modelAnswer: "Initially (in the dark overnight), stomata are closed and transpiration rate is very low. When moved into bright light, guard cells begin actively taking up potassium ions. This lowers the water potential of guard cells. Water enters by osmosis, guard cells become turgid, and stomata open. As stomata open progressively over the first two hours, water vapour can now diffuse out of the leaf, and transpiration rate increases until stomata are fully open.",
             markScheme: [
               "Initially stomata closed — low transpiration — 1 mark.",
-              "Light causes starch to sucrose conversion in guard cells — 1 mark.",
+              "Light causes active uptake of potassium ions by guard cells — 1 mark.",
               "Osmosis causes guard cells to become turgid / stomata open — 1 mark.",
               "Transpiration rate increases as stomata open — 1 mark."
             ],
@@ -1876,10 +1876,10 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq3-09",
             question: "Explain why the rate of transpiration decreases at night compared to during the day, even on a warm night.",
             marks: 3,
-            modelAnswer: "At night, there is no light for photosynthesis. Guard cells cannot convert starch to sucrose, so their water potential does not decrease. Water does not enter guard cells by osmosis, they remain flaccid, and stomata close. With stomata closed, the main route for water vapour diffusion out of the leaf is blocked. Even if it is warm and evaporation from mesophyll cell walls continues, water vapour cannot escape, so transpiration rate is very low.",
+            modelAnswer: "At night, there is no light for photosynthesis. Guard cells do not actively take up potassium ions, so their water potential does not decrease. Water does not enter guard cells by osmosis, they remain flaccid, and stomata close. With stomata closed, the main route for water vapour diffusion out of the leaf is blocked. Even if it is warm and evaporation from mesophyll cell walls continues, water vapour cannot escape, so transpiration rate is very low.",
             markScheme: [
               "No light — stomata close — 1 mark.",
-              "Mechanism: no sucrose production, guard cells flaccid — 1 mark.",
+              "Mechanism: no potassium ion uptake, guard cells flaccid — 1 mark.",
               "Closed stomata block water vapour from escaping — 1 mark."
             ],
             commonError: "Saying temperature drops at night without addressing the stomatal mechanism.",
@@ -1995,7 +1995,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq4-05",
             question: "Explain why a defoliated tree (one that has lost all its leaves) cannot be killed by ringing (removal of a ring of bark and phloem) in the same way that a leafy tree would eventually be killed.",
             marks: 3,
-            modelAnswer: "In a leafy tree, ringing removes phloem, cutting off the supply of sucrose from leaves to roots. The roots are starved and eventually die. In a defoliated tree, there are no leaves to produce sucrose by photosynthesis, so the phloem was not carrying sucrose to the roots anyway. The roots rely on stored starch rather than phloem supply, so removing the phloem does not starve them in the short term. However, without leaves the defoliated tree will also die, but for a different reason (inability to photosynthesise).",
+            modelAnswer: "In a leafy tree, ringing removes phloem, cutting off the supply of sucrose from leaves to roots. The roots are starved and eventually die. In a defoliated tree, there are no leaves to produce sucrose by photosynthesis, so the phloem was not carrying sucrose to the roots anyway. The roots rely on stored starch rather than phloem supply, so removing the phloem does not starve them in the short term. However, once new leaves grow, their sucrose cannot pass the ring to the roots, so the roots will then starve and the tree will eventually die.",
             markScheme: [
               "In leafy tree, ringing cuts off sucrose supply to roots — 1 mark.",
               "Defoliated tree has no leaves — no photosynthesis — no sucrose to transport — 1 mark.",

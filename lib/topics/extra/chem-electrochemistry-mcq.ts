@@ -224,15 +224,15 @@ const p2Extra: MCQ[] = [
       "Aqueous sodium nitrate (NaNO₃)",
       "Aqueous magnesium sulfate (MgSO₄)",
       "Aqueous silver nitrate (AgNO₃)",
-      "Aqueous zinc chloride (ZnCl₂)",
+      "Aqueous potassium chloride (KCl)",
     ],
     answerIndex: 2,
     explanation:
-      "At the cathode in aqueous electrolysis, a metal is deposited only if it is less reactive than hydrogen. Silver is below hydrogen in the reactivity series, so Ag+ is reduced to silver metal (Ag+ + e- → Ag). Sodium, magnesium, and zinc are all more reactive than hydrogen, so H₂ gas is evolved instead. Students often mistakenly group zinc with less reactive metals like copper and silver.",
+      "At the cathode in aqueous electrolysis, a metal is deposited only if it is less reactive than hydrogen. Silver is below hydrogen in the reactivity series, so Ag+ is reduced to silver metal (Ag+ + e- → Ag). Sodium, magnesium, and potassium are all more reactive than hydrogen, so H₂ gas is evolved instead. Students often forget that a metal is deposited from solution only if it is below hydrogen.",
     difficulty: "warmup",
     hints: [
       "Recall the cathode rule for aqueous solutions: compare each metal's reactivity with hydrogen.",
-      "Which of Na, Mg, Ag, and Zn lies below hydrogen in the reactivity series?",
+      "Which of Na, Mg, Ag, and K lies below hydrogen in the reactivity series?",
     ],
     strategy: "Check reactivity relative to hydrogen: below H → metal; above H → H₂",
     guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
@@ -1336,19 +1336,19 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm6-04",
         question:
-          "Concentrated aqueous zinc bromide (ZnBr₂) and aqueous zinc sulfate (ZnSO₄) are electrolysed in separate cells with carbon electrodes. Which electrode products are identical in both cells, and which differ?",
+          "Concentrated aqueous magnesium bromide (MgBr₂) and aqueous magnesium sulfate (MgSO₄) are electrolysed in separate cells with carbon electrodes. Which electrode products are identical in both cells, and which differ?",
         options: [
-          "Both deposit zinc at the cathode; the anodes give bromine and oxygen respectively.",
+          "Both deposit magnesium at the cathode; the anodes give bromine and oxygen respectively.",
           "Both evolve hydrogen at the cathode; the anodes give bromine and oxygen respectively.",
-          "Both evolve oxygen at the anode; the cathodes give zinc and hydrogen respectively.",
+          "Both evolve oxygen at the anode; the cathodes give magnesium and hydrogen respectively.",
           "Both evolve hydrogen at the cathode; the anodes give bromine and sulfur dioxide respectively.",
         ],
         answerIndex: 1,
         explanation:
-          "Zinc is more reactive than hydrogen, so H₂ is evolved at the cathode in both aqueous solutions. At the inert anode, concentrated Br- in ZnBr₂(aq) gives bromine (2Br- → Br₂ + 2e-), whereas sulfate in ZnSO₄(aq) is not a halide so OH- gives oxygen (4OH- → O₂ + 2H₂O + 4e-). Common traps are thinking zinc deposits from aqueous solution or predicting sulfur dioxide from sulfate ions.",
+          "Magnesium is more reactive than hydrogen, so H₂ is evolved at the cathode in both aqueous solutions. At the inert anode, concentrated Br- in MgBr₂(aq) gives bromine (2Br- → Br₂ + 2e-), whereas sulfate in MgSO₄(aq) is not a halide so OH- gives oxygen (4OH- → O₂ + 2H₂O + 4e-). Common traps are thinking magnesium deposits from aqueous solution or predicting sulfur dioxide from sulfate ions.",
         difficulty: "core",
         hints: [
-          "Where is zinc relative to hydrogen in the reactivity series?",
+          "Where is magnesium relative to hydrogen in the reactivity series?",
           "Compare a concentrated halide anion (Br-) with a sulfate anion (SO₄2-) at an inert anode.",
         ],
         strategy: "Apply aqueous cathode and anode selectivity rules independently to both solutions",

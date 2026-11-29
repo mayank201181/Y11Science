@@ -313,7 +313,7 @@ export const bioCoordination: Topic = {
         options: [
           "Circular muscles contract, pupil constricts",
           "Radial muscles contract, pupil dilates",
-          "Circular muscles relax, pupil dilates",
+          "Circular muscles contract, pupil dilates",
           "Radial muscles relax, pupil constricts",
         ],
         answerIndex: 1,
@@ -512,7 +512,7 @@ export const bioCoordination: Topic = {
         commonError: "Saying urea is 'actively pumped into the collecting duct to reach 20 g/dm³' — urea concentration rises simply because water is reabsorbed out of the tubule!",
         guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
         difficulty: "challenge",
-        hints: ["Why can't plasma proteins enter Bowman's capsule?", "Where does all the glucose go after Bowman's capsule?", "Why does urea's concentration jump 60-fold even though no extra urea is added?"]
+        hints: ["Why can't plasma proteins enter Bowman's capsule?", "Where does all the glucose go after Bowman's capsule?", "Why does urea's concentration jump about 67-fold even though no extra urea is added?"]
       }
   ],
   },
@@ -1035,7 +1035,7 @@ export const bioCoordination: Topic = {
               "The hypothalamus acts as a thermostat. How does it detect that the body temperature has risen?",
             options: [
               "It receives nerve signals from sweat glands about sweat production rate",
-              "Thermoreceptors in the skin send signals to the hypothalamus",
+              "Thermoreceptors in the skin release a hormone into the blood that travels to the hypothalamus",
               "Blood flowing through the hypothalamus is above 37°C, stimulating its thermosensitive neurons directly",
               "The hypothalamus measures the rate of metabolic reactions in the liver",
             ],
@@ -1655,7 +1655,7 @@ export const bioCoordination: Topic = {
               "Describe the symptoms of uncontrolled Type 1 diabetes and explain why each symptom occurs. [4]",
             marks: 4,
             modelAnswer:
-              "1. Frequent urination and excessive thirst: blood glucose is so high that the kidneys cannot reabsorb all of it. Glucose in the filtrate draws water out by osmosis, producing large volumes of dilute, sweet-tasting urine. Loss of water causes dehydration and thirst. 2. Extreme tiredness and weight loss: without insulin, cells cannot absorb glucose for respiration. The body breaks down fat and muscle protein as alternative fuels, causing weight loss and fatigue.",
+              "1. Frequent urination and excessive thirst: blood glucose is so high that the kidneys cannot reabsorb all of it. Glucose in the filtrate draws water out by osmosis, producing large volumes of urine containing glucose. Loss of water causes dehydration and thirst. 2. Extreme tiredness and weight loss: without insulin, cells cannot absorb glucose for respiration. The body breaks down fat and muscle protein as alternative fuels, causing weight loss and fatigue.",
             markScheme: [
               "High blood glucose / hyperglycaemia as the root cause (1)",
               "Glucose in urine / frequent urination (1)",
@@ -1832,12 +1832,12 @@ export const bioCoordination: Topic = {
               "Describe THREE physiological responses that occur when the body becomes too HOT. [3]",
             marks: 3,
             modelAnswer:
-              "1. Vasodilation: arterioles near the skin surface widen, bringing more blood to the surface so heat is lost by radiation and convection. 2. Sweating: sweat glands produce more sweat; as sweat evaporates from the skin surface, latent heat is removed from the skin, cooling it. 3. Hairs lie flat (erector muscles relax): this reduces the thickness of the insulating air layer trapped near the skin, allowing more heat to escape. (Other acceptable response: increased breathing rate.)",
+              "1. Vasodilation: arterioles near the skin surface widen, bringing more blood to the surface so heat is lost by radiation and convection. 2. Sweating: sweat glands produce more sweat; as sweat evaporates from the skin surface, latent heat is removed from the skin, cooling it. 3. Hairs lie flat (erector muscles relax): this reduces the thickness of the insulating air layer trapped near the skin, allowing more heat to escape.",
             markScheme: [
               "Vasodilation of skin arterioles (+ explanation of heat loss) (1)",
               "Increased sweating / evaporation cools skin (1)",
               "Hairs lie flat / reduced insulation (1)",
-              "Accept: increased breathing rate or other valid physiological cooling response (1)",
+              "Accept: other valid physiological cooling response (1)",
             ],
             difficulty: "warmup",
             guideRef: "Homeostasis: Temperature Control",

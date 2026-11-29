@@ -1269,7 +1269,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm3-10",
-            question: "A vessel is found to have a wall four cells thick made of muscle and elastic fibres, a narrow lumen, and no valves. Which vessel is it, and where is it most likely carrying blood?",
+            question: "A vessel is found to have a thick wall made of muscle and elastic fibres, a narrow lumen, and no valves. Which vessel is it, and where is it most likely carrying blood?",
             options: [
               "A vein, returning blood to the heart",
               "A capillary, exchanging gases in a tissue",
@@ -1401,7 +1401,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
             id: "bio-transport-animals-bm4-08",
             question: "Carbon monoxide from cigarette smoke increases the risk of coronary heart disease partly because it:",
             options: [
-              "binds irreversibly to haemoglobin, reducing the blood's oxygen-carrying capacity",
+              "binds very strongly to haemoglobin, reducing the blood's oxygen-carrying capacity",
               "dissolves the walls of the coronary arteries",
               "increases the number of red blood cells dangerously",
               "converts plasma into tissue fluid",

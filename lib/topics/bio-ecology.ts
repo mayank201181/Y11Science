@@ -828,7 +828,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
           "Ladybird (TL3): 20 000 × 0.1 = 2 000 kJ. " +
           "Sparrow (TL4): 2 000 × 0.1 = 200 kJ. " +
           "Hawk (TL5): 200 × 0.1 = 20 kJ.\n\n" +
-          "(b) Any two from: energy is released as heat during respiration; energy is lost in undigested material (egestion/faeces); energy is lost in excretion (urine/nitrogenous waste); energy is used for movement/growth.\n\n" +
+          "(b) Any two from: energy is released as heat during respiration; energy is lost in undigested material (egestion/faeces); energy is lost in excretion (urine/nitrogenous waste); not all of the aphid is eaten by the ladybird (some parts are uneaten or die and pass to decomposers); energy used for movement is released by respiration and lost as heat.\n\n" +
           "(c) Energy is always lost at each trophic level (as heat and in waste) and can never be gained. Therefore, the energy at each successive level must be less than the level below, giving an unchanging pyramid shape.",
         markScheme: [
           "(a) Working showing 10% (× 0.1) applied across 4 steps (20 000 → 2 000 → 200 → 20)",
@@ -1086,7 +1086,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             options: [
               "A regular upright pyramid",
               "An irregular shape that widens towards the top",
-              "An inverted pyramid that is widest at the bottom",
+              "An irregular shape that is widest in the middle",
               "A perfect rectangle",
             ],
             answerIndex: 1,
@@ -2202,7 +2202,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
           {
             id: "bio-ecology-bq3-01",
             question:
-              "Name the two processes that REMOVE carbon dioxide from the atmosphere and return it, and state which organisms carry out the removal process. [3]",
+              "Name the process that REMOVES carbon dioxide from the atmosphere and one process that RETURNS it, and state which organisms carry out the removal process. [3]",
             marks: 3,
             modelAnswer:
               "Photosynthesis removes carbon dioxide from the atmosphere; it is carried out by producers (green plants and algae). Respiration (by all living organisms) and combustion (burning of fuels) return carbon dioxide to the atmosphere.",

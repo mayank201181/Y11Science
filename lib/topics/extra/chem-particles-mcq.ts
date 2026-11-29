@@ -995,7 +995,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-particles-bm5-07",
         question:
-          "A student dissolves 24 g of copper(II) sulfate in 200 g of water, then gently heats the solution in an evaporating basin until all the water has evaporated. Assuming no solid is lost by spitting, what mass of solid copper(II) sulfate remains?",
+          "A student dissolves 24 g of sodium chloride in 200 g of water, then gently heats the solution in an evaporating basin until all the water has evaporated. Assuming no solid is lost by spitting, what mass of solid sodium chloride remains?",
         options: [
           "224 g",
           "176 g",

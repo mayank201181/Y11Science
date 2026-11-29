@@ -232,11 +232,11 @@ export const bioDiseaseImmunity: Topic = {
           "Touching a skin rash caused by ringworm",
           "Inhaling droplets from a cough",
           "Drinking water contaminated with Vibrio cholerae",
-          "Receiving a needle-stick injury in a hospital",
+          "Kissing a person infected with glandular fever",
         ],
         answerIndex: 2,
         explanation:
-          "Drinking contaminated water is indirect transmission because there is no direct host-to-host contact — the pathogen travels via a contaminated vehicle (water). Touching a rash and inhaling droplets are direct routes; needle-stick is direct contact with infected material.",
+          "Drinking contaminated water is indirect transmission because there is no direct host-to-host contact — the pathogen travels via a contaminated vehicle (water). Touching a rash and inhaling droplets are direct routes; kissing passes infected saliva directly from one host to another.",
         guideRef: "Pathogens and Transmissible Disease",
         difficulty: "warmup",
       },
@@ -323,16 +323,16 @@ export const bioDiseaseImmunity: Topic = {
         options: [
           "A 25-year-old who received the MMR vaccine as a child",
           "A 3-month-old infant too young to be vaccinated",
-          "A 40-year-old who declined vaccination but has never caught measles",
+          "A 40-year-old who had measles as a child and recovered",
           "A 70-year-old whose vaccine immunity has partially waned",
         ],
         answerIndex: 1,
         explanation:
-          "Herd immunity provides indirect protection to people who cannot be vaccinated — the 3-month-old infant falls into this category because the MMR vaccine is not given before 12 months. The vaccinated adult and partially-immune 70-year-old have some direct protection. The person who declined vaccination is susceptible but relies on herd immunity; however the question asks who is MOST directly protected — the infant literally cannot be vaccinated, making them the clearest example of herd-immunity beneficiaries.",
+          "Herd immunity provides indirect protection to people who cannot be vaccinated — the 3-month-old infant falls into this category because the first MMR dose is not usually given until about 12 months of age. The vaccinated adult and partially-immune 70-year-old have some direct protection. The 40-year-old who had measles as a child has natural active immunity (memory cells) of their own, so does not depend on herd immunity.",
         guideRef: "Vaccination and Herd Immunity",
         difficulty: "challenge",
         hints: [
-          "Herd immunity protects people who cannot be vaccinated, not those who choose not to be.",
+          "Herd immunity protects people who have no immunity of their own.",
           "Think about who in the population is physically unable to receive the vaccine.",
           "Infants have age restrictions on certain vaccines — what does that mean for their protection?",
         ],
@@ -346,7 +346,7 @@ export const bioDiseaseImmunity: Topic = {
           "Describe how the body's non-specific defences prevent a pathogen inhaled in a droplet from reaching the lungs. [4]",
         marks: 4,
         modelAnswer:
-          "The nasal passages contain hairs (cilia) and mucus-secreting cells; the sticky mucus traps the inhaled pathogen. Cilia lining the respiratory tract beat upward (the mucociliary escalator), sweeping the mucus — and trapped pathogen — toward the throat. If swallowed, the pathogen reaches the stomach where hydrochloric acid (pH 1–2) denatures its proteins, killing it. Lysozyme in saliva may also begin to digest bacterial cell walls.",
+          "Hairs in the nose filter larger particles, and the airways are lined with mucus-secreting (goblet) cells; the sticky mucus traps the inhaled pathogen. Cilia lining the respiratory tract beat upward (the mucociliary escalator), sweeping the mucus — and trapped pathogen — toward the throat. If swallowed, the pathogen reaches the stomach where hydrochloric acid (pH 1–2) denatures its proteins, killing it. Lysozyme in saliva may also begin to digest bacterial cell walls.",
         markScheme: [
           "Mucus produced by goblet cells in respiratory epithelium / mucus traps pathogen (1)",
           "Cilia beat (upward / toward throat) moving mucus and trapped pathogen (1)",
@@ -393,7 +393,7 @@ export const bioDiseaseImmunity: Topic = {
       {
         id: "bio-disease-immunity-qa-q03",
         question:
-          "The graph below shows antibody levels in a person's blood after a first and second exposure to the same antigen. Analyse the graph to explain the differences between the primary and secondary immune responses, and predict what would happen if the person received a third exposure to the same antigen two years later. [6]",
+          "Antibody levels in a person's blood are measured after a first and second exposure to the same antigen. Describe the typical pattern of these results and explain the differences between the primary and secondary immune responses, and predict what would happen if the person received a third exposure to the same antigen two years later. [6]",
         marks: 6,
         modelAnswer:
           "**Primary response (1st exposure):** There is a lag period (several days) before antibody levels rise, the peak is relatively low, and levels fall back toward zero after the antigen is cleared. This is because naive B-cells must first recognise the antigen, undergo clonal expansion, and differentiate into plasma cells — a slow process. Memory B-cells are produced as a by-product.\n\n**Secondary response (2nd exposure):** Antibody levels rise much more quickly (within 1–2 days), reach a much higher peak, and remain elevated for longer. Memory B-cells from the primary response already exist in large numbers and recognise the antigen immediately, dividing rapidly to produce many plasma cells.\n\n**Third exposure (2 years later):** Memory B-cells are long-lived (years to decades), so they would still be present. The tertiary response would be at least as fast and high as the secondary response — possibly higher if more memory cells accumulated. The pathogen would be cleared very rapidly, likely before any symptoms developed.",
@@ -410,7 +410,7 @@ export const bioDiseaseImmunity: Topic = {
         guideRef: "Vaccination and Herd Immunity",
         difficulty: "challenge",
         hints: [
-          "Describe three features of the primary response from the graph (timing, peak height, duration).",
+          "Describe three features of the primary response (timing, peak height, duration).",
           "Do the same for the secondary response and note all three differences.",
           "What cell type is responsible for the difference between primary and secondary responses?",
           "Memory cells live for years — apply that fact to a third exposure two years later.",
@@ -1218,8 +1218,8 @@ export const bioDiseaseImmunity: Topic = {
             marks: 2,
             modelAnswer: "Bacteria, viruses, fungi and protoctists.",
             markScheme: [
-              "Any two of: bacteria / viruses (1)",
-              "fungi / protoctists (protozoa) (1)",
+              "Two or three of the four types named (1)",
+              "All four named: bacteria, viruses, fungi, protoctists (protozoa) (1)",
             ],
             commonError: "Listing diseases (e.g. cholera) instead of pathogen types.",
             guideRef: "Pathogens and Transmissible Disease",
@@ -1250,7 +1250,7 @@ export const bioDiseaseImmunity: Topic = {
             question: "Describe two ways in which pathogens can be transmitted from one person to another.",
             marks: 4,
             modelAnswer:
-              "By direct contact, for example touching an infected person or contaminated surfaces. By airborne droplets, for example breathing in droplets released when an infected person coughs or sneezes. (Other valid routes include contaminated water or food, and via a vector such as a mosquito.)",
+              "By direct contact, for example touching an infected person (touching contaminated surfaces is indirect contact via fomites). By airborne droplets, for example breathing in droplets released when an infected person coughs or sneezes. (Other valid routes include contaminated water or food, and via a vector such as a mosquito.)",
             markScheme: [
               "First route named, e.g. direct contact / droplets / water / food / vector (1)",
               "Explanation of how that route transfers the pathogen (1)",

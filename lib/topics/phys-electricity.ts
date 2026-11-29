@@ -911,7 +911,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "LDR (light-dependent resistor)"
             ],
             answerIndex: 2,
-            explanation: "The described graph is exactly the I-V characteristic of a silicon diode: no conduction in reverse bias, a 0.6-0.7 V forward threshold, then steep current rise. A fixed resistor gives a straight line; a lamp gives a curve that flattens; an LDR changes resistance with light but has an ohmic I-V graph at constant illumination.",
+            explanation: "The described graph is exactly the I-V characteristic of a silicon diode: no conduction in reverse bias, a 0.6-0.7 V forward threshold, then steep current rise. A fixed resistor gives a straight line; a lamp gives a curve that flattens; an LDR conducts in both directions and its resistance depends on light intensity, with no threshold voltage.",
             difficulty: "core",
             hints: [
               "Which component only conducts in one direction?",
@@ -1020,9 +1020,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           {
             id: "phys-electricity-bm3-04",
             question: "An iron has a resistance of 52 Ohm and is connected to a 230 V mains supply. What is its power rating?",
-            options: ["4.4 W", "442 W", "1018 W", "2756 W"],
+            options: ["4.4 W", "442 W", "1017 W", "2756 W"],
             answerIndex: 2,
-            explanation: "P = V^2/R = 230^2/52 = 52900/52 = 1017.3 W, approximately 1018 W.",
+            explanation: "P = V^2/R = 230^2/52 = 52900/52 = 1017.3 W, approximately 1017 W.",
             difficulty: "core",
             hints: [
               "Which power formula uses only V and R?",
@@ -1387,7 +1387,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq1-07",
             question: "A charged plastic ball hanging from a thread is brought near to a metal sphere mounted on an insulating stand. The ball swings towards the sphere and initially sticks. After a moment the ball swings away. Explain both observations using ideas about charge. [5]",
             marks: 5,
-            modelAnswer: "When the negatively charged ball approaches the metal sphere, electrons in the sphere are repelled to the far side. This leaves the near side of the sphere with an induced positive charge. The ball (negative) is attracted to the positive near side of the sphere — the near force is stronger than the far repulsion — so the ball swings towards and sticks to the sphere. When they touch, electrons transfer from the ball to the sphere until both have the same sign of charge (both become negative). Like charges repel, so the ball then swings away.",
+            modelAnswer: "(Assume the ball is negatively charged; with a positive ball the same argument applies with electrons attracted to the near side.) When the negatively charged ball approaches the metal sphere, electrons in the sphere are repelled to the far side. This leaves the near side of the sphere with an induced positive charge. The ball (negative) is attracted to the positive near side of the sphere — the near force is stronger than the far repulsion — so the ball swings towards and sticks to the sphere. When they touch, electrons transfer from the ball to the sphere until both have the same sign of charge (both become negative). Like charges repel, so the ball then swings away.",
             markScheme: [
               "Electrons repelled to far side of metal sphere (induced charge separation) (1 mark)",
               "Near side of sphere becomes positively charged (1 mark)",
@@ -1640,12 +1640,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq2-08",
             question: "A voltmeter reads 0 V when connected across a lamp in a series circuit, even though the battery is good. What is the likely fault, and explain why the voltmeter reads 0 V? [4]",
             marks: 4,
-            modelAnswer: "The likely fault is a short circuit across the lamp — a wire or low-resistance connection directly across it. If the lamp is bypassed by a short circuit, effectively R_lamp = 0, so V = IR = I x 0 = 0 V. (Note: if the lamp were open-circuit, no current flows and the full supply pd would appear across the lamp, NOT 0 V.)",
+            modelAnswer: "The likely fault is a short circuit across the lamp — a wire or low-resistance connection directly across it. If the lamp is bypassed by a short circuit, effectively R_lamp = 0, so V = IR = I x 0 = 0 V. (A break elsewhere in the series circuit would also give 0 V across the lamp, because no current flows and V = IR = 0; accept this as an alternative fault. Note: if the lamp itself were open-circuit, no current flows and the full supply pd would appear across the lamp, NOT 0 V.)",
             markScheme: [
               "Fault: short circuit across the lamp / lamp shorted (1 mark)",
               "V = IR — if R across that section is 0, then V = 0 (1 mark)",
               "Explanation links short circuit to zero resistance to zero pd (1 mark)",
-              "Correctly rejects open-circuit explanation (lamp open-circuit gives full supply pd, not 0 V) (1 mark)"
+              "Correctly rejects lamp open-circuit (gives full supply pd, not 0 V); accept break elsewhere in the circuit as an alternative fault (1 mark)"
             ],
             commonError: "Saying the lamp has an open-circuit fault — if the lamp were open-circuit, no current flows anywhere in the series circuit, so the full supply pd appears across the lamp (not 0 V).",
             difficulty: "core",
@@ -2125,7 +2125,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq4-07",
             question: "A 230 V electric lawnmower rated 1200 W is protected by an RCD. (a) Calculate the operating current. [2] (b) The RCD trips if the live-neutral current difference exceeds 30 mA. Explain why this trip level protects a person who accidentally cuts through the cable. [3]",
             marks: 5,
-            modelAnswer: "(a) I = P/V = 1200/230 = 5.2 A (to 2 s.f.). (b) If the cable is cut, the live wire may contact a person or damp grass. Current flows through the person to earth instead of returning through the neutral wire. This creates an imbalance: live current is approximately 5.2 A but neutral current drops by the amount flowing through the person. If this difference exceeds 30 mA, the RCD detects the imbalance and disconnects the supply within about 30 ms — far too fast for the 5.2 A fuse to blow. A current of 30 mA through a person can be fatal, so the RCD must trip at this low threshold to prevent a lethal shock.",
+            modelAnswer: "(a) I = P/V = 1200/230 = 5.2 A (to 2 s.f.). (b) If the cable is cut, the live wire may contact a person or damp grass. Current flows through the person to earth instead of returning through the neutral wire. This creates an imbalance: live current is approximately 5.2 A but neutral current drops by the amount flowing through the person. If this difference exceeds 30 mA, the RCD detects the imbalance and disconnects the supply within about 30 ms — far faster than any fuse, and a fuse rated above 5.2 A would not blow at all for such a small extra current. A current of 30 mA through a person can be fatal, so the RCD must trip at this low threshold to prevent a lethal shock.",
             markScheme: [
               "I = P/V = 1200/230 (1 mark)",
               "I = 5.2 A (1 mark)",

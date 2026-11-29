@@ -719,7 +719,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Clotting factors (such as thromboplastin) require calcium ions and vitamin K to catalyse the conversion of soluble fibrinogen into insoluble fibrin threads. Students often guess iron and vitamin C because iron is famous for its role in haemoglobin and blood.",
+      "Calcium ions are needed for the clotting reactions (such as the conversion of prothrombin to thrombin, the enzyme that turns soluble fibrinogen into insoluble fibrin), and vitamin K is needed by the liver to make clotting factors such as prothrombin. Students often guess iron and vitamin C because iron is famous for its role in haemoglobin and blood.",
     guideRef: "Blood Components and Functions",
     difficulty: "core",
     hints: [
@@ -1286,7 +1286,7 @@ const extraPapers: Paper<MCQ>[] = [
         difficulty: "warmup",
         hints: [
           "The body samples freshly pumped arterial blood heading to the body and brain.",
-          "Recall the two major arteries named in the guide that contain chemoreceptors.",
+          "Recall the two major arteries near the heart and neck whose walls contain chemoreceptors.",
         ],
         strategy: "Chemoreceptors (aorta & carotid arteries) → brain → nerves → SAN.",
       },

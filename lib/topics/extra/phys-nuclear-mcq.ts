@@ -1123,7 +1123,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-nuclear-bm5-16",
         question:
-          "In a representative nuclear fusion reaction inside stars: ²₁H + ³₁H → ⁴₂He + X. Using conservation of nucleon and proton numbers, what is particle X?",
+          "In a nuclear fusion reaction used in experimental fusion reactors: ²₁H + ³₁H → ⁴₂He + X. Using conservation of nucleon and proton numbers, what is particle X?",
         options: [
           "A proton (¹₁p)",
           "A neutron (¹₀n)",

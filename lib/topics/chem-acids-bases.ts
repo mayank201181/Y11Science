@@ -575,15 +575,15 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bm1-05",
-            question: "Which indicator would be most suitable for showing the endpoint of a titration as the colour changes from colourless to blue?",
-            options: ["Litmus", "Methyl orange", "Thymolphthalein", "Universal indicator"],
+            question: "Which indicator would be most suitable for showing the endpoint of a titration as the colour changes from colourless to pink?",
+            options: ["Litmus", "Methyl orange", "Phenolphthalein", "Universal indicator"],
             answerIndex: 2,
-            explanation: "Thymolphthalein is colourless in acid and blue in alkali (colour change around pH 9.3–10.5), giving a sharp colourless-to-blue endpoint. Methyl orange changes red↔yellow. Litmus and universal indicator do not give a single sharp colourless-to-blue change.",
+            explanation: "Phenolphthalein is colourless in acid and pink in alkali (colour change around pH 8.3–10), giving a sharp colourless-to-pink endpoint. Methyl orange changes red↔yellow. Litmus and universal indicator do not give a single sharp colourless-to-pink change.",
             difficulty: "core",
             hints: [
               "Which indicator is described as colourless in acid?",
-              "Methyl orange goes red to yellow, not colourless to blue.",
-              "Match the stated colours (colourless → blue) to the indicator.",
+              "Methyl orange goes red to yellow, not colourless to pink.",
+              "Match the stated colours (colourless → pink) to the indicator.",
             ],
             guideRef: "The pH Scale and Indicators",
           },
@@ -954,7 +954,7 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bm3-10",
-            question: "Aluminium oxide reacts with both 2HCl per oxide unit pair and with NaOH. Which equation for its reaction with hydrochloric acid is correctly balanced?",
+            question: "Aluminium oxide reacts with both hydrochloric acid and sodium hydroxide. Which equation for its reaction with hydrochloric acid is correctly balanced?",
             options: [
               "Al₂O₃ + 3HCl → 2AlCl₃ + 3H₂O",
               "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O",
@@ -1174,14 +1174,14 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bq1-02",
-            question: "State the colour of (a) litmus, (b) methyl orange, and (c) thymolphthalein in a strongly acidic solution. [3]",
+            question: "State the colour of (a) litmus, (b) methyl orange, and (c) phenolphthalein in a strongly acidic solution. [3]",
             marks: 3,
             modelAnswer:
-              "(a) Litmus is red in acid. (b) Methyl orange is red in acid (below about pH 3.1). (c) Thymolphthalein is colourless in acid.",
+              "(a) Litmus is red in acid. (b) Methyl orange is red in acid (below about pH 3.1). (c) Phenolphthalein is colourless in acid.",
             markScheme: [
               "(a) Litmus — red (1)",
               "(b) Methyl orange — red (1)",
-              "(c) Thymolphthalein — colourless (1)",
+              "(c) Phenolphthalein — colourless (1)",
             ],
             commonError: "Stating thymolphthalein is 'white' instead of colourless, or confusing methyl orange's acid colour (red) with its alkaline colour (yellow).",
             difficulty: "warmup",
@@ -1318,7 +1318,7 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bq1-09",
-            question: "Acid rain typically has a pH around 4, while normal rainwater is about pH 5.6. (a) Calculate approximately how many times greater the H⁺ concentration of pH 4 rain is than that of pH 6 rain. [2] (b) Suggest why a small change in pH number can represent a large change in acidity. [1]",
+            question: "Acid rain typically has a pH around 4, while normal rainwater is about pH 5.6 (take this as roughly pH 6). (a) Calculate approximately how many times greater the H⁺ concentration of pH 4 rain is than that of pH 6 rain. [2] (b) Suggest why a small change in pH number can represent a large change in acidity. [1]",
             marks: 3,
             modelAnswer:
               "(a) The difference between pH 4 and pH 6 is 2 units. Each unit is a factor of 10, so the factor is 10² = 100. The pH 4 rain has about 100 times the H⁺ concentration of pH 6 rain.\n\n(b) Because the pH scale is logarithmic (pH = −log₁₀[H⁺]), each whole-number step represents a tenfold change in H⁺ concentration, so even a difference of one or two pH numbers corresponds to a 10- or 100-fold change in actual acidity.",
@@ -1434,7 +1434,7 @@ export const chemAcidsBases: Topic = {
             difficulty: "core",
             hints: [
               "Pair each gas with its specific test reagent.",
-              "Two of these tests use a splint — note which splint state for which gas.",
+              "Only one of these tests uses a splint — note whether it must be lit or glowing.",
               "Ammonia is alkaline, so think about litmus colour.",
             ],
             guideRef: "Preparing Salts and Gas Tests",

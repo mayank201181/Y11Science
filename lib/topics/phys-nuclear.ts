@@ -2168,7 +2168,7 @@ export const physNuclear: Topic = {
             question: "Explain why background radiation must be measured and subtracted when finding the half-life of a source from count-rate readings.",
             marks: 3,
             modelAnswer:
-              "Background radiation is always present from natural and artificial sources, so every reading from the counter includes a background contribution as well as the radiation from the source. If the background is not subtracted, the count rate will not fall to half as quickly as it should appear to, because the background part does not decay. Subtracting the (constant) background count rate from each reading gives the true count rate from the source alone, which is what halves each half-life, so the half-life found is correct.",
+              "Background radiation is always present from natural and artificial sources, so every reading from the counter includes a background contribution as well as the radiation from the source. If the background is not subtracted, the measured count rate will appear to take longer than one half-life to halve, because the background part does not decay. Subtracting the (constant) background count rate from each reading gives the true count rate from the source alone, which is what halves each half-life, so the half-life found is correct.",
             markScheme: [
               "background radiation is always present and adds to every reading",
               "background does not decay / stays constant",

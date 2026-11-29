@@ -932,7 +932,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             options: ["About 90 minutes", "About 12 hours", "About 24 hours", "About 6 minutes"],
             answerIndex: 0,
             explanation:
-              "Rearrange v = 2πr / T to T = 2πr / v = (2π × 6.8 × 10⁶) / (7.6 × 10³) = (4.27 × 10⁷) / (7.6 × 10³) ≈ 5.6 × 10³ s ≈ 93 minutes.",
+              "Rearrange v = 2πr / T to T = 2πr / v = (2π × 6.8 × 10⁶) / (7.6 × 10³) = (4.27 × 10⁷) / (7.6 × 10³) ≈ 5.6 × 10³ s ≈ 94 minutes.",
             difficulty: "core",
             hints: [
               "Rearrange v = 2πr / T to make T the subject: T = 2πr / v.",
@@ -1577,7 +1577,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "Two satellites orbit the Earth. Satellite X is in a low orbit (period ~90 minutes) and satellite Y is in a higher, geostationary orbit (period 24 hours).\n(a) State which satellite has the greater orbital radius.\n(b) Explain why that satellite also has the lower orbital speed.",
             marks: 4,
             modelAnswer:
-              "(a) Satellite Y (geostationary, 24-hour period) has the greater orbital radius.\n(b) At a larger orbital radius the Earth's gravitational attraction is weaker (gravity decreases with distance). A weaker gravitational force means a smaller centripetal force is available, so the satellite must orbit at a lower speed. Combining v = 2πr / T, the very long period compared with the modest increase in circumference also indicates a lower speed.",
+              "(a) Satellite Y (geostationary, 24-hour period) has the greater orbital radius.\n(b) At a larger orbital radius the Earth's gravitational attraction is weaker (gravity decreases with distance). A weaker gravitational force means a smaller centripetal force is available, so the satellite must orbit at a lower speed. Combining v = 2πr / T, the period is about 16 times longer while the circumference is only about 6 times larger, which also indicates a lower speed.",
             markScheme: [
               "Satellite Y has the greater orbital radius [1]",
               "At larger radius, gravitational force is weaker [1]",

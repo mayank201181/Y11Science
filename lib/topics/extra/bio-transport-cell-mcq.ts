@@ -176,13 +176,13 @@ const p1Extra: MCQ[] = [
       "Cyanide (a respiratory inhibitor) is added to living root cells that are simultaneously taking in oxygen down a gradient and potassium ions against a gradient. What is the immediate effect on both processes?",
     options: [
       "Both oxygen uptake and potassium ion uptake stop immediately because all membrane transport uses ATP",
-      "Oxygen uptake continues unchanged by diffusion, whereas potassium ion uptake stops as ATP supply falls",
+      "Oxygen can still cross the membrane by diffusion without ATP, whereas potassium ion uptake stops as ATP supply falls",
       "Potassium ion uptake continues unchanged, whereas oxygen uptake stops because respiration ceases",
       "Both oxygen uptake and potassium ion uptake speed up because carrier proteins open permanently",
     ],
     answerIndex: 1,
     explanation:
-      "Cyanide inhibits cellular respiration and stops ATP production, halting active transport of potassium ions against their gradient. Oxygen enters passively by diffusion down its concentration gradient without needing ATP, so diffusion itself is not blocked by cyanide (though over time a steeper gradient requires ongoing oxygen consumption). A frequent trap is assuming cyanide stops all movement across membranes.",
+      "Cyanide inhibits cellular respiration and stops ATP production, halting active transport of potassium ions against their gradient. Oxygen enters passively by diffusion down its concentration gradient without needing ATP, so the diffusion mechanism itself is not blocked by cyanide (although, because the cell stops using oxygen, the gradient and net oxygen uptake will then fall). A frequent trap is assuming cyanide stops all movement across membranes.",
     guideRef: "Active Transport",
     difficulty: "challenge",
     hints: [
@@ -1519,7 +1519,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["+11.1%", "+12.5%", "−12.5%", "+4.0%"],
         answerIndex: 1,
         explanation:
-          "Change in mass = 3.6 − 3.2 = +0.4 g. Percentage change = (+0.4 ÷ 3.2) × 100 = (1/8) × 100 = +12.5%. Dividing by the final mass (3.6 g) is a very common error that yields +11.1%, and omitting the division by 3.2 gives +4.0%.",
+          "Change in mass = 3.6 − 3.2 = +0.4 g. Percentage change = (+0.4 ÷ 3.2) × 100 = (1/8) × 100 = +12.5%. Dividing by the final mass (3.6 g) is a very common error that yields +11.1%, and +4.0% does not follow from any correct working.",
         guideRef: "Osmosis Experiments: Potato and Visking Tubing",
         difficulty: "challenge",
         hints: [

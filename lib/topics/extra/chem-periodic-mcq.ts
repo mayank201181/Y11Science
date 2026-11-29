@@ -1242,7 +1242,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Moving across Period 3, Na and Mg are metals with basic oxides, aluminium is a metalloid/semi-metal forming the amphoteric oxide Al₂O₃, and silicon is a semiconductor (with a giant covalent structure) before the insulating non-metals P, S and Cl. A common trap is assuming magnesium oxide is amphoteric or aluminium is a semiconductor.",
+          "Moving across Period 3, Na and Mg are metals with basic oxides, aluminium is a metal forming the amphoteric oxide Al₂O₃, and silicon is a semiconductor (with a giant covalent structure) before the insulating non-metals P, S and Cl. A common trap is assuming magnesium oxide is amphoteric or aluminium is a semiconductor.",
         guideRef: "Trends Across a Period",
         difficulty: "challenge",
         hints: [

@@ -710,7 +710,7 @@ For melting/boiling point questions, always state **which forces must be overcom
         modelAnswer: "Dot-and-cross diagram: central C with 4 single bonds to 4 H atoms; each bond shown as one C-electron (cross) and one H-electron (dot) between the atoms; C has no lone pairs; each H has no lone pairs. Methane has a very low boiling point because it is a simple molecular substance. The covalent bonds within each CH₄ molecule are strong, but the intermolecular forces between separate CH₄ molecules are very weak. Very little energy is needed to overcome these weak intermolecular forces, so methane boils at a very low temperature.",
         markScheme: [
           "Correct dot-and-cross diagram with C central and 4 H atoms / shared pairs shown correctly",
-          "No lone pairs shown on C; one or two lone pairs not shown on H (H only needs 2 electrons total)",
+          "No lone pairs shown on C or on any H (H only needs 2 electrons total)",
           "States methane is a simple molecular substance",
           "Weak intermolecular forces between molecules (not 'weak bonds')",
           "Little energy needed to overcome intermolecular forces → low boiling point",
@@ -876,7 +876,7 @@ For melting/boiling point questions, always state **which forces must be overcom
             options: [
               "An outer shell of 1 electron",
               "An empty outermost shell, with 2,8 shown",
-              "An outer shell of 8 electrons drawn as crosses",
+              "An outer shell of 7 electrons drawn as crosses",
               "An outer shell of 2 electrons",
             ],
             answerIndex: 1,

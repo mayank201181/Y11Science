@@ -798,7 +798,7 @@ export const chemElectrochemistry: Topic = {
               "Br- is oxidised at the cathode because it gains electrons.",
             ],
             answerIndex: 1,
-            explanation: "Pb2+ + 2e- → Pb at the cathode: it gains electrons. Gain of electrons is reduction (RIG: Reduction Is Gain). Br- loses electrons at the anode (oxidation), so ‘Br- is reduced at the anode because it loses electrons’ and ‘Br- is oxidised at the cathode because it gains electrons’ are wrong on both the electrode and the electron-direction. The correct statement pairs 'cathode', 'gain electrons', and 'reduction'; only careful cross-checking of all three parts of each statement rejects the distractors.",
+            explanation: "Pb2+ + 2e- → Pb at the cathode: it gains electrons. Gain of electrons is reduction (RIG: Reduction Is Gain). Br- loses electrons at the anode (oxidation), so ‘Br- is reduced at the anode because it loses electrons’ is wrong because loss of electrons is oxidation, and ‘Br- is oxidised at the cathode because it gains electrons’ is wrong on both the electrode and the electron direction. The correct statement pairs 'cathode', 'gain electrons', and 'reduction'; only careful cross-checking of all three parts of each statement rejects the distractors.",
             guideRef: "Electrolysis of Molten Compounds",
             difficulty: "challenge",
             hints: [
@@ -1151,7 +1151,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bm3-09",
-            question: "An electrolysis cell passes the same quantity of charge through molten NaCl and molten AlCl₃ in series. Compared with sodium, the amount (in moles) of aluminium deposited will be:",
+            question: "An electrolysis cell passes the same quantity of charge through molten NaCl and molten Al₂O₃ (dissolved in cryolite) in series. Compared with sodium, the amount (in moles) of aluminium deposited will be:",
             options: [
               "the same, because the charge is the same.",
               "three times as much, because Al3+ needs more electrons.",
@@ -1441,7 +1441,7 @@ export const chemElectrochemistry: Topic = {
             marks: 7,
             modelAnswer:
               "(a) Cathode: Pb2+ + 2e- → Pb. Anode: 2I- → I₂ + 2e-.\n" +
-              "(b) At the anode a grey-black solid / purple vapour of iodine appears, because iodide ions are oxidised to iodine (I₂). Iodine is dark grey/purple, so the colourless electrolyte darkens near the anode.\n" +
+              "(b) At the anode a grey-black solid / purple vapour of iodine appears, because iodide ions are oxidised to iodine (I₂). Iodine is dark grey/purple, so the electrolyte darkens near the anode.\n" +
               "(c) The cathode and anode half-equations both involve 2 electrons, so they combine directly: Pb2+ + 2I- → Pb + I₂.",
             markScheme: [
               "Cathode: Pb2+ + 2e- → Pb [1]",
@@ -1555,7 +1555,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq1-08",
-            question: "Molten sodium chloride is electrolysed industrially in a Down's cell to extract sodium. (a) Write the half-equation at each electrode. (b) Explain why sodium can be obtained from molten sodium chloride but NOT from sodium chloride solution. (c) Combine the half-equations into the overall equation.",
+            question: "Molten sodium chloride is electrolysed industrially in a Downs cell to extract sodium. (a) Write the half-equation at each electrode. (b) Explain why sodium can be obtained from molten sodium chloride but NOT from sodium chloride solution. (c) Combine the half-equations into the overall equation.",
             marks: 7,
             modelAnswer:
               "(a) Cathode: Na+ + e- → Na. Anode: 2Cl- → Cl₂ + 2e-.\n" +
@@ -2182,19 +2182,19 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq3-07",
-            question: "(a) Write the half-equation for the oxidation of hydroxide ions at the anode. (b) Identify, with reasons, what is oxidised and what is reduced in this half-equation, in terms of oxidation states of oxygen. (c) Explain why this half-equation produces twice as many moles of electrons as moles of oxygen molecules.",
+            question: "(a) Write the half-equation for the oxidation of hydroxide ions at the anode. (b) Identify, with reasons, what is oxidised and what is reduced in this half-equation, in terms of oxidation states of oxygen. (c) Explain why this half-equation produces four times as many moles of electrons as moles of oxygen molecules.",
             marks: 6,
             modelAnswer:
               "(a) 4OH- → O₂ + 2H₂O + 4e-.\n" +
               "(b) Oxygen in OH- has oxidation state -2; in O₂ it is 0. The oxidation state increases (from -2 to 0), which is a loss of electrons, so oxygen is oxidised. (The hydrogen and oxygen that end up in water keep their oxidation states, so nothing here is reduced — this is a half-equation, the oxidation half of the overall redox.)\n" +
-              "(c) The half-equation releases 4 electrons for every 1 molecule of O₂ formed (4OH- → O₂ + ... + 4e-). So the ratio of electrons to O₂ is 4 : 1 — that is, 4 mol of electrons per 1 mol of O₂, which is four times, not twice. (Note: it is four times as many electrons as O₂ molecules.)",
+              "(c) The half-equation releases 4 electrons for every 1 molecule of O₂ formed (4OH- → O₂ + ... + 4e-). Each O₂ molecule contains two O atoms, and each O atom loses 2 electrons as its oxidation state rises from -2 to 0, so 2 × 2 = 4 electrons are released per O₂: 4 mol of electrons per 1 mol of O₂.",
             markScheme: [
               "(a) 4OH- → O₂ + 2H₂O + 4e- [1]",
               "Oxygen in OH- is -2; in O₂ is 0 [1]",
               "Increase in oxidation state = oxidation / electrons lost [1]",
               "Identifies it as the oxidation half-equation [1]",
               "Electron : O₂ ratio is 4 : 1 [1]",
-              "Correctly states it is four times (not twice) [1]",
+              "Explains: 2 O atoms per O₂, each losing 2 electrons [1]",
             ],
             commonError: "This question contains a deliberate trap in part (c): the ratio is 4 electrons per O₂ (four times), not twice. Read half-equations carefully before answering ratio questions.",
             guideRef: "Writing Ionic Half-Equations",
@@ -2492,7 +2492,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq4-08",
-            question: "A student electroplates two identical iron nails with nickel, connected in series in the same circuit, but nail A is much larger than nail B. After 20 minutes, the mass of nickel on each nail is measured. (a) Predict whether the masses of nickel deposited will be equal or different, and explain. (b) Suggest how the thickness of the coating might differ. (c) Write the half-equation for nickel being deposited (nickel forms Ni2+ ions).",
+            question: "A student electroplates two iron nails with nickel, connected in series in the same circuit, but nail A is much larger than nail B. After 20 minutes, the mass of nickel on each nail is measured. (a) Predict whether the masses of nickel deposited will be equal or different, and explain. (b) Suggest how the thickness of the coating might differ. (c) Write the half-equation for nickel being deposited (nickel forms Ni2+ ions).",
             marks: 6,
             modelAnswer:
               "(a) The masses of nickel deposited on A and B will be (approximately) equal. In a series circuit the same charge flows through both cells/nails, so the same number of moles of electrons is delivered to each, depositing the same number of moles (and mass) of nickel.\n" +

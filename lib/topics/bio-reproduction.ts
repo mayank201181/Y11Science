@@ -1073,7 +1073,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
               "To carry the full set of diploid female chromosomes safely",
             ],
             answerIndex: 1,
-            explanation: "The acrosome at the head of the sperm contains digestive enzymes that break down the jelly coat and membrane of the egg, allowing the sperm nucleus to enter. Energy comes from mitochondria in the midpiece; sperm carry male (not female) chromosomes and have little food store.",
+            explanation: "The acrosome at the head of the sperm contains digestive enzymes that break down the jelly coat around the egg, allowing the sperm to reach and fuse with the egg membrane so its nucleus can enter. Energy comes from mitochondria in the midpiece; sperm carry male (not female) chromosomes and have little food store.",
             guideRef: "Human Reproductive Systems",
             difficulty: "core",
             hints: [
@@ -1892,7 +1892,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             id: "bio-reproduction-bq3-07",
             question: "The acrosome of a sperm releases enzymes when it reaches the egg. Explain how this helps fertilisation, and what then happens to ensure only one sperm fertilises the egg. [4 marks]",
             marks: 4,
-            modelAnswer: "The enzymes released from the acrosome digest a path through the jelly coat and outer membrane of the egg, allowing the sperm's head to reach and fuse with the egg cell membrane so its nucleus can enter. Once one sperm has entered, the egg's jelly coat changes and hardens, forming a barrier that prevents any further sperm from getting in. This ensures only one sperm fertilises the egg (prevents polyspermy), so the zygote receives just one set of male chromosomes and has the correct diploid number of 46.",
+            modelAnswer: "The enzymes released from the acrosome digest a path through the jelly coat around the egg, allowing the sperm's head to reach and fuse with the egg cell membrane so its nucleus can enter. Once one sperm has entered, the egg's jelly coat changes and hardens, forming a barrier that prevents any further sperm from getting in. This ensures only one sperm fertilises the egg (prevents polyspermy), so the zygote receives just one set of male chromosomes and has the correct diploid number of 46.",
             markScheme: [
               "Acrosome enzymes digest a path through the egg's coat/membrane",
               "Allows sperm nucleus to enter and fuse with the egg",
@@ -2143,9 +2143,9 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             id: "bio-reproduction-bq4-09",
             question: "A woman's typical menstrual cycle is 30 days and ovulation occurs about 14 days before the start of her next period. On which day of her cycle (counting day 1 as the first day of her period) does she ovulate? Show your working. [2 marks]",
             marks: 2,
-            modelAnswer: "Ovulation occurs about 14 days before the next period starts. The next period begins on day 31 (the day after a 30-day cycle ends). So ovulation occurs on day 31 − 14 = day 16 of the cycle.",
+            modelAnswer: "Ovulation occurs about 14 days before the next period starts. Her 30-day cycle ends on day 30, so counting back 14 days gives ovulation on day 30 − 14 = day 16 of the cycle (just as a 28-day cycle gives 28 − 14 = day 14).",
             markScheme: [
-              "Working: next period starts on day 31 (cycle length + 1); 31 − 14",
+              "Working: cycle length − 14 = 30 − 14",
               "Answer: day 16",
             ],
             commonError: "Assuming ovulation is always on day 14 — the timing is measured back from the NEXT period, so for a 30-day cycle it is around day 16.",
@@ -2153,7 +2153,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             difficulty: "challenge",
             hints: [
               "Ovulation is counted back from the start of the next period, not forward from day 1.",
-              "When does the next period start after a 30-day cycle?",
+              "On which day does her 30-day cycle end?",
               "Subtract 14 days from that day.",
             ],
             strategy: "Find the next period's start day, then subtract 14.",

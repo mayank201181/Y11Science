@@ -634,7 +634,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
       {
         id: "bio-plant-nutrition-mcq-q06",
         question:
-          "A plant is kept in a sealed, airtight container with a sodium hydroxide solution inside (NaOH absorbs CO₂). The plant receives plenty of light and water. After 48 hours, the starch test is performed. What result is expected, and what conclusion can be drawn?",
+          "A destarched plant is kept in a sealed, airtight container with a sodium hydroxide solution inside (NaOH absorbs CO₂). The plant receives plenty of light and water. After 48 hours, the starch test is performed. What result is expected, and what conclusion can be drawn?",
         options: [
           "Blue-black — CO₂ is not needed for photosynthesis.",
           "Orange-brown — light is needed for photosynthesis.",
@@ -683,10 +683,10 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
       {
         id: "bio-plant-nutrition-qa-q02",
         question:
-          "A student investigates the effect of light intensity on the rate of photosynthesis using an aquatic plant (Elodea). She counts the number of oxygen bubbles produced per minute at different distances from a lamp. Her results are: 10 cm = 40 bubbles/min; 20 cm = 22 bubbles/min; 40 cm = 10 bubbles/min; 80 cm = 10 bubbles/min.\n\n(a) State the relationship between light intensity and rate of photosynthesis shown in the first three results. [1]\n(b) Explain why the rate does not increase between 40 cm and 80 cm distance. [2]\n(c) Suggest TWO changes to the investigation that would allow the student to determine whether CO₂ concentration is the limiting factor at 40 cm distance. [2]",
+          "A student investigates the effect of light intensity on the rate of photosynthesis using an aquatic plant (Elodea). She counts the number of oxygen bubbles produced per minute at different distances from a lamp. Her results are: 80 cm = 10 bubbles/min; 40 cm = 22 bubbles/min; 20 cm = 40 bubbles/min; 10 cm = 40 bubbles/min.\n\n(a) State the relationship between light intensity and rate of photosynthesis shown in the first three results. [1]\n(b) Explain why the rate does not increase between 20 cm and 10 cm distance. [2]\n(c) Suggest TWO changes to the investigation that would allow the student to determine whether CO₂ concentration is the limiting factor at 10 cm distance. [2]",
         marks: 5,
         modelAnswer:
-          "(a) As light intensity increases (lamp moves closer), the rate of photosynthesis increases / there is a positive correlation between light intensity and rate of photosynthesis.\n\n(b) At 40 cm and 80 cm, the rate is the same (10 bubbles/min). The plant has reached a plateau: light intensity is no longer the limiting factor. Another factor — most likely CO₂ concentration or temperature — is now limiting the rate. Increasing light further has no effect.\n\n(c) 1. Add sodium hydrogencarbonate solution to the water surrounding the plant to increase the CO₂ concentration available to it. If the rate then increases at 40 cm, CO₂ was the limiting factor. 2. Keep the lamp at 40 cm distance (fixed light intensity) and compare bubble rates at different concentrations of sodium hydrogencarbonate — if rate rises with higher CO₂, this confirms CO₂ was limiting.",
+          "(a) As light intensity increases (lamp moves closer), the rate of photosynthesis increases / there is a positive correlation between light intensity and rate of photosynthesis.\n\n(b) At 20 cm and 10 cm, the rate is the same (40 bubbles/min). The plant has reached a plateau: light intensity is no longer the limiting factor. Another factor — most likely CO₂ concentration or temperature — is now limiting the rate. Increasing light further has no effect.\n\n(c) 1. Add sodium hydrogencarbonate solution to the water surrounding the plant to increase the CO₂ concentration available to it. If the rate then increases at 10 cm, CO₂ was the limiting factor. 2. Keep the lamp at 10 cm distance (fixed light intensity) and compare bubble rates at different concentrations of sodium hydrogencarbonate — if rate rises with higher CO₂, this confirms CO₂ was limiting.",
         markScheme: [
           "(a) as light intensity increases, rate of photosynthesis increases / positive correlation",
           "(b) another factor has become limiting (CO₂ / temperature)",
@@ -700,7 +700,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
         difficulty: "core",
         hints: [
           "What pattern do the first three data points show? Describe the direction of the relationship.",
-          "At 40 cm and 80 cm the rate is identical — what does a flat section of a graph tell you?",
+          "At 20 cm and 10 cm the rate is identical — what does a flat section of a graph tell you?",
           "Name the other limiting factors. Which one could you change by adding a chemical to the water?",
           "Sodium hydrogencarbonate dissolves in water and releases CO₂ — how would this help?",
         ],
@@ -1113,21 +1113,21 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
           {
             id: "bio-plant-nutrition-bm2-09",
             question:
-              "A leaf adapted to deep shade is often larger and thinner with chloroplasts spread through more layers than a leaf in full sun. Which is the best explanation?",
+              "A leaf adapted to deep shade is often larger and thinner and richer in chlorophyll than a leaf in full sun. Which is the best explanation?",
             options: [
-              "Larger, thinner leaves capture dim light over a wider area, and spread-out chloroplasts intercept more of it",
+              "Larger, thinner leaves capture dim light over a wider area, and extra chlorophyll absorbs more of it",
               "Shade leaves always photosynthesise faster than sun leaves at every light intensity, including full midday sun",
               "Thin leaves have a much thicker waxy cuticle to cut water loss, which is the main limiting factor in deep shade",
               "Shade leaves do not need stomata or carbon dioxide because they rely mainly on respiration instead of light",
             ],
             answerIndex: 0,
             explanation:
-              "In low light, light is the limiting factor, so maximising light capture matters most. A larger, thinner blade with chloroplasts through more cell layers intercepts more of the dim light. Shade leaves are not faster at high light, and all leaves need stomata for CO₂.",
+              "In low light, light is the limiting factor, so maximising light capture matters most. A larger, thinner blade with more chlorophyll intercepts and absorbs more of the dim light. Shade leaves are not faster at high light, and all leaves need stomata for CO₂.",
             difficulty: "challenge",
             hints: [
               "In deep shade, what is the limiting factor?",
               "How would you redesign a leaf to catch more of very weak light?",
-              "Bigger area and more light-absorbing layers help capture scarce photons.",
+              "Bigger area and more chlorophyll help capture scarce photons.",
               "Speed at high light is not relevant where light is always low.",
             ],
             strategy: "match the adaptation to the limiting factor",
@@ -2050,7 +2050,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
           {
             id: "bio-plant-nutrition-bq2-10",
             question:
-              "A student looks at the lower epidermis of a leaf under a microscope and counts 60 stomata in a measured area of 2 mm². Calculate the stomatal density per mm², and suggest one reason why a leaf grown in bright, dry conditions might have a higher stomatal density than one grown in shade. [3]",
+              "A student looks at the lower epidermis of a leaf under a microscope and counts 60 stomata in a measured area of 2 mm². Calculate the stomatal density per mm², and suggest one reason why a leaf grown in bright conditions might have a higher stomatal density than one grown in shade. [3]",
             marks: 3,
             modelAnswer:
               "Stomatal density = number of stomata ÷ area = 60 ÷ 2 mm² = 30 stomata per mm². A leaf grown in bright conditions photosynthesises rapidly and so needs to take in CO₂ quickly; a higher stomatal density provides more pores for CO₂ to diffuse in (supporting a higher photosynthesis rate). (Accept: more stomata allow greater gas exchange to match the higher demand in bright light.)",

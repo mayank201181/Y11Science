@@ -1571,7 +1571,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Circulating or filtering water flushes out toxic nitrogenous waste (ammonia), faeces, and uneaten pellets; if left to accumulate, decomposers would multiply on the waste and deplete dissolved oxygen (eutrophication), suffocating the fish. Students often mention cleanliness vaguely without linking waste removal to ammonia toxicity and bacterial oxygen depletion.",
+          "Circulating or filtering water flushes out toxic nitrogenous waste (ammonia), faeces, and uneaten pellets; if left to accumulate, decomposers would multiply on the waste and deplete dissolved oxygen (organic pollution), suffocating the fish. Students often mention cleanliness vaguely without linking waste removal to ammonia toxicity and bacterial oxygen depletion.",
         difficulty: "core",
         hints: [
           "Think about the waste products produced by thousands of fed fish in a cage.",
@@ -1693,7 +1693,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-ecology-bm6-19",
         question:
-          "Along a belt transect running inland from the high-tide line across coastal sand dunes, marram grass cover increases as soil salinity drops and moisture-holding organic matter rises. What does this demonstrate?",
+          "Along a belt transect running inland from the high-tide line across coastal sand dunes, the number of plant species increases as soil salinity drops and moisture-holding organic matter rises. What does this demonstrate?",
         options: [
           "Random quadrats should always replace transects whenever abiotic factors vary across space",
           "Marram grass is an animal consumer that migrates inland away from predatory shore crabs",
@@ -1702,7 +1702,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Belt transects combined with abiotic measurements reveal how species abundance and distribution change systematically across an environmental gradient — here decreasing salt stress and improving moisture inland favour marram grass. Students sometimes confuse transect correlation across a gradient with random total-population estimation.",
+          "Belt transects combined with abiotic measurements reveal how species abundance and distribution change systematically across an environmental gradient — here decreasing salt stress and improving moisture inland allow more plant species to grow. Students sometimes confuse transect correlation across a gradient with random total-population estimation.",
         difficulty: "challenge",
         hints: [
           "Identify what is changing steadily with distance inland: salinity and soil moisture.",

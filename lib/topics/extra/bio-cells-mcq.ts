@@ -173,7 +173,7 @@ const p1Extra: MCQ[] = [
     options: ["0.12 mm", "12 mm", "1.2 mm", "120 mm"],
     answerIndex: 1,
     explanation:
-      "Image size = actual size × magnification = 40 µm × 300 = 12 000 µm. Since 1 mm = 1000 µm, dividing by 1000 gives 12 mm. A typical mistake is forgetting the conversion factor of 1000 and getting 1.2 mm or 120 mm, or dividing instead of multiplying.",
+      "Image size = actual size × magnification = 40 µm × 300 = 12 000 µm. Since 1 mm = 1000 µm, dividing by 1000 gives 12 mm. A typical mistake is using the wrong conversion factor (dividing by 10 000 or by 100 gives 1.2 mm or 120 mm), or dividing instead of multiplying.",
     difficulty: "core",
     hints: [
       "Use Image size = Actual size × Magnification.",
@@ -562,7 +562,7 @@ const p3Extra: MCQ[] = [
   {
     id: "bio-cells-bm3-18",
     question:
-      "In the Edexcel IGCSE acronym MRS C GREN for the eight characteristics of living organisms, what does the letter C stand for?",
+      "In the acronym MRS C GREN, often used to remember the eight characteristics of living organisms, what does the letter C stand for?",
     options: [
       "Circulation of oxygen around organs in blood vessels",
       "Control of internal conditions, known as homeostasis",
@@ -571,7 +571,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Edexcel adds C to MRS GREN for Control — homeostasis, the maintenance of steady internal conditions such as body temperature and water content. A common trap is guessing circulation or chlorophyll, neither of which occurs in all living organisms.",
+      "The Edexcel list includes control of internal conditions, which adds C to MRS GREN — homeostasis, the maintenance of steady internal conditions such as body temperature and water content. A common trap is guessing circulation or chlorophyll, neither of which occurs in all living organisms.",
     difficulty: "core",
     hints: [
       "All eight characteristics must apply to every living organism, including bacteria and plants.",
@@ -1192,7 +1192,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-cells-bm5-18",
         question:
-          "A human sperm cell has many mitochondria packed into its midpiece, whereas an unfertilised egg cell has relatively few mitochondria. What best accounts for this difference?",
+          "A human sperm cell has many mitochondria packed into its midpiece, whereas the much larger egg cell has no such concentrated energy-supplying region. What best accounts for this difference?",
         options: [
           "Egg cells cannot carry out aerobic respiration until they become plant cells",
           "Sperm cells need mitochondria to store yolk nutrients for the growing embryo",
@@ -1201,7 +1201,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Sperm cells swim actively using their long flagellum to reach the egg, demanding a constant supply of ATP from many midpiece mitochondria; egg cells are non-motile and store yolk instead, needing few mitochondria before fertilisation. Students sometimes confuse energy storage (yolk) with immediate ATP release for movement.",
+          "Sperm cells swim actively using their long flagellum to reach the egg, demanding a constant supply of ATP from many midpiece mitochondria; egg cells are non-motile and are moved passively along the oviduct, so they need no concentrated energy supply for swimming (a human egg actually contains more mitochondria in total than a sperm, because it is so much larger). Students sometimes confuse energy storage (yolk) with immediate ATP release for movement.",
         difficulty: "challenge",
         hints: [
           "Link the number of mitochondria directly to a cell's immediate energy demand.",
@@ -1268,7 +1268,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Growth and development is a permanent increase in size, dry mass (through more cells and/or larger cells) and complexity. Students sometimes confuse temporary swelling from drinking water with true growth, which is why the specification specifies permanent dry mass.",
+          "Growth and development is a permanent increase in size, dry mass (through more cells and/or larger cells) and complexity. Students sometimes confuse temporary swelling from drinking water with true growth, which is why growth is defined as a permanent increase in dry mass.",
         difficulty: "warmup",
         hints: [
           "Look at the phrase 'permanent increase in size and dry mass'.",

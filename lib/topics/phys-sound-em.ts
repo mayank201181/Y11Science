@@ -552,7 +552,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
         question: "A student stands 85 m from a cliff and claps. She hears the echo after 0.50 s. What is the speed of sound?",
         options: ["85 m/s", "170 m/s", "340 m/s", "425 m/s"],
         answerIndex: 2,
-        explanation: "The sound travels to the cliff and back: total distance = 2 × 85 = 170 m. Speed = distance/time = 170/0.50 = 340 m/s. ‘85 m/s’ forgets to double the distance; ‘170 m/s’ uses only one-way distance with the wrong time.",
+        explanation: "The sound travels to the cliff and back: total distance = 2 × 85 = 170 m. Speed = distance/time = 170/0.50 = 340 m/s. ‘170 m/s’ forgets to double the distance (85 / 0.50); ‘85 m/s’ wrongly quotes the one-way distance as if it were the speed.",
         guideRef: "Speed of Sound and Measuring It",
         difficulty: "core",
         hints: [
@@ -605,7 +605,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           "They all travel at approximately 3 × 10^8 m/s in a vacuum.",
         ],
         answerIndex: 3,
-        explanation: "All EM waves travel at c ≈ 3 × 10^8 m/s in a vacuum, regardless of frequency. They do not require a medium (A is wrong); they all travel at the same speed in vacuum (B is wrong); and they are transverse, not longitudinal (C is wrong).",
+        explanation: "All EM waves travel at c ≈ 3 × 10^8 m/s in a vacuum, regardless of frequency. So ‘They require a medium to travel through’ is wrong (they need no medium), ‘Different regions travel at different speeds in a vacuum’ is wrong (they all share c), and ‘They are all longitudinal waves’ is wrong (they are transverse).",
         guideRef: "The Electromagnetic Spectrum",
         difficulty: "warmup",
       },
@@ -922,7 +922,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm2-05",
-            question: "A student measures the speed of sound by clapping in front of a wall 51 m away. She claps in time with the echoes and finds that 20 claps take exactly 6.0 s. What speed of sound does this give?",
+            question: "A student measures the speed of sound by clapping in front of a wall 51 m away. She claps in time with the echoes and finds that 20 clap-to-echo intervals take exactly 6.0 s. What speed of sound does this give?",
             options: ["170 m/s", "300 m/s", "340 m/s", "680 m/s"],
             answerIndex: 2,
             explanation: "Time for one clap-to-echo interval = 6.0 / 20 = 0.30 s. In that time the sound travels to the wall and back: distance = 2 × 51 = 102 m. Speed = 102 / 0.30 = 340 m/s. Timing many claps reduces the percentage uncertainty in the time.",
@@ -2234,7 +2234,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             id: "phys-sound-em-bq4-06",
             question: "Gamma rays and radio waves are at opposite ends of the electromagnetic spectrum. Compare them in terms of (a) frequency, (b) wavelength, and (c) one use of each.",
             marks: 4,
-            modelAnswer: "(a) Gamma rays have a much higher frequency than radio waves (gamma is the highest-frequency region; radio the lowest). (b) Gamma rays have a much shorter wavelength than radio waves (radio has the longest wavelength). (c) Gamma rays: treating cancer (radiotherapy) or sterilising medical equipment. Radio waves: broadcasting radio/TV signals or Wi-Fi.",
+            modelAnswer: "(a) Gamma rays have a much higher frequency than radio waves (gamma is the highest-frequency region; radio the lowest). (b) Gamma rays have a much shorter wavelength than radio waves (radio has the longest wavelength). (c) Gamma rays: treating cancer (radiotherapy) or sterilising medical equipment. Radio waves: broadcasting radio/TV signals.",
             markScheme: [
               "(a) Gamma rays have higher frequency than radio waves",
               "(b) Gamma rays have shorter wavelength than radio waves",

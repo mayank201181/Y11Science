@@ -4,7 +4,7 @@ import type { ExtraMcqBundle } from "./merge";
 const p1Extra: MCQ[] = [
   {
     id: "bio-molecules-bm1-11",
-    question: "In every carbohydrate molecule, what is the ratio of hydrogen atoms to oxygen atoms?",
+    question: "In common carbohydrates such as glucose, sucrose and starch, what is the ratio of hydrogen atoms to oxygen atoms?",
     options: [
       "2 : 1, the same proportion as in water",
       "1 : 2, with twice as much oxygen as hydrogen",
@@ -13,7 +13,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Carbohydrates always have hydrogen and oxygen in a 2 : 1 ratio, just like H₂O — which is why they are named carbohydrates ('watered carbon'). Students often confuse this with lipids, which have a much higher hydrogen-to-oxygen ratio, or reverse the ratio to 1 : 2.",
+      "Common carbohydrates such as glucose, sucrose and starch have hydrogen and oxygen in a 2 : 1 ratio, just like H₂O — which is why they are named carbohydrates ('watered carbon'). Students often confuse this with lipids, which have a much higher hydrogen-to-oxygen ratio, or reverse the ratio to 1 : 2.",
     difficulty: "warmup",
     hints: [
       "Break the word 'carbo-hydrate' into two parts — what does 'hydrate' refer to?",

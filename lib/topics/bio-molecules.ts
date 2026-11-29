@@ -550,7 +550,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           "Because water is a good solvent and dissolves heat.",
         ],
         answerIndex: 2,
-        explanation: "Water has a very high latent heat of vaporisation: a large amount of energy is needed to convert liquid water to vapour. This energy is taken from the body surface, removing heat efficiently. Low specific heat capacity would actually make cooling inefficient.",
+        explanation: "Water has a very high latent heat of vaporisation: a large amount of energy is needed to convert liquid water to vapour. This energy is taken from the body surface, removing heat efficiently. Water actually has a high specific heat capacity, and that property explains resistance to temperature change, not cooling by evaporation.",
         guideRef: "The Importance of Water",
         difficulty: "core",
         hints: [
@@ -672,7 +672,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
               "Carbon, hydrogen, sulfur",
             ],
             answerIndex: 1,
-            explanation: "Carbohydrates contain only carbon, hydrogen, and oxygen, with the hydrogen and oxygen in a 2:1 ratio (CH₂O)ₙ. Nitrogen is found in proteins; sulfur in some proteins. No carbohydrate contains N or S.",
+            explanation: "Carbohydrates contain only carbon, hydrogen, and oxygen, with the hydrogen and oxygen in a 2:1 ratio (CH₂O)ₙ. Nitrogen is found in proteins; sulfur in some proteins. The carbohydrates in this topic (sugars, starch, glycogen, cellulose) contain no N or S.",
             difficulty: "warmup",
             guideRef: "Elements in Biological Molecules",
           },
@@ -937,7 +937,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           },
           {
             id: "bio-molecules-bm2-08",
-            question: "Which structural feature makes fats good for waterproofing (e.g. the waxy cuticle of leaves) and for forming cell membranes?",
+            question: "Which structural feature makes lipids good for waterproofing (e.g. the waxy cuticle of leaves) and for forming cell membranes?",
             options: [
               "Their long, non-polar hydrocarbon tails make them hydrophobic (water-repelling).",
               "Their high nitrogen content forms a slippery protective coat across plant cells.",

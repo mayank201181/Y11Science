@@ -2230,7 +2230,7 @@ export const bioEnzymes: Topic = {
           },
           {
             id: "bio-enzymes-bq4-10",
-            question: "A graph shows the rate of an enzyme reaction against temperature. Describe, in three phases and quoting suitable values, how you would gain full marks describing such a curve. [3 marks]",
+            question: "A typical graph of the rate of an enzyme reaction against temperature rises from 10 °C to a peak at 40 °C, then falls to zero at 60 °C. Describe, in three phases and quoting suitable values, how you would gain full marks describing such a curve. [3 marks]",
             marks: 3,
             modelAnswer:
               "First describe the rising phase: from low temperature up to the optimum (for example up to about 40 °C) the rate increases, because molecules gain kinetic energy and collide more often. Second, identify the peak: the rate is maximum at the optimum temperature (quote the value read from the graph, e.g. 40 °C). Third, describe the falling phase: above the optimum the rate falls sharply (for example reaching zero near 60 °C) because the enzyme is denatured and the active site changes shape. Quoting values from the axes and naming the three phases gains full marks.",

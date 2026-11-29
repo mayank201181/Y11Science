@@ -259,7 +259,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Isotopes must have the same bottom number (proton number Z) and different top numbers (mass number A). Only ³²₁₆X and ³⁴₁₆Y share Z = 16 while differing in A (16 vs 18 neutrons). Classic distractors match the top mass number (⁴⁰₁₈X and ⁴⁰₂₀Y) or match the neutron count (²³₁₁Na and ²⁴₁₂Mg), both of which are different elements.",
+      "Isotopes must have the same bottom number (proton number Z) and different top numbers (mass number A). Only ³²₁₆X and ³⁴₁₆Y share Z = 16 while differing in A (16 vs 18 neutrons). Classic distractors match the top mass number (⁴⁰₁₈X and ⁴⁰₂₀Y) or match the neutron count (²³₁₁X and ²⁴₁₂Y), both of which are different elements.",
     guideRef: "Isotopes and Their Properties",
     difficulty: "core",
     hints: [
@@ -1343,7 +1343,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "The midpoint of 6 and 7 is 6.5. Because Ar = 6.9 lies very close to 7 (well above 6.5), the weighted mean is dominated by ⁷Li (over 90% abundant). A common student slip is seeing '6.9 is less than 7' and concluding that ⁶Li must be more abundant, ignoring where 6.9 sits relative to the 6.5 midpoint.",
+          "The midpoint of 6 and 7 is 6.5. Because Ar = 6.9 lies very close to 7 (well above 6.5), the weighted mean is dominated by ⁷Li (about 90% abundant). A common student slip is seeing '6.9 is less than 7' and concluding that ⁶Li must be more abundant, ignoring where 6.9 sits relative to the 6.5 midpoint.",
         guideRef: "Relative Atomic Mass from Isotopic Abundances",
         difficulty: "core",
         hints: [

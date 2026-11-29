@@ -440,7 +440,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
         question: "What is the relative formula mass (Mᵣ) of aluminium sulfate, Al₂(SO₄)₃? (Aᵣ: Al = 27, S = 32, O = 16)",
         options: ["150", "294", "342", "318"],
         answerIndex: 2,
-        explanation: "Al₂(SO₄)₃: 2×27 + 3×(32 + 4×16) = 54 + 3×96 = 54 + 288 = 342. 294 is a common error from calculating SO₄ as 32+4×16=80 then 3×80=240 but forgetting Al gives 54+240=294 — check: 3×96 not 3×80.",
+        explanation: "Al₂(SO₄)₃: 2×27 + 3×(32 + 4×16) = 54 + 3×96 = 54 + 288 = 342. 294 is a common error from using SO₃ (32 + 3×16 = 80) instead of SO₄: 54 + 3×80 = 54 + 240 = 294 — check: 3×96, not 3×80.",
         guideRef: "Relative Mass and the Mole",
         difficulty: "core",
         hints: ["Count all atoms: 2 Al, 3 S, 12 O.", "Mᵣ(SO₄) = 32 + 4×16 = 96.", "3×SO₄ groups: 3×96 = 288; add 2×27 = 54."],
@@ -457,7 +457,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
       {
         id: "chem-stoichiometry-mcq-q03",
         question: "Which of the following is the limiting reactant when 4 mol H₂ reacts with 1 mol N₂ to form NH₃ via: N₂ + 3H₂ → 2NH₃?",
-        options: ["H₂, because there is more of it", "N₂, because it has a smaller coefficient", "H₂, because 4 mol requires 4/3 mol N₂ but only 1 mol N₂ is available — H₂ is in excess", "N₂, because dividing moles by coefficient gives 1/1 = 1 for N₂ and 4/3 = 1.33 for H₂ — N₂ gives the smaller value"],
+        options: ["H₂, because there is more of it", "N₂, because it has a smaller coefficient", "H₂, because dividing moles by coefficient gives 4/3 = 1.33 for H₂, which is larger than 1/1 = 1 for N₂", "N₂, because dividing moles by coefficient gives 1/1 = 1 for N₂ and 4/3 = 1.33 for H₂ — N₂ gives the smaller value"],
         answerIndex: 3,
         explanation: "Divide moles by coefficient: N₂ = 1/1 = 1.00; H₂ = 4/3 = 1.33. The smaller value (1.00) identifies the limiting reactant — N₂. More moles does not mean excess; it is the moles/coefficient ratio that matters.",
         guideRef: "Reacting Masses and the Limiting Reactant",
@@ -1041,7 +1041,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             question: "0.96 g of an unknown gas occupies 720 cm³ at r.t.p. What is its relative molecular mass? (molar gas volume = 24 000 cm³/mol)",
             options: ["32", "16", "44", "28"],
             answerIndex: 0,
-            explanation: "n = 720/24000 = 0.0300 mol. M = m/n = 0.96/0.0300 = 32. The gas could be oxygen (O₂) or methanol vapour.",
+            explanation: "n = 720/24000 = 0.0300 mol. M = m/n = 0.96/0.0300 = 32. The gas could be oxygen (O₂).",
             guideRef: "Molar Gas Volume and Gas Calculations",
             difficulty: "challenge",
             hints: [

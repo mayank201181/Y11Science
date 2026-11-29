@@ -715,7 +715,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           "The sample contains suspended particles only",
         ],
         answerIndex: 1,
-        explanation: "Pure water boils at exactly 100 °C at standard pressure. Boiling point elevation is caused by dissolved solutes (a colligative property). Suspended particles do not raise the boiling point. The location relative to sea level would lower, not raise, the boiling point.",
+        explanation: "Pure water boils at exactly 100 °C at standard pressure. Boiling point elevation is caused by dissolved solutes (a colligative property). Suspended particles do not raise the boiling point. The stem specifies standard pressure, so location relative to sea level is irrelevant (in any case, the higher pressure below sea level would raise, not lower, the boiling point).",
         guideRef: "Testing for Water and Its Purity",
         difficulty: "core",
         hints: [
@@ -742,7 +742,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           "Dissolves ozone in the upper atmosphere",
         ],
         answerIndex: 1,
-        explanation: "CO has a very high affinity for haemoglobin, forming carboxyhaemoglobin irreversibly, so the red blood cells can no longer carry oxygen. CO₂ (not CO) forms carbonic acid in rain; NOₓ + hydrocarbons cause smog; CO is not involved in ozone depletion at IGCSE.",
+        explanation: "CO has a very high affinity for haemoglobin, binding very strongly to form carboxyhaemoglobin, so the red blood cells can no longer carry oxygen. CO₂ (not CO) forms carbonic acid in rain; NOₓ + hydrocarbons cause smog; CO is not involved in ozone depletion at IGCSE.",
         guideRef: "Air Pollutants: Sources and Adverse Effects",
         difficulty: "core",
         hints: [
@@ -1061,7 +1061,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "It blocks the windpipe physically",
             ],
             answerIndex: 1,
-            explanation: "CO binds strongly (irreversibly) to haemoglobin forming carboxyhaemoglobin, so red blood cells can no longer carry oxygen around the body. It is colourless and odourless, making it especially dangerous.",
+            explanation: "CO binds very strongly to haemoglobin forming carboxyhaemoglobin, so red blood cells can no longer carry oxygen around the body. It is colourless and odourless, making it especially dangerous.",
             guideRef: "Air Pollutants: Sources and Adverse Effects",
             difficulty: "core",
             hints: [
@@ -1121,7 +1121,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             id: "chem-environment-bm2-06",
             question: "Which equation correctly represents the reaction taking place in a catalytic converter?",
             options: [
-              "2CO + O₂ → 2CO₂",
+              "2CO₂ → 2CO + O₂",
               "2CO + 2NO → 2CO₂ + N₂",
               "N₂ + O₂ → 2NO",
               "CO + NO → CO₂ + N",
@@ -1897,7 +1897,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             id: "chem-environment-bq2-07",
             question: "Carbon monoxide is described as a 'silent killer'. Explain why it is so dangerous, referring to its physical properties and its effect in the body.",
             marks: 3,
-            modelAnswer: "Carbon monoxide is colourless and has no smell, so people cannot detect it and may breathe it in without knowing. In the body it binds strongly (irreversibly) to haemoglobin, forming carboxyhaemoglobin, so the red blood cells can no longer carry oxygen. This deprives the tissues of oxygen and can cause unconsciousness and death.",
+            modelAnswer: "Carbon monoxide is colourless and has no smell, so people cannot detect it and may breathe it in without knowing. In the body it binds very strongly to haemoglobin, forming carboxyhaemoglobin, so the red blood cells can no longer carry oxygen. This deprives the tissues of oxygen and can cause unconsciousness and death.",
             markScheme: [
               "Colourless and odourless / cannot be detected [1]",
               "Binds to haemoglobin (forms carboxyhaemoglobin) [1]",

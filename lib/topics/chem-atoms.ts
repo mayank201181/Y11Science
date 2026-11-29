@@ -1072,14 +1072,14 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             question: "An atom has the electronic configuration 2,8,2. In which group of the Periodic Table is it found?",
             options: ["Group 2", "Group 8", "Group 10", "Group 12"],
             answerIndex: 0,
-            explanation: "The number of outer-shell electrons equals the group number (for Groups 1–7 and 0). The outer shell holds 2 electrons, so this element (magnesium) is in Group 2.",
+            explanation: "The number of outer-shell electrons equals the group number (for Groups 1–7). The outer shell holds 2 electrons, so this element (magnesium) is in Group 2.",
             guideRef: "Electronic Configuration and Electron Shells",
             difficulty: "warmup",
           },
           {
             id: "chem-atoms-bm3-04",
             question: "An atom has the electronic configuration 2,8,7. What are its period and group?",
-            options: ["Period 2, Group 7", "Period 3, Group 7", "Period 7, Group 3", "Period 3, Group 17"],
+            options: ["Period 2, Group 7", "Period 3, Group 7", "Period 7, Group 3", "Period 3, Group 8"],
             answerIndex: 1,
             explanation: "Three occupied shells means Period 3; seven outer-shell electrons means Group 7. This is chlorine (Z = 17).",
             guideRef: "Electronic Configuration and Electron Shells",
@@ -1483,10 +1483,10 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
           },
           {
             id: "chem-atoms-bq1-08",
-            question: "A student writes: 'The mass number of an atom is just the sum of all its particles: protons, neutrons and electrons.'\n(a) Explain why this statement is not correct. [2]\n(b) State the correct definition of the nucleon (mass) number. [1]\n(c) For a ³⁵Cl atom, show that the mass number is the same whether or not you include the electrons in your reasoning, and explain why. [2]",
+            question: "A student writes: 'The mass number of an atom is just the sum of all its particles: protons, neutrons and electrons.'\n(a) Explain why this statement is not correct. [2]\n(b) State the correct definition of the nucleon (mass) number. [1]\n(c) For a ³⁵Cl atom, show that the relative mass of the atom is still about 35 even when its electrons are included, and explain why. [2]",
             marks: 5,
             modelAnswer:
-              "(a) The statement is wrong because electrons are not counted in the mass number. Electrons have negligible mass (about 1/1836 of a nucleon), so they do not contribute to the mass number.\n(b) The nucleon (mass) number is the total number of protons and neutrons in the nucleus.\n(c) ³⁵Cl has 17 protons, 18 neutrons and 17 electrons. Protons + neutrons = 17 + 18 = 35. Even if you tried to add the electrons, their relative mass is ≈0, so they add nothing measurable; the mass number is still effectively 35. This is why electron mass is ignored.",
+              "(a) The statement is wrong because electrons are not counted in the mass number. Electrons have negligible mass (about 1/1836 of a nucleon), so they do not contribute to the mass number.\n(b) The nucleon (mass) number is the total number of protons and neutrons in the nucleus.\n(c) ³⁵Cl has 17 protons, 18 neutrons and 17 electrons. Protons + neutrons = 17 + 18 = 35. Even if you tried to add the electrons, their relative mass is ≈0, so they add nothing measurable; the relative mass is still effectively 35. This is why electron mass is ignored.",
             markScheme: [
               "Electrons are not included in the mass number",
               "Because electron mass is negligible / ≈1/1836 of a nucleon",

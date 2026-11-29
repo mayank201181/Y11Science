@@ -242,7 +242,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "In a four-carbon alkene, the C=C can sit between carbons 1 and 2 (but-1-ene) or between carbons 2 and 3 (but-2-ene), whereas in propene the double bond is always between carbons 1 and 2 from whichever end you count. A frequent trap is thinking the '2' in but-2-ene means two double bonds rather than the position of one double bond.",
+      "In a four-carbon alkene, the C=C can sit between carbons 1 and 2 (but-1-ene) or between carbons 2 and 3 (but-2-ene), whereas in propene the C=C can only be at the end of the chain, so numbering from the nearer end always gives position 1. A frequent trap is thinking the '2' in but-2-ene means two double bonds rather than the position of one double bond.",
     difficulty: "warmup",
     hints: [
       "Try drawing all possible positions for a single C=C bond in a 3-carbon chain versus a 4-carbon chain.",

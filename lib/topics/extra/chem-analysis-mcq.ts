@@ -1021,7 +1021,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-09",
         question:
-          "In a food-testing laboratory, a batch of cocoa butter melts over a broad temperature range several degrees below the sharp literature melting point of pure cocoa butter. What does this primarily indicate in food science?",
+          "In a food-testing laboratory, a batch of cocoa butter melts over a much broader temperature range, starting several degrees lower, than the reference melting range for genuine cocoa butter. What does this primarily indicate in food science?",
         options: [
           "The cocoa butter is unusually pure and free from any natural fats",
           "The thermometer was held in the vapour instead of inside the solid",
@@ -1340,7 +1340,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-04",
         question:
-          "A blue aqueous solution M gives a blue precipitate insoluble in excess NaOH(aq) and a blue-green flame test. Warming a fresh portion with aluminium powder and NaOH(aq) releases a gas that turns damp red litmus blue. What is the solute in M?",
+          "A blue aqueous solution M gives a blue precipitate insoluble in excess NaOH(aq) and a blue-green flame test. Warming a portion with NaOH(aq) alone releases no gas, but warming a fresh portion with aluminium powder and NaOH(aq) releases a gas that turns damp red litmus blue. What is the solute in M?",
         options: [
           "Copper(II) sulfate, CuSO₄",
           "Copper(II) nitrate, Cu(NO₃)₂",

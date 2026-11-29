@@ -9,7 +9,7 @@ const p1Extra: MCQ[] = [
     options: ["30 m/s", "18 m/s", "60 m/s", "389 m/s"],
     answerIndex: 0,
     explanation:
-      "Convert kilometres to metres and hours to seconds: 108 km/h = (108 × 1000 m) / 3600 s = 108 000 / 3600 = 30 m/s (equivalently, divide km/h by 3.6). A common trap is multiplying by 3.6 instead of dividing (giving 389 m/s) or dividing by 60 instead of 3600.",
+      "Convert kilometres to metres and hours to seconds: 108 km/h = (108 × 1000 m) / 3600 s = 108 000 / 3600 = 30 m/s (equivalently, divide km/h by 3.6). A common trap is multiplying by 3.6 instead of dividing (giving 389 m/s).",
     guideRef: "Distance, Displacement, Speed and Velocity",
     difficulty: "warmup",
     hints: [
@@ -25,7 +25,7 @@ const p1Extra: MCQ[] = [
     options: ["3.6 minutes", "13.5 minutes", "0.36 minutes", "6.0 minutes"],
     answerIndex: 3,
     explanation:
-      "First convert the distance into metres: 5.4 km = 5400 m. Then rearrange average speed = distance / time to give time = distance / speed = 5400 / 15 = 360 s, which equals 360 / 60 = 6.0 minutes. A common trap is forgetting to convert 5.4 km into metres (giving 0.36 s) or misreading 360 s as 3.6 minutes.",
+      "First convert the distance into metres: 5.4 km = 5400 m. Then rearrange average speed = distance / time to give time = distance / speed = 5400 / 15 = 360 s, which equals 360 / 60 = 6.0 minutes. A common trap is forgetting to convert 5.4 km into metres (5.4 / 15 = 0.36, misread as 0.36 minutes) or misreading 360 s as 3.6 minutes.",
     guideRef: "Distance, Displacement, Speed and Velocity",
     difficulty: "warmup",
     hints: [
@@ -636,7 +636,7 @@ const p4Extra: MCQ[] = [
     options: ["40 m", "58 m", "90 m", "130 m"],
     answerIndex: 2,
     explanation:
-      "Use s = ut + ½at² with u = 5.0 m/s, a = 0.80 m/s², and t = 10 s: s = (5.0 × 10) + ½(0.80)(10²) = 50 + 40 = 90 m. Common traps include forgetting the ut term (40 m), omitting the ½ factor (50 + 80 = 130 m), or forgetting to square t (50 + 4 + 4 = 58 m from 50 + 0.8 × 10).",
+      "Use s = ut + ½at² with u = 5.0 m/s, a = 0.80 m/s², and t = 10 s: s = (5.0 × 10) + ½(0.80)(10²) = 50 + 40 = 90 m. Common traps include forgetting the ut term (40 m), omitting the ½ factor (50 + 80 = 130 m), or using at instead of ½at² (50 + 0.80 × 10 = 58 m).",
     guideRef: "Equations of Motion (SUVAT)",
     difficulty: "core",
     hints: [

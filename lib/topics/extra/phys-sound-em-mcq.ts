@@ -415,7 +415,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-sound-em-bm3-11",
     question:
-      "Which region of the electromagnetic spectrum is used for Wi-Fi networks, television broadcasting, and MRI scanners, and has no known harmful effects at normal intensities?",
+      "Which region of the electromagnetic spectrum is used for radio and television broadcasting and MRI scanners, and has no known harmful effects at normal intensities?",
     options: [
       "Radio waves",
       "Microwaves",
@@ -424,7 +424,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Radio waves occupy the lowest-frequency, longest-wavelength end of the EM spectrum and are used for radio and TV broadcasting, Wi-Fi, and MRI scanning, with no known hazards at normal intensities. Students sometimes pick microwaves because of mobile phones, overlooking MRI and television broadcasting and microwaves' high-intensity heating hazard.",
+      "Radio waves occupy the lowest-frequency, longest-wavelength end of the EM spectrum and are used for radio and TV broadcasting and MRI scanning, with no known hazards at normal intensities. Students sometimes pick microwaves because of mobile phones, overlooking MRI and television broadcasting and microwaves' high-intensity heating hazard.",
     guideRef: "The Electromagnetic Spectrum",
     difficulty: "warmup",
     hints: [
@@ -874,7 +874,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm5-03",
         question:
-          "Four devices emit different electromagnetic waves: a TV remote (infrared), a sun lamp (ultraviolet), a Wi-Fi router (radio waves), and a hospital bone scanner (X-rays). Which sequence orders these four waves from SHORTEST to LONGEST wavelength?",
+          "Four devices emit different electromagnetic waves: a TV remote (infrared), a sun lamp (ultraviolet), a radio-broadcast transmitter (radio waves), and a hospital bone scanner (X-rays). Which sequence orders these four waves from SHORTEST to LONGEST wavelength?",
         options: [
           "X-rays, ultraviolet, infrared, radio waves",
           "Radio waves, infrared, ultraviolet, X-rays",

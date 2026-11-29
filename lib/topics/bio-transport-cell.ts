@@ -593,7 +593,7 @@ export const bioTransportCell: Topic = {
               "The membrane has become impermeable to the particles",
             ],
             answerIndex: 1,
-            explanation: "At equilibrium the concentration is the same in both regions, so there is no NET movement. Particles still move randomly in both directions — they do not stop moving (A is wrong) — but the crossings balance out.",
+            explanation: "At equilibrium the concentration is the same in both regions, so there is no NET movement. Particles still move randomly in both directions — they do not stop moving (so ‘All the particles have stopped moving’ is wrong) — but the crossings balance out.",
             guideRef: "Diffusion",
             difficulty: "warmup",
           },
@@ -645,7 +645,7 @@ export const bioTransportCell: Topic = {
               "Water moving into a plant cell through its partially permeable membrane",
             ],
             answerIndex: 2,
-            explanation: "Carbon dioxide is at a higher concentration inside a respiring cell than in the blood, so it diffuses out down its gradient — this is diffusion. A and B are active transport (against the gradient); D is osmosis (movement of water).",
+            explanation: "Carbon dioxide is at a higher concentration inside a respiring cell than in the blood, so it diffuses out down its gradient — this is diffusion. Mineral ion uptake from dilute soil water and glucose absorption against its gradient are active transport; water moving into a plant cell is osmosis.",
             guideRef: "Diffusion",
             difficulty: "core",
             hints: [
@@ -678,7 +678,7 @@ export const bioTransportCell: Topic = {
               "There is no net movement, because sugar cannot cross the membrane",
             ],
             answerIndex: 1,
-            explanation: "Pure water has the highest water potential (0 kPa); the sugar solution has a lower (more negative) water potential. Water moves from high WP to low WP — into the sugar solution. The driving idea is the water potential gradient, not sugar 'attracting' water (C is a common misconception).",
+            explanation: "Pure water has the highest water potential (0 kPa); the sugar solution has a lower (more negative) water potential. Water moves from high WP to low WP — into the sugar solution. The driving idea is the water potential gradient, not sugar 'attracting' water (the ‘sugar attracts water molecules’ idea is a common misconception).",
             guideRef: "Osmosis",
             difficulty: "core",
             hints: [
@@ -737,7 +737,7 @@ export const bioTransportCell: Topic = {
               "It spreads faster at 40 °C because the concentration gradient is steeper",
             ],
             answerIndex: 1,
-            explanation: "At 40 °C the bromine particles have greater kinetic energy, moving faster and more randomly, so diffusion is faster. Temperature does affect diffusion (so C is wrong), and the starting gradient is the same in both flasks (so D is wrong).",
+            explanation: "At 40 °C the bromine particles have greater kinetic energy, moving faster and more randomly, so diffusion is faster. Temperature does affect diffusion (so ‘same rate’ is wrong), and the starting gradient is the same in both flasks (so ‘the concentration gradient is steeper’ is wrong).",
             guideRef: "Diffusion",
             difficulty: "challenge",
             hints: [
@@ -845,7 +845,7 @@ export const bioTransportCell: Topic = {
               "It increases as a plant cell loses water and becomes flaccid",
             ],
             answerIndex: 1,
-            explanation: "Turgor pressure is the outward pressure exerted by the swollen vacuole and cytoplasm pushing against the cell wall. It is a plant-cell feature (so C is wrong) and increases as the cell gains water, not loses it (so D is wrong).",
+            explanation: "Turgor pressure is the outward pressure exerted by the swollen vacuole and cytoplasm pushing against the cell wall. It is a plant-cell feature (so ‘only in animal cells’ is wrong) and increases as the cell gains water, not loses it (so ‘increases as a plant cell loses water’ is wrong).",
             guideRef: "Osmosis in Plant and Animal Cells",
             difficulty: "warmup",
           },
@@ -2101,7 +2101,7 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bq4-07",
-            question: "Five identical potato cylinders, each of initial mass 4.0 g, were placed in different sucrose solutions. Their final masses were: A 4.4 g, B 4.0 g, C 3.6 g. Calculate the percentage change in mass for cylinders A, B and C, and state which solution was most concentrated. (4 marks)",
+            question: "Three identical potato cylinders, each of initial mass 4.0 g, were placed in different sucrose solutions. Their final masses were: A 4.4 g, B 4.0 g, C 3.6 g. Calculate the percentage change in mass for cylinders A, B and C, and state which solution was most concentrated. (4 marks)",
             marks: 4,
             modelAnswer:
               "Cylinder A: change = 4.4 − 4.0 = +0.4 g; percentage change = (0.4 ÷ 4.0) × 100 = +10%.\nCylinder B: change = 4.0 − 4.0 = 0 g; percentage change = 0%.\nCylinder C: change = 3.6 − 4.0 = −0.4 g; percentage change = (−0.4 ÷ 4.0) × 100 = −10%.\nCylinder C lost the most mass, so the most water left its cells by osmosis. This means its surrounding solution had the lowest water potential, so cylinder C was in the most concentrated sucrose solution.",

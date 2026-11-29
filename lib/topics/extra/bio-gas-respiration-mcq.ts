@@ -234,7 +234,7 @@ const p2Extra: MCQ[] = [
       "Human lungs contain roughly 300–500 million alveoli, creating an enormous total surface area of about 70 m² for gas exchange. Students commonly underestimate this scale by picking thousands or a few million, which would provide far too little surface area to supply the body with oxygen.",
     difficulty: "warmup",
     hints: [
-      "The total alveolar surface area is about the size of a tennis court (~70 m²), even though each alveolus is microscopic.",
+      "The total alveolar surface area is about the size of a badminton court (~70 m²), even though each alveolus is microscopic.",
       "It takes hundreds of millions of tiny air sacs to build up that much area.",
     ],
     strategy: "Recall order-of-magnitude biological figures",
@@ -882,7 +882,7 @@ const paper5Questions: MCQ[] = [
   {
     id: "bio-gas-respiration-bm5-02",
     question:
-      "Which toxic gas in tobacco smoke binds irreversibly to haemoglobin inside red blood cells?",
+      "Which toxic gas in tobacco smoke binds very tightly (far more strongly than oxygen) to haemoglobin inside red blood cells?",
     options: [
       "Sulfur dioxide",
       "Nitrogen gas",
@@ -891,11 +891,11 @@ const paper5Questions: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Carbon monoxide (CO) is a toxic gas in cigarette smoke that binds irreversibly to haemoglobin to form carboxyhaemoglobin, lowering the blood's oxygen-carrying capacity. A common exam mistake is writing carbon dioxide (CO₂) instead of carbon monoxide (CO).",
+      "Carbon monoxide (CO) is a toxic gas in cigarette smoke that binds very tightly (far more strongly than oxygen) to haemoglobin to form carboxyhaemoglobin, lowering the blood's oxygen-carrying capacity. A common exam mistake is writing carbon dioxide (CO₂) instead of carbon monoxide (CO).",
     difficulty: "warmup",
     hints: [
       "Pay close attention to the difference between monoxide (CO) and dioxide (CO₂).",
-      "Which poisonous gas from incomplete combustion permanently blocks oxygen-binding sites on haemoglobin?",
+      "Which poisonous gas from incomplete combustion blocks oxygen-binding sites on haemoglobin for hours?",
     ],
     strategy: "Distinguish CO from CO₂ precisely",
     guideRef: "The Effects of Smoking",
@@ -924,7 +924,7 @@ const paper5Questions: MCQ[] = [
   {
     id: "bio-gas-respiration-bm5-04",
     question:
-      "What is the name of the stable compound formed when carbon monoxide binds irreversibly to haemoglobin?",
+      "What is the name of the stable compound formed when carbon monoxide binds very tightly to haemoglobin?",
     options: [
       "Oxyhaemoglobin",
       "Deoxyhaemoglobin",
@@ -933,7 +933,7 @@ const paper5Questions: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "When carbon monoxide binds irreversibly to haemoglobin, it forms carboxyhaemoglobin, preventing that haemoglobin from carrying oxygen. Students sometimes confuse carboxyhaemoglobin with oxyhaemoglobin (the reversible compound formed with oxygen) or hydrogencarbonate (an indicator/ion linked with CO₂).",
+      "When carbon monoxide binds very tightly to haemoglobin, it forms carboxyhaemoglobin, preventing that haemoglobin from carrying oxygen. Students sometimes confuse carboxyhaemoglobin with oxyhaemoglobin (the reversible compound formed with oxygen) or hydrogencarbonate (an indicator/ion linked with CO₂).",
     difficulty: "warmup",
     hints: [
       "Combine a prefix referring to carbon monoxide with the red blood cell pigment.",
@@ -1017,7 +1017,7 @@ const paper5Questions: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Carbon monoxide binds irreversibly to maternal haemoglobin, so less oxygen is transported to the fetus; with less oxygen for aerobic respiration, fetal cells release less ATP for protein synthesis and cell division, leading to low birth weight. A frequent mistake is claiming tar physically travels through the blood to coat fetal lungs.",
+      "Carbon monoxide binds very tightly to maternal haemoglobin, so less oxygen is transported to the fetus; with less oxygen for aerobic respiration, fetal cells release less ATP for protein synthesis and cell division, leading to low birth weight. A frequent mistake is claiming tar physically travels through the blood to coat fetal lungs.",
     difficulty: "core",
     hints: [
       "Identify which smoke chemical reduces the oxygen-carrying capacity of blood.",
@@ -1155,7 +1155,7 @@ const paper5Questions: MCQ[] = [
   {
     id: "bio-gas-respiration-bm5-15",
     question:
-      "Healthy arterial blood carries 200 cm³ of oxygen per dm³ of blood. In a heavy smoker, 12% of the haemoglobin is irreversibly bound to carbon monoxide. How much oxygen can 1 dm³ of this smoker's blood carry?",
+      "Healthy arterial blood carries 200 cm³ of oxygen per dm³ of blood. In a heavy smoker, 12% of the haemoglobin is bound to carbon monoxide. How much oxygen can 1 dm³ of this smoker's blood carry?",
     options: [
       "24 cm³ of oxygen",
       "188 cm³ of oxygen",
@@ -1223,18 +1223,18 @@ const paper5Questions: MCQ[] = [
     question:
       "Why does carbon monoxide from heavy smoke exposure continue to impair oxygen transport even after a person walks outside into clean fresh air for a few minutes?",
     options: [
-      "Carbon monoxide binds irreversibly to haemoglobin, blocking O₂ binding sites",
+      "Carbon monoxide binds far more tightly than O₂ to haemoglobin and is released only slowly",
       "Fresh outdoor air contains too much nitrogen to displace carbon monoxide",
       "The bronchioles remain permanently closed after breathing cigarette smoke",
       "Carbon monoxide turns into sticky tar inside the red blood cell cytoplasm",
     ],
     answerIndex: 0,
     explanation:
-      "Unlike oxygen, which binds reversibly to haemoglobin, carbon monoxide binds irreversibly to form carboxyhaemoglobin. Stepping briefly into fresh air cannot immediately free those blocked haemoglobin sites, so oxygen transport remains impaired. A common error is assuming carbon monoxide unbinds just as rapidly as carbon dioxide or oxygen.",
+      "Unlike oxygen, which binds loosely to haemoglobin, carbon monoxide binds about 200 times more tightly to form carboxyhaemoglobin and is released only slowly, over several hours. Stepping briefly into fresh air cannot immediately free those blocked haemoglobin sites, so oxygen transport remains impaired. A common error is assuming carbon monoxide unbinds just as rapidly as carbon dioxide or oxygen.",
     difficulty: "challenge",
     hints: [
-      "Recall the key word used to describe how carbon monoxide attaches to haemoglobin.",
-      "Compare reversible oxygen binding with irreversible carboxyhaemoglobin formation.",
+      "Recall how tightly carbon monoxide attaches to haemoglobin compared with oxygen.",
+      "Compare oxygen's loose, easily reversed binding with carbon monoxide's very tight, slowly reversed binding.",
     ],
     strategy: "Apply 'irreversible binding' to recovery time",
     guideRef: "The Effects of Smoking",
@@ -1657,7 +1657,7 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Both alveoli and spongy mesophyll air spaces maximise Fick's Law diffusion using a large moist surface area, thin cell walls, and a short diffusion distance. A common mistake is assuming plants share blood capillaries or cilia with human lungs, or thinking alveoli possess a waxy cuticle.",
+      "Both alveoli and spongy mesophyll air spaces maximise Fick's Law diffusion using a large moist surface area, thin walls, and a short diffusion distance. A common mistake is assuming plants share blood capillaries or cilia with human lungs, or thinking alveoli possess a waxy cuticle.",
     difficulty: "challenge",
     hints: [
       "Think about the universal diffusion principles from Fick's Law that apply across kingdoms.",

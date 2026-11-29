@@ -38,7 +38,7 @@ const p1Extra: MCQ[] = [
     explanation:
       "In every leaf vein and midrib, xylem sits on the upper (adaxial) side and phloem sits on the lower (abaxial) side. Students often confuse this with the root's central star-shaped xylem or invert the leaf order by guessing phloem sits above xylem.",
     hints: [
-      "Recall the leaf vein cue: water evaporates upward toward the sunlit upper side.",
+      "Recall the leaf vein cue: xylem sits towards the upper surface, next to the palisade layer.",
       "Distinguish leaf veins from the central star pattern found in a dicot root.",
     ],
     difficulty: "warmup",
@@ -1209,15 +1209,15 @@ const paper5: Paper<MCQ> = {
       options: [
         "Coating both leaf surfaces completely with airtight waterproof petroleum jelly",
         "Cutting the petiole in dry air so air locks block all hollow xylem vessels",
-        "Applying a respiratory inhibitor to stop ATP production in companion cells",
+        "Steam-killing a narrow band of living phloem in the petiole, leaving its xylem intact",
         "Sealing the entire leaf inside a transparent chamber maintained at 100% humidity",
       ],
       answerIndex: 2,
       explanation:
-        "Translocation depends on ATP from respiration in living companion cells for active loading of sucrose into phloem, so a respiratory inhibitor halts translocation while passive transpiration through dead xylem vessels continues unaffected. Blocking stomata, introducing xylem air locks, or using 100% humidity would all stop transpiration instead.",
+        "Translocation needs living phloem sieve tubes, so killing a band of phloem in the petiole stops sucrose leaving the leaf, while water still rises through the intact dead xylem and transpiration continues. A respiratory inhibitor would not work cleanly, because guard cells also need ATP to open stomata. Blocking stomata, introducing xylem air locks, or using 100% humidity would all stop transpiration instead.",
       hints: [
         "Compare the energy requirements of transpiration (passive, dead tissue) vs translocation (active loading, living tissue).",
-        "Which treatment specifically disables living ATP-dependent processes without blocking stomata or xylem?",
+        "Which treatment destroys living phloem cells without blocking stomata or xylem?",
       ],
       difficulty: "challenge",
       strategy: "exploit active-vs-passive difference between phloem and xylem",

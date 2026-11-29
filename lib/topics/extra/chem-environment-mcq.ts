@@ -269,7 +269,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Incomplete combustion in a faulty gas boiler generates carbon monoxide (CO). Once inhaled, CO binds irreversibly to haemoglobin to form carboxyhaemoglobin, blocking oxygen transport around the body so even low concentrations can be fatal. A frequent student mistake is thinking CO reacts with blood to form an acid rather than binding haemoglobin.",
+      "Incomplete combustion in a faulty gas boiler generates carbon monoxide (CO). Once inhaled, CO binds very strongly to haemoglobin to form carboxyhaemoglobin, blocking oxygen transport around the body so even low concentrations can be fatal. A frequent student mistake is thinking CO reacts with blood to form an acid rather than binding haemoglobin.",
     difficulty: "core",
     hints: [
       "First identify the toxic gas made when a gas boiler burns fuel with insufficient oxygen.",
@@ -1447,7 +1447,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Sulfur dioxide is an acidic gas that irritates the respiratory tract, damages lungs, and worsens asthma, whereas carbon monoxide crosses into the bloodstream and binds irreversibly to haemoglobin (forming carboxyhaemoglobin), preventing oxygen transport. A common exam trap is swapping the physiological mechanisms of CO and SO₂.",
+          "Sulfur dioxide is an acidic gas that irritates the respiratory tract, damages lungs, and worsens asthma, whereas carbon monoxide crosses into the bloodstream and binds very strongly to haemoglobin (forming carboxyhaemoglobin), preventing oxygen transport. A common exam trap is swapping the physiological mechanisms of CO and SO₂.",
         difficulty: "core",
         hints: [
           "Match each gas to its body target: one attacks airways as an acidic irritant, the other targets haemoglobin.",

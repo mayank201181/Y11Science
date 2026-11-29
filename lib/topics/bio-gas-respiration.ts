@@ -764,7 +764,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             question: "Approximately what is the total surface area of the alveoli in human lungs?",
             options: ["About 0.7 m²", "About 7 m²", "About 70 m²", "About 700 m²"],
             answerIndex: 2,
-            explanation: "The roughly 300–500 million alveoli give a total surface area of about 70 m² — comparable to a tennis court. This large surface area greatly increases the rate of diffusion (Fick's Law).",
+            explanation: "The roughly 300–500 million alveoli give a total surface area of about 70 m² — comparable to a badminton court. This large surface area greatly increases the rate of diffusion (Fick's Law).",
             guideRef: "Alveoli — Adaptations for Gas Exchange",
             difficulty: "warmup",
           },
@@ -1358,7 +1358,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           },
           {
             id: "bio-gas-respiration-bq1-05",
-            question: "A model of the chest uses a bell jar with a rubber sheet stretched across the bottom, a Y-shaped glass tube through the top, and two balloons inside the tube (see Figure). (a) State which body structure each part represents: the bell jar, the rubber sheet, and the balloons. (3 marks) (b) Describe what happens to the balloons when the rubber sheet is pulled down, and explain why. (3 marks) (c) Suggest ONE way in which this model is NOT an accurate representation of real breathing. (1 mark)",
+            question: "A model of the chest uses a bell jar with a rubber sheet stretched across the bottom, a Y-shaped glass tube through the top, and two balloons attached to the tube inside the jar. (a) State which body structure each part represents: the bell jar, the rubber sheet, and the balloons. (3 marks) (b) Describe what happens to the balloons when the rubber sheet is pulled down, and explain why. (3 marks) (c) Suggest ONE way in which this model is NOT an accurate representation of real breathing. (1 mark)",
             marks: 7,
             modelAnswer: "(a) The bell jar represents the thorax / ribcage (the chest cavity wall). The rubber sheet represents the diaphragm. The balloons represent the lungs. (b) When the rubber sheet is pulled down, the volume inside the bell jar increases, so the pressure inside falls below atmospheric. Air rushes in through the glass tube and inflates the balloons (the balloons get bigger). This models inspiration. (c) Any one: the bell jar is rigid whereas the real ribcage moves (the model has no intercostal muscles / rib movement); the rubber sheet is pulled by hand rather than by muscle contraction; the balloons have thick walls unlike thin alveoli; there is no real gas exchange in the model.",
             markScheme: [

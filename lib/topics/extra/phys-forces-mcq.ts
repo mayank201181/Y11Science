@@ -852,7 +852,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-forces-bm5-07",
         question:
-          "A 200 kg space probe drifts in deep space at 12 m/s. Its thruster fires forwards with a constant force of 80 N for 15 s. What is the new speed of the probe?",
+          "A 200 kg space probe drifts in deep space at 12 m/s. Its thruster gives it a constant forward force of 80 N for 15 s. What is the new speed of the probe?",
         options: ["6.0 m/s", "18 m/s", "12.4 m/s", "24 m/s"],
         answerIndex: 1,
         explanation:

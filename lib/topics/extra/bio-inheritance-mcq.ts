@@ -204,7 +204,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Using RNA complementary base-pairing rules (G pairs with C, C pairs with G, and U pairs with A), the mRNA codon GCU pairs with the tRNA anticodon CGA. A classic exam trap is writing CGT — remembering the complement of U as A is fine, or forgetting that tRNA is RNA and never contains thymine (T).",
+      "Using RNA complementary base-pairing rules (G pairs with C, C pairs with G, and U pairs with A), the mRNA codon GCU pairs with the tRNA anticodon CGA. A classic exam trap is writing CGT — which wrongly puts thymine (T) in place of adenine (A): tRNA is RNA and never contains thymine.",
     difficulty: "challenge",
     hints: [
       "Apply complementary pairing to each base in G-C-U.",
@@ -1693,7 +1693,7 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Because guanine pairs with cytosine, C also equals 320, so G + C = 640 bases. Subtracting from 2,000 total bases leaves 1,360 bases shared equally between adenine and thymine, giving 1,360 ÷ 2 = 680 thymine bases (equivalently, 1,000 base pairs − 320 G–C pairs = 680 A–T pairs). Common traps are forgetting to halve 1,360 or subtracting 640 from 1,000 base pairs to get 180.",
+      "Because guanine pairs with cytosine, C also equals 320, so G + C = 640 bases. Subtracting from 2,000 total bases leaves 1,360 bases shared equally between adenine and thymine, giving 1,360 ÷ 2 = 680 thymine bases (equivalently, 1,000 base pairs − 320 G–C pairs = 680 A–T pairs). Common traps are forgetting to halve 1,360 or subtracting 640 from 1,000 base pairs and halving to get 180.",
     difficulty: "challenge",
     hints: [
       "1,000 base pairs means 2,000 individual bases in total — and G equals C.",

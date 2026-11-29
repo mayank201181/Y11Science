@@ -888,12 +888,12 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             question: "Which of the following sequences correctly shows the levels of organisation from smallest to largest?",
             options: [
               "Gene → chromosome → allele → nucleus",
-              "Allele → gene → chromosome → nucleus",
+              "Base → gene → chromosome → nucleus",
               "Chromosome → gene → allele → nucleus",
               "Nucleus → chromosome → allele → gene"
             ],
             answerIndex: 1,
-            explanation: "An allele is a specific version of a gene (smallest unit here). Genes are sections of chromosomes. Chromosomes are housed within the nucleus (largest structure here). So the correct order is: allele → gene → chromosome → nucleus.",
+            explanation: "A base is a single unit of DNA (smallest here), and a gene is a length of DNA made of many bases. Genes are sections of chromosomes. Chromosomes are housed within the nucleus (largest structure here). So the correct order is: base → gene → chromosome → nucleus. An allele is not smaller than a gene: it is one version of a gene, at the same scale.",
             guideRef: "DNA, Genes and Chromosomes",
             difficulty: "challenge",
             strategy: "Build the hierarchy of biological organisation from the bottom up.",
@@ -1082,12 +1082,12 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             question: "A pedigree chart shows that two unaffected parents have an affected child. The condition is most likely:",
             options: [
               "Dominant, autosomal",
-              "Recessive, autosomal",
+              "Recessive",
               "Sex-linked dominant",
               "Cannot be determined from this information"
             ],
             answerIndex: 1,
-            explanation: "If both parents are unaffected but have an affected child, the condition must be recessive — the parents are carriers (heterozygous) who do not show the phenotype but can pass on the recessive allele. A dominant condition would require at least one parent to be affected.",
+            explanation: "If both parents are unaffected but have an affected child, the condition must be recessive (whether it is autosomal or X-linked cannot be told from this alone) — the parents are carriers (heterozygous) who do not show the phenotype but can pass on the recessive allele. A dominant condition would require at least one parent to be affected.",
             guideRef: "Monohybrid Crosses and Punnett Squares",
             difficulty: "core",
             hints: [
@@ -1115,7 +1115,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             question: "In a test cross, an organism showing the dominant phenotype is crossed with a homozygous recessive organism. If the test cross produces ONLY dominant phenotype offspring (in a large sample), the tested organism is:",
             options: [
               "Definitely heterozygous",
-              "Definitely homozygous dominant",
+              "Almost certainly homozygous dominant",
               "Either heterozygous or homozygous — this cross cannot distinguish them",
               "Definitely homozygous recessive"
             ],
@@ -1415,7 +1415,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq1-08",
             question: "In cats, the gene for fur colour is located on the X chromosome. The allele for orange fur (X^O) is codominant with the allele for black fur (X^B). Female cats with genotype X^O X^B have tortoiseshell (patchy orange and black) fur. (a) Explain why tortoiseshell cats are almost always female. [3 marks] (b) A tortoiseshell female cat is crossed with an orange male cat. Draw a Punnett square and state the expected ratio of coat colours in female offspring only. [2 marks]",
             marks: 5,
-            modelAnswer: "(a) Tortoiseshell requires both X^O and X^B alleles to be simultaneously expressed. Males have only one X chromosome (XY genotype), so they can only carry either X^O (orange) or X^B (black) — never both alleles at the same time. Therefore males cannot be tortoiseshell. Females have two X chromosomes (XX) and can be X^O X^B, making the tortoiseshell phenotype possible only in females. (b) Tortoiseshell female: X^O X^B. Orange male: X^O Y. Punnett square: X^O X^O (orange female), X^O X^B (tortoiseshell female), X^O Y (orange male), X^B Y (black male). Female offspring only: 1 X^O X^O (orange) : 1 X^O X^B (tortoiseshell). Ratio of female coat colours = 1 orange : 1 tortoiseshell.",
+            modelAnswer: "(a) Tortoiseshell requires both X^O and X^B alleles to be simultaneously expressed. Males have only one X chromosome (XY genotype), so they can only carry either X^O (orange) or X^B (black) — never both alleles at the same time. Therefore normal XY males cannot be tortoiseshell (the rare tortoiseshell males have an extra X chromosome, XXY). Females have two X chromosomes (XX) and can be X^O X^B, making the tortoiseshell phenotype possible only in females. (b) Tortoiseshell female: X^O X^B. Orange male: X^O Y. Punnett square: X^O X^O (orange female), X^O X^B (tortoiseshell female), X^O Y (orange male), X^B Y (black male). Female offspring only: 1 X^O X^O (orange) : 1 X^O X^B (tortoiseshell). Ratio of female coat colours = 1 orange : 1 tortoiseshell.",
             markScheme: [
               "(a) Tortoiseshell requires both X^O and X^B alleles",
               "(a) Males are XY and have only one X chromosome / cannot carry both alleles",
@@ -1462,13 +1462,13 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq1-10",
             question: "A gene has two alleles: A (dominant) and a (recessive). In a population study, 36% of individuals show the recessive phenotype. Assuming Hardy-Weinberg equilibrium: (a) Calculate the frequency of the recessive allele (a). [1 mark] (b) Calculate the frequency of the dominant allele (A). [1 mark] (c) Calculate the expected frequency of heterozygous individuals (Aa) in the population. [2 marks] (d) State ONE assumption of the Hardy-Weinberg principle that, if violated, would cause natural selection to occur. [1 mark]",
             marks: 5,
-            modelAnswer: "(a) Frequency of aa = 0.36; frequency of allele a = q = √0.36 = 0.6. (b) Frequency of allele A = p = 1 − q = 1 − 0.6 = 0.4. (c) Frequency of Aa (heterozygotes) = 2pq = 2 × 0.4 × 0.6 = 0.48. So 48% of the population are expected to be heterozygous. (d) Any one of: no natural selection (all genotypes survive and reproduce equally); random mating occurs; no mutation; no gene flow / no migration into or out of the population; large population size.",
+            modelAnswer: "(a) Frequency of aa = 0.36; frequency of allele a = q = √0.36 = 0.6. (b) Frequency of allele A = p = 1 − q = 1 − 0.6 = 0.4. (c) Frequency of Aa (heterozygotes) = 2pq = 2 × 0.4 × 0.6 = 0.48. So 48% of the population are expected to be heterozygous. (d) Any one of: no natural selection: all genotypes survive and reproduce equally. If some genotypes survive or reproduce better than others, natural selection occurs.",
             markScheme: [
               "(a) q = √0.36 = 0.6",
               "(b) p = 1 − 0.6 = 0.4",
               "(c) Correct formula / working: 2pq = 2 × 0.4 × 0.6",
               "(c) Final answer: 0.48 / 48%",
-              "(d) Valid Hardy-Weinberg assumption: no natural selection / random mating / no mutation / no gene flow or migration / large population",
+              "(d) Assumption: no natural selection / all genotypes have equal survival and reproductive success (do not accept random mating, no mutation, no migration or large population, as violating these does not cause natural selection)",
             ],
             commonError: "Calculating 2pq as p × q (forgetting the factor of 2). Heterozygous individuals can be Aa in two ways, so the formula is 2pq not pq.",
             guideRef: "Natural Selection, Evolution and Selective Breeding",
@@ -1552,7 +1552,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             markScheme: [
               "Continuous: smooth range of values / no distinct categories; caused by many genes (polygenic) and/or environment",
               "Discontinuous: separate distinct categories / no intermediate values; caused by one or few genes, little environmental effect",
-              "(One mark for each definition with cause; accept two marks for both definitions)"
+              "(1 mark for each correct definition, 1 mark for a correct cause of each; max 3)"
             ],
             commonError: "Giving examples that contradict the definition — blood group is always discontinuous and is never affected by environment.",
             guideRef: "Variation, Mutation and Sources of Genetic Difference",
@@ -1696,7 +1696,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq3-03",
-            question: "In snapdragons, red flowers (R) are dominant over white flowers (r). A red-flowered plant is crossed with a white-flowered plant. All 60 offspring have red flowers. (a) State the genotypes of both parent plants. [2 marks] (b) Two of the red-flowered offspring are crossed with each other. Draw a Punnett square and calculate the expected number of white-flowered plants out of 160 total offspring from this second cross. [2 marks]",
+            question: "In a species of plant, red flowers (R) are dominant over white flowers (r). A red-flowered plant is crossed with a white-flowered plant. All 60 offspring have red flowers. (a) State the genotypes of both parent plants. [2 marks] (b) Two of the red-flowered offspring are crossed with each other. Draw a Punnett square and calculate the expected number of white-flowered plants out of 160 total offspring from this second cross. [2 marks]",
             marks: 4,
             modelAnswer: "(a) Red parent: RR (homozygous dominant); white parent: rr (homozygous recessive). All offspring being red (Rr) indicates the red parent supplies only R alleles, so must be RR. (b) The red offspring are Rr. Cross: Rr × Rr. Punnett square: RR (25%), Rr (50%), rr (25%). Phenotype ratio: 3 red : 1 white. Expected white plants = 1/4 × 160 = 40.",
             markScheme: [
@@ -1904,7 +1904,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             modelAnswer: "Codominance is a relationship between two alleles in which both are fully expressed in the phenotype of the heterozygote — neither allele is dominant over the other. Example: ABO blood group system — a person with genotype I^A I^B has blood group AB, expressing both A and B antigens on their red blood cells. Alternative example: roan cattle — genotype C^R C^W produces a coat with both red and white hairs.",
             markScheme: [
               "Both alleles fully expressed in the heterozygote / neither allele masks the other",
-              "Correct named example (I^A I^B = blood group AB; or snapdragons C^R C^W = pink; or roan cattle)"
+              "Correct named example (I^A I^B = blood group AB; or roan cattle)"
             ],
             commonError: "Confusing codominance with incomplete dominance — codominance produces a phenotype where BOTH traits are visible simultaneously (e.g. both A and B antigens), whereas incomplete dominance produces a true blend.",
             guideRef: "Codominance, Blood Groups and Sex Determination",

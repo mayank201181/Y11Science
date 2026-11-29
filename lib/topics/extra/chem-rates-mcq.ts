@@ -408,7 +408,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-rates-bm2-20",
     question:
-      "Experiment 1 reacts 2.0 g of marble chips with excess HCl at 20 °C, producing a final volume of 400 cm³ of CO₂. Experiment 2 reacts 1.0 g of identical marble chips with the same excess HCl at 40 °C. How does Curve 2 compare with Curve 1?",
+      "Experiment 1 reacts 2.0 g of marble chips with excess HCl at 20 °C, producing a final volume of 400 cm³ of CO₂. Experiment 2 reacts 1.0 g of identical marble chips with the same excess HCl at 40 °C. (Assume a 10 °C rise roughly doubles the rate.) How does Curve 2 compare with Curve 1?",
     options: [
       "Less steep at the start and levels off at 200 cm³ of CO₂",
       "Steeper at the start and levels off at 400 cm³ of CO₂",

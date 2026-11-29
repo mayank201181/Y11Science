@@ -624,7 +624,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
         markScheme: [
           "Correct use of formula: Actual size = Image size / Magnification",
           "Correct arithmetic: 45 / 750 = 0.06 mm (or equivalent)",
-          "Correct unit conversion to µm: 0.06 × 1000 = 60 µm (accept 6 × 10^-2 mm)"
+          "Correct unit conversion to µm: 0.06 × 1000 = 60 µm (accept 6 × 10^1 µm)"
         ],
         commonError: "Forgetting to convert mm to µm at the end, giving 0.06 as the final answer without units or with wrong units.",
         guideRef: "Magnification and Actual Size Calculations",
@@ -801,7 +801,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
           },
           {
             id: "bio-cells-bm1-07",
-            question: "A leaf cell from deep inside the stem of a plant has no chloroplasts. Which statement best explains this?",
+            question: "A cell from deep inside the stem of a plant has no chloroplasts. Which statement best explains this?",
             options: [
               "The cell is dead and has lost its organelles",
               "The cell does not receive light, so chloroplasts would serve no purpose",
@@ -868,7 +868,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             hints: [
               "There is a difference between magnification and resolution.",
               "Compare the size of a ribosome (25 nm) with the wavelength of visible light (400–700 nm).",
-              "You cannot resolve detail smaller than the wavelength you are using to look.",
+              "You cannot resolve detail much smaller than the wavelength you are using (the limit is about half the wavelength, roughly 200 nm).",
               "Electron microscopes use a much shorter wavelength — that is the clue.",
             ],
             strategy: "Distinguish magnification from resolution",
@@ -1564,7 +1564,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
           },
           {
             id: "bio-cells-bq1-05",
-            question: "Fig. 1 shows a bacterial cell.\n(a) State two structures in the bacterial cell that are also found in plant cells. [2]\n(b) State two structures found in a plant cell that are NOT present in this bacterial cell. [2]",
+            question: "Consider a typical bacterial cell.\n(a) State two structures in the bacterial cell that are also found in plant cells. [2]\n(b) State two structures found in a plant cell that are NOT present in this bacterial cell. [2]",
             marks: 4,
             modelAnswer:
               "(a) Two structures found in both bacterial and plant cells: the cell wall and the ribosomes. (Both also have a cell membrane and cytoplasm.)\n(b) Two structures present in a plant cell but absent from the bacterial cell: a membrane-bound nucleus and chloroplasts (also acceptable: mitochondria or a permanent sap vacuole).",
@@ -2396,7 +2396,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
           },
           {
             id: "bio-cells-bq4-07",
-            question: "CHALLENGE: The table gives the approximate sizes of three structures: a ribosome (25 nm), a mitochondrion (2 µm) and a typical animal cell (20 µm).\n(a) Convert all three sizes to nanometres (nm). [2]\n(b) How many times larger is the animal cell than the ribosome? Show your working. [2]",
+            question: "CHALLENGE: The approximate sizes of three structures are: a ribosome (25 nm), a mitochondrion (2 µm) and a typical animal cell (20 µm).\n(a) Convert all three sizes to nanometres (nm). [2]\n(b) How many times larger is the animal cell than the ribosome? Show your working. [2]",
             marks: 4,
             modelAnswer:
               "(a) Ribosome = 25 nm. Mitochondrion = 2 µm = 2 × 1000 = 2000 nm. Animal cell = 20 µm = 20 × 1000 = 20 000 nm.\n(b) Ratio = animal cell size / ribosome size = 20 000 nm / 25 nm = 800. The animal cell is about 800 times larger than the ribosome.",

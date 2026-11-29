@@ -467,7 +467,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           "Both curves are identical because the mass of marble is the same."
         ],
         answerIndex: 1,
-        explanation: "Powder has greater surface area → higher collision frequency → steeper initial gradient → faster reaction. However, both experiments use the same mass of marble and excess acid, so the total amount of CO2 produced (final volume) is identical. A is wrong because the quantity of reactant hasn't changed.",
+        explanation: "Powder has greater surface area → higher collision frequency → steeper initial gradient → faster reaction. However, both experiments use the same mass of marble and the same amount of acid, so the total amount of CO2 produced (final volume) is identical. A is wrong because the quantity of reactant hasn't changed.",
         guideRef: "Measuring Rate & Interpreting Rate Graphs",
         difficulty: "core",
         hints: [
@@ -940,7 +940,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           },
           {
             id: "chem-rates-bm2-09",
-            question: "A reaction produces 0.24 g of hydrogen gas. Between 30 s and 90 s the mass lost rises from 0.10 g to 0.19 g. What is the mean rate over this interval, and is it faster or slower than the very first 30 s?",
+            question: "A reaction produces 0.24 g of carbon dioxide gas. Between 30 s and 90 s the mass lost rises from 0.10 g to 0.19 g. What is the mean rate over this interval, and is it faster or slower than the very first 30 s?",
             options: [
               "0.0015 g/s; faster than the first 30 s",
               "0.0015 g/s; slower than the first 30 s",
@@ -1677,7 +1677,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             id: "chem-rates-bq2-04",
             question: "For the equilibrium N2O4(g) ⇌ 2NO2(g)   ΔH = +57 kJ/mol (forward reaction endothermic). N2O4 is colourless and NO2 is brown.\n\n(a) Predict and explain the colour change when the sealed tube is placed in hot water. [3]\n(b) Predict and explain the colour change when the sealed tube is compressed (pressure increased). [3]",
             marks: 6,
-            modelAnswer: "(a) In hot water the mixture turns a darker brown. The forward reaction is endothermic, so raising the temperature shifts the equilibrium in the endothermic (forward) direction, producing more brown NO2. More NO2 means a deeper brown colour.\n\n(b) On compression the mixture becomes paler (less brown). There is 1 mole of gas on the left (N2O4) and 2 moles on the right (NO2). Increasing the pressure shifts the equilibrium toward the side with fewer gas moles (the left), forming more colourless N2O4 and less brown NO2, so the colour fades.",
+            modelAnswer: "(a) In hot water the mixture turns a darker brown. The forward reaction is endothermic, so raising the temperature shifts the equilibrium in the endothermic (forward) direction, producing more brown NO2. More NO2 means a deeper brown colour.\n\n(b) On compression the mixture first darkens (the gas is squashed into a smaller volume) and then becomes paler (less brown) as the equilibrium shifts. There is 1 mole of gas on the left (N2O4) and 2 moles on the right (NO2). Increasing the pressure shifts the equilibrium toward the side with fewer gas moles (the left), forming more colourless N2O4 and less brown NO2, so the colour fades.",
             markScheme: [
               "(a) Mixture turns darker / deeper brown (1)",
               "(a) Raising temperature shifts equilibrium in the endothermic (forward) direction (1)",
@@ -1815,14 +1815,14 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             id: "chem-rates-bq2-10",
             question: "A sealed flask contains an equilibrium mixture of brown NO2 and colourless N2O4: N2O4(g) ⇌ 2NO2(g), forward reaction endothermic.\n\n(a) The flask is cooled in iced water and the brown colour fades. Explain this observation fully in terms of Le Chatelier's principle. [3]\n(b) A second identical flask is connected to the first by a tap. When the tap is opened, the total volume available to the gases doubles (so the pressure roughly halves) at constant temperature. Predict and explain the effect on the colour. [3]",
             marks: 6,
-            modelAnswer: "(a) Cooling lowers the temperature. The forward reaction (forming NO2) is endothermic, so the reverse reaction (forming N2O4) is exothermic. Le Chatelier predicts that lowering the temperature shifts the equilibrium in the exothermic direction — the reverse direction — forming more colourless N2O4 and less brown NO2. With less NO2 present, the brown colour fades.\n\n(b) Doubling the volume halves the pressure. Le Chatelier predicts the equilibrium shifts toward the side with more gas moles to oppose the drop in pressure. There is 1 mole of gas on the left (N2O4) and 2 moles on the right (NO2), so the equilibrium shifts to the right, forming more brown NO2. The colour therefore becomes a deeper brown (after the initial dilution, the position shift increases the amount of NO2).",
+            modelAnswer: "(a) Cooling lowers the temperature. The forward reaction (forming NO2) is endothermic, so the reverse reaction (forming N2O4) is exothermic. Le Chatelier predicts that lowering the temperature shifts the equilibrium in the exothermic direction — the reverse direction — forming more colourless N2O4 and less brown NO2. With less NO2 present, the brown colour fades.\n\n(b) Doubling the volume halves the pressure. Le Chatelier predicts the equilibrium shifts toward the side with more gas moles to oppose the drop in pressure. There is 1 mole of gas on the left (N2O4) and 2 moles on the right (NO2), so the equilibrium shifts to the right, forming more NO2 molecules. However, the gas now fills twice the volume, so the concentration of NO2 is still lower than before: the colour becomes paler, though not as pale as dilution alone would make it (the shift only partly opposes the change).",
             markScheme: [
               "(a) Reverse reaction is exothermic (since forward reaction is endothermic) (1)",
               "(a) Cooling / lowering temperature shifts equilibrium in the exothermic (reverse) direction (1)",
               "(a) Forming more colourless N2O4 and less brown NO2 so colour fades / less NO2 present (1)",
               "(b) Lower pressure shifts equilibrium toward the side with more moles of gas (1)",
               "(b) Right side has more moles of gas (2 mol NO2 vs 1 mol N2O4) so equilibrium shifts right (1)",
-              "(b) More brown NO2 forms so the colour becomes deeper brown (1)"
+              "(b) More NO2 forms, but its concentration is still lower than before, so the colour becomes paler (though less pale than dilution alone would give) (1)"
             ],
             commonError: "For part (b), stopping at 'the gas is diluted so the colour fades' and missing the equilibrium shift. Lowering the pressure shifts the position toward the side with more gas moles (more NO2), which increases the amount of NO2.",
             guideRef: "Le Chatelier's Principle",
@@ -1830,7 +1830,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             hints: [
               "Part (a): which direction is exothermic, and where does cooling push the system?",
               "Part (b): halving the pressure favours the side with more gas moles — which side is that?",
-              "Relate the final amount of NO2 to the depth of the brown colour."
+              "Colour depends on the concentration of NO2, not just its amount; the gas now fills twice the volume."
             ],
             strategy: "Separate a dilution effect (fewer particles per volume) from an equilibrium shift (change in position). The marks here are for the position shift toward more gas moles."
           }
@@ -2026,18 +2026,18 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           },
           {
             id: "chem-rates-bq3-09",
-            question: "In a single pass of a Haber reactor, 500 mol of N2 enters and 80 mol of N2 leaves unreacted, together with the ammonia formed.\n\n(a) Calculate the number of moles of N2 that reacted. [1]\n(b) Calculate the number of moles of ammonia formed. [2]\n(c) Calculate the percentage of nitrogen converted to ammonia in this single pass. [2]\n(d) Explain why this single-pass percentage is acceptable in practice. [1]",
+            question: "In a single pass of a Haber reactor, 500 mol of N2 enters and 420 mol of N2 leaves unreacted, together with the ammonia formed.\n\n(a) Calculate the number of moles of N2 that reacted. [1]\n(b) Calculate the number of moles of ammonia formed. [2]\n(c) Calculate the percentage of nitrogen converted to ammonia in this single pass. [2]\n(d) Explain why this single-pass percentage is acceptable in practice. [1]",
             marks: 6,
-            modelAnswer: "(a) Moles of N2 reacted = 500 − 80 = 420 mol.\n\n(b) From N2 + 3H2 ⇌ 2NH3, 1 mol N2 gives 2 mol NH3. Moles of NH3 = 2 × 420 = 840 mol.\n\n(c) Percentage converted = (moles N2 reacted ÷ moles N2 entering) × 100 = (420 ÷ 500) × 100 = 84%.\n\n(d) Even though no pass converts everything, the unreacted nitrogen (and hydrogen) is recycled back into the reactor, so over many passes almost all of it is eventually converted — a high single-pass figure is not essential.",
+            modelAnswer: "(a) Moles of N2 reacted = 500 − 420 = 80 mol.\n\n(b) From N2 + 3H2 ⇌ 2NH3, 1 mol N2 gives 2 mol NH3. Moles of NH3 = 2 × 80 = 160 mol.\n\n(c) Percentage converted = (moles N2 reacted ÷ moles N2 entering) × 100 = (80 ÷ 500) × 100 = 16%.\n\n(d) Even though no pass converts everything, the unreacted nitrogen (and hydrogen) is recycled back into the reactor, so over many passes almost all of it is eventually converted — a high single-pass figure is not essential.",
             markScheme: [
-              "Moles N2 reacted = 500 − 80 = 420 mol (1)",
+              "Moles N2 reacted = 500 − 420 = 80 mol (1)",
               "Use 1 : 2 ratio N2 : NH3 (1)",
-              "Moles NH3 = 2 × 420 = 840 mol (1)",
-              "% converted = (420 ÷ 500) × 100 (1)",
-              "= 84% (1)",
+              "Moles NH3 = 2 × 80 = 160 mol (1)",
+              "% converted = (80 ÷ 500) × 100 (1)",
+              "= 16% (1)",
               "Unreacted gas is recycled, so overall conversion is high (1) (max 6)"
             ],
-            commonError: "Using moles of ammonia (840) as the 'amount reacted' when calculating the percentage of nitrogen converted — the percentage must be based on moles of N2 (420 out of 500).",
+            commonError: "Using moles of ammonia (160) or the unreacted N2 (420) as the 'amount reacted' — the percentage must be based on moles of N2 that reacted (80 out of 500).",
             guideRef: "The Haber Process",
             difficulty: "core",
             hints: [
@@ -2050,9 +2050,9 @@ The Contact process makes sulfuric acid. Its key reversible step is:
               {
                 label: "Conversion calculation",
                 steps: [
-                  "N2 reacted = N2 in − N2 out = 500 − 80 = 420 mol.",
-                  "Ratio N2 : NH3 = 1 : 2, so NH3 formed = 2 × 420 = 840 mol.",
-                  "% conversion of N2 = (420 ÷ 500) × 100 = 84%."
+                  "N2 reacted = N2 in − N2 out = 500 − 420 = 80 mol.",
+                  "Ratio N2 : NH3 = 1 : 2, so NH3 formed = 2 × 80 = 160 mol.",
+                  "% conversion of N2 = (80 ÷ 500) × 100 = 16%."
                 ]
               }
             ]

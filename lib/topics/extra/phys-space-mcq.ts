@@ -648,7 +648,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "The Milky Way is a barred-spiral galaxy containing an estimated 200–400 billion stars (along with gas, dust, and dark matter), with our Solar System about two-thirds of the way from its centre. A common confusion is mixing up the number of stars in the Milky Way (hundreds of billions) with the number of galaxies in the observable Universe (~2 trillion).",
+      "The Milky Way is a barred-spiral galaxy containing an estimated 200–400 billion stars (along with gas, dust, and dark matter), with our Solar System about 26 000 light-years (roughly halfway out) from its centre. A common confusion is mixing up the number of stars in the Milky Way (hundreds of billions) with the number of galaxies in the observable Universe (~2 trillion).",
     difficulty: "warmup",
     hints: [
       "Recall the structural type of our galaxy: it has spiral arms and a central bar.",
@@ -1564,14 +1564,14 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Where is our Solar System located within the Milky Way, and approximately how wide is the Milky Way galaxy?",
         options: [
-          "About two-thirds of the way out from the centre; diameter approximately 100 000 light-years",
+          "About halfway out from the centre (~26 000 light-years); diameter approximately 100 000 light-years",
           "At the exact centre of the galaxy; diameter approximately 2.5 million light-years",
-          "About two-thirds of the way out from the centre; diameter approximately 4.2 light-years",
+          "About halfway out from the centre (~26 000 light-years); diameter approximately 4.2 light-years",
           "Outside the galaxy in empty space; diameter approximately 93 billion light-years",
         ],
         answerIndex: 0,
         explanation:
-          "Our Solar System orbits roughly two-thirds of the way out from the centre of the Milky Way, which has a diameter of about 100 000 light-years. Students frequently mix up the Milky Way's width (~100 000 ly) with the distance to Andromeda (~2.5 million ly) or the diameter of the observable Universe (~93 billion ly), or wrongly place the Sun at the galaxy's centre.",
+          "Our Solar System orbits about 26 000 light-years (roughly halfway out) from the centre of the Milky Way, which has a diameter of about 100 000 light-years. Students frequently mix up the Milky Way's width (~100 000 ly) with the distance to Andromeda (~2.5 million ly) or the diameter of the observable Universe (~93 billion ly), or wrongly place the Sun at the galaxy's centre.",
         difficulty: "core",
         hints: [
           "Our Solar System is NOT at the centre of the Milky Way.",

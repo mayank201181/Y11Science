@@ -577,7 +577,7 @@ export const chemEnergetics: Topic = {
       },
       {
         id: "chem-energetics-mcq-q02",
-        question: "The diagram below represents an energy level diagram. The products are at a lower energy level than the reactants. Which row correctly describes this reaction?",
+        question: "An energy level diagram is drawn for a reaction. The products are at a lower energy level than the reactants. Which row correctly describes this reaction?",
         options: [
           "Endothermic; ΔH positive",
           "Exothermic; ΔH negative",
@@ -1090,7 +1090,7 @@ export const chemEnergetics: Topic = {
           {
             id: "chem-energetics-bm2-06",
             question:
-              "For Cl₂ + 3F₂ → 2ClF₃ assume only one bond of each type. Which is the correct expression for ΔH using bonds broken and bonds formed (Cl–Cl = 243, F–F = 158, Cl–F = 255 kJ mol⁻¹; ClF₃ has 3 Cl–F bonds)?",
+              "For Cl₂ + 3F₂ → 2ClF₃, which is the correct expression for ΔH using bonds broken and bonds formed (Cl–Cl = 243, F–F = 158, Cl–F = 255 kJ mol⁻¹; ClF₃ has 3 Cl–F bonds)?",
             options: [
               "ΔH = [243 + 3(158)] − [6 × 255]",
               "ΔH = [6 × 255] − [243 + 3(158)]",
@@ -2115,7 +2115,7 @@ export const chemEnergetics: Topic = {
           {
             id: "chem-energetics-bq2-09",
             question:
-              "The reaction profile for the decomposition of hydrogen peroxide is endothermic-looking on paper but is actually exothermic; the question gives reactants at 100 kJ mol⁻¹, peak at 240 kJ mol⁻¹, products at 40 kJ mol⁻¹.\n\n" +
+              "The reaction profile for the decomposition of hydrogen peroxide has reactants at 100 kJ mol⁻¹, peak at 240 kJ mol⁻¹, products at 40 kJ mol⁻¹.\n\n" +
               "(a) Calculate ΔH and state the type of reaction. [2]\n" +
               "(b) A catalyst (manganese(IV) oxide) lowers the peak by 90 kJ mol⁻¹. Calculate the original and the new activation energy. [2]",
             marks: 4,
@@ -2305,7 +2305,7 @@ export const chemEnergetics: Topic = {
               "(b) Calculate ΔH, showing your working. [3]",
             marks: 4,
             modelAnswer:
-              "(a) Only half a mole of O₂ (one O=O bond per ½ mole) reacts per mole of water formed, so half of the O=O bond energy is used.\n" +
+              "(a) Only half a mole of O₂ (half a mole of O=O bonds) reacts per mole of water formed, so half of the O=O bond energy is used.\n" +
               "(b) Bonds broken = (1 × 436) + (½ × 498) = 436 + 249 = 685 kJ. Bonds made = 2 × O–H = 2 × 464 = 928 kJ. ΔH = 685 − 928 = −243 kJ mol⁻¹.",
             markScheme: [
               "½ O₂ means half an O=O bond / half the O=O energy (1)",
@@ -2585,7 +2585,7 @@ export const chemEnergetics: Topic = {
           {
             id: "chem-energetics-bq4-03",
             question:
-              "Using the experiment in the previous style, 1.0 g of a fuel releases 7.56 kJ. The relative molecular mass (Mr) of ethanol is 46.\n\n" +
+              "In a spirit-burner experiment, burning 1.0 g of ethanol transfers 7.56 kJ to the water. The relative molecular mass (Mr) of ethanol is 46.\n\n" +
               "(a) Calculate the number of moles of ethanol in 1.0 g. [1]\n" +
               "(b) Use this to estimate the energy released per mole of ethanol, in kJ mol⁻¹. [2]\n" +
               "(c) Suggest why this experimental value is lower (less exothermic) than data-book values. [1]",

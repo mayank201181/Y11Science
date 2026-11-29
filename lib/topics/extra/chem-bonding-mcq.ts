@@ -806,7 +806,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "In a solid metal, the positive ions stay vibrating around fixed positions in the metallic lattice while the delocalised electrons drift smoothly through the lattice under the applied voltage to carry charge. A very frequent misconception is claiming that the metal ions move through a solid wire alongside the electrons — metal ions are only free to migrate when the metal is molten.",
+      "In a solid metal, the positive ions stay vibrating around fixed positions in the metallic lattice while the delocalised electrons drift smoothly through the lattice under the applied voltage to carry charge. A very frequent misconception is claiming that the metal ions move through a solid wire alongside the electrons — even in a molten metal the current is carried by the delocalised electrons, not by the metal ions.",
     difficulty: "challenge",
     hints: [
       "In a solid metal wire, does the copper physically migrate from one end of the wire to the other?",
@@ -995,7 +995,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-bonding-bm5-08",
         question:
-          "Why does diamond remain solid and unmelted even inside a furnace heated to 2000 °C?",
+          "Why does diamond have such a very high melting point (above 3500 °C)?",
         options: [
           "Its carbon ions carry very high charges that create enormous ionic attractions",
           "Its discrete carbon molecules are packed tightly by very strong intermolecular forces",

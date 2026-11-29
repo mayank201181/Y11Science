@@ -115,7 +115,7 @@ const p1Extra: MCQ[] = [
       "They decrease by about 300 kcal/day because maternal metabolic rate slows to conserve food.",
       "They stay completely unchanged because the placenta supplies energy independently of diet.",
       "They double to over 4,000 kcal/day strictly because pregnant women must eat for two adults.",
-      "They increase by about 300 kcal/day in late pregnancy to support foetal growth and milk production.",
+      "They increase by about 300 kcal/day in late pregnancy for foetal growth, and rise further during lactation for milk production.",
     ],
     answerIndex: 3,
     explanation:
@@ -432,7 +432,7 @@ const p3Extra: MCQ[] = [
   {
     id: "bio-human-nutrition-bm3-11",
     question:
-      "Each epithelial cell covering a villus has microscopic folds on its outer membrane called microvilli (the brush border). By roughly how much can villi and microvilli together increase the ileum's surface area compared with a smooth tube?",
+      "Each epithelial cell covering a villus has microscopic folds on its outer membrane called microvilli (the brush border). By roughly how much can the folds of the gut wall, villi and microvilli together increase the ileum's surface area compared with a smooth tube?",
     options: [
       "By roughly 2-fold",
       "By roughly 10-fold",
@@ -445,7 +445,7 @@ const p3Extra: MCQ[] = [
     difficulty: "warmup",
     hints: [
       "Remember that microvilli multiply the surface area on top of the already large folds of the villi.",
-      "Recall the exact magnification factor stated for the absorptive surface area of the ileum.",
+      "Each level of folding multiplies the area again, so the combined factor runs into the hundreds.",
     ],
     strategy: "Recall key structural scaling figures",
     guideRef: "Absorption: Structure of Villi",

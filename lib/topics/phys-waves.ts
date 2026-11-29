@@ -1105,9 +1105,9 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           {
             id: "phys-waves-bm3-05",
             question: "A material has a critical angle of 42°. What is its refractive index (to 2 d.p.)?",
-            options: ["0.67", "1.49", "1.50", "1.34"],
+            options: ["0.67", "0.74", "1.49", "1.34"],
             answerIndex: 2,
-            explanation: "n = 1 / sin c = 1 / sin 42° = 1 / 0.6691 = 1.49–1.50. To 2 d.p. this is 1.50, the standard value for crown glass (sin 42° ≈ 0.669).",
+            explanation: "n = 1 / sin c = 1 / sin 42° = 1 / 0.6691 = 1.494, which is 1.49 to 2 d.p. (Glass with n = 1.50 has a critical angle of 41.8°, which is often rounded to 42°, so do not just quote 1.50.)",
             guideRef: "Total Internal Reflection and Critical Angle",
             difficulty: "core",
             hints: [
@@ -1832,18 +1832,18 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             id: "phys-waves-bq2-08",
             question: "Two plane mirrors are placed at right angles (90°) to each other. A ray of light strikes the first mirror at an angle of incidence of 30°.\n(a) Calculate the angle of reflection at the first mirror. [1]\n(b) Show, using the geometry of reflection, that after reflecting off both mirrors the ray emerges travelling back parallel to its original direction (but in the opposite sense). [3]",
             marks: 4,
-            modelAnswer: "(a) Angle of reflection at the first mirror = angle of incidence = 30°.\n(b) At the first mirror the ray reflects at 30° to that mirror's normal. The reflected ray then meets the second mirror. Because the two mirrors are perpendicular, the angle of incidence at the second mirror is 90° − 30° = 60°, and it reflects at 60°. Adding the turns: the ray is turned through 2 × 30° = 60° at the first mirror and 2 × 60° = 120° at the second, giving a total deviation of 60° + 120° = 180°. A 180° deviation means the ray emerges travelling back parallel to its original path but in the opposite direction. (This is why a corner reflector sends light straight back to its source.)",
+            modelAnswer: "(a) Angle of reflection at the first mirror = angle of incidence = 30°.\n(b) At the first mirror the ray reflects at 30° to that mirror's normal. The reflected ray then meets the second mirror. Because the two mirrors are perpendicular, the angle of incidence at the second mirror is 90° − 30° = 60°, and it reflects at 60°. Adding the turns: a ray reflected at angle of incidence i is turned through 180° − 2i, so it is turned through 180° − 60° = 120° at the first mirror and 180° − 120° = 60° at the second, giving a total deviation of 120° + 60° = 180°. A 180° deviation means the ray emerges travelling back parallel to its original path but in the opposite direction. (This is why a corner reflector sends light straight back to its source.)",
             markScheme: [
               "Angle of reflection at first mirror = 30° (1 mark)",
               "Angle of incidence at second mirror = 60° (from perpendicular mirrors) (1 mark)",
-              "Total deviation = 2(30°) + 2(60°) = 180° (1 mark)",
+              "Total deviation = (180° − 2 × 30°) + (180° − 2 × 60°) = 180° (1 mark)",
               "180° deviation → emerges antiparallel / back parallel to original direction (1 mark)",
             ],
             commonError: "Not realising the deviation at each mirror is twice the angle of incidence, or forgetting that perpendicular mirrors make the two incidence angles add to 90°.",
             guideRef: "Reflection of Light",
             difficulty: "challenge",
             hints: [
-              "At each mirror, the ray is deviated by twice the angle of incidence.",
+              "At each mirror, the ray is deviated by 180° minus twice the angle of incidence.",
               "Because the mirrors are perpendicular, the two angles of incidence add to 90°.",
               "Add the two deviations to find the total turn.",
               "A total deviation of 180° means the ray comes straight back.",
@@ -2026,7 +2026,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq3-05",
-            question: "A semicircular glass block (n = 1.52) is used to investigate refraction. A ray enters the flat face along the normal (passing the curved surface without bending) and reaches the centre of the flat face from inside.\n(a) Explain why the ray entering through the curved surface is not refracted. [1]\n(b) Calculate the critical angle for this glass. [2]\n(c) The ray strikes the centre of the flat face at an angle of incidence of 45° from inside the glass. State and explain what happens. [2]",
+            question: "A semicircular glass block (n = 1.52) is used to investigate refraction. A ray enters the curved face along a radius (so along the normal, without bending) and reaches the centre of the flat face from inside.\n(a) Explain why the ray entering through the curved surface is not refracted. [1]\n(b) Calculate the critical angle for this glass. [2]\n(c) The ray strikes the centre of the flat face at an angle of incidence of 45° from inside the glass. State and explain what happens. [2]",
             marks: 5,
             modelAnswer: "(a) The ray travels along a radius of the curved surface, so it meets that surface along the normal (angle of incidence 0°). With i = 0° there is no bending — only a change of speed.\n(b) sin c = 1/n = 1/1.52 = 0.6579. c = arcsin(0.6579) = 41.1° ≈ 41°.\n(c) The angle of incidence (45°) is greater than the critical angle (41°), so total internal reflection occurs at the flat face: the ray is reflected back into the glass and none escapes into the air.",
             markScheme: [
@@ -2165,7 +2165,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Recognises light bends away from normal: sin r = n sin i / uses glass-to-air form (1 mark)",
               "sin r = 1.50 × sin 35° = 0.8604 (1 mark)",
               "r = 59.4° / 59° (accept 59°–60°) (1 mark)",
-              "At 48°: 48° > 42° so total internal reflection (1 mark)",
+              "At 48°: total internal reflection occurs / ray reflected back into the glass (1 mark)",
               "48° is greater than the critical angle of 42° (angle of incidence exceeds critical angle) (1 mark)",
             ],
             commonError: "Using n = sin i / sin r the wrong way round when going from glass to air — here the larger angle is in the air, so sin r = n sin i.",

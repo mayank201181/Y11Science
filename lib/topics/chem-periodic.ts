@@ -717,7 +717,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm1-08",
-            question: "Which of these does NOT explain why all Group I elements have similar chemical properties?",
+            question: "Which statement is NOT true of all Group I elements?",
             options: [
               "They all have one electron in their outer shell",
               "They all form ions with a 1+ charge",
@@ -2171,7 +2171,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq4-08",
-            question: "(Challenge) A student is given four elements labelled W, X, Y and Z with these clues: W is a soft metal that fizzes vigorously in water; X is a yellow-green gas that bleaches damp litmus; Y is an unreactive gas used in light bulbs; Z is a hard, dense metal that forms a green and a yellow-brown compound and catalyses a reaction.\n\n(a) State the group or block of the periodic table each element belongs to. [4]\n(b) For element Z, name the two ions responsible for the green and yellow-brown colours. [2]\n(c) Predict whether W or X is more reactive with respect to its own group trend if you moved one place DOWN the table, and justify each prediction. [2]",
+            question: "(Challenge) A student is given four elements labelled W, X, Y and Z with these clues: W is a soft metal that fizzes vigorously in water; X is a yellow-green gas that bleaches damp litmus; Y is an unreactive gas used in light bulbs; Z is a hard, dense metal that forms a green and a yellow-brown compound and catalyses a reaction.\n\n(a) State the group or block of the periodic table each element belongs to. [4]\n(b) For element Z, name the two ions responsible for the green and yellow-brown colours. [2]\n(c) Predict how the reactivity of W and of X would change if you moved one place DOWN each element's own group, and justify each prediction. [2]",
             marks: 8,
             modelAnswer: "(a) W is in Group I (soft, very reactive metal that fizzes in water). X is in Group VII (yellow-green gas that bleaches litmus — chlorine). Y is in Group 0 (unreactive gas used in light bulbs — argon). Z is a transition element / d-block metal (hard, dense, coloured compounds, catalytic).\n\n(b) The green compound contains Fe²⁺ (iron(II)) ions and the yellow-brown compound contains Fe³⁺ (iron(III)) ions, so Z is iron.\n\n(c) Moving one place DOWN Group I, W would become MORE reactive (the outer electron is further from the nucleus and more shielded, so lost more easily). Moving one place DOWN Group VII, X would become LESS reactive (the incoming electron is added further from the nucleus and more shielded, so gained less easily).",
             markScheme: [

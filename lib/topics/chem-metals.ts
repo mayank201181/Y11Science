@@ -520,12 +520,12 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         question: "Iron nail X is placed in copper sulfate solution. Which observation is correct?",
         options: [
           "No reaction occurs because iron is below copper in the reactivity series.",
-          "The blue solution decolourises and a reddish-brown deposit forms on the nail.",
-          "The nail dissolves and the solution turns green.",
+          "The blue colour fades to pale green and a reddish-brown deposit forms on the nail.",
+          "The nail dissolves completely and the solution turns a deeper blue.",
           "Bubbles of hydrogen gas are produced.",
         ],
         answerIndex: 1,
-        explanation: "Iron is above copper in the reactivity series, so it displaces copper: Fe + CuSO₄ → FeSO₄ + Cu. The blue Cu²⁺ ions are removed (solution loses colour) and copper metal (reddish-brown) deposits on the iron nail.",
+        explanation: "Iron is above copper in the reactivity series, so it displaces copper: Fe + CuSO₄ → FeSO₄ + Cu. The blue Cu²⁺ ions are replaced by pale green Fe²⁺ ions (the blue fades to pale green) and copper metal (reddish-brown) deposits on the iron nail.",
         guideRef: "Displacement Reactions and Links to Extraction",
         difficulty: "core",
         hints: [
@@ -545,7 +545,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
           "To act as a reducing agent",
         ],
         answerIndex: 2,
-        explanation: "Aluminium oxide melts at approximately 2072 °C, which is too high to be economically viable. Cryolite (Na₃AlF₆) dissolves in Al₂O₃ and lowers the melting point to around 970 °C, making the electrolysis process practical and energy-efficient.",
+        explanation: "Aluminium oxide melts at approximately 2072 °C, which is too high to be economically viable. Al₂O₃ dissolves in molten cryolite (Na₃AlF₆), which lowers the melting point to around 970 °C, making the electrolysis process practical and energy-efficient.",
         guideRef: "Extraction of Metals",
         difficulty: "core",
         hints: [
@@ -655,7 +655,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         question: "A student investigates the reactivity of three metals P, Q, and R using the following results:\n- Metal P reacts slowly with dilute HCl to produce bubbles.\n- Metal Q does not react with dilute HCl or steam.\n- Metal R reacts vigorously with cold water, producing a gas that burns with a squeaky pop.\n(a) Identify the gas produced by R reacting with cold water. [1]\n(b) Arrange P, Q, and R in order of decreasing reactivity. Explain your reasoning. [3]\n(c) Which method of extraction would you use for metal Q? Explain why. [2]",
         marks: 6,
         modelAnswer:
-          "(a) Hydrogen gas (H₂). The squeaky pop test confirms hydrogen.\n\n(b) Order: R > P > Q (most to least reactive). R reacts with cold water — it must be above Ca in the reactivity series (e.g. K, Na, or Ca). P reacts with dilute acid but not with cold water — it lies between Mg and H (e.g. Zn, Fe). Q does not react with acid or steam — it must be below hydrogen in the reactivity series (e.g. Cu, Ag, Au).\n\n(c) Metal Q is below carbon in the reactivity series (it is less reactive than hydrogen). However, since it does not react with dilute acids or steam, it is likely native (uncombined) or only requires simple heating/smelting for extraction. It could be extracted by simple heating or by reduction with carbon — electrolysis would not be needed, as Q is clearly unreactive. The simplest answer: Q can be extracted by reduction with carbon (or even found as the native metal), because it is well below carbon in the reactivity series.",
+          "(a) Hydrogen gas (H₂). The squeaky pop test confirms hydrogen.\n\n(b) Order: R > P > Q (most to least reactive). R reacts with cold water — it must be at the top of the reactivity series (e.g. K, Na, or Ca). P reacts with dilute acid but not with cold water — it lies between Mg and H (e.g. Zn, Fe). Q does not react with acid or steam — it must be below hydrogen in the reactivity series (e.g. Cu, Ag, Au).\n\n(c) Metal Q is below carbon in the reactivity series (it is less reactive than hydrogen). However, since it does not react with dilute acids or steam, it is likely native (uncombined) or only requires simple heating/smelting for extraction. It could be extracted by simple heating or by reduction with carbon — electrolysis would not be needed, as Q is clearly unreactive. The simplest answer: Q can be extracted by reduction with carbon (or even found as the native metal), because it is well below carbon in the reactivity series.",
         markScheme: [
           "(a) Hydrogen / H₂",
           "(b) R is most reactive — reacts with cold water, so above Mg in the series",
@@ -744,7 +744,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             hints: [
               "Sodium reacts vigorously even with cold water — so it cannot be sodium.",
               "Copper and gold are below hydrogen and do not react with water or steam.",
-              "Which metal forms a WHITE oxide (MgO) and sits just above zinc?",
+              "Which metal forms a WHITE oxide (MgO) and sits above aluminium and zinc?",
             ],
             guideRef: "The Reactivity Series",
           },
@@ -1371,7 +1371,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
           },
           {
             id: "chem-metals-bm4-08",
-            question: "In three sealed tubes, an iron nail is placed in: (1) dry air over a drying agent, (2) boiled water with a layer of oil on top, (3) ordinary tap water open to the air. After a week, which tube(s) show rust?",
+            question: "In three test tubes, an iron nail is placed in: (1) dry air over a drying agent, (2) boiled water with a layer of oil on top, (3) ordinary tap water open to the air. After a week, which tube(s) show rust?",
             options: [
               "Tube 1 only",
               "Tube 2 only",
@@ -1466,7 +1466,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "(a) Potassium > magnesium > zinc > iron > copper.\n(b) Any one of: it reacts very vigorously/violently; it floats and moves about on the surface; it melts into a ball; a lilac flame / it ignites; bubbles of gas (hydrogen) are produced; it fizzes and disappears.",
             markScheme: [
-              "(a) Correct order K, Mg, Zn (2 marks; 1 mark if one pair transposed)",
+              "(a) Correct order K, Mg, Zn at the top",
               "(a) ... Fe, Cu completing the order",
               "(b) Any valid observation: vigorous reaction / floats and moves / melts into ball / lilac flame / effervescence (gas given off)",
             ],

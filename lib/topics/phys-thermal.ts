@@ -891,7 +891,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm1-08",
-            question: "A flask of water is heated and almost fills to the brim. Just before boiling, the water level is seen to rise a little and then fall slightly at the very start of heating. The brief initial fall in level is because:",
+            question: "A flask filled almost to the brim with water is heated. At the very start of heating, the water level is seen to fall slightly and then rise. The brief initial fall in level is because:",
             options: [
               "the water at the surface evaporates rapidly before the bulk warms up",
               "the glass flask expands first, before the water inside warms up",
@@ -1925,7 +1925,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq2-10",
-            question: "A weather balloon is filled with 20 m³ of helium at ground level, where the pressure is 100 kPa. It rises to a high altitude where the pressure has fallen to 25 kPa. Treat the temperature as constant.\n(a) Calculate the new volume of the helium. (3 marks)\n(b) Explain why, in reality, the temperature high in the atmosphere is much lower than at ground level, and state qualitatively how this would affect your answer to part (a). (2 marks)",
+            question: "A weather balloon is filled with 20 m³ of helium at ground level, where the pressure is 100 kPa. It rises to a high altitude where the pressure has fallen to 25 kPa. Treat the temperature as constant.\n(a) Calculate the new volume of the helium. (3 marks)\n(b) In reality, the temperature high in the atmosphere is much lower than at ground level. Explain, in terms of the helium molecules, how this would affect your answer to part (a). (2 marks)",
             marks: 5,
             modelAnswer: "(a) Boyle's law: p₁V₁ = p₂V₂\n100 × 20 = 25 × V₂\n2000 = 25 V₂\nV₂ = 2000 / 25 = 80 m³\n\n(b) The air high in the atmosphere is much colder. A lower temperature reduces the average kinetic energy of the helium molecules, which on its own would tend to reduce the volume. So the real volume would be somewhat less than the 80 m³ predicted from pressure alone (the cooling partly offsets the expansion caused by the drop in pressure).",
             markScheme: [

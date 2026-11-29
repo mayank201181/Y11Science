@@ -478,7 +478,7 @@ export const physEnergy: Topic = {
         question: "A 3 kg ball moves at 4 m/s. What is its kinetic energy?",
         options: ["12 J", "24 J", "48 J", "6 J"],
         answerIndex: 1,
-        explanation: "Ek = ½mv² = ½ × 3 × 4² = ½ × 3 × 16 = 24 J. ‘12 J’ forgets the ½; ‘48 J’ omits ½ and uses m × v instead of v².",
+        explanation: "Ek = ½mv² = ½ × 3 × 4² = ½ × 3 × 16 = 24 J. ‘48 J’ forgets the ½ (mv²); ‘12 J’ uses m × v with no ½ and no squaring; ‘6 J’ forgets to square v.",
         guideRef: "Conservation of Energy and Key Equations",
         difficulty: "warmup",
       },
@@ -496,7 +496,7 @@ export const physEnergy: Topic = {
         question: "A motor uses 800 J of electrical energy and does 560 J of useful work. What is its efficiency?",
         options: ["56%", "70%", "43%", "80%"],
         answerIndex: 1,
-        explanation: "Efficiency = (560 / 800) × 100% = 70%. ‘56%’ confuses numerator and denominator. ‘80%’ would require more useful output than actual.",
+        explanation: "Efficiency = (560 / 800) × 100% = 70%. ‘43%’ divides wasted energy by useful energy (240/560); ‘56%’ is just 560 read as a percentage. ‘80%’ would require more useful output than actual.",
         guideRef: "Work Done, Power and Efficiency",
         difficulty: "core",
         hints: [
@@ -623,7 +623,7 @@ export const physEnergy: Topic = {
           "Include comment on reliability, environmental impact and cost. [6]",
         marks: 6,
         modelAnswer:
-          "(a) Coal: Advantages — very reliable (operates 24/7 regardless of weather); well-established technology; can respond quickly to changes in electricity demand; high energy density. " +
+          "(a) Coal: Advantages — very reliable (operates 24/7 regardless of weather); well-established technology; fuel is relatively cheap and widely available; high energy density. " +
           "Disadvantages — burns fossil fuel releasing large amounts of CO₂ (greenhouse gas, contributing to climate change) and SO₂ (acid rain); finite resource that will run out; mining causes environmental damage; produces ash waste.\n\n" +
           "(b) Wind turbines: Advantages — no CO₂ emissions during operation; free fuel (wind); renewable — will not run out. " +
           "Disadvantages — intermittent/unreliable (depends on wind speed); lower power density than fossil fuels; visual and noise impact; suitable sites may be remote; requires backup or storage for calm periods.",
@@ -670,7 +670,7 @@ export const physEnergy: Topic = {
             question: "A 2 kg object moves at 6 m/s. What is its kinetic energy?",
             options: ["12 J", "36 J", "72 J", "24 J"],
             answerIndex: 1,
-            explanation: "Ek = ½mv² = ½ × 2 × 6² = ½ × 2 × 36 = 36 J. ‘72 J’ forgets the ½; ‘12 J’ uses v instead of v².",
+            explanation: "Ek = ½mv² = ½ × 2 × 6² = ½ × 2 × 36 = 36 J. ‘72 J’ forgets the ½; ‘12 J’ uses m × v (no ½ and no squaring).",
             guideRef: "Conservation of Energy and Key Equations",
             difficulty: "warmup",
           },
@@ -776,7 +776,7 @@ export const physEnergy: Topic = {
             id: "phys-energy-bm1-10",
             question:
               "A 0.15 kg arrow is fired horizontally from a bow that did 45 J of useful work on it. The arrow leaves the bow at 24 m/s. What fraction of the bow's useful work became kinetic energy of the arrow?",
-            options: ["About 96%", "About 50%", "About 100%", "About 75%"],
+            options: ["About 96%", "About 50%", "About 87%", "About 75%"],
             answerIndex: 0,
             explanation: "Ek of arrow = ½ × 0.15 × 24² = ½ × 0.15 × 576 = 43.2 J. Fraction = 43.2/45 = 0.96 = 96%. The small shortfall is energy dissipated (e.g. as sound and heat in the bow).",
             guideRef: "Conservation of Energy and Key Equations",
@@ -1211,7 +1211,7 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bm4-08",
             question:
-              "A 2 kg block slides down a frictionless slope, dropping 2.5 m, then continues onto a rough horizontal surface where friction does 30 J of work before it stops. What was the block's KE at the bottom of the slope, and how far does it travel if the friction force is 6 N? (g = 10 N/kg)",
+              "A 2 kg block slides down a frictionless slope, dropping 2.5 m, then continues onto a rough horizontal surface where it slides until it stops. What was the block's KE at the bottom of the slope, and how far does it travel if the friction force is 6 N? (g = 10 N/kg)",
             options: [
               "50 J and 5 m",
               "50 J and 8.3 m",
@@ -1219,7 +1219,7 @@ export const physEnergy: Topic = {
               "30 J and 5 m",
             ],
             answerIndex: 1,
-            explanation: "KE at bottom = GPE lost = mgh = 2 × 10 × 2.5 = 50 J. On the rough surface friction must remove all 50 J: W = Fd → d = W/F = 50/6 ≈ 8.3 m. (The 30 J is a distractor — friction must dissipate the full 50 J to stop the block.)",
+            explanation: "KE at bottom = GPE lost = mgh = 2 × 10 × 2.5 = 50 J. On the rough surface friction must remove all 50 J: W = Fd → d = W/F = 50/6 ≈ 8.3 m. (Friction must dissipate the full 50 J to stop the block; travelling 5 m would remove only 30 J.)",
             guideRef: "Conservation of Energy and Key Equations",
             difficulty: "challenge",
             hints: [
@@ -1483,7 +1483,7 @@ export const physEnergy: Topic = {
               "= 12.5 J (1 mark)",
               "Work done against sand = KE = F × d (1 mark)",
               "F = 12.5 / 0.05 (1 mark)",
-              "F = 250 N (1 mark)",
+              "F = 250 N (allow 260 N if the 0.5 J of GPE lost while sinking is included) (1 mark)",
             ],
             commonError: "Confusing the fall height (1.25 m) with the sinking distance (0.05 m) when using W = Fd.",
             guideRef: "Work Done, Power and Efficiency",
@@ -1548,16 +1548,16 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bq1-09",
             question:
-              "State the seven energy stores listed in the syllabus, and for each of the following give the main store being described: (i) a stretched catapult, (ii) a hot cup of tea, (iii) a charged thundercloud. [5]",
+              "State the eight energy stores listed in the syllabus, and for each of the following give the main store being described: (i) a stretched catapult, (ii) a hot cup of tea, (iii) a charged thundercloud. [5]",
             marks: 5,
             modelAnswer:
-              "The seven stores are: kinetic, gravitational potential, chemical, elastic (strain), nuclear, internal (thermal), and electrostatic.\n\n" +
+              "The eight stores are: kinetic, gravitational potential, chemical, elastic (strain), nuclear, internal (thermal), electrostatic and magnetic.\n\n" +
               "(i) Stretched catapult → elastic (strain) store.\n" +
               "(ii) Hot cup of tea → internal (thermal) store.\n" +
               "(iii) Charged thundercloud → electrostatic store.",
             markScheme: [
               "Lists kinetic, gravitational potential (GPE), chemical and elastic (strain) stores (1 mark)",
-              "Lists nuclear, internal (thermal) and electrostatic stores (1 mark)",
+              "Lists nuclear, internal (thermal), electrostatic and magnetic stores (1 mark)",
               "(i) elastic / strain (1 mark)",
               "(ii) internal / thermal (1 mark)",
               "(iii) electrostatic (1 mark)",
@@ -1644,7 +1644,7 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bq2-02",
             question:
-              "An electric kettle is rated at 2200 W. It transfers 660 000 J of energy to heat the water during one boil.\n\n" +
+              "An electric kettle transfers energy to the water at a useful rate of 2200 W. It transfers 660 000 J of energy to heat the water during one boil.\n\n" +
               "(a) Calculate the time taken to transfer this energy. [2]\n" +
               "(b) The kettle is 88% efficient. Calculate the total electrical energy it actually consumes during the boil. [2]",
             marks: 4,
@@ -1867,7 +1867,7 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bq2-08",
             question:
-              "Electricity from a power station passes through three stages on its way to a home: the generator (efficiency 38%), the step-up/step-down transformers combined (efficiency 96%), and the transmission lines (efficiency 92%).\n\n" +
+              "Electricity from a power station passes through three stages on its way to a home: the power station (efficiency 38%), the step-up/step-down transformers combined (efficiency 96%), and the transmission lines (efficiency 92%).\n\n" +
               "(a) Calculate the overall efficiency of delivering electricity to the home. [3]\n" +
               "(b) If the fuel supplies 5.0 × 10⁹ J of chemical energy, calculate the useful electrical energy delivered to the home. [2]",
             marks: 5,

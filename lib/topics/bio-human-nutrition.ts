@@ -612,9 +612,9 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
       {
         id: "bio-human-nutrition-mcq-q01",
         question: "Which nutrient deficiency causes rickets?",
-        options: ["Vitamin C", "Vitamin D", "Iron", "Calcium"],
+        options: ["Vitamin C", "Vitamin D", "Iron", "Iodine"],
         answerIndex: 1,
-        explanation: "Vitamin D is required for calcium absorption from the gut and for bone mineralisation. Its deficiency in children leads to rickets — soft, bowed bones. Vitamin C deficiency causes scurvy; iron deficiency causes anaemia; calcium deficiency weakens bones but rickets is specifically the vitamin D deficiency disease.",
+        explanation: "Vitamin D is required for calcium absorption from the gut and for bone mineralisation. Its deficiency in children leads to rickets — soft, bowed bones. Vitamin C deficiency causes scurvy; iron deficiency causes anaemia; iodine deficiency causes goitre. (Severe calcium deficiency can also contribute to rickets, but vitamin D deficiency is the classic cause.)",
         guideRef: "Balanced Diet and Nutrients",
         difficulty: "warmup",
       },
@@ -755,7 +755,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
         question: "A student designs an experiment to investigate the effect of bile on the digestion of fat by lipase. Describe how the student should set up the experiment, identify the key variables, and explain the expected result. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Set-up: Prepare two test tubes, each containing: fat emulsion (e.g. full-fat milk), lipase solution, and a pH indicator (e.g. phenolphthalein — pink in alkaline, colourless in acid). Add a buffer to maintain starting pH at approximately 7. Test tube A also contains bile solution; test tube B contains an equal volume of water (control). Place both tubes in a water bath at 37°C (body temperature) and record the time for the indicator to change from pink to colourless (as fatty acids produced by lipase lower the pH).\n\nVariables: Independent — presence/absence of bile. Dependent — time for colour change (rate of fat digestion). Controlled — temperature, volume and concentration of lipase, fat, starting pH, volume of bile/water added.\n\nExpected result: Test tube A (with bile) will change colour faster than test tube B (without bile). Bile emulsifies fat globules into smaller droplets, greatly increasing the surface area available for lipase to act on, so digestion is faster.",
+          "Set-up: Prepare two test tubes, each containing: fat emulsion (e.g. full-fat milk), lipase solution, and a pH indicator (e.g. phenolphthalein — pink in alkaline, colourless in acid). Add sodium carbonate solution so that the mixture starts alkaline (about pH 9) and the indicator is pink. Test tube A also contains bile solution; test tube B contains an equal volume of water (control). Place both tubes in a water bath at 37°C (body temperature) and record the time for the indicator to change from pink to colourless (as fatty acids produced by lipase lower the pH).\n\nVariables: Independent — presence/absence of bile. Dependent — time for colour change (rate of fat digestion). Controlled — temperature, volume and concentration of lipase, fat, starting pH, volume of bile/water added.\n\nExpected result: Test tube A (with bile) will change colour faster than test tube B (without bile). Bile emulsifies fat globules into smaller droplets, greatly increasing the surface area available for lipase to act on, so digestion is faster.",
         markScheme: [
           "Two test tubes: one with bile, one without (water as control) / fair test",
           "Both contain lipase and fat (e.g. milk) at same concentrations",
@@ -878,10 +878,10 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Vitamin C — anaemia",
               "Iron — scurvy",
               "Vitamin D — rickets",
-              "Calcium — rickets",
+              "Calcium — scurvy",
             ],
             answerIndex: 2,
-            explanation: "Vitamin D deficiency causes rickets in children (soft bones). Vitamin C deficiency causes scurvy (bleeding gums), and iron deficiency causes anaemia — so the first two rows are swapped. Calcium deficiency weakens bones, but the named deficiency disease of soft bones in children is specifically the vitamin D disease, rickets.",
+            explanation: "Vitamin D deficiency causes rickets in children (soft bones). Vitamin C deficiency causes scurvy (bleeding gums), and iron deficiency causes anaemia — so the first two rows are swapped. Calcium deficiency weakens bones, but scurvy is caused by a lack of vitamin C, not calcium.",
             guideRef: "Balanced Diet and Nutrients",
             difficulty: "challenge",
             hints: [

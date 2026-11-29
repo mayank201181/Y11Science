@@ -648,7 +648,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         question: "Decane (C₁₀H₂₂) is cracked to give octane (C₈H₁₈) and one other product. What is that product?",
         options: ["Ethene (C₂H₄)", "Ethane (C₂H₆)", "Propene (C₃H₆)", "Methane (CH₄)"],
         answerIndex: 0,
-        explanation: "Carbon balance: 10 = 8 + 2, so the other fragment has 2 C atoms. Hydrogen balance: 22 = 18 + 4, so 4 H atoms remain — giving C₂H₄ (ethene). Ethane (C₂H₆) would require 24 H atoms total. The product of cracking is always an alkene, not an alkane.",
+        explanation: "Carbon balance: 10 = 8 + 2, so the other fragment has 2 C atoms. Hydrogen balance: 22 = 18 + 4, so 4 H atoms remain — giving C₂H₄ (ethene). Ethane (C₂H₆) would require 24 H atoms total. Cracking always produces at least one alkene; here the other product is the alkane octane.",
         guideRef: "Alkenes, Cracking and Addition Reactions",
         difficulty: "challenge",
         hints: [
@@ -707,7 +707,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         id: "chem-organic-qa-q03",
         question: "A polymer has the repeat unit shown: [–CH₂–CCl₂–]ₙ. (a) Name the type of polymerisation that produced this polymer. (b) Draw the displayed formula of the monomer. (c) Suggest one environmental problem caused by burning this polymer and explain why this problem arises. (5 marks)",
         marks: 5,
-        modelAnswer: "(a) Addition polymerisation.\n(b) The monomer is CH₂=CCl₂ (1,1-dichloroethene). Displayed formula: two carbon atoms joined by a double bond, each with two chlorine atoms on the right carbon and two hydrogen atoms on the left carbon.\n(c) When burned, the chlorine atoms in the polymer produce toxic gases such as hydrogen chloride (HCl) and potentially dioxins. This is a problem because HCl is corrosive and toxic if inhaled, and dioxins are highly toxic, persistent environmental pollutants that can cause serious health effects.",
+        modelAnswer: "(a) Addition polymerisation.\n(b) The monomer is CH₂=CCl₂ (1,1-dichloroethene). Displayed formula: two carbon atoms joined by a double bond, with two hydrogen atoms on one carbon and two chlorine atoms on the other carbon.\n(c) When burned, the chlorine atoms in the polymer produce toxic gases such as hydrogen chloride (HCl) and potentially dioxins. This is a problem because HCl is corrosive and toxic if inhaled, and dioxins are highly toxic, persistent environmental pollutants that can cause serious health effects.",
         markScheme: [
           "(a) Addition polymerisation (1 mark)",
           "(b) Monomer: CH₂=CCl₂ / 1,1-dichloroethene — must show C=C double bond (1 mark)",
@@ -853,7 +853,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "a greenhouse gas only (carbon dioxide)",
             ],
             answerIndex: 1,
-            explanation: "Incomplete combustion (limited oxygen) produces carbon monoxide, CO. CO is toxic because it binds irreversibly to haemoglobin, reducing the blood's ability to carry oxygen. It is colourless and odourless, which makes it especially dangerous.",
+            explanation: "Incomplete combustion (limited oxygen) produces carbon monoxide, CO. CO is toxic because it binds strongly to haemoglobin, reducing the blood's ability to carry oxygen. It is colourless and odourless, which makes it especially dangerous.",
             guideRef: "Homologous Series and Alkanes",
             difficulty: "core",
             hints: [
@@ -967,12 +967,12 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             question: "Which conditions are used for the catalytic cracking of long-chain alkanes?",
             options: [
               "Low temperature and high pressure",
-              "High temperature (~500 °C) with a silica/alumina catalyst",
+              "High temperature (600–700 °C) with a silica/alumina catalyst",
               "Room temperature with a nickel catalyst",
               "UV light only",
             ],
             answerIndex: 1,
-            explanation: "Catalytic cracking uses a high temperature (around 500 °C) and a catalyst such as silica or alumina to break C–C bonds in long-chain alkanes. Nickel is the catalyst for hydrogenation, not cracking, and UV light drives substitution of alkanes.",
+            explanation: "Catalytic cracking uses a high temperature (600–700 °C) and a catalyst such as silica or alumina to break C–C bonds in long-chain alkanes. Nickel is the catalyst for hydrogenation, not cracking, and UV light drives substitution of alkanes.",
             guideRef: "Alkenes, Cracking and Addition Reactions",
             difficulty: "core",
             hints: [
@@ -1152,7 +1152,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "2C₂H₅OH + 5O₂ → 4CO₂ + 6H₂O",
             ],
             answerIndex: 1,
-            explanation: "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Check O: ethanol provides 1 O, plus 3O₂ = 6 O, total 7 O on the left; right side 2CO₂ (4 O) + 3H₂O (3 O) = 7 O ✓. ‘C₂H₅OH + 2O₂ → 2CO₂ + 3H₂O’ is short of oxygen; ‘C₂H₅OH + 3O₂ → 2CO + 3H₂O’ gives CO (incomplete); ‘2C₂H₅OH + 5O₂ → 4CO₂ + 6H₂O’, though it scales, is not the simplest balanced form and is offered to test care.",
+            explanation: "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Check O: ethanol provides 1 O, plus 3O₂ = 6 O, total 7 O on the left; right side 2CO₂ (4 O) + 3H₂O (3 O) = 7 O ✓. ‘C₂H₅OH + 2O₂ → 2CO₂ + 3H₂O’ is short of oxygen; ‘C₂H₅OH + 3O₂ → 2CO + 3H₂O’ gives CO (incomplete); ‘2C₂H₅OH + 5O₂ → 4CO₂ + 6H₂O’, is not balanced: the left has 2 + 10 = 12 O but the right has 8 + 6 = 14 O (doubling the correct equation would need 6O₂).",
             guideRef: "Alcohols and Ethanol",
             difficulty: "challenge",
             hints: [
@@ -1913,7 +1913,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             marks: 4,
             modelAnswer: "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Ethanol can be made by fermentation of plant sugars, which is a renewable resource, whereas petrol comes from finite crude oil. The carbon dioxide released when ethanol burns was previously taken in by the plants during photosynthesis, so it can be closer to 'carbon neutral', helping to reduce net CO₂ emissions.",
             markScheme: [
-              "Balanced equation C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O (1 for products, 1 for balancing) (1)",
+              "Correct products CO₂ and H₂O (1)",
               "Equation fully balanced including 3O₂ (1)",
               "Ethanol can be made from renewable plant material / fermentation (1)",
               "CO₂ released was absorbed by plants / closer to carbon neutral (1)",
