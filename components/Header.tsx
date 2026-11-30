@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { useStore } from "@/lib/store";
 import { rankForStars } from "@/lib/gamify";
+import { isValidName } from "@/lib/visitor";
+import { ChangeNameLink, VisitorGreeting } from "./NameGate";
 
 const GUEST_AVATARS = ["👩‍🔬", "🧑‍🔬", "🦉", "🦊", "🚀", "🌟", "🧬", "⚗️"];
 
@@ -53,17 +55,24 @@ export function Header() {
   const [editingGuest, setEditingGuest] = useState(false);
   const [draftName, setDraftName] = useState("");
   const [draftAvatar, setDraftAvatar] = useState("👩‍🔬");
+  const [draftError, setDraftError] = useState(false);
+  const shownName = activeProfile?.name || "Learner";
   const { rank } = rankForStars(progress.stars);
   const due = dueReviews().length;
 
   function startEditGuest() {
-    setDraftName(activeProfile?.name || "Vanishree");
+    setDraftName(activeProfile?.name || "");
+    setDraftError(false);
     setDraftAvatar(activeProfile?.avatar || "👩‍🔬");
     setEditingGuest(true);
   }
 
   function saveEditGuest(e: React.FormEvent) {
     e.preventDefault();
+    if (!isValidName(draftName)) {
+      setDraftError(true);
+      return;
+    }
     updateGuestProfile(draftName, draftAvatar);
     setEditingGuest(false);
     setMenu(false);
@@ -74,6 +83,10 @@ export function Header() {
       className="sticky top-0 z-30 backdrop-blur-md border-b border-line print:hidden"
       style={{ background: "var(--header-bg)" }}
     >
+      <div className="max-w-5xl mx-auto px-3 h-6 flex items-end gap-2 sm:hidden">
+        <VisitorGreeting name={activeProfile?.name} changeable={guest} className="text-xs text-ink-soft" />
+        {guest ? <ChangeNameLink /> : null}
+      </div>
       <div className="max-w-5xl mx-auto px-3 sm:px-6 h-15 flex items-center gap-1.5 sm:gap-2.5">
         <Link href="/" className="flex items-center gap-2 font-black text-base sm:text-lg shrink-0">
           <span className="text-2xl" aria-hidden>
@@ -82,6 +95,7 @@ export function Header() {
           <span className="hidden md:inline">Y11 Science Lab</span>
           <span className="md:hidden text-sm font-extrabold">Y11 Sci</span>
         </Link>
+        <VisitorGreeting name={activeProfile?.name} changeable={guest} className="hidden sm:inline-block sm:max-w-[8rem] text-sm text-ink-soft" />
 
         <div className="flex-1" />
 
@@ -147,12 +161,10 @@ export function Header() {
             className="flex items-center gap-1.5 pl-1.5 pr-2.5 py-1 rounded-full border border-line bg-bg-soft hover:border-indigo-500 transition"
             aria-expanded={menu}
             aria-haspopup="menu"
-            title={activeProfile?.name || "Vanishree"}
+            title={shownName}
+            aria-label={`${shownName} menu`}
           >
             <span className="text-xl leading-none">{activeProfile?.avatar || "👩‍🔬"}</span>
-            <span className="hidden sm:inline max-w-[6.5rem] truncate text-xs font-extrabold">
-              {activeProfile?.name || "Vanishree"}
-            </span>
           </button>
 
           {menu && (
@@ -161,14 +173,14 @@ export function Header() {
               <div className="absolute right-0 mt-2 w-68 card p-2.5 z-40">
                 <div className="px-3 py-2">
                   <div className="flex items-center justify-between gap-2">
-                    <div className="font-bold truncate">{activeProfile?.name || "Vanishree"}</div>
+                    <div className="font-bold truncate">{shownName}</div>
                     {guest && (
                       <button
                         type="button"
                         onClick={startEditGuest}
                         className="text-xs tone-indigo underline shrink-0"
                       >
-                        Edit
+                        Change name
                       </button>
                     )}
                   </div>
@@ -184,9 +196,20 @@ export function Header() {
                     <input
                       className="input text-sm py-1.5"
                       value={draftName}
-                      onChange={(e) => setDraftName(e.target.value)}
-                      placeholder="Vanishree"
+                      onChange={(e) => {
+                        setDraftName(e.target.value);
+                        setDraftError(false);
+                      }}
+                      placeholder="e.g. Sam"
+                      maxLength={48}
+                      aria-label="Learner name"
+                      aria-invalid={draftError ? true : undefined}
                     />
+                    {draftError ? (
+                      <p role="alert" className="text-xs font-bold text-bad">
+                        Use letters only (spaces, hyphens and apostrophes are fine), up to 24 characters.
+                      </p>
+                    ) : null}
                     <div className="flex flex-wrap gap-1">
                       {GUEST_AVATARS.map((av) => (
                         <button

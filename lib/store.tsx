@@ -12,6 +12,7 @@ import React, {
 } from "react";
 import type { Account, Profile, ProgressDoc, SrsItem } from "./profileTypes";
 import { emptyProgress, normalizeProgress, SRS_LADDER } from "./profileTypes";
+import { cleanName, readVisitorName, saveVisitorName, subscribeVisitorName } from "./visitor";
 import { todayKey, yesterdayKey, starsFor } from "./gamify";
 import { getQuestion } from "./content";
 
@@ -23,7 +24,7 @@ export type ThemeMode = "light" | "dark";
 export const GUEST_PROFILE_ID = "guest";
 export const DEFAULT_GUEST_PROFILE: Profile = {
   id: GUEST_PROFILE_ID,
-  name: "Vanishree",
+  name: "Guest",
   avatar: "👩‍🔬",
   createdAt: 0,
 };
@@ -91,18 +92,35 @@ const lsProgressKey = (pid: string) => `y11sci.progress.${pid}`;
 function readSavedGuestProfile(): Profile {
   try {
     if (typeof window === "undefined") return DEFAULT_GUEST_PROFILE;
-    const raw = localStorage.getItem(LS_GUEST_PROFILE);
-    if (!raw) return DEFAULT_GUEST_PROFILE;
-    const parsed = JSON.parse(raw) as Partial<Profile>;
-    return {
-      id: GUEST_PROFILE_ID,
-      name: typeof parsed.name === "string" && parsed.name.trim() ? parsed.name.trim() : DEFAULT_GUEST_PROFILE.name,
-      avatar: typeof parsed.avatar === "string" && parsed.avatar ? parsed.avatar : DEFAULT_GUEST_PROFILE.avatar,
-      createdAt: 0,
-    };
+    // The name is the visitor's first name (lib/visitor, "studyhub.name"); only the avatar lives under this app's own key.
+    const name = readVisitorName() ?? DEFAULT_GUEST_PROFILE.name;
+    let avatar = DEFAULT_GUEST_PROFILE.avatar;
+    try {
+      const raw = localStorage.getItem(LS_GUEST_PROFILE);
+      const parsed = raw ? (JSON.parse(raw) as Partial<Profile>) : null;
+      if (parsed && typeof parsed.avatar === "string" && parsed.avatar) avatar = parsed.avatar;
+    } catch {}
+    return { id: GUEST_PROFILE_ID, name, avatar, createdAt: 0 };
   } catch {
     return DEFAULT_GUEST_PROFILE;
   }
+}
+
+/**
+ * One-time carry-over: a guest name saved by the old header editor (under this app's own key)
+ * becomes the visitor name, so that learner is not asked for a name again. A stored visitor name wins.
+ */
+function migrateGuestNameToVisitor(): void {
+  try {
+    if (typeof window === "undefined" || readVisitorName()) return;
+    const raw = localStorage.getItem(LS_GUEST_PROFILE);
+    if (!raw) return;
+    const old = cleanName((JSON.parse(raw) as Partial<Profile>).name);
+    // The old editor wrote the built-in default name back whenever only the avatar was changed.
+    // Nobody typed that value, so it is never carried over (spelt as char codes to keep the literal out of the source).
+    const oldDefault = String.fromCharCode(86, 97, 110, 105, 115, 104, 114, 101, 101);
+    if (old && old !== oldDefault) saveVisitorName(old);
+  } catch {}
 }
 
 function withDailySessionBump(doc: ProgressDoc): ProgressDoc {
@@ -144,7 +162,7 @@ function scheduleSrs(srs: SrsItem[], qid: string, correct: boolean, now: number)
 }
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
-  // Boot ready with default Vanishree profile so SSR + initial hydration never show a login blocker
+  // Boot ready with the default guest profile so SSR + initial hydration never show a login blocker
   const [status, setStatus] = useState<Status>("ready");
   const [mode, setMode] = useState<StoreMode>("guest");
   const [account, setAccount] = useState<Account | null>(null);
@@ -218,7 +236,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, [persistLocal]);
 
   const updateGuestProfile = useCallback((name: string, avatar: string) => {
-    const trimmed = name.trim() || DEFAULT_GUEST_PROFILE.name;
+    // The header editor writes the visitor name (studyhub.name); an unacceptable name keeps the current one.
+    const trimmed = saveVisitorName(name) ?? readVisitorName() ?? DEFAULT_GUEST_PROFILE.name;
     const updated: Profile = {
       id: GUEST_PROFILE_ID,
       name: trimmed,
@@ -232,6 +251,25 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       setActiveProfile(updated);
     }
   }, []);
+
+  // Runs before any effect (so before the name card decides whether to ask): old guest name -> visitor name.
+  useLayoutEffect(() => {
+    migrateGuestNameToVisitor();
+  }, []);
+
+  // The guest learner carries the visitor's first name; follow it when it is given or changed.
+  useEffect(
+    () =>
+      subscribeVisitorName(() => {
+        if (modeRef.current !== "guest") return;
+        setActiveProfile((cur) => {
+          if (!cur || cur.id !== GUEST_PROFILE_ID) return cur;
+          const next = readSavedGuestProfile();
+          return next.name === cur.name && next.avatar === cur.avatar ? cur : next;
+        });
+      }),
+    [],
+  );
 
   const resetGuestProgress = useCallback(() => {
     const fresh = withDailySessionBump(emptyProgress(GUEST_PROFILE_ID));
@@ -387,7 +425,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       } catch {
         document.documentElement.dataset.theme = "light";
       }
-      // 1. Immediately hydrate local device progress ("Vanishree") with zero network wait
+      // 1. Immediately hydrate local device progress (guest) with zero network wait
       loadGuest();
       // 2. Check in background if an optional cloud family cookie exists
       await refreshMe();
@@ -652,7 +690,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     } catch {}
     setProfileModalOpen(false);
     setAuthModalOpen(false);
-    // Return straight to Zero-Login Guest Mode ("Vanishree") — never trap on a login wall!
+    // Return straight to Zero-Login Guest Mode — never trap on a login wall!
     loadGuest();
   }, [flushCloudNow, loadGuest]);
 

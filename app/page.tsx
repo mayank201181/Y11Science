@@ -82,7 +82,7 @@ export default function Home() {
         <div className="relative z-10">
           <div className="flex items-center justify-between gap-2 flex-wrap">
             <p className="text-ink-soft font-semibold">
-              Hi {activeProfile?.name || "Vanishree"} 👋
+              Hi {activeProfile?.name || "there"} 👋
             </p>
             <span className="chip text-[0.7rem]">
               {guest ? "💾 Saved automatically on this device" : "☁️ Cloud synced"}

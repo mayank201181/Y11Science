@@ -45,7 +45,7 @@ export function AuthGate() {
           <div className="text-4xl">☁️</div>
           <h2 className="text-2xl font-black mt-2">Optional Cloud Sync</h2>
           <p className="text-xs text-ink-soft mt-1">
-            Progress for <strong>{activeProfile?.name || "Vanishree"}</strong> is already saved
+            Progress for <strong>{activeProfile?.name || "you"}</strong> is already saved
             automatically on this device. Sign in only if you want cross-device family sync.
           </p>
         </div>
@@ -75,7 +75,7 @@ export function AuthGate() {
               className="input mt-1"
               value={familyName}
               onChange={(e) => setFamilyName(e.target.value)}
-              placeholder="e.g. The Rawat Family"
+              placeholder="e.g. The Tan Family"
               autoComplete="username"
             />
           </div>

@@ -192,7 +192,7 @@ function TopicPageContent({
         </div>
       </header>
 
-      {/* Top Marks-Saver Callout so Vanishree immediately sees #1 Edexcel trap on every topic */}
+      {/* Top Marks-Saver Callout so the learner immediately sees #1 Edexcel trap on every topic */}
       {tab !== "memory" && tab !== "cram" && topTrap && vault && (
         <div className="card p-4 border-emerald-500/35 space-y-2.5 print:hidden">
           <div className="flex items-center justify-between gap-2 flex-wrap">

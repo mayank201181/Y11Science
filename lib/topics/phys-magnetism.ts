@@ -206,7 +206,7 @@ The strength of an electromagnet can be increased by:
 
 Hold the three fingers mutually perpendicular.
 
-**Factors affecting the size of the force** (F = BIL):
+**Factors affecting the size of the force** (summarised by F = BIL — extension only: this equation is not on the 4PH1 equation list; the exam asks how the force changes with the field and the current):
 - **Magnetic flux density B** (T): stronger field → larger force.
 - **Current I** (A): larger current → larger force.
 - **Length L** (m) of conductor in the field: longer conductor → larger force.
@@ -272,7 +272,7 @@ Without the commutator, the coil would oscillate back and forth instead of spinn
         },
       ],
       keyPoints: [
-        "Motor effect: a current-carrying conductor in a magnetic field experiences a force F = BIL.",
+        "Motor effect: a current-carrying conductor in a magnetic field experiences a force (F = BIL is extension only — not on the 4PH1 equation list).",
         "Fleming's Left-Hand Rule: First finger = Field; seCond finger = Current; thuMb = Motion.",
         "Force is maximum when current is perpendicular to field; zero when parallel.",
         "The split-ring commutator reverses current every half-turn to maintain continuous rotation.",
@@ -446,7 +446,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
       "The field around a straight wire is concentric circles; the right-hand grip rule (thumb = current, fingers = field) gives its direction.",
       "Solenoid end rule: viewed end-on, anticlockwise current = N pole, clockwise current = S pole.",
       "Electromagnet strength increases with more current, more turns, or a soft-iron core.",
-      "Motor effect force: F = BIL (maximum when conductor is perpendicular to field; zero when parallel).",
+      "Motor effect force (extension equation, not on the 4PH1 equation list): F = BIL (maximum when conductor is perpendicular to field; zero when parallel).",
       "Fleming's Left-Hand Rule: First finger = Field; seCond finger = Current; thuMb = Motion.",
       "The split-ring commutator in a d.c. motor reverses the current every half-turn to maintain continuous rotation.",
       "A d.c. motor's torque is maximum when the coil's plane is parallel to the field, and zero at the dead-centre (plane perpendicular to field).",
@@ -465,7 +465,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
       { front: "What is Lenz's Law?", back: "The induced current always flows in a direction that opposes the change in flux that caused it. It is a consequence of energy conservation." },
       { front: "How does a split-ring commutator make a d.c. motor work?", back: "It reverses the current through the coil every half-turn so the torque always acts in the same rotational direction, maintaining continuous rotation." },
       { front: "What is the ideal transformer power equation?", back: "Vp × Ip = Vs × Is (input power equals output power for an ideal transformer)." },
-      { front: "What is the motor effect?", back: "The force experienced by a current-carrying conductor placed in a magnetic field. Described by F = BIL." },
+      { front: "What is the motor effect?", back: "The force experienced by a current-carrying conductor placed in a magnetic field. 4PH1 asks for its direction (left-hand rule) and how field strength and current change its size; F = BIL is extension only." },
       { front: "Why is soft iron used for electromagnet cores?", back: "Soft iron has high magnetic permeability (amplifies the field greatly) and low coercivity (easily demagnetised when the current stops)." },
       { front: "What is electromagnetic induction?", back: "The production of an e.m.f. (and current, if the circuit is complete) when the magnetic flux through a conductor changes." },
       { front: "Why is electrical power transmitted at high voltage?", back: "High voltage → low current for the same power (P = VI). Lower current → much less power wasted as heat in the cables (P_loss = I²R)." },

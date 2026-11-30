@@ -924,7 +924,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             options: ["Incisor", "Canine", "Premolar", "Molar"],
             answerIndex: 0,
             explanation: "Incisors are the flat, chisel-shaped teeth at the front of the mouth, adapted for cutting and biting. Canines are pointed, for tearing; premolars and molars are broad with cusps, for grinding and crushing.",
-            guideRef: "Teeth and Dental Health",
+            guideRef: "Teeth and Mechanical Digestion (Extension Context)",
             difficulty: "warmup",
           },
           {
@@ -1451,7 +1451,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             ],
             answerIndex: 1,
             explanation: "Bacteria in plaque produce acid for a period of time after each exposure to sugar. Snacking frequently means repeated acid attacks with little recovery time, so enamel demineralises faster. Sugar itself is not acidic; the damage is from bacterial acid, not mechanical wear.",
-            guideRef: "Teeth and Dental Health",
+            guideRef: "Teeth and Mechanical Digestion (Extension Context)",
             difficulty: "challenge",
             hints: [
               "It is bacteria, not the sugar itself, that produce the acid.",
@@ -1799,7 +1799,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             ],
             commonError:
               "Giving the same function ('chewing') for all teeth. Distinguish cutting (incisor), tearing (canine), and grinding (premolar/molar).",
-            guideRef: "Teeth and Dental Health",
+            guideRef: "Teeth and Mechanical Digestion (Extension Context)",
             difficulty: "warmup",
           },
           {
@@ -1816,7 +1816,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             ],
             commonError:
               "Swapping enamel and dentine, or saying enamel contains the nerves. The nerves and blood vessels are in the pulp cavity.",
-            guideRef: "Teeth and Dental Health",
+            guideRef: "Teeth and Mechanical Digestion (Extension Context)",
             difficulty: "core",
             hints: [
               "Work from the outside in: hardest layer first.",
@@ -1838,7 +1838,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             ],
             commonError:
               "Saying sugar itself dissolves the enamel — it is the acid made by bacteria from the sugar that dissolves enamel.",
-            guideRef: "Teeth and Dental Health",
+            guideRef: "Teeth and Mechanical Digestion (Extension Context)",
             difficulty: "core",
             hints: [
               "What do the bacteria in plaque feed on?",
@@ -1859,7 +1859,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             ],
             commonError:
               "Just listing actions ('brush teeth') without explaining how each reduces decay.",
-            guideRef: "Teeth and Dental Health",
+            guideRef: "Teeth and Mechanical Digestion (Extension Context)",
             difficulty: "core",
             hints: [
               "Think: strengthen enamel, remove bacteria, cut their food supply.",

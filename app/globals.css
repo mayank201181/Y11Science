@@ -21,6 +21,13 @@
   --color-warn: #d97706;
   --color-bad: #e11d48;
 
+  /* Aliases used by the shared name card (components/NameGate.tsx) */
+  --color-surface: var(--color-card);
+  --color-surface-2: var(--color-bg-soft);
+  --color-ink-2: var(--color-ink-soft);
+  --color-brand: #6366f1;
+  --color-brand-ink: #ffffff;
+
   --font-sans: var(--font-app), ui-sans-serif, system-ui, sans-serif;
 }
 

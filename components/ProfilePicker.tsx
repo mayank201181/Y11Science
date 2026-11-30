@@ -125,7 +125,7 @@ export function ProfilePicker() {
               className="input mt-1 mb-4"
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder="e.g. Vanishree"
+              placeholder="e.g. Sam"
             />
             <label className="text-sm font-semibold text-ink-soft">Pick an avatar</label>
             <div className="grid grid-cols-6 gap-2 mt-2 mb-5">

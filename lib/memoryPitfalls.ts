@@ -3719,7 +3719,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       {
         "label": "The Motor Effect and Fleming's Left-Hand Rule",
         "hook": "Use FLHR mnemonic FBI: thuMb = Force (motion), First finger = B (field), seCond finger = I (current).",
-        "detail": "Motor effect: a current-carrying conductor in a magnetic field experiences a force F = BIL."
+        "detail": "Motor effect: a current-carrying conductor in a magnetic field experiences a force (F = BIL is extension only — not on the 4PH1 equation list)."
       }
     ],
     "pitfalls": [

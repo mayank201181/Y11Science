@@ -1129,7 +1129,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             answerIndex: 1,
             explanation: "Blue = neutral; brown = live; green/yellow = earth. The old colours were black = neutral, red = live.",
             difficulty: "warmup",
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bm4-02",
@@ -1143,7 +1143,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             answerIndex: 2,
             explanation: "A fuse contains a thin wire. If current exceeds the rated value, the wire heats up and melts (blows), permanently breaking the circuit. Unlike a circuit breaker, a blown fuse must be replaced.",
             difficulty: "warmup",
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bm4-03",
@@ -1157,7 +1157,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             answerIndex: 2,
             explanation: "Class II (double-insulated) appliances have two layers of insulation and a non-conducting outer casing, so the casing cannot become live even if a fault occurs internally. No earth wire is needed.",
             difficulty: "warmup",
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bm4-04",
@@ -1175,7 +1175,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "What voltage is on the live wire?",
               "If the fuse blows in the neutral wire, is the appliance fully isolated?"
             ],
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bm4-05",
@@ -1193,7 +1193,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "What causes an imbalance between live and neutral currents?",
               "How quickly does an RCD react compared to a fuse?"
             ],
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bm4-06",
@@ -2017,7 +2017,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             ],
             commonError: "Saying the earth wire carries the normal operating current — the earth wire carries no current during normal operation.",
             difficulty: "warmup",
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bq4-02",
@@ -2031,7 +2031,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             ],
             commonError: "Saying the low current means no earth is needed — the reason is the double insulation, not the current level.",
             difficulty: "warmup",
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bq4-03",
@@ -2045,7 +2045,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             ],
             commonError: "Saying the circuit breaker has lower resistance than a fuse — both have very low resistance in normal operation.",
             difficulty: "warmup",
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bq4-04",
@@ -2149,7 +2149,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                 ]
               }
             ],
-            guideRef: "Electrical Safety"
+            guideRef: "Mains Electricity & Safety"
           },
           {
             id: "phys-electricity-bq4-08",
