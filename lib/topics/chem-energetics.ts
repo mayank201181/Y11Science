@@ -957,7 +957,7 @@ export const chemEnergetics: Topic = {
             options: [
               "Bond breaking released more energy than bond making absorbed.",
               "Bond making released more energy than bond breaking absorbed.",
-              "No bonds were broken in this reaction.",
+              "No energy was transferred during this reaction.",
               "The reaction is endothermic because energy was supplied.",
             ],
             answerIndex: 1,

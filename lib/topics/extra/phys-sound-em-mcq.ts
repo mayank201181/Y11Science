@@ -429,7 +429,7 @@ const p3Extra: MCQ[] = [
     difficulty: "warmup",
     hints: [
       "Which EM region has the lowest frequency and no significant hazard at normal levels?",
-      "Check which region covers TV broadcasting, Wi-Fi, and MRI.",
+      "Check which region covers radio and TV broadcasting and MRI.",
     ],
     strategy: "Match lowest-energy non-hazardous uses to radio waves",
   },
@@ -1230,7 +1230,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm6-01",
         question:
-          "Violent nuclear reactions occur constantly on the Sun's surface, yet people on Earth can see sunlight without ever hearing any sound from the Sun. Why?",
+          "Violent nuclear reactions occur constantly inside the Sun, yet people on Earth can see sunlight without ever hearing any sound from the Sun. Why?",
         options: [
           "Sound from the Sun is too high-pitched and falls in the ultrasound region",
           "The Earth's atmosphere reflects all incoming sound waves back into space",
