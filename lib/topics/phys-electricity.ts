@@ -380,7 +380,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
       body: `**Direct current (d.c.) vs alternating current (a.c.):**
 - **Direct current (d.c.)** flows in **one direction only**. The current is steady and the supply has a fixed positive and negative terminal. Cells and batteries provide d.c.
 - **Alternating current (a.c.)** repeatedly **reverses direction**, many times per second. On a graph it is a wave that goes positive then negative. Generators and the mains supply provide a.c.
-- The UK/Singapore mains is about **230 V a.c. at a frequency of 50 Hz** (it reverses 50 times each second). Mains supplies are a.c. because a.c. voltages are easy to step up and down with transformers for efficient transmission.
+- The UK/Singapore mains is about **230 V a.c. at a frequency of 50 Hz** (50 complete cycles each second, so the direction reverses 100 times a second). Mains supplies are a.c. because a.c. voltages are easy to step up and down with transformers for efficient transmission.
 
 **Mains electricity** (230 V a.c. in the UK/Singapore) is lethal, so several safety features are used.
 

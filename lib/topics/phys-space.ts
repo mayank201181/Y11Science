@@ -243,7 +243,7 @@ export const physSpace: Topic = {
         problem:
           "The Sun is currently converting about 4 million tonnes of mass into energy every second. Even so, it will remain on the main sequence for billions more years. How can this be consistent? Estimate roughly how long the Sun's hydrogen fuel supply might last.",
         idea:
-          "The Sun's mass is about 2 × 10³⁰ kg, and ~10% is available for fusion in the core. At 4 × 10⁹ kg/s converted: time ≈ (0.1 × 2 × 10³⁰) / (4 × 10⁹) ≈ 5 × 10¹⁸ s ≈ 150 billion years. (The real figure is ~10 billion years because only ~0.7% of fused hydrogen mass becomes energy, not 100%.) The key insight: stars are enormously massive, so even a huge rate of consumption is sustainable for billions of years.",
+          "The Sun's mass is about 2 × 10³⁰ kg, and ~10% is available for fusion in the core. At 4 × 10⁹ kg/s converted: time ≈ (0.1 × 2 × 10³⁰) / (4 × 10⁹) ≈ 5 × 10¹⁹ s ≈ 1600 billion years — if all of that hydrogen mass became energy. In fact only ~0.7% of the fused hydrogen mass becomes energy, so the real figure is about 0.007 × 5 × 10¹⁹ s ≈ 3.5 × 10¹⁷ s ≈ 10 billion years. The key insight: stars are enormously massive, so even a huge rate of consumption is sustainable for billions of years.",
       },
       thinkDeeper:
         "Heavy elements such as iron, gold, and carbon are forged inside massive stars and scattered by supernovae. This means every atom of iron in your blood was made inside a star that exploded before our Solar System formed. How does this change your understanding of the connection between the life cycles of stars and life on Earth?",

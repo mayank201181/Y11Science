@@ -60,7 +60,7 @@ Mᵣ(H₂O) = 2(1) + 16 = 18
 Mᵣ(CaCO₃) = 40 + 12 + 3(16) = 100
 Mᵣ(Al₂(SO₄)₃) = 2(27) + 3(32 + 4×16) = 54 + 288 = 342
 
-The **mole (mol)** is the SI unit of amount of substance. One mole contains exactly 6.02 × 10²³ particles (the **Avogadro constant, Nₐ**). This number was chosen so that the molar mass of any substance in g/mol numerically equals its Mᵣ — a convenient bridge between the invisible atomic world and the measurable macro world.
+The **mole (mol)** is the SI unit of amount of substance. One mole contains 6.02 × 10²³ particles (to 3 significant figures) (the **Avogadro constant, Nₐ**). This number was chosen so that the molar mass of any substance in g/mol numerically equals its Mᵣ — a convenient bridge between the invisible atomic world and the measurable macro world.
 
 **Molar mass (M):** the mass of one mole of a substance, in g/mol. M numerically equals Mᵣ (e.g. M(H₂O) = 18 g/mol).
 
@@ -99,7 +99,7 @@ Rearranged: m = n × M and M = m / n.`,
           "n = m/M = 2.24/56 = 0.04 mol. For 6.02×10²³ atoms: that is exactly 1 mol, so mass = 1 × 56 = 56 g. The mole is the chemist's 'dozen' — a counting unit chosen to link atom masses to gram-scale measurements.",
       },
       whyItWorks:
-        "Aᵣ is defined relative to ¹²C = 12. So the mass of one ¹²C atom is 12 u (atomic mass units). The Avogadro constant is defined such that 12 g of ¹²C contains exactly Nₐ atoms — meaning 1 g = 1/Nₐ × (1 u × Nₐ) = 1 u × Nₐ. This makes the molar mass in g/mol numerically equal to Mᵣ in u, a deliberate design feature of the SI mole.",
+        "Aᵣ is defined relative to ¹²C = 12. So the mass of one ¹²C atom is 12 u (atomic mass units). The Avogadro constant is defined such that 12 g of ¹²C contains exactly Nₐ atoms — meaning 1 g = Nₐ × 1 u. This makes the molar mass in g/mol numerically equal to Mᵣ in u, a deliberate design feature of the SI mole.",
       keyPoints: [
         "Aᵣ is dimensionless; read it from the periodic table.",
         "Mᵣ = sum of all Aᵣ values in the formula (count brackets and subscripts carefully).",

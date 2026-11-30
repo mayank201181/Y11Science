@@ -43,12 +43,12 @@ Phloem is composed of living **sieve tube elements** connected end-to-end throug
   <!-- 6 vascular bundles arranged in a ring -->
   <!-- bundle 1 top -->
   <ellipse cx="160" cy="30" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>
-  <ellipse cx="160" cy="27" rx="7" ry="5" fill="#38bdf8"/>
-  <ellipse cx="160" cy="33" rx="7" ry="4" fill="#34d399"/>
+  <ellipse cx="160" cy="33" rx="7" ry="5" fill="#38bdf8"/>
+  <ellipse cx="160" cy="27" rx="7" ry="4" fill="#34d399"/>
   <!-- bundle 2 top-right -->
   <ellipse cx="228" cy="57" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(60 228 57)"/>
-  <ellipse cx="231" cy="53" rx="7" ry="5" fill="#38bdf8" transform="rotate(60 231 53)"/>
-  <ellipse cx="225" cy="61" rx="7" ry="4" fill="#34d399" transform="rotate(60 225 61)"/>
+  <ellipse cx="225" cy="61" rx="7" ry="5" fill="#38bdf8" transform="rotate(60 225 61)"/>
+  <ellipse cx="231" cy="53" rx="7" ry="4" fill="#34d399" transform="rotate(60 231 53)"/>
   <!-- bundle 3 bottom-right -->
   <ellipse cx="228" cy="143" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(-60 228 143)"/>
   <ellipse cx="225" cy="139" rx="7" ry="5" fill="#38bdf8" transform="rotate(-60 225 139)"/>
@@ -63,8 +63,8 @@ Phloem is composed of living **sieve tube elements** connected end-to-end throug
   <ellipse cx="89" cy="147" rx="7" ry="4" fill="#34d399" transform="rotate(60 89 147)"/>
   <!-- bundle 6 top-left -->
   <ellipse cx="92" cy="57" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(-60 92 57)"/>
-  <ellipse cx="89" cy="53" rx="7" ry="5" fill="#38bdf8" transform="rotate(-60 89 53)"/>
-  <ellipse cx="95" cy="61" rx="7" ry="4" fill="#34d399" transform="rotate(-60 95 61)"/>
+  <ellipse cx="95" cy="61" rx="7" ry="5" fill="#38bdf8" transform="rotate(-60 95 61)"/>
+  <ellipse cx="89" cy="53" rx="7" ry="4" fill="#34d399" transform="rotate(-60 89 53)"/>
   <!-- legend -->
   <rect x="8" y="8" width="12" height="8" fill="#38bdf8" rx="1"/>
   <text x="23" y="16" fill="#38bdf8" font-size="9">Xylem (inner)</text>
@@ -291,11 +291,11 @@ Remember: increased **leaf surface area** and a **thin cuticle** also increase t
         "Higher humidity → smaller water vapour gradient → decreased transpiration rate.",
         "Higher wind speed → removes boundary layer → increased transpiration rate.",
         "Higher light intensity → stomata open → increased transpiration rate.",
-        "All four factors act by altering the concentration gradient of water vapour across the stomata.",
+        "Temperature, humidity and wind act by altering the water vapour concentration gradient; light acts by opening the stomata.",
       ],
       discovery: {
         problem: "On a hot, sunny, windy afternoon, a plant loses water much faster than on a cool, still, overcast morning. List all four environmental factors at play and predict how changing each one independently would affect transpiration rate. Which single factor do you think has the largest effect — and how would you test this?",
-        idea: "Each factor works by altering either (a) how fast water evaporates inside the leaf (temperature) or (b) how steep the water vapour concentration gradient is across the stomata (humidity, wind, light). You can test one factor at a time using a potometer while controlling all others — a classic investigation.",
+        idea: "Each factor works by altering either (a) how fast water evaporates inside the leaf (temperature) or (b) how steep the water vapour concentration gradient is across the stomata (humidity, wind), while light acts by opening the stomata. You can test one factor at a time using a potometer while controlling all others — a classic investigation.",
       },
       whyItWorks: "Diffusion rate depends on the concentration gradient, temperature (kinetic energy), and path length. Every environmental factor that increases the gradient or kinetic energy speeds up diffusion of water vapour through stomata. This is Fick's law applied to transpiration: rate ∝ surface area × concentration difference / diffusion distance.",
       strategies: ["Control variables", "Identify the gradient", "Apply Fick's Law"],
@@ -343,8 +343,8 @@ A shoot in still air moves the bubble 20 mm in 5 min. In a breeze it moves 50 mm
       body: `These two words sound alike and both involve transport in plants, but they describe completely different processes in different tissues. Examiners frequently set questions that test whether you can keep them apart.
 
 **Transpiration**
-- Movement of **water** (and dissolved mineral ions)
-- Occurs in the **xylem** (dead, hollow, lignified vessels)
+- Loss of **water vapour** from the leaves; this pulls water (and dissolved mineral ions) up the plant in the **transpiration stream**
+- The transpiration stream flows in the **xylem** (dead, hollow, lignified vessels)
 - Always **upward only** — from roots to leaves
 - A **passive** process — driven by evaporation of water from the leaves; no energy from the plant is needed
 - Loses water vapour to the atmosphere through the **stomata**
@@ -356,7 +356,7 @@ A shoot in still air moves the bubble 20 mm in 5 min. In a breeze it moves 50 mm
 - Movement is from a **source** (where the solute is made or stored, e.g. a photosynthesising leaf) to a **sink** (where it is used or stored, e.g. a growing root tip, fruit or storage organ)
 - Requires **energy (ATP)** for active loading of sucrose into the phloem — it is an active process
 
-A quick test: if a question is about *water* moving *up* in *dead* tubes, it is transpiration (xylem). If it is about *sugar* moving in *either* direction in *living* tubes, it is translocation (phloem).
+A quick test: if a question is about *water* moving *up* in *dead* tubes, it is the transpiration stream (xylem). If it is about *sugar* moving in *either* direction in *living* tubes, it is translocation (phloem).
 
 Note that the same plant carries out both at once: water travels up the xylem in the transpiration stream while sucrose travels through the neighbouring phloem in translocation.`,
       diagrams: [
@@ -637,7 +637,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
           "Cells lose turgor (turgidity) / become flaccid due to water loss [1]",
           "Guard cells become flaccid → stomata close → reduces water vapour loss [1]",
         ],
-        commonError: "Students often describe guard cells 'pumping water out' to close stomata. In fact, guard cells passively lose water by osmosis when they become more concentrated, or when K⁺ ions leave — stomatal closure is the result of guard cells losing turgor, not active pumping of water.",
+        commonError: "Students often describe guard cells 'pumping water out' to close stomata. In fact, guard cells passively lose water by osmosis when surrounding cells have a lower water potential, or when K⁺ ions leave — stomatal closure is the result of guard cells losing turgor, not active pumping of water.",
         guideRef: "Transpiration — Loss of Water Vapour",
         difficulty: "core",
         hints: [

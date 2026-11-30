@@ -247,7 +247,7 @@ The order of the bases along a strand is a code — a **gene** is a length of DN
         idea: "Because the bases pair in a fixed, complementary way — A always bonds to T, and C always bonds to G — every adenine on one strand must have a thymine opposite it, and every cytosine must have a guanine opposite it. So the totals of A and T are forced to be equal, as are C and G. This pairing rule (discovered by Watson, Crick, Franklin and Wilkins) is the key to how DNA stores and copies information.",
       },
       whyItWorks: "Complementary base pairing works because each base has a shape and bonding pattern that fits only its partner: A and T form two hydrogen bonds together, while C and G form three. A simply cannot bond stably with C or G. This 'shape-fit' is why the pairing is always A-T and C-G, and why each strand can act as a perfect template to rebuild the other when DNA is copied.",
-      thinkDeeper: "If one strand of a DNA molecule is 30% adenine, what percentage of the WHOLE double-stranded molecule is guanine? (Hint: work out thymine first, then what's left for C and G, then split it.)",
+      thinkDeeper: "If 30% of the bases in a WHOLE double-stranded DNA molecule are adenine, what percentage are guanine? (Hint: work out thymine first, then what's left for C and G, then split it.)",
       strategies: ["For any base-pairing question, write the partner under each base using A-T and C-G, one base at a time."],
     },
 
@@ -376,7 +376,7 @@ Good experimental design requires:
 
 **Fats — structure determines function**
 - Long, non-polar hydrocarbon tails make fats **hydrophobic** (water-repelling) → ideal for waterproofing (waxy cuticle) and for forming the bilayer of cell membranes (phospholipids).
-- High H:C ratio means more chemical energy per gram than carbohydrates → ideal long-term energy store.
+- A high proportion of C–H bonds (and very little oxygen) means more chemical energy per gram than carbohydrates → ideal long-term energy store.
 - Layer under skin (subcutaneous fat) acts as thermal insulation.
 
 **Challenge connection**: The fact that cellulose cannot be digested by human gut enzymes but *can* be fermented by gut bacteria illustrates how molecular structure shapes entire ecological relationships — humans depend on bacterial enzymes to access some nutritional value from plant material.`,

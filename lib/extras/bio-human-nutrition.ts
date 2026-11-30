@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   topicId: "bio-human-nutrition",
 
   hook:
-    "Your small intestine, if spread flat, would cover half a tennis court — all that surface area exists for one purpose: absorbing the nutrients that every cell in your body depends on. The digestive system is essentially a 9-metre-long chemical factory running 24 hours a day.",
+    "Your small intestine, if spread flat, would cover roughly 30 m² (about half a badminton court) — all that surface area exists for one purpose: absorbing the nutrients that every cell in your body depends on. The digestive system is essentially a 9-metre-long chemical factory running 24 hours a day.",
 
   didYouKnow: [
     "The lining of the small intestine is replaced entirely roughly every 2–4 days — one of the fastest cell-renewal rates in the human body, because the cells are constantly battered by digestive enzymes.",

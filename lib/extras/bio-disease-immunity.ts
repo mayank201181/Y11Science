@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "A single B-lymphocyte can produce up to 2,000 antibody molecules every second once it has been activated by an antigen.",
     "The influenza virus mutates its surface proteins so rapidly that last year's antibodies often cannot recognise this year's strain — which is why the flu vaccine must be reformulated annually.",
     "Vaccination wiped out smallpox globally by 1980; the virus now exists only in two secure laboratories, making it the first human disease ever deliberately eradicated.",
-    "Phagocytes can engulf bacteria that are many times their own diameter. After 'eating' a pathogen, they display fragments of it on their surface — effectively becoming a wanted poster for the rest of the immune system.",
+    "Phagocytes are much larger than bacteria and can engulf many of them, one after another. After 'eating' a pathogen, they display fragments of it on their surface — effectively becoming a wanted poster for the rest of the immune system.",
     "Memory B and T cells can survive for 70+ years in your bone marrow and lymph nodes, meaning some elderly people today still carry immunity to the 1918 influenza pandemic strain from childhood exposure.",
     "Monoclonal antibodies — identical antibodies grown from a single B-cell clone — are used in pregnancy tests, COVID lateral-flow tests, and targeted cancer therapies, all based on the same lock-and-key principle."
   ],
@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
         "Paper discs cut from filter paper (about 6 mm diameter)",
         "Common household antiseptics: diluted TCP, diluted Dettol, diluted lemon juice (natural acid)",
         "Sticky tape and marker pen",
-        "Incubator or warm place (25–30 °C) — NOT above 30 °C to avoid culturing human pathogens"
+        "A warm place at room temperature (20–25 °C) — NOT above 25 °C, to avoid culturing human pathogens"
       ],
       steps: [
         "Label the base of each agar plate with your name, date, and the substances you will test.",

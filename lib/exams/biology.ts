@@ -10,7 +10,7 @@ export const biologyExam: ComprehensiveExam = {
       id: "exam-biology-mcq-1",
       title: "Mock Exam — MCQ Paper 1",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE Biology 0610 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions spanning the full Edexcel International GCSE Biology (4BI1) specification. Allow 45 minutes.",
       questions: [
         {
           id: "exam-biology-mcq-p1-01",
@@ -85,7 +85,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p1-06",
           question:
-            "Which mineral ion deficiency in a plant causes yellowing of the leaves (chlorosis)?",
+            "Which mineral ion is needed to make chlorophyll, so that a deficiency causes yellowing of the leaves (chlorosis)?",
           options: ["Nitrate", "Magnesium", "Phosphate", "Potassium"],
           answerIndex: 1,
           explanation:
@@ -379,7 +379,7 @@ export const biologyExam: ComprehensiveExam = {
       id: "exam-biology-mcq-2",
       title: "Mock Exam — MCQ Paper 2",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE Biology 0610 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions spanning the full Edexcel International GCSE Biology (4BI1) specification. Allow 45 minutes.",
       questions: [
         {
           id: "exam-biology-mcq-p2-01",
@@ -793,7 +793,7 @@ export const biologyExam: ComprehensiveExam = {
       id: "exam-biology-mcq-3",
       title: "Mock Exam — MCQ Paper 3",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE Biology 0610 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions spanning the full Edexcel International GCSE Biology (4BI1) specification. Allow 45 minutes.",
       questions: [
         {
           id: "exam-biology-mcq-p3-01",
@@ -1219,7 +1219,7 @@ export const biologyExam: ComprehensiveExam = {
       id: "exam-biology-mcq-4",
       title: "Mock Exam — MCQ Paper 4",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE Biology 0610 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions spanning the full Edexcel International GCSE Biology (4BI1) specification. Allow 45 minutes.",
       questions: [
         {
           id: "exam-biology-mcq-p4-01",
@@ -3012,7 +3012,7 @@ export const biologyExam: ComprehensiveExam = {
             "(b) viruses lack the bacterial structures antibiotics target [1]",
           ],
           commonError:
-            "Saying you stop the course 'once you feel better' is fine - the more resistant bacteria may still be present.",
+            "Thinking it is fine to stop the course once you feel better - the more resistant bacteria may still be present.",
           difficulty: "challenge",
           hints: [
             "More antibiotic use = stronger selection for resistance.",

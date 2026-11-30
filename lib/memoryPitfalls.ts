@@ -217,7 +217,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
     ],
     "rapidChecks": [
       {
-        "q": "Explain why HCl decolourises a 1 cm³ pink agar block much faster than a 3 cm³ block.",
+        "q": "Explain why HCl decolourises a 1 cm pink agar cube much faster than a 3 cm cube.",
         "marks": "4 Marks",
         "points": [
           "1 cm cube SA:V = <strong>6:1</strong> vs 3 cm cube SA:V = <strong>2:1</strong>.",
@@ -525,7 +525,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4BI1 · Structured QA",
-        "wrong": "Many students confuse the two deficiencies. Remember: No₃⁻ → No proteins → No growth (stunted). Mg²⁺ → No chlorophyll → No green colour (yellow).",
+        "wrong": "Many students confuse the two deficiencies. Remember: NO₃⁻ → No proteins → No growth (stunted). Mg²⁺ → No chlorophyll → No green colour (yellow).",
         "verdict": "Common Exam Slip",
         "why": "Question focus: Compare the deficiency symptoms and causes of nitrate ion deficiency and magnesium ion deficiency in plants. [6]",
         "right": "nitrate ions needed for amino acid / protein synthesis; nitrate deficiency: stunted growth / small plant"
@@ -740,7 +740,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4BI1 · Structured QA",
-        "wrong": "Students often describe guard cells 'pumping water out' to close stomata. In fact, guard cells passively lose water by osmosis when they become more concentrated, or when K⁺ ions leave — stomatal closure is the result of guard cells losing turgor, not active pumping of water.",
+        "wrong": "Students often describe guard cells 'pumping water out' to close stomata. In fact, guard cells passively lose water by osmosis when neighbouring cells have a lower water potential, or after K⁺ ions leave — stomatal closure is the result of guard cells losing turgor, not active pumping of water.",
         "verdict": "Common Exam Slip",
         "why": "Question focus: Explain why plants wilt on a hot, dry, windy afternoon, and describe what happens at the stomata to limit further water ",
         "right": "High temperature / dry air / wind all increase transpiration rate (any two) [1]; Transpiration rate exceeds rate of water uptake from roots [1]"
@@ -942,7 +942,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4BI1 · Structured QA",
-        "wrong": "Students often credit 'white blood cells in the lungs' — these are part of the specific immune response, not the non-specific physical barrier described here.",
+        "wrong": "Students often credit 'white blood cells in the lungs' — the question is about the physical and chemical barriers (mucus and cilia) that stop the pathogen reaching the lungs, not about white blood cells.",
         "verdict": "Common Exam Slip",
         "why": "Question focus: Describe how the body's non-specific defences prevent a pathogen inhaled in a droplet from reaching the lungs. [4]",
         "right": "Mucus produced by goblet cells in respiratory epithelium / mucus traps pathogen (1); Cilia beat (upward / toward throat) moving mucus and trapped pathogen (1)"
@@ -1152,28 +1152,28 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "“To focus on a nearby book, the ciliary muscles relax and the suspensory ligaments contract to pull the lens fat.”",
         "verdict": "Examiner Mark-Scheme Trap",
         "why": "DOUBLE ZERO! Everything is backwards AND suspensory ligaments are non-muscular cables — they CANNOT contract!",
-        "right": "Arterioles supplying skin capillaries dilate (vasodilation), increasing blood flow through capillaries near the skin surface so more heat is transferred by radiation."
+        "right": "To focus on a near object the ciliary muscles contract, the suspensory ligaments slacken, and the elastic lens becomes fatter (more convex), refracting light more."
       },
       {
         "spec": "Edexcel 4BI1 · Triple 2.78B",
         "wrong": "“On a hot day, the kidneys secrete more ADH, which makes the proximal tubule impermeable so urine becomes concentrated.”",
         "verdict": "Examiner Mark-Scheme Trap",
         "why": "WRONG GLAND, WRONG TUBULE, WRONG PERMEABILITY! Three strikes in one sentence!",
-        "right": "Arterioles supplying skin capillaries dilate (vasodilation), increasing blood flow through capillaries near the skin surface so more heat is transferred by radiation."
+        "right": "More ADH is released by the pituitary gland; it makes the collecting duct walls more permeable to water, so more water is reabsorbed into the blood and a smaller volume of more concentrated urine is produced."
       },
       {
         "spec": "Edexcel 4BI1 · Edexcel 2.85",
         "wrong": "“Sunlight destroys all the auxin on the sunny side of the shoot, causing the shaded side to divide faster.”",
         "verdict": "Examiner Mark-Scheme Trap",
         "why": "Classic urban myth! Light doesn't 'destroy' auxin, and tropism bends stems by cell ELONGATION, not mitosis!",
-        "right": "Arterioles supplying skin capillaries dilate (vasodilation), increasing blood flow through capillaries near the skin surface so more heat is transferred by radiation."
+        "right": "Auxin accumulates on the shaded side of the shoot, where it makes the cells elongate more, so the shoot bends towards the light (positive phototropism)."
       },
       {
         "spec": "Edexcel 4BI1 · Edexcel 2.71",
         "wrong": "“Egestion of undigested dietary fibre in faeces is an example of excretion by the digestive system.”",
         "verdict": "Examiner Mark-Scheme Trap",
         "why": "TRAP TRIGGERED! Undigested cellulose never entered a body cell or took part in metabolism — that's egestion, NEVER excretion!",
-        "right": "Arterioles supplying skin capillaries dilate (vasodilation), increasing blood flow through capillaries near the skin surface so more heat is transferred by radiation."
+        "right": "Egestion is the removal of undigested food as faeces; excretion is the removal of metabolic waste made by cells, such as carbon dioxide from the lungs and urea from the kidneys."
       },
       {
         "spec": "Edexcel 4BI1 · Structured QA",
@@ -1919,7 +1919,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "Students often say 'the bonds in methane are weak' — the covalent bonds are strong; it is the forces BETWEEN molecules that are weak. The covalent bonds are not broken on boiling.",
         "verdict": "Common Exam Slip",
         "why": "Question focus: Draw a dot-and-cross diagram for a molecule of methane (CH₄) and explain why methane has a very low boiling point (−161 ",
-        "right": "Correct dot-and-cross diagram with C central and 4 H atoms / shared pairs shown correctly; No lone pairs shown on C; one or two lone pairs not shown on H (H only needs 2 electrons total)"
+        "right": "Correct dot-and-cross diagram with C central and 4 H atoms / shared pairs shown correctly; No lone pairs on C and none on H (each H has only the one shared pair, 2 electrons in total)"
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
@@ -1932,7 +1932,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "Students sometimes say 'SiO₂ has stronger bonds than H₂O' — this conflates bond strength (both have strong covalent bonds within each unit) with structure type. The key difference is giant vs. simple molecular, not bond strength per se.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Silicon(IV) oxide (SiO₂) and ice (H₂O) are both oxides that are solids at room temperature. However, SiO₂ has a melting ",
+        "why": "Question focus: Silicon(IV) oxide (SiO₂) and ice (H₂O) are both oxides that form crystalline solids. However, SiO₂ has a melting ",
         "right": "Ice / H₂O identified as a simple molecular substance; Weak intermolecular forces between H₂O molecules"
       },
       {
@@ -3001,7 +3001,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Using the time from 0 to 9 (total 9 s) as the base of one big triangle, giving ½ × 9 × 20 = 90 m — coincidentally correct here but wrong method; would fail if the peak speed occurred at a different time.",
+        "wrong": "Using the time from 0 to 9 (total 9 s) as the base of one big triangle, giving ½ × 9 × 20 = 90 m — this works only because the graph is a single triangle; it would fail if there were a constant-speed section, so find the area of each phase separately.",
         "verdict": "Common Exam Slip",
         "why": "Question focus: The velocity–time graph for an object shows a straight line from (0, 0) to (5 s, 20 m/s), then a straight line from (5 s",
         "right": "Phase 1: a = (20 − 0) / 5 (1 mark); a = 4.0 m/s² (1 mark)"
@@ -3718,7 +3718,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "label": "The Motor Effect and Fleming's Left-Hand Rule",
-        "hook": "Use FLHR mnemonic: FBI (Field-first finger, Current-seCond finger, Motion-thuMb) — same letter order as the rule.",
+        "hook": "Use FLHR mnemonic FBI: thuMb = Force (motion), First finger = B (field), seCond finger = I (current).",
         "detail": "Motor effect: a current-carrying conductor in a magnetic field experiences a force F = BIL."
       }
     ],
@@ -3922,7 +3922,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       {
         "label": "Comet Elliptical Orbit Energy & Speed (8.4–8.6)",
         "hook": "☄️ Dive In: GPE → KE = Max Speed near Sun!",
-        "detail": "Comet has a highly <strong>elliptical orbit</strong> with the Sun near one focus (not at the centre). · As comet approaches the Sun, gravitational pull increases and <strong>gravitational potential energy (GPE) transfers into kinetic energy (KE)</strong> → reaches <strong>maximum speed closest to the Sun</strong> (reversing as it moves away)."
+        "detail": "Comet has a highly <strong>elliptical orbit</strong> with the Sun at one focus (not at the centre). · As comet approaches the Sun, gravitational pull increases and <strong>gravitational potential energy (GPE) transfers into kinetic energy (KE)</strong> → reaches <strong>maximum speed closest to the Sun</strong> (reversing as it moves away)."
       },
       {
         "label": "Orbits and Gravitational Force",
@@ -4002,7 +4002,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "q": "Describe the shape of a comet's orbit around the Sun and explain using energy conservation why its speed changes.",
         "marks": "4 Marks",
         "points": [
-          "Comet has a highly <strong>elliptical orbit</strong> with the Sun near one focus (not at the centre).",
+          "Comet has a highly <strong>elliptical orbit</strong> with the Sun at one focus (not at the centre).",
           "As comet approaches the Sun, gravitational pull increases and <strong>gravitational potential energy (GPE) transfers into kinetic energy (KE)</strong> → reaches <strong>maximum speed closest to the Sun</strong> (reversing as it moves away)."
         ],
         "hook": "☄️ Dive In: GPE → KE = Max Speed near Sun!"

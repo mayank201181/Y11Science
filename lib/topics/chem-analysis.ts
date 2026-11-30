@@ -8,7 +8,7 @@ export const chemAnalysis: Topic = {
   courseOrder: 27,
   icon: "🔎",
   blurb: "Separation techniques, purity tests, ion identification, gas tests and paper chromatography.",
-  intro: "Every measurement in chemistry depends on working with pure substances and reliable tests. In this topic you will master the separation techniques used to purify mixtures, learn how purity is assessed by sharp melting and boiling points, and build a systematic toolkit of chemical tests to identify cations, anions and gases. These are exactly the skills Edexcel International GCSE 4CH1 (which places strong emphasis on separation and purification) and Cambridge IGCSE 0620 Extended examiners probe — in written papers and in the practical-skills paper (Edexcel Paper 2 / Cambridge Paper 6, Alternative to Practical).",
+  intro: "Every measurement in chemistry depends on working with pure substances and reliable tests. In this topic you will master the separation techniques used to purify mixtures, learn how purity is assessed by sharp melting and boiling points, and build a systematic toolkit of chemical tests to identify cations, anions and gases. These are exactly the skills Edexcel International GCSE 4CH1 (which places strong emphasis on separation and purification) and Cambridge IGCSE 0620 Extended examiners probe — in the written papers (Edexcel Papers 1 and 2, which include practical-skills questions) and in Cambridge Paper 6 (Alternative to Practical).",
 
   // ─────────────────────────────────────────────────────────────────────────────
   // GUIDE
@@ -19,7 +19,7 @@ export const chemAnalysis: Topic = {
       heading: "Purity and Why It Matters",
       body: `A **pure substance** contains only one type of particle (element or compound). In everyday language "pure orange juice" means unadulterated; in chemistry it has a precise, testable meaning.
 
-**Criterion 1 — Sharp melting point.** A pure solid melts at a single fixed temperature. An impure solid begins to melt below that temperature and finishes above it — it has a *depressed and broadened* melting range. The wider the range, the greater the impurity.
+**Criterion 1 — Sharp melting point.** A pure solid melts at a single fixed temperature. An impure solid begins to melt below that temperature and melts over a range of temperatures — it has a *depressed and broadened* melting range. The wider the range, the greater the impurity.
 
 **Criterion 2 — Sharp boiling point.** A pure liquid boils at a single fixed temperature at a given pressure. Dissolved impurities *raise* the boiling point (boiling point elevation).
 
@@ -105,9 +105,9 @@ The melting point is the most useful purity test because it is easy to measure p
   <rect x="185" y="62" width="8" height="72" rx="3" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
   <!-- Water in/out arrows -->
   <text x="205" y="75" font-size="9" fill="#34d399" font-family="sans-serif">water</text>
-  <text x="205" y="86" font-size="9" fill="#34d399" font-family="sans-serif">in</text>
+  <text x="205" y="86" font-size="9" fill="#34d399" font-family="sans-serif">out</text>
   <text x="205" y="130" font-size="9" fill="#34d399" font-family="sans-serif">water</text>
-  <text x="205" y="141" font-size="9" fill="#34d399" font-family="sans-serif">out</text>
+  <text x="205" y="141" font-size="9" fill="#34d399" font-family="sans-serif">in</text>
   <!-- Delivery to conical flask -->
   <path d="M189,138 Q215,155 230,148" fill="none" stroke="#38bdf8" stroke-width="2"/>
   <!-- Conical flask -->
@@ -235,7 +235,8 @@ The precipitates are metal hydroxides, e.g. Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)�
 **Aqueous ammonia (NH3) test** — produces similar hydroxide precipitates (ammonia is a weak base), but the key differences are:
 - Cu²⁺: blue precipitate initially; dissolves in **excess** NH3 to give a deep **blue solution** (tetraamminecopper(II) complex).
 - Zn²⁺: white precipitate; dissolves in excess NH3 (colourless solution).
-- Al³⁺ and Ca²⁺: white precipitate; do NOT dissolve in excess NH3.
+- Al³⁺: white precipitate; does NOT dissolve in excess NH3.
+- Ca²⁺: no precipitate (or only a very slight white precipitate).
 - Fe²⁺ and Fe³⁺: precipitates do NOT dissolve in excess NH3.
 
 **Flame test colours:**
@@ -439,7 +440,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
     mcq: [
       {
         id: "chem-analysis-mcq-q01",
-        question: "A sample of benzoic acid is tested and found to melt over the range 118–124 °C. The literature value is 122 °C. What does this suggest?",
+        question: "A sample of benzoic acid is tested and found to melt over the range 116–121 °C. The literature value is 122 °C. What does this suggest?",
         options: [
           "The sample is pure, as it melts near the literature value.",
           "The sample contains impurities, which have depressed and broadened the melting range.",
@@ -447,7 +448,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           "The melting range indicates the sample is a mixture of two pure substances with equal melting points.",
         ],
         answerIndex: 1,
-        explanation: "Impurities depress and broaden the melting range. The sample begins melting below the literature value (118 °C) and finishes above (124 °C) — classic signs of impurity. Impurities lower, not raise, the melting point of a solid.",
+        explanation: "Impurities depress and broaden the melting range. The sample begins melting well below the literature value and melts over a range (116–121 °C) — classic signs of impurity. Impurities lower, not raise, the melting point of a solid.",
         guideRef: "Purity and Why It Matters",
         difficulty: "warmup",
       },

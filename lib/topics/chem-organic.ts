@@ -122,8 +122,8 @@ This proceeds as a **free-radical chain reaction** initiated by UV splitting Cl�
 Alkanes are **fairly unreactive** under normal conditions because C–H and C–C bonds are strong and non-polar.`,
       diagrams: [
         {
-          caption: "Structural (displayed) formulae of methane, ethane and propane",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Displayed structural formulae of methane, ethane and propane showing all bonds">
+          caption: "Displayed formulae of methane and ethane",
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Displayed structural formulae of methane and ethane showing all bonds">
   <!-- Methane CH4 -->
   <text x="30" y="15" fill="#fbbf24" font-size="10" font-family="sans-serif" font-weight="bold">Methane (CH4)</text>
   <!-- central C -->
@@ -284,7 +284,7 @@ First two members:
 - Propene: C₃H₆ — H₂C=CH–CH₃
 
 **Cracking:** Long-chain alkanes from fractional distillation are in low demand (fuel oil, bitumen). Shorter chains (petrol, ethene for plastics) are in high demand. **Cracking** breaks long-chain alkanes into shorter alkanes AND alkenes using:
-- High temperature (~500 °C) and a catalyst (silica/alumina) — catalytic cracking
+- High temperature (600–700 °C) and a catalyst (silica or alumina) — catalytic cracking
 - Very high temperature with steam — steam cracking
 
 Example: C₁₀H₂₂ → C₈H₁₈ + C₂H₄ (decane → octane + ethene)
@@ -360,7 +360,7 @@ Ethanol burns cleanly and is used as a **fuel** (e.g. in Brazil mixed with petro
 The most important example for IGCSE is **ethanoic acid** (CH₃COOH) — the acid in vinegar.
 
 **Making ethanoic acid by oxidising ethanol:**
-Ethanol is **oxidised** to ethanoic acid, either by warming with an oxidising agent such as acidified potassium manganate(VII) (purple → colourless), or slowly by oxygen and bacteria in the air. This is why a bottle of wine or beer left open turns **sour** — the ethanol is oxidised to ethanoic acid.
+Ethanol is **oxidised** to ethanoic acid, either by warming with an oxidising agent such as potassium dichromate(VI) in dilute sulfuric acid (orange → green), or slowly by oxygen and bacteria in the air. This is why a bottle of wine or beer left open turns **sour** — the ethanol is oxidised to ethanoic acid.
 CH₃CH₂OH + 2[O] → CH₃COOH + H₂O
 
 Ethanoic acid is a **weak acid**: it partially ionises in water.
@@ -448,8 +448,8 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
   <circle cx="91" cy="65" r="9" fill="#38bdf8"/>
   <text x="87" y="69" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
   <!-- H atoms on monomer 1 -->
-  <text x="48" y="53" fill="#34d399" font-size="8" font-family="sans-serif">H H</text>
-  <text x="48" y="82" fill="#34d399" font-size="8" font-family="sans-serif">H H</text>
+  <text x="57" y="53" fill="#34d399" font-size="8" font-family="sans-serif">H</text><text x="88" y="53" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="57" y="82" fill="#34d399" font-size="8" font-family="sans-serif">H</text><text x="88" y="82" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
   <line x1="60" y1="56" x2="60" y2="56" stroke="#eef0ff" stroke-width="1"/>
   <line x1="91" y1="56" x2="91" y2="56" stroke="#eef0ff" stroke-width="1"/>
 
@@ -478,10 +478,10 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
   <circle cx="109" cy="166" r="9" fill="#38bdf8"/>
   <text x="105" y="170" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
   <!-- H labels -->
-  <text x="60" y="155" fill="#34d399" font-size="8" font-family="sans-serif">H H</text>
-  <text x="60" y="182" fill="#34d399" font-size="8" font-family="sans-serif">H H</text>
-  <text x="100" y="155" fill="#34d399" font-size="8" font-family="sans-serif">H H</text>
-  <text x="100" y="182" fill="#34d399" font-size="8" font-family="sans-serif">H H</text>
+  <text x="65" y="155" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="65" y="182" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="106" y="155" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="106" y="182" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
 
   <!-- right bracket -->
   <line x1="118" y1="148" x2="118" y2="185" stroke="#eef0ff" stroke-width="2"/>
@@ -536,7 +536,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
       { front: "General formula of alkanes", back: "CₙH₂ₙ₊₂ (e.g. methane CH₄, ethane C₂H₆)" },
       { front: "General formula of alkenes", back: "CₙH₂ₙ (e.g. ethene C₂H₄, propene C₃H₆)" },
       { front: "Test for a C=C double bond (alkene)", back: "Add bromine water: decolourises from orange/brown to colourless" },
-      { front: "Conditions for cracking alkanes", back: "High temperature (~500 °C) with silica/alumina catalyst (catalytic cracking) OR steam cracking at very high temperature" },
+      { front: "Conditions for cracking alkanes", back: "High temperature (600–700 °C) with silica or alumina catalyst (catalytic cracking) OR steam cracking at very high temperature" },
       { front: "Products of complete combustion of a hydrocarbon", back: "Carbon dioxide (CO₂) + water (H₂O)" },
       { front: "Products of incomplete combustion", back: "Carbon monoxide (CO) and/or carbon (soot) + water (H₂O)" },
       { front: "Conditions for fermentation to make ethanol", back: "Glucose solution + yeast (enzyme zymase), ~35 °C, anaerobic (no air)" },
@@ -547,7 +547,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
       { front: "What is the functional group of carboxylic acids?", back: "–COOH (carboxyl group)" },
       { front: "What are structural isomers?", back: "Compounds with the same molecular formula but a different structural/displayed formula (atoms joined in a different order)" },
       { front: "Two structural isomers of C₄H₁₀", back: "Butane (straight chain CH₃CH₂CH₂CH₃) and 2-methylpropane (branched)" },
-      { front: "How is ethanoic acid made from ethanol?", back: "Oxidation of ethanol — by an oxidising agent (e.g. acidified KMnO₄) or by air/bacteria (souring of wine)" },
+      { front: "How is ethanoic acid made from ethanol?", back: "Oxidation of ethanol — by an oxidising agent (e.g. potassium dichromate(VI) in dilute sulfuric acid, orange → green) or by air/bacteria (souring of wine)" },
       { front: "How is an ester formed and named?", back: "Carboxylic acid + alcohol ⇌ ester + water (conc. H₂SO₄ catalyst); named alkyl part (from alcohol) + -anoate part (from acid), e.g. ethyl ethanoate" },
       { front: "Difference between addition and condensation polymerisation", back: "Addition: C=C monomers join, no by-product. Condensation: monomers with two functional groups join, losing a small molecule (usually water), e.g. nylon, PET" },
     ],

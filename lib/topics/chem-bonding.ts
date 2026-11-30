@@ -26,7 +26,7 @@ The number of electrons transferred depends on which Group each element is in:
 After transfer each ion has a full outer shell — the same electron configuration as a noble gas.`,
       diagrams: [
         {
-          caption: "Dot-and-cross diagrams for NaCl and MgO showing electron transfer",
+          caption: "Dot-and-cross diagram for NaCl showing electron transfer",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for NaCl and MgO">
   <!-- NaCl -->
   <text x="10" y="18" font-size="11" fill="#b7bce0" font-family="sans-serif">NaCl</text>
@@ -360,7 +360,7 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
         "Lone pairs are non-bonding electron pairs shown in dot-and-cross diagrams but do not form bonds.",
       ],
       discovery: {
-        problem: "Carbon dioxide is a gas at room temperature (bp −78 °C) even though each C=O bond is very strong. How can a molecule with strong bonds have such a low boiling point?",
+        problem: "Carbon dioxide is a gas at room temperature (it sublimes at −78 °C) even though each C=O bond is very strong. How can a molecule with strong bonds have such a low boiling point?",
         idea: "Boiling point depends on the forces BETWEEN molecules (intermolecular forces), not on the strength of bonds WITHIN them. When CO₂ boils, the weak intermolecular forces between separate CO₂ molecules are overcome — the covalent C=O bonds stay intact. The molecules are small and non-polar overall, so intermolecular forces are very weak, giving a very low boiling point.",
       },
       whyItWorks: "Covalent bonds are localised between specific pairs of atoms — they have no 'excess' electrons available to carry charge. Because both atoms pull equally (or nearly equally) on the shared electrons, no full charges develop, so there are no ions to carry current either.",
@@ -402,13 +402,11 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
   <circle cx="105" cy="60" r="7" fill="#38bdf8"/>
   <circle cx="45" cy="120" r="7" fill="#38bdf8"/>
   <circle cx="105" cy="120" r="7" fill="#38bdf8"/>
-  <circle cx="75" cy="155" r="7" fill="#38bdf8"/>
   <!-- Diamond bonds -->
   <line x1="75" y1="90" x2="45" y2="60" stroke="#38bdf8" stroke-width="2"/>
   <line x1="75" y1="90" x2="105" y2="60" stroke="#38bdf8" stroke-width="2"/>
   <line x1="75" y1="90" x2="45" y2="120" stroke="#38bdf8" stroke-width="2"/>
   <line x1="75" y1="90" x2="105" y2="120" stroke="#38bdf8" stroke-width="2"/>
-  <line x1="75" y1="90" x2="75" y2="155" stroke="#38bdf8" stroke-width="2"/>
   <!-- annotation -->
   <text x="10" y="178" font-size="8" fill="#b7bce0" font-family="sans-serif">Hard, high mp, no conduction</text>
 
@@ -507,7 +505,7 @@ For melting/boiling point questions, always state **which forces must be overcom
         problem: "Diamond, graphite, and Buckminsterfullerene (C₆₀) are all made of 100% pure carbon atoms — yet diamond melts above 3,550 °C while C₆₀ sublimes around 600 °C, and graphite conducts electricity while C₆₀ is an electrical insulator! How can pure carbon behave three completely different ways?",
         idea: "Diamond and graphite are **giant covalent lattices** (melting breaks thousands of strong C–C covalent bonds), whereas **C₆₀ fullerene is a simple molecular substance** made of discrete 60-atom hollow cages held together only by **weak intermolecular forces**! And while each carbon in C₆₀ has one delocalised electron on its cage, electrons **cannot jump between separate C₆₀ molecules**, so bulk C₆₀ does not conduct electricity."
       },
-      body: `**Allotropes** are different structural forms of the **same element** in the same physical state. Edexcel 4CH1 Paper 2 requires a crisp three-way comparison of **diamond**, **graphite**, and **C₆₀ fullerene**:
+      body: `**Allotropes** are different structural forms of the **same element** in the same physical state. Edexcel 4CH1 (spec point 1.50, examined in both papers) requires a crisp three-way comparison of **diamond**, **graphite**, and **C₆₀ fullerene**:
 
 - **Diamond (Giant Covalent Lattice):** Each carbon forms **4 strong covalent bonds** in a rigid 3D tetrahedral network.
   - *Melting point:* **Very high** — huge thermal energy needed to break countless strong C–C covalent bonds throughout the lattice.
@@ -517,7 +515,7 @@ For melting/boiling point questions, always state **which forces must be overcom
   - *Melting point:* **Very high** — melting still requires breaking the strong covalent bonds within the giant layers.
   - *Hardness:* **Soft and slippery** (lubricant, pencils) — weak forces between hexagonal layers let layers slide easily over one another.
   - *Electrical conductivity:* **Good conductor** (electrodes) — delocalised electrons move freely along the layers when a voltage is applied.
-- **Buckminsterfullerene, C₆₀ (Simple Molecular Hollow Cage — Triple 1.52C–1.54C):** Discrete spherical molecules each containing **60 carbon atoms** arranged in pentagons and hexagons (like a football), where each C bonds to 3 neighbours.
+- **Buckminsterfullerene, C₆₀ (Simple Molecular Hollow Cage):** Discrete spherical molecules each containing **60 carbon atoms** arranged in pentagons and hexagons (like a football), where each C bonds to 3 neighbours.
   - *Melting/sublimation point:* **Much lower than diamond/graphite** — overcoming the **weak intermolecular forces** between separate C₆₀ molecules takes relatively little energy (the strong C–C covalent bonds inside each cage are NOT broken!).
   - *Hardness:* **Soft and slippery** — spherical C₆₀ molecules roll over one another easily due to weak intermolecular attractions.
   - *Electrical conductivity:* **Poor conductor (semiconductor/insulator in bulk)** — although each C has 1 delocalised electron over its own 60-atom sphere, electrons **cannot move easily from one C₆₀ molecule to the next**.`,
@@ -550,7 +548,7 @@ For melting/boiling point questions, always state **which forces must be overcom
       "Graphite: each C bonded to 3 others, one delocalised electron per C → conducts electricity, soft.",
       "Metals conduct because delocalised electrons are free to move through the lattice.",
       "Graphite is soft because weak forces exist between layers, allowing them to slide.",
-      "N₂ has a triple bond (3 shared pairs) — the strongest and shortest diatomic covalent bond.",
+      "N₂ has a triple bond (3 shared pairs) — a very strong bond, which is why nitrogen gas is so unreactive.",
       "O₂ has a double bond (2 shared pairs); H₂, Cl₂ and HCl each have a single bond (1 shared pair).",
       "In a dot-and-cross diagram only outer electrons are shown; dots for one atom, crosses for the other, shared pairs in the overlap.",
     ],
@@ -763,7 +761,7 @@ For melting/boiling point questions, always state **which forces must be overcom
       },
       {
         id: "chem-bonding-qa-q03",
-        question: "Silicon(IV) oxide (SiO₂) and ice (H₂O) are both oxides that are solids at room temperature. However, SiO₂ has a melting point of 1710 °C while ice melts at 0 °C. Explain this large difference in melting points in terms of structure and bonding. [5 marks]",
+        question: "Silicon(IV) oxide (SiO₂) and ice (H₂O) are both oxides that can exist as solids. However, SiO₂ has a melting point of 1710 °C while ice melts at 0 °C. Explain this large difference in melting points in terms of structure and bonding. [5 marks]",
         marks: 5,
         modelAnswer: "Ice (H₂O) is a simple molecular solid. It consists of small, discrete H₂O molecules held together by weak intermolecular forces. Very little energy is needed to overcome these weak forces, so ice melts at a low temperature (0 °C). Silicon(IV) oxide has a giant covalent structure. Every silicon atom is bonded to four oxygen atoms by strong covalent bonds, and every oxygen atom bonds to two silicon atoms, forming a continuous three-dimensional network throughout the solid. To melt SiO₂, a very large number of strong covalent bonds must be broken throughout the entire structure — this requires an enormous amount of energy, giving a very high melting point (1710 °C).",
         markScheme: [

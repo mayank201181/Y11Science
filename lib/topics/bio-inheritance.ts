@@ -285,7 +285,7 @@ When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^
         "A heterozygous female (e.g. X^H X^h) is an unaffected carrier; write sex-linked alleles attached to the X.",
         "Pedigrees: circles = female, squares = male, shaded = affected; two unaffected parents with an affected child means the allele is recessive."
       ],
-      thinkDeeper: "Two parents both have blood group A. Could they have a child with blood group O? Yes — if both parents are heterozygous I^A i, the cross I^A i × I^A i gives a 1/4 chance of ii (group O). This is why blood group cannot rule out paternity on its own, but can rule it in certain cases.",
+      thinkDeeper: "Two parents both have blood group A. Could they have a child with blood group O? Yes — if both parents are heterozygous I^A i, the cross I^A i × I^A i gives a 1/4 chance of ii (group O). This is why blood groups can never prove paternity on their own, but can rule it out in certain cases.",
       discovery: {
         problem: "Colour blindness is X-linked recessive. A colour-blind man marries a woman who is not colour blind but whose father was colour blind. What fraction of their SONS would you expect to be colour blind, and could any of their daughters be colour blind?",
         idea: "The woman's father (X^n Y) must have passed X^n to her, so she is a carrier X^N X^n. The man is X^n Y. Cross X^N X^n × X^n Y. Sons get Y from the father and either X^N or X^n from the mother → half the sons (X^n Y) are colour blind. Daughters get X^n from the father plus X^N or X^n from the mother → X^N X^n (carrier) or X^n X^n (colour blind), so yes — half the daughters are colour blind here, because the father is himself affected and contributes X^n."

@@ -254,7 +254,7 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
         problem: "A city bans all petrol and diesel vehicles but still burns coal in power stations. Which air pollutants would decrease significantly, and which would remain a problem? Predict the effect on acid rain levels.",
         idea: "NOₓ and CO from car engines would drop markedly (fewer high-temperature combustion events). Particulates would fall too. But SO₂ would remain high because coal combustion releases sulfur. Acid rain from SO₂ + H₂O + O₂ → H₂SO₄ would persist, so total acid rain impact might be only partially reduced.",
       },
-      whyItWorks: "In car engines, peak combustion temperatures exceed 2000 °C. At these temperatures the activation energy for N₂ + O₂ → 2NO is overcome. At normal atmospheric temperatures this reaction is vanishingly slow — N₂ is kinetically inert even though the reaction is slightly exothermic. High temperature is the key, not thermodynamic feasibility.",
+      whyItWorks: "In car engines, peak combustion temperatures exceed 2000 °C. At these temperatures the activation energy for N₂ + O₂ → 2NO is overcome. At normal atmospheric temperatures this reaction is vanishingly slow — N₂ is very unreactive and the reaction is endothermic (about +180 kJ per mole of N₂), so NO only forms to a significant extent at very high temperatures.",
       strategies: ["Separate source from effect", "Match pollutant to combustion type"],
       thinkDeeper: "Catalytic converters require the engine to reach operating temperature (~300 °C) before they work. During cold starts, the converter is inactive and pollutant emissions spike. Hybrid cars that use electric power at low speeds avoid this cold-start problem — another environmental argument for electrification.",
     },
@@ -405,7 +405,7 @@ When fertilisers are applied in excess or washed from fields by rain (leaching/r
         "Aerobic bacteria decompose dead matter, consuming dissolved oxygen and suffocating aquatic life.",
         "Prevention includes careful fertiliser management and buffer vegetation strips.",
       ],
-      whyItWorks: "Nitrogen is the limiting nutrient in most freshwater ecosystems — a small addition causes large growth responses in algae. Phosphorus is often limiting in lakes. Once the bloom dies, it represents an enormous organic input to the decomposer community. Decomposition is an aerobic process (aerobic respiration: organic matter + O₂ → CO₂ + H₂O), so oxygen demand spikes and dissolved O₂ rapidly approaches zero.",
+      whyItWorks: "Phosphorus is usually the limiting nutrient in freshwater lakes and rivers (nitrogen more often in coastal waters) — a small addition causes large growth responses in algae. Once the bloom dies, it represents an enormous organic input to the decomposer community. Decomposition is an aerobic process (aerobic respiration: organic matter + O₂ → CO₂ + H₂O), so oxygen demand spikes and dissolved O₂ rapidly approaches zero.",
       strategies: ["Sequence cause-and-effect chain", "Identify the limiting step"],
     },
 
@@ -473,7 +473,7 @@ The oxygen is used up, so the trapped gas volume shrinks. Starting from 100 cm³
         problem: "A gas heater burns with a clean blue flame when first serviced, but months later the flame is yellow and sooty and a CO alarm sounds. What has changed chemically, and why is the yellow flame both less efficient AND more dangerous?",
         idea: "A blocked air inlet has reduced the oxygen supply, switching complete combustion to incomplete combustion. Carbon is now only partly oxidised, producing soot (the yellow glow) and carbon monoxide (the alarm). Less of the fuel's energy is released because the carbon is not fully oxidised to CO₂, and the CO is toxic — so the same fuel now wastes energy and threatens life.",
       },
-      whyItWorks: "Burning fuel in copper experiment: copper is more reactive than the gases it sits in except for oxygen, so only O₂ is removed. Because gases at the same temperature and pressure occupy volumes in proportion to their amounts (Avogadro), the fractional drop in volume equals the fraction of the air that was oxygen — about one-fifth.",
+      whyItWorks: "In the heated-copper experiment, hot copper reacts with oxygen but not with the nitrogen, argon or carbon dioxide in air, so only O₂ is removed. Because gases at the same temperature and pressure occupy volumes in proportion to their amounts (Avogadro), the fractional drop in volume equals the fraction of the air that was oxygen — about one-fifth.",
       strategies: ["Track the oxygen supply", "Read volume change as composition"],
     },
 
@@ -573,7 +573,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
 - Painting (cars, railings, bridges).
 - Oiling or greasing (moving parts, tools).
 - Coating with plastic (garden chairs, dish racks).
-- **Electroplating** with a less reactive metal (e.g. chromium or tin) for a shiny, durable barrier — tin-plated steel "tin cans" rust quickly once scratched, because tin is less reactive than iron.
+- **Electroplating** with another metal (e.g. chromium or tin) for a shiny, durable barrier — tin-plated steel "tin cans" rust quickly once scratched, because tin is less reactive than iron.
 
 *Sacrificial protection* uses a **more reactive metal** in contact with the iron. The reactive metal is oxidised in preference to the iron, protecting it **even if the surface is scratched**:
 - **Galvanising** — coating iron/steel with **zinc**. This works in TWO ways: the zinc is a barrier AND, being more reactive than iron, it gives sacrificial protection if the coating is broken.
@@ -656,7 +656,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
       { front: "How do you test whether a water sample is pure?", back: "Measure the melting point (should be exactly 0 °C) and/or boiling point (should be exactly 100 °C at 1 atm). Any deviation indicates impurities." },
       { front: "What are the approximate percentages of gases in clean dry air?", back: "N₂ ~78%, O₂ ~21%, Ar ~1%, CO₂ ~0.04%" },
       { front: "Why is carbon monoxide toxic?", back: "It binds irreversibly to haemoglobin forming carboxyhaemoglobin, blocking oxygen transport in the blood." },
-      { front: "What are the two main sources of sulfur dioxide in the atmosphere?", back: "Combustion of sulfur-containing fossil fuels (coal, oil) in power stations and industrial processes." },
+      { front: "What is the main source of sulfur dioxide in the atmosphere?", back: "Combustion of sulfur-containing fossil fuels (coal, oil) in power stations and industrial processes." },
       { front: "How does acid rain form from NOₓ?", back: "N₂ + O₂ → 2NO (in engines/lightning) → 2NO₂ → 4HNO₃ dissolved in rain; or simplified: NOₓ dissolves and oxidises to nitric acid in the atmosphere." },
       { front: "What does a catalytic converter do?", back: "It converts toxic CO and NOₓ to harmless CO₂ and N₂ using platinum/rhodium catalysts: 2CO + 2NO → 2CO₂ + N₂." },
       { front: "Name the two greenhouse gases you must know for IGCSE.", back: "Carbon dioxide (CO₂) and methane (CH₄)." },
@@ -847,12 +847,12 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
         id: "chem-environment-qa-q03",
         question: "Explain the greenhouse effect and discuss how increasing concentrations of methane from agricultural sources contribute to climate change. Include in your answer a named strategy to reduce methane emissions and one predicted consequence of rising global temperatures. [6 marks]",
         marks: 6,
-        modelAnswer: "The greenhouse effect: solar radiation (visible/UV) passes through the atmosphere and is absorbed by Earth's surface, warming it. Earth re-radiates energy as infrared (IR) radiation. Greenhouse gases such as methane (CH₄) and CO₂ absorb this outgoing IR and re-radiate it in all directions, including back towards Earth's surface. This raises the surface temperature above what it would be without these gases — this is the natural greenhouse effect. Agricultural sources of methane include enteric fermentation in cattle (digestive process producing CH₄), rice paddies (anaerobic decomposition of organic matter), and landfill sites. As the global cattle population and rice production increase, atmospheric CH₄ concentration rises. CH₄ is a more potent greenhouse gas than CO₂ per molecule, so even small increases significantly enhance the greenhouse effect, leading to climate change. Strategy: changing livestock diets (e.g. adding seaweed supplements to feed) has been shown to reduce CH₄ output from cattle by up to 80%. Alternatively, capturing landfill methane for use as fuel. Consequence: melting of polar ice caps and glaciers raises sea levels, threatening low-lying coastal areas and islands with flooding.",
+        modelAnswer: "The greenhouse effect: solar radiation (visible/UV) passes through the atmosphere and is absorbed by Earth's surface, warming it. Earth re-radiates energy as infrared (IR) radiation. Greenhouse gases such as methane (CH₄) and CO₂ absorb this outgoing IR and re-radiate it in all directions, including back towards Earth's surface. This raises the surface temperature above what it would be without these gases — this is the natural greenhouse effect. Agricultural sources of methane include enteric fermentation in cattle (digestive process producing CH₄), rice paddies (anaerobic decomposition of organic matter); landfill sites are a further, non-agricultural source. As the global cattle population and rice production increase, atmospheric CH₄ concentration rises. CH₄ is a more potent greenhouse gas than CO₂ per molecule, so even small increases significantly enhance the greenhouse effect, leading to climate change. Strategy: changing livestock diets (e.g. adding seaweed supplements to feed) has been shown to reduce CH₄ output from cattle by up to 80%. Alternatively, capturing landfill methane for use as fuel. Consequence: melting of polar ice caps and glaciers raises sea levels, threatening low-lying coastal areas and islands with flooding.",
         markScheme: [
           "Solar radiation (visible/UV) passes through atmosphere and warms surface [1]",
           "Surface re-emits infrared / longer wavelength radiation [1]",
           "Greenhouse gas (CH₄/CO₂) absorbs and re-radiates IR back to surface [1]",
-          "Agricultural source of CH₄ named (cattle / rice paddies / landfill) [1]",
+          "Agricultural source of CH₄ named (cattle / rice paddies) [1]",
           "Named strategy to reduce CH₄ (dietary changes for livestock / landfill gas capture / reduced cattle farming) [1]",
           "Named consequence of rising temperatures (sea level rise / melting ice / extreme weather / ecosystem disruption) [1]",
         ],

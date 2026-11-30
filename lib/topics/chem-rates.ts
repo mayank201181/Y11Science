@@ -153,7 +153,7 @@ Note: a catalyst does *not* increase the collision frequency; it lowers the ener
       ],
       strategies: ["Identify which variable changes, then explain using collision frequency OR collision energy OR both."],
       thinkDeeper: "Why does temperature have such a large effect compared with, say, doubling the concentration? Doubling concentration doubles the collision frequency — a factor of 2. But raising temperature by 10 °C shifts the Maxwell-Boltzmann distribution so the fraction of molecules exceeding Ea can increase by much more than a factor of 2, especially when Ea is high. This exponential sensitivity is captured mathematically by the Arrhenius equation, which you will meet in A Level chemistry.",
-      whyItWorks: "For concentration and pressure: rate ∝ (number of particles per unit volume)², so doubling concentration can more than double the rate for bimolecular steps. For temperature: the Boltzmann factor e^(−Ea/RT) governs the fraction of molecules with E ≥ Ea. A small rise in T increases RT, making the exponent less negative, and the fraction rises exponentially."
+      whyItWorks: "For concentration and pressure: collision frequency is proportional to the number of particles per unit volume, so doubling the concentration of one reactant roughly doubles the collision frequency. For temperature: the Boltzmann factor e^(−Ea/RT) governs the fraction of molecules with E ≥ Ea. A small rise in T increases RT, making the exponent less negative, and the fraction rises exponentially."
     },
 
     {

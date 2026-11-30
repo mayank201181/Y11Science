@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "Thomas Edison's first commercial power station on Pearl Street, New York (1882) supplied direct current (DC) to just 59 customers. Within a decade, Nikola Tesla and George Westinghouse had shown that alternating current (AC) was far more practical for long-distance transmission.",
     "Superconducting materials carry electrical current with zero resistance at very low temperatures, meaning no energy is lost as heat — engineers use superconducting coils in MRI scanners and particle accelerators such as the LHC.",
     "The human body generates its own bioelectricity: nerve impulses travel at up to 120 m/s using tiny voltage changes of about 70 mV across cell membranes, powered by sodium and potassium ion pumps.",
-    "A single AA battery stores roughly 3 000 J of chemical energy and maintains a potential difference of 1.5 V. Connecting 50 000 of them in series would give 75 000 V — about the voltage needed to power a small electric locomotive.",
+    "A single AA battery stores roughly 9 000 J of chemical energy and maintains a potential difference of 1.5 V. Connecting about 16 700 of them in series would give 25 000 V — the voltage of the overhead lines that power many electric trains.",
   ],
   experiments: [
     {
@@ -33,7 +33,7 @@ export const extras: TopicExtras = {
         "Try replacing one lemon with a potato or apple and compare the brightness of the LED.",
       ],
       science:
-        "Each lemon acts as an electrochemical cell. The acidic lemon juice acts as the electrolyte — it conducts ions between the two different metals (electrodes). Zinc atoms oxidise more readily than copper, so zinc loses electrons at the negative terminal (anode), the electrons travel through the external circuit (lighting the LED), and copper ions in solution gain electrons at the positive terminal (cathode). The potential difference arises from the difference in reactivity between zinc and copper — exactly the same principle as a commercial battery. Connecting cells in series adds their voltages, allowing enough combined voltage to drive the LED.",
+        "Each lemon acts as an electrochemical cell. The acidic lemon juice acts as the electrolyte — it conducts ions between the two different metals (electrodes). Zinc atoms oxidise more readily than copper, so zinc loses electrons at the negative terminal (anode), the electrons travel through the external circuit (lighting the LED), and hydrogen ions from the acid gain electrons at the copper positive terminal (cathode), forming hydrogen gas. The potential difference arises from the difference in reactivity between zinc and copper — exactly the same principle as a commercial battery. Connecting cells in series adds their voltages, allowing enough combined voltage to drive the LED.",
       safety:
         "No significant hazards — lemon juice is mildly acidic but safe to handle. Wash hands after handling nails. Do not connect more than about six lemons in series; the current is tiny and presents no shock risk.",
     },

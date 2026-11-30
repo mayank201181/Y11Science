@@ -46,10 +46,10 @@ export const physWaves: Topic = {
   <line x1="4" y1="100" x2="12" y2="100" stroke="#34d399" stroke-width="1.5"/>
   <text x="14" y="70" font-size="10" fill="#34d399" font-family="sans-serif">Amplitude (A)</text>
   <!-- wavelength brace -->
-  <line x1="80" y1="15" x2="80" y2="22" stroke="#a78bfa" stroke-width="1.5"/>
-  <line x1="220" y1="15" x2="220" y2="22" stroke="#a78bfa" stroke-width="1.5"/>
-  <line x1="80" y1="18" x2="220" y2="18" stroke="#a78bfa" stroke-width="1.5"/>
-  <text x="125" y="14" font-size="10" fill="#a78bfa" font-family="sans-serif">Wavelength (lambda)</text>
+  <line x1="10" y1="15" x2="10" y2="22" stroke="#a78bfa" stroke-width="1.5"/>
+  <line x1="290" y1="15" x2="290" y2="22" stroke="#a78bfa" stroke-width="1.5"/>
+  <line x1="10" y1="18" x2="290" y2="18" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="125" y="14" font-size="10" fill="#a78bfa" font-family="sans-serif">Wavelength (lambda): one full cycle</text>
   <!-- direction arrow -->
   <line x1="260" y1="120" x2="305" y2="120" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#arr)"/>
   <defs>
@@ -166,15 +166,15 @@ To find the image in a plane mirror by ray construction:
   <text x="206" y="174" font-size="9" fill="#64748b" font-family="sans-serif">d</text>
   <!-- two real rays from top of object to mirror, then reflected to eye -->
   <line x1="90" y1="80" x2="170" y2="70" stroke="#fbbf24" stroke-width="1.5"/>
-  <line x1="170" y1="70" x2="120" y2="40" stroke="#fbbf24" stroke-width="1.5"/>
+  <line x1="170" y1="70" x2="122" y2="64" stroke="#fbbf24" stroke-width="1.5"/>
   <line x1="90" y1="80" x2="170" y2="105" stroke="#fbbf24" stroke-width="1.5"/>
-  <line x1="170" y1="105" x2="120" y2="150" stroke="#fbbf24" stroke-width="1.5"/>
+  <line x1="170" y1="105" x2="122" y2="120" stroke="#fbbf24" stroke-width="1.5"/>
   <!-- dashed continuations of reflected rays back to image top -->
   <line x1="170" y1="70" x2="250" y2="80" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4 3"/>
   <line x1="170" y1="105" x2="250" y2="80" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4 3"/>
   <!-- eye -->
-  <circle cx="118" cy="46" r="5" fill="none" stroke="#b7bce0" stroke-width="1.2"/>
-  <text x="100" y="38" font-size="9" fill="#b7bce0" font-family="sans-serif">Eye</text>
+  <circle cx="118" cy="64" r="5" fill="none" stroke="#b7bce0" stroke-width="1.2"/>
+  <text x="104" y="54" font-size="9" fill="#b7bce0" font-family="sans-serif">Eye</text>
 </svg>`,
         },
       ],
@@ -343,11 +343,11 @@ So to get **more** diffraction you make the **gap narrower** and/or the **wavele
   <rect x="150" y="110" width="8" height="70" fill="#94a3b8"/>
   <text x="120" y="16" font-size="9" fill="#94a3b8" font-family="sans-serif">Barrier with gap</text>
   <!-- curved wavefronts spreading from the gap (semicircles centred on gap ~154,100) -->
-  <path d="M158,75 A30,30 0 0,1 158,125" stroke="#34d399" stroke-width="2" fill="none"/>
-  <path d="M158,55 A55,55 0 0,1 158,145" stroke="#34d399" stroke-width="2" fill="none"/>
-  <path d="M158,35 A82,82 0 0,1 158,165" stroke="#34d399" stroke-width="2" fill="none"/>
-  <text x="210" y="100" font-size="9" fill="#34d399" font-family="sans-serif">Spreading (diffracted)</text>
-  <text x="210" y="113" font-size="9" fill="#34d399" font-family="sans-serif">wavefronts</text>
+  <path d="M158,75 A25,25 0 0,1 158,125" stroke="#34d399" stroke-width="2" fill="none"/>
+  <path d="M158,50 A50,50 0 0,1 158,150" stroke="#34d399" stroke-width="2" fill="none"/>
+  <path d="M158,25 A75,75 0 0,1 158,175" stroke="#34d399" stroke-width="2" fill="none"/>
+  <text x="180" y="186" font-size="9" fill="#34d399" font-family="sans-serif">Spreading (diffracted)</text>
+  <text x="180" y="196" font-size="9" fill="#34d399" font-family="sans-serif">wavefronts (same wavelength)</text>
   <!-- direction arrow -->
   <line x1="110" y1="100" x2="145" y2="100" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#difarr)"/>
   <defs>
@@ -367,7 +367,7 @@ So to get **more** diffraction you make the **gap narrower** and/or the **wavele
       ],
       discovery: {
         problem: "You can hear music from a room down the hall through an open door long before you can see the speakers. Yet light from the same room does not bend round the doorway to reach your eyes. Both are waves — why does one bend round the corner and the other does not?",
-        idea: "Diffraction is strongest when the gap is comparable to the wavelength. A doorway is roughly 1 m wide — similar to the wavelength of speech (~1 m) — so sound spreads out through it and round the corner. Light has a wavelength of only about 5 × 10⁻⁷ m, billions of times smaller than the door, so it passes essentially straight through with negligible spreading and travels in straight lines.",
+        idea: "Diffraction is strongest when the gap is comparable to the wavelength. A doorway is roughly 1 m wide — similar to the wavelength of speech (~1 m) — so sound spreads out through it and round the corner. Light has a wavelength of only about 5 × 10⁻⁷ m, millions of times smaller than the door, so it passes essentially straight through with negligible spreading and travels in straight lines.",
       },
       strategies: ["compare gap width with wavelength", "use a ripple tank to model the effect"],
       thinkDeeper: "Diffraction sets a fundamental limit on the smallest detail any optical instrument can resolve: you cannot image features much smaller than the wavelength of the light used. This is why electron microscopes (using electrons with far shorter wavelengths than light) can see individual atoms, while ordinary light microscopes cannot.",
@@ -375,7 +375,7 @@ So to get **more** diffraction you make the **gap narrower** and/or the **wavele
 
     {
       heading: "Dispersion in Prisms (with Converging Lens Extension)",
-      body: `*(Edexcel 4PH1 Exam Note: Triangular prism refraction/dispersion is examined in 3.16, whereas converging lens ray diagrams and focal lengths below are extension only — prioritise Snell's law n = sin i / sin r and critical angle sin c = 1 / n!)*
+      body: `*(Edexcel 4PH1 Exam Note: Triangular prism refraction/dispersion is examined in 3.17, whereas converging lens ray diagrams and focal lengths below are extension only — prioritise Snell's law n = sin i / sin r and critical angle sin c = 1 / n!)*
 
 **Converging (convex) lens:** a lens that is thicker at the centre than the edges. It refracts parallel rays so that they converge at the **principal focus (F)**.
 
@@ -446,19 +446,19 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
   <text x="28" y="52" font-size="10" fill="#34d399" font-family="sans-serif">Object</text>
   <!-- Ray 1: parallel to axis from top of object (55,55) -> hits lens at (170,55) -> through F (220,100) -> extends -->
   <line x1="55" y1="55" x2="170" y2="55" stroke="#fb7185" stroke-width="1.5"/>
-  <line x1="170" y1="55" x2="300" y2="140" stroke="#fb7185" stroke-width="1.5"/>
+  <line x1="170" y1="55" x2="280" y2="154" stroke="#fb7185" stroke-width="1.5"/>
   <!-- Ray 2: through centre (55,55) -> (170,100) would be off, use straight through centre -->
   <!-- Centre ray: from (55,55) through (170,100)-> extended -->
-  <line x1="55" y1="55" x2="290" y2="127" stroke="#a78bfa" stroke-width="1.5"/>
+  <line x1="55" y1="55" x2="280" y2="143" stroke="#a78bfa" stroke-width="1.5"/>
   <!-- Ray 3: through F on object side (120,100) -> top of object -> lens -> parallel -->
   <!-- from (55,55) heading toward F at (120,100): slope = (100-55)/(120-55) = 45/65 -->
   <!-- at lens x=170: y = 55 + (170-55)*45/65 = 55 + 115*0.692 = 55+79.6=134.6, but use approximate -->
   <line x1="55" y1="55" x2="170" y2="134" stroke="#38bdf8" stroke-width="1.5"/>
   <line x1="170" y1="134" x2="300" y2="134" stroke="#38bdf8" stroke-width="1.5"/>
   <!-- Image (intersection ~x=290, y~133) - show image arrow -->
-  <line x1="290" y1="100" x2="290" y2="133" stroke="#b7bce0" stroke-width="2"/>
-  <polygon points="290,133 285,121 295,121" fill="#b7bce0" transform="rotate(180,290,133)"/>
-  <text x="258" y="148" font-size="9" fill="#b7bce0" font-family="sans-serif">Image (real, inverted)</text>
+  <line x1="258" y1="100" x2="258" y2="134" stroke="#b7bce0" stroke-width="2"/>
+  <polygon points="258,134 253,122 263,122" fill="#b7bce0"/>
+  <text x="196" y="186" font-size="9" fill="#b7bce0" font-family="sans-serif">Image (real, inverted)</text>
 </svg>`,
         },
       ],

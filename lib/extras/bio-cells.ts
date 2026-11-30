@@ -47,12 +47,12 @@ export const extras: TopicExtras = {
       steps: [
         "Mix 1 part washing-up liquid with 6 parts water in the bowl. Add a small splash of glycerine if you have it.",
         "Dip the straw or wire loop into the mixture and blow slowly to create a bubble.",
-        "Observe the bubble surface — notice it is two-layered (a soap bilayer) just like a phospholipid bilayer.",
+        "Observe the bubble surface — it is two-layered (two layers of soap molecules with water between them), a useful model of a phospholipid bilayer.",
         "Try gently touching the bubble with a dry finger versus a wet finger and record what happens.",
         "Observe colour swirls on the bubble surface — these show the extremely thin bilayer.",
       ],
       science:
-        "Soap molecules are amphipathic — they have a water-loving (hydrophilic) head and a water-hating (hydrophobic) tail. In a bubble, two layers of soap molecules arrange tail-to-tail with a thin film of water between them, forming a bilayer. This is structurally identical to the phospholipid bilayer of a cell membrane. The colour swirls (thin-film interference) reveal the membrane is only nanometres thick. A wet finger does not pop the bubble because it is compatible with the hydrophilic surface — just like how polar molecules can pass through the membrane.",
+        "Soap molecules are amphipathic — they have a water-loving (hydrophilic) head and a water-hating (hydrophobic) tail. In a bubble, two layers of soap molecules sandwich a thin film of water: the heads point inwards into the water and the tails point outwards into the air. This is like a phospholipid bilayer turned inside out — in a cell membrane the tails point inwards and the heads face the water on either side. The colour swirls (thin-film interference) reveal the membrane is only nanometres thick. A wet finger does not pop the bubble because the water on it merges with the bubble's water film, whereas a dry finger breaks the film.",
       safety: "No significant hazards. Keep soap solution away from eyes.",
     },
   ],

@@ -88,7 +88,7 @@ export const bioCoordination: Topic = {
         problem:
           "When you step into a brightly lit room from darkness, you momentarily see a blinding white. A few seconds later your vision is comfortable. What two separate mechanisms are responsible for this rapid adjustment?",
         idea:
-          "First (within milliseconds), the **pupil reflex** constricts the pupil — circular iris muscles contract, reducing light entry immediately. Second (over seconds), the retina undergoes **light adaptation**: rod cells (highly sensitive) become bleached/less responsive and cone cells (less sensitive) take over. Both mechanisms protect and adapt the eye to the new light level.",
+          "First (within a fraction of a second), the **pupil reflex** constricts the pupil — circular iris muscles contract, reducing light entry immediately. Second (over seconds), the retina undergoes **light adaptation**: rod cells (highly sensitive) become bleached/less responsive and cone cells (less sensitive) take over. Both mechanisms protect and adapt the eye to the new light level.",
       },
       strategies: ["Antagonistic pairs: one contracts, the other relaxes", "Near = fat lens (more refraction needed)"],
       whyItWorks:
@@ -167,7 +167,7 @@ export const bioCoordination: Topic = {
       heading: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
       discovery: {
         problem: "Every day your glomeruli filter ~180 litres of fluid out of your blood, including all your blood glucose — yet you only produce ~1.5 litres of urine and healthy urine contains ZERO glucose. Where did the other 178.5 litres of water and 100% of the glucose go?",
-        idea: "Small molecules (water, glucose, urea, ions) are squeezed into **Bowman's capsule** by high-pressure **ultrafiltration**, leaving blood cells and plasma proteins behind. Immediately in the **proximal convoluted tubule (PCT)**, **100% of the glucose** is reclaimed by **active transport** (packed with mitochondria). Water is reabsorbed in the **loop of Henle** and fine-tuned in the **collecting duct** by the pituitary hormone **ADH**."
+        idea: "Small molecules (water, glucose, urea, ions) are squeezed into **Bowman's capsule** by high-pressure **ultrafiltration**, leaving blood cells and plasma proteins behind. Immediately in the **proximal convoluted tubule (PCT)**, **100% of the glucose** is reclaimed by **active transport** (packed with mitochondria). Most of the water follows by osmosis along the tubule (PCT and **loop of Henle**), and the final amount is fine-tuned in the **collecting duct** by the pituitary hormone **ADH**."
       },
       body: `**1. Excretion in Plants and Humans (Edexcel 2.70–2.71)**
 - **Excretion** is the removal of toxic metabolic waste products made by chemical reactions inside cells (never confuse with *egestion* of undigested fibre in faeces).

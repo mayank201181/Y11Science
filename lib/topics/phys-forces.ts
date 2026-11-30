@@ -8,7 +8,7 @@ export const physForces: Topic = {
   courseOrder: 29,
   icon: "🧱",
   blurb: "Newton's laws, mass & weight, moments, pressure and momentum — the mechanics core of IGCSE Physics.",
-  intro: "Forces govern everything from a falling apple to a crashing car: they change shape, speed, and direction. In this topic you will master Newton's three laws, the turning effect of forces, pressure in fluids, circular motion, stopping distances, and the conservation of momentum (including F = Δp/Δt) — all calculation-heavy areas that carry major marks in Paper 4 (Extended).",
+  intro: "Forces govern everything from a falling apple to a crashing car: they change shape, speed, and direction. In this topic you will master Newton's three laws, the turning effect of forces, pressure in fluids, circular motion, stopping distances, and the conservation of momentum (including F = Δp/Δt) — all calculation-heavy areas that carry major marks in Edexcel Papers 1P and 2P.",
 
   guide: [
     {
@@ -94,7 +94,7 @@ where F is in newtons (N), m in kilograms (kg), and a in m/s². A larger resulta
 
 where g is the **gravitational field strength** in N/kg (on Earth, g ≈ 10 N/kg for IGCSE calculations). Weight is a force measured in newtons; mass is a scalar in kilograms.
 
-**Friction and drag:** Friction acts between solid surfaces in contact; air resistance / drag acts on objects moving through fluids. Both oppose motion and increase with speed. At terminal velocity the driving force equals drag, so resultant = 0 and acceleration = 0.`,
+**Friction and drag:** Friction acts between solid surfaces in contact; air resistance / drag acts on objects moving through fluids. Both oppose motion; drag (unlike friction between solid surfaces) increases with speed. At terminal velocity the driving force equals drag, so resultant = 0 and acceleration = 0.`,
       keyPoints: [
         "N1L: zero resultant → constant velocity (including rest).",
         "N2L: F = ma — resultant force in N, mass in kg, acceleration in m/s².",
@@ -121,7 +121,7 @@ Here k is the **spring constant** (stiffness), measured in N/m. A stiffer spring
 
 **Force–extension graph:**
 - Below the limit of proportionality: a straight line through the origin (gradient = k).
-- Beyond the limit of proportionality: the line curves; the spring no longer returns to its original length (it has passed the **elastic limit**).
+- Beyond the limit of proportionality: the line curves and Hooke's law no longer applies. Slightly further on is the **elastic limit**, beyond which the spring no longer returns to its original length.
 - Area under the F–x graph = **elastic potential energy** stored = ½kx².
 
 **Calculating k:** gradient of the linear section.

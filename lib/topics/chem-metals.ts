@@ -248,7 +248,7 @@ Carbon and hydrogen are included in the reactivity series as reference points be
 Metals above carbon (K, Na, Ca, Mg, Al) form very stable oxides or chlorides that carbon cannot reduce at economically viable temperatures. They are extracted by **electrolysis** of their molten compounds.
 
 *Aluminium (from bauxite ore, mainly Al₂O₃):*
-- Aluminium oxide has a very high melting point (~2072 °C) so cryolite (Na₃AlF₆) is dissolved in it to lower the melting point to ~970 °C.
+- Aluminium oxide has a very high melting point (~2072 °C) so it is dissolved in molten cryolite (Na₃AlF₆), which lets the cell run at ~970 °C.
 - Molten mixture is electrolysed in a steel tank lined with graphite (the cathode).
 - Cathode (reduction): Al³⁺ + 3e⁻ → Al (liquid aluminium sinks to the bottom)
 - Anode (oxidation): 2O²⁻ → O₂ + 4e⁻
@@ -308,7 +308,7 @@ Rust forms ONLY when BOTH water AND oxygen are present simultaneously. Salt wate
    - Used on ships' hulls (blocks of zinc or magnesium bolted on), underground pipelines, and offshore oil rigs.
 
 **Chemical equations (overall rusting):**
-4Fe(s) + 3O₂(g) + xH₂O(l) → 2Fe₂O₃·xH₂O(s)`,
+4Fe(s) + 3O₂(g) + 2xH₂O(l) → 2Fe₂O₃·xH₂O(s)`,
       keyPoints: [
         "Rusting requires BOTH water AND oxygen — removing either one prevents rusting.",
         "Rust (Fe₂O₃·xH₂O) is hydrated iron(III) oxide; it is flaky and non-protective.",
@@ -445,7 +445,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
   learn: {
     keyFacts: [
       "Reactivity series order (most to least): K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
-      "K, Na, Ca react with cold water (metal + water → metal hydroxide + hydrogen, e.g. Ca + 2H₂O → Ca(OH)₂ + H₂); Mg reacts only with steam (giving the oxide MgO).",
+      "K, Na, Ca react with cold water (metal + water → metal hydroxide + hydrogen, e.g. Ca + 2H₂O → Ca(OH)₂ + H₂); Mg reacts only very slowly with cold water but vigorously with steam (giving the oxide MgO).",
       "Metal + dilute acid → salt + hydrogen (only for metals above H); metal + oxygen → metal oxide.",
       "Rusting requires BOTH water AND oxygen — removing either prevents rusting.",
       "Aluminium is extracted by electrolysis of molten Al₂O₃ dissolved in cryolite.",

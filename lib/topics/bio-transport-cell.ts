@@ -173,7 +173,7 @@ export const bioTransportCell: Topic = {
       body:
         "The effects of osmosis differ between plant and animal cells because plant cells have a rigid **cell wall**.\n\n" +
         "**Plant cells in different solutions:**\n\n" +
-        "- **Hypotonic solution (more dilute than cell):** Water enters by osmosis. The vacuole swells, pushing the cytoplasm against the cell wall. The cell becomes **turgid**. The wall exerts an inward pressure (**turgor pressure / wall pressure**) that resists further entry. Turgid cells give plants their structural rigidity.\n" +
+        "- **Hypotonic solution (more dilute than cell):** Water enters by osmosis. The vacuole swells, pushing the cytoplasm against the cell wall. The cell becomes **turgid**. The cell contents push outward on the wall (**turgor pressure**) and the wall pushes back with an equal inward **wall pressure** that resists further entry. Turgid cells give plants their structural rigidity.\n" +
         "- **Isotonic solution:** No net movement of water. The cell remains unchanged.\n" +
         "- **Hypertonic solution (more concentrated than cell):** Water leaves the cell by osmosis. The vacuole shrinks. Eventually the cell membrane pulls away from the cell wall — this is **plasmolysis**. The cell is said to be **plasmolysed** (or **flaccid** if less extreme). Plasmolysis is reversible if the cell is placed back in a dilute solution.\n\n" +
         "**Animal cells in different solutions:**\n\n" +
@@ -262,7 +262,7 @@ export const bioTransportCell: Topic = {
           "Root hair cells absorb mineral ions by active transport — against their concentration gradient. Active transport requires ATP, which is produced by cellular respiration. Blocking respiration cuts off the ATP supply, so the carrier proteins cannot function and ion uptake halts. This is key evidence that ion uptake is *not* by diffusion (which would continue regardless of ATP).",
       },
       whyItWorks:
-        "Carrier proteins have specific binding sites that bind to the target molecule on the low-concentration side. ATP phosphorylates (energises) the protein, causing a conformational change that moves the molecule through the membrane and releases it on the high-concentration side. The carrier protein then resets using another ATP molecule. This cycle is analogous to a revolving door powered by electricity.",
+        "Carrier proteins have specific binding sites that bind to the target molecule on the low-concentration side. ATP phosphorylates (energises) the protein, causing a conformational change that moves the molecule through the membrane and releases it on the high-concentration side. The carrier protein then returns to its original shape, ready to bind another molecule. This cycle is analogous to a revolving door powered by electricity.",
       thinkDeeper:
         "Cells that carry out a lot of active transport contain more mitochondria (for ATP production) and more carrier proteins. Epithelial cells lining the small intestine have microvilli (increasing surface area) AND dense mitochondria — compare this with root hair cells. Both adaptations are logical extensions of the demand for active transport.",
       strategies: ["If a question asks 'how do you know it is active transport rather than diffusion?', look for: movement against gradient, energy dependence, carrier protein involvement, sensitivity to respiratory inhibitors."],
@@ -362,7 +362,7 @@ export const bioTransportCell: Topic = {
       { term: "Turgid", definition: "Describes a plant cell that has absorbed water by osmosis until the vacuole is fully inflated and presses against the rigid cell wall." },
       { term: "Turgor pressure", definition: "The outward pressure exerted by the contents of a turgid plant cell on the cell wall; provides mechanical support in non-woody plants." },
       { term: "Plasmolysis", definition: "Shrinkage of a plant cell's contents when the cell loses water by osmosis to a concentrated solution; the membrane pulls away from the wall." },
-      { term: "Haemolysis", definition: "Bursting of red blood cells (or other animal cells) due to water entering by osmosis in a hypotonic solution." },
+      { term: "Haemolysis", definition: "Bursting of red blood cells due to water entering by osmosis in a hypotonic solution." },
       { term: "Crenation", definition: "Shrinking and wrinkling of animal cells when water leaves by osmosis into a hypertonic solution." },
       { term: "Active transport", definition: "Movement of substances against the concentration gradient across a membrane, requiring ATP from respiration and carrier proteins." },
       { term: "SA:V ratio", definition: "Surface area divided by volume; decreases as organism size increases; limits diffusion efficiency in large organisms." },
@@ -414,7 +414,7 @@ export const bioTransportCell: Topic = {
         guideRef: "Diffusion",
         difficulty: "core",
         hints: [
-          "Think about which three factors were listed as affecting diffusion rate in the guide.",
+          "Think about which four factors were listed as affecting diffusion rate in the guide.",
           "Carrier proteins are specifically associated with a different transport mechanism.",
           "Active transport uses carrier proteins; diffusion does not require them.",
         ],

@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "Remove every insect from Earth and most terrestrial ecosystems collapse within decades — crops fail, soils stop recycling nutrients, birds vanish. Ecology reveals that the most inconspicuous organisms are often holding everything else together.",
 
   didYouKnow: [
-    "A single teaspoon of healthy garden soil contains more individual bacteria than there are people who have ever lived on Earth — roughly 1 billion cells, spanning thousands of species forming complex decomposer food webs.",
+    "A single teaspoon of healthy garden soil can contain up to a billion individual bacteria, spanning thousands of species forming complex decomposer food webs.",
     "The largest living organism on Earth (by area) is a honey fungus mycelial network in the Malheur National Forest, Oregon — spanning about 9.6 km² and estimated to be 8,000 years old. It feeds as a decomposer and parasite on tree roots.",
     "Wolves reintroduced to Yellowstone National Park in 1995 triggered a trophic cascade: elk stopped overgrazing riverbanks, willows and aspens regrew, beavers returned, their dams created wetland habitats, and river courses physically changed — a phenomenon called a 'landscape of fear' effect.",
     "Only about 10% of energy transfers between trophic levels (the 10% rule). This is why food chains rarely exceed five links — so much energy is lost as heat through cellular respiration at each level that there is not enough left to support a sixth consumer.",

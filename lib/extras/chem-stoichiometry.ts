@@ -29,11 +29,11 @@ export const extras: TopicExtras = {
       steps: [
         "Weigh exactly 2.0 g of copper carbonate and record the mass.",
         "Slowly add the copper carbonate to 25 cm3 of dilute sulfuric acid a little at a time, stirring after each addition. Fizzing (CO2) confirms the reaction: CuCO3 + H2SO4 → CuSO4 + H2O + CO2.",
-        "Continue adding copper carbonate until fizzing stops (this ensures the acid is fully used — it is the limiting reagent you control).",
+        "Keep stirring until all 2.0 g has been added and the fizzing stops. The acid is in excess here (about 0.027 mol against 0.016 mol of carbonate), so copper carbonate is the limiting reagent — which is why the theoretical yield is calculated from its mass.",
         "Filter the solution to remove any unreacted solid. Collect the clear blue filtrate.",
         "Leave the filtrate in a warm place (a sunny windowsill or near a radiator) for 24–48 hours to allow slow evaporation and crystal growth.",
         "Collect the blue crystals, pat them dry on paper, and weigh them.",
-        "Calculate theoretical yield using moles: moles of CuCO3 = 2.0 / 123.5 = 0.0162 mol; moles CuSO4 = same; theoretical mass = 0.0162 × 159.6 ≈ 2.59 g. Calculate percentage yield = (actual / theoretical) × 100."
+        "Calculate theoretical yield using moles: moles of CuCO3 = 2.0 / 123.5 = 0.0162 mol; moles of hydrated copper sulfate, CuSO4.5H2O = same; theoretical mass = 0.0162 × 249.5 ≈ 4.04 g (the blue crystals are the hydrated salt, Mr 249.5, not anhydrous CuSO4). Calculate percentage yield = (actual / theoretical) × 100."
       ],
       science:
         "This experiment illustrates the entire stoichiometry chain: balanced equation → mole ratio → theoretical yield → percentage yield. The blue colour of the solution and crystals comes from the Cu2+ ion. Losses occur because some solution sticks to the filter, some crystals remain dissolved, and slow evaporation is incomplete — explaining why percentage yield is below 100%.",

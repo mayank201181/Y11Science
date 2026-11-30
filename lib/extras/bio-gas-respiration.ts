@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   topicId: "bio-gas-respiration",
 
   hook:
-    "Every breath you draw feeds an ancient chemical engine running inside 37 trillion cells. In the time it takes you to read this sentence, your mitochondria will have split roughly 100 million ATP molecules to power your heartbeat, thoughts, and the tiny movements of your eyes — and each one must be instantly rebuilt or you would be dead within seconds.",
+    "Every breath you draw feeds an ancient chemical engine running inside 37 trillion cells. In the time it takes you to read this sentence, your mitochondria will have split countless billions of ATP molecules to power your heartbeat, thoughts, and the tiny movements of your eyes — and each one must be instantly rebuilt or you would be dead within seconds.",
 
   didYouKnow: [
     "At rest, a human body produces roughly its own body weight in ATP every single day — the same ATP molecules are recycled hundreds of times, constantly being broken down and rebuilt.",
@@ -27,7 +27,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Pour equal volumes (about 20 cm³) of limewater into both boiling tubes. Label one 'inspired air' and one 'expired air'.",
-        "For the 'inspired air' tube: use a straw to pump room air gently into the limewater by blowing in short, sharp puffs. Count 30 puffs.",
+        "For the 'inspired air' tube: use a clean syringe, pipette bulb or bicycle pump to bubble room air through the limewater (do not blow — anything from your mouth is expired air). Give 30 pumps.",
         "For the 'expired air' tube: take a deep breath, then exhale slowly through the straw into the limewater. Repeat until you have blown 30 breaths of exhaled air through it.",
         "Observe and compare the cloudiness (turbidity) of both tubes. Record how many breaths it took for the expired-air tube to turn noticeably milky.",
         "If available, hold both tubes up to a light source and judge which is more opaque."

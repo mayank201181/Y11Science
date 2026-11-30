@@ -226,7 +226,7 @@ export const chemEnergetics: Topic = {
         "- If more energy is needed to break bonds than is released making bonds → endothermic (ΔH positive)\n\n" +
         "**Bond energy** (also called bond enthalpy) is the energy required to break one mole " +
         "of a particular bond in the gaseous state, measured in kJ mol⁻¹. " +
-        "Values are always positive (breaking is endothermic). Common values you must know:\n" +
+        "Values are always positive (breaking is endothermic). Typical values (these are given in the exam — you do not need to memorise them):\n" +
         "- H–H: 436 kJ mol⁻¹\n" +
         "- O=O: 498 kJ mol⁻¹\n" +
         "- O–H: 464 kJ mol⁻¹\n" +
@@ -287,7 +287,7 @@ export const chemEnergetics: Topic = {
           svg:
             '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bond energy calculation diagram for H2 plus Cl2 to form 2 HCl, showing bonds broken and bonds made">' +
             // Title
-            '<text x="160" y="18" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif" font-weight="bold">H2 + Cl2  2 HCl</text>' +
+            '<text x="160" y="18" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif" font-weight="bold">H2 + Cl2 → 2 HCl</text>' +
             // Bonds broken box
             '<rect x="10" y="28" width="130" height="80" rx="6" fill="#fb718520" stroke="#fb7185" stroke-width="1.5"/>' +
             '<text x="75" y="44" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif" font-weight="bold">Bonds BROKEN</text>' +
@@ -396,7 +396,7 @@ export const chemEnergetics: Topic = {
         "Burning 1.0 g of ethanol (Mr = 46) raises the temperature of 100 g of water by 18 °C.\n" +
         "- Energy to water: q = m c ΔT = 100 × 4.2 × 18 = 7560 J = 7.56 kJ\n" +
         "- Moles of ethanol: 1.0 ÷ 46 = 0.0217 mol\n" +
-        "- ΔH = 7.56 ÷ 0.0217 = 349 kJ mol⁻¹ ≈ **−349 kJ mol⁻¹** (negative: combustion is exothermic)\n\n" +
+        "- ΔH = 7.56 ÷ 0.0217 = 348 kJ mol⁻¹, so ΔH ≈ **−348 kJ mol⁻¹** (negative: combustion is exothermic)\n\n" +
         "**Worked example — neutralisation:**\n" +
         "Mixing 50 cm³ of 1.0 mol/dm³ HCl with 50 cm³ of 1.0 mol/dm³ NaOH gives a 6.8 °C rise.\n" +
         "- Total volume = 100 cm³, so mass of solution m = 100 g.\n" +

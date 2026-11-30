@@ -23,7 +23,7 @@ export const bioDiseaseImmunity: Topic = {
         },
       ],
       keyPoints: [
-        "A pathogen is an organism (bacterium, virus, fungus, parasite) that causes disease.",
+        "A pathogen is an organism (bacterium, virus, fungus, protoctist) that causes disease.",
         "Transmissible diseases pass from host to host; non-transmissible diseases do not.",
         "Direct routes: contact, droplets, sexual transmission.",
         "Indirect routes: contaminated food/water, vectors such as mosquitoes.",
@@ -108,7 +108,7 @@ export const bioDiseaseImmunity: Topic = {
     {
       heading: "Vaccination and Herd Immunity",
       body:
-        "**Vaccination** is the deliberate introduction of an antigen into the body to stimulate active immunity **without causing the disease**.\n\n**How a vaccine works:**\n1. The vaccine contains a weakened (attenuated), killed (inactivated), or fragmented form of the pathogen — or just its antigens — that cannot cause disease but still displays the antigens.\n2. The immune system mounts a **primary immune response**: B-lymphocytes with complementary receptors are activated, dividing to produce antibodies and **memory cells**.\n3. Because antibody levels from the primary response fall back to baseline, the person may still get mild symptoms from a booster, but the key outcome is the **memory cells** that persist.\n4. On real infection, memory cells enable a **secondary immune response** — much faster (days rather than weeks) and producing far higher antibody levels — so the pathogen is cleared before it can cause serious disease.\n\n**Herd immunity** occurs when a sufficiently large fraction of a population is immune (naturally or through vaccination) that the pathogen can no longer spread efficiently — there are too few susceptible hosts to maintain transmission chains. This indirectly protects people who cannot be vaccinated (newborns, immunocompromised patients). The fraction needed varies by pathogen (measles requires ~95% immunity; polio ~80–85%).",
+        "**Vaccination** is the deliberate introduction of an antigen into the body to stimulate active immunity **without causing the disease**.\n\n**How a vaccine works:**\n1. The vaccine contains a weakened (attenuated), killed (inactivated), or fragmented form of the pathogen — or just its antigens — that cannot cause disease but still displays the antigens.\n2. The immune system mounts a **primary immune response**: B-lymphocytes with complementary receptors are activated, dividing to produce antibodies and **memory cells**.\n3. Antibody levels from the primary response gradually fall, but the key outcome is the **memory cells** that persist (a booster dose may be given later to increase their number).\n4. On real infection, memory cells enable a **secondary immune response** — much faster (days rather than weeks) and producing far higher antibody levels — so the pathogen is cleared before it can cause serious disease.\n\n**Herd immunity** occurs when a sufficiently large fraction of a population is immune (naturally or through vaccination) that the pathogen can no longer spread efficiently — there are too few susceptible hosts to maintain transmission chains. This indirectly protects people who cannot be vaccinated (newborns, immunocompromised patients). The fraction needed varies by pathogen (measles requires ~95% immunity; polio ~80–85%).",
       diagrams: [
         {
           caption: "Antibody level vs. time — primary and secondary immune response",
@@ -354,7 +354,7 @@ export const bioDiseaseImmunity: Topic = {
           "Acid denatures pathogen proteins / kills pathogen / pH 1–2 stated (1)",
         ],
         commonError:
-          "Students often credit 'white blood cells in the lungs' — these are part of the specific immune response, not the non-specific physical barrier described here.",
+          "Students often credit 'white blood cells in the lungs' — phagocytes are a separate (also non-specific) defence, not one of the physical and chemical barriers this question asks about.",
         guideRef: "The Body's Non-Specific Defences",
         difficulty: "core",
         hints: [

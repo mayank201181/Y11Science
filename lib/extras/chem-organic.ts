@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "Ethanol (the alcohol in drinks) and methanol (wood alcohol) have almost identical formulas — C2H5OH versus CH3OH — but methanol is fatally toxic in small doses. The difference of just one carbon atom and two hydrogen atoms is the difference between a drink and a poison.",
     "Poly(ethene) — the plastic in carrier bags — was discovered accidentally in 1933 when chemists at ICI noticed a white waxy solid forming in a high-pressure ethene experiment. The monomer ethene (CH2=CH2) polymerises by addition across its double bond.",
     "Fermentation is one of humanity's oldest chemical technologies — Neolithic peoples were producing alcohol by fermenting fruit over 9,000 years ago, long before anyone understood enzymes, glucose, or carbon dioxide.",
-    "Cracking — the industrial process that breaks large alkane molecules into smaller, more useful ones — happens at around 500°C using a zeolite catalyst. Without cracking, crude oil refineries would produce far too much heavy fuel oil and not nearly enough petrol and aviation fuel.",
+    "Cracking — the industrial process that breaks large alkane molecules into smaller, more useful ones — happens at around 600–700°C using a silica or alumina catalyst. Without cracking, crude oil refineries would produce far too much heavy fuel oil and not nearly enough petrol and aviation fuel.",
   ],
   experiments: [
     {
@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
         "Yeast, sugar, and water are all food-safe. Do not drink the product — it is not regulated and the concentration is unpredictable. Keep the bottle loosely sealed (balloon allows expansion) to avoid pressure build-up.",
     },
     {
-      title: "Cracking a Candle — Incomplete Combustion and Carbon",
+      title: "Sooty Candle — Incomplete Combustion and Carbon",
       materials: [
         "A plain white candle",
         "A metal spoon",
@@ -54,7 +54,7 @@ export const extras: TopicExtras = {
         "Blow out the candle and observe the white smoke — this is unburned wax vapour (alkane droplets).",
       ],
       science:
-        "Candle wax is a mixture of long-chain alkanes. When the candle burns with ample oxygen, complete combustion occurs: alkane + O2 → CO2 + H2O. When oxygen is limited (at a surface held close, or at the cooler edge of the flame), incomplete combustion occurs: alkane + limited O2 → CO + C + H2O. The black deposit is solid carbon (soot) — tiny particles of unburned carbon. This is directly analogous to industrial cracking and the formation of carbon-black, which is used as a pigment in printing ink and tyres.",
+        "Candle wax is a mixture of long-chain alkanes. When the candle burns with ample oxygen, complete combustion occurs: alkane + O2 → CO2 + H2O. When oxygen is limited (at a surface held close, or at the cooler edge of the flame), incomplete combustion occurs: alkane + limited O2 → CO + C + H2O. The black deposit is solid carbon (soot) — tiny particles of unburned carbon. This is not cracking (which breaks long alkanes into shorter alkanes and alkenes without burning them), but it is how carbon black is formed, which is used as a pigment in printing ink and tyres.",
       safety:
         "Adult must supervise all work with naked flames. Keep hair and loose clothing tied back. Work on a heatproof surface. The spoon handle may get warm — use an oven glove or hold by the very end.",
     },

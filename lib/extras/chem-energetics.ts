@@ -9,7 +9,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "Breaking chemical bonds always requires energy input; forming bonds always releases energy. Whether a reaction feels 'hot' or 'cold' depends on which process wins overall.",
     "The reaction of thermite (iron oxide + aluminium) reaches over 2500 °C — hot enough to melt through steel — because the Al–O bonds formed are far stronger than the Fe–O bonds broken.",
-    "Citric acid and sodium bicarbonate dissolve endothermically: the cold-pack you'd put on a sports injury exploits exactly this principle, pulling heat from your skin as the reaction proceeds.",
+    "Citric acid and sodium bicarbonate react endothermically in water: the cold-pack you'd put on a sports injury exploits exactly this principle, pulling heat from your skin as the reaction proceeds.",
     "Bond enthalpy values are averages across many different molecules, so enthalpy calculations using them give estimates, not exact figures — a nuance that matters in industrial process design.",
     "Combustion of just 1 gram of hydrogen gas releases about 142 kJ of energy — roughly three times the energy per gram of petrol — which is why hydrogen is being explored as a clean fuel.",
     "Hess's Law (that enthalpy change is path-independent) was experimentally verified in 1840 by Germain Hess, decades before chemists fully understood why it works — it follows directly from conservation of energy.",
@@ -17,7 +17,7 @@ export const extras: TopicExtras = {
 
   experiments: [
     {
-      title: "Hand-warmer chemistry: neutralisation in a bag",
+      title: "Cold-pack chemistry: an endothermic reaction in a bag",
       materials: [
         "1 teaspoon of citric acid (from a supermarket or pharmacy)",
         "1 teaspoon of bicarbonate of soda (baking soda)",

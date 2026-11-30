@@ -51,8 +51,8 @@ export const chemElectrochemistry: Topic = {
             '<text x="240" y="68" font-size="10" fill="#34d399" font-family="sans-serif" text-anchor="middle">-</text>' +
             '<text x="240" y="175" font-size="9" fill="#34d399" font-family="sans-serif" text-anchor="middle">Cathode</text>' +
             // Ion arrows
-            '<text x="130" y="115" font-size="22" fill="#fb7185" font-family="sans-serif" opacity="0.8">+</text>' +
-            '<text x="175" y="100" font-size="22" fill="#a78bfa" font-family="sans-serif" opacity="0.8">-</text>' +
+            '<text x="130" y="115" font-size="22" fill="#fb7185" font-family="sans-serif" opacity="0.8">-</text>' +
+            '<text x="175" y="100" font-size="22" fill="#a78bfa" font-family="sans-serif" opacity="0.8">+</text>' +
             // Cation arrow left
             '<line x1="148" y1="112" x2="100" y2="112" stroke="#fb7185" stroke-width="1.5" marker-end="url(#arr1)"/>' +
             // Anion arrow right
@@ -65,8 +65,8 @@ export const chemElectrochemistry: Topic = {
             '<path d="M0,0 L6,3 L0,6 Z" fill="#a78bfa"/>' +
             '</marker>' +
             '</defs>' +
-            '<text x="125" y="130" font-size="8" fill="#fb7185" font-family="sans-serif">cations</text>' +
-            '<text x="165" y="88" font-size="8" fill="#a78bfa" font-family="sans-serif">anions</text>' +
+            '<text x="125" y="130" font-size="8" fill="#fb7185" font-family="sans-serif">anions</text>' +
+            '<text x="165" y="88" font-size="8" fill="#a78bfa" font-family="sans-serif">cations</text>' +
             '<text x="160" y="192" font-size="9" fill="#b7bce0" font-family="sans-serif" text-anchor="middle">Electrolyte (ionic compound, molten or aqueous)</text>' +
             '</svg>',
         },
@@ -142,8 +142,8 @@ export const chemElectrochemistry: Topic = {
             '<rect x="230" y="130" width="22" height="12" rx="2" fill="#94a3b8"/>' +
             '<text x="259" y="140" font-size="8" fill="#94a3b8" font-family="sans-serif">Pb metal</text>' +
             // Ion labels
-            '<text x="145" y="105" font-size="11" fill="#fb7185" font-family="sans-serif" text-anchor="middle">Pb2+</text>' +
-            '<text x="145" y="125" font-size="11" fill="#a78bfa" font-family="sans-serif" text-anchor="middle">Br-</text>' +
+            '<text x="145" y="105" font-size="11" fill="#fb7185" font-family="sans-serif" text-anchor="middle">Br-</text>' +
+            '<text x="145" y="125" font-size="11" fill="#a78bfa" font-family="sans-serif" text-anchor="middle">Pb2+</text>' +
             // arrows
             '<line x1="130" y1="103" x2="105" y2="103" stroke="#fb7185" stroke-width="1.2" marker-end="url(#aPb)"/>' +
             '<line x1="160" y1="123" x2="225" y2="123" stroke="#a78bfa" stroke-width="1.2" marker-end="url(#aBr)"/>' +
@@ -176,7 +176,7 @@ export const chemElectrochemistry: Topic = {
       body:
         "When an ionic compound is dissolved in water, **water itself partially ionises**: H₂O ⇌ H+ + OH-. So there are now **competing ions** at each electrode. Deciding which ion is discharged requires a set of selectivity rules.\n\n" +
         "**At the cathode (reduction, gains electrons):**\n\n" +
-        "1. If the metal ion present is **less reactive than hydrogen** (e.g. Cu2+, Ag+, Pb2+), the **metal** is deposited.\n" +
+        "1. If the metal ion present is **less reactive than hydrogen** (e.g. Cu2+, Ag+), the **metal** is deposited.\n" +
         "2. If the metal ion is **more reactive than hydrogen** (e.g. Na+, Ca2+, Zn2+), **hydrogen gas** is evolved instead (2H+ + 2e- → H₂).\n\n" +
         "**At the anode (oxidation, loses electrons) with inert electrodes:**\n\n" +
         "1. If the solution contains a **concentrated halide** (Cl-, Br-, I-), that **halogen** is evolved (e.g. 2Cl- → Cl₂ + 2e-).\n" +
@@ -237,12 +237,12 @@ export const chemElectrochemistry: Topic = {
         "Concentration of halide is the key variable for the anode product.",
       ],
       thinkDeeper:
-        "Why does concentrated chloride give Cl₂ but dilute chloride gives O₂? Both Cl- and OH- are anions, but the electrode potential needed to oxidise OH- to O₂ is lower than that for Cl-. At low [Cl-] the OH- ions reach the anode first and in greater numbers, so they are preferentially discharged. At high [Cl-], the sheer number of Cl- ions at the electrode surface overwhelms this preference, and Cl₂ is the main product. This is why the chlor-alkali industry (making Cl₂ and NaOH) uses concentrated brine.",
+        "Why does concentrated chloride give Cl₂ but dilute chloride gives O₂? Both Cl- and OH- are anions, but the electrode potential needed to oxidise OH- to O₂ is lower than that for Cl-. At low [Cl-] too few Cl- ions reach the anode to compete, so the more easily oxidised OH- ions are preferentially discharged. At high [Cl-], the sheer number of Cl- ions at the electrode surface overwhelms this preference, and Cl₂ is the main product. This is why the chlor-alkali industry (making Cl₂ and NaOH) uses concentrated brine.",
       discovery: {
         problem:
           "Two beakers each contain sodium chloride solution with inert carbon electrodes. Beaker A has a dilute solution; Beaker B has a saturated solution. Both are electrolysed for the same time. Predict the gas at the anode in each beaker and explain why they differ.",
         idea:
-          "Beaker A (dilute): O₂ at the anode, because OH- ions from water outnumber Cl- ions and are preferentially discharged. Beaker B (saturated): Cl₂ at the anode, because the very high concentration of Cl- means chloride ions dominate the anode surface and are discharged in preference to OH-.",
+          "Beaker A (dilute): O₂ at the anode, because OH- ions from water are easier to oxidise than Cl- and, with few Cl- ions present, are preferentially discharged. Beaker B (saturated): Cl₂ at the anode, because the very high concentration of Cl- means chloride ions dominate the anode surface and are discharged in preference to OH-.",
       },
       strategies: [
         "List ALL ions present (including H+ and OH- from water)",
@@ -256,7 +256,7 @@ export const chemElectrochemistry: Topic = {
       body:
         "**Example 1: Dilute sulfuric acid (H₂SO₄) / Water**\n\n" +
         "Ions: H+, SO₄2-, OH- (and trace H+ from water)\n\n" +
-        "- Cathode: H+ + e- → H (so 2H+ + 2e- → H₂) — sulfate is more reactive than H, so hydrogen gas forms\n" +
+        "- Cathode: H+ + e- → H (so 2H+ + 2e- → H₂) — H+ is the only positive ion present, so hydrogen gas forms\n" +
         "- Anode: no halide present, so oxygen from 4OH- → O₂ + 2H₂O + 4e-\n" +
         "- Net result: water is decomposed into H₂ and O₂ (ratio 2:1 by volume). The H₂SO₄ remains — it is the electrolyte, not consumed.\n\n" +
         "**Example 2: Aqueous sodium chloride (brine)**\n\n" +
@@ -327,7 +327,7 @@ export const chemElectrochemistry: Topic = {
         "Check: atom balance AND charge balance must both be satisfied.",
       ],
       thinkDeeper:
-        "In the half-equation 4OH- → O₂ + 2H₂O + 4e-, notice that oxygen goes from -2 in OH- to 0 in O₂ — an increase in oxidation state (loss of electrons, oxidation). Each O loses 2 electrons, and there are 4 oxygen atoms losing 2 electrons each — giving 8 electrons total. But wait: the hydroxide also has H. Those H atoms end up in H₂O. Think of OH- as providing both the O for O₂ and the H for H₂O — a beautiful internal rearrangement.",
+        "In the half-equation 4OH- → O₂ + 2H₂O + 4e-, notice that oxygen goes from -2 in OH- to 0 in O₂ — an increase in oxidation state (loss of electrons, oxidation). Only the two O atoms that end up in O₂ are oxidised, each losing 2 electrons — 4 electrons in total, matching the 4e-. The other two O atoms stay at -2 and leave, with the H atoms, as H₂O. Think of OH- as providing both the O for O₂ and the H for H₂O — a beautiful internal rearrangement.",
       whyItWorks:
         "Electron conservation is the heart of all electrode chemistry. The number of moles of electrons flowing through the circuit is the same at both electrodes (since it is a series circuit). Writing correct half-equations then combining them is really just applying this conservation law: every electron lost at the anode is gained at the cathode.",
       strategies: ["Balance atoms first, then charge", "Electrons on left = reduction; electrons on right = oxidation", "Cross-multiply to cancel electrons before combining"],
@@ -599,7 +599,7 @@ export const chemElectrochemistry: Topic = {
           "Cathode half-equation: 2H+ + 2e- → H₂, balanced [1]",
           "Anode half-equation: 2Br- → Br₂ + 2e-, balanced [1]",
           "Dilute solution: anode product changes to oxygen / O₂ [1]",
-          "Explanation: low [Br-] / OH- ions now more numerous / in higher proportion [1]",
+          "Explanation: low [Br-] / OH- ions now in higher relative proportion [1]",
           "OH- preferentially discharged / 4OH- → O₂ + 2H₂O + 4e- [1]",
         ],
         commonError: "Students often say the solution 'runs out' of bromide — the correct explanation is about relative concentration and preferential discharge, not depletion.",

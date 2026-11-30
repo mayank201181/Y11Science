@@ -12,7 +12,7 @@ export const extras: TopicExtras = {
     "During the electrolysis of water, twice as much hydrogen gas is produced as oxygen gas by volume — this is a direct, visible consequence of the balanced equation 2H2O → 2H2 + O2, where the mole ratio 2:1 becomes a volume ratio 2:1 at the same temperature and pressure.",
     "Copper is purified industrially by electrolysis: an impure copper anode dissolves into solution while pure copper deposits on the cathode. Precious metal impurities (gold, silver) are too unreactive to dissolve and fall as valuable 'anode sludge' collected beneath the anode.",
     "Electrolysis of brine (sodium chloride solution) produces three industrially vital products simultaneously: chlorine gas at the anode, hydrogen gas at the cathode, and sodium hydroxide solution remaining in the electrolyte — the basis of the chlor-alkali industry that produces PVC, bleach, and soap.",
-    "The Faraday constant (96,485 C mol−1) represents the charge carried by one mole of electrons. Michael Faraday determined it experimentally in the 1830s using weighing balances and a clock — long before the electron was even discovered — and his value was remarkably close to the modern measurement."
+    "The Faraday constant (96,485 C mol−1) represents the charge carried by one mole of electrons. It is named after Michael Faraday, whose electrolysis experiments in the 1830s — using balances and a clock, long before the electron was discovered — showed that the mass deposited is proportional to the charge passed."
   ],
 
   experiments: [

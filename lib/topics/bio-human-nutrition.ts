@@ -349,7 +349,7 @@ Bacteria in the mouth (especially *Streptococcus mutans*) feed on sugars and pro
 **What is absorbed where:**
 - **Glucose and amino acids**: absorbed by active transport into blood capillaries → hepatic portal vein → liver.
 - **Fatty acids + glycerol**: absorbed into epithelial cells, resynthesised into triglycerides, packaged into **chylomicrons**, and enter the **lacteal** (lymph) → lymphatic system → bloodstream.
-- **Water**: absorbed mainly in the large intestine (colon).
+- **Water**: most is absorbed in the small intestine; the large intestine (colon) absorbs most of the water that remains.
 - **Mineral ions** (e.g. Na+, Ca2+, Fe2+): absorbed by active transport.
 
 **Assimilation** is the process by which absorbed nutrients are taken up by cells and used — for example, glucose used in respiration, amino acids used to synthesise proteins, fatty acids used to make cell membranes.`,
@@ -357,7 +357,7 @@ Bacteria in the mouth (especially *Streptococcus mutans*) feed on sugars and pro
         "Villi and microvilli provide a large surface area, short diffusion distance, and rich blood supply for fast absorption.",
         "Glucose and amino acids enter blood capillaries; fatty acids and glycerol enter the lacteal (lymph vessel).",
         "The hepatic portal vein carries absorbed nutrients from the small intestine to the liver.",
-        "Water is absorbed mainly in the colon (large intestine).",
+        "Most water is absorbed in the small intestine; the colon (large intestine) absorbs most of what remains.",
         "Assimilation is the use of absorbed nutrients by body cells — distinct from absorption.",
       ],
       diagrams: [
@@ -779,10 +779,10 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           {
             label: "Method using phenolphthalein pH indicator",
             steps: [
-              "Add 5 cm³ full-fat milk + 1 cm³ lipase + 0.5 cm³ phenolphthalein to each tube; adjust starting pH to 8 with Na2CO3 so indicator is pink.",
+              "Add 5 cm³ full-fat milk + 1 cm³ lipase + 0.5 cm³ phenolphthalein to each tube; adjust starting pH to about 9 with Na2CO3 so indicator is pink.",
               "Add 1 cm³ bile solution to tube A; 1 cm³ distilled water to tube B (control).",
               "Place both tubes in a 37°C water bath. Start a timer.",
-              "Record the time taken for the indicator to turn colourless (pH drops below 7 as fatty acids form).",
+              "Record the time taken for the indicator to turn colourless (pH drops below about 8 as fatty acids form).",
               "Repeat 3 times; calculate mean. Shorter time in tube A → bile speeds fat digestion.",
             ],
           },

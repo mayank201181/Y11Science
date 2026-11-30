@@ -8,11 +8,11 @@ export const extras: TopicExtras = {
 
   didYouKnow: [
     "A human egg is the largest cell in the body (about 0.1 mm across — just visible to the naked eye), while a sperm is among the smallest and must travel the equivalent of a person swimming the English Channel relative to its own body length.",
-    "The human uterus grows from roughly the size of a pear to the size of a watermelon during pregnancy, stretching its muscle fibres to more than 500 times their original length.",
+    "The human uterus grows from roughly the size of a pear to the size of a watermelon during pregnancy, increasing its capacity around 500-fold.",
     "Identical twins arise when a single fertilised egg splits — but because each embryo then develops independently, identical twins can have different fingerprints.",
     "Placental mammals evolved a protein called syncytin — originally a viral gene that became permanently incorporated into mammalian DNA millions of years ago — that is essential for building the placenta.",
     "Some organisms reproduce entirely asexually for thousands of generations: the bdelloid rotifer, a microscopic water animal, has not been observed reproducing sexually for over 40 million years, yet it has survived by stealing and incorporating genes from bacteria, fungi, and plants.",
-    "Puberty timing in humans is partly genetic: a 2024 genome-wide study identified over 800 gene variants associated with the age at which puberty begins, explaining why age of onset runs in families.",
+    "Puberty timing in humans is partly genetic: a 2024 genome-wide study identified more than 1,000 genetic variants associated with the age at which puberty begins, explaining why age of onset runs in families.",
   ],
 
   experiments: [

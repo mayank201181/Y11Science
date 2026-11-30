@@ -99,7 +99,7 @@ export const chemParticles: Topic = {
 - **Deposition** (sometimes called desublimation): gas → solid directly, without passing through the liquid state — the reverse of sublimation (e.g. iodine vapour re-forming shiny crystals on a cool surface; frost forming directly from water vapour).
 
 **Endothermic and exothermic changes of state**
-The six changes split neatly by their energy direction:
+The changes of state split neatly by their energy direction:
 - *Energy absorbed (endothermic)*: melting, boiling, evaporation and sublimation — forces between particles are broken or weakened, so energy must be put **in**.
 - *Energy released (exothermic)*: freezing, condensation and deposition — forces between particles re-form, so energy is given **out** to the surroundings.
 

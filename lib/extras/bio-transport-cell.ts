@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
   hook:
     "Without osmosis, a freshwater fish placed in the sea would shrivel and die within minutes — and a marine fish dropped into a river would burst. The same invisible water movement happening across cell membranes is keeping every cell in your body from meeting the same fate right now.",
   didYouKnow: [
-    "Osmosis is powerful enough to lift water to the tops of the tallest trees — the giant sequoia can be over 80 m tall, and no pump drives the water up; osmotic pressure and transpiration pull does the work.",
+    "Water reaches the tops of the tallest trees with no pump — the giant sequoia can be over 80 m tall. Osmosis draws water into the root hair cells, and transpiration pull (evaporation from the leaves) then draws it up the xylem.",
     "Red blood cells placed in pure water swell and burst (lyse) within seconds, because water floods in by osmosis down a massive concentration gradient — this is why IV drips must use saline solution, not pure water.",
     "Active transport allows cells to move molecules against their concentration gradient, but it costs energy — about 30% of all the ATP your body makes is spent just running the sodium-potassium pumps in nerve and muscle cells.",
     "The pressure a solution exerts due to osmosis (osmotic pressure) can be enormous: a concentrated sugar solution can generate osmotic pressures exceeding 30 atmospheres — enough to push water up a 300 m column.",

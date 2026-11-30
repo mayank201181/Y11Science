@@ -9,7 +9,7 @@ export const bioPlantNutrition: Topic = {
   icon: "🌱",
   blurb: "Photosynthesis equations, leaf structure, limiting factors and mineral nutrition.",
   intro:
-    "Plants are the only organisms that can make their own food from simple inorganic molecules — a process called photosynthesis. In this topic you will master the word and symbol equations for photosynthesis, understand exactly how a leaf is built for maximum light capture, explore the three limiting factors that control the rate of photosynthesis, learn how scientists test for photosynthesis experimentally, and find out why plants also need mineral ions like nitrate and magnesium.",
+    "Plants (along with algae and some bacteria) can make their own food from simple inorganic molecules — a process called photosynthesis. In this topic you will master the word and symbol equations for photosynthesis, understand exactly how a leaf is built for maximum light capture, explore the three limiting factors that control the rate of photosynthesis, learn how scientists test for photosynthesis experimentally, and find out why plants also need mineral ions like nitrate and magnesium.",
 
   // ─────────────────────────────────────────────────────────────────────────
   // GUIDE
@@ -56,7 +56,7 @@ Notice the equation is perfectly balanced: 6 carbon atoms, 12 hydrogen atoms, an
   <rect x="8" y="30" width="120" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="68" y="52" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="monospace">Reactants</text>
   <text x="68" y="70" text-anchor="middle" font-size="12" fill="#eef0ff" font-family="monospace">6CO2</text>
-  <text x="68" y="86" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">6C  18O</text>
+  <text x="68" y="86" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">6C  12O</text>
   <text x="68" y="100" text-anchor="middle" font-size="12" fill="#eef0ff" font-family="monospace">6H2O</text>
   <text x="68" y="116" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">12H  6O</text>
   <!-- Arrow -->
@@ -709,10 +709,10 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
           {
             label: "Method: interpreting a graph then designing an experiment",
             steps: [
-              "Read off the data: 40 cm and 80 cm both give 10 bubbles/min — no change despite quartering the light intensity at 80 cm (doubling the distance reduces intensity to one quarter, since intensity ∝ 1/distance²).",
+              "Read off the data: 20 cm and 10 cm both give 40 bubbles/min — no change despite the light intensity being four times greater at 10 cm (halving the distance multiplies intensity by four, since intensity ∝ 1/distance²).",
               "A flat section means that factor (light) is no longer limiting — something else controls the rate.",
-              "To test CO₂: add NaHCO₃ to the water (cheap, safe CO₂ source) and repeat the bubble count at 40 cm.",
-              "If the rate rises, CO₂ was limiting. If it stays at 10 bubbles/min, temperature is probably limiting.",
+              "To test CO₂: add NaHCO₃ to the water (cheap, safe CO₂ source) and repeat the bubble count at 10 cm.",
+              "If the rate rises, CO₂ was limiting. If it stays at 40 bubbles/min, temperature is probably limiting.",
             ],
           },
         ],

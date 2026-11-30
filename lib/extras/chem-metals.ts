@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
     {
       title: "Copper Displacement — Watching a Metal Born from Solution",
       materials: [
-        "Copper sulfate solution (dissolve 1 teaspoon of copper sulfate crystals in 100 mL warm water) OR blue ink as a substitute",
+        "Copper sulfate solution (dissolve 1 teaspoon of copper sulfate crystals in 100 mL warm water)",
         "Iron nail or steel wool",
         "A clear glass or beaker",
         "Paper towels",

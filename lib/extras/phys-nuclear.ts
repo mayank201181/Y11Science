@@ -8,7 +8,7 @@ export const extras: TopicExtras = {
     "Carbon-14 dating works because living organisms continuously absorb carbon from the atmosphere (including radioactive C-14 produced by cosmic rays). When an organism dies, C-14 stops being replenished and decays with a half-life of 5 730 years — allowing scientists to date organic material up to about 50 000 years old.",
     "The nucleus of an atom is extraordinarily dense: if you scaled a hydrogen atom up to the size of a sports stadium, the nucleus (a proton) would be about the size of a marble at the centre. Over 99.9999% of an atom's volume is empty space.",
     "Nuclear fusion powers the Sun: every second, the Sun converts about 620 million tonnes of hydrogen into 616 million tonnes of helium — the missing 4 million tonnes becomes energy via E = mc², releasing 3.8 × 10²⁶ joules per second.",
-    "The most abundant naturally occurring radioactive element on Earth is radon, a colourless, odourless gas that seeps from granite rock into basements in some regions. It is the second-leading cause of lung cancer after smoking in the UK.",
+    "The largest source of natural background radiation for most people is radon, a colourless, odourless radioactive gas that seeps from granite rock into basements in some regions. It is the second-leading cause of lung cancer after smoking in the UK.",
     "Technetium-99m (an excited nuclear isomer) is the most widely used medical radioisotope: it emits only gamma radiation (no alpha or beta, so minimal tissue damage), has a 6-hour half-life so it decays quickly from the body, and is used in over 40 million diagnostic scans worldwide each year.",
     "Alpha particles are stopped by a sheet of paper or a few centimetres of air, yet they are the most ionising radiation — they cause intense local damage to DNA if an alpha-emitting source is inhaled or ingested, which is why radon gas is so dangerous indoors.",
   ],
@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Record the background count rate (CPM) with no source present for two minutes. Average the readings.",
-        "If using a simulation: open the PhET 'Alpha Decay' or 'Nuclear Fission' simulation and explore the penetration section.",
+        "If using a simulation: use an online radiation-penetration (absorber) simulation and place paper, aluminium and lead in front of alpha, beta and gamma sources.",
         "If using a real detector near a safe check source (school setting): measure CPM with no shielding, then add one sheet of paper and remeasure, then five sheets, then cardboard, then aluminium foil.",
         "Record all readings and subtract the background count to obtain the corrected count rate.",
         "Plot shielding thickness against corrected CPM and describe the pattern.",

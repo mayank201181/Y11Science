@@ -12,7 +12,7 @@ export const extras: TopicExtras = {
     "Catalysts work by providing an alternative reaction pathway with a lower activation energy — they are chemically unchanged at the end of the reaction, which is why a tiny amount can process enormous quantities of reactant.",
     "The enzyme catalase, found in almost every living cell, can decompose hydrogen peroxide at a rate of up to 6 million molecules per second per enzyme molecule — one of the fastest known biological catalysts.",
     "Powdered sugar can explode in the right conditions: when dispersed as fine dust in air, the hugely increased surface area allows combustion to propagate almost instantaneously — a real hazard in food factories.",
-    "Glow-in-the-dark 'chemiluminescent' reactions in deep-sea organisms proceed extremely slowly at near-freezing temperatures, conserving the chemical 'fuel' for when it is most needed — a natural example of temperature controlling rate.",
+    "A glow stick shows temperature controlling rate: in a freezer its chemiluminescent reaction slows so much that it glows dimly for days, while in hot water it glows brightly but is used up within minutes.",
   ],
 
   experiments: [

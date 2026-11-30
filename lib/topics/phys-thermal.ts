@@ -173,7 +173,7 @@ p₂ = p₁ × T₂ / T₁ = (1.0 × 10⁵) × 600 / 300 = **2.0 × 10⁵ Pa**`,
   <text x="175" y="193" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif">Volume V / m3</text>
   <!-- Hyperbola pV = constant: points (V, p) proportional to (1/V) -->
   <!-- Using scaled coords: x = 50 + V*220, y = 170 - p*130, with V in [0.1,1.0] p=1/V -->
-  <polyline points="72,22 80,30 90,40 103,54 120,70 140,88 165,108 192,128 220,146 250,162 280,172" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <polyline points="72,22 80,30 90,40 103,54 120,70 140,88 165,108 192,128 220,144 250,156 280,163" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
   <!-- Labels on curve -->
   <text x="78" y="18" fill="#fbbf24" font-size="9" font-family="sans-serif">High p, low V</text>
   <text x="220" y="158" fill="#fbbf24" font-size="9" font-family="sans-serif">Low p, high V</text>
@@ -381,7 +381,7 @@ In **metals**, conduction is faster because of **free (delocalised) electrons**.
 Good conductors: metals (copper, aluminium, iron).
 Poor conductors (insulators): wood, wool, air, expanded polystyrene, glass fibre.
 
-**Trapped air** is an excellent insulator because air has a very low specific heat capacity and the molecules are too far apart to transfer energy efficiently; crucially, if the air is trapped, convection is also prevented.
+**Trapped air** is an excellent insulator because air is a very poor conductor: its molecules are too far apart to transfer energy efficiently; crucially, if the air is trapped, convection is also prevented.
 
 **Thermal convection** is the transfer of thermal energy through a fluid (liquid or gas) by the bulk movement of the fluid itself.
 

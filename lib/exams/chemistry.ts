@@ -10,7 +10,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-mcq-1",
       title: "Mock Exam — MCQ Paper 1",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions in the style of Edexcel International GCSE Chemistry (4CH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-chemistry-mcq-p1-01",
@@ -425,7 +425,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-mcq-2",
       title: "Mock Exam — MCQ Paper 2",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions in the style of Edexcel International GCSE Chemistry (4CH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-chemistry-mcq-p2-01",
@@ -516,7 +516,7 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 0,
           explanation:
-            "Down Group VII reactivity DECREASES (atoms are larger, so the outer shell is further from the nucleus and gains an electron less easily) and the elements get DARKER and denser (pale yellow Cl₂ → red-brown Br₂ → dark grey/purple I₂).",
+            "Down Group VII reactivity DECREASES (atoms are larger, so the outer shell is further from the nucleus and gains an electron less easily) and the elements get DARKER and denser (pale green Cl₂ → red-brown Br₂ → dark grey/purple I₂).",
           difficulty: "core",
           hints: [
             "Halogens react by GAINING an electron — what makes that harder down the group?",
@@ -576,7 +576,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p2-10",
           question:
-            "A reaction has an atom-efficient design. 50 g of a product was expected but only 40 g was obtained. What is the percentage yield?",
+            "50 g of a product was expected but only 40 g was obtained. What is the percentage yield?",
           options: [
             "125%",
             "90%",
@@ -850,7 +850,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-mcq-3",
       title: "Mock Exam — MCQ Paper 3",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions in the style of Edexcel International GCSE Chemistry (4CH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-chemistry-mcq-p3-01",
@@ -1308,7 +1308,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-mcq-4",
       title: "Mock Exam — MCQ Paper 4",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions in the style of Edexcel International GCSE Chemistry (4CH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-chemistry-mcq-p4-01",
@@ -1417,7 +1417,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-07",
           question:
-            "Concentrated sulfuric acid is added to a sample of hydrated copper(II) sulfate (CuSO₄·5H₂O). Which best describes water of crystallisation?",
+            "Hydrated copper(II) sulfate has the formula CuSO₄·5H₂O. Which best describes water of crystallisation?",
           options: [
             "Water chemically bonded into the crystal structure in a fixed ratio",
             "Damp surface moisture left clinging to the outside of washed crystals",
@@ -1768,7 +1768,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-qa-1",
       title: "Mock Exam — Structured Paper 1",
       description:
-        "20 structured questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Show all working for calculations. Allow 90 minutes.",
+        "20 structured questions in the style of Edexcel International GCSE Chemistry (4CH1). Show all working for calculations. Allow 90 minutes.",
       questions: [
         {
           id: "exam-chemistry-qa-p1-01",
@@ -1942,7 +1942,7 @@ export const chemistryExam: ComprehensiveExam = {
             "(b) more successful collisions per second → faster rate [1]",
           ],
           commonError:
-            "Only stating 'particles collide more often' — at IGCSE Extended the key point is that more collisions exceed the activation energy.",
+            "Only stating 'particles collide more often' — at IGCSE the key point is that more collisions exceed the activation energy.",
           hints: [
             "Activation energy is a threshold for reacting.",
             "Higher temperature → more kinetic energy.",
@@ -2294,7 +2294,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-qa-2",
       title: "Mock Exam — Structured Paper 2",
       description:
-        "20 structured questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Show all working for calculations. Allow 90 minutes.",
+        "20 structured questions in the style of Edexcel International GCSE Chemistry (4CH1). Show all working for calculations. Allow 90 minutes.",
       questions: [
         {
           id: "exam-chemistry-qa-p2-01",
@@ -2844,7 +2844,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-qa-3",
       title: "Mock Exam — Structured Paper 3",
       description:
-        "20 structured questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Show all working for calculations. Allow 90 minutes.",
+        "20 structured questions in the style of Edexcel International GCSE Chemistry (4CH1). Show all working for calculations. Allow 90 minutes.",
       questions: [
         {
           id: "exam-chemistry-qa-p3-01",
@@ -2873,7 +2873,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-02",
           question:
-            "The table shows information about three particles, P, Q and R.\nP: 11 protons, 12 neutrons, 11 electrons.\nQ: 11 protons, 12 neutrons, 10 electrons.\nR: 12 protons, 12 neutrons, 12 electrons.\n\n(a) Which two particles are isotopes? Explain. [1]\n(b) Identify particle Q (give its formula including charge). [2]\n(c) State whether P and R are atoms of the same element. Explain. [2]",
+            "The table shows information about three particles, P, Q and R.\nP: 11 protons, 12 neutrons, 11 electrons.\nQ: 11 protons, 12 neutrons, 10 electrons.\nR: 12 protons, 12 neutrons, 12 electrons.\n\n(a) Are any of these particles isotopes of each other? Explain. [1]\n(b) Identify particle Q (give its formula including charge). [2]\n(c) State whether P and R are atoms of the same element. Explain. [2]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
@@ -3375,7 +3375,7 @@ export const chemistryExam: ComprehensiveExam = {
       id: "exam-chemistry-qa-4",
       title: "Mock Exam — Structured Paper 4",
       description:
-        "20 structured questions spanning the full Cambridge IGCSE 0620 Extended syllabus. Show all working for calculations. Allow 90 minutes.",
+        "20 structured questions in the style of Edexcel International GCSE Chemistry (4CH1). Show all working for calculations. Allow 90 minutes.",
       questions: [
         {
           id: "exam-chemistry-qa-p4-01",

@@ -8,7 +8,7 @@ export const extras: TopicExtras = {
 
   didYouKnow: [
     "A single large oak tree can absorb around 100 kg of carbon dioxide per year and release enough oxygen to support roughly two adult humans.",
-    "Plants do not 'eat' soil — the dry mass of a tree comes almost entirely from carbon dioxide in the air, a fact first demonstrated by Jan Baptist van Helmont's willow experiment in the 1640s.",
+    "Plants do not 'eat' soil — the dry mass of a tree comes almost entirely from carbon dioxide in the air (plus water). Jan Baptist van Helmont's willow experiment in the 1640s first showed that the mass does not come from the soil, although he wrongly concluded that it all came from water.",
     "Chlorophyll looks green because it absorbs red and blue light for photosynthesis but reflects green wavelengths back to your eyes — the colour is essentially the plant's waste light.",
     "The overall rate of photosynthesis on Earth is so vast that plants and algae collectively fix around 120 billion tonnes of carbon per year, cycling it through the biosphere.",
     "Some deep-sea bacteria perform chemosynthesis — producing organic molecules using chemical energy rather than light — proving that photosynthesis is not the only route into a food chain.",

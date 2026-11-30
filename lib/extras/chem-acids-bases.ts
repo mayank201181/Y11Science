@@ -9,10 +9,10 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "The pH scale is logarithmic: pH 3 is ten times more acidic than pH 4, and one hundred times more acidic than pH 5. A seemingly small change in pH number represents a huge change in hydrogen ion concentration.",
     "Acids release H⁺ ions (protons) in water; bases accept them. The Brønsted–Lowry model extends this beyond water, explaining reactions in solvents like ammonia or even no solvent at all.",
-    "Pure water is never truly neutral — it self-ionises slightly, giving [H⁺] = 10⁻⁷ mol/L at 25 °C. At 37 °C (body temperature), neutrality actually sits at about pH 6.8, not 7.0.",
+    "Pure water is always neutral, but neutral does not always mean pH 7 — water self-ionises slightly, giving [H⁺] = 10⁻⁷ mol/L at 25 °C. At 37 °C (body temperature), neutrality actually sits at about pH 6.8, not 7.0.",
     "Antacid tablets work by containing a weak base (calcium carbonate, magnesium hydroxide) that neutralises excess stomach acid — the fizz you hear is CO₂ produced as the carbonate reacts with HCl.",
     "Some fish can survive in lake water that has turned acidic (pH below 5) due to acid rain, but most aquatic organisms cannot — a drop from pH 7 to pH 5 represents a hundredfold increase in acidity.",
-    "Universal indicator paper was invented by Yamada Kazuyuki in 1933, but chemists had observed colour changes in plant extracts (including red cabbage) as far back as the 17th century.",
+    "Universal indicator paper was patented by the Japanese chemist Yamada in 1933, but chemists had observed colour changes in plant extracts (including red cabbage) as far back as the 17th century.",
   ],
 
   experiments: [

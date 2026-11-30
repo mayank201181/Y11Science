@@ -204,7 +204,7 @@ This matches the value on the Periodic Table.
         "Ar = Σ(isotopic mass × percentage abundance) ÷ 100.",
         "Ar is rarely a whole number for elements with multiple stable isotopes.",
         "The isotope present in greater abundance pulls Ar closer to its mass number.",
-        "Ar appears on the Periodic Table below the element symbol.",
+        "On the Edexcel Periodic Table, Ar is the number above the element symbol (the atomic number is below it).",
       ],
 
       discovery: {

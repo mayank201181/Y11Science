@@ -208,7 +208,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
   <line x1="255" y1="175" x2="255" y2="180" stroke="#b7bce0" stroke-width="1"/>
   <text x="250" y="192" fill="#b7bce0" font-size="10" font-family="sans-serif">t2</text>
   <!-- Shaded triangle (acceleration) -->
-  <polygon points="45,175 135,55 45,55" fill="#a78bfa" fill-opacity="0.3"/>
+  
   <polygon points="45,175 135,175 135,55" fill="#38bdf8" fill-opacity="0.25"/>
   <!-- Shaded rectangle (constant speed) -->
   <polygon points="135,55 255,55 255,175 135,175" fill="#34d399" fill-opacity="0.2"/>
@@ -216,8 +216,8 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
   <line x1="45" y1="175" x2="135" y2="55" stroke="#38bdf8" stroke-width="2.5"/>
   <line x1="135" y1="55" x2="255" y2="55" stroke="#34d399" stroke-width="2.5"/>
   <!-- Area labels -->
-  <text x="62" y="130" fill="#a78bfa" font-size="10" font-family="sans-serif">Area = dist</text>
-  <text x="63" y="142" fill="#a78bfa" font-size="10" font-family="sans-serif">(triangle)</text>
+  <text x="80" y="155" fill="#a78bfa" font-size="10" font-family="sans-serif">Area = dist</text>
+  <text x="80" y="167" fill="#a78bfa" font-size="10" font-family="sans-serif">(triangle)</text>
   <text x="162" y="120" fill="#34d399" font-size="10" font-family="sans-serif">Area = dist</text>
   <text x="162" y="132" fill="#34d399" font-size="10" font-family="sans-serif">(rectangle)</text>
   <!-- Gradient annotation -->
@@ -261,7 +261,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
 
 > v² = u² + 2as
 
-Edexcel 4PH1 quotes the last one in words: **(final velocity)² = (initial velocity)² + 2 × acceleration × distance.** A fourth, **s = ut + ½at²**, is also widely used (it follows by combining the first two), and Cambridge accepts it.
+Edexcel 4PH1 quotes the last one in words: **(final speed)² = (initial speed)² + (2 × acceleration × distance moved).** A fourth, **s = ut + ½at²**, is also widely used (it follows by combining the first two), and Cambridge accepts it.
 
 **Choosing the right equation.** List what you know and what you want, then pick the equation that contains exactly those quantities:
 - Missing **s** (distance not involved) → use **v = u + at**.
@@ -281,7 +281,7 @@ Edexcel 4PH1 quotes the last one in words: **(final velocity)² = (initial veloc
         "SUVAT equations apply ONLY when acceleration is uniform (constant).",
         "v = u + at (no s); s = ((u + v)/2) × t (no a); v² = u² + 2as (no t).",
         "s = ut + ½at² is the combined form, accepted by both boards.",
-        "Edexcel states v² = u² + 2as in words: (final velocity)² = (initial velocity)² + 2 × acceleration × distance.",
+        "Edexcel states v² = u² + 2as in words: (final speed)² = (initial speed)² + (2 × acceleration × distance moved).",
         "Choose the equation that omits the quantity you neither know nor want.",
         "For an object starting from rest, u = 0, which simplifies every equation.",
       ],
@@ -461,7 +461,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
       "Terminal velocity: reached when drag = weight, so resultant force = 0 and acceleration = 0.",
       "At terminal velocity the object moves at constant speed (non-zero) with non-zero forces balancing.",
       "Equations of motion (constant a only): v = u + at; s = ((u + v)/2)t; v² = u² + 2as; s = ut + ½at².",
-      "Edexcel form of the last equation: (final velocity)² = (initial velocity)² + 2 × acceleration × distance.",
+      "Edexcel form of the last equation: (final speed)² = (initial speed)² + (2 × acceleration × distance moved).",
       "Choose the SUVAT equation that omits the quantity you neither know nor want.",
       "Measure g by dropping a ball from rest through height h: g = 2h / t² (gradient of h vs t² = ½g).",
       "Light gates / ticker tape measure speed and acceleration; a ticker timer makes 50 dots per second (0.02 s apart).",
@@ -688,7 +688,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
           "Phase 2 distance = ½ × 4 × 20 = 40 m (1 mark)",
           "Total = 90 m (1 mark)",
         ],
-        commonError: "Using the time from 0 to 9 (total 9 s) as the base of one big triangle, giving ½ × 9 × 20 = 90 m — coincidentally correct here but wrong method; would fail if the peak speed occurred at a different time.",
+        commonError: "Using the total time (9 s) when finding each acceleration (e.g. 20 / 9) instead of each phase's own duration (5 s and 4 s), or forgetting the ½ in the triangle areas (giving 180 m). Treating the whole graph as one triangle, ½ × 9 × 20 = 90 m, is a valid shortcut.",
         guideRef: "Speed–Time and Velocity–Time Graphs",
         difficulty: "core",
         hints: [

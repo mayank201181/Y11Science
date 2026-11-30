@@ -122,7 +122,7 @@ The strength of an electromagnet can be increased by:
 - **Scrapyard (lifting) crane**: electromagnet lifts iron/steel scrap; switching off the current releases the load instantly.`,
       diagrams: [
         {
-          caption: "Magnetic field of a solenoid (current into page on top, out on bottom — N pole at right)",
+          caption: "Magnetic field of a solenoid (current out of page on top, into page on bottom — N pole at right)",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Solenoid magnetic field diagram">
   <!-- solenoid body -->
   <rect x="80" y="80" width="160" height="40" rx="6" fill="none" stroke="#a78bfa" stroke-width="2"/>
@@ -148,8 +148,8 @@ The strength of an electromagnet can be increased by:
   <text x="72" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#fb7185">S</text>
   <text x="248" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#38bdf8">N</text>
   <!-- current symbols -->
-  <text x="110" y="75" text-anchor="middle" font-size="10" fill="#fbbf24">x</text>
-  <text x="110" y="132" text-anchor="middle" font-size="10" fill="#fbbf24">.</text>
+  <text x="110" y="75" text-anchor="middle" font-size="10" fill="#fbbf24">.</text>
+  <text x="110" y="132" text-anchor="middle" font-size="10" fill="#fbbf24">x</text>
   <!-- label -->
   <text x="160" y="165" text-anchor="middle" font-size="10" fill="#b7bce0">Solenoid: uniform field inside, dipole field outside</text>
   <text x="160" y="178" text-anchor="middle" font-size="10" fill="#b7bce0">Current direction determines which end is N pole</text>
@@ -674,8 +674,8 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "(a) I = P / V = 500 × 10⁶ W / 400 × 10³ V = 1250 A",
               "(b) P_loss = I² × R = (1250)² × 4.0 = 1 562 500 × 4 = 6 250 000 W = 6.25 MW",
               "(c) At 25 kV: I = 500×10⁶ / 25×10³ = 20 000 A",
-              "P_loss = (20 000)² × 4.0 = 1.6 × 10¹⁰ W = 16 000 MW",
-              "16 000 MW >> 500 MW generated — entirely impractical; cables would melt",
+              "P_loss = (20 000)² × 4.0 = 1.6 × 10⁹ W = 1600 MW",
+              "1600 MW is more than 3 times the 500 MW generated — entirely impractical; cables would melt",
             ],
           },
         ],

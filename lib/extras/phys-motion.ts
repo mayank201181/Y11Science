@@ -9,7 +9,7 @@ export const extras: TopicExtras = {
     "A skydiver in free fall reaches a terminal velocity of roughly 55 m/s (200 km/h) in the normal belly-down position, but can exceed 90 m/s head-down — all determined by the balance between gravity and air resistance.",
     "Light travels at approximately 3 × 10⁸ m/s in a vacuum, meaning it circles the entire Earth about 7.5 times every second — yet it still takes about 8 minutes to reach us from the Sun.",
     "On the Moon, where gravitational field strength is about 1.6 N/kg (roughly one-sixth of Earth's), a ball dropped from 1 m takes about 1.1 s to fall — compared with just 0.45 s on Earth.",
-    "A car braking at a comfortable 5 m/s² from 30 m/s needs about 90 m to stop — roughly the length of nine double-decker buses end to end. Doubling the speed quadruples the stopping distance, a fact critical to road safety.",
+    "A car braking at a comfortable 5 m/s² from 30 m/s needs about 90 m to stop — roughly the length of nine double-decker buses end to end. Doubling the speed quadruples the braking distance, a fact critical to road safety.",
     "Galileo is said to have dropped two cannon balls of different masses from the Leaning Tower of Pisa to show they hit the ground at the same time — disproving Aristotle's 2 000-year-old claim that heavier objects fall faster.",
   ],
   experiments: [

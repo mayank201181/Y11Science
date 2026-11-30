@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
         "Calculate your observed ratios: count AA : Aa : aa. Convert to a ratio with aa = 1 (e.g. 10 AA : 21 Aa : 9 aa ≈ 1.1 : 2.3 : 1).",
         "Compare with the expected 1:2:1 genotype ratio and 3:1 phenotype ratio (dominant : recessive).",
         "Repeat with 100 flips and compare. Notice how larger samples get closer to the theoretical ratio — this is the law of large numbers in action.",
-        "Extension: use two different coins (e.g. a 1p and a 2p) to model a dihybrid cross (AaBb × AaBb) and tally the four phenotype combinations. Expected: 9:3:3:1.",
+        "Extension: use four coins (two 1p coins for gene A and two 2p coins for gene B, one of each per parent) to model a dihybrid cross (AaBb × AaBb) and tally the four phenotype combinations. Expected: 9:3:3:1.",
       ],
       science:
         "Each coin flip models meiosis: gametes carry one allele chosen randomly from each parent's two alleles (the law of segregation). The random combination of two gametes at fertilisation generates the Mendelian ratios. The activity also demonstrates sampling error — small sample sizes can deviate significantly from expected ratios, which is why Mendel needed thousands of plants to see clean results. Biological inheritance follows the same probability rules as coin flips because allele segregation and random fertilisation are genuinely random events.",

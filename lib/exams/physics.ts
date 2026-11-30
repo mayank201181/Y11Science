@@ -10,7 +10,7 @@ export const physicsExam: ComprehensiveExam = {
       id: "exam-physics-mcq-1",
       title: "Mock Exam — MCQ Paper 1",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0625 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions covering Edexcel International GCSE Physics (4PH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-physics-mcq-p1-01",
@@ -39,7 +39,7 @@ export const physicsExam: ComprehensiveExam = {
           options: ["3.3 m/s", "10 m/s", "30 m/s", "90 m/s"],
           answerIndex: 2,
           explanation:
-            "v = u + at = 0 + 10 × 3.0 = 30 m/s. ‘90 m/s’ is the distance fallen (½gt² = 45 m is actually distance; 90 comes from gt²).",
+            "v = u + at = 0 + 10 × 3.0 = 30 m/s. ‘90 m/s’ comes from gt² (10 × 3.0²), which is not a speed; the distance fallen is ½gt² = 45 m.",
           difficulty: "core",
           hints: [
             "Starts from rest, so u = 0.",
@@ -114,7 +114,7 @@ export const physicsExam: ComprehensiveExam = {
           options: ["2.0 × 10⁴ Pa", "2000 Pa", "5.0 Pa", "2.0 × 10⁵ Pa"],
           answerIndex: 0,
           explanation:
-            "p = ρgh = 1000 × 10 × 2.0 = 20 000 Pa = 2.0 × 10⁴ Pa. ‘2000 Pa’ omits g; ‘2.0 × 10⁵ Pa’ adds atmospheric incorrectly.",
+            "p = ρgh = 1000 × 10 × 2.0 = 20 000 Pa = 2.0 × 10⁴ Pa. ‘2000 Pa’ omits g; ‘2.0 × 10⁵ Pa’ is a power-of-ten slip.",
           difficulty: "core",
           hints: [
             "Use p = ρgh.",
@@ -368,7 +368,7 @@ export const physicsExam: ComprehensiveExam = {
       id: "exam-physics-mcq-2",
       title: "Mock Exam — MCQ Paper 2",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0625 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions covering Edexcel International GCSE Physics (4PH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-physics-mcq-p2-01",
@@ -716,7 +716,7 @@ export const physicsExam: ComprehensiveExam = {
       id: "exam-physics-mcq-3",
       title: "Mock Exam — MCQ Paper 3",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0625 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions covering Edexcel International GCSE Physics (4PH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-physics-mcq-p3-01",
@@ -792,7 +792,7 @@ export const physicsExam: ComprehensiveExam = {
           id: "exam-physics-mcq-p3-06",
           question:
             "Atmospheric pressure is about 1.0 × 10⁵ Pa. The force on a window of area 2.0 m² due to atmospheric pressure is:",
-          options: ["2.0 × 10⁵ N", "5.0 × 10⁴ N", "2.0 × 10⁵ Pa", "50 000 N"],
+          options: ["2.0 × 10⁵ N", "5.0 × 10⁴ N", "2.0 × 10⁵ Pa", "2.0 × 10⁴ N"],
           answerIndex: 0,
           explanation:
             "F = pA = 1.0 × 10⁵ × 2.0 = 2.0 × 10⁵ N. (In practice the force is balanced by air on the other side.)",
@@ -907,7 +907,7 @@ export const physicsExam: ComprehensiveExam = {
           id: "exam-physics-mcq-p3-13",
           question:
             "A wave of speed 1500 m/s in water has a frequency of 250 kHz (used in sonar). Its wavelength is:",
-          options: ["6.0 m", "0.375 m", "0.006 m", "0.0060 m"],
+          options: ["6.0 m", "0.375 m", "0.0060 m", "0.060 m"],
           answerIndex: 2,
           explanation:
             "λ = v/f = 1500/(250 000) = 0.0060 m = 6.0 mm. (250 kHz = 2.5 × 10⁵ Hz.)",
@@ -970,7 +970,7 @@ export const physicsExam: ComprehensiveExam = {
           options: ["300 J", "1.08 × 10⁶ J", "12 J", "3.6 × 10⁵ J"],
           answerIndex: 1,
           explanation:
-            "E = Pt; t = 5.0 × 3600 = 18 000 s. E = 60 × 18 000 = 1 080 000 J = 1.08 × 10⁶ J. (‘3.6 × 10⁵ J’ would be 100 W; check: 60×18000=1.08×10⁶.)",
+            "E = Pt; t = 5.0 × 3600 = 18 000 s. E = 60 × 18 000 = 1 080 000 J = 1.08 × 10⁶ J. ‘300 J’ forgets to convert hours to seconds.",
           difficulty: "core",
           hints: [
             "Convert hours to seconds: × 3600.",
@@ -1119,7 +1119,7 @@ export const physicsExam: ComprehensiveExam = {
       id: "exam-physics-mcq-4",
       title: "Mock Exam — MCQ Paper 4",
       description:
-        "25 multiple-choice questions spanning the full Cambridge IGCSE 0625 Extended syllabus. Allow 45 minutes.",
+        "25 multiple-choice questions covering Edexcel International GCSE Physics (4PH1). Allow 45 minutes.",
       questions: [
         {
           id: "exam-physics-mcq-p4-01",
@@ -1200,7 +1200,7 @@ export const physicsExam: ComprehensiveExam = {
           id: "exam-physics-mcq-p4-06",
           question:
             "A diver is 15 m below the surface of seawater of density 1030 kg/m³. The pressure due to the water alone is: (g = 10 m/s²)",
-          options: ["1.5 × 10⁵ Pa", "6.9 × 10² Pa", "1.55 × 10⁵ Pa", "1.03 × 10⁴ Pa"],
+          options: ["1.5 × 10⁴ Pa", "6.9 × 10² Pa", "1.55 × 10⁵ Pa", "1.03 × 10⁴ Pa"],
           answerIndex: 2,
           explanation:
             "p = ρgh = 1030 × 10 × 15 = 154 500 Pa ≈ 1.55 × 10⁵ Pa.",
@@ -1927,7 +1927,7 @@ export const physicsExam: ComprehensiveExam = {
             "A converging lens has a focal length of 10 cm. An object is placed 30 cm from the lens.\n\n(a) State what is meant by the principal focus (focal point) of a converging lens. [1]\n(b) The image formed is real, inverted and diminished. State one practical use of a lens producing this kind of image. [1]\n(c) Describe how the nature of the image changes as the object is moved from 30 cm towards the focal point. [3]",
           marks: 5,
           modelAnswer:
-            "(a) The principal focus is the point on the principal axis where rays travelling parallel to the axis converge (meet) after passing through the lens.\n\n(b) A camera (or the eye, or a projector forms a real image — for a diminished real image specifically a camera).\n\n(c) Between 2F and F (object 30 cm > 2F = 20 cm, image is real, inverted, diminished). As the object moves to 2F (20 cm), the image is real, inverted and the same size. Between 2F and F the image is real, inverted and magnified (enlarged). At F the rays emerge parallel and no image forms. Inside F the image becomes virtual, upright and magnified.",
+            "(a) The principal focus is the point on the principal axis where rays travelling parallel to the axis converge (meet) after passing through the lens.\n\n(b) A camera (or the eye, or a projector forms a real image — for a diminished real image specifically a camera).\n\n(c) Beyond 2F (object at 30 cm > 2F = 20 cm) the image is real, inverted and diminished. As the object moves to 2F (20 cm), the image is real, inverted and the same size. Between 2F and F the image is real, inverted and magnified (enlarged). At F the rays emerge parallel and no image forms. Inside F the image becomes virtual, upright and magnified.",
           markScheme: [
             "(a) point where parallel rays converge after the lens [1]",
             "(b) camera / eye (any device giving a real diminished image) [1]",
@@ -2659,7 +2659,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) Define the moment of a force. [1]\n(b) A spanner is used to undo a nut. A force of 25 N is applied at the end of the spanner, 0.18 m from the nut, perpendicular to the spanner. Calculate the moment about the nut. [2]\n(c) Explain why a longer spanner makes it easier to undo a tight nut. [2]",
           marks: 5,
           modelAnswer:
-            "(a) The moment of a force is the force multiplied by the perpendicular distance from the pivot (line of action) to the pivot: moment = force × perpendicular distance.\n\n(b) Moment = F × d = 25 × 0.18 = 4.5 N m\n\n(c) A longer spanner gives a greater perpendicular distance from the nut. For the same applied force, this produces a larger moment (turning effect), so the nut is easier to turn. (Or: a smaller force gives the same moment.)",
+            "(a) The moment of a force is the force multiplied by the perpendicular distance from the line of action of the force to the pivot: moment = force × perpendicular distance.\n\n(b) Moment = F × d = 25 × 0.18 = 4.5 N m\n\n(c) A longer spanner gives a greater perpendicular distance from the nut. For the same applied force, this produces a larger moment (turning effect), so the nut is easier to turn. (Or: a smaller force gives the same moment.)",
           markScheme: [
             "(a) moment = force × perpendicular distance [1]",
             "(b) 25 × 0.18 used [1]",

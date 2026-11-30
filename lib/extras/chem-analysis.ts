@@ -34,7 +34,7 @@ export const extras: TopicExtras = {
         "Measure the distance each colour component moved and the distance the solvent moved. Calculate Rf for each component: Rf = distance moved by spot / distance moved by solvent front.",
       ],
       science:
-        "Paper chromatography separates mixtures based on two competing interactions: each component's attraction to the stationary phase (the paper, which is coated with water) and its attraction to the mobile phase (the solvent moving up the paper). More soluble or less polar compounds travel further with the solvent. A 'black' ink is rarely pure — it is typically a mixture of cyan, magenta, yellow, and sometimes blue dyes, each with a different Rf value. This is how forensic chemists compare inks on questioned documents.",
+        "Paper chromatography separates mixtures based on two competing interactions: each component's attraction to the stationary phase (the paper, which is coated with water) and its attraction to the mobile phase (the solvent moving up the paper). Compounds that are more soluble in the solvent (and less strongly attracted to the paper) travel further. A 'black' ink is rarely pure — it is typically a mixture of cyan, magenta, yellow, and sometimes blue dyes, each with a different Rf value. This is how forensic chemists compare inks on questioned documents.",
       safety:
         "Completely safe. Water-soluble ink pens and water only. Avoid getting ink on skin or clothes.",
     },

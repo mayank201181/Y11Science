@@ -66,7 +66,7 @@ Animal cells do NOT have a cell wall, chloroplasts, or a permanent large vacuole
 
 - **Cell wall** — a rigid outer layer made of cellulose that surrounds the cell membrane. It provides structural support and prevents the cell from bursting when full of water (turgid).
 - **Chloroplasts** — disc-shaped organelles containing the green pigment chlorophyll. They are the sites of photosynthesis and contain a system of internal membranes (thylakoids) to maximise light absorption.
-- **Permanent sap vacuole** — a large, membrane-bound sac (tonoplast) filled with cell sap (a solution of sugars, salts and pigments). It keeps the cell turgid and can store useful substances.
+- **Permanent sap vacuole** — a large sac bounded by a membrane (the tonoplast) and filled with cell sap (a solution of sugars, salts and pigments). It keeps the cell turgid and can store useful substances.
 
 Not all plant cells have chloroplasts — root cells, for example, are underground and have no need to photosynthesise.`,
       diagrams: [
@@ -183,7 +183,7 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
 
 **Sperm cell** — streamlined head with a pointed acrosome (contains enzymes to penetrate the egg); many mitochondria in the midpiece for energy; long flagellum for swimming.
 
-**Egg cell (ovum)** — large (stores nutrients as yolk for the developing embryo); few mitochondria before fertilisation; jelly coat (zona pellucida) prevents more than one sperm entering.`,
+**Egg cell (ovum)** — large (stores nutrients as yolk for the developing embryo); cytoplasm contains many mitochondria to supply energy for the early cell divisions; jelly coat (zona pellucida) prevents more than one sperm entering.`,
       keyPoints: [
         "Ciliated cells use mitochondria-powered cilia to sweep mucus in airways.",
         "Root hair cells have a large surface area to absorb water and minerals.",
@@ -322,7 +322,7 @@ For example, a ×10 eyepiece used with a ×40 objective gives a total magnificat
         "Stains (iodine, methylene blue) add contrast so organelles like the nucleus show up.",
         "Lower the coverslip at an angle to avoid trapping air bubbles.",
         "Always begin focusing with the lowest-power objective, using coarse focus first.",
-        "Use the fine focus only on high power, watching from the side to protect the slide.",
+        "On high power use only the fine focus; watch from the side whenever the coarse focus brings the lens and slide together, to protect the slide.",
         "A good biological drawing uses sharp pencil lines, a title, ruled labels and the magnification."
       ],
       discovery: {

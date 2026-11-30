@@ -46,7 +46,7 @@ A broad diagonal line separates **metals** (left and centre) from **non-metals**
   <text x="160" y="196" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">Groups (vertical columns) -- same outer electrons</text>
   <text x="5" y="110" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,5,110)">Periods</text>
   <!-- Period 1: H and He -->
-  <rect x="14" y="31" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
+  <rect x="14" y="31" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
   <text x="20" y="40" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">H</text>
   <rect x="211" y="31" width="13" height="11" rx="2" fill="#a78bfa" opacity="0.7"/>
   <text x="217" y="40" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">He</text>
@@ -74,7 +74,7 @@ A broad diagonal line separates **metals** (left and centre) from **non-metals**
   <text x="20" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Na</text>
   <rect x="30" y="61" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
   <text x="36" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Mg</text>
-  <rect x="130" y="61" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
+  <rect x="130" y="61" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
   <text x="136" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Al</text>
   <rect x="146" y="61" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
   <text x="152" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Si</text>
@@ -95,7 +95,7 @@ A broad diagonal line separates **metals** (left and centre) from **non-metals**
   <rect x="46" y="76" width="79" height="11" rx="2" fill="#fb7185" opacity="0.7"/>
   <text x="85" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Transition metals (Sc - Zn)</text>
   <!-- Period 4 Groups III-0 -->
-  <rect x="130" y="76" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
+  <rect x="130" y="76" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
   <text x="136" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ga</text>
   <rect x="146" y="76" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
   <text x="152" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ge</text>
@@ -109,7 +109,7 @@ A broad diagonal line separates **metals** (left and centre) from **non-metals**
   <text x="216" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Kr</text>
   <!-- Legend -->
   <rect x="14" y="100" width="10" height="8" rx="1" fill="#38bdf8" opacity="0.7"/>
-  <text x="28" y="107" font-size="6" fill="#b7bce0" font-family="sans-serif">Metals (Gps I-II)</text>
+  <text x="28" y="107" font-size="6" fill="#b7bce0" font-family="sans-serif">Metals</text>
   <rect x="90" y="100" width="10" height="8" rx="1" fill="#fb7185" opacity="0.7"/>
   <text x="104" y="107" font-size="6" fill="#b7bce0" font-family="sans-serif">Transition metals</text>
   <rect x="14" y="112" width="10" height="8" rx="1" fill="#34d399" opacity="0.7"/>
@@ -249,7 +249,7 @@ The more reactive the halogen, the more readily it reacts with hydrogen: chlorin
       diagrams: [
         {
           caption: "Halogen displacement reactions: colour changes in test tubes",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three test tubes showing halogen displacement reactions: chlorine water added to KBr gives orange-brown bromine, chlorine water added to KI gives brown iodine, bromine water added to KI gives brown iodine, with no reaction for less reactive halogens displacing more reactive">
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three test tubes showing halogen displacement reactions: chlorine water added to KBr gives orange-brown bromine, chlorine water added to KI gives brown iodine, bromine water added to KCl stays orange with no reaction, because bromine is less reactive than chlorine">
   <rect width="320" height="200" fill="#0f172a"/>
   <text x="160" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Halogen Displacement — Colour Changes</text>
   <!-- Test tube 1: Cl2 + KBr -->
@@ -294,7 +294,7 @@ The more reactive the halogen, the more readily it reacts with hydrogen: chlorin
       ],
       discovery: {
         problem: "You have three unlabelled test tubes of potassium halide solutions (KCl, KBr, KI) and a bottle of bromine water. Describe how you could use bromine water to identify which tubes contain KBr and KI, and explain the reasoning.",
-        idea: "Add bromine water to each tube. KI turns dark brown/black (I₂ is displaced since Br₂ is more reactive than I₂). KBr shows no colour change (Br₂ cannot displace Cl⁻ either). KCl shows no colour change. So the tube that turns dark brown is KI; the others can be distinguished by adding chlorine water — KBr turns orange-brown."
+        idea: "Add bromine water to each tube. KI turns dark brown/black (I₂ is displaced since Br₂ is more reactive than I₂). KBr shows no reaction (a halogen cannot displace its own halide ion). KCl shows no reaction (Br₂ is less reactive than Cl₂); both simply take on the pale orange of the added bromine water. So the tube that turns dark brown is KI; the others can be distinguished by adding chlorine water — KBr turns orange-brown."
       },
       whyItWorks: "Down Group VII, each element has one more electron shell. The shell into which an incoming electron would be added is further from the nucleus and is more shielded by inner electrons. The electrostatic pull on the incoming electron decreases, so the tendency to gain an electron (and therefore reactivity) decreases.",
       strategies: ["Check reactivity order before predicting displacement", "Identify colour change as evidence of reaction"]
@@ -332,7 +332,7 @@ They have several characteristic properties that distinguish them from Groups I 
 
 **1. High melting points and high density** — stronger metallic bonding than Groups I/II metals. Iron melts at 1538 °C; contrast with sodium (98 °C).
 
-**2. Variable oxidation states (variable valency)** — transition metals can form ions with different charges. Examples: Fe²⁺ (iron(II)) and Fe³⁺ (iron(III)); Cu⁺ (copper(I)) and Cu²⁺ (copper(II)); Mn²⁺ through Mn⁷⁺. This is because electrons can be removed from more than one sub-shell.
+**2. Variable oxidation states (variable valency)** — transition metals can form ions with different charges. Examples: Fe²⁺ (iron(II)) and Fe³⁺ (iron(III)); Cu⁺ (copper(I)) and Cu²⁺ (copper(II)); manganese shows oxidation states from +2 up to +7 (as in MnO₄⁻). This is because electrons can be removed from more than one sub-shell.
 
 **3. Coloured compounds** — solutions and solids are often distinctly coloured. Examples: Cu²⁺ solutions are blue; Fe²⁺ is pale green; Fe³⁺ is yellow-brown; Cr³⁺ is green; MnO₄⁻ (permanganate) is purple. The colour arises from the transition metal ion absorbing specific visible wavelengths.
 
@@ -357,7 +357,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       heading: "Trends Across a Period",
       body: `Across Period 3 (Na → Ar) properties change systematically as proton number increases and outer electrons are added to the same shell.
 
-**Metallic to non-metallic character**: Na and Mg are metals; Al is a semi-metal/metalloid (amphoteric oxide); Si is a semiconductor; P, S, Cl are non-metals; Ar is a noble gas.
+**Metallic to non-metallic character**: Na, Mg and Al are metals (Al forms an amphoteric oxide); Si is a metalloid (semiconductor); P, S, Cl are non-metals; Ar is a noble gas.
 
 **Melting point**: rises from Na → Al (stronger metallic bonding as more delocalised electrons and smaller ions), peaks at Si (giant covalent structure, very high), then drops sharply at P₄, S₈, Cl₂, Ar (simple molecular — only weak van der Waals forces between molecules).
 

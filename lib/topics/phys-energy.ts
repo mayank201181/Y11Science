@@ -441,7 +441,7 @@ export const physEnergy: Topic = {
       { front: "Difference: nuclear fission vs combustion as a heat source", back: "A nuclear station heats water by fission (splitting uranium-235 nuclei); a fossil-fuel station heats water by burning (combustion) — both then use the same steam→turbine→generator chain" },
       { front: "Two ways to reduce wasted (dissipated) energy", back: "Lubrication to reduce friction, streamlining to reduce air/water resistance, and thermal insulation to reduce heat loss" },
       { front: "Which renewables originate from the Sun?", back: "Solar, wind, wave, hydroelectric, biofuel — all driven by solar radiation" },
-      { front: "Which energy resource is NOT from the Sun?", back: "Tidal — comes from gravitational pull of the Moon and rotational energy of the Earth" },
+      { front: "Which energy resource is NOT from the Sun?", back: "Tidal — comes from gravitational pull of the Moon and rotational energy of the Earth. (Geothermal and nuclear do not come from the Sun either.)" },
       { front: "What is dissipation?", back: "Energy spreading into the surroundings as thermal energy (heat), making it less useful but not destroyed" },
       { front: "1 joule = ?", back: "1 J = 1 N m (one newton-metre); also = 1 W s (one watt-second)" },
     ],

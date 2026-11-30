@@ -23,17 +23,17 @@ export const extras: TopicExtras = {
         "Printed or written scale data (provided in steps below)",
       ],
       steps: [
-        "Place your toilet roll at one end of the corridor or garden. Each sheet (about 4.5 cm) will represent 7.5 million km. The full roll (~12 m) represents roughly the distance to Neptune.",
+        "Place your toilet roll at one end of the corridor or garden. Each sheet (about 4.5 cm) will represent 20 million km, so Neptune sits about 225 sheets (roughly 10 m) from the Sun.",
         "Mark the Sun at sheet 0 (the very start of the roll).",
-        "Mercury: sheet 0.08 — mark it on the very first sheet, almost on top of the Sun. (Actual distance: 58 million km; 58/7.5 ≈ 8 sheets — but adjust scale to fit: if using 1 sheet = 600 million km, distances work better for the full solar system.)",
-        "Use scale: 1 sheet = 600 million km. Recalculate: Mercury ≈ 0.1 sheets, Venus ≈ 0.18, Earth ≈ 0.25, Mars ≈ 0.38, Jupiter ≈ 1.3, Saturn ≈ 2.4, Uranus ≈ 4.8, Neptune ≈ 7.5 sheets.",
+        "Mercury: sheet 3 — only three sheets from the Sun. (Actual distance: 58 million km; 58/20 ≈ 2.9 sheets.)",
+        "Divide each distance by 20 million km: Mercury ≈ 2.9 sheets, Venus ≈ 5.4, Earth ≈ 7.5, Mars ≈ 11.4, Jupiter ≈ 39, Saturn ≈ 72, Uranus ≈ 144, Neptune ≈ 225 sheets.",
         "Mark and label each planet on the roll at the correct sheet number.",
         "Unroll the paper and lay it out — stand at Earth and look back at the Sun, then forward at Jupiter, Saturn, Uranus, Neptune.",
         "Notice how the inner planets are clustered near the start and the giant planets are spread far apart.",
-        "Now consider: Proxima Centauri (nearest star) would be at about 270 000 sheets on this scale — or about 1 200 km away. Walk a few steps to represent interstellar space.",
+        "Now consider: Proxima Centauri (nearest star) would be at about 2 million sheets on this scale — or about 90 km away. Walk a few steps to represent interstellar space.",
       ],
       science:
-        "The Solar System has a dramatic structure: the rocky inner planets (Mercury, Venus, Earth, Mars) are packed within the first quarter of the model, separated by the asteroid belt, and then the four gas and ice giants spread over vast distances. This reflects how the solar nebula formed — rocky minerals condensed close to the young Sun where it was hot; volatile ices only condensed beyond the frost line (around 3 AU), allowing the outer planets to accrete massive icy and gaseous envelopes. The model also makes viscerally clear why interstellar travel is so daunting: even our nearest stellar neighbour is thousands of times farther than Neptune.",
+        "The Solar System has a dramatic structure: the rocky inner planets (Mercury, Venus, Earth, Mars) are packed within the first twentieth of the model, separated by the asteroid belt, and then the four gas and ice giants spread over vast distances. This reflects how the solar nebula formed — rocky minerals condensed close to the young Sun where it was hot; volatile ices only condensed beyond the frost line (around 3 AU), allowing the outer planets to accrete massive icy and gaseous envelopes. The model also makes viscerally clear why interstellar travel is so daunting: even our nearest stellar neighbour is thousands of times farther than Neptune.",
       safety: "No hazards. Be aware of your surroundings when unrolling in a public space.",
     },
     {

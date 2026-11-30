@@ -209,12 +209,12 @@ Frequency and amplitude are independent, so any combination is possible: a sound
   <!-- Trace 3: high pitch, quiet -->
   <rect x="14" y="150" width="130" height="80" fill="#111c33" stroke="#334155" stroke-width="1"/>
   <line x1="14" y1="190" x2="144" y2="190" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
-  <path d="M14,190 Q24,178 34,190 T54,190 T74,190 T94,190 T114,190 T134,190" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M14,190 Q24,174 34,190 T54,190 T74,190 T94,190 T114,190 T134,190" fill="none" stroke="#fbbf24" stroke-width="2"/>
   <text x="79" y="225" text-anchor="middle" font-size="8.5" fill="#9ca3af" font-family="sans-serif">high pitch, quiet</text>
   <!-- Trace 4: high pitch, loud -->
   <rect x="176" y="150" width="130" height="80" fill="#111c33" stroke="#334155" stroke-width="1"/>
   <line x1="176" y1="190" x2="306" y2="190" stroke="#334155" stroke-width="0.7" stroke-dasharray="3,3"/>
-  <path d="M176,190 Q186,165 196,190 T216,190 T236,190 T256,190 T276,190 T296,190" fill="none" stroke="#fb7185" stroke-width="2"/>
+  <path d="M176,190 Q186,160 196,190 T216,190 T236,190 T256,190 T276,190 T296,190" fill="none" stroke="#fb7185" stroke-width="2"/>
   <text x="241" y="225" text-anchor="middle" font-size="8.5" fill="#9ca3af" font-family="sans-serif">high pitch, loud</text>
   <!-- axes note -->
   <text x="160" y="248" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">vertical = amplitude (loudness); spacing = frequency (pitch)</text>
@@ -463,7 +463,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
       diagrams: [
         {
           caption: "Edexcel 3.8 Wavefront Doppler diagram: compressed λ (higher pitch) ahead of a moving source, stretched λ (lower pitch) behind",
-          svg: `<svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doppler effect wavefronts"><rect x="4" y="4" width="672" height="182" rx="12" fill="#131735" stroke="#2c3366"/><circle cx="290" cy="95" r="78" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="312" cy="95" r="58" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="334" cy="95" r="38" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="356" cy="95" r="18" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="368" cy="95" r="5" fill="#fb7185"/><text x="112" y="82" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="bold">Observer BEHIND</text><text x="112" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Stretched wavefronts (λ ↑)</text><text x="112" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Lower observed f (lower pitch)</text><text x="545" y="82" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Observer AHEAD</text><text x="545" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Bunched wavefronts (λ ↓)</text><text x="545" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Higher observed f (v constant!)</text><text x="340" y="175" text-anchor="middle" fill="#e2e8f0" font-size="11">Source moving right →   (Wave speed v in air stays constant; f = v / λ)</text></svg>`
+          svg: `<svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doppler effect wavefronts"><rect x="4" y="4" width="672" height="182" rx="12" fill="#131735" stroke="#2c3366"/><circle cx="290" cy="95" r="78" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="302" cy="95" r="58" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="314" cy="95" r="38" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="326" cy="95" r="18" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="338" cy="95" r="5" fill="#fb7185"/><text x="112" y="82" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="bold">Observer BEHIND</text><text x="112" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Stretched wavefronts (λ ↑)</text><text x="112" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Lower observed f (lower pitch)</text><text x="545" y="82" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Observer AHEAD</text><text x="545" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Bunched wavefronts (λ ↓)</text><text x="545" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Higher observed f (v constant!)</text><text x="340" y="175" text-anchor="middle" fill="#e2e8f0" font-size="11">Source moving right →   (Wave speed v in air stays constant; f = v / λ)</text></svg>`
         }
       ],
       keyPoints: [

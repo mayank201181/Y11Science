@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
   hook:
     "The atmosphere you breathe today is a fragile chemical system that took 2.5 billion years of photosynthesis to build — and human industry has measurably altered it in just 200 years. Chemistry is not just in the lab; it is literally the air around you.",
   didYouKnow: [
-    "Carbon dioxide makes up only about 0.042% of the atmosphere by volume, yet it is responsible for the greenhouse effect that keeps Earth around 33°C warmer than it would otherwise be — without it, the oceans would be permanently frozen.",
+    "Carbon dioxide makes up only about 0.042% of the atmosphere by volume, yet it is one of the main gases responsible for the greenhouse effect that keeps Earth around 33°C warmer than it would otherwise be — without that effect, the oceans would be permanently frozen.",
     "Acid rain can have a pH as low as 4.2 — roughly as acidic as tomato juice — caused mainly by sulfur dioxide (from burning coal) and nitrogen oxides (from vehicle engines) dissolving in rainwater to form sulfuric and nitric acids.",
     "The hole in the ozone layer was first detected in 1985 over Antarctica. By the mid-1990s it was larger than the continental United States. The Montreal Protocol (1987) banned CFCs globally, and the ozone layer is now slowly recovering — one of the few success stories of international environmental chemistry action.",
     "Oceans absorb roughly 25–30% of the CO2 humans emit each year. This forms carbonic acid in seawater, lowering ocean pH — a process called ocean acidification — which dissolves the calcium carbonate shells of corals and shellfish.",
@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
         "Drop a piece of chalk or a small shell into the acidified glass 2 and observe what happens over 10 minutes.",
       ],
       science:
-        "Red cabbage contains anthocyanin pigments that change colour across the pH scale (red in acid, purple in neutral, green/yellow in alkali). Blowing CO2 into the indicator mimics how CO2 dissolves in rainwater and ocean water to form carbonic acid (H2O + CO2 → H2CO3), lowering the pH — just as acid rain and ocean acidification work. The chalk (calcium carbonate) fizzes and dissolves in acid, demonstrating how acid rain damages limestone buildings and acidified oceans dissolve coral and shell.",
+        "Red cabbage contains anthocyanin pigments that change colour across the pH scale (red in acid, purple in neutral, green/yellow in alkali). Blowing CO2 into the indicator mimics how CO2 dissolves in rainwater and ocean water to form carbonic acid (H2O + CO2 → H2CO3), lowering the pH — this is how ocean acidification works, and why even unpolluted rain is slightly acidic. (Acid rain itself is caused mainly by sulfur dioxide and nitrogen oxides, which form much stronger acids.) The chalk (calcium carbonate) fizzes and dissolves in acid, demonstrating how acid rain damages limestone buildings and acidified oceans dissolve coral and shell.",
       safety:
         "Adult supervision required when heating water. Vinegar and bicarbonate of soda are household safe. Avoid getting indicator liquid on clothes — it stains.",
     },

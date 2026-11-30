@@ -3,14 +3,14 @@ import type { TopicExtras } from "../types";
 export const extras: TopicExtras = {
   topicId: "phys-energy",
   hook:
-    "The energy stored in a single peanut is enough to heat a full cup of water from room temperature to boiling — yet your body extracts it so efficiently that only about 60% escapes as waste heat. Energy can never be created or destroyed, only transformed: every joule that has ever existed has been here since the Big Bang.",
+    "The energy stored in a single peanut is enough to warm a full cup of water by about 20 °C — yet your body extracts it so efficiently that only about 60% escapes as waste heat. Energy can never be created or destroyed, only transformed: every joule that has ever existed has been here since the Big Bang.",
   didYouKnow: [
-    "A single AA alkaline battery stores roughly 9 000 J of chemical energy — enough to lift a 1 kg mass to the top of Mount Everest (about 8 800 m) if 100% efficient, though in practice energy is lost as heat in the circuit.",
+    "A single AA alkaline battery stores roughly 9 000 J of chemical energy — enough to lift a 1 kg mass about 900 m (higher than the 828 m Burj Khalifa) if 100% efficient, though in practice energy is lost as heat in the circuit.",
     "The Sun releases approximately 3.8 × 10²⁶ W of power — almost all from nuclear fusion converting hydrogen to helium. Just 1.7 × 10¹⁷ W intercepts the Earth, yet that is still about 10 000 times all human energy use combined.",
     "Regenerative braking in electric vehicles converts kinetic energy back into electrical energy stored in the battery, achieving efficiencies of up to 70% — compared to conventional drum brakes, which waste nearly all kinetic energy as heat.",
-    "A 60 kg student climbing a single flight of stairs (vertical rise ~3 m) gains about 1 760 J of gravitational potential energy — the same energy stored in roughly 0.4 g of sugar.",
+    "A 60 kg student climbing a single flight of stairs (vertical rise ~3 m) gains about 1 760 J of gravitational potential energy — the same energy stored in roughly 0.1 g of sugar.",
     "The Carnot efficiency limit means no heat engine can ever convert all thermal energy into useful work. A typical coal power station converts only about 35–45% of the chemical energy in coal into electrical energy; the rest is discharged as waste heat.",
-    "Lightning delivers about 1–5 billion joules of energy per strike — but because it lasts only about 0.2 seconds, the average power is enormous (~5 GW per bolt). Despite this, a single strike could only power a 100 W light bulb for about a month.",
+    "Lightning delivers about 1–5 billion joules of energy per strike — but because it lasts only about 0.2 seconds, the average power is enormous (~5 GW per bolt). Despite this, a 1-billion-joule strike could only power a 100 W light bulb for about four months.",
   ],
   experiments: [
     {
@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
         "Divide Q by the mass of the crisp burned to get energy per gram (J/g). Compare with the nutritional label on the packet (convert kcal/g to J/g by multiplying by 4 200).",
       ],
       science:
-        "Burning the crisp is a rapid oxidation (combustion) reaction that releases chemical energy stored in fats and carbohydrates. The energy is transferred to the water as heat, raising its temperature. Using Q = mcT allows you to calculate the energy transferred. The result will be lower than the label value because not all energy reaches the water — some is lost to the surroundings, to heating the can, and to incomplete combustion. This demonstrates the concept of energy transfer and the distinction between energy input and useful energy output.",
+        "Burning the crisp is a rapid oxidation (combustion) reaction that releases chemical energy stored in fats and carbohydrates. The energy is transferred to the water as heat, raising its temperature. Using Q = mcΔT allows you to calculate the energy transferred. The result will be lower than the label value because not all energy reaches the water — some is lost to the surroundings, to heating the can, and to incomplete combustion. This demonstrates the concept of energy transfer and the distinction between energy input and useful energy output.",
       safety:
         "Adult supervision required when using matches or a lighter. Keep flammable materials away from the flame. Use tongs to handle the heated can. Conduct the experiment in a well-ventilated area away from curtains or paper. Do not eat crisps after burning.",
     },
