@@ -493,22 +493,22 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm3-14",
     question:
-      "A horizontal wire carrying direct current between the poles of a U-shaped magnet is pushed vertically upward. Both the battery leads AND the magnet poles are then reversed at the same time. Which way is the wire pushed now?",
+      "A horizontal wire between the poles of a U-shaped magnet is pushed vertically upward when a direct current flows in it. The battery is then replaced by a low-frequency (1 Hz) alternating supply. How does the wire move now?",
     options: [
-      "Vertically downward, because reversing the battery always flips the force",
-      "Horizontally towards the north pole, because both reversals rotate the force by 90°",
-      "There is zero force, because the two reversals cancel the magnetic field",
-      "Vertically upward, because reversing both current and magnetic field leaves the force direction unchanged",
+      "It is pushed steadily upward, because the magnet has not been changed",
+      "It does not move at all, because an alternating current produces no magnetic field",
+      "It rotates continuously, because an alternating supply acts like a split-ring commutator",
+      "It moves up and down repeatedly, because the force reverses each time the current reverses",
     ],
     answerIndex: 3,
     explanation:
-      "By Fleming's Left-Hand Rule, reversing only the current reverses the force, and reversing only the magnetic field also reverses the force. Reversing both at the same time reverses the force twice, so the wire is still pushed vertically upward. Common mistakes are thinking two reversals cancel the force to zero or only remembering the battery reversal.",
+      "By Fleming's Left-Hand Rule, reversing the current while the magnetic field stays the same reverses the force on the wire. An alternating current reverses direction repeatedly, so the force is upward during one half of each cycle and downward during the other half, and the wire moves up and down. An alternating current still produces a magnetic field, and continuous rotation needs a coil and a commutator, not a single straight wire.",
     difficulty: "core",
     hints: [
-      "Reversing one variable (current OR field) reverses the motor-effect force.",
-      "What happens when you reverse a direction twice in a row?",
+      "What happens to the direction of the force on the wire when the current reverses but the magnet stays the same?",
+      "An alternating current keeps reversing its direction, here about once every half second.",
     ],
-    strategy: "Flipping either I or B reverses the force; flipping BOTH leaves the force direction unchanged",
+    strategy: "Alternating current in a fixed magnetic field → force reverses every half cycle → wire moves to and fro",
     guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
   },
   {
@@ -593,7 +593,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm3-19",
     question:
-      "In a practical d.c. electric motor, why is the rotating coil wound onto a soft-iron core placed between curved magnetic poles?",
+      "Extension (beyond 4PH1): In a practical d.c. electric motor, why is the rotating coil wound onto a soft-iron core placed between curved magnetic poles?",
     options: [
       "To prevent any current from flowing in the coil while it passes through the vertical position",
       "To convert the direct current from the battery into alternating current inside the brushes",
@@ -1005,7 +1005,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-magnetism-bm5-09",
         question:
-          "A straight wire carrying a constant current is slowly rotated inside a uniform magnetic field from perpendicular (90°) to the field lines until it lies parallel (0°) to them. How does the magnitude of the magnetic force on the wire change?",
+          "Extension (beyond 4PH1): A straight wire carrying a constant current is slowly rotated inside a uniform magnetic field from perpendicular (90°) to the field lines until it lies parallel (0°) to them. How does the magnitude of the magnetic force on the wire change?",
         options: [
           "It stays constant at its maximum value throughout because the current and magnet are unchanged",
           "It decreases smoothly from its maximum value down to zero",
