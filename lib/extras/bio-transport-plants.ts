@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
       title: "Measuring Transpiration Rate with a Plastic Bag",
       materials: [
         "A healthy potted houseplant with broad leaves",
-        "A clear plastic bag large enough to cover several leaves",
+        "A clear plastic bag large enough to hold the pot",
         "A rubber band or twist tie",
         "Kitchen scales",
         "A marker pen",
@@ -52,17 +52,16 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Water the plant normally and allow it to drain, then pat the pot dry.",
-        "Weigh the entire plant (pot included) and record the mass. This is your starting mass.",
-        "Place the clear plastic bag loosely over the leafy part of the plant (not the pot) and secure it around the main stem with a rubber band — loose enough not to damage the plant.",
+        "Stand the pot inside the plastic bag and tie the bag closed around the base of the main stem with a rubber band or twist tie, so that the pot and soil are sealed in and all the leaves are left uncovered — firm enough to seal, loose enough not to damage the stem.",
+        "Weigh the entire plant (pot and bag included) and record the mass. This is your starting mass.",
         "Place the plant in a well-lit spot for 30–60 minutes.",
-        "After the time is up, observe condensation on the inside of the bag — this is water transpired from the leaves.",
-        "Remove the bag carefully (try to keep the condensed water inside) and re-weigh the plant.",
+        "Re-weigh the plant with the bag still in place.",
         "The difference in mass represents water lost through transpiration. Calculate the rate: grams lost per minute."
       ],
       science:
-        "Plants lose water vapour through stomata on their leaf surfaces during transpiration. The plastic bag traps this vapour and allows it to condense visibly, confirming that leaves are the main site of water loss. The mass decrease of the plant corresponds directly to the water lost — a simple application of conservation of mass. You could repeat the experiment in a darker spot or on a cooler day to investigate how light and temperature affect transpiration rate.",
+        "Plants lose water vapour through stomata on their leaf surfaces during transpiration. The plastic bag seals in the pot and soil, so water cannot evaporate from the soil; any loss in mass is therefore water vapour lost from the leaves and stem. The mass decrease of the plant corresponds directly to the water lost — a simple application of conservation of mass. You could repeat the experiment in a darker spot or on a cooler day to investigate how light and temperature affect transpiration rate.",
       safety:
-        "Keep the plastic bag away from younger children. Do not leave the bag on the plant for more than a few hours as restricted gas exchange may harm the plant."
+        "Keep the plastic bag away from younger children. Take the bag off the pot when you have finished so that the soil can drain and air can reach the roots."
     }
   ]
 };

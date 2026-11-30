@@ -113,7 +113,7 @@ A broad diagonal line separates **metals** (left and centre) from **non-metals**
   <rect x="90" y="100" width="10" height="8" rx="1" fill="#fb7185" opacity="0.7"/>
   <text x="104" y="107" font-size="6" fill="#b7bce0" font-family="sans-serif">Transition metals</text>
   <rect x="14" y="112" width="10" height="8" rx="1" fill="#34d399" opacity="0.7"/>
-  <text x="28" y="119" font-size="6" fill="#b7bce0" font-family="sans-serif">Non-metals</text>
+  <text x="28" y="119" font-size="6" fill="#b7bce0" font-family="sans-serif">Non-/semi-metals</text>
   <rect x="90" y="112" width="10" height="8" rx="1" fill="#fbbf24" opacity="0.8"/>
   <text x="104" y="119" font-size="6" fill="#b7bce0" font-family="sans-serif">Group VII halogens</text>
   <rect x="14" y="124" width="10" height="8" rx="1" fill="#a78bfa" opacity="0.7"/>

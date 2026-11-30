@@ -1236,7 +1236,7 @@ const paper5Questions: MCQ[] = [
       "Recall how tightly carbon monoxide attaches to haemoglobin compared with oxygen.",
       "Compare oxygen's loose, easily reversed binding with carbon monoxide's very tight, slowly reversed binding.",
     ],
-    strategy: "Apply 'irreversible binding' to recovery time",
+    strategy: "Apply 'very tight, slowly reversed binding' to recovery time",
     guideRef: "The Effects of Smoking",
   },
   {

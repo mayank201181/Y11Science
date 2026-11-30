@@ -1422,21 +1422,21 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p4-13",
           question:
-            "Active immunity differs from passive immunity because active immunity:",
+            "Red blood cells have no nucleus and are shaped like biconcave discs. How do these two features help them to transport oxygen?",
           options: [
-            "Is always provided immediately by injecting ready-made antibodies from a donor",
-            "Involves the body making its own antibodies and memory cells, giving long-term protection",
-            "Provides only temporary, short-lived protection because no memory cells are ever formed",
-            "Does not involve pathogen antigens or any specific response by white blood lymphocytes",
+            "No nucleus allows faster cell division; the disc shape helps them engulf pathogens",
+            "No nucleus gives more room for haemoglobin; the disc shape gives a large surface area",
+            "No nucleus stops them needing any energy; the disc shape makes blood clot more quickly",
+            "No nucleus makes them lighter than plasma; the disc shape lets them carry more urea",
           ],
           answerIndex: 1,
           explanation:
-            "Active immunity is gained when the body makes its own antibodies (after infection or vaccination) and forms memory cells, giving long-term protection. Passive immunity (e.g. antibodies via the placenta or breast milk) is temporary.",
+            "A red blood cell has no nucleus, which leaves more room for haemoglobin, the protein that carries oxygen. Its biconcave disc shape gives a large surface area compared with its volume, so oxygen diffuses into and out of the cell quickly. Engulfing pathogens is done by phagocytes and clotting involves platelets.",
           difficulty: "challenge",
           hints: [
-            "Active = the body does the work itself.",
-            "Which type forms memory cells?",
-            "Which lasts longer?",
+            "Haemoglobin is the substance that carries the oxygen.",
+            "What takes up a lot of space in most other cells?",
+            "Diffusion is faster across a larger surface area.",
           ],
         },
         {
@@ -1444,7 +1444,7 @@ export const biologyExam: ComprehensiveExam = {
           question:
             "Carbon monoxide in cigarette smoke is harmful because it:",
           options: [
-            "Combines irreversibly with haemoglobin, reducing oxygen transport",
+            "Combines with haemoglobin in place of oxygen, reducing oxygen transport",
             "Causes healthy alveoli to stretch and permanently increase surface area",
             "Immediately increases red blood cell count to boost blood oxygen supply",
             "Speeds up oxygen diffusion across alveolar walls into the bloodstream",
@@ -1490,21 +1490,21 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p4-17",
           question:
-            "A man and woman both have normal vision but their son is colour blind (an X-linked recessive condition). The mother must be:",
+            "In a family pedigree, two parents who do not have an inherited condition have a daughter who does have it. Which conclusion is correct?",
           options: [
-            "Homozygous normal",
-            "A carrier (X^B X^b)",
-            "Colour blind herself",
-            "Unable to pass on the allele",
+            "The allele for the condition is dominant and both parents are homozygous",
+            "The allele for the condition is recessive and both parents are heterozygous",
+            "The allele for the condition is recessive and both parents are homozygous",
+            "The allele for the condition is dominant and only the father is heterozygous",
           ],
           answerIndex: 1,
           explanation:
-            "A colour-blind son (X^b Y) inherited X^b from his mother (the father provides the Y). Since the mother has normal vision, she must be a carrier (X^B X^b).",
+            "If the allele were dominant, at least one parent would show the condition. Because two unaffected parents have an affected child, the allele must be recessive and the child is homozygous recessive, having inherited one recessive allele from each parent. Each parent therefore carries one recessive allele hidden by a dominant allele, so both are heterozygous.",
           difficulty: "challenge",
           hints: [
-            "A son gets his X chromosome from his mother.",
-            "He is colour blind, so where did his X^b come from?",
-            "The mother sees normally — so what is her genotype?",
+            "Could a dominant allele be present in a parent without showing?",
+            "The affected child must have received one copy of the allele from each parent.",
+            "Parents who carry the allele but do not show the condition have two different alleles.",
           ],
         },
         {
@@ -1620,16 +1620,16 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p4-24",
           question:
-            "Which of the following is a sustainable resource management practice for a forest?",
+            "In a fish farm, fish of different sizes are usually kept in separate tanks or nets. What is the main reason for this?",
           options: [
-            "Clear-felling the entire mature forest at once to maximise immediate timber profit",
-            "Replanting trees and only harvesting at a rate that allows regrowth",
-            "Burning all standing forest trees to clear the land permanently for cattle grazing",
-            "Removing all the fertile topsoil layer immediately after cutting down the woodland",
+            "To reduce intraspecific predation, because large fish may eat the smaller ones",
+            "To raise the water temperature so that all of the fish respire more slowly",
+            "To stop the farmer selectively breeding the fish for a faster growth rate",
+            "To increase interspecific competition for the food pellets that are supplied",
           ],
-          answerIndex: 1,
+          answerIndex: 0,
           explanation:
-            "Sustainable management harvests at a rate that the resource can replace (e.g. replanting and selective logging), maintaining the forest for future generations.",
+            "Intraspecific predation is when members of the same species eat each other. Separating fish by size stops large fish eating smaller fish of the same species, so more fish survive to be harvested. Interspecific predation (by other species) is controlled separately, for example with nets or cages.",
           difficulty: "warmup",
         },
         {
@@ -2767,7 +2767,7 @@ export const biologyExam: ComprehensiveExam = {
             "Smoking tobacco causes several diseases.\n\n(a) Explain how tar in cigarette smoke can lead to lung disease. [3]\n(b) Explain how carbon monoxide affects the blood. [2]",
           marks: 5,
           modelAnswer:
-            "(a) Tar settles on the lining of the airways and alveoli. It paralyses or destroys the cilia that normally sweep mucus and trapped dirt/microbes out, so mucus and pathogens accumulate, leading to infections such as bronchitis. Tar also contains carcinogens that can cause mutations leading to lung cancer, and it can damage the alveoli walls, reducing surface area and causing emphysema.\n\n(b) Carbon monoxide diffuses into the blood and binds irreversibly to haemoglobin (forming carboxyhaemoglobin), so less haemoglobin is available to carry oxygen. This reduces the oxygen-carrying capacity of the blood, putting strain on the heart.",
+            "(a) Tar settles on the lining of the airways and alveoli. It paralyses or destroys the cilia that normally sweep mucus and trapped dirt/microbes out, so mucus and pathogens accumulate, leading to infections such as bronchitis. Tar also contains carcinogens that can cause mutations leading to lung cancer, and it can damage the alveoli walls, reducing surface area and causing emphysema.\n\n(b) Carbon monoxide diffuses into the blood and binds very strongly to haemoglobin (forming carboxyhaemoglobin), so less haemoglobin is available to carry oxygen. This reduces the oxygen-carrying capacity of the blood, putting strain on the heart.",
           markScheme: [
             "(a) tar paralyses/destroys cilia so mucus and microbes build up [1]",
             "(a) leads to infections such as bronchitis [1]",
@@ -3223,47 +3223,47 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p4-08",
           question:
-            "Tissue fluid forms from blood at the capillaries.\n\n(a) Explain how tissue fluid is formed at the arterial end of a capillary. [3]\n(b) State the function of tissue fluid. [2]",
+            "Blood is made up of red blood cells, white blood cells, platelets and plasma.\n\n(a) Explain how platelets help to protect the body when the skin is cut. [3]\n(b) State two substances, other than blood cells and platelets, that are transported in the plasma. [2]",
           marks: 5,
           modelAnswer:
-            "(a) At the arterial end of a capillary, the blood is under relatively high hydrostatic (blood) pressure. This pressure forces plasma (containing water, glucose, oxygen, ions) out through the thin, permeable capillary wall into the spaces around the cells. Large molecules such as plasma proteins and the blood cells are too big to pass through and remain in the capillary. The fluid that leaves is called tissue fluid.\n\n(b) Tissue fluid bathes the body cells and is the medium through which substances are exchanged: it supplies the cells with oxygen, glucose and other nutrients, and carries away waste products such as carbon dioxide.",
+            "(a) When the skin is cut, platelets at the wound cause the blood to clot. The clot plugs the wound (and later dries to form a scab). This prevents further loss of blood and stops micro-organisms (pathogens) from entering the body through the wound.\n\n(b) Any two of: carbon dioxide; digested food (such as glucose or amino acids); urea; hormones.",
           markScheme: [
-            "(a) high blood/hydrostatic pressure at the arterial end [1]",
-            "(a) forces plasma/fluid out through the capillary wall [1]",
-            "(a) large proteins and cells stay in the capillary [1]",
-            "(b) supplies cells with oxygen/nutrients [1]",
-            "(b) removes waste (CO2) from cells [1]",
+            "(a) platelets cause the blood to clot / form a clot at the wound [1]",
+            "(a) prevents (further) blood loss [1]",
+            "(a) prevents entry of micro-organisms / pathogens [1]",
+            "(b) first correct substance (carbon dioxide / digested food e.g. glucose, amino acids / urea / hormones) [1]",
+            "(b) second correct substance [1]",
           ],
           commonError:
-            "Saying blood cells leave the capillary to form tissue fluid (they are too large to pass through).",
+            "Saying that platelets kill pathogens (that is the job of white blood cells), or naming oxygen as mainly carried in the plasma (it is carried by haemoglobin in red blood cells).",
           difficulty: "challenge",
           hints: [
-            "What pushes fluid out of the capillary?",
-            "Which components stay behind?",
-            "What is tissue fluid for?",
+            "Which process stops a cut from bleeding?",
+            "A clot protects the body in two ways.",
+            "Plasma is the liquid part of blood - what is dissolved in it?",
           ],
         },
         {
           id: "exam-biology-qa-p4-09",
           question:
-            "Explain the difference between active immunity and passive immunity, giving one example of each and stating which lasts longer. [5]",
+            "Explain how vaccination against a pathogen protects a person if they are later infected by that pathogen. [5]",
           marks: 5,
           modelAnswer:
-            "Active immunity is when the body makes its own antibodies in response to an antigen, either after catching an infection or after vaccination; memory cells are produced, so it is long-lasting. An example is immunity gained after having measles or after a measles vaccine. Passive immunity is when ready-made antibodies are given to the body from another source rather than being made by the body itself; no memory cells are produced, so it is short-lasting. An example is the antibodies passed from a mother to a baby across the placenta or in breast milk. Active immunity lasts much longer than passive immunity.",
+            "A vaccine contains a dead or weakened form of the pathogen (or its antigens), which does not cause the disease. Lymphocytes respond to the antigens by producing antibodies that are specific to the pathogen. Memory cells are also made, and these remain in the blood for a long time. If the real pathogen later enters the body, the memory cells recognise its antigens. Antibodies are then produced sooner, faster and in greater quantity, so the pathogen is destroyed before it can cause the symptoms of the disease.",
           markScheme: [
-            "active immunity: body makes its own antibodies [1]",
-            "active example (after infection or vaccination) / memory cells formed [1]",
-            "passive immunity: ready-made antibodies received from elsewhere [1]",
-            "passive example (placenta/breast milk) / no memory cells [1]",
-            "active immunity lasts longer than passive [1]",
+            "vaccine contains dead / weakened / inactive pathogen or its antigens [1]",
+            "lymphocytes produce antibodies specific to the pathogen [1]",
+            "memory cells are made (and remain in the body) [1]",
+            "on later infection antibodies are produced sooner / faster [1]",
+            "and in greater quantity, so the pathogen is destroyed before symptoms develop [1]",
           ],
           commonError:
-            "Stating both produce memory cells - only active immunity does, which is why it lasts longer.",
+            "Saying that the vaccine contains antibodies, or that it kills the pathogen directly - a vaccine contains antigens that stimulate the body to make its own memory cells.",
           difficulty: "challenge",
           hints: [
-            "Who makes the antibodies in each type?",
-            "Which type forms memory cells?",
-            "Match an example to each.",
+            "What is in a vaccine?",
+            "Which white blood cells respond, and what do they make?",
+            "Which cells remain afterwards, and how do they change the response to a later infection?",
           ],
         },
         {
@@ -3519,24 +3519,24 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p4-20",
           question:
-            "Conservation programmes aim to maintain biodiversity.\n\n(a) Explain two reasons why maintaining biodiversity is important. [2]\n(b) Describe two methods that can be used to conserve an endangered species. [3]",
+            "A student wants to compare the biodiversity of a mown lawn with that of an unmown meadow.\n\n(a) State what is meant by the terms biodiversity and community. [2]\n(b) Describe how the student could use quadrats to compare the biodiversity of the two areas. [3]",
           marks: 5,
           modelAnswer:
-            "(a) Maintaining biodiversity is important because: a wide variety of species keeps ecosystems stable and able to recover from change; many species are sources of food, medicines and useful materials; and a large gene pool provides genetic variety that may be needed for future selective breeding or to cope with environmental change. (Any two reasons.)\n\n(b) Methods include: protecting habitats by creating nature reserves or national parks where the species and its food/shelter are conserved; captive breeding programmes in zoos to increase numbers, then releasing individuals back into the wild; seed banks or gene banks to store genetic material; and laws/quotas to control hunting or fishing. (Any two methods described.)",
+            "(a) Biodiversity is the variety of different species living in an area (and how evenly their numbers are spread). A community is all the populations of different species living in the same area (habitat).\n\n(b) In each area, place a quadrat at random positions, for example using coordinates from a random number generator on a grid marked out with tape measures. In each quadrat, identify the different species present and count the number of individuals of each species. Repeat with the same number of quadrats of the same size (for example ten) in each area, then compare the number of species and their abundance: the area with more species, more evenly spread, has the higher biodiversity.",
           markScheme: [
-            "(a) first valid reason (stability / resources / gene pool) [1]",
-            "(a) second valid reason [1]",
-            "(b) first conservation method described (e.g. protected habitats/reserves) [1]",
-            "(b) second conservation method described (e.g. captive breeding/seed banks/laws) [1]",
-            "(b) clear description rather than just naming [1]",
+            "(a) biodiversity: the variety / number of different species in an area [1]",
+            "(a) community: all the populations of different species living in an area [1]",
+            "(b) quadrats placed at random in each area (e.g. random coordinates) [1]",
+            "(b) identify and count the species (and number of each) in every quadrat [1]",
+            "(b) repeat with the same number and size of quadrats in both areas and compare the results [1]",
           ],
           commonError:
-            "Just naming methods (e.g. 'zoos') without describing how they help conserve the species.",
+            "Choosing where to put the quadrats (which introduces bias) instead of placing them at random, or counting only the total number of plants rather than the number of different species.",
           difficulty: "core",
           hints: [
-            "Think about ecosystem stability and human uses.",
-            "A larger gene pool is valuable - why?",
-            "Describe how each conservation method actually protects the species.",
+            "Biodiversity is about how many different species there are.",
+            "How do you avoid bias when deciding where the quadrats go?",
+            "What must be kept the same in both areas for a fair comparison?",
           ],
         },
       ],

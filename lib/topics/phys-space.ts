@@ -320,7 +320,7 @@ export const physSpace: Topic = {
         "**The two pieces of evidence together:**\n" +
         "- **Redshift of light from distant galaxies** — all galaxies are moving away, and more distant galaxies recede faster → the Universe is expanding.\n" +
         "- **Cosmic microwave background radiation** — microwaves from all directions, the stretched, cooled remnant of radiation from a hot, dense early Universe.\n\n" +
-        "*Note on the two syllabuses:* Edexcel 4PH1 focuses on redshift as the main evidence for an expanding Universe and the Big Bang; Cambridge 0625 additionally requires the CMBR (and the idea that it has been redshifted to the microwave region). Both are included here so nothing is missed.",
+        "*Syllabus note:* Edexcel 4PH1 (Physics-only content, 8.13P–8.14P) requires both pieces of evidence for the Big Bang — red-shift of light from galaxies and the cosmic microwave background (CMB) radiation — so learn both.",
       diagrams: [
         {
           caption: "Redshift — spectral lines from a distant galaxy are shifted toward the red (longer-wavelength) end compared with a laboratory source",
@@ -365,26 +365,26 @@ export const physSpace: Topic = {
         "The Doppler effect: when a source moves away at speed v, the observed wavelength increases by a factor (1 + v/c). For galaxies, v ≪ c, so the fractional redshift z ≈ v/c. Hubble found z (and hence v) proportional to distance d: v = H₀d (Hubble's Law, not required by name in IGCSE but the qualitative relationship is). This directly implies a uniform expansion with no special centre.",
     },
     {
-      heading: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+      heading: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       discovery: {
         problem: "Look up at Orion: Betelgeuse glows orange-red while Rigel blazes blue-white — yet everyday taps label red as 'hot' and blue as 'cold'! In astrophysics, which star is actually hotter, and how can a cool red star still shine 10,000 times brighter than our Sun?",
         idea: "Hotter objects emit shorter-wavelength light, so **blue-white stars (>10,000–30,000 K) are the HOTTEST** and **red stars (~3,000 K) are the COOLEST**! A cool red star can still have huge **luminosity** (low/negative **absolute magnitude**) if its surface area is gigantic — making it a **Red Giant** or **Red Supergiant** in the top-right of the **Hertzsprung–Russell (HR) diagram**."
       },
-      body: `**1. Classifying Stars by Colour and Surface Temperature (Edexcel 8.7)**
+      body: `**1. Classifying Stars by Colour and Surface Temperature (Edexcel 8.7–8.8)**
 From **hottest** (shortest peak wavelength) to **coolest** (longest peak wavelength):
 - **Blue → Blue-white → White → Yellow-white → Yellow (the Sun, ~5,800 K) → Orange → Red (~3,000 K).**
 
-**2. Apparent Brightness vs Absolute Magnitude / Luminosity (Triple 8.10P)**
+**2. Apparent Brightness vs Absolute Magnitude / Luminosity (Triple 8.11P)**
 - A dim torch held 1 m from your eyes looks brighter than a lighthouse 20 km away — so **apparent brightness** depends on distance.
 - **Absolute magnitude** measures how bright a star would appear if placed at a **standard fixed distance** (10 parsecs / ~32.6 light-years), directly reflecting its true **luminosity** (total power output). *(Watch the historical scale: brighter / more luminous stars have MORE NEGATIVE absolute magnitudes, e.g. −5 is far brighter than +10!)*
 
-**3. Reading & Sketching the Hertzsprung–Russell (HR) Diagram (Triple 8.11P)**
+**3. Reading & Sketching the Hertzsprung–Russell (HR) Diagram (Triple 8.12P)**
 The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude** becoming more negative upwards) on the y-axis against **Surface Temperature** on the x-axis — **CRITICAL TRAP: Temperature runs BACKWARDS (HOTTEST on the LEFT → COOLEST on the RIGHT)!**
 - **Main Sequence (diagonal band from top-left to bottom-right):** stable hydrogen-fusing stars (~90% of stars). Hot blue-white high-mass stars sit **top-left** (bright & hot); the **Sun** sits near the middle; cool dim red dwarfs sit **bottom-right**.
 - **Red Giants & Red Supergiants (top-right):** **cool** (red, right side) yet **very luminous** (high up) because they have expanded to enormous radii.
 - **White Dwarfs (bottom-left):** **very hot** (white/blue-white, left side) yet **very dim** (low luminosity) because they are tiny Earth-sized stellar cores with tiny surface area.
 
-**4. Cosmological Doppler Redshift Equation (Triple 8.16P–8.18P)**
+**4. Cosmological Doppler Redshift Equation (Triple 8.15P–8.18P)**
 - Light from distant galaxies shows absorption lines shifted to **longer wavelengths (red-shift)**:
 - **\`(λ − λ₀) / λ₀ = Δλ / λ₀ = v / c\`**
   where **λ₀** = reference (laboratory) wavelength, **λ** = observed wavelength, **Δλ = λ − λ₀** = change in wavelength, **v** = recession speed of the galaxy, and **c** = speed of light in free space (\`3.0 × 10⁸ m/s\`).
@@ -555,7 +555,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
         ],
         answerIndex: 1,
         explanation: "White Dwarfs are very hot (left) but tiny so they have low luminosity (bottom-left). Red Giants are cool (right) but enormous in radius so they have high luminosity (top-right).",
-        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
         difficulty: "core"
       },
       {
@@ -569,7 +569,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
         ],
         answerIndex: 0,
         explanation: "Δλ / λ₀ = (420 − 400) / 400 = 20 / 400 = 0.05. Using Δλ / λ₀ = v / c gives v = 0.05 × 3.0 × 10⁸ = 1.5 × 10⁷ m/s.",
-        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
         difficulty: "core"
       }
   ],
@@ -673,7 +673,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           "v = 1.5 × 10⁷ m/s (accept 1.51 × 10⁷ m/s)"
         ],
         commonError: "Dividing Δλ by the observed wavelength 689 nm instead of the reference laboratory wavelength λ₀ = 656 nm.",
-        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
         difficulty: "challenge"
       }
   ],

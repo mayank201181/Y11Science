@@ -116,7 +116,10 @@ The melting point is the most useful purity test because it is easy to measure p
   <!-- Labels -->
   <text x="18" y="150" font-size="11" fill="#b7bce0" font-family="sans-serif">Flask</text>
   <text x="18" y="162" font-size="11" fill="#b7bce0" font-family="sans-serif">(mixture)</text>
-  <text x="108" y="65" font-size="11" fill="#b7bce0" font-family="sans-serif">Thermometer</text>
+  <!-- Thermometer: bulb level with the side arm -->
+  <line x1="75" y1="72" x2="75" y2="113" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="75" cy="116" r="3" fill="#fbbf24"/>
+  <text x="4" y="84" font-size="10" fill="#b7bce0" font-family="sans-serif">Thermometer</text>
   <text x="172" y="50" font-size="11" fill="#a78bfa" font-family="sans-serif">Condenser</text>
   <text x="228" y="200" font-size="11" fill="#34d399" font-family="sans-serif">Distillate</text>
   <text x="42" y="200" font-size="11" fill="#fb7185" font-family="sans-serif">Heat</text>
@@ -1021,7 +1024,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             question: "A white precipitate forms with NaOH(aq) and DISSOLVES in excess NaOH. Adding aqueous ammonia also gives a white precipitate that DISSOLVES in excess ammonia. Which ion is present?",
             options: ["Al³⁺", "Ca²⁺", "Zn²⁺", "Fe²⁺"],
             answerIndex: 2,
-            explanation: "Zn²⁺ gives a white precipitate that dissolves in BOTH excess NaOH and excess ammonia. Al³⁺ dissolves in excess NaOH but NOT in excess ammonia; Ca²⁺ dissolves in neither; Fe²⁺ gives green, not white.",
+            explanation: "Zn²⁺ gives a white precipitate that dissolves in BOTH excess NaOH and excess ammonia. Al³⁺ dissolves in excess NaOH but NOT in excess ammonia; Ca²⁺ gives a white precipitate with NaOH that does not dissolve in excess (and no precipitate with ammonia); Fe²⁺ gives green, not white.",
             guideRef: "Identifying Cations — NaOH, Ammonia and Flame Tests",
             difficulty: "core",
             hints: [

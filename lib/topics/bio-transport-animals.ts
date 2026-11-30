@@ -135,7 +135,7 @@ Because the blood returns to the heart between the two circuits, the left ventri
       ],
       diagrams: [
         {
-          caption: "Cross-section of the heart showing chambers, valves and major vessels",
+          caption: "Cross-section of the heart showing chambers, valves and major vessels (schematic: in a real heart the pulmonary artery leaves the right ventricle and the aorta leaves the left ventricle)",
           svg: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of the heart labelled with chambers valves and vessels">
   <!-- Outer heart shape -->
   <ellipse cx="160" cy="130" rx="100" ry="85" fill="#7f1d1d" stroke="#fb7185" stroke-width="2"/>

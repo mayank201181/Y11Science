@@ -47,10 +47,10 @@ export const chemistryExam: ComprehensiveExam = {
           question:
             "An atom has the electron configuration 2,8,7. In which group and period of the Periodic Table is it found?",
           options: [
-            "Group VII, Period 2",
-            "Group I, Period 3",
-            "Group V, Period 3",
-            "Group VII, Period 3",
+            "Group 7, Period 2",
+            "Group 1, Period 3",
+            "Group 5, Period 3",
+            "Group 7, Period 3",
           ],
           answerIndex: 3,
           explanation:
@@ -81,16 +81,16 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p1-05",
           question:
-            "Which of the following is a property typical of a Group I metal (alkali metal)?",
+            "Which of the following is a property typical of a Group 1 metal (alkali metal)?",
           options: [
             "Reacts vigorously with water to form an alkaline solution",
             "Has a very high density, high strength and high melting point",
-            "Forms brightly coloured compounds and acts as a catalyst",
+            "Forms an acidic oxide and does not conduct electricity at all",
             "Has a full outer electron shell and is chemically unreactive",
           ],
           answerIndex: 0,
           explanation:
-            "Group I metals react vigorously with water, releasing hydrogen and forming an alkaline metal hydroxide solution. They are soft, have low densities and low melting points, form white (not coloured) compounds, and have ONE outer electron, not a full shell.",
+            "Group 1 metals react vigorously with water, releasing hydrogen and forming an alkaline metal hydroxide solution. They are soft, have low densities and low melting points, conduct electricity and form basic (not acidic) oxides, and have ONE outer electron, not a full shell.",
           difficulty: "core",
         },
         {
@@ -492,7 +492,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p2-05",
           question:
-            "Why are the noble gases (Group VIII / 0) very unreactive?",
+            "Why are the noble gases (Group 0) very unreactive?",
           options: [
             "They have full outer electron shells",
             "They are very dense gases with large atoms",
@@ -507,7 +507,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p2-06",
           question:
-            "Going DOWN Group VII (the halogens), how do the reactivity and the colour change?",
+            "Going DOWN Group 7 (the halogens), how do the reactivity and the colour change?",
           options: [
             "Reactivity decreases; colour gets darker",
             "Reactivity increases; colour gets lighter",
@@ -516,14 +516,14 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 0,
           explanation:
-            "Down Group VII reactivity DECREASES (atoms are larger, so the outer shell is further from the nucleus and gains an electron less easily) and the elements get DARKER and denser (pale green Cl₂ → red-brown Br₂ → dark grey/purple I₂).",
+            "Down Group 7 reactivity DECREASES (atoms are larger, so the outer shell is further from the nucleus and gains an electron less easily) and the elements get DARKER and denser (pale green Cl₂ → red-brown Br₂ → dark grey/purple I₂).",
           difficulty: "core",
           hints: [
             "Halogens react by GAINING an electron — what makes that harder down the group?",
             "Larger atoms attract an incoming electron less strongly.",
             "Recall the colours: chlorine, bromine, iodine.",
           ],
-          strategy: "Group VII trend: reactivity falls, colour darkens down the group",
+          strategy: "Group 7 trend: reactivity falls, colour darkens down the group",
         },
         {
           id: "exam-chemistry-mcq-p2-07",
@@ -664,18 +664,23 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p2-15",
           question:
-            "Which oxide is amphoteric (reacting with both acids and bases)?",
-          options: ["Sodium oxide", "Carbon dioxide", "Aluminium oxide", "Sulfur dioxide"],
+            "An element burns in oxygen. The oxide formed dissolves in water to give a solution with a pH of 2. Which element could it be?",
+          options: [
+            "Sodium",
+            "Calcium",
+            "Sulfur",
+            "Magnesium",
+          ],
           answerIndex: 2,
           explanation:
-            "Aluminium oxide (Al₂O₃) is amphoteric: it reacts with acids (as a base) and with alkalis (as an acid). Sodium oxide is basic; carbon dioxide and sulfur dioxide are acidic oxides.",
+            "Non-metals form acidic oxides. Sulfur burns to form sulfur dioxide, which dissolves in water to give an acidic solution (pH below 7). Sodium, calcium and magnesium are metals; their oxides are basic and give alkaline solutions.",
           difficulty: "warmup",
           hints: [
-            "Amphoteric means reacting with both acids and bases.",
+            "A pH of 2 is strongly acidic.",
             "Metal oxides are usually basic, non-metal oxides acidic.",
-            "Aluminium and zinc oxides are the classic amphoteric examples.",
+            "Which of the four elements is a non-metal?",
           ],
-          strategy: "classify oxides: basic, acidic, amphoteric, neutral",
+          strategy: "classify elements by the acid-base character of their oxides",
         },
         {
           id: "exam-chemistry-mcq-p2-16",
@@ -810,39 +815,44 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p2-24",
           question:
-            "In the Contact process for making sulfuric acid, sulfur dioxide is converted to sulfur trioxide: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH negative. Which conditions give a good yield at an acceptable rate?",
+            "Brown nitrogen dioxide and colourless dinitrogen tetroxide reach equilibrium in a sealed syringe: 2NO₂(g) ⇌ N₂O₄(g). The forward reaction is exothermic. Which pair of changes would both move the position of equilibrium to the right?",
           options: [
-            "High temperature, low pressure, no catalyst",
-            "Room temperature with a platinum catalyst",
-            "Very low temperature and very high pressure",
-            "About 450 °C, ~1–2 atm, vanadium(V) oxide catalyst",
+            "Raising the temperature and raising the pressure",
+            "Raising the temperature and lowering the pressure",
+            "Lowering the temperature and lowering the pressure",
+            "Lowering the temperature and raising the pressure",
           ],
           answerIndex: 3,
           explanation:
-            "The Contact process uses around 450 °C (a compromise temperature: lower favours yield as the forward reaction is exothermic, but too low is slow), a modest pressure of about 1–2 atm (the reaction already gives a high yield, so high pressure is not needed), and a vanadium(V) oxide (V₂O₅) catalyst.",
+            "A decrease in temperature shifts the position of equilibrium in the exothermic direction, which here is the forward reaction. An increase in pressure shifts it towards the side with fewer moles of gas: there are 2 moles of gas on the left and 1 on the right, so higher pressure also favours the right-hand side.",
           difficulty: "challenge",
           hints: [
-            "The forward reaction is exothermic, so low temperature favours yield but is slow.",
-            "A moderate temperature is a compromise for rate and yield.",
-            "Recall the catalyst used in the Contact process.",
+            "The forward reaction is exothermic - which temperature change favours the exothermic direction?",
+            "Count the moles of gas on each side of the equation.",
+            "Higher pressure favours the side with fewer moles of gas.",
           ],
-          strategy: "industrial compromise: temperature, pressure, catalyst (V₂O₅)",
+          strategy: "equilibrium shifts: temperature (exothermic/endothermic) and pressure (moles of gas)",
         },
         {
           id: "exam-chemistry-mcq-p2-25",
           question:
-            "A solution has a pH of 2. By what factor is its hydrogen ion concentration greater than that of a solution with pH 4?",
-          options: ["2 times", "10 times", "100 times", "1000 times"],
+            "Which of these substances is a base but is NOT an alkali?",
+          options: [
+            "Sodium hydroxide",
+            "Potassium hydroxide",
+            "Copper(II) oxide",
+            "Aqueous ammonia",
+          ],
           answerIndex: 2,
           explanation:
-            "Each unit decrease in pH represents a ten-fold increase in H⁺ concentration. From pH 4 to pH 2 is a decrease of 2 units, so the H⁺ concentration is 10 × 10 = 100 times greater.",
+            "A base is a proton acceptor that neutralises an acid; an alkali is a base that is soluble in water. Copper(II) oxide neutralises acids but is insoluble in water, so it is a base and not an alkali. Sodium hydroxide, potassium hydroxide and aqueous ammonia are all soluble bases (alkalis).",
           difficulty: "challenge",
           hints: [
-            "The pH scale is logarithmic (base 10).",
-            "One pH unit = ×10 change in H⁺ concentration.",
-            "Two units = ×10 ×10.",
+            "An alkali is a base that dissolves in water.",
+            "All four substances can neutralise an acid.",
+            "Which one is insoluble in water?",
           ],
-          strategy: "pH logarithmic: each unit is a factor of 10 in [H⁺]",
+          strategy: "alkali = soluble base; metal oxides are usually insoluble bases",
         },
       ],
     },
@@ -891,7 +901,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p3-03",
           question:
-            "An element is in Group II and Period 4 of the Periodic Table. Which statement about it is correct?",
+            "An element is in Group 2 and Period 4 of the Periodic Table. Which statement about it is correct?",
           options: [
             "It has 2 outer-shell electrons and forms 2+ ions",
             "It has 4 outer-shell electrons",
@@ -900,12 +910,12 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 0,
           explanation:
-            "Group II elements have 2 outer-shell electrons and lose them to form 2+ ions (this element is calcium). They are reactive metals, not non-metals.",
+            "Group 2 elements have 2 outer-shell electrons and lose them to form 2+ ions (this element is calcium). They are reactive metals, not non-metals.",
           difficulty: "core",
           hints: [
             "The group number equals the number of outer electrons.",
             "Metals lose their outer electrons to form positive ions.",
-            "Group II → loses 2 electrons.",
+            "Group 2 → loses 2 electrons.",
           ],
           strategy: "group number → outer electrons → ion charge for metals",
         },
@@ -928,16 +938,16 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p3-05",
           question:
-            "Which property is typical of a transition element?",
+            "Which pair of properties shows that an element is a metal?",
           options: [
-            "Low density and very low melting point",
-            "Forms ions of only one fixed charge",
-            "Forms coloured compounds and can act as a catalyst",
-            "Is very reactive with cold water",
+            "It does not conduct electricity and its oxide is acidic",
+            "It does not conduct electricity and its oxide is basic",
+            "It conducts electricity and its oxide is basic",
+            "It conducts electricity and its oxide is acidic",
           ],
           answerIndex: 2,
           explanation:
-            "Transition elements form coloured compounds, often have variable oxidation states (more than one ion charge), act as catalysts, and have high densities and high melting points. They are far less reactive with water than Group I metals.",
+            "Metals conduct electricity and form basic oxides. Non-metals (with a few exceptions such as graphite) do not conduct electricity and form acidic oxides. These two properties are used to classify elements as metals or non-metals.",
           difficulty: "warmup",
         },
         {
@@ -985,34 +995,44 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p3-08",
           question:
-            "What is the oxidation state (number) of sulfur in sulfuric acid, H₂SO₄?",
-          options: ["+2", "+4", "+6", "−2"],
+            "Magnesium reacts with copper(II) sulfate solution: Mg + Cu²⁺ → Mg²⁺ + Cu. Which species is the oxidising agent?",
+          options: [
+            "Mg",
+            "Mg²⁺",
+            "Cu²⁺",
+            "Cu",
+          ],
           answerIndex: 2,
           explanation:
-            "H is +1 (×2 = +2), O is −2 (×4 = −8). For a neutral molecule the total is 0: (+2) + S + (−8) = 0, so S = +6.",
+            "Cu²⁺ gains two electrons to become Cu, so it is reduced. Mg loses two electrons to become Mg²⁺, so it is oxidised. The oxidising agent is the species that oxidises something else and is itself reduced: Cu²⁺.",
           difficulty: "challenge",
           hints: [
-            "Hydrogen is usually +1, oxygen usually −2.",
-            "The oxidation numbers must sum to zero in a neutral compound.",
-            "(2 × +1) + S + (4 × −2) = 0.",
+            "Oxidation is loss of electrons; reduction is gain of electrons.",
+            "An oxidising agent takes electrons from another species.",
+            "Which reactant gains electrons?",
           ],
-          strategy: "oxidation states sum to the overall charge (0 for a molecule)",
+          strategy: "oxidising agent = the reactant that is reduced (gains electrons)",
         },
         {
           id: "exam-chemistry-mcq-p3-09",
           question:
-            "How many molecules are present in 0.50 mol of carbon dioxide? (Avogadro constant = 6.0 × 10²³ /mol)",
-          options: ["3.0 × 10²³", "6.0 × 10²³", "1.2 × 10²⁴", "0.50"],
+            "What is the amount, in moles, of carbon dioxide in 22 g of CO₂? (Ar: C = 12, O = 16)",
+          options: [
+            "0.50 mol",
+            "2.0 mol",
+            "0.79 mol",
+            "968 mol",
+          ],
           answerIndex: 0,
           explanation:
-            "Number of molecules = moles × Avogadro constant = 0.50 × 6.0 × 10²³ = 3.0 × 10²³ molecules.",
+            "Mr of CO₂ = 12 + (2 × 16) = 44. Amount = mass ÷ Mr = 22 ÷ 44 = 0.50 mol.",
           difficulty: "core",
           hints: [
-            "Number of particles = moles × Avogadro constant.",
-            "0.50 × 6.0 × 10²³.",
-            "Half of 6.0 × 10²³.",
+            "First work out the relative formula mass of CO₂.",
+            "Amount in moles = mass ÷ Mr.",
+            "22 ÷ 44.",
           ],
-          strategy: "particles = moles × 6.0 × 10²³",
+          strategy: "moles = mass ÷ Mr",
         },
         {
           id: "exam-chemistry-mcq-p3-10",
@@ -1148,7 +1168,7 @@ export const chemistryExam: ComprehensiveExam = {
           options: ["Copper", "Zinc", "Potassium", "Iron"],
           answerIndex: 2,
           explanation:
-            "Order of reactivity (most to least, of these four): potassium > zinc > iron > copper. Potassium (a Group I metal) is by far the most reactive.",
+            "Order of reactivity (most to least, of these four): potassium > zinc > iron > copper. Potassium (a Group 1 metal) is by far the most reactive.",
           difficulty: "warmup",
         },
         {
@@ -1285,7 +1305,7 @@ export const chemistryExam: ComprehensiveExam = {
             "Adding heat favours the endothermic direction.",
             "That is the reverse reaction here.",
           ],
-          strategy: "Le Chatelier: raising T favours the endothermic direction",
+          strategy: "raising the temperature favours the endothermic direction",
         },
         {
           id: "exam-chemistry-mcq-p3-25",
@@ -1454,23 +1474,23 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-09",
           question:
-            "Which change at the cathode would deposit MORE metal during electrolysis (using the same solution)?",
+            "Dilute sulfuric acid is electrolysed using inert electrodes. Which gas is produced at each electrode?",
           options: [
-            "Decreasing the current",
-            "Decreasing the time",
-            "Increasing both the current and the time",
-            "Using a smaller electrode",
+            "Oxygen at the cathode and hydrogen at the anode",
+            "Sulfur dioxide at the cathode and oxygen at the anode",
+            "Hydrogen at the cathode and oxygen at the anode",
+            "Hydrogen at the cathode and sulfur dioxide at the anode",
           ],
           answerIndex: 2,
           explanation:
-            "The amount of substance deposited depends on the charge passed (Q = I × t). Increasing both the current and the time increases the total charge and therefore the mass of metal deposited.",
+            "Hydrogen ions (H⁺) are attracted to the negative electrode (cathode), where they gain electrons to form hydrogen gas. At the positive electrode (anode) oxygen gas is given off; the sulfate ions stay in solution.",
           difficulty: "warmup",
           hints: [
-            "Mass deposited depends on the charge passed.",
-            "Charge = current × time.",
-            "Bigger current and longer time → more charge.",
+            "Positive ions move to the negative electrode (cathode).",
+            "Which positive ion do all acids contain?",
+            "Sulfate ions are not discharged from aqueous solution.",
           ],
-          strategy: "Q = It controls amount deposited in electrolysis",
+          strategy: "electrolysis of dilute sulfuric acid: H₂ at cathode, O₂ at anode",
         },
         {
           id: "exam-chemistry-mcq-p4-10",
@@ -1517,44 +1537,44 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-12",
           question:
-            "A reaction is at equilibrium. The concentration of a reactant is suddenly increased. What happens?",
+            "Solid ammonium chloride is heated in a test tube. A white solid forms on the cooler, upper part of the tube. What is the best explanation?",
           options: [
-            "The equilibrium shifts to oppose the change, forming more products",
-            "The equilibrium shifts to form more reactants",
-            "Nothing happens",
-            "The reaction stops",
+            "It breaks down into two gases, which recombine as they cool",
+            "It melts, and the liquid creeps up the tube and then freezes",
+            "It reacts with oxygen in the air to form a white metal oxide",
+            "It loses water of crystallisation, which then condenses there",
           ],
           answerIndex: 0,
           explanation:
-            "By Le Chatelier's principle, increasing the concentration of a reactant shifts the equilibrium to the right (towards products) to oppose the change and reduce the added reactant.",
+            "Heating ammonium chloride is a reversible reaction: NH₄Cl(s) ⇌ NH₃(g) + HCl(g). On heating, the solid decomposes into ammonia and hydrogen chloride gases. In the cooler part of the tube the reverse reaction takes place and the two gases recombine to form solid ammonium chloride again.",
           difficulty: "core",
           hints: [
-            "Le Chatelier: the system opposes the change made.",
-            "Adding reactant pushes the position towards products.",
-            "More reactant → more product formed.",
+            "This is one of the reversible reactions you need to know.",
+            "Heating drives the forward reaction; what happens when the products cool?",
+            "The white solid at the top is the same substance that was heated.",
           ],
-          strategy: "Le Chatelier: increasing reactant shifts equilibrium to products",
+          strategy: "reversible reactions: effect of heat on ammonium chloride",
         },
         {
           id: "exam-chemistry-mcq-p4-13",
           question:
-            "Which is the strongest acid in solution at the same concentration?",
+            "Universal indicator is used to find the pH of four solutions. Which solution is weakly acidic?",
           options: [
-            "Ethanoic acid (a weak acid)",
-            "Carbonic acid (a weak acid)",
-            "Hydrochloric acid (a strong acid)",
-            "Citric acid (a weak acid)",
+            "The solution with pH 1",
+            "The solution with pH 9",
+            "The solution with pH 5",
+            "The solution with pH 13",
           ],
           answerIndex: 2,
           explanation:
-            "Hydrochloric acid is a strong acid: it is fully ionised in water, giving the highest H⁺ concentration and the lowest pH of the four at the same concentration. The others are weak acids (only partially ionised).",
+            "On the pH scale, 0–3 is strongly acidic, 4–6 is weakly acidic, 7 is neutral, 8–10 is weakly alkaline and 11–14 is strongly alkaline. A pH of 5 is therefore weakly acidic.",
           difficulty: "warmup",
           hints: [
-            "Strong acids ionise completely; weak acids only partially.",
-            "More ionisation → more H⁺ → lower pH.",
-            "Which is described as strong?",
+            "Acidic solutions have a pH below 7.",
+            "The closer the pH is to 7, the weaker the acidity.",
+            "Which value is below 7 but close to it?",
           ],
-          strategy: "strong acid = fully ionised → higher [H⁺] than weak acids",
+          strategy: "pH scale: 0–3 strongly acidic, 4–6 weakly acidic, 7 neutral",
         },
         {
           id: "exam-chemistry-mcq-p4-14",
@@ -1595,15 +1615,20 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-16",
           question:
-            "Aqueous sodium hydroxide is added to a solution of an unknown metal salt, giving a blue precipitate. Which ion is present?",
-          options: ["Fe²⁺", "Cu²⁺", "Fe³⁺", "Zn²⁺"],
+            "Aqueous sodium hydroxide is added to a solution of an unknown salt, giving a blue precipitate. Which ion is present?",
+          options: [
+            "Fe²⁺",
+            "Cu²⁺",
+            "Fe³⁺",
+            "NH₄⁺",
+          ],
           answerIndex: 1,
           explanation:
-            "Copper(II) ions give a blue precipitate of copper(II) hydroxide with NaOH. Fe²⁺ gives green, Fe³⁺ gives red-brown, and Zn²⁺ gives a white precipitate (soluble in excess).",
+            "Copper(II) ions give a blue precipitate of copper(II) hydroxide with NaOH. Fe²⁺ gives a green precipitate, Fe³⁺ gives a red-brown precipitate, and NH₄⁺ gives no precipitate (ammonia gas is given off on warming).",
           difficulty: "core",
           hints: [
             "Learn the precipitate colours with sodium hydroxide.",
-            "Blue is characteristic of one transition metal ion.",
+            "Blue is characteristic of one of these metal ions.",
             "Cu(OH)₂ is blue.",
           ],
           strategy: "identify cation by hydroxide precipitate colour",
@@ -1741,23 +1766,23 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-25",
           question:
-            "Which set of conditions and catalyst is used in the Haber process for making ammonia?",
+            "Ammonia is made in a reversible reaction: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The forward reaction is exothermic. Which change would increase the yield of ammonia at equilibrium?",
           options: [
-            "About 450 °C, 200 atm, iron catalyst",
-            "About 25 °C, 1 atm, nickel catalyst",
-            "About 450 °C, 2 atm, vanadium(V) oxide catalyst",
-            "About 1000 °C, 1 atm, no catalyst",
+            "Increasing the pressure of the gas mixture",
+            "Increasing the temperature of the mixture",
+            "Adding more of the iron catalyst that is used",
+            "Decreasing the pressure of the gas mixture",
           ],
           answerIndex: 0,
           explanation:
-            "The Haber process uses approximately 450 °C, about 200 atm pressure, and an iron catalyst. (450 °C is a compromise between yield and rate; high pressure favours the side with fewer gas moles.) Vanadium(V) oxide at ~1–2 atm is used in the Contact process, not the Haber process.",
+            "There are 4 moles of gas on the left and 2 moles of gas on the right, so an increase in pressure shifts the position of equilibrium to the right, the side with fewer moles of gas, giving more ammonia. An increase in temperature shifts the position of equilibrium in the endothermic direction (the reverse reaction), and a catalyst does not change the position of equilibrium at all.",
           difficulty: "core",
           hints: [
-            "Distinguish the Haber process from the Contact process.",
-            "Recall the Haber catalyst is a metal.",
-            "High pressure favours fewer moles of gas (the NH₃ side).",
+            "Count the moles of gas on each side of the equation.",
+            "Higher pressure favours the side with fewer moles of gas.",
+            "A catalyst changes the rate, not the position of equilibrium.",
           ],
-          strategy: "Haber conditions: ~450 °C, ~200 atm, iron catalyst",
+          strategy: "equilibrium yield: pressure (moles of gas), temperature (exothermic direction), catalyst (no shift)",
         },
       ],
     },
@@ -1794,13 +1819,13 @@ export const chemistryExam: ComprehensiveExam = {
           marks: 6,
           difficulty: "core",
           modelAnswer:
-            "(a) Protons = 11; electrons = 11 (neutral atom); neutrons = mass number − proton number = 23 − 11 = 12.\n\n(b) Electron configuration: 2,8,1.\n\n(c) Sodium is in Group I (it has 1 electron in its outer shell) and Period 3 (it has 3 occupied electron shells).",
+            "(a) Protons = 11; electrons = 11 (neutral atom); neutrons = mass number − proton number = 23 − 11 = 12.\n\n(b) Electron configuration: 2,8,1.\n\n(c) Sodium is in Group 1 (it has 1 electron in its outer shell) and Period 3 (it has 3 occupied electron shells).",
           markScheme: [
             "(a) protons = 11 and electrons = 11 [1]",
             "(a) neutrons = 12 [1]",
             "(a) link: neutrons = mass number − proton number [1]",
             "(b) 2,8,1 [1]",
-            "(c) Group I because 1 outer-shell electron [1]",
+            "(c) Group 1 because 1 outer-shell electron [1]",
             "(c) Period 3 because 3 electron shells [1]",
           ],
           commonError:
@@ -1815,11 +1840,11 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-03",
           question:
-            "Bromine (Br) and chlorine (Cl) are both in Group VII of the Periodic Table.\n\n(a) State and explain the trend in reactivity going down Group VII. [3]\n(b) Chlorine is bubbled through a solution of potassium bromide. Describe what you would see and write a balanced equation for the reaction. [3]",
+            "Bromine (Br) and chlorine (Cl) are both in Group 7 of the Periodic Table.\n\n(a) State and explain the trend in reactivity going down Group 7. [3]\n(b) Chlorine is bubbled through a solution of potassium bromide. Describe what you would see and write a balanced equation for the reaction. [3]",
           marks: 6,
           difficulty: "core",
           modelAnswer:
-            "(a) Reactivity decreases going down Group VII. Going down the group the atoms get larger and the outer shell is further from the nucleus, with more inner shells shielding the nuclear charge. The atom therefore attracts an incoming electron less strongly, so it gains an electron less easily and is less reactive.\n\n(b) Chlorine is more reactive than bromine, so it displaces bromine from the solution. The colourless solution turns orange/brown as bromine is formed.\n    Equation: Cl₂ + 2KBr → 2KCl + Br₂.",
+            "(a) Reactivity decreases going down Group 7. Going down the group the atoms get larger and the outer shell is further from the nucleus, with more inner shells shielding the nuclear charge. The atom therefore attracts an incoming electron less strongly, so it gains an electron less easily and is less reactive.\n\n(b) Chlorine is more reactive than bromine, so it displaces bromine from the solution. The colourless solution turns orange/brown as bromine is formed.\n    Equation: Cl₂ + 2KBr → 2KCl + Br₂.",
           markScheme: [
             "(a) reactivity decreases down the group [1]",
             "(a) atoms larger / outer shell further from nucleus / more shielding [1]",
@@ -1835,7 +1860,7 @@ export const chemistryExam: ComprehensiveExam = {
             "Larger atoms attract an incoming electron less strongly.",
             "A more reactive halogen displaces a less reactive one.",
           ],
-          strategy: "Group VII trend by atomic size/shielding; displacement reaction",
+          strategy: "Group 7 trend by atomic size/shielding; displacement reaction",
         },
         {
           id: "exam-chemistry-qa-p1-04",
@@ -2050,15 +2075,15 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-12",
           question:
-            "Ammonia is manufactured in the Haber process:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)  ΔH = −92 kJ/mol\n\n(a) State the typical conditions of temperature, pressure and catalyst used. [3]\n(b) Explain why a high pressure increases the equilibrium yield of ammonia. [2]\n(c) Explain why a moderate temperature of around 450 °C is used rather than a lower temperature, even though a lower temperature would give a higher yield. [2]",
+            "Ammonia is manufactured in the Haber process at about 450 °C and 200 atm, using an iron catalyst:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g)  ΔH = −92 kJ/mol\n\n(a) State the effect of the iron catalyst on the rate of the reaction and on the position of equilibrium, and explain its effect on the position of equilibrium. [3]\n(b) Explain why a high pressure increases the equilibrium yield of ammonia. [2]\n(c) Explain why a moderate temperature of around 450 °C is used rather than a lower temperature, even though a lower temperature would give a higher yield. [2]",
           marks: 7,
           difficulty: "challenge",
           modelAnswer:
-            "(a) Temperature: about 450 °C; pressure: about 200 atm; catalyst: iron.\n\n(b) The left-hand side has 4 moles of gas (1 N₂ + 3 H₂) and the right has 2 moles (2 NH₃). Increasing the pressure shifts the equilibrium towards the side with fewer moles of gas (the right) to reduce the pressure, so more ammonia is formed (higher yield).\n\n(c) The forward reaction is exothermic, so a lower temperature would give a higher equilibrium yield. However, at a low temperature the rate of reaction is very slow, so it would take too long to reach equilibrium. 450 °C is a compromise: it gives an acceptable rate and a reasonable yield, making the process economically viable.",
+            "(a) The catalyst increases the rate of the reaction. It does not change the position of equilibrium (the yield of ammonia is the same), because it increases the rate of the forward reaction and the rate of the reverse reaction by the same amount.\n\n(b) The left-hand side has 4 moles of gas (1 N₂ + 3 H₂) and the right has 2 moles (2 NH₃). Increasing the pressure shifts the equilibrium towards the side with fewer moles of gas (the right) to reduce the pressure, so more ammonia is formed (higher yield).\n\n(c) The forward reaction is exothermic, so a lower temperature would give a higher equilibrium yield. However, at a low temperature the rate of reaction is very slow, so it would take too long to reach equilibrium. 450 °C is a compromise: it gives an acceptable rate and a reasonable yield, making the process economically viable.",
           markScheme: [
-            "(a) ~450 °C [1]",
-            "(a) ~200 atm [1]",
-            "(a) iron catalyst [1]",
+            "(a) catalyst increases the rate of reaction [1]",
+            "(a) no effect on the position of equilibrium / yield [1]",
+            "(a) forward and reverse reactions are speeded up equally [1]",
             "(b) fewer moles of gas on the right (2 vs 4) [1]",
             "(b) higher pressure shifts equilibrium to side with fewer gas moles → more NH₃ [1]",
             "(c) low temperature gives higher yield but rate too slow [1]",
@@ -2068,10 +2093,10 @@ export const chemistryExam: ComprehensiveExam = {
             "Saying the catalyst increases the yield — it only speeds up reaching equilibrium and does not change the position.",
           hints: [
             "Count the moles of gas on each side.",
-            "Le Chatelier: pressure favours fewer gas moles.",
+            "Higher pressure favours the side with fewer moles of gas.",
             "Low temperature = high yield but slow; explain the compromise.",
           ],
-          strategy: "Haber conditions + Le Chatelier + compromise reasoning",
+          strategy: "catalyst and equilibrium; pressure and moles of gas; compromise temperature",
         },
         {
           id: "exam-chemistry-qa-p1-13",
@@ -2088,13 +2113,13 @@ export const chemistryExam: ComprehensiveExam = {
             "(c) red-brown [1]",
           ],
           commonError:
-            "Confusing the green Fe²⁺ precipitate with the red-brown Fe³⁺ precipitate. Also forgetting the precipitate does not dissolve in excess (distinguishes from Al³⁺/Zn²⁺ which do).",
+            "Confusing the green Fe²⁺ precipitate with the red-brown Fe³⁺ precipitate.",
           hints: [
             "Green hydroxide precipitate suggests iron(II).",
             "Balance the charge: Fe²⁺ needs two OH⁻.",
             "Iron(III) hydroxide is red-brown.",
           ],
-          strategy: "cation identification by hydroxide colour and solubility in excess",
+          strategy: "cation identification by hydroxide precipitate colour",
         },
         {
           id: "exam-chemistry-qa-p1-14",
@@ -2154,25 +2179,25 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-16",
           question:
-            "Hydrochloric acid is a strong acid and ethanoic acid is a weak acid.\n\n(a) Explain the difference between a strong acid and a weak acid in terms of ionisation. [2]\n(b) Equal volumes and concentrations of the two acids are compared. State and explain which has the lower pH. [2]",
+            "Hydrochloric acid reacts with ammonia.\n\n(a) State what is meant by an acid and by a base in terms of proton transfer. [2]\n(b) The reaction can be written as HCl + NH₃ → NH₄⁺ + Cl⁻. Identify the species that acts as the base in this reaction and explain your answer. [2]",
           marks: 4,
-          difficulty: "challenge",
           modelAnswer:
-            "(a) A strong acid is fully (completely) ionised in water, releasing all of its hydrogen ions. A weak acid is only partially ionised in water, so only a small fraction of its molecules release hydrogen ions.\n\n(b) Hydrochloric acid has the lower pH. Because it is fully ionised, it produces a higher concentration of hydrogen ions than the same concentration of ethanoic acid (which is only partially ionised), and a higher [H⁺] gives a lower pH.",
+            "(a) An acid is a proton (H⁺) donor. A base is a proton (H⁺) acceptor.\n\n(b) Ammonia, NH₃, is the base. It accepts a proton (H⁺) from the HCl to become the ammonium ion, NH₄⁺ (the HCl donates the proton, so HCl is the acid).",
           markScheme: [
-            "(a) strong acid fully / completely ionised [1]",
-            "(a) weak acid only partially ionised [1]",
-            "(b) hydrochloric acid has lower pH [1]",
-            "(b) because it gives a higher [H⁺] (fully ionised) [1]",
+            "(a) acid is a proton / H⁺ donor [1]",
+            "(a) base is a proton / H⁺ acceptor [1]",
+            "(b) ammonia / NH₃ is the base [1]",
+            "(b) because it accepts a proton / H⁺ (forming NH₄⁺) [1]",
           ],
           commonError:
-            "Confusing 'strong' with 'concentrated'. Strength is about degree of ionisation; concentration is about amount dissolved per volume.",
+            "Describing a base as an OH⁻ donor only. Ammonia contains no hydroxide ions but is still a base, because it accepts a proton.",
+          difficulty: "challenge",
           hints: [
-            "Strength refers to how fully the acid ionises.",
-            "More ionisation means more H⁺ ions.",
-            "Higher [H⁺] means lower pH.",
+            "A proton is a hydrogen ion, H⁺.",
+            "Compare NH₃ with NH₄⁺ - what has it gained?",
+            "The species that gains the H⁺ is the base.",
           ],
-          strategy: "distinguish strong/weak (ionisation) from concentrated/dilute",
+          strategy: "acid = proton donor, base = proton acceptor; follow the H⁺",
         },
         {
           id: "exam-chemistry-qa-p1-17",
@@ -2373,7 +2398,7 @@ export const chemistryExam: ComprehensiveExam = {
           commonError:
             "Saying ionic solids 'share electrons' — ionic bonding involves electron TRANSFER, not sharing.",
           hints: [
-            "Sodium is in Group I; chlorine in Group VII.",
+            "Sodium is in Group 1; chlorine in Group 7.",
             "Electrons transfer from metal to non-metal.",
             "Conduction needs ions free to move.",
           ],
@@ -2556,27 +2581,27 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p2-10",
           question:
-            "Sulfuric acid is manufactured by the Contact process. A key step is:\n2SO₂(g) + O₂(g) ⇌ 2SO₃(g)  ΔH = −196 kJ/mol\n\n(a) State the catalyst used and the typical operating temperature. [2]\n(b) Explain why a very high temperature is NOT used, even though it would increase the rate. [2]\n(c) Explain why a very high pressure is not necessary for this step. [2]",
+            "Sulfur dioxide reacts with oxygen in a reversible reaction. The gases are left in a sealed container until equilibrium is reached:\n2SO₂(g) + O₂(g) ⇌ 2SO₃(g)  ΔH = −196 kJ/mol\n\n(a) A catalyst is added to the mixture. State and explain the effect on the position of equilibrium. [2]\n(b) State and explain the effect of increasing the temperature on the equilibrium yield of SO₃. [2]\n(c) State and explain the effect of increasing the pressure on the equilibrium yield of SO₃. [2]",
           marks: 6,
-          difficulty: "challenge",
           modelAnswer:
-            "(a) Catalyst: vanadium(V) oxide (V₂O₅). Temperature: about 450 °C.\n\n(b) The forward reaction is exothermic, so a higher temperature would shift the equilibrium to the left (towards the reactants), reducing the equilibrium yield of SO₃. A very high temperature would therefore lower the yield, so a compromise temperature (~450 °C) is used to give a good yield at an acceptable rate.\n\n(c) The forward reaction already gives a very high yield of SO₃ at around 1–2 atm. Although the left has more moles of gas (3) than the right (2), so high pressure would favour SO₃ slightly, the yield is already so high (about 99%) that the extra cost and danger of using very high pressure is not worthwhile.",
+            "(a) The position of equilibrium does not change. A catalyst increases the rate of the forward reaction and the rate of the reverse reaction by the same amount, so equilibrium is reached more quickly but the yield is the same.\n\n(b) The yield of SO₃ decreases. The forward reaction is exothermic, so an increase in temperature shifts the position of equilibrium in the endothermic direction, which is the reverse reaction (to the left).\n\n(c) The yield of SO₃ increases. There are 3 moles of gas on the left and 2 moles of gas on the right, and an increase in pressure shifts the position of equilibrium towards the side with fewer moles of gas (to the right).",
           markScheme: [
-            "(a) vanadium(V) oxide / V₂O₅ [1]",
-            "(a) ~450 °C [1]",
-            "(b) forward reaction exothermic; high temperature lowers yield [1]",
-            "(b) compromise temperature for yield and rate [1]",
-            "(c) yield already very high at low/moderate pressure [1]",
-            "(c) high pressure costly/dangerous and not needed [1]",
+            "(a) no change in the position of equilibrium [1]",
+            "(a) forward and reverse reactions are speeded up equally [1]",
+            "(b) yield of SO₃ decreases / equilibrium shifts to the left [1]",
+            "(b) because the forward reaction is exothermic / shift is in the endothermic direction [1]",
+            "(c) yield of SO₃ increases / equilibrium shifts to the right [1]",
+            "(c) because there are fewer moles of gas on the right (3 → 2) [1]",
           ],
           commonError:
-            "Confusing the Contact process catalyst (V₂O₅) with the Haber process catalyst (iron).",
+            "Saying that a catalyst increases the yield. A catalyst only changes how quickly equilibrium is reached, not where the equilibrium lies.",
+          difficulty: "challenge",
           hints: [
-            "Recall the Contact process catalyst.",
-            "The forward reaction is exothermic — what does high temperature do to yield?",
-            "Consider whether high pressure is needed if the yield is already high.",
+            "A catalyst speeds up both directions of a reversible reaction.",
+            "The forward reaction is exothermic - which direction does heating favour?",
+            "Count the moles of gas on each side.",
           ],
-          strategy: "Contact process: catalyst, compromise temperature, low pressure rationale",
+          strategy: "equilibrium: catalyst (no shift), temperature (ΔH sign), pressure (moles of gas)",
         },
         {
           id: "exam-chemistry-qa-p2-11",
@@ -2621,7 +2646,7 @@ export const chemistryExam: ComprehensiveExam = {
           commonError:
             "Forgetting that the metal must be BELOW carbon for carbon reduction to work.",
           hints: [
-            "Group I metals are the most reactive.",
+            "Group 1 metals are the most reactive.",
             "Only some metals react with cold water.",
             "Compare each metal with carbon's position.",
           ],
@@ -2897,7 +2922,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-03",
           question:
-            "(a) Explain why the noble gases are chemically very unreactive. [2]\n(b) Sodium is in Group I and chlorine is in Group VII. State the type of ion each forms and explain why their compound (NaCl) is more stable than the separate elements. [3]",
+            "(a) Explain why the noble gases are chemically very unreactive. [2]\n(b) Sodium is in Group 1 and chlorine is in Group 7. State the type of ion each forms and explain why their compound (NaCl) is more stable than the separate elements. [3]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
@@ -2913,7 +2938,7 @@ export const chemistryExam: ComprehensiveExam = {
             "Saying noble gases have 'no electrons in the outer shell' — they have a FULL outer shell.",
           hints: [
             "Full outer shells are stable.",
-            "Group I loses electrons; Group VII gains them.",
+            "Group 1 loses electrons; Group 7 gains them.",
             "Stability comes from full shells and attraction between ions.",
           ],
           strategy: "stability from full outer shells; ion formation by transfer",
@@ -3045,7 +3070,7 @@ export const chemistryExam: ComprehensiveExam = {
             "Temperature change favours the endothermic direction when heated.",
             "Count moles of gas on each side for the pressure effect.",
           ],
-          strategy: "Le Chatelier; recognise equal gas moles → no pressure effect",
+          strategy: "heating favours the endothermic direction; equal gas moles → no pressure effect",
         },
         {
           id: "exam-chemistry-qa-p3-09",
@@ -3184,11 +3209,10 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-14",
           question:
-            "A student tests an unknown solution.\n- Adding aqueous sodium hydroxide and warming gives a gas that turns damp red litmus paper blue.\n- Adding dilute nitric acid then aqueous silver nitrate gives a cream precipitate, insoluble in dilute ammonia but soluble in concentrated ammonia.\n\n(a) Identify the gas produced in the first test and the ion it indicates. [2]\n(b) Identify the anion shown by the second test. [1]\n(c) Suggest the identity of the unknown compound. [1]",
+            "A student tests an unknown solution.\n- Adding aqueous sodium hydroxide and warming gives a gas that turns damp red litmus paper blue.\n- Adding dilute nitric acid then aqueous silver nitrate gives a cream precipitate.\n\n(a) Identify the gas produced in the first test and the ion it indicates. [2]\n(b) Identify the anion shown by the second test. [1]\n(c) Suggest the identity of the unknown compound. [1]",
           marks: 4,
-          difficulty: "challenge",
           modelAnswer:
-            "(a) The gas is ammonia (NH₃), which turns damp red litmus paper blue. It indicates the ammonium ion, NH₄⁺.\n\n(b) The cream precipitate (silver bromide) that is insoluble in dilute ammonia but soluble in concentrated ammonia indicates the bromide ion, Br⁻.\n\n(c) The compound is ammonium bromide, NH₄Br.",
+            "(a) The gas is ammonia (NH₃), which turns damp red litmus paper blue. It indicates the ammonium ion, NH₄⁺.\n\n(b) The cream precipitate (silver bromide) indicates the bromide ion, Br⁻.\n\n(c) The compound is ammonium bromide, NH₄Br.",
           markScheme: [
             "(a) gas is ammonia / NH₃ [1]",
             "(a) indicates ammonium ion NH₄⁺ [1]",
@@ -3196,10 +3220,11 @@ export const chemistryExam: ComprehensiveExam = {
             "(c) ammonium bromide / NH₄Br [1]",
           ],
           commonError:
-            "Confusing the silver halide precipitates: AgCl is white (soluble in dilute ammonia), AgBr is cream (soluble only in concentrated ammonia), AgI is yellow (insoluble in ammonia).",
+            "Confusing the silver halide precipitates: AgCl is white, AgBr is cream and AgI is yellow.",
+          difficulty: "challenge",
           hints: [
             "A gas turning red litmus blue and made with NaOH is ammonia.",
-            "Cream silver halide that needs concentrated ammonia to dissolve is the bromide.",
+            "A cream precipitate with acidified silver nitrate shows the bromide ion.",
             "Combine the cation and anion.",
           ],
           strategy: "identify ammonium and bromide; name the salt",
@@ -3231,60 +3256,49 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-16",
           question:
-            "A current of 1.50 A is passed through molten aluminium oxide for 1.00 hour during the extraction of aluminium.\n\nCalculate the mass of aluminium produced at the cathode. (F = 96 500 C/mol; Ar Al = 27; half-equation: Al³⁺ + 3e⁻ → Al) [5]",
+            "Aqueous copper(II) sulfate is electrolysed using inert (graphite) electrodes.\n\n(a) State what is observed at each electrode. [2]\n(b) Write the ionic half-equation for the reaction at the negative electrode, and state with a reason whether it is oxidation or reduction. [2]\n(c) Explain why the blue colour of the solution fades during the electrolysis. [1]",
           marks: 5,
-          difficulty: "challenge",
           modelAnswer:
-            "Time = 1.00 hour = 3600 s.\nCharge Q = I × t = 1.50 × 3600 = 5400 C.\nMoles of electrons = Q ÷ F = 5400 ÷ 96 500 = 0.05596 mol.\nFrom the half-equation, 3 mol of electrons produce 1 mol of aluminium, so moles Al = 0.05596 ÷ 3 = 0.01865 mol.\nMass Al = moles × Ar = 0.01865 × 27 = 0.504 g (3 s.f.).",
+            "(a) At the negative electrode (cathode) a pink-brown solid (copper) is deposited. At the positive electrode (anode) bubbles of a colourless gas (oxygen) are given off.\n\n(b) Cu²⁺(aq) + 2e⁻ → Cu(s). This is reduction because the copper(II) ions gain electrons.\n\n(c) The blue colour is caused by copper(II) ions. These are removed from the solution as copper is deposited on the cathode, so their concentration falls and the colour fades.",
           markScheme: [
-            "time = 3600 s [1]",
-            "Q = 1.50 × 3600 = 5400 C [1]",
-            "moles e⁻ = 5400 ÷ 96500 = 0.0560 mol [1]",
-            "moles Al = moles e⁻ ÷ 3 = 0.01865 mol [1]",
-            "mass Al = 0.01865 × 27 = 0.504 g [1]",
+            "(a) cathode: pink-brown / red-brown solid (copper) deposited [1]",
+            "(a) anode: bubbles / colourless gas (oxygen) [1]",
+            "(b) Cu²⁺ + 2e⁻ → Cu [1]",
+            "(b) reduction, because electrons are gained [1]",
+            "(c) copper(II) ions (which are blue) are removed from the solution [1]",
           ],
           commonError:
-            "Forgetting to divide by 3 (three electrons per aluminium ion) or not converting hours to seconds.",
+            "Stating that sulfur dioxide or sulfur forms at the anode. Sulfate ions are not discharged from aqueous solution; oxygen is given off instead.",
+          difficulty: "challenge",
           hints: [
-            "Convert the time to seconds (× 3600).",
-            "Charge Q = current × time.",
-            "Each Al needs 3 electrons.",
+            "Positive ions move to the negative electrode.",
+            "Reduction is gain of electrons.",
+            "Which ion makes copper(II) sulfate solution blue?",
           ],
-          strategy: "Q = It → moles e⁻ → divide by 3 → mass of Al",
-          solutions: [
-            {
-              label: "Electrolysis mass calculation",
-              steps: [
-                "t = 3600 s; Q = 1.50 × 3600 = 5400 C",
-                "n(e⁻) = 5400 / 96500 = 0.0560 mol",
-                "n(Al) = 0.0560 / 3 = 0.01865 mol",
-                "mass Al = 0.01865 × 27 = 0.504 g",
-              ],
-            },
-          ],
+          strategy: "electrolysis of CuSO₄(aq): copper at cathode, oxygen at anode; half-equation and redox",
         },
         {
           id: "exam-chemistry-qa-p3-17",
           question:
-            "(a) Explain the difference between a strong acid and a concentrated acid. [2]\n(b) A sample of hydrochloric acid has a pH of 1. The acid is diluted with water until its pH is 3. By what factor has the hydrogen ion concentration changed, and has it increased or decreased? [2]",
+            "(a) Universal indicator shows that a solution has a pH of 2. Classify the solution using the pH scale and name the ion that makes it acidic. [2]\n(b) A few drops of methyl orange are added to a fresh sample of the solution. Sodium hydroxide solution is then added until it is in excess. State the colour of the methyl orange before and after the sodium hydroxide is added. [2]",
           marks: 4,
-          difficulty: "challenge",
           modelAnswer:
-            "(a) A STRONG acid is one that is fully (completely) ionised in water (it is about the degree of ionisation). A CONCENTRATED acid is one that has a large amount of acid (many moles) dissolved per unit volume of solution (it is about the amount dissolved). The two terms are independent: an acid can be strong but dilute, or weak but concentrated.\n\n(b) Going from pH 1 to pH 3 is an increase of 2 pH units. Each pH unit increase corresponds to a ten-fold DECREASE in hydrogen ion concentration, so [H⁺] has decreased by a factor of 10 × 10 = 100.",
+            "(a) A pH of 2 is strongly acidic (pH 0–3 is strongly acidic). Acids in aqueous solution are a source of hydrogen ions, H⁺.\n\n(b) Before: red, because methyl orange is red in acidic solution. After: yellow, because methyl orange is yellow in alkaline solution and the sodium hydroxide is in excess.",
           markScheme: [
-            "(a) strong = fully/completely ionised (degree of ionisation) [1]",
-            "(a) concentrated = large amount/moles per volume (amount dissolved) [1]",
-            "(b) [H⁺] decreased [1]",
-            "(b) by a factor of 100 (two pH units) [1]",
+            "(a) strongly acidic [1]",
+            "(a) hydrogen ion / H⁺ [1]",
+            "(b) red before the sodium hydroxide is added [1]",
+            "(b) yellow after (in excess sodium hydroxide) [1]",
           ],
           commonError:
-            "Treating 'strong' and 'concentrated' as the same thing — they describe different properties.",
+            "Calling a pH of 2 'weakly acidic' because the number is small - the LOWER the pH, the more strongly acidic the solution.",
+          difficulty: "challenge",
           hints: [
-            "Strength = ionisation; concentration = amount per volume.",
-            "Each pH unit is a factor of 10 in [H⁺].",
-            "Higher pH means lower [H⁺].",
+            "pH 0–3 and pH 4–6 are classified differently.",
+            "Which ion do all acids produce in water?",
+            "Methyl orange is red in acid - what colour is it in alkali?",
           ],
-          strategy: "strong vs concentrated; logarithmic pH scale",
+          strategy: "pH scale classification; methyl orange colours in acid and alkali",
         },
         {
           id: "exam-chemistry-qa-p3-18",
@@ -3313,26 +3327,26 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-19",
           question:
-            "Ammonia is used to make nitric acid and fertilisers.\n\n(a) Ammonium sulfate is a fertiliser made by reacting ammonia with sulfuric acid. Write the balanced equation. [2]\n(b) Explain why nitrogen-containing fertilisers are added to soil. [2]\n(c) State one environmental problem caused by overuse of fertilisers and name it. [1]",
+            "Ammonia solution is an alkali. It reacts with sulfuric acid to form the salt ammonium sulfate.\n\n(a) Write the balanced equation for the reaction of ammonia with sulfuric acid. [2]\n(b) Explain, in terms of proton transfer, why ammonia acts as a base in this reaction. [2]\n(c) State the test, and its result, that shows the salt contains sulfate ions. [1]",
           marks: 5,
-          difficulty: "core",
           modelAnswer:
-            "(a) 2NH₃ + H₂SO₄ → (NH₄)₂SO₄.\n\n(b) Nitrogen is an essential element for plant growth (it is needed to make proteins). Fertilisers replace the nitrogen removed from the soil by growing/harvesting crops, increasing crop yield and helping plants grow well.\n\n(c) Eutrophication: excess fertiliser washes into rivers and lakes, causing rapid growth of algae (an algal bloom). When the algae and plants die, micro-organisms decompose them and use up the dissolved oxygen in the water, so fish and other aquatic organisms die.",
+            "(a) 2NH₃ + H₂SO₄ → (NH₄)₂SO₄.\n\n(b) A base is a proton (H⁺) acceptor. Each ammonia molecule accepts a proton from the sulfuric acid and becomes an ammonium ion, NH₄⁺.\n\n(c) Add dilute hydrochloric acid followed by barium chloride solution (acidified barium chloride): a white precipitate forms.",
           markScheme: [
             "(a) correct product (NH₄)₂SO₄ [1]",
             "(a) balanced with 2NH₃ [1]",
-            "(b) nitrogen needed for plant growth / making proteins [1]",
-            "(b) replaces nitrogen removed / increases crop yield [1]",
-            "(c) eutrophication (or named effect: algal bloom / oxygen depletion / fish die) [1]",
+            "(b) a base is a proton / H⁺ acceptor [1]",
+            "(b) NH₃ accepts a proton / H⁺ from the acid, forming NH₄⁺ [1]",
+            "(c) acidified barium chloride solution gives a white precipitate [1]",
           ],
           commonError:
-            "Not balancing the equation (need 2NH₃) and confusing eutrophication with acid rain.",
+            "Not balancing the equation (need 2NH₃), or saying that ammonia is a base because it contains hydroxide ions - it is a base because it accepts a proton.",
+          difficulty: "core",
           hints: [
             "Ammonia is a base; sulfuric acid + base → salt.",
-            "Plants need nitrogen for proteins.",
-            "Excess fertiliser in water causes algal blooms.",
+            "Compare NH₃ with NH₄⁺ - what has the ammonia gained?",
+            "Which solution gives a white precipitate with sulfate ions?",
           ],
-          strategy: "fertiliser equation, role of nitrogen, eutrophication",
+          strategy: "salt equation; base as a proton acceptor; test for sulfate ions",
         },
         {
           id: "exam-chemistry-qa-p3-20",
@@ -3438,7 +3452,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-03",
           question:
-            "Calcium is in Group II and chlorine is in Group VII of the Periodic Table.\n\n(a) Write the electron configurations of a calcium atom and a chlorine atom. [2]\n(b) Calcium reacts with chlorine to form calcium chloride. Deduce the formula of calcium chloride and explain how you worked it out from the ions formed. [3]",
+            "Calcium is in Group 2 and chlorine is in Group 7 of the Periodic Table.\n\n(a) Write the electron configurations of a calcium atom and a chlorine atom. [2]\n(b) Calcium reacts with chlorine to form calcium chloride. Deduce the formula of calcium chloride and explain how you worked it out from the ions formed. [3]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
@@ -3454,7 +3468,7 @@ export const chemistryExam: ComprehensiveExam = {
             "Writing the calcium configuration as 2,8,2 (forgetting the third shell holds 8 before the fourth shell fills) — calcium (Z=20) is 2,8,8,2.",
           hints: [
             "Calcium has 20 electrons; chlorine has 17.",
-            "Group II loses 2 electrons; Group VII gains 1.",
+            "Group 2 loses 2 electrons; Group 7 gains 1.",
             "Balance the charges to find the ratio.",
           ],
           strategy: "electron configurations and ionic formula by charge balance",
@@ -3462,7 +3476,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-04",
           question:
-            "Silicon(IV) oxide (SiO₂) and carbon dioxide (CO₂) both contain a Group IV element bonded to oxygen, but their physical properties are very different. SiO₂ melts at about 1700 °C; CO₂ sublimes at about −78 °C.\n\nExplain this large difference in terms of their structure and bonding. [4]",
+            "Silicon(IV) oxide (SiO₂) and carbon dioxide (CO₂) both contain a Group 4 element bonded to oxygen, but their physical properties are very different. SiO₂ melts at about 1700 °C; CO₂ sublimes at about −78 °C.\n\nExplain this large difference in terms of their structure and bonding. [4]",
           marks: 4,
           difficulty: "challenge",
           modelAnswer:
@@ -3597,7 +3611,7 @@ export const chemistryExam: ComprehensiveExam = {
             "Heating favours the endothermic direction.",
             "Count gas moles on each side for the pressure effect.",
           ],
-          strategy: "Le Chatelier for endothermic reaction; equal moles → no pressure effect",
+          strategy: "heating favours the endothermic direction; equal moles → no pressure effect",
         },
         {
           id: "exam-chemistry-qa-p4-09",
@@ -3674,26 +3688,26 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-12",
           question:
-            "An organic compound A has the molecular formula C₂H₆O and reacts with sodium to release hydrogen gas; it also burns readily. Compound A can be oxidised to compound B (C₂H₄O₂), which turns blue litmus red.\n\n(a) Identify compounds A and B (names and functional groups). [3]\n(b) Write the equation for the reaction of A with sodium. [2]",
+            "An organic compound A is a colourless liquid with the molecular formula C₂H₆O that burns readily. Compound A can be oxidised to compound B (C₂H₄O₂), which turns blue litmus red.\n\n(a) Identify compounds A and B (names and functional groups). [3]\n(b) A and B react together when warmed with an acid catalyst. Name the organic product and the homologous series it belongs to. [2]",
           marks: 5,
-          difficulty: "challenge",
           modelAnswer:
-            "(a) Compound A is ethanol, an alcohol (functional group –OH). It reacts with sodium to release hydrogen, characteristic of the –OH group. Compound B is ethanoic acid, a carboxylic acid (functional group –COOH); it is acidic, so it turns blue litmus red.\n\n(b) 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂ (sodium ethoxide + hydrogen). (Accept 2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂.)",
+            "(a) Compound A is ethanol, an alcohol (functional group –OH). It is oxidised to compound B, ethanoic acid, a carboxylic acid (functional group –COOH); B is acidic, so it turns blue litmus red.\n\n(b) The organic product is ethyl ethanoate, which is an ester (water is the other product).",
           markScheme: [
             "(a) A is ethanol; functional group –OH (alcohol) [1]",
             "(a) B is ethanoic acid; functional group –COOH (carboxylic acid) [1]",
             "(a) link: A oxidised to B / B acidic turns litmus red [1]",
-            "(b) products: sodium ethoxide (C₂H₅ONa) and H₂ [1]",
-            "(b) balanced (2 ethanol, 2 Na) [1]",
+            "(b) ethyl ethanoate [1]",
+            "(b) ester [1]",
           ],
           commonError:
-            "Identifying A as an alkane — alkanes do not react with sodium; the reaction with sodium and oxidation to an acid both point to an alcohol.",
+            "Naming the ester the wrong way round ('ethanyl ethanoate' or 'ethanoic ethyl') - the alcohol gives the first part of the name (ethyl) and the acid gives the second (ethanoate).",
+          difficulty: "challenge",
           hints: [
-            "Reaction with sodium releasing hydrogen suggests an –OH group.",
-            "Oxidation to an acid (turns litmus red) confirms ethanol → ethanoic acid.",
-            "Balance the sodium reaction (2 of each on the left).",
+            "An alcohol can be oxidised to a carboxylic acid with the same number of carbon atoms.",
+            "An acid turns blue litmus red.",
+            "Alcohol + carboxylic acid → ester + water.",
           ],
-          strategy: "use chemical tests to identify functional groups",
+          strategy: "identify alcohol and carboxylic acid; name the ester they form",
         },
         {
           id: "exam-chemistry-qa-p4-13",
@@ -3721,27 +3735,27 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-14",
           question:
-            "A solution may contain Cu²⁺, Fe³⁺ or Zn²⁺ ions.\n\n(a) Describe how you would use aqueous sodium hydroxide to distinguish between these three ions, including all observations. [4]\n(b) Write an ionic equation for the reaction of Fe³⁺ with hydroxide ions. [2]",
+            "A solution may contain Cu²⁺, Fe²⁺ or Fe³⁺ ions.\n\n(a) Describe how you would use aqueous sodium hydroxide to distinguish between these three ions, including all observations. [4]\n(b) Write an ionic equation for the reaction of Fe³⁺ with hydroxide ions. [2]",
           marks: 6,
-          difficulty: "core",
           modelAnswer:
-            "(a) Add aqueous sodium hydroxide a little at a time and then in excess.\n- Cu²⁺ gives a light blue precipitate (copper(II) hydroxide) which is INSOLUBLE in excess sodium hydroxide.\n- Fe³⁺ gives a red-brown precipitate (iron(III) hydroxide) which is INSOLUBLE in excess.\n- Zn²⁺ gives a WHITE precipitate (zinc hydroxide) which DISSOLVES in excess sodium hydroxide (giving a colourless solution).\nThe colours (blue, red-brown, white) and the behaviour in excess distinguish the three.\n\n(b) Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s).",
+            "(a) Add a few drops of aqueous sodium hydroxide to a sample of the solution in a test tube and observe the colour of the precipitate.\n- Cu²⁺ gives a blue precipitate (copper(II) hydroxide).\n- Fe²⁺ gives a green precipitate (iron(II) hydroxide).\n- Fe³⁺ gives a red-brown precipitate (iron(III) hydroxide).\nThe three colours (blue, green, red-brown) distinguish the three ions.\n\n(b) Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s).",
           markScheme: [
-            "(a) Cu²⁺: blue precipitate (insoluble in excess) [1]",
-            "(a) Fe³⁺: red-brown precipitate (insoluble in excess) [1]",
-            "(a) Zn²⁺: white precipitate that dissolves in excess [1]",
-            "(a) method: add NaOH then add excess [1]",
+            "(a) method: add (a few drops of) sodium hydroxide solution to a sample of the solution [1]",
+            "(a) Cu²⁺: blue precipitate [1]",
+            "(a) Fe²⁺: green precipitate [1]",
+            "(a) Fe³⁺: red-brown / brown precipitate [1]",
             "(b) correct species Fe³⁺ + 3OH⁻ → Fe(OH)₃ [1]",
             "(b) balanced (3 OH⁻) [1]",
           ],
           commonError:
-            "Forgetting to add the alkali in EXCESS — the behaviour in excess (Zn(OH)₂ dissolves) is essential to distinguish zinc from copper/iron.",
+            "Mixing up the two iron ions: Fe²⁺ gives the GREEN precipitate and Fe³⁺ gives the RED-BROWN precipitate. Also describing the result as a coloured 'solution' rather than a precipitate.",
+          difficulty: "core",
           hints: [
             "Note the precipitate colour for each ion.",
-            "Test whether the precipitate dissolves in excess.",
+            "The two iron ions give different colours.",
             "Balance the iron(III) equation with 3 OH⁻.",
           ],
-          strategy: "cation tests with NaOH: colour + behaviour in excess",
+          strategy: "cation tests with NaOH: precipitate colours for Cu²⁺, Fe²⁺, Fe³⁺",
         },
         {
           id: "exam-chemistry-qa-p4-15",
@@ -3781,41 +3795,41 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-16",
           question:
-            "(a) Air is a mixture. State the approximate percentage by volume of nitrogen and of oxygen in clean dry air. [2]\n(b) Describe how oxygen and nitrogen are separated from liquid air, and explain the principle behind the separation. [3]",
+            "(a) Air is a mixture. State the approximate percentage by volume of nitrogen and of oxygen in clean dry air. [2]\n(b) Describe an experiment, using iron, to find the percentage by volume of oxygen in air. [3]",
           marks: 5,
-          difficulty: "warmup",
           modelAnswer:
-            "(a) Nitrogen: about 78%. Oxygen: about 21%.\n\n(b) Air is cooled and compressed until it liquefies. The liquid air is then warmed in a fractional distillation column. Because nitrogen and oxygen have different boiling points (nitrogen boils at about −196 °C, oxygen at about −183 °C), they can be separated: nitrogen (lower boiling point) boils off first and is collected near the top, while oxygen (higher boiling point) remains as a liquid lower down. The separation depends on the difference in boiling points.",
+            "(a) Nitrogen: about 78%. Oxygen: about 21%.\n\n(b) Push some damp iron wool (or iron filings) into the bottom of a measuring cylinder or tube and stand it upside down in a beaker of water. Record the starting volume of air. Leave the apparatus for several days until the water level stops rising: the iron reacts with (rusts using) the oxygen in the trapped air, so the water rises to take its place. Record the final volume of air. Percentage of oxygen = (decrease in volume ÷ starting volume) × 100, which should be about 21%.",
           markScheme: [
             "(a) nitrogen ~78% [1]",
             "(a) oxygen ~21% [1]",
-            "(b) air liquefied by cooling/compression [1]",
-            "(b) fractional distillation of liquid air [1]",
-            "(b) separation by difference in boiling points (nitrogen lower) [1]",
+            "(b) damp iron wool / filings in an inverted tube or measuring cylinder over water; starting volume of air recorded [1]",
+            "(b) leave until the water level stops rising / all the oxygen has reacted; record the final volume [1]",
+            "(b) percentage of oxygen = (decrease in volume ÷ starting volume) × 100 [1]",
           ],
           commonError:
-            "Mixing up which gas boils off first — nitrogen has the LOWER boiling point, so it boils off first.",
+            "Stopping the experiment too early, before all the oxygen has reacted, or dividing by the final volume instead of the starting volume.",
+          difficulty: "warmup",
           hints: [
             "Air is roughly 78% N₂ and 21% O₂.",
-            "Cool and compress the air to liquefy it.",
-            "Separate by boiling point: nitrogen boils first.",
+            "Iron reacts slowly with oxygen (and water) when it rusts.",
+            "Compare the volume of air before and after.",
           ],
-          strategy: "composition of air; fractional distillation of liquid air",
+          strategy: "composition of air; percentage of oxygen using rusting iron",
         },
         {
           id: "exam-chemistry-qa-p4-17",
           question:
-            "Ammonia (NH₃) is made in the Haber process and oxidised to make nitric acid.\n\n(a) Calculate the mass of ammonia that can be made from 28.0 g of nitrogen, assuming complete conversion. N₂ + 3H₂ → 2NH₃. (Ar: N = 14, H = 1) [4]\n(b) Give one large-scale use of ammonia. [1]",
+            "Ammonia (NH₃) is made in the Haber process and oxidised to make nitric acid.\n\n(a) Calculate the mass of ammonia that can be made from 28.0 g of nitrogen, assuming complete conversion. N₂ + 3H₂ → 2NH₃. (Ar: N = 14, H = 1) [4]\n(b) Describe a test, and its result, for ammonia gas. [1]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
-            "(a) Mr of N₂ = 28; moles N₂ = 28.0 ÷ 28 = 1.00 mol.\nFrom the equation, 1 mol N₂ → 2 mol NH₃, so moles NH₃ = 2.00 mol.\nMr of NH₃ = 14 + 3(1) = 17.\nMass NH₃ = moles × Mr = 2.00 × 17 = 34.0 g.\n\n(b) Used to make fertilisers (e.g. ammonium nitrate / ammonium sulfate) — accept: to make nitric acid.",
+            "(a) Mr of N₂ = 28; moles N₂ = 28.0 ÷ 28 = 1.00 mol.\nFrom the equation, 1 mol N₂ → 2 mol NH₃, so moles NH₃ = 2.00 mol.\nMr of NH₃ = 14 + 3(1) = 17.\nMass NH₃ = moles × Mr = 2.00 × 17 = 34.0 g.\n\n(b) Hold damp red litmus paper in the gas: it turns blue.",
           markScheme: [
             "(a) moles N₂ = 28.0 ÷ 28 = 1.00 mol [1]",
             "(a) moles NH₃ = 2.00 mol (1:2 ratio) [1]",
             "(a) Mr NH₃ = 17 [1]",
             "(a) mass NH₃ = 2.00 × 17 = 34.0 g [1]",
-            "(b) valid use: fertilisers / nitric acid manufacture [1]",
+            "(b) damp red litmus paper turns blue [1]",
           ],
           commonError:
             "Using Ar of N (14) instead of Mr of N₂ (28) for the moles of nitrogen, or forgetting the 1:2 mole ratio.",
@@ -3840,26 +3854,26 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-18",
           question:
-            "Hard water contains dissolved calcium ions.\n\n(a) State one disadvantage of hard water in the home. [1]\n(b) Limestone (calcium carbonate) is heated strongly in a lime kiln. Write the equation for the thermal decomposition and state whether this reaction is exothermic or endothermic. [2]\n(c) The product of (b) is added to acidic soil. Explain why this is useful. [2]",
+            "Copper(II) carbonate is a green powder.\n\n(a) State what is seen when copper(II) carbonate is heated strongly. [1]\n(b) Write the equation for the thermal decomposition and state whether this reaction is exothermic or endothermic. [2]\n(c) The solid product of (b) is added to warm dilute sulfuric acid. State whether the solid product acts as an acid or as a base in this reaction, and name the salt formed. [2]",
           marks: 5,
-          difficulty: "warmup",
           modelAnswer:
-            "(a) Any one of: forms scale (limescale) in kettles/pipes/boilers, wasting energy and blocking pipes; wastes soap / forms scum, so more soap is needed.\n\n(b) CaCO₃ → CaO + CO₂. This thermal decomposition is endothermic (it requires continuous heating / takes in energy).\n\n(c) Calcium oxide (lime) is a base. Acidic soils are harmful to many crops, so adding the base neutralises the excess acid in the soil, raising the pH towards neutral and improving conditions for plant growth.",
+            "(a) The green powder turns black.\n\n(b) CuCO₃ → CuO + CO₂. This thermal decomposition is endothermic (it requires continuous heating / takes in heat energy).\n\n(c) The solid product, copper(II) oxide, is a base (a metal oxide that neutralises acids). It reacts with the sulfuric acid to form the salt copper(II) sulfate (a blue solution) and water.",
           markScheme: [
-            "(a) valid disadvantage (limescale / wastes soap / scum) [1]",
-            "(b) CaCO₃ → CaO + CO₂ [1]",
+            "(a) green (solid) turns black [1]",
+            "(b) CuCO₃ → CuO + CO₂ [1]",
             "(b) endothermic [1]",
-            "(c) lime/calcium oxide is a base [1]",
-            "(c) neutralises excess acid / raises soil pH [1]",
+            "(c) copper(II) oxide is a base [1]",
+            "(c) copper(II) sulfate [1]",
           ],
           commonError:
             "Stating thermal decomposition is exothermic — it requires continuous heating, so it is endothermic.",
+          difficulty: "warmup",
           hints: [
-            "Hard water affects kettles and soap.",
+            "Copper(II) oxide is a black solid.",
             "Heating a carbonate gives the oxide and CO₂.",
-            "Lime is basic — think about neutralising acid.",
+            "Metal oxide + acid → salt + water.",
           ],
-          strategy: "hard water issues; decomposition of limestone; neutralising soil",
+          strategy: "thermal decomposition of a metal carbonate; metal oxide as a base",
         },
         {
           id: "exam-chemistry-qa-p4-19",

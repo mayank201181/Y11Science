@@ -1038,7 +1038,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "Carbon monoxide in cigarette smoke causes lung cancer, while tar binds to haemoglobin.",
         "verdict": "🚨 SWAPPED CO & TAR!",
         "why": "Other way round! CO hijacks haemoglobin; TAR contains carcinogens!",
-        "right": "CO binds irreversibly to haemoglobin reducing O2 transport; tar contains carcinogens causing lung cancer and paralyses cilia."
+        "right": "CO binds very strongly to haemoglobin reducing O2 transport; tar contains carcinogens causing lung cancer and paralyses cilia."
       },
       {
         "spec": "Edexcel 4BI1 · 2.34",

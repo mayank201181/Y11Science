@@ -280,12 +280,12 @@ Without the commutator, the coil would oscillate back and forth instead of spinn
       ],
       discovery: {
         problem:
-          "A rectangular coil in a motor has reached the position where the plane of the coil is perpendicular to the magnetic field (the coil sides are now parallel to the field). At this instant, what is the torque on the coil? What would happen if the commutator did not act at this point?",
+          "A rectangular coil in a motor has reached the position where the plane of the coil is perpendicular to the magnetic field (the dead-centre position). At this instant, what is the torque on the coil? What would happen if the commutator did not act at this point?",
         idea:
           "At this position the force on each coil side is along the plane of the coil (not tangential), so the turning effect is zero. If the commutator did not reverse the current at this moment, the coil would swing back the way it came (the torque would reverse direction). The commutator flips the current at exactly this dead-centre point so that the torque remains in the original rotational direction — the coil carries through on its momentum and continues to spin.",
       },
       strategies: [
-        "Use FLHR mnemonic: FBI (Field-first finger, Current-seCond finger, Motion-thuMb) — same letter order as the rule.",
+        "Use the FLHR mnemonic: First finger = Field, seCond finger = Current, thuMb = Motion. (Or 'FBI': thumb = F force, first finger = B field, second finger = I current.)",
         "Always check if the conductor is parallel or perpendicular to the field before applying F = BIL.",
       ],
       whyItWorks:

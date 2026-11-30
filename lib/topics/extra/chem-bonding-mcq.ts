@@ -453,7 +453,7 @@ const p3Extra: MCQ[] = [
       "Do they differ in the nucleus (neutrons) or in how the atoms are bonded together?",
     ],
     strategy: "Distinguish allotropes from isotopes and states of matter",
-    guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+    guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
   },
   {
     id: "chem-bonding-bm3-13",
@@ -537,7 +537,7 @@ const p3Extra: MCQ[] = [
       "Remember that C₆₀ consists of discrete 60-atom molecules, not an infinite lattice.",
     ],
     strategy: "Contrast C₆₀ discrete cages with giant covalent lattices",
-    guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+    guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
   },
   {
     id: "chem-bonding-bm3-17",
@@ -579,7 +579,7 @@ const p3Extra: MCQ[] = [
       "What type of attraction exists between neighbouring C₆₀ spheres?",
     ],
     strategy: "Link molecular shape and weak IMFs to softness",
-    guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+    guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
   },
   {
     id: "chem-bonding-bm3-19",
@@ -1027,7 +1027,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Subtract 1 delocalised electron from carbon's 4 outer electrons.",
         ],
         strategy: "Use carbon's 4 outer electrons to deduce bonding count",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
       {
         id: "chem-bonding-bm5-10",
@@ -1111,7 +1111,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Remember that C₆₀ is simple molecular with a lower melting point and poor bulk conductivity.",
         ],
         strategy: "Compare all three carbon allotropes systematically",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
       {
         id: "chem-bonding-bm5-14",
@@ -1195,7 +1195,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Identify what weak force acts between separate C₆₀ molecules.",
         ],
         strategy: "Spot the 'weak covalent bonds' exam trap on simple molecules",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
       {
         id: "chem-bonding-bm5-18",
@@ -1258,7 +1258,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Compare electron movement along an infinite sheet versus across separate hollow balls.",
         ],
         strategy: "Link bulk conductivity to continuous charge-carrier pathways",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
     ],
   },
@@ -1455,7 +1455,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Each C₆₀ unit has a fixed count of exactly 60 atoms — is that giant or simple molecular?",
         ],
         strategy: "Classify each carbon allotrope cleanly before predicting properties",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
       {
         id: "chem-bonding-bm6-10",
@@ -1618,7 +1618,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Picture whole C₆₀ football-shaped molecules separating from neighbouring C₆₀ molecules.",
         ],
         strategy: "Apply simple molecular change-of-state rules to C₆₀",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
       {
         id: "chem-bonding-bm6-18",
@@ -1681,7 +1681,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Remember how bulk electrical conductivity differs between giant layered graphite and discrete C₆₀ cages.",
         ],
         strategy: "Verify every claim against the three-way carbon allotrope comparison",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       },
     ],
   },

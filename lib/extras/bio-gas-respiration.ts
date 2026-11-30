@@ -21,7 +21,8 @@ export const extras: TopicExtras = {
       materials: [
         "2 boiling tubes or small glass jars",
         "Limewater (calcium hydroxide solution — available from hardware stores as whitewash or school lab suppliers)",
-        "2 drinking straws",
+        "1 drinking straw",
+        "A clean syringe, pipette bulb or bicycle pump (to bubble room air through the first tube)",
         "Stopwatch",
         "Marker pen for labelling"
       ],

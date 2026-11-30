@@ -287,7 +287,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
 |---|---|
 | **Tar** | A sticky brown chemical that coats the airways. It **paralyses and destroys cilia**, stops mucus being cleared (→ smoker's cough, chest infections), and contains **carcinogens** that cause **lung cancer**. |
 | **Nicotine** | The **addictive** drug in tobacco. It is a stimulant that **raises heart rate and blood pressure** and makes blood vessels narrower (vasoconstriction), increasing the risk of heart disease and blood clots. |
-| **Carbon monoxide (CO)** | A toxic gas that binds **irreversibly** to haemoglobin (forming **carboxyhaemoglobin**), so the blood carries **less oxygen**. The heart must work harder; in pregnancy this can deprive the fetus of oxygen, leading to low birth weight. |
+| **Carbon monoxide (CO)** | A toxic gas that binds **very strongly** to haemoglobin (forming **carboxyhaemoglobin**), so the blood carries **less oxygen**. The heart must work harder; in pregnancy this can deprive the fetus of oxygen, leading to low birth weight. |
 | **Particulates / smoke** | Irritate the airway lining, increasing mucus production and inflammation. |
 
 **Why smokers get more chest infections:** Tar **paralyses and destroys the cilia** on the ciliated epithelial cells. Mucus (and the trapped dust and bacteria) is no longer swept up to the throat, so it collects in the airways. Smokers cough to try to clear it ("smoker's cough"). The trapped bacteria multiply and reach the lungs, causing frequent infections such as **bronchitis** (inflammation of the bronchi).
@@ -304,11 +304,11 @@ A tube with no plant acts as a control, showing the colour change is caused by t
       keyPoints: [
         "Tar: paralyses/destroys cilia (→ mucus build-up, smoker's cough, infections) and contains carcinogens → lung cancer.",
         "Nicotine: addictive stimulant; raises heart rate and blood pressure; narrows blood vessels → heart disease risk.",
-        "Carbon monoxide: binds irreversibly to haemoglobin (carboxyhaemoglobin) → blood carries less oxygen.",
+        "Carbon monoxide: binds very strongly to haemoglobin (carboxyhaemoglobin) → blood carries less oxygen.",
         "Emphysema: alveolar walls destroyed → small alveoli merge → reduced surface area (Fick's Law) → breathless at rest.",
         "Smoking causes bronchitis, emphysema (together COPD), lung cancer, and coronary heart disease.",
       ],
-      thinkDeeper: "Carbon monoxide binds to haemoglobin about 200 times more strongly than oxygen does, and the binding is effectively irreversible. Using this, explain why a heavy smoker may feel breathless during exercise even though their lungs take in plenty of oxygen.",
+      thinkDeeper: "Carbon monoxide binds to haemoglobin about 200 times more strongly than oxygen does, and it is released only very slowly. Using this, explain why a heavy smoker may feel breathless during exercise even though their lungs take in plenty of oxygen.",
       whyItWorks: "Each harm traces back to a structure you already know: tar disables the mucociliary escalator (so pathogens stay), carcinogens mutate cell DNA (so cells divide uncontrollably → cancer), CO occupies haemoglobin's oxygen-binding sites (so less O₂ is transported), and alveolar destruction cuts the surface area term in Fick's Law (so diffusion slows). Knowing the normal structure makes every disease effect predictable.",
       strategies: ["For 'effects of smoking' questions, name the specific component AND its specific effect — not just 'it is bad for you'.", "Link emphysema to Fick's Law: lost surface area → slower diffusion → breathlessness."],
     },
@@ -355,7 +355,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
       { front: "What is the compensation point?", back: "The light intensity at which the rate of photosynthesis exactly equals the rate of respiration, so there is no net gas exchange with the air." },
       { front: "What colours does hydrogencarbonate indicator show at low, atmospheric, and high CO₂?", back: "Purple at low CO₂ (alkaline), orange-red at atmospheric CO₂, and yellow at high CO₂ (acidic, because CO₂ forms a weak acid)." },
       { front: "What are the four key harmful components of cigarette smoke and one effect of each?", back: "Tar (destroys cilia / carcinogen → cancer); nicotine (addictive stimulant, raises heart rate/blood pressure); carbon monoxide (binds haemoglobin → less O₂ carried); particulates (irritate airways, more mucus)." },
-      { front: "Why does carbon monoxide in smoke reduce oxygen delivery?", back: "It binds irreversibly to haemoglobin, forming carboxyhaemoglobin, so that haemoglobin can no longer carry oxygen — the blood carries less oxygen to the tissues." },
+      { front: "Why does carbon monoxide in smoke reduce oxygen delivery?", back: "It binds very strongly to haemoglobin, forming carboxyhaemoglobin, so that haemoglobin can no longer carry oxygen — the blood carries less oxygen to the tissues." },
       { front: "What is emphysema and how does it reduce gas exchange?", back: "Long-term destruction of the alveolar walls, so many small alveoli merge into a few large air spaces. This greatly reduces the surface area for diffusion (Fick's Law), so less oxygen is absorbed and the person becomes breathless even at rest." },
     ],
     keyTerms: [
@@ -377,7 +377,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
       { term: "Hydrogencarbonate indicator", definition: "A solution that shows the CO₂ concentration by colour: purple at low CO₂, orange-red at atmospheric CO₂, and yellow at high CO₂." },
       { term: "Tar", definition: "A sticky carcinogenic component of cigarette smoke that paralyses and destroys cilia and is linked to lung cancer." },
       { term: "Nicotine", definition: "The addictive stimulant drug in tobacco; it raises heart rate and blood pressure and narrows blood vessels." },
-      { term: "Carbon monoxide", definition: "A toxic gas in cigarette smoke that binds irreversibly to haemoglobin (forming carboxyhaemoglobin), reducing the blood's oxygen-carrying capacity." },
+      { term: "Carbon monoxide", definition: "A toxic gas in cigarette smoke that binds very strongly to haemoglobin (forming carboxyhaemoglobin), reducing the blood's oxygen-carrying capacity." },
       { term: "Emphysema", definition: "A lung disease in which alveolar walls are destroyed, reducing the surface area for gas exchange and causing breathlessness; part of COPD." },
     ],
   },

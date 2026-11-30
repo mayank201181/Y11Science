@@ -54,7 +54,7 @@ export const bioHumanNutrition: Topic = {
         "Vitamin C is a cofactor for the enzyme prolyl hydroxylase, which adds hydroxyl groups to proline residues during collagen synthesis. Without hydroxylated proline, collagen triple helices cannot form stable cross-links, so connective tissue literally falls apart — explaining every symptom of scurvy.",
       strategies: ["Categorise by function (energy, structure, regulation) to remember which nutrient does what."],
       thinkDeeper:
-        "Why can humans not synthesise vitamin C but most other mammals can? Humans, other great apes, and guinea pigs share a mutation disabling the gene GULO that encodes the final enzyme in the ascorbic acid synthesis pathway.",
+        "Why can humans not synthesise vitamin C but most other mammals can? Humans, other great apes, and guinea pigs lost the ability through two separate mutations (one in an ancestor of monkeys and apes, another in guinea pigs) that disabled the gene GULO, which encodes the final enzyme in the ascorbic acid synthesis pathway.",
       diagrams: [
         {
           caption: "Nutritional roles of the seven diet components",

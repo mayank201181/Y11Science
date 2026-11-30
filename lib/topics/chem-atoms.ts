@@ -37,8 +37,8 @@ A = Z + number of neutrons → number of neutrons = A − Z`,
 
       diagrams: [
         {
-          caption: "Structure of the atom: nucleus (protons + neutrons) surrounded by electron shells",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram of an atom showing nucleus with protons and neutrons and two electron shells">
+          caption: "Structure of the atom (an oxygen atom: 8 protons, 8 neutrons, electrons 2,6): nucleus (protons + neutrons) surrounded by electron shells",
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram of an oxygen atom showing a nucleus with 8 protons and 8 neutrons and two electron shells holding 2 and 6 electrons">
   <!-- background -->
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- shell 2 -->
@@ -49,25 +49,25 @@ A = Z + number of neutrons → number of neutrons = A − Z`,
   <circle cx="160" cy="100" r="22" fill="#1e3a5f" stroke="#fbbf24" stroke-width="2"/>
   <!-- proton -->
   <circle cx="152" cy="95" r="8" fill="#fb7185"/>
-  <text x="152" y="99" text-anchor="middle" font-size="9" fill="#0f172a" font-family="sans-serif">p+</text>
+  <text x="152" y="98" text-anchor="middle" font-size="7" fill="#0f172a" font-family="sans-serif">8p+</text>
   <!-- neutron -->
   <circle cx="168" cy="108" r="8" fill="#a78bfa"/>
-  <text x="168" y="112" text-anchor="middle" font-size="9" fill="#0f172a" font-family="sans-serif">n</text>
+  <text x="168" y="111" text-anchor="middle" font-size="7" fill="#0f172a" font-family="sans-serif">8n</text>
   <!-- electron shell 1 -->
   <circle cx="160" cy="50" r="5" fill="#34d399"/>
   <circle cx="210" cy="100" r="5" fill="#34d399"/>
   <!-- electron shell 2 -->
-  <circle cx="100" cy="68" r="5" fill="#34d399"/>
-  <circle cx="220" cy="68" r="5" fill="#34d399"/>
-  <circle cx="220" cy="132" r="5" fill="#34d399"/>
-  <circle cx="100" cy="132" r="5" fill="#34d399"/>
+  <circle cx="102" cy="42" r="5" fill="#34d399"/>
+  <circle cx="218" cy="42" r="5" fill="#34d399"/>
+  <circle cx="218" cy="158" r="5" fill="#34d399"/>
+  <circle cx="102" cy="158" r="5" fill="#34d399"/>
   <circle cx="160" cy="182" r="5" fill="#34d399"/>
   <circle cx="78" cy="100" r="5" fill="#34d399"/>
   <!-- labels -->
   <text x="160" y="13" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Electron shells</text>
   <text x="238" y="94" font-size="10" fill="#34d399" font-family="sans-serif">e-</text>
   <text x="162" y="40" font-size="10" fill="#34d399" font-family="sans-serif">e-</text>
-  <text x="141" y="104" font-size="10" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Nucleus</text>
+  <text x="160" y="136" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Nucleus</text>
   <!-- legend -->
   <circle cx="20" cy="175" r="5" fill="#fb7185"/>
   <text x="30" y="179" font-size="10" fill="#b7bce0" font-family="sans-serif">proton (p+)</text>

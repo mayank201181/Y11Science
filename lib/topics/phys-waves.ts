@@ -605,7 +605,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         ],
         answerIndex: 2,
         explanation: "The object is at 8 cm, which is less than the focal length (12 cm), so it is inside F. An object inside F always produces a virtual, upright, magnified image on the same side as the object — this is the magnifying glass case.",
-        guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+        guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
         difficulty: "core",
         hints: [
           "Compare the object distance to the focal length.",
@@ -619,7 +619,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         options: ["Red", "Yellow", "Green", "Violet"],
         answerIndex: 3,
         explanation: "Violet light has the shortest wavelength of visible light and the highest refractive index in glass, so it is refracted (deviated) the most. Red light is deviated the least.",
-        guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+        guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
         difficulty: "warmup",
       },
     ],
@@ -709,7 +709,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           "Signal travels along fibre from one end to the other / carries data as pulses (1 mark)",
         ],
         commonError: "For part (b): using image height and object height instead of image and object distances (both methods are valid, but students sometimes mix them). For part (c): saying light is reflected by mirrors inside the fibre, rather than TIR.",
-        guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+        guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
         difficulty: "core",
         hints: [
           "Check: is the object inside or outside the focal length?",
@@ -1230,7 +1230,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 1,
             explanation: "A converging lens is thicker in the middle than at the edges. It refracts parallel rays so they meet at the principal focus, F.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "warmup",
           },
           {
@@ -1244,7 +1244,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 1,
             explanation: "The focal length f is the distance from the optical centre of the lens to its principal focus F. A more powerful lens has a shorter focal length.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "warmup",
           },
           {
@@ -1253,7 +1253,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             options: ["0.33", "3", "4", "12"],
             answerIndex: 1,
             explanation: "Magnification = image height / object height = 6 / 2 = 3. It is a ratio and has no unit.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "warmup",
           },
           {
@@ -1267,7 +1267,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 3,
             explanation: "When the object is closer to the lens than the principal focus (inside F), the lens produces a virtual, upright, magnified image — the magnifying-glass case.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "A magnifying glass gives an upright, enlarged virtual image.",
@@ -1286,7 +1286,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 0,
             explanation: "When the object is beyond 2F, the image forms between F and 2F on the other side of the lens and is real, inverted and diminished (smaller than the object). This is how a camera forms its image.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "An object beyond 2F gives an image closer to the lens than the object.",
@@ -1305,7 +1305,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 1,
             explanation: "A ray travelling parallel to the principal axis is refracted through the principal focus F on the far side. A ray through the optical centre passes straight through undeviated, and a ray through F on the object side emerges parallel to the axis.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "Recall the three standard construction rays.",
@@ -1319,7 +1319,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             options: ["Red", "Yellow", "Green", "Violet"],
             answerIndex: 3,
             explanation: "Violet light has the shortest wavelength and the highest refractive index in glass, so it is refracted the most. Red light has the longest wavelength and is refracted the least.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "warmup",
           },
           {
@@ -1328,7 +1328,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             options: ["0.67 cm", "5 cm", "6 cm", "9 cm"],
             answerIndex: 2,
             explanation: "Magnification = image height / object height, so image height = magnification × object height = 3 × 2 = 6 cm. As the image is real it is also inverted.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "Start from magnification = image height / object height.",
@@ -1342,7 +1342,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             options: ["0.50 cm", "1.5 cm", "4.5 cm", "54 cm"],
             answerIndex: 2,
             explanation: "First find the magnification from the distances: m = image distance / object distance = 36 / 12 = 3. Then image height = m × object height = 3 × 1.5 = 4.5 cm. The image is also inverted, since it is real.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "challenge",
             hints: [
               "Magnification can be found from distances as well as heights.",
@@ -1363,7 +1363,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 0,
             explanation: "image distance = magnification × object distance = 3 × 13.3 = 40 cm. The image is real, so it is inverted. A real image from a converging lens is always inverted, even when magnified, so the 'upright' option is wrong.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "challenge",
             hints: [
               "Rearrange magnification = image distance / object distance to find the image distance.",
@@ -2242,7 +2242,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "More powerful lens has shorter focal length (1 mark)",
             ],
             commonError: "Confusing focal length with object or image distance — focal length is fixed for a given lens.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "warmup",
           },
           {
@@ -2257,7 +2257,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Real image = rays actually meet / can be shown on a screen (1 mark)",
             ],
             commonError: "Saying the ray through the optical centre bends — it passes straight through without deviation.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "warmup",
           },
           {
@@ -2272,7 +2272,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "= 12 cm (1 mark)",
             ],
             commonError: "Writing a unit on the magnification — it is a pure ratio with no unit.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "Magnification = image height / object height.",
@@ -2302,7 +2302,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Device: camera / eye / projector-with-distant-object (1 mark)",
             ],
             commonError: "Forgetting to compare the object distance with 2F (= twice the focal length), not just with F.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "Work out 2F = 2 × focal length.",
@@ -2323,7 +2323,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "= 2.7 (accept 2.6–2.7), no unit (1 mark)",
             ],
             commonError: "Saying the magnifying-glass image is real and inverted — an object inside F always gives a virtual, upright, magnified image.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "Compare the object distance (5.0 cm) with the focal length (8.0 cm).",
@@ -2353,7 +2353,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Repeat and average for reliability (1 mark)",
             ],
             commonError: "Saying you look through the lens at the object — the real image of a distant object must be caught on a screen.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "A distant object gives nearly parallel rays.",
@@ -2375,7 +2375,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Different n means different refraction, so colours spread out (1 mark)",
             ],
             commonError: "Confusing dispersion (the spreading of colours) with simple refraction (the bending) — dispersion is the difference in bending between colours.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "The process that splits white light is dispersion.",
@@ -2398,7 +2398,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Inverted (1 mark)",
             ],
             commonError: "Treating magnification less than 1 as an error — a magnification below 1 simply means the image is diminished (smaller than the object).",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "core",
             hints: [
               "Magnification = image distance / object distance.",
@@ -2431,7 +2431,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Slide inverted because the lens inverts the image / to get an upright picture (1 mark)",
             ],
             commonError: "Computing magnification from distances but then forgetting to multiply by the object height to get the image height.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "challenge",
             hints: [
               "Find F and 2F, then place the 16 cm object between them.",
@@ -2465,7 +2465,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Diminished, with reasoning (1 mark)",
             ],
             commonError: "Mixing metres and centimetres in the magnification ratio — both distances must be in the same unit before dividing.",
-            guideRef: "Converging Lenses, Ray Diagrams, and Dispersion",
+            guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
             difficulty: "challenge",
             hints: [
               "Convert all distances to the same unit first.",

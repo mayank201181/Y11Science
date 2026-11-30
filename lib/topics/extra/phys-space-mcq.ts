@@ -853,7 +853,7 @@ const extraPapers: Paper<MCQ>[] = [
     id: "phys-space-bankmcq-5",
     title: "Question Bank — MCQ Paper 5",
     description:
-      "Star colours, apparent brightness vs absolute magnitude, the Hertzsprung–Russell diagram, and cosmological redshift calculations (Triple 8.7, 8.10P–8.11P, 8.16P–8.18P).",
+      "Star colours, apparent brightness vs absolute magnitude, the Hertzsprung–Russell diagram, and cosmological redshift calculations (Triple 8.7–8.8, 8.11P–8.12P, 8.15P–8.18P).",
     questions: [
       {
         id: "phys-space-bm5-01",
@@ -875,7 +875,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Map temperature directly to spectrum order: short wavelength (blue) = hottest; long wavelength (red) = coolest.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-02",
@@ -897,7 +897,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Match high temperature ↔ blue ↔ short wavelength, and low temperature ↔ red ↔ long wavelength.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-03",
@@ -919,7 +919,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Separate intrinsic power output (luminosity) from distance-dependent brightness (apparent brightness).",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-04",
@@ -941,7 +941,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Define absolute magnitude as fair-test brightness at a fixed standard distance.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-05",
@@ -963,7 +963,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Remember the rule: more negative absolute magnitude = higher luminosity.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-06",
@@ -985,7 +985,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Compare intrinsic luminosities first (more negative = brighter), then deduce relative distance.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-07",
@@ -1007,7 +1007,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Always check both axes: y = luminosity ↑ (more negative abs mag ↑), x = temperature HOT ← → COOL.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-08",
@@ -1029,7 +1029,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Link long stable hydrogen fusion with the top-left to bottom-right Main Sequence diagonal.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-09",
@@ -1051,7 +1051,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Decode HR positions by reading vertical (luminosity) and horizontal (temperature) coordinates separately.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-10",
@@ -1073,7 +1073,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Locate the Sun as a mid-temperature yellow Main Sequence star.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-11",
@@ -1095,7 +1095,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Balance temperature against surface area to explain the top-right corner of the HR diagram.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-12",
@@ -1117,7 +1117,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Link low luminosity at high temperature directly to tiny radius / surface area.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-13",
@@ -1139,7 +1139,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Plot the three stages on the HR diagram (middle → top-right → bottom-left) and trace the arrows.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-14",
@@ -1161,7 +1161,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Hold T constant along a vertical line on the HR diagram; higher luminosity then requires larger radius.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-15",
@@ -1183,7 +1183,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Verify both the numerator (change Δλ = λ − λ₀) and the reference denominator (λ₀).",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-16",
@@ -1205,7 +1205,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Divide standard-form numbers and powers of ten separately, then multiply by c.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-17",
@@ -1222,7 +1222,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Compute Δλ = (v / c) × λ₀, then add it to λ₀ for a receding galaxy.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-18",
@@ -1239,7 +1239,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Rewrite (λ − λ₀) / λ₀ = v / c as λ = λ₀(1 + v/c), then divide to isolate λ₀.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-19",
@@ -1256,7 +1256,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Keep the ratio Δλ / λ₀ constant for the same galaxy, not the raw shift Δλ.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm5-20",
@@ -1278,7 +1278,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Always compare fractional redshifts Δλ / λ₀ when different spectral lines are measured.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
     ],
   },
@@ -1513,7 +1513,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Translate temperature → x-position (3200 K = right) and absolute magnitude → y-position (−5.5 = top).",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm6-12",
@@ -1535,7 +1535,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Decode both numbers: 20 000 K → left; +11.5 → bottom → bottom-left White Dwarf.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm6-13",
@@ -1557,7 +1557,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Check whether each star follows the Main Sequence correlation (higher T ↔ higher L).",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm6-14",
@@ -1663,7 +1663,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Recover λ₀ = λ − Δλ before substituting into Δλ / λ₀ = v / c.",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
       {
         id: "phys-space-bm6-19",
@@ -1706,7 +1706,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         strategy: "Compare Δλ values (36 nm vs 9 nm), not the raw observed wavelengths (486 nm vs 459 nm).",
         guideRef:
-          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7 & 8.10P–8.11P)",
+          "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
       },
     ],
   },

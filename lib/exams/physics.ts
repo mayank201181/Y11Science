@@ -548,15 +548,20 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p2-14",
           question:
-            "A gas at 27 °C is heated at constant pressure. To double its volume, its temperature (in K) must be:",
-          options: ["54 °C", "600 K", "327 K", "300 K"],
+            "A gas in a sealed rigid container is at 27 °C. To double the pressure of the gas, it must be heated to a temperature of:",
+          options: [
+            "54 °C",
+            "600 K",
+            "327 K",
+            "300 K",
+          ],
           answerIndex: 1,
           explanation:
-            "At constant pressure V ∝ T (in kelvin). 27 °C = 300 K. To double V, T must double to 600 K (= 327 °C). ‘54 °C’ wrongly doubles the Celsius value.",
+            "At constant volume p₁/T₁ = p₂/T₂, with T in kelvin. 27 °C = 300 K. To double the pressure, the kelvin temperature must double to 600 K (= 327 °C). ‘54 °C’ wrongly doubles the Celsius value.",
           difficulty: "challenge",
           hints: [
             "Convert temperature to kelvin: K = °C + 273.",
-            "At constant pressure, V ∝ T (kelvin).",
+            "At constant volume, pressure is proportional to kelvin temperature.",
             "Double the kelvin temperature, not the Celsius.",
           ],
         },
@@ -613,21 +618,21 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p2-19",
           question:
-            "A converging (convex) lens is used as a magnifying glass. The object must be placed:",
+            "Which statement correctly describes how light travels along an optical fibre?",
           options: [
-            "Further than 2F from the centre of the lens",
-            "At a distance of exactly 2F from the lens",
-            "Between the lens and the focal point F",
-            "Exactly at the principal focal point F",
+            "It is refracted out through the side of the glass at each bend",
+            "It is absorbed and then re-emitted by the glass along the fibre",
+            "It is totally internally reflected each time it meets the boundary",
+            "It is diffracted around every bend because the fibre is very thin",
           ],
           answerIndex: 2,
           explanation:
-            "Placing the object inside the focal length produces a magnified, upright, virtual image — this is how a magnifying glass works.",
+            "Light inside the glass core meets the boundary at an angle of incidence greater than the critical angle, so it is totally internally reflected. This happens again and again, so the light stays inside the fibre and follows it, even round bends.",
           difficulty: "core",
           hints: [
-            "A magnifying glass gives an upright, virtual, enlarged image.",
-            "This requires the object inside the focal length.",
-            "Object distance < f.",
+            "The light must stay inside the glass.",
+            "What happens when the angle of incidence is greater than the critical angle?",
+            "No light is refracted out of the glass.",
           ],
         },
         {
@@ -836,36 +841,41 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p3-09",
           question:
-            "Which statement about specific latent heat of fusion is correct?",
+            "A pure solid is heated steadily. While it melts, its temperature–time graph is horizontal. During this time the energy supplied is used to:",
           options: [
-            "It is the energy to change the temperature of 1 kg by 1 °C",
-            "It is the energy to melt 1 kg of a substance with no temperature change",
-            "It is the energy to boil 1 kg of a substance",
-            "It depends on the mass of the sample",
+            "Increase the average kinetic energy of the particles in the solid",
+            "Overcome the forces between particles, not to raise the temperature",
+            "Decrease the mass of the substance that is being heated",
+            "Increase the specific heat capacity of the melting solid",
           ],
           answerIndex: 1,
           explanation:
-            "Specific latent heat of fusion is the energy needed to change 1 kg from solid to liquid at constant temperature. ‘It is the energy to change the temperature of 1 kg by 1 °C’ is specific heat capacity; ‘It is the energy to boil 1 kg of a substance’ is vaporisation.",
+            "During a change of state the temperature stays constant. The energy supplied is used to overcome the forces holding the particles in their fixed positions, not to increase their average kinetic energy, so the temperature does not rise until all the solid has melted.",
           difficulty: "core",
           hints: [
-            "Fusion means melting.",
-            "Latent heat involves no temperature change.",
-            "It is defined per kilogram.",
+            "Temperature is linked to the average kinetic energy of the particles.",
+            "The temperature is not changing while the solid melts.",
+            "What must happen to the particles for a solid to become a liquid?",
           ],
         },
         {
           id: "exam-physics-mcq-p3-10",
           question:
-            "Ice at 0 °C is converted to water at 0 °C. The specific latent heat of fusion of ice is 3.3 × 10⁵ J/kg. How much energy melts 0.20 kg of ice?",
-          options: ["6.6 × 10⁴ J", "1.65 × 10⁶ J", "3.3 × 10⁴ J", "66 J"],
+            "How much energy is needed to raise the temperature of 0.20 kg of water from 20 °C to 70 °C? (Specific heat capacity of water = 4200 J/kg °C)",
+          options: [
+            "4.2 × 10⁴ J",
+            "5.9 × 10⁴ J",
+            "1.05 × 10⁶ J",
+            "42 J",
+          ],
           answerIndex: 0,
           explanation:
-            "Q = mL = 0.20 × 3.3 × 10⁵ = 6.6 × 10⁴ J.",
+            "ΔQ = mcΔT = 0.20 × 4200 × (70 − 20) = 0.20 × 4200 × 50 = 42 000 J = 4.2 × 10⁴ J. ‘5.9 × 10⁴ J’ uses 70 °C instead of the temperature change of 50 °C.",
           difficulty: "core",
           hints: [
-            "Use Q = mL (constant temperature melting).",
-            "m = 0.20, L = 3.3 × 10⁵.",
-            "0.20 × 330 000.",
+            "Use ΔQ = mcΔT.",
+            "ΔT is the change in temperature: 70 − 20.",
+            "0.20 × 4200 × 50.",
           ],
         },
         {
@@ -1031,16 +1041,21 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p3-21",
           question:
-            "A wire of length 0.20 m carries a current of 4.0 A at right angles to a magnetic field of flux density 0.50 T. The force on the wire is:",
-          options: ["0.40 N", "0.025 N", "2.5 N", "10 N"],
+            "A wire carrying a current is placed at right angles to a magnetic field and experiences a force. Which change would increase the size of the force?",
+          options: [
+            "Using a larger current in the wire",
+            "Turning the wire parallel to the field",
+            "Using weaker magnets to make the field",
+            "Reversing the direction of the current",
+          ],
           answerIndex: 0,
           explanation:
-            "F = BIL = 0.50 × 4.0 × 0.20 = 0.40 N.",
+            "The force on a current-carrying wire in a magnetic field increases if the current is increased or if the magnetic field is made stronger. Weaker magnets reduce the force, reversing the current only reverses the direction of the force, and a wire parallel to the field experiences no force.",
           difficulty: "core",
           hints: [
-            "Use F = BIL.",
-            "B = 0.50, I = 4.0, L = 0.20.",
-            "Multiply all three.",
+            "The force depends on the size of the current and the strength of the field.",
+            "Reversing the current changes the direction of the force, not its size.",
+            "A wire parallel to the field feels no force.",
           ],
         },
         {
@@ -1891,32 +1906,32 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p1-13",
           question:
-            "0.50 kg of ice at 0 °C is heated until it becomes water at 0 °C. (Specific latent heat of fusion of ice = 3.3 × 10⁵ J/kg; c of water = 4200 J/(kg °C))\n\n(a) Calculate the energy needed to melt the ice. [2]\n(b) The resulting water is then heated to 30 °C. Calculate the additional energy needed. [2]\n(c) Explain, in terms of particles, why energy is needed to melt ice even though the temperature does not rise. [2]",
+            "0.50 kg of ice at 0 °C melts to form water at 0 °C. An electric heater of power 500 W is then used to heat the water to 30 °C. (c of water = 4200 J/(kg °C))\n\n(a) Calculate the energy needed to heat the water from 0 °C to 30 °C. [2]\n(b) Calculate the time taken by the heater to supply this energy, assuming no energy is wasted. [2]\n(c) Explain, in terms of particles, why energy is needed to melt ice even though the temperature does not rise. [2]",
           marks: 6,
           modelAnswer:
-            "(a) Q = mL = 0.50 × 3.3 × 10⁵ = 1.65 × 10⁵ J\n\n(b) Q = mcΔT = 0.50 × 4200 × 30 = 63 000 J = 6.3 × 10⁴ J\n\n(c) The energy supplied is used to break/weaken the bonds (forces of attraction) between the particles, allowing them to move past each other (change from solid to liquid). It increases the potential energy of the particles, not their kinetic energy, so the temperature stays constant.",
+            "(a) ΔQ = mcΔT = 0.50 × 4200 × 30 = 63 000 J = 6.3 × 10⁴ J\n\n(b) t = E/P = 63 000/500 = 126 s\n\n(c) The energy supplied is used to break/weaken the bonds (forces of attraction) between the particles, allowing them to move past each other (change from solid to liquid). It increases the potential energy of the particles, not their kinetic energy, so the temperature stays constant.",
           markScheme: [
-            "(a) Q = mL used [1]",
-            "(a) 1.65 × 10⁵ J [1]",
-            "(b) Q = mcΔT used [1]",
-            "(b) 6.3 × 10⁴ J / 63 000 J [1]",
+            "(a) ΔQ = mcΔT used [1]",
+            "(a) 6.3 × 10⁴ J / 63 000 J [1]",
+            "(b) t = E/P used [1]",
+            "(b) 126 s [1]",
             "(c) energy breaks/weakens bonds between particles [1]",
             "(c) increases potential energy not kinetic ⇒ temperature constant [1]",
           ],
           commonError:
-            "Using mcΔT for the melting stage (where ΔT = 0), which would wrongly give zero energy.",
+            "Using 30 °C + 273 as the temperature change - ΔT is a temperature difference (30 °C), which is the same in °C and in kelvin.",
           difficulty: "core",
           hints: [
-            "Melting at constant temperature uses Q = mL.",
-            "Heating the water uses Q = mcΔT.",
+            "Heating the water uses ΔQ = mcΔT.",
+            "Power = energy ÷ time, so time = energy ÷ power.",
             "During melting, energy weakens particle bonds.",
           ],
           solutions: [
             {
-              label: "Latent then sensible heat",
+              label: "Heating energy then time",
               steps: [
-                "Melting: Q = mL = 0.50 × 3.3 × 10⁵ = 1.65 × 10⁵ J",
-                "Heating: Q = mcΔT = 0.50 × 4200 × 30 = 63 000 J",
+                "Heating: ΔQ = mcΔT = 0.50 × 4200 × 30 = 63 000 J",
+                "Time: t = E/P = 63 000 / 500 = 126 s",
               ],
             },
           ],
@@ -1924,24 +1939,24 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p1-14",
           question:
-            "A converging lens has a focal length of 10 cm. An object is placed 30 cm from the lens.\n\n(a) State what is meant by the principal focus (focal point) of a converging lens. [1]\n(b) The image formed is real, inverted and diminished. State one practical use of a lens producing this kind of image. [1]\n(c) Describe how the nature of the image changes as the object is moved from 30 cm towards the focal point. [3]",
+            "Optical fibres are made of glass and are used to carry light signals.\n\n(a) State the law of reflection. [1]\n(b) State one use of optical fibres. [1]\n(c) Explain how a ray of light is carried along an optical fibre, even when the fibre is bent. [3]",
           marks: 5,
           modelAnswer:
-            "(a) The principal focus is the point on the principal axis where rays travelling parallel to the axis converge (meet) after passing through the lens.\n\n(b) A camera (or the eye, or a projector forms a real image — for a diminished real image specifically a camera).\n\n(c) Beyond 2F (object at 30 cm > 2F = 20 cm) the image is real, inverted and diminished. As the object moves to 2F (20 cm), the image is real, inverted and the same size. Between 2F and F the image is real, inverted and magnified (enlarged). At F the rays emerge parallel and no image forms. Inside F the image becomes virtual, upright and magnified.",
+            "(a) The angle of incidence equals the angle of reflection.\n\n(b) Any one of: carrying telephone / internet / television signals (communications); an endoscope for seeing inside the body.\n\n(c) The ray travels through the glass and meets the boundary of the fibre at an angle of incidence greater than the critical angle. It is therefore totally internally reflected, so no light is refracted out of the glass. The ray is reflected again and again along the fibre; as long as the bend is not too sharp, the angle of incidence stays greater than the critical angle, so the light follows the fibre.",
           markScheme: [
-            "(a) point where parallel rays converge after the lens [1]",
-            "(b) camera / eye (any device giving a real diminished image) [1]",
-            "(c) at 2F: same size, real, inverted [1]",
-            "(c) between 2F and F: magnified, real, inverted [1]",
-            "(c) inside F: virtual, upright, magnified (magnifying glass) [1]",
+            "(a) angle of incidence = angle of reflection [1]",
+            "(b) communications (telephone / internet / TV signals) or endoscope [1]",
+            "(c) ray meets the boundary at an angle of incidence greater than the critical angle [1]",
+            "(c) total internal reflection occurs / no light refracted out [1]",
+            "(c) repeated (total internal) reflections carry the light along the fibre [1]",
           ],
           commonError:
-            "Confusing the principal focus with the centre of the lens, or stating the image stays real all the way to the lens.",
+            "Writing only 'the light reflects' - the marks are for TOTAL INTERNAL reflection and for comparing the angle of incidence with the critical angle.",
           difficulty: "challenge",
           hints: [
-            "Compare object distance with f and 2f.",
-            "At 2F the image is the same size as the object.",
-            "Inside the focal length the image becomes virtual and upright.",
+            "Compare the angle of incidence with the angle of reflection.",
+            "What happens when the angle of incidence inside the glass is greater than the critical angle?",
+            "The process repeats all the way along the fibre.",
           ],
         },
         {
@@ -2445,33 +2460,24 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p2-12",
           question:
-            "A wire of length 0.30 m carries a current of 6.0 A at right angles to a uniform magnetic field of flux density 0.40 T.\n\n(a) Calculate the force on the wire. [2]\n(b) State two ways the force could be increased. [2]\n(c) State the effect on the force if the wire were placed parallel to the field instead. [1]",
+            "A loudspeaker contains a coil of wire attached to a paper cone. The coil sits in the magnetic field of a permanent magnet.\n\n(a) Explain why the coil experiences a force when there is a current in it. [2]\n(b) Explain why the cone vibrates and produces a sound when an alternating current is supplied to the coil. [2]\n(c) State the effect on the sound of increasing the size of the alternating current. [1]",
           marks: 5,
           modelAnswer:
-            "(a) F = BIL = 0.40 × 6.0 × 0.30 = 0.72 N\n\n(b) Any two of: increase the current; increase the magnetic flux density (stronger magnet); increase the length of wire in the field.\n\n(c) The force would be zero (there is no force when the current is parallel to the field).",
+            "(a) The current in the coil produces its own magnetic field around the wire. This field interacts with the magnetic field of the permanent magnet, so there is a force on the coil.\n\n(b) An alternating current keeps changing direction, so the direction of the force on the coil keeps reversing. The coil and the cone attached to it therefore move backwards and forwards (vibrate), making the air vibrate and producing a sound wave.\n\n(c) The sound is louder (the force on the coil is bigger, so the cone vibrates with a larger amplitude).",
           markScheme: [
-            "(a) F = BIL used [1]",
-            "(a) 0.72 N [1]",
-            "(b) increase current [1]",
-            "(b) increase B / use longer wire [1]",
-            "(c) force = 0 when parallel [1]",
+            "(a) current in the coil produces a magnetic field [1]",
+            "(a) which interacts with the field of the permanent magnet (giving a force) [1]",
+            "(b) alternating current changes direction, so the force on the coil keeps reversing [1]",
+            "(b) coil and cone move back and forth / vibrate, making the air vibrate [1]",
+            "(c) louder sound / larger amplitude [1]",
           ],
           commonError:
-            "Forgetting the force is maximum when the wire is perpendicular to the field and zero when parallel.",
+            "Saying the magnet 'attracts' the copper coil. Copper is not magnetic; the force arises because the current in the coil has its own magnetic field.",
           difficulty: "core",
           hints: [
-            "Use F = BIL.",
-            "Force depends on B, I and L.",
-            "When current is along the field, there is no force.",
-          ],
-          solutions: [
-            {
-              label: "Motor effect force",
-              steps: [
-                "F = BIL = 0.40 × 6.0 × 0.30",
-                "F = 0.72 N",
-              ],
-            },
+            "A current in a wire produces a magnetic field.",
+            "What happens to the force when the current changes direction?",
+            "A bigger current gives a bigger force.",
           ],
         },
         {
@@ -3696,17 +3702,17 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-14",
           question:
-            "A radioactive sample has an activity of 6400 Bq. After 36 hours its activity has fallen to 400 Bq.\n\n(a) Determine the number of half-lives that have passed. [2]\n(b) Calculate the half-life of the sample. [2]\n(c) Predict the activity after a further 12 hours from the 36-hour point. [2]",
+            "A radioactive sample has an activity of 6400 Bq. After 36 hours its activity has fallen to 400 Bq.\n\n(a) Determine the number of half-lives that have passed. [2]\n(b) Calculate the half-life of the sample. [2]\n(c) Predict the activity after a further 18 hours from the 36-hour point. [2]",
           marks: 6,
           modelAnswer:
-            "(a) 6400 → 3200 → 1600 → 800 → 400 is 4 halvings, so 4 half-lives have passed.\n\n(b) 4 half-lives = 36 hours → one half-life = 36/4 = 9.0 hours\n\n(c) A further 12 hours from 400 Bq: 12 hours is between 1 and 2 half-lives (9 h and 18 h). After 9 more hours (1 half-life): 400 → 200 Bq. After a total of 12 hours the activity is a little below 200 Bq (about 159 Bq). Acceptable answer: 200 Bq after one half-life (9 hours); ≈ 160 Bq after 12 hours.",
+            "(a) 6400 → 3200 → 1600 → 800 → 400 is 4 halvings, so 4 half-lives have passed.\n\n(b) 4 half-lives = 36 hours → one half-life = 36/4 = 9.0 hours\n\n(c) A further 18 hours is 18/9 = 2 more half-lives. Starting from 400 Bq: 400 → 200 → 100, so the activity is 100 Bq.",
           markScheme: [
             "(a) 6400 → … → 400 is 4 halvings [1]",
             "(a) 4 half-lives [1]",
             "(b) half-life = 36/4 used [1]",
             "(b) 9.0 hours [1]",
-            "(c) recognises 12 h is between 1 and 2 half-lives [1]",
-            "(c) activity ≈ 160 Bq (accept 200 Bq for 9 h) [1]",
+            "(c) recognises 18 h is 2 half-lives [1]",
+            "(c) activity = 100 Bq [1]",
           ],
           commonError:
             "Dividing 36 by 4 incorrectly, or assuming activity falls linearly rather than halving.",
@@ -3714,7 +3720,7 @@ export const physicsExam: ComprehensiveExam = {
           hints: [
             "Count how many times 6400 halves to reach 400.",
             "Half-life = total time ÷ number of half-lives.",
-            "12 hours is just over one (9-hour) half-life.",
+            "18 hours is two (9-hour) half-lives.",
           ],
           solutions: [
             {
@@ -3722,7 +3728,7 @@ export const physicsExam: ComprehensiveExam = {
               steps: [
                 "6400 → 3200 → 1600 → 800 → 400 = 4 half-lives",
                 "Half-life = 36/4 = 9.0 hours",
-                "After 9 more hours: 400 → 200 Bq; after 12 h: ≈ 160 Bq",
+                "18 h = 2 half-lives: 400 → 200 → 100 Bq",
               ],
             },
           ],
@@ -3846,34 +3852,25 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-19",
           question:
-            "(a) State what is meant by the term 'specific latent heat of vaporisation'. [1]\n(b) A 2.0 kW kettle boils dry, evaporating 0.50 kg of water already at 100 °C. The specific latent heat of vaporisation of water is 2.3 × 10⁶ J/kg. Calculate the time taken to boil this water away. [3]\n(c) Explain why much more energy is needed to boil away 0.50 kg of water than to heat it from 20 °C to 100 °C. [2]",
+            "A student uses an electric heater to heat crushed ice steadily from −10 °C until the water formed is boiling. The temperature is recorded every 30 s.\n\n(a) Describe the shape of the temperature–time graph that the student obtains. [3]\n(b) Explain, in terms of particles, why the temperature stays constant while the water boils, even though energy is still being supplied. [2]\n(c) State one way of improving the accuracy of the temperature readings. [1]",
           marks: 6,
           modelAnswer:
-            "(a) The specific latent heat of vaporisation is the energy needed to change 1 kg of a substance from liquid to gas (vapour) at its boiling point, with no change in temperature.\n\n(b) Energy needed Q = mL = 0.50 × 2.3 × 10⁶ = 1.15 × 10⁶ J. Time t = Q/P = (1.15 × 10⁶)/2000 = 575 s ≈ 5.8 × 10² s (about 9.6 minutes).\n\n(c) Heating from 20 °C to 100 °C requires Q = mcΔT = 0.50 × 4200 × 80 = 168 000 J, but boiling it away requires 1.15 × 10⁶ J. Boiling needs much more energy because it must completely separate the molecules (break the bonds between them) so they become a gas, which takes far more energy than simply increasing their kinetic energy by 80 °C.",
+            "(a) The temperature rises from −10 °C to 0 °C, then the graph is horizontal (constant temperature) at 0 °C while the ice melts. Once all the ice has melted, the temperature rises again from 0 °C to 100 °C. The graph is then horizontal again at 100 °C while the water boils.\n\n(b) During boiling, the energy supplied is used to overcome the forces of attraction between the water particles so that they separate to form a gas. The average kinetic energy of the particles does not increase, so the temperature stays constant.\n\n(c) Any one of: stir the ice/water so the temperature is the same throughout; use a digital thermometer or a temperature sensor and data logger; keep the thermometer bulb in the middle of the ice/water, not touching the heater.",
           markScheme: [
-            "(a) energy to change 1 kg liquid to gas at boiling point (no temp change) [1]",
-            "(b) Q = mL = 1.15 × 10⁶ J [1]",
-            "(b) t = Q/P used [1]",
-            "(b) 575 s ≈ 5.8 × 10² s [1]",
-            "(c) boiling separates molecules / breaks bonds [1]",
-            "(c) requires more energy than raising temperature [1]",
+            "(a) temperature rises, then horizontal / constant at 0 °C (melting) [1]",
+            "(a) temperature rises again between 0 °C and 100 °C [1]",
+            "(a) horizontal / constant at 100 °C (boiling) [1]",
+            "(b) energy is used to overcome the forces between particles / separate the particles [1]",
+            "(b) average kinetic energy of the particles does not increase, so temperature is constant [1]",
+            "(c) stir / use a digital thermometer or data logger / keep the thermometer away from the heater [1]",
           ],
           commonError:
-            "Confusing latent heat with specific heat capacity, or forgetting that boiling occurs at constant temperature.",
+            "Drawing the temperature rising steadily all the way - the graph must have two flat sections, one at the melting point and one at the boiling point.",
           difficulty: "challenge",
           hints: [
-            "Latent heat: Q = mL, at constant temperature.",
-            "Time = energy ÷ power.",
-            "Boiling fully separates the molecules.",
-          ],
-          solutions: [
-            {
-              label: "Latent heat and time",
-              steps: [
-                "Q = mL = 0.50 × 2.3 × 10⁶ = 1.15 × 10⁶ J",
-                "t = Q/P = 1.15 × 10⁶ / 2000 = 575 s",
-              ],
-            },
+            "There are two changes of state: melting and boiling.",
+            "Temperature does not change during a change of state.",
+            "Temperature depends on the average kinetic energy of the particles.",
           ],
         },
         {

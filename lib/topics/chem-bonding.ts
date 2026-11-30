@@ -27,7 +27,7 @@ After transfer each ion has a full outer shell — the same electron configurati
       diagrams: [
         {
           caption: "Dot-and-cross diagram for NaCl showing electron transfer",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for NaCl and MgO">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagram for NaCl">
   <!-- NaCl -->
   <text x="10" y="18" font-size="11" fill="#b7bce0" font-family="sans-serif">NaCl</text>
   <!-- Na atom -->
@@ -278,74 +278,103 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
         },
         {
           caption: "Dot-and-cross diagrams: H₂O (water), NH₃ (ammonia) and CO₂ (carbon dioxide)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for water, ammonia and carbon dioxide">
-  <!-- H2O -->
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for water, ammonia and carbon dioxide, each shared pair drawn as one dot and one cross">
+  <!-- H2O: O (dots) with two H (crosses) -->
   <text x="10" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">H2O</text>
-  <!-- O circle -->
-  <circle cx="55" cy="75" r="22" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <!-- O lone pairs (dots) -->
-  <circle cx="42" cy="56" r="2.5" fill="#34d399"/>
-  <circle cx="50" cy="54" r="2.5" fill="#34d399"/>
-  <circle cx="66" cy="54" r="2.5" fill="#34d399"/>
-  <circle cx="74" cy="56" r="2.5" fill="#34d399"/>
-  <!-- O-H shared pairs -->
-  <circle cx="36" cy="75" r="2.5" fill="#34d399"/>
-  <circle cx="74" cy="75" r="2.5" fill="#34d399"/>
-  <!-- H left -->
-  <circle cx="22" cy="75" r="10" fill="none" stroke="#fbbf24" stroke-width="1.2"/>
-  <circle cx="36" cy="75" r="2.5" fill="#fbbf24" opacity="0.6"/>
-  <text x="17" y="78" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
-  <!-- H right -->
-  <circle cx="88" cy="75" r="10" fill="none" stroke="#fbbf24" stroke-width="1.2"/>
-  <circle cx="74" cy="75" r="2.5" fill="#fbbf24" opacity="0.6"/>
-  <text x="83" y="78" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
-  <text x="18" y="105" font-size="8" fill="#b7bce0" font-family="sans-serif">2 bonds, 2 lone pairs on O</text>
-
-  <!-- NH3 -->
-  <text x="115" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">NH3</text>
-  <!-- N circle -->
-  <circle cx="168" cy="75" r="22" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <!-- N lone pair -->
-  <circle cx="158" cy="55" r="2.5" fill="#38bdf8"/>
-  <circle cx="168" cy="53" r="2.5" fill="#38bdf8"/>
-  <!-- three N-H shared pairs and H circles -->
-  <!-- H top-right -->
-  <circle cx="185" cy="57" r="2.5" fill="#38bdf8"/>
-  <circle cx="197" cy="47" r="10" fill="none" stroke="#fbbf24" stroke-width="1.2"/>
-  <text x="192" y="50" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
-  <!-- H left -->
-  <circle cx="147" cy="82" r="2.5" fill="#38bdf8"/>
-  <circle cx="133" cy="82" r="10" fill="none" stroke="#fbbf24" stroke-width="1.2"/>
-  <text x="128" y="85" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
-  <!-- H bottom -->
-  <circle cx="168" cy="97" r="2.5" fill="#38bdf8"/>
-  <circle cx="168" cy="112" r="10" fill="none" stroke="#fbbf24" stroke-width="1.2"/>
-  <text x="163" y="115" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
-  <text x="120" y="140" font-size="8" fill="#b7bce0" font-family="sans-serif">3 bonds, 1 lone pair on N</text>
-
-  <!-- CO2 -->
-  <text x="228" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">CO2</text>
-  <!-- C circle -->
-  <circle cx="265" cy="100" r="16" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="260" y="104" font-size="9" fill="#fbbf24" font-family="sans-serif">C</text>
-  <!-- double bond left (2 pairs) -->
-  <line x1="249" y1="96" x2="233" y2="96" stroke="#fb7185" stroke-width="1.5"/>
-  <line x1="249" y1="104" x2="233" y2="104" stroke="#fb7185" stroke-width="1.5"/>
-  <!-- O left -->
-  <circle cx="218" cy="100" r="16" fill="none" stroke="#fb7185" stroke-width="1.5"/>
-  <text x="213" y="104" font-size="9" fill="#fb7185" font-family="sans-serif">O</text>
-  <!-- O left lone pairs -->
-  <circle cx="204" cy="93" r="2.2" fill="#fb7185"/>
-  <circle cx="204" cy="107" r="2.2" fill="#fb7185"/>
-  <!-- double bond right -->
-  <line x1="281" y1="96" x2="297" y2="96" stroke="#fb7185" stroke-width="1.5"/>
-  <line x1="281" y1="104" x2="297" y2="104" stroke="#fb7185" stroke-width="1.5"/>
-  <!-- O right -->
-  <circle cx="308" cy="100" r="8" fill="none" stroke="#fb7185" stroke-width="1.2"/>
-  <text x="303" y="104" font-size="9" fill="#fb7185" font-family="sans-serif">O</text>
-  <!-- labels -->
-  <text x="228" y="170" font-size="8" fill="#b7bce0" font-family="sans-serif">2 double bonds on C</text>
-  <text x="228" y="182" font-size="8" fill="#b7bce0" font-family="sans-serif">Linear molecule</text>
+  <circle cx="60" cy="62" r="22" fill="none" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="33" cy="62" r="13" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="87" cy="62" r="13" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="56" y="66" font-size="9" fill="#34d399" font-family="sans-serif">O</text>
+  <text x="24" y="65" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
+  <text x="90" y="65" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
+  <!-- two bonding pairs: one dot + one cross in each overlap -->
+  <circle cx="42" cy="57" r="2.4" fill="#34d399"/>
+  <text x="42" y="70" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">x</text>
+  <circle cx="78" cy="57" r="2.4" fill="#34d399"/>
+  <text x="78" y="70" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">x</text>
+  <!-- two lone pairs on O -->
+  <circle cx="55" cy="45" r="2.4" fill="#34d399"/>
+  <circle cx="65" cy="45" r="2.4" fill="#34d399"/>
+  <circle cx="55" cy="79" r="2.4" fill="#34d399"/>
+  <circle cx="65" cy="79" r="2.4" fill="#34d399"/>
+  <text x="8" y="100" font-size="8" fill="#b7bce0" font-family="sans-serif">2 bonding pairs + 2 lone pairs on O</text>
+  <!-- NH3: N (dots) with three H (crosses) -->
+  <text x="160" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">NH3</text>
+  <circle cx="215" cy="58" r="22" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="188" cy="58" r="13" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="242" cy="58" r="13" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="215" cy="85" r="13" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="211" y="62" font-size="9" fill="#38bdf8" font-family="sans-serif">N</text>
+  <text x="179" y="61" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
+  <text x="245" y="61" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
+  <text x="212" y="95" font-size="8" fill="#fbbf24" font-family="sans-serif">H</text>
+  <!-- three bonding pairs -->
+  <circle cx="197" cy="53" r="2.4" fill="#38bdf8"/>
+  <text x="197" y="66" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">x</text>
+  <circle cx="233" cy="53" r="2.4" fill="#38bdf8"/>
+  <text x="233" y="66" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">x</text>
+  <circle cx="210" cy="76" r="2.4" fill="#38bdf8"/>
+  <text x="220" y="79" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">x</text>
+  <!-- one lone pair on N -->
+  <circle cx="210" cy="41" r="2.4" fill="#38bdf8"/>
+  <circle cx="220" cy="41" r="2.4" fill="#38bdf8"/>
+  <text x="160" y="112" font-size="8" fill="#b7bce0" font-family="sans-serif">3 bonding pairs + 1 lone pair on N</text>
+  <!-- CO2: C (dots) with two O (crosses); two shared pairs in each overlap -->
+  <text x="10" y="135" font-size="11" fill="#b7bce0" font-family="sans-serif">CO2</text>
+  <circle cx="160" cy="155" r="20" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="130" cy="155" r="20" fill="none" stroke="#fb7185" stroke-width="1.4"/>
+  <circle cx="190" cy="155" r="20" fill="none" stroke="#fb7185" stroke-width="1.4"/>
+  <text x="156" y="158" font-size="9" fill="#fbbf24" font-family="sans-serif">C</text>
+  <text x="114" y="158" font-size="9" fill="#fb7185" font-family="sans-serif">O</text>
+  <text x="199" y="158" font-size="9" fill="#fb7185" font-family="sans-serif">O</text>
+  <circle cx="145" cy="146" r="2.4" fill="#fbbf24"/>
+  <text x="145" y="155" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <circle cx="145" cy="159" r="2.4" fill="#fbbf24"/>
+  <text x="145" y="168" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <circle cx="175" cy="146" r="2.4" fill="#fbbf24"/>
+  <text x="175" y="155" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <circle cx="175" cy="159" r="2.4" fill="#fbbf24"/>
+  <text x="175" y="168" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <!-- two lone pairs on each O -->
+  <text x="123" y="145" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="131" y="143" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="123" y="171" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="131" y="173" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="197" y="145" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="189" y="143" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="197" y="171" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="189" y="173" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
+  <text x="218" y="146" font-size="8" fill="#b7bce0" font-family="sans-serif">2 double bonds =</text>
+  <text x="218" y="157" font-size="8" fill="#b7bce0" font-family="sans-serif">4 shared pairs;</text>
+  <text x="218" y="168" font-size="8" fill="#b7bce0" font-family="sans-serif">2 lone pairs on each O</text>
+  <text x="10" y="194" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Dot = electron from the central atom; cross = electron from the outer atom</text>
+</svg>`,
+        },
+        {
+          caption: "Dot-and-cross diagram: CH₄ (methane) — four single bonds, no lone pairs",
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagram for methane showing four shared pairs, each one dot and one cross">
+  <text x="10" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">CH4</text>
+  <circle cx="160" cy="100" r="26" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="160" cy="67" r="15" fill="none" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="160" cy="133" r="15" fill="none" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="127" cy="100" r="15" fill="none" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="193" cy="100" r="15" fill="none" stroke="#34d399" stroke-width="1.4"/>
+  <text x="156" y="104" font-size="9" fill="#fbbf24" font-family="sans-serif">C</text>
+  <text x="157" y="62" font-size="8" fill="#34d399" font-family="sans-serif">H</text>
+  <text x="157" y="144" font-size="8" fill="#34d399" font-family="sans-serif">H</text>
+  <text x="117" y="103" font-size="8" fill="#34d399" font-family="sans-serif">H</text>
+  <text x="198" y="103" font-size="8" fill="#34d399" font-family="sans-serif">H</text>
+  <!-- four bonding pairs: one dot (C) + one cross (H) in each overlap -->
+  <circle cx="155" cy="78" r="2.4" fill="#fbbf24"/>
+  <text x="165" y="81" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">x</text>
+  <circle cx="155" cy="122" r="2.4" fill="#fbbf24"/>
+  <text x="165" y="125" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">x</text>
+  <circle cx="138" cy="95" r="2.4" fill="#fbbf24"/>
+  <text x="138" y="108" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">x</text>
+  <circle cx="182" cy="95" r="2.4" fill="#fbbf24"/>
+  <text x="182" y="108" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">x</text>
+  <text x="80" y="178" font-size="8" fill="#b7bce0" font-family="sans-serif">4 bonding pairs, no lone pairs on C</text>
+  <text x="10" y="194" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Dot = electron from carbon; cross = electron from hydrogen</text>
 </svg>`,
         },
       ],
@@ -500,7 +529,7 @@ For melting/boiling point questions, always state **which forces must be overcom
       strategies: ["Identify structure type first", "Name the force broken on melting", "State whether charge carriers are mobile"],
     },
     {
-      heading: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+      heading: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
       discovery: {
         problem: "Diamond, graphite, and Buckminsterfullerene (C₆₀) are all made of 100% pure carbon atoms — yet diamond melts above 3,550 °C while C₆₀ sublimes around 600 °C, and graphite conducts electricity while C₆₀ is an electrical insulator! How can pure carbon behave three completely different ways?",
         idea: "Diamond and graphite are **giant covalent lattices** (melting breaks thousands of strong C–C covalent bonds), whereas **C₆₀ fullerene is a simple molecular substance** made of discrete 60-atom hollow cages held together only by **weak intermolecular forces**! And while each carbon in C₆₀ has one delocalised electron on its cage, electrons **cannot jump between separate C₆₀ molecules**, so bulk C₆₀ does not conduct electricity."
@@ -696,7 +725,7 @@ For melting/boiling point questions, always state **which forces must be overcom
         ],
         answerIndex: 1,
         explanation: "Unlike giant covalent diamond and graphite, C₆₀ consists of discrete 60-atom molecules attracted by weak intermolecular forces (low energy to separate), and electrons delocalised on each cage cannot move freely from molecule to molecule.",
-        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (Triple 1.52C–1.54C)",
+        guideRef: "Carbon Allotropes Compared: Diamond, Graphite & C₆₀ Fullerene (1.50)",
         difficulty: "core"
       }
   ],

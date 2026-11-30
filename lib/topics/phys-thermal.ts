@@ -638,7 +638,7 @@ All objects emit thermal radiation. The rate of emission depends on:
         ],
         answerIndex: 1,
         explanation: "When a substance changes state (e.g. melting or boiling), the energy supplied increases the potential energy of the particles rather than their kinetic energy, so temperature remains constant. This is characteristic of a change of state.",
-        guideRef: "Specific Heat Capacity and Latent Heat",
+        guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
         difficulty: "warmup"
       },
       {
@@ -724,7 +724,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           "E = 84 000 J / 84 kJ (correct answer with unit)"
         ],
         commonError: "Using the final temperature (100 °C) instead of the temperature change (ΔT = 80 °C) — always subtract initial from final temperature.",
-        guideRef: "Specific Heat Capacity and Latent Heat",
+        guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
         difficulty: "core",
         hints: [
           "Write down the formula E = mcΔT first.",
@@ -1131,7 +1131,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             ],
             answerIndex: 0,
             explanation: "Specific heat capacity c is the energy needed to raise the temperature of 1 kg of a substance by 1 °C (or 1 K), with units J/(kg·°C). The 'change the state' option defines specific latent heat; the 'total energy stored' option describes internal energy.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "warmup"
           },
           {
@@ -1140,7 +1140,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             options: ["1.0 × 10⁴ J", "1.0 × 10⁵ J", "1.4 × 10⁵ J", "2.5 × 10⁵ J"],
             answerIndex: 1,
             explanation: "E = mcΔT, with ΔT = 85 − 25 = 60 °C. E = 0.40 × 4200 × 60 = 100 800 J ≈ 1.0 × 10⁵ J.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "Use E = mcΔT.",
@@ -1159,7 +1159,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             ],
             answerIndex: 2,
             explanation: "During melting the temperature stays constant at the melting point. The supplied energy increases the potential energy of the particles (breaking the lattice bonds) rather than their kinetic energy, so there is no temperature change until melting is complete.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "warmup"
           },
           {
@@ -1168,7 +1168,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             options: ["1.67 × 10⁵ J", "3.34 × 10⁵ J", "6.68 × 10⁵ J", "8.40 × 10⁵ J"],
             answerIndex: 2,
             explanation: "E = mL = 2.0 × 3.34 × 10⁵ = 6.68 × 10⁵ J. No temperature change occurs (both start and end at 0 °C), so only latent heat is involved, not E = mcΔT.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "Both the ice and the water are at 0 °C, so no temperature change — use E = mL.",
@@ -1187,7 +1187,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             ],
             answerIndex: 2,
             explanation: "Only the fastest, most energetic molecules at the surface have enough energy to escape. When they leave, the average kinetic energy of the remaining molecules falls, and since temperature measures average kinetic energy, the liquid cools.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "Which molecules can escape — the fast ones or the slow ones?",
@@ -1206,7 +1206,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             ],
             answerIndex: 3,
             explanation: "Evaporation is increased by higher temperature, larger surface area, and a draught of dry air (which removes the saturated vapour above the surface). Covering the dish traps the vapour, raising its concentration above the liquid and slowing net evaporation, so it does NOT increase the rate.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "List the factors that speed up evaporation: temperature, surface area, draught, dryness of air.",
@@ -1225,7 +1225,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             ],
             answerIndex: 2,
             explanation: "Heating 1 kg of water from 20 °C to 100 °C needs about 4200 × 80 ≈ 3.4 × 10⁵ J, but boiling 1 kg away needs the specific latent heat of vaporisation, about 2.26 × 10⁶ J — roughly seven times more. Fully separating water molecules takes far more energy than just warming them.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "challenge",
             hints: [
               "Estimate the heating energy: mcΔT with c = 4200 and ΔT = 80.",
@@ -1239,7 +1239,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             options: ["195 J/(kg·°C)", "390 J/(kg·°C)", "780 J/(kg·°C)", "3900 J/(kg·°C)"],
             answerIndex: 1,
             explanation: "Energy supplied E = Pt = 100 × 39 = 3900 J. Then c = E/(mΔT) = 3900/(0.50 × 20) = 3900/10 = 390 J/(kg·°C).",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "challenge",
             hints: [
               "First find the energy supplied: E = power × time.",
@@ -1258,7 +1258,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             ],
             answerIndex: 0,
             explanation: "A flat section means temperature is constant while energy is still being supplied — this is a change of state (melting or boiling). The energy is increasing the particles' potential energy, not their kinetic energy, so the temperature does not rise.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "warmup"
           },
           {
@@ -1267,7 +1267,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             options: ["2.26 × 10⁴ J", "2.26 × 10⁵ J", "2.26 × 10⁶ J", "4.2 × 10⁴ J"],
             answerIndex: 1,
             explanation: "There is no temperature change, so E = mL = 0.10 × 2.26 × 10⁶ = 2.26 × 10⁵ J.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "Same temperature throughout (100 °C), so use E = mL, not mcΔT.",
@@ -1974,7 +1974,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Energy to raise temperature of 1 kg by 1 °C / 1 K (1)"
             ],
             commonError: "Using the final temperature (68 °C) instead of the temperature change (50 °C) in E = mcΔT.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "First find ΔT = final − initial temperature.",
@@ -2005,7 +2005,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) c = 2000 J/(kg·°C) (1)"
             ],
             commonError: "Forgetting to convert minutes to seconds before using E = Pt (4 minutes = 240 s, not 4 s).",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "Convert 4.0 minutes to seconds first.",
@@ -2038,7 +2038,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Temperature depends on average kinetic energy, so it stays constant (1)"
             ],
             commonError: "Saying 'the energy is lost' during the flat sections — the energy is not lost; it goes into the potential energy of the particles as bonds are broken.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "There are three rising sections and two flat sections — match them to states and state changes.",
@@ -2059,7 +2059,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Kinetic energy / temperature unchanged during the change of state (1)"
             ],
             commonError: "Using E = mcΔT here — there is no temperature change, so the latent heat formula E = mL must be used.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "There is no temperature change, so which formula applies — mcΔT or mL?",
@@ -2093,7 +2093,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(c) time = 3137.5 s / 3140 s / ~52 min (1 mark)"
             ],
             commonError: "Adding the two stages incorrectly, or using mcΔT for the melting stage — melting needs E = mL (no temperature change), heating needs E = mcΔT.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "challenge",
             hints: [
               "Stage 1 is melting at constant temperature: use E = mL.",
@@ -2125,7 +2125,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "Evaporation: liquid cools / fastest molecules escape lowering average KE (1)"
             ],
             commonError: "Saying evaporation only happens at the boiling point — evaporation happens at any temperature, from the surface.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "warmup"
           },
           {
@@ -2141,7 +2141,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Fewer molecules return to the liquid, so net evaporation rate increases (1)"
             ],
             commonError: "Explaining the draught as 'bringing in cold air' rather than 'removing the saturated vapour' — the key idea is carrying away escaped molecules.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "List the conditions of a warm, windy, spread-out, dry situation.",
@@ -2162,7 +2162,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Less evaporation, so less energy lost from skin → feels warmer (1)"
             ],
             commonError: "Attributing the cold feeling to the air temperature rather than to evaporative cooling — the room is warm; it is evaporation removing energy from the skin that causes the chill.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "core",
             hints: [
               "What is on the skin, and what happens to its most energetic molecules?",
@@ -2183,7 +2183,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "Final temperature ≈ 62 °C (accept ~61–62 °C; ~63 °C if 0.20 kg used) (1)"
             ],
             commonError: "Using L (latent heat) where c (specific heat) is needed, or vice versa: evaporation uses E = mL; the cooling of the bulk water uses E = mcΔT.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "challenge",
             hints: [
               "First find the energy needed to evaporate 0.010 kg using E = mL.",
@@ -2216,7 +2216,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Explanation linking high c to absorbing/releasing much energy per degree (1)"
             ],
             commonError: "Stating only the use without explaining how the high specific heat capacity makes it work.",
-            guideRef: "Specific Heat Capacity and Latent Heat",
+            guideRef: "Specific Heat Capacity ΔQ = mcΔT (with Latent Heat Extension)",
             difficulty: "warmup"
           }
         ]

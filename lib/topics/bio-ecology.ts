@@ -719,7 +719,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
         answerIndex: 3,
         explanation:
           "Photosynthesis fixes CO₂ into organic molecules. Combustion, decomposition, and respiration all release CO₂ into the atmosphere.",
-        guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+        guideRef: "The Carbon, Nitrogen & Water Cycles",
         difficulty: "warmup",
       },
       {
@@ -1302,7 +1302,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "Respiration in all living organisms oxidises glucose and releases CO₂ to the atmosphere. Photosynthesis removes CO₂; nitrogen fixation and transpiration do not involve CO₂.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "warmup",
           },
           {
@@ -1312,7 +1312,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "Plants absorb nitrogen as nitrate ions (NO₃⁻) through their roots and use it to make amino acids and proteins. They cannot use N₂ gas directly.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "warmup",
           },
           {
@@ -1327,7 +1327,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "When organisms die in conditions that prevent full decomposition, their carbon can become coal, oil, or gas (fossil fuels) over millions of years. The other processes release carbon relatively quickly.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "Which option stores carbon rather than releasing it?",
@@ -1348,7 +1348,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "Nitrifying bacteria oxidise ammonium ions to nitrite and then to nitrate (nitrification). Nitrogen fixation makes ammonium from N₂; denitrification makes N₂ from nitrate; decomposers (ammonification) make ammonium from protein.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "The word 'nitrification' points to making nitrate.",
@@ -1369,7 +1369,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 0,
             explanation:
               "Decomposers rely on enzymes, which work slowly at low temperatures, and their metabolic rate falls in the cold. Warmth, moisture, and oxygen all speed decomposition; cold slows it.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "Decomposers are organisms with enzymes — how does temperature affect enzymes?",
@@ -1390,7 +1390,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "Without decomposers, dead organisms and waste are not broken down, so the mineral ions locked in them are not recycled. The available supply for plant growth falls.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "What job do decomposers do for nutrient supply?",
@@ -1449,7 +1449,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "Rhizobium bacteria in the root nodules fix atmospheric N₂ into ammonium/combined nitrogen. When the legumes die and decompose, this adds nitrogen compounds to the soil, raising fertility for the following crop.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "challenge",
             hints: [
               "What does Rhizobium do with nitrogen gas?",
@@ -1471,7 +1471,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             answerIndex: 1,
             explanation:
               "Waterlogged soil is low in oxygen (anaerobic), which favours denitrifying bacteria. They convert nitrate to N₂ gas, lowering soil nitrate and fertility. Aeration would favour the nitrifying bacteria instead.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "challenge",
             hints: [
               "Waterlogged soil is short of one important gas.",
@@ -2212,7 +2212,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Saying respiration removes CO₂ — respiration RELEASES it. Only photosynthesis removes CO₂ from the air.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "warmup",
           },
           {
@@ -2229,7 +2229,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Saying plants absorb nitrogen gas (N₂). Plants cannot use N₂ directly; they absorb nitrate ions.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "warmup",
           },
           {
@@ -2247,7 +2247,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Only mentioning one cycle. The question asks for the decomposers' role in BOTH carbon and nitrogen cycles.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "What gas do decomposers release when they respire?",
@@ -2270,7 +2270,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Mixing up nitrification and nitrogen fixation. Fixation makes ammonium from N₂; nitrification makes nitrate from ammonium.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "Fixation starts from nitrogen GAS.",
@@ -2294,7 +2294,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Listing the conditions without saying WHY each one speeds decomposers (enzymes, respiration, water for reactions).",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "Decomposers are organisms with enzymes — how does warmth affect enzymes?",
@@ -2316,7 +2316,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Saying the clover 'absorbs' nitrogen from the air through its leaves. It is the bacteria in the ROOT NODULES that fix nitrogen.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "challenge",
             hints: [
               "What lives in a legume's root nodules?",
@@ -2380,7 +2380,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Saying fossil fuels form 'quickly' or that respiration releases their carbon — it is combustion that releases fossil-fuel carbon.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "core",
             hints: [
               "What conditions stop dead organisms decomposing fully?",
@@ -2402,7 +2402,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             commonError:
               "Assuming all nitrogen fixation is biological. Lightning and the Haber process are non-biological routes that also fix nitrogen.",
-            guideRef: "The Carbon Cycle & The Nitrogen Cycle",
+            guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "challenge",
             hints: [
               "What does lightning give that lets unreactive N₂ react?",

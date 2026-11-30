@@ -176,7 +176,7 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
 
 **Carbon monoxide (CO)**
 - *Source:* Incomplete combustion of carbon-containing fuels (e.g. in car engines with insufficient oxygen, faulty gas boilers).
-- *Effect:* Highly toxic. CO binds irreversibly to haemoglobin forming carboxyhaemoglobin, preventing oxygen transport. Even low concentrations can be fatal.
+- *Effect:* Highly toxic. CO binds very strongly to haemoglobin forming carboxyhaemoglobin, reducing the blood's capacity to transport oxygen. Even low concentrations can be fatal.
 
 **Sulfur dioxide (SO₂)**
 - *Source:* Combustion of fossil fuels (especially coal and oil) that contain sulfur impurities. S + O₂ → SO₂.
@@ -655,7 +655,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
       { front: "What colour change does cobalt(II) chloride paper show in the presence of water?", back: "Blue → pink" },
       { front: "How do you test whether a water sample is pure?", back: "Measure the melting point (should be exactly 0 °C) and/or boiling point (should be exactly 100 °C at 1 atm). Any deviation indicates impurities." },
       { front: "What are the approximate percentages of gases in clean dry air?", back: "N₂ ~78%, O₂ ~21%, Ar ~1%, CO₂ ~0.04%" },
-      { front: "Why is carbon monoxide toxic?", back: "It binds irreversibly to haemoglobin forming carboxyhaemoglobin, blocking oxygen transport in the blood." },
+      { front: "Why is carbon monoxide toxic?", back: "It binds very strongly to haemoglobin forming carboxyhaemoglobin, reducing the blood's capacity to transport oxygen." },
       { front: "What is the main source of sulfur dioxide in the atmosphere?", back: "Combustion of sulfur-containing fossil fuels (coal, oil) in power stations and industrial processes." },
       { front: "How does acid rain form from NOₓ?", back: "N₂ + O₂ → 2NO (in engines/lightning) → 2NO₂ → 4HNO₃ dissolved in rain; or simplified: NOₓ dissolves and oxidises to nitric acid in the atmosphere." },
       { front: "What does a catalytic converter do?", back: "It converts toxic CO and NOₓ to harmless CO₂ and N₂ using platinum/rhodium catalysts: 2CO + 2NO → 2CO₂ + N₂." },
