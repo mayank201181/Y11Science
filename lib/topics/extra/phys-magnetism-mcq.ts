@@ -493,33 +493,43 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm3-14",
     question:
-      "A straight conductor carries a current of 5.0 A perpendicular to a uniform magnetic field of flux density 0.40 T and experiences a force of 0.60 N. What length of the conductor lies inside the magnetic field?",
-    options: ["0.12 m", "1.2 m", "3.3 m", "0.30 m"],
+      "A horizontal wire carrying direct current between the poles of a U-shaped magnet is pushed vertically upward. Both the battery leads AND the magnet poles are then reversed at the same time. Which way is the wire pushed now?",
+    options: [
+      "Vertically downward, because reversing the battery always flips the force",
+      "Horizontally towards the north pole, because both reversals rotate the force by 90°",
+      "There is zero force, because the two reversals cancel the magnetic field",
+      "Vertically upward, because reversing both current and magnetic field leaves the force direction unchanged",
+    ],
     answerIndex: 3,
     explanation:
-      "Rearranging F = BIL for length gives L = F / (B × I) = 0.60 / (0.40 × 5.0) = 0.60 / 2.0 = 0.30 m. Common algebraic traps include multiplying instead of dividing (0.60 × 2.0 = 1.2 m), inverting the fraction (2.0 / 0.60 = 3.3 m), or forgetting to include B in the denominator (0.60 / 5.0 = 0.12 m).",
+      "By Fleming's Left-Hand Rule, reversing only the current reverses the force, and reversing only the magnetic field also reverses the force. Reversing both at the same time reverses the force twice, so the wire is still pushed vertically upward. Common mistakes are thinking two reversals cancel the force to zero or only remembering the battery reversal.",
     difficulty: "core",
     hints: [
-      "Start with the motor-effect equation F = BIL and rearrange to make L the subject.",
-      "Compute B × I = 0.40 × 5.0 first, then divide F = 0.60 N by that product.",
+      "Reversing one variable (current OR field) reverses the motor-effect force.",
+      "What happens when you reverse a direction twice in a row?",
     ],
-    strategy: "Rearrange F = BIL → L = F / (BI) and compute the denominator first",
+    strategy: "Flipping either I or B reverses the force; flipping BOTH leaves the force direction unchanged",
     guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
   },
   {
     id: "phys-magnetism-bm3-15",
     question:
-      "A 40 cm section of straight wire lies perpendicular to a 0.15 T magnetic field and experiences a force of 0.24 N. What current is flowing through the wire?",
-    options: ["4.0 A", "0.040 A", "0.60 A", "1.6 A"],
+      "The alternating current supplied to a moving-coil loudspeaker is changed so that both its amplitude and its frequency increase. How does the sound produced by the loudspeaker change?",
+    options: [
+      "It becomes louder and higher in pitch because the cone vibrates with larger amplitude and more times per second",
+      "It becomes quieter and higher in pitch because faster vibration leaves less time for the cone to move",
+      "It becomes louder and lower in pitch because a stronger magnetic force slows the cone down",
+      "It stays at the same loudness and pitch because the permanent magnet inside the speaker is unchanged",
+    ],
     answerIndex: 0,
     explanation:
-      "First convert the length into metres: L = 40 cm = 0.40 m. Then rearrange F = BIL for current: I = F / (B × L) = 0.24 / (0.15 × 0.40) = 0.24 / 0.060 = 4.0 A. The classic exam trap is substituting 40 cm directly without converting to metres, which yields 0.040 A (100 times too small).",
+      "A larger current amplitude produces a stronger motor-effect force on the speaker coil, so the paper cone vibrates with a larger amplitude and produces a louder sound. A higher alternating-current frequency makes the force reverse more times per second, so the cone vibrates at a higher frequency and produces a higher-pitched sound.",
     difficulty: "core",
     hints: [
-      "Remember that L in F = BIL must be in metres, not centimetres.",
-      "Convert 40 cm to 0.40 m, then calculate I = F / (B × L).",
+      "Link alternating-current amplitude to the size of the motor-effect force and loudness.",
+      "Link alternating-current frequency to how many times per second the cone vibrates and pitch.",
     ],
-    strategy: "Convert cm to m before substituting into I = F / (BL)",
+    strategy: "In a loudspeaker: larger a.c. amplitude → louder sound; higher a.c. frequency → higher pitch",
     guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
   },
   {
@@ -583,33 +593,38 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm3-19",
     question:
-      "A rectangular d.c. motor coil has 80 turns and carries a current of 1.5 A in a uniform magnetic field of flux density 0.25 T. Each side lying perpendicular to the field is 0.050 m long. What is the total magnetic force on ONE of these sides?",
-    options: ["0.019 N", "3.0 N", "15 N", "1.5 N"],
+      "In a practical d.c. electric motor, why is the rotating coil wound onto a soft-iron core placed between curved magnetic poles?",
+    options: [
+      "To prevent any current from flowing in the coil while it passes through the vertical position",
+      "To convert the direct current from the battery into alternating current inside the brushes",
+      "To keep the core permanently magnetised even after the motor is switched off",
+      "To concentrate the magnetic field into a stronger radial field so the coil experiences a larger, steadier turning effect",
+    ],
     answerIndex: 3,
     explanation:
-      "Each turn of the side experiences a force BIL, so for N = 80 turns the total force on one side is F = NBIL = 80 × 0.25 × 1.5 × 0.050 = 1.5 N. Common errors are forgetting to multiply by the 80 turns (0.019 N), doubling the answer by adding both opposite sides together (3.0 N), or misplacing the decimal point on 0.050 m (15 N).",
+      "A soft-iron core concentrates the magnetic field lines through the coil (increasing the field strength), and curved poles create a radial magnetic field so the coil sides remain nearly perpendicular to the field over more of each rotation, giving a larger and steadier turning effect. Soft iron is magnetically soft so it does not stay permanently magnetised.",
     difficulty: "challenge",
     hints: [
-      "There are 80 parallel lengths of wire stacked together along one side of the coil.",
-      "Use F = N × B × I × L with N = 80, B = 0.25 T, I = 1.5 A and L = 0.050 m.",
+      "Think about what a soft-iron core does to magnetic field lines inside a coil.",
+      "Curved poles shape the field radially so the coil sides cut across the field for more of the turn.",
     ],
-    strategy: "For one side of an N-turn coil, multiply single-wire force BIL by N",
+    strategy: "Soft-iron core + curved poles → stronger radial magnetic field → larger, steadier motor torque",
     guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
   },
   {
     id: "phys-magnetism-bm3-20",
     question:
-      "A straight wire perpendicular to a magnetic field experiences a force of 0.40 N. The magnetic flux density is then tripled, the current is halved, and the length of wire inside the field is doubled. What is the new force on the wire?",
-    options: ["0.40 N", "0.60 N", "1.2 N", "2.4 N"],
+      "A horizontal straight wire carries conventional current from west to east inside a uniform magnetic field pointing vertically upward. Using Fleming's Left-Hand Rule, what is the direction of the force on the wire?",
+    options: ["Due north", "Vertically downward", "Due south", "Due west"],
     answerIndex: 2,
     explanation:
-      "Since F = BIL, multiplying B by 3, I by 1/2, and L by 2 multiplies the force by 3 × (1/2) × 2 = 3. Therefore the new force is 3 × 0.40 N = 1.2 N. Common errors are forgetting to double the length (3 × 0.5 × 0.40 = 0.60 N), forgetting to halve the current (3 × 2 × 0.40 = 2.4 N), or assuming all changes cancel out to leave 0.40 N.",
+      "Using Fleming's Left-Hand Rule: point the First finger (Field) vertically upward and the seCond finger (Current) due east; the thuMb (Motion/force) points due south. Pointing with the right hand by mistake, or reversing the current, gives the opposite direction (due north).",
     difficulty: "challenge",
     hints: [
-      "Write F_new / F_old as the product of the three scaling factors for B, I and L.",
-      "Evaluate 3 × (1/2) × 2 and multiply that factor by 0.40 N.",
+      "Use your LEFT hand: First finger = Field (upward), seCond finger = Current (east).",
+      "Face north so east is to your right: point your left index finger straight up and your left middle finger to the right — where does your thumb point?",
     ],
-    strategy: "Multiply the individual scale factors in F = BIL: 3 × 0.5 × 2 = 3",
+    strategy: "FLHR: First finger upward, second finger east → thumb points due south",
     guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
   },
 ];
@@ -992,20 +1007,20 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "A straight wire carrying a constant current is slowly rotated inside a uniform magnetic field from perpendicular (90°) to the field lines until it lies parallel (0°) to them. How does the magnitude of the magnetic force on the wire change?",
         options: [
-          "It stays constant at BIL throughout because B, I and L are unchanged",
-          "It decreases smoothly from its maximum value BIL down to zero",
-          "It increases smoothly from zero up to its maximum value BIL",
-          "It remains at BIL until 1° and then drops suddenly to zero at 0°",
+          "It stays constant at its maximum value throughout because the current and magnet are unchanged",
+          "It decreases smoothly from its maximum value down to zero",
+          "It increases smoothly from zero up to its maximum value",
+          "It remains at its maximum value until 1° and then drops suddenly to zero at 0°",
         ],
         answerIndex: 1,
         explanation:
-          "The motor-effect force is maximum (BIL) when the conductor is perpendicular to the magnetic field (90°) and decreases smoothly to zero as the angle decreases to 0° (parallel to the field, where sin 0° = 0). A common misconception is assuming F = BIL gives a constant force at all angles except exact alignment, or confusing 0° with maximum force.",
+          "The motor-effect force is maximum when the conductor is perpendicular to the magnetic field lines (90°) and decreases smoothly to zero as the angle decreases to 0° (parallel to the field lines, where no current cuts across the field). A common misconception is assuming the force stays constant at all angles except exact alignment, or confusing 0° with maximum force.",
         difficulty: "warmup",
         hints: [
           "Recall when the motor-effect force is maximum and when it is zero.",
-          "Think about how sin θ changes as θ rotates smoothly from 90° down to 0°.",
+          "Think about how the perpendicular component of current crossing the field lines changes from 90° down to 0°.",
         ],
-        strategy: "Motor force varies as BIL sin θ: maximum at 90°, decreasing smoothly to zero at 0°",
+        strategy: "Motor-effect force is maximum at 90° (perpendicular) and decreases smoothly to zero at 0° (parallel)",
         guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
       },
       {
@@ -1048,17 +1063,22 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-magnetism-bm5-12",
         question:
-          "A straight horizontal wire of mass 0.012 kg has 0.40 m of its length inside a uniform horizontal magnetic field of flux density 0.50 T perpendicular to the wire. What current must flow so that the upward magnetic force exactly balances the wire's weight? (g = 10 N/kg)",
-        options: ["0.060 A", "0.24 A", "0.60 A", "2.4 A"],
+          "A student connects a moving-coil loudspeaker to a steady 1.5 V d.c. battery instead of an alternating audio signal. What happens to the speaker cone while the steady direct current flows?",
+        options: [
+          "It vibrates back and forth rapidly at 50 Hz, producing a loud continuous hum",
+          "It spins continuously around the central magnet pole like a d.c. motor",
+          "It moves to one displaced position and stays stationary there, giving only a single click on connection",
+          "It does not move at all because direct current produces no magnetic field in the coil",
+        ],
         answerIndex: 2,
         explanation:
-          "First find the downward weight: W = m × g = 0.012 × 10 = 0.12 N. For balance, the upward motor force equals the weight: BIL = 0.12 N, so I = 0.12 / (0.50 × 0.40) = 0.12 / 0.20 = 0.60 A. Classic exam traps are forgetting to multiply mass by g = 10 N/kg (giving 0.060 A) or dividing by B only without L (giving 0.24 A).",
+          "A steady direct current produces a steady magnetic field in the coil, which interacts with the permanent magnet to create a constant force in one direction. The cone moves out (or in) once and stays held at that displaced position — producing only a brief click rather than continuous sound waves, which require an alternating current to reverse the force repeatedly.",
         difficulty: "challenge",
         hints: [
-          "Convert the mass of 0.012 kg into a weight in newtons using W = mg.",
-          "Set the magnetic force BIL equal to that weight, and solve for current I.",
+          "Does a steady direct current ever reverse direction?",
+          "If the motor-effect force stays constant in one direction, does the cone vibrate or hold one position?",
         ],
-        strategy: "Two-step bridge: find weight W = mg, then equate BIL = W and solve for I",
+        strategy: "Steady d.c. → constant one-way force → cone shifts once and holds position (no continuous vibration)",
         guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
       },
       {
@@ -1418,11 +1438,11 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Reversing the d.c. supply reverses the current in every part of the coil, so by Fleming's Left-Hand Rule the forces on both active sides reverse direction while keeping the same magnitude F = BIL; the coil therefore spins in the opposite direction (anticlockwise) at the same speed. A common trap is thinking the split-ring commutator stops a motor from reversing.",
+          "Reversing the d.c. supply reverses the current in every part of the coil, so by Fleming's Left-Hand Rule the forces on both active sides reverse direction while keeping the same size; the coil therefore spins in the opposite direction (anticlockwise) at the same speed. A common trap is thinking the split-ring commutator stops a motor from reversing.",
         difficulty: "core",
         hints: [
           "Does reversing the battery reverse the current in the coil sides relative to the unchanged magnetic field?",
-          "Check how reversing current affects both the direction and magnitude of F = BIL.",
+          "Check how reversing the current affects both the direction and the size of the motor-effect force.",
         ],
         strategy: "Reversing battery polarity reverses a d.c. motor's spin direction without changing its speed",
         guideRef: "The Motor Effect and Fleming's Left-Hand Rule",

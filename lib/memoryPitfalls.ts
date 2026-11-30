@@ -3741,8 +3741,8 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4PH1 · Structured QA",
         "wrong": "Doubling the current and then simply stating the force doubles — forgetting that the force becomes zero because the wire is now parallel to the field.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A straight wire carries a current of 4.0 A. It lies perpendicular to a magnetic field of flux density 0.25 T. A length o",
-        "right": "Correct use of F = BIL / F = 0.25 × 4.0 × 0.30; F = 0.30 N (with unit)"
+        "why": "Question focus: Extension (beyond 4PH1): A straight wire carries a current of 4.0 A. It lies perpendicular to a magnetic field of flux density 0.25 T.",
+        "right": "Extension (beyond 4PH1): F = BIL = 0.25 × 4.0 × 0.30 = 0.30 N when perpendicular; 0 N when parallel to field"
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
