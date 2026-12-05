@@ -1,13 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { MCQ, QA } from "@/lib/types";
 import { optionOrder } from "@/lib/optionOrder";
+import { gradeAnswer } from "@/lib/grade";
+import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { useStore } from "@/lib/store";
 import { Markdown } from "./Markdown";
 
 // A timed challenge over a topic's challenge-difficulty questions. MCQs auto-mark;
-// structured questions are self-marked. Earns a best-score record.
+// written questions are marked via /api/mark with automatic keyword fallback.
 export function ChallengeMode({
   topicId,
   questions,
@@ -24,21 +26,23 @@ export function ChallengeMode({
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const [picked, setPicked] = useState<number | null>(null);
+  const [marking, setMarking] = useState(false);
 
   useEffect(() => {
-    if (!started || done) return;
+    if (!started || done || marking) return;
     if (left <= 0) {
-      finish();
+      finish(score);
       return;
     }
     const t = setTimeout(() => setLeft((l) => l - 1), 1000);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [started, left, done]);
+  }, [started, left, done, marking]);
 
-  function finish() {
+  function finish(finalScore = score) {
     setDone(true);
-    recordChallenge(topicId, score);
+    setMarking(false);
+    recordChallenge(topicId, finalScore);
   }
 
   if (questions.length === 0) {
@@ -56,7 +60,8 @@ export function ChallengeMode({
         <h3 className="text-xl font-black">Challenge mode</h3>
         <p className="text-ink-soft text-sm">
           {questions.length} of the toughest questions. Beat the clock — {Math.round(seconds / 60)}{" "}
-          minutes. Best score: {progress.challengeBest[topicId] || 0}.
+          minutes. Written answers are AI-marked against the mark scheme. Best score:{" "}
+          {progress.challengeBest[topicId] || 0}.
         </p>
         <button className="btn btn-primary" onClick={() => setStarted(true)}>
           Start challenge
@@ -82,6 +87,7 @@ export function ChallengeMode({
             setLeft(seconds);
             setScore(0);
             setPicked(null);
+            setMarking(false);
           }}
         >
           Try again
@@ -94,10 +100,11 @@ export function ChallengeMode({
   const isMcq = "options" in q;
 
   function next(correct: boolean) {
-    if (correct) setScore((s) => s + 1);
+    const nextScore = correct ? score + 1 : score;
+    if (correct) setScore(nextScore);
     recordResult(q.id, correct, { difficulty: "challenge", hintsUsed: 0, topicId, kind: "challenge" });
     setPicked(null);
-    if (i + 1 >= questions.length) finish();
+    if (i + 1 >= questions.length) finish(nextScore);
     else setI(i + 1);
   }
 
@@ -114,6 +121,12 @@ export function ChallengeMode({
       </div>
 
       <div className="card p-5">
+        {!isMcq && (q as QA).marks ? (
+          <div className="mb-2 flex items-center gap-2 flex-wrap">
+            <span className="chip">[{(q as QA).marks} marks]</span>
+          </div>
+        ) : null}
+
         <div className="font-semibold text-lg mb-3">
           <Markdown text={q.question} />
         </div>
@@ -148,39 +161,245 @@ export function ChallengeMode({
                     className="btn btn-primary text-sm"
                     onClick={() => next(picked === (q as MCQ).answerIndex)}
                   >
-                    Next →
+                    {i + 1 >= questions.length ? "Finish challenge →" : "Next →"}
                   </button>
                 </div>
               </div>
             )}
           </div>
         ) : (
-          <QaChallenge q={q as QA} onResult={next} />
+          <QaChallenge
+            key={q.id}
+            q={q as QA}
+            isLast={i + 1 >= questions.length}
+            onResult={next}
+            onMarkingChange={setMarking}
+          />
         )}
       </div>
     </div>
   );
 }
 
-function QaChallenge({ q, onResult }: { q: QA; onResult: (c: boolean) => void }) {
+function QaChallenge({
+  q,
+  isLast,
+  onResult,
+  onMarkingChange,
+}: {
+  q: QA;
+  isLast: boolean;
+  onResult: (c: boolean) => void;
+  onMarkingChange: (marking: boolean) => void;
+}) {
+  const [answerText, setAnswerText] = useState("");
+  const [marking, setMarking] = useState(false);
   const [revealed, setRevealed] = useState(false);
+  const [aiResult, setAiResult] = useState<AiMarkResult | null>(null);
+  const [verdict, setVerdict] = useState<"correct" | "partial" | "needs-work">("needs-work");
+  const [fallbackNote, setFallbackNote] = useState<string | null>(null);
+  const mountedRef = useRef(true);
+
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => {
+      mountedRef.current = false;
+      onMarkingChange(false);
+    };
+  }, [onMarkingChange]);
+
+  const totalMarks = q.marks && q.marks >= 1 ? q.marks : q.markScheme.length;
+  const fallbackGrade =
+    revealed && !aiResult && answerText.trim()
+      ? gradeAnswer(answerText.trim(), q.markScheme, q.question, q.modelAnswer)
+      : null;
+
+  async function submitQa() {
+    if (revealed || marking || !answerText.trim()) return;
+    const trimmed = answerText.trim().slice(0, MAX_STUDENT_ANSWER_CHARS);
+    setMarking(true);
+    onMarkingChange(true);
+    const res = await requestAiMark({
+      questionId: q.id,
+      question: q.question,
+      marks: totalMarks,
+      markScheme: q.markScheme.map((point) => ({ point })),
+      modelAnswer: q.modelAnswer,
+      studentAnswer: trimmed,
+      level: "IGCSE Science",
+    });
+    if (!mountedRef.current) return;
+    setMarking(false);
+    onMarkingChange(false);
+
+    if (res.ok) {
+      const mr = res.result;
+      const v: "correct" | "partial" | "needs-work" =
+        mr.verdict === "full" ? "correct" : mr.verdict === "partial" ? "partial" : "needs-work";
+      setAnswerText(trimmed);
+      setAiResult(mr);
+      setFallbackNote(null);
+      setVerdict(v);
+      setRevealed(true);
+      return;
+    }
+
+    const grade = gradeAnswer(trimmed, q.markScheme, q.question, q.modelAnswer);
+    const note =
+      res.code === "rate_limited"
+        ? "Marked automatically by keywords (daily AI marking limit reached)."
+        : "Marked automatically by keywords.";
+    setAnswerText(trimmed);
+    setAiResult(null);
+    setFallbackNote(note);
+    setVerdict(grade.verdict);
+    setRevealed(true);
+  }
+
+  const scoreCls =
+    aiResult?.verdict === "full" || verdict === "correct"
+      ? "border-emerald-500/40 bg-emerald-500/10"
+      : aiResult?.verdict === "partial" || verdict === "partial"
+        ? "border-amber-500/40 bg-amber-500/10"
+        : "border-rose-500/40 bg-rose-500/10";
+  const scoreEmoji =
+    aiResult?.verdict === "full" || verdict === "correct"
+      ? "✅"
+      : aiResult?.verdict === "partial" || verdict === "partial"
+        ? "🟡"
+        : "🔴";
+
   return (
-    <div>
+    <div className="space-y-3">
+      <textarea
+        className="input min-h-[7rem]"
+        maxLength={MAX_STUDENT_ANSWER_CHARS}
+        placeholder="Write your answer here, then click Mark my answer…"
+        aria-label="Your written answer"
+        value={answerText}
+        onChange={(e) => setAnswerText(e.target.value)}
+        disabled={revealed || marking}
+      />
+      {!revealed && answerText.length > 1500 && (
+        <p className="text-right text-xs text-ink-soft">
+          {answerText.length} / {MAX_STUDENT_ANSWER_CHARS}
+        </p>
+      )}
+
       {!revealed ? (
-        <button className="btn btn-primary" onClick={() => setRevealed(true)}>
-          Reveal model answer
-        </button>
+        <div className="space-y-2">
+          <button
+            className="btn btn-primary"
+            disabled={marking || !answerText.trim()}
+            onClick={submitQa}
+          >
+            {marking ? "Marking…" : "Mark my answer"}
+          </button>
+          {marking && (
+            <div
+              role="status"
+              aria-live="polite"
+              className="flex items-center gap-2 rounded-xl border border-line bg-bg-soft px-3 py-2 text-sm text-ink-soft"
+            >
+              <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-line border-t-indigo-500" />
+              <span>Marking…</span>
+            </div>
+          )}
+        </div>
       ) : (
         <div className="space-y-3">
-          <div className="rounded-xl bg-bg-soft border border-line p-3 text-sm">
-            <Markdown text={q.modelAnswer} />
+          {aiResult ? (
+            <>
+              <div className={`flex flex-wrap items-center justify-between gap-2 rounded-xl border p-3.5 ${scoreCls}`}>
+                <span className="font-bold">
+                  {scoreEmoji} Score: {aiResult.awarded} / {aiResult.marks}{" "}
+                  {aiResult.marks === 1 ? "mark" : "marks"}
+                </span>
+                <span className="chip text-xs">AI marked</span>
+              </div>
+
+              <div className="rounded-xl bg-bg-soft border border-line p-3.5">
+                <div className="text-xs font-bold text-ink-soft mb-2">Mark scheme</div>
+                <ul className="space-y-2 text-sm">
+                  {aiResult.points.map((pt, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <span
+                        aria-label={pt.awarded ? "Awarded" : "Not awarded"}
+                        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                          pt.awarded ? "bg-emerald-500/20 text-emerald-600" : "bg-line text-ink-soft"
+                        }`}
+                      >
+                        {pt.awarded ? "✓" : "✕"}
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <div className={pt.awarded ? "font-semibold" : "text-ink-soft"}>{pt.point}</div>
+                        <p className="mt-0.5 text-xs text-ink-soft">{pt.reason}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="rounded-xl bg-bg-soft border border-line p-3.5 text-sm">
+                <div className="text-xs font-bold text-ink-soft mb-1">Feedback</div>
+                <p>{aiResult.feedback}</p>
+              </div>
+            </>
+          ) : (
+            <>
+              <div className={`flex flex-wrap items-center justify-between gap-2 rounded-xl border p-3.5 ${scoreCls}`}>
+                <span className="font-bold">
+                  {scoreEmoji} Score: {fallbackGrade ? Math.min(totalMarks, fallbackGrade.matched.length) : 0} /{" "}
+                  {totalMarks} {totalMarks === 1 ? "mark" : "marks"}
+                </span>
+                <span className="chip text-xs">Keyword fallback</span>
+              </div>
+              {fallbackNote && <p className="text-xs text-ink-soft">{fallbackNote}</p>}
+              <div className="rounded-xl bg-bg-soft border border-line p-3.5">
+                <div className="text-xs font-bold text-ink-soft mb-2">Mark scheme</div>
+                <ul className="space-y-2 text-sm">
+                  {q.markScheme.map((m, idx) => {
+                    const hit = fallbackGrade?.matched.includes(m) ?? false;
+                    return (
+                      <li key={idx} className="flex items-start gap-2.5">
+                        <span
+                          aria-label={hit ? "Matched" : "Not matched"}
+                          className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                            hit ? "bg-emerald-500/20 text-emerald-600" : "bg-line text-ink-soft"
+                          }`}
+                        >
+                          {hit ? "✓" : "✕"}
+                        </span>
+                        <span className={hit ? "font-semibold" : "text-ink-soft"}>{m}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            </>
+          )}
+
+          <div className="rounded-xl bg-bg-soft border border-line p-3.5">
+            <div className="text-xs font-bold text-ink-soft mb-1">Model answer</div>
+            <Markdown text={q.modelAnswer} className="text-sm" />
           </div>
-          <div className="flex gap-2">
-            <button className="btn btn-primary text-sm" onClick={() => onResult(true)}>
-              ✅ I had it
-            </button>
-            <button className="btn btn-ghost text-sm" onClick={() => onResult(false)}>
-              🔴 Missed
+
+          {q.solutions?.map((sol, idx) => (
+            <div key={idx} className="rounded-xl bg-bg-soft border border-line p-3">
+              <div className="text-xs font-bold text-ink-soft mb-1">{sol.label}</div>
+              <ol className="list-decimal ml-5 text-sm space-y-1">
+                {sol.steps.map((s, j) => (
+                  <li key={j}>{s}</li>
+                ))}
+              </ol>
+            </div>
+          ))}
+
+          {q.commonError && <p className="text-sm tone-rose">⚠️ Common error: {q.commonError}</p>}
+
+          <div>
+            <button className="btn btn-primary text-sm" onClick={() => onResult(verdict === "correct")}>
+              {isLast ? "Finish challenge →" : "Next →"}
             </button>
           </div>
         </div>
