@@ -7,8 +7,10 @@ import { useStore } from "@/lib/store";
 import { gradeAnswer } from "@/lib/grade";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { optionOrder } from "@/lib/optionOrder";
+import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { Markdown } from "./Markdown";
 import { AskAI } from "./AskAI";
+import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
 export type QItem = { kind: "mcq"; q: MCQ } | { kind: "qa"; q: QA };
 
@@ -499,6 +501,15 @@ function QaBody({
         onChange={(e) => setSt({ answerText: e.target.value })}
         disabled={st.revealed || marking}
       />
+      {!st.revealed && (
+        <VoiceAnswerButton
+          value={answerText}
+          onText={(next) => setSt({ answerText: next })}
+          disabled={marking}
+          hidden={shouldHideVoiceAnswer(q)}
+          resetKey={q.id}
+        />
+      )}
       {!st.revealed && answerText.length > 0 && (
         <p
           role={overLimit ? "alert" : undefined}

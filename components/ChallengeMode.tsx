@@ -6,7 +6,9 @@ import { optionOrder } from "@/lib/optionOrder";
 import { gradeAnswer } from "@/lib/grade";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { useStore } from "@/lib/store";
+import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { Markdown } from "./Markdown";
+import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
 // A timed challenge over a topic's challenge-difficulty questions. MCQs auto-mark;
 // written questions are marked via /api/mark with automatic keyword fallback.
@@ -282,6 +284,15 @@ function QaChallenge({
         onChange={(e) => setAnswerText(e.target.value)}
         disabled={revealed || marking}
       />
+      {!revealed && (
+        <VoiceAnswerButton
+          value={answerText}
+          onText={setAnswerText}
+          disabled={marking}
+          hidden={shouldHideVoiceAnswer(q)}
+          resetKey={q.id}
+        />
+      )}
       {!revealed && answerText.length > 0 && (
         <p
           role={overLimit ? "alert" : undefined}
