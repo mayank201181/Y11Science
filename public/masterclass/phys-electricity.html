@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Electricity & Circuits — Edexcel 4PH1 Studio Masterclass</title>
 <link rel="stylesheet" href="masterclass.css" />
+<script>
+(function(){
+  var q=[];
+  window.__mcQueue=q;
+  ["startMasterclass","togglePlay","prevChapter","nextChapter","toggleMute","toggleFocusPad","testTutorSound","toggleMasterclassTheme","switchTab","changeTutorVoice","changeRate","setExamSubmode"].forEach(function(fn){
+    window[fn]=function(){ q.push([fn, Array.prototype.slice.call(arguments)]); };
+  });
+})();
+</script>
 </head>
 <body>
 <div class="app-shell">
@@ -35,7 +44,7 @@
             <div class="overlay-eyebrow">Edexcel 4PH1 · 8 Human-Voiced Chapters · 60fps Whiteboard</div>
             <h2 class="overlay-heading">🔋 Electricity & Circuits</h2>
             <p class="overlay-sub">Charge, current, voltage, resistance and circuit rules — from static electricity to power bills. — Warm, conversational AI Studio narration paired with animated scientific diagrams and progressive whiteboard notes.</p>
-            <button type="button" class="big-play-btn" onclick="startMasterclass()">▶ Play Studio Masterclass</button>
+            <button type="button" id="bigPlayBtn" class="big-play-btn" data-mc-boot disabled onclick="startMasterclass()">▶ Play Studio Masterclass</button>
           </div>
         </div>
         <div class="caption-bar">
@@ -44,7 +53,7 @@
         <div class="controls-bar">
           <div class="ctrl-group">
             <button type="button" class="ctrl-btn" onclick="prevChapter()">⏮ Prev</button>
-            <button type="button" id="playBtn" class="ctrl-btn primary" onclick="togglePlay()">▶ Play</button>
+            <button type="button" id="playBtn" class="ctrl-btn primary" data-mc-boot disabled onclick="togglePlay()">▶ Play</button>
             <button type="button" class="ctrl-btn" onclick="nextChapter()">⏭ Next</button>
           </div>
           <div class="ctrl-group">

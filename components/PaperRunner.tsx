@@ -428,9 +428,12 @@ function QaBody({
       ? gradeAnswer(answerText, q.markScheme, q.question, q.modelAnswer)
       : null;
 
+  const overLimit = answerText.length > MAX_STUDENT_ANSWER_CHARS;
+  const nearLimit = answerText.length >= Math.floor(MAX_STUDENT_ANSWER_CHARS * 0.8);
+
   async function submitQa() {
-    if (st.revealed || marking || !answerText.trim()) return;
-    const trimmed = answerText.trim().slice(0, MAX_STUDENT_ANSWER_CHARS);
+    if (st.revealed || marking || !answerText.trim() || overLimit) return;
+    const trimmed = answerText.trim();
     setMarking(true);
     const res = await requestAiMark({
       questionId: q.id,
@@ -491,15 +494,24 @@ function QaBody({
     <div className="mt-4">
       <textarea
         className="input min-h-[7rem]"
-        maxLength={MAX_STUDENT_ANSWER_CHARS}
         placeholder="Write your answer here, then click Mark my answer…"
         value={answerText}
         onChange={(e) => setSt({ answerText: e.target.value })}
         disabled={st.revealed || marking}
       />
-      {!st.revealed && answerText.length > 1500 && (
-        <p className="mt-1 text-right text-xs text-ink-soft">
-          {answerText.length} / {MAX_STUDENT_ANSWER_CHARS}
+      {!st.revealed && answerText.length > 0 && (
+        <p
+          role={overLimit ? "alert" : undefined}
+          aria-live={nearLimit ? "polite" : undefined}
+          className={`mt-1 text-right text-xs ${
+            overLimit ? "font-bold tone-rose" : nearLimit ? "font-semibold tone-amber" : "text-ink-soft"
+          }`}
+        >
+          {overLimit
+            ? `${answerText.length.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters — ${(answerText.length - MAX_STUDENT_ANSWER_CHARS).toLocaleString()} over the limit (shorten before submitting)`
+            : nearLimit
+              ? `${answerText.length.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters (approaching limit)`
+              : `${answerText.length.toLocaleString()} / ${MAX_STUDENT_ANSWER_CHARS.toLocaleString()} characters`}
         </p>
       )}
 
@@ -507,7 +519,7 @@ function QaBody({
         <div className="mt-2 space-y-2">
           <button
             className="btn btn-primary"
-            disabled={marking || !answerText.trim()}
+            disabled={marking || !answerText.trim() || overLimit}
             onClick={submitQa}
           >
             {marking ? "Marking…" : "Mark my answer"}

@@ -218,3 +218,5 @@ canvas#stageCanvas { width: 100%; height: 100%; display: block; }
   background: var(--bg-card); color: var(--text-main); padding: 12px; font-family: inherit; font-size: 0.9rem; outline: none;
 }
 .qa-textarea:focus { border-color: #6366f1; }
+
+.big-play-btn:disabled, .ctrl-btn:disabled { opacity: 0.6; cursor: wait; pointer-events: none; }

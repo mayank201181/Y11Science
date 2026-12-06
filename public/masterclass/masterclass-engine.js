@@ -2753,6 +2753,19 @@
   if (IS_HTTP && CHAPTERS[0]) {
     prefetchAudioUrl(selectedVoiceId, getCue(0, 0).say);
   }
+  document.querySelectorAll("[data-mc-boot]").forEach(function(el) {
+    el.disabled = false;
+    el.removeAttribute("data-mc-boot");
+  });
+  if (Array.isArray(window.__mcQueue) && window.__mcQueue.length) {
+    var pending = window.__mcQueue.splice(0, window.__mcQueue.length);
+    pending.forEach(function(item) {
+      var fn = window[item[0]];
+      if (typeof fn === "function") {
+        try { fn.apply(window, item[1] || []); } catch (e) {}
+      }
+    });
+  }
   postApp("hello", { chapters: CHAPTERS.map(c => c.id) });
   setTimeout(reportHeight, 120);
   requestAnimationFrame(renderStudioFrame);
