@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Double Pumps & Biconcave Donuts",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.605,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 11.096,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology wheels out heart models for **Transport in Animals** — built for 2.5 billion beats.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 11.436,
+     "end": 22.679,
+     "cap": "**Rohan:** Grade 9 locked, Dr Patel! Every artery carries oxygenated blood, tiny muscles shut heart valves, capillaries have thick walls, and phagocytes fire antibodies!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 23.019,
+     "end": 28.544,
+     "cap": "**Dr Patel:** Stethoscope down, Rohan! Four classic mark-scheme blunders before your pulse hits seventy.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 28.884,
+     "end": 38.377,
+     "cap": "**Cell:** **Arteries** go **Away** — the **pulmonary artery** is **deoxygenated**, and the **pulmonary vein** is **oxygenated**! **Capillaries** are **one cell thick**!",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 38.717,
+     "end": 48.979,
+     "cap": "**Mole:** **Phagocytes** engulf pathogens; **lymphocytes** make **antibodies**! **Red blood cells** ditch their nucleus into **biconcave** discs packed with **haemoglobin**!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 49.319,
+     "end": 59.879,
+     "cap": "**Joule:** Valves are **passive** — driven by **pressure**, NEVER muscles! Mammals run **double circulation**, a thick **left ventricle**, and **CO = HR × SV**!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 60.219,
+     "end": 64.805,
+     "cap": "**LAB NOTES LIVE** — Episode 8: Double Pumps & Biconcave Donuts.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "doubleloop",
+   "title": "Double circulation & 4-chamber heart",
+   "short": "Heart & double loop",
+   "card": true,
+   "start": 66.605,
+   "end": 172.188,
+   "lines": [
+    {
+     "id": "single",
+     "start": 68.405,
+     "end": 76.64,
+     "cap": "**Dr Patel:** Fish run a **single circulation**: heart → gills → body → heart. Gill capillaries drop pressure sharply, leaving flow to organs sluggish.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "loops",
+     "start": 76.98,
+     "end": 93.513,
+     "cap": "**Cell:** Mammals run **double circulation** — blood passes through the heart **twice** per circuit! **Pulmonary**: right heart → **lungs** (picks up O₂, loses CO₂) → left heart. **Systemic**: left heart re-pressurises blood → **body** → right heart for fast O₂ delivery!",
+     "who": "cell"
+    },
+    {
+     "id": "mirror",
+     "start": 93.853,
+     "end": 107.656,
+     "cap": "**Rohan:** Watch the **mirror trap**! Heart diagrams face the patient: **viewer's left = heart's RIGHT** (deoxygenated), **viewer's right = LEFT** (oxygenated). Upper **atria** receive; lower **ventricles** pump; the muscular **septum** prevents mixing!",
+     "who": "rohan"
+    },
+    {
+     "id": "route",
+     "start": 107.996,
+     "end": 128.86,
+     "cap": "**Cell:** Trace one blood cell: **vena cava** → **right atrium** → **tricuspid** (right AV) valve → **right ventricle** → **pulmonary semilunar valve** → **pulmonary artery** (deoxygenated!) → **lungs** → **pulmonary vein** (oxygenated!) → **left atrium** → **bicuspid** (left AV) valve → **left ventricle** → **aortic semilunar valve** → **aorta**!",
+     "who": "cell"
+    },
+    {
+     "id": "leftwall",
+     "start": 129.2,
+     "end": 146.117,
+     "cap": "**Joule:** Why is the **left ventricle** wall **3× thicker** than the right? Same **stroke volume** — NEVER say bigger volume! Left pumps around the long, high-resistance **systemic circuit** (~120 vs ~25 mmHg to lungs). **L = Long journey, Large force**!",
+     "who": "joule"
+    },
+    {
+     "id": "coronary",
+     "start": 146.457,
+     "end": 159.855,
+     "cap": "**Mole:** **Coronary arteries** branch off the **aorta** to supply the heart muscle (**myocardium**) with **oxygenated blood and glucose** for aerobic respiration — never mix them with pulmonary arteries!",
+     "who": "mole"
+    },
+    {
+     "id": "summary",
+     "start": 160.195,
+     "end": 171.288,
+     "cap": "**Dr Patel:** Remember: **double circulation** sustains high pressure and separates blood (a **septum hole** lowers aortic O₂); **viewer's left = heart's right**; **left ventricle thicker** for **higher pressure**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "cardiac",
+   "title": "Cardiac cycle, valves & SAN pacemaker",
+   "short": "Cardiac cycle",
+   "card": true,
+   "start": 172.188,
+   "end": 274.955,
+   "lines": [
+    {
+     "id": "cycle",
+     "start": 173.988,
+     "end": 188.9,
+     "cap": "**Dr Patel:** One **cardiac cycle** is one heartbeat: contraction (**systole**) and relaxation (**diastole**). At **75 bpm**, one beat lasts **60 ÷ 75 = 0.8 s** — always 60 divided by heart rate!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "diastole",
+     "start": 189.24,
+     "end": 201.101,
+     "cap": "**Cell:** Phase 1 — **Diastole**: atria and ventricles relax; blood flows passively from vena cava and pulmonary veins. **AV valves** open; **semilunar valves** stay shut.",
+     "who": "cell"
+    },
+    {
+     "id": "atrial",
+     "start": 201.441,
+     "end": 210.124,
+     "cap": "**Cell:** Phase 2 — **Atrial systole**: atria contract, pushing remaining blood through open **AV valves** to fill ventricles completely.",
+     "who": "cell"
+    },
+    {
+     "id": "ventric",
+     "start": 210.464,
+     "end": 227.147,
+     "cap": "**Joule:** Phase 3 — **Ventricular systole**: ventricles contract! Rising pressure shuts **AV valves** (**no backflow to atria**) and opens **semilunar valves** to eject blood. When ventricles relax, arterial pressure shuts **semilunar valves** (**no backflow from arteries**)!",
+     "who": "joule"
+    },
+    {
+     "id": "lubdub",
+     "start": 227.487,
+     "end": 238.665,
+     "cap": "**Rohan:** Valves are **100% passive** — zero muscles, operated solely by **pressure differences**! **Lub = AV valves closing**; **Dub = semilunar valves closing**!",
+     "who": "rohan"
+    },
+    {
+     "id": "san",
+     "start": 239.005,
+     "end": 255.133,
+     "cap": "**Dr Patel:** Beats start at the **sino-atrial node (SAN)** — the natural **pacemaker** in the **right atrium wall**. Its impulse contracts atria, pauses briefly at the **AVN** so ventricles fill fully, then speeds down **bundle of His** and **Purkinje fibres** to contract ventricles!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "artpace",
+     "start": 255.473,
+     "end": 274.055,
+     "cap": "**Mole:** A faulty **SAN** gets an **artificial pacemaker** sending regular **electrical impulses** — timing, NOT pumping! Athlete at **48 bpm**: **60 ÷ 48 = 1.25 s** (**1.3 s** to 2 s.f.)!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "vessels",
+   "title": "Arteries, veins, capillaries & fluid",
+   "short": "Blood vessels",
+   "card": true,
+   "start": 274.955,
+   "end": 380.793,
+   "lines": [
+    {
+     "id": "direction",
+     "start": 276.755,
+     "end": 288.445,
+     "cap": "**Dr Patel:** Define vessels by **direction**, NEVER oxygen! **Arteries Away, Veins Visit**! The **pulmonary artery** carries **deoxygenated** blood to lungs; the **pulmonary vein** brings **oxygenated** blood back!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "artery",
+     "start": 288.785,
+     "end": 302.396,
+     "cap": "**Joule:** **Arteries** carry high-pressure surges: **thick muscular and elastic walls**, a **narrow lumen** (central hollow space), and **no valves**. Elastic walls **stretch** in systole and **recoil** in diastole, smoothing flow!",
+     "who": "joule"
+    },
+    {
+     "id": "vein",
+     "start": 302.736,
+     "end": 313.381,
+     "cap": "**Joule:** **Veins** carry low-pressure blood: **thin walls**, a **wide lumen** (low resistance), and **pocket valves** preventing backflow — aided by surrounding **skeletal muscles** squeezing veins!",
+     "who": "joule"
+    },
+    {
+     "id": "capillary",
+     "start": 313.721,
+     "end": 330.681,
+     "cap": "**Cell:** **Capillaries** obey Fick's law: permeable walls **one cell thick** (~0.5 µm) give a **short diffusion distance**; huge **surface area**; and a **tiny lumen** forcing red blood cells **single-file** for longer exchange time!",
+     "who": "cell"
+    },
+    {
+     "id": "order",
+     "start": 331.021,
+     "end": 346.296,
+     "cap": "**Rohan:** Organ order: **artery → arteriole → capillary → venule → vein**! Muscular **arterioles** constrict or relax to steer blood! Named vessels: **pulmonary** (lungs), **hepatic artery & hepatic portal vein** (liver), **renal** (kidneys).",
+     "who": "rohan"
+    },
+    {
+     "id": "tissue1",
+     "start": 346.636,
+     "end": 361.207,
+     "cap": "**Mole:** At a capillary's high-pressure **arterial end**, **pressure filtration** pushes water, **glucose, O₂, amino acids, and ions** out to form **tissue fluid** — **blood cells and large plasma proteins** stay inside!",
+     "who": "mole"
+    },
+    {
+     "id": "tissue2",
+     "start": 361.547,
+     "end": 379.893,
+     "cap": "**Cell:** **O₂ and glucose** diffuse into cells; **CO₂ and urea** diffuse out! At the low-pressure **venous end**, remaining plasma proteins lower blood **water potential**, pulling water back by **osmosis** — excess drains into **lymph vessels** as **lymph**, preventing **oedema** (swelling)!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "blood",
+   "title": "Four blood components & clotting",
+   "short": "Blood & clotting",
+   "card": true,
+   "start": 380.793,
+   "end": 480.061,
+   "lines": [
+    {
+     "id": "plasma",
+     "start": 382.593,
+     "end": 399.873,
+     "cap": "**Mole:** Blood is a **tissue** in **plasma** (~**55%** of volume): pale-yellow liquid transporting **glucose, amino acids, hormones, urea, heat, antibodies, fibrinogen**, and most **CO₂** as **hydrogencarbonate ions (HCO₃⁻)**!",
+     "who": "mole"
+    },
+    {
+     "id": "rbc",
+     "start": 400.213,
+     "end": 411.349,
+     "cap": "**Cell:** **Red blood cells (erythrocytes)** have **no nucleus** (more room for iron-containing **haemoglobin**) and a **biconcave disc shape** boosting **surface area** for O₂ diffusion!",
+     "who": "cell"
+    },
+    {
+     "id": "oxyhb",
+     "start": 411.689,
+     "end": 429.268,
+     "cap": "**Mole:** Binding is **reversible**! Lungs (high O₂): **haemoglobin + O₂ → oxyhaemoglobin** (bright red). Respiring tissues (low O₂, higher CO₂): **oxyhaemoglobin → haemoglobin + O₂**, unloading oxygen fast!",
+     "who": "mole"
+    },
+    {
+     "id": "phago",
+     "start": 429.608,
+     "end": 442.472,
+     "cap": "**Cell:** **White blood cells (leucocytes)** have a nucleus! **Phagocytes** give **non-specific** immunity via **phagocytosis** — **engulfing** pathogens and **digesting** them with **enzymes**! Zero antibodies!",
+     "who": "cell"
+    },
+    {
+     "id": "lympho",
+     "start": 442.812,
+     "end": 454.119,
+     "cap": "**Cell:** **Lymphocytes** give **specific immunity**: they secrete **antibodies** binding specific **antigens** on pathogens to mark or clump them — plus **memory cells** for faster future defence!",
+     "who": "cell"
+    },
+    {
+     "id": "clot",
+     "start": 454.459,
+     "end": 468.304,
+     "cap": "**Dr Patel:** **Platelets** (no-nucleus fragments) clump at cuts and release **clotting factors** (with **calcium ions** and **vitamin K**), converting **soluble fibrinogen** into **insoluble fibrin** mesh trapping red blood cells into a **clot** and **scab**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "why",
+     "start": 468.644,
+     "end": 479.161,
+     "cap": "**Rohan:** Clotting **prevents blood loss** AND **blocks pathogens entering**! Never flip **fibrinogen → fibrin**! Inside an intact vessel, a clot is a dangerous **thrombosis**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "chd",
+   "title": "CHD, exercise & cardiac-output maths",
+   "short": "CHD & exercise",
+   "card": true,
+   "start": 480.061,
+   "end": 602.455,
+   "lines": [
+    {
+     "id": "ath",
+     "start": 481.861,
+     "end": 492.592,
+     "cap": "**Dr Patel:** **Coronary heart disease (CHD)** occurs when fatty **atherosclerotic plaques** (cholesterol and dead cells) narrow **coronary arteries**, slashing **oxygen and glucose** to heart muscle!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "angina",
+     "start": 492.932,
+     "end": 509.636,
+     "cap": "**Cell:** Narrowed arteries cause exertion chest pain eased by rest — **angina** (**ischaemia**). If a plaque ruptures and a **clot** blocks the artery, starved heart muscle respires **anaerobically** and **dies** — a **heart attack (myocardial infarction)**!",
+     "who": "cell"
+    },
+    {
+     "id": "risks",
+     "start": 509.976,
+     "end": 527.192,
+     "cap": "**Mole:** Five CHD **risk factors**: **saturated fat/cholesterol diet**, **lack of exercise**, **stress**, **genetics**, and **smoking** — **carbon monoxide** binds haemoglobin (less O₂), **nicotine** raises blood pressure, chemicals damage walls!",
+     "who": "mole"
+    },
+    {
+     "id": "treat",
+     "start": 527.532,
+     "end": 545.367,
+     "cap": "**Dr Patel:** Separate **prevention** (healthy diet, no smoking, aerobic exercise, **statins** lowering cholesterol) from **treatment**: a **stent** (wire-mesh tube propping the artery open — quick recovery), **coronary bypass** (grafted vessel around the blockage — major surgery), and **aspirin**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "exercise",
+     "start": 545.707,
+     "end": 561.984,
+     "cap": "**Cell:** During **exercise**, muscles release more **CO₂** (lowering blood pH). **Chemoreceptors** in aorta and carotid arteries alert the brain's **medulla**, stimulating the **SAN** — while **adrenaline** also boosts heart rate and stroke volume!",
+     "who": "cell"
+    },
+    {
+     "id": "co1",
+     "start": 562.324,
+     "end": 578.751,
+     "cap": "**Joule:** **Cardiac output = heart rate × stroke volume**! Resting **70 bpm × 70 cm³ = 4,900 cm³/min**. Divide by **1,000**: **4.9 dm³/min** — always state units!",
+     "who": "joule"
+    },
+    {
+     "id": "co2",
+     "start": 579.091,
+     "end": 601.555,
+     "cap": "**Joule:** **Athlete**: **50 × 100 = 5,000 cm³/min = 5.0 dm³/min** vs **untrained**: **75 × 70 = 5,250 = 5.25 dm³/min**! Same ~5 dm³/min output: **cardiac hypertrophy** raises **stroke volume**, giving lower resting rate and **faster recovery** (4 vs 9 min).",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 602.455,
+   "end": 698.073,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 604.255,
+     "end": 610.548,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 traps — guard every transport-in-animals mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 610.888,
+     "end": 627.997,
+     "cap": "**Rohan:** **Arteries Away, Veins Visit** + **L = Long journey, Large force**! **Elastic Hose → 1-Cell Mesh → Valved Pipe**! **Donuts + Pac-Men + Snipers + Fibrin Net**! **CO₂ → Brain → SAN + Adrenaline** · **CO = HR × SV**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 628.337,
+     "end": 639.473,
+     "cap": "**Cell:** Trap 1: saying all arteries carry oxygenated blood! Define by **direction** — **pulmonary artery** = **deoxygenated**, **pulmonary vein** = **oxygenated**!",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 639.813,
+     "end": 651.205,
+     "cap": "**Rohan:** Trap 2: swapping left and right on heart diagrams, or claiming left ventricle holds more blood! **Viewer's left = heart's RIGHT**; **same stroke volume**, thicker for **higher pressure**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t3",
+     "start": 651.545,
+     "end": 660.079,
+     "cap": "**Joule:** Trap 3: claiming muscles shut valves! Valves are **100% passive**, driven by **pressure differences** — **Lub = AV**, **Dub = semilunar**!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 660.419,
+     "end": 673.688,
+     "cap": "**Mole:** Trap 4: mixing **phagocytes** vs **lymphocytes**, or **fibrinogen** vs **fibrin**! Phagocytes **engulf**; lymphocytes make **antibodies**; **soluble fibrinogen → insoluble fibrin**!",
+     "who": "mole"
+    },
+    {
+     "id": "t5",
+     "start": 674.028,
+     "end": 685.591,
+     "cap": "**Dr Patel:** Trap 5: confusing **coronary** with pulmonary arteries, or CHD **prevention** with **treatment**! Coronary feeds **heart muscle**; diet/statins = **prevention**, **stents/bypass** = **treatment**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t6",
+     "start": 685.931,
+     "end": 697.173,
+     "cap": "**Joule:** Trap 6: omitting **stroke volume** for athletes' low resting rate, forgetting **cm³ ÷ 1,000 = dm³**, or flipping **60 ÷ heart rate**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 698.073,
+   "end": 843.595,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.873,
+     "end": 707.233,
+     "cap": "**Rohan:** Five rapid IGCSE Transport in Animals questions! Say each answer before the timer closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 707.573,
+     "end": 715.36,
+     "cap": "**Cell:** Question 1: Which vessel brings **oxygenated** blood from lungs to heart, and which takes **deoxygenated** blood to lungs?",
+     "who": "cell"
+    },
+    {
+     "id": "a1",
+     "start": 719.7,
+     "end": 729.087,
+     "cap": "**Rohan:** **Pulmonary vein** brings oxygenated blood to the left atrium; **pulmonary artery** takes deoxygenated blood from right ventricle to lungs!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 729.427,
+     "end": 734.845,
+     "cap": "**Joule:** Question 2: Why is the **left ventricle** thicker than the right, and what operates heart valves?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 739.185,
+     "end": 747.505,
+     "cap": "**Joule:** Higher pressure for the long, high-resistance **systemic circuit** (same volume); valves are **passive**, operated by **pressure differences**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 747.845,
+     "end": 752.453,
+     "cap": "**Dr Patel:** Question 3: Give **two adaptations** of a **capillary** and how each speeds exchange.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 756.793,
+     "end": 764.495,
+     "cap": "**Cell:** **One-cell-thick** wall gives a **short diffusion distance**; **tiny lumen** forces red blood cells **single-file**, slowing flow!",
+     "who": "cell"
+    },
+    {
+     "id": "q4",
+     "start": 764.835,
+     "end": 771.597,
+     "cap": "**Mole:** Question 4: Contrast **phagocytes** vs **lymphocytes**, and state the clotting protein conversion!",
+     "who": "mole"
+    },
+    {
+     "id": "a4",
+     "start": 775.937,
+     "end": 786.497,
+     "cap": "**Mole:** **Phagocytes** engulf pathogens; **lymphocytes** make **specific antibodies** (plus memory cells); **soluble fibrinogen → insoluble fibrin**!",
+     "who": "mole"
+    },
+    {
+     "id": "q5",
+     "start": 786.837,
+     "end": 798.251,
+     "cap": "**Dr Patel:** Question 5: An athlete rests at **50 bpm** with stroke volume **100 cm³**. Find **cardiac output in dm³/min** and explain their low rate!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 802.591,
+     "end": 816.607,
+     "cap": "**Rohan:** **50 × 100 = 5,000 cm³/min ÷ 1,000 = 5.0 dm³/min**! Larger **stroke volume** achieves the same output in fewer beats!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 816.947,
+     "end": 823.773,
+     "cap": "**Dr Patel:** Spotless cardiac precision! Open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 824.113,
+     "end": 831.111,
+     "cap": "**Dr Patel:** Five out of five, Rohan — zero pulmonary blunders, passive pressure valves intact, and clean cardiac-output units!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 831.451,
+     "end": 842.395,
+     "cap": "**Rohan:** YES! My heart's pumping oxygenated blood straight up its pulmonary arter— uh, **right ventricle through the semilunar valve into the deoxygenated pulmonary artery**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 843.595
+}

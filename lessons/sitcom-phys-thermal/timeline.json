@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Absolute Zero Excuses",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.329,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.813,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 Physics enters **Thermal Physics** — and Rohan's signature crime strikes again.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.053,
+     "end": 20.936,
+     "cap": "**Rohan:** Grade my mock! Heating gas from **20 °C to 40 °C** doubles kinetic energy, sharp knives raise hand force, liquid particles sit far apart, and a Thermos vacuum stops radiation!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 21.176,
+     "end": 30.157,
+     "cap": "**Dr Patel:** Zero out of four! **20 °C to 40 °C** is **293 K to 313 K** — barely **+7%**! You forgot **Kelvin** AGAIN!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 30.397,
+     "end": 38.739,
+     "cap": "**Joule:** Locking the **+273 Kelvin Shield**! We audit **density**, **fluid pressure**, **Boyle's law**, **Pressure law**, and **specific heat capacity**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 38.979,
+     "end": 46.851,
+     "cap": "**Mole:** Liquid particles stay **close**, gas pressure is **wall collisions**, and metals conduct using **free delocalised electrons**!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 47.091,
+     "end": 58.909,
+     "cap": "**Cell:** Biology cameo! Sweating cools by **evaporation**, and water's high specific heat capacity — **4,200 J/(kg K)** — stabilises cells and coasts!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 59.149,
+     "end": 63.629,
+     "cap": "**LAB NOTES LIVE** — Episode 31: Absolute Zero Excuses.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "particles",
+   "title": "Kinetic model, density & fluid pressure",
+   "short": "Particles & pressure",
+   "card": true,
+   "start": 65.329,
+   "end": 184.44,
+   "lines": [
+    {
+     "id": "states",
+     "start": 67.129,
+     "end": 83.3,
+     "cap": "**Mole:** The **kinetic particle model** treats matter as moving particles. **Solids** vibrate in a close **regular lattice**. **Liquids** stay **close together** — NEVER far apart — sliding randomly. **Gases** sit widely spaced (~10 diameters), zipping randomly!",
+     "who": "mole"
+    },
+    {
+     "id": "brown",
+     "start": 83.54,
+     "end": 94.164,
+     "cap": "**Dr Patel:** Direct proof is **Brownian motion**: visible **smoke grains** jiggle randomly from unequal bombardment by invisible, fast-moving air molecules. Smoke specks are NOT air molecules!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "expand",
+     "start": 94.404,
+     "end": 113.433,
+     "cap": "**Mole:** Heating drives **thermal expansion**: wider vibrations increase **average separation** — atoms NEVER swell! **Gases expand most**, then liquids, then solids: hence railway gaps, slack winter cables, and **bimetallic strips** (two bonded metals bending with brass outside) in thermostats!",
+     "who": "mole"
+    },
+    {
+     "id": "density",
+     "start": 113.673,
+     "end": 126.068,
+     "cap": "**Joule:** **Density** is mass per unit volume: **ρ = m ÷ V**, in **kg/m³** or **g/cm³**, with **1 g/cm³ = 1,000 kg/m³**!",
+     "who": "joule"
+    },
+    {
+     "id": "eureka",
+     "start": 126.308,
+     "end": 141.412,
+     "cap": "**Dr Patel:** Irregular pebble practical: weigh it **DRY** first on a balance for **m**. Read **V₁** at **eye level** from the bottom of the curved **meniscus**, gently submerge on thread for **V₂** (**V = V₂ − V₁**) — or catch overflow from a **Eureka displacement can**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "solidp",
+     "start": 141.652,
+     "end": 153.279,
+     "cap": "**Joule:** **Pressure** is force per unit area: **P = F ÷ A**, in **pascals** (**1 Pa = 1 N/m²**). A sharp knife keeps hand force **F** constant — it shrinks area **A** for huge pressure!",
+     "who": "joule"
+    },
+    {
+     "id": "hydro",
+     "start": 153.519,
+     "end": 165.999,
+     "cap": "**Joule:** Liquid **hydrostatic pressure** is **Δp = h ρ g** — set ONLY by **depth h**, **density ρ**, and **g**, NEVER container shape! Underwater, **Total P = P_atm + hρg**!",
+     "who": "joule"
+    },
+    {
+     "id": "diver",
+     "start": 166.239,
+     "end": 183.54,
+     "cap": "**Rohan:** Diver **15 m** down in seawater (**ρ = 1,030 kg/m³**, **g = 10 N/kg**) under **101,000 Pa** air: **hρg = 15 × 1,030 × 10 = 154,500 Pa**. Add air: **255,500 Pa** (**256 kPa**)!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "kelvin",
+   "title": "Temperature, Kelvin & absolute zero",
+   "short": "Kelvin & abs zero",
+   "card": true,
+   "start": 184.44,
+   "end": 275.529,
+   "lines": [
+    {
+     "id": "tempint",
+     "start": 186.24,
+     "end": 197.739,
+     "cap": "**Dr Patel:** **Temperature** measures **average kinetic energy** of particles. **Internal energy** is **TOTAL kinetic plus potential energy** of ALL particles — so a cool pool holds more internal energy than a boiling cup!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "thermo",
+     "start": 197.979,
+     "end": 212.379,
+     "cap": "**Cell:** Thermometers use a **thermometric property** changing steadily with temperature: liquid volume, **thermistor** resistance (falls sharply when heated), **thermocouple** voltage (**e.m.f.**) for furnaces, or gas pressure!",
+     "who": "cell"
+    },
+    {
+     "id": "calib",
+     "start": 212.619,
+     "end": 228.789,
+     "cap": "**Dr Patel:** Calibrate using two **fixed points**: pure melting ice (**0 °C**) and steam above boiling water (**100 °C**), split into 100 degrees. A narrower bore or larger bulb raises **sensitivity** (movement per degree), alongside range, linearity, and responsiveness.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "abszero",
+     "start": 229.029,
+     "end": 240.677,
+     "cap": "**Joule:** Meet **absolute zero**: **0 K = −273 °C** — the lowest possible temperature, where particle kinetic energy is minimal and gas exerts **zero pressure**!",
+     "who": "joule"
+    },
+    {
+     "id": "conv",
+     "start": 240.917,
+     "end": 257.835,
+     "cap": "**Joule:** Lock **T(K) = T(°C) + 273**! So **0 °C = 273 K**, **27 °C = 300 K**, and **100 °C = 373 K** — a **1 K** step equals **1 °C**!",
+     "who": "joule"
+    },
+    {
+     "id": "crime",
+     "start": 258.075,
+     "end": 274.629,
+     "cap": "**Rohan:** Average kinetic energy scales with **KELVIN** temperature: **20 °C → 40 °C** is **293 K → 313 K** (barely **+7%**)! Doubling **293 K** takes **586 K = 313 °C**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "gaslaws",
+   "title": "Gas pressure, Boyle's & Pressure laws",
+   "short": "Gas laws",
+   "card": true,
+   "start": 275.529,
+   "end": 383.435,
+   "lines": [
+    {
+     "id": "walls",
+     "start": 277.329,
+     "end": 288.913,
+     "cap": "**Mole:** Gas **pressure** is NOT weight! Rapid, random molecules **collide with container walls**, changing momentum and exerting force over area (**P = F ÷ A**)!",
+     "who": "mole"
+    },
+    {
+     "id": "boyle",
+     "start": 289.153,
+     "end": 305.495,
+     "cap": "**Joule:** **Boyle's law** (fixed mass, **constant T**): pressure is inversely proportional to volume — **pV = constant**, or **p₁V₁ = p₂V₂**! Compress slowly so heat escapes. **p vs V** curves; **p vs 1/V** is a straight line through the origin!",
+     "who": "joule"
+    },
+    {
+     "id": "boylewhy",
+     "start": 305.735,
+     "end": 315.591,
+     "cap": "**Dr Patel:** Boyle's law particle wording: constant temperature means **SAME average speed** — NEVER say molecules speed up! Smaller volume means **more frequent wall collisions**, raising pressure!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "boyleex",
+     "start": 315.831,
+     "end": 334.433,
+     "cap": "**Rohan:** A gas at **2.0 × 10⁵ Pa** and **0.30 m³** squashed at constant T to **0.10 m³**: **p₂ = (2.0 × 10⁵ × 0.30) ÷ 0.10 = 6.0 × 10⁵ Pa** — third the volume, triple the pressure! Same reason rising scuba divers exhale!",
+     "who": "rohan"
+    },
+    {
+     "id": "plaw",
+     "start": 334.673,
+     "end": 352.38,
+     "cap": "**Joule:** Lock volume rigid! By the **Pressure law**, at **constant V**, pressure is directly proportional to **KELVIN T**: **p₁ ÷ T₁ = p₂ ÷ T₂**! **p vs T(K)** passes through **(0 K, 0 Pa)**; in Celsius it hits zero at **−273 °C**!",
+     "who": "joule"
+    },
+    {
+     "id": "plaw_why",
+     "start": 352.62,
+     "end": 365.121,
+     "cap": "**Mole:** Heating at constant volume raises **average kinetic energy and speed** — so molecules hit walls **MORE FREQUENTLY AND HARDER** (greater force per hit), raising **P = F ÷ A**!",
+     "who": "mole"
+    },
+    {
+     "id": "plaw_ex",
+     "start": 365.361,
+     "end": 382.535,
+     "cap": "**Rohan:** Rigid can at **1.0 × 10⁵ Pa** heated from **27 °C** to **327 °C**: convert FIRST — **300 K → 600 K**! Then **p₂ = (1.0 × 10⁵) × 600 ÷ 300 = 2.0 × 10⁵ Pa** — double Kelvin, double pressure!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "shc",
+   "title": "Specific heat capacity & state changes",
+   "short": "SHC & state change",
+   "card": true,
+   "start": 383.435,
+   "end": 499.852,
+   "lines": [
+    {
+     "id": "def",
+     "start": 385.235,
+     "end": 401.875,
+     "cap": "**Joule:** **Specific heat capacity (c)** is energy to raise **1 kg** by **1 °C (or 1 K)**, in **J/(kg K)**: **ΔQ = m c ΔT**! Water's huge **c = 4,200 J/(kg K)** suits coolants and mild coasts, while low-c sand heats fast!",
+     "who": "joule"
+    },
+    {
+     "id": "kettle",
+     "start": 402.115,
+     "end": 419.203,
+     "cap": "**Rohan:** Heating **0.25 kg** water from **20 °C to 100 °C**: ALWAYS subtract first — **ΔT = 80 °C**, NEVER 100! Then **ΔQ = 0.25 × 4,200 × 80 = 84,000 J** (**84 kJ**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "block",
+     "start": 419.443,
+     "end": 437.021,
+     "cap": "**Dr Patel:** Metal-block practical: drill two holes in mass **m** for an **immersion heater** and thermometer, and wrap in **lagging insulation** to cut heat loss! **E = I V t = P t**, so **c = I V t ÷ (m ΔT)**. Heat loss shrinks measured **ΔT**, making experimental **c** slightly **too high**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "curve",
+     "start": 437.261,
+     "end": 454.349,
+     "cap": "**Mole:** On a **heating curve**, sloping sections raise temperature (**ΔQ = m c ΔT**, kinetic energy rises). **Flat plateaus** during melting and boiling stay at **CONSTANT T** — energy breaks intermolecular bonds, raising **potential energy**!",
+     "who": "mole"
+    },
+    {
+     "id": "latent",
+     "start": 454.589,
+     "end": 474.749,
+     "cap": "**Dr Patel:** Extension: **specific latent heat (L)** changes the state of **1 kg** at constant T (**E = m L**). Water's **vaporisation** (**2.26 × 10⁶ J/kg**) dwarfs **fusion** (**3.34 × 10⁵ J/kg**) because boiling breaks every bond — melting **0.50 kg** ice needs **1.67 × 10⁵ J**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "evap",
+     "start": 474.989,
+     "end": 488.173,
+     "cap": "**Cell:** **Boiling** bubbles through the bulk at the boiling point. **Evaporation** happens at **ANY temperature** at the **surface only**: the **fastest molecules escape**, lowering average kinetic energy of those left — **cooling** the liquid!",
+     "who": "cell"
+    },
+    {
+     "id": "evapfast",
+     "start": 488.413,
+     "end": 498.952,
+     "cap": "**Cell:** Faster evaporation needs **higher temperature**, **larger surface area**, **lower humidity**, volatile liquids, and a **draught** sweeping escaped vapour away so fewer return!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "transfer",
+   "title": "Conduction, convection & radiation",
+   "short": "Heat transfer",
+   "card": true,
+   "start": 499.852,
+   "end": 578.803,
+   "lines": [
+    {
+     "id": "cond",
+     "start": 501.652,
+     "end": 515.369,
+     "cap": "**Mole:** **Thermal conduction** passes energy particle-to-particle without bulk flow — zero in a vacuum! Non-metals use slow **lattice vibration**; **metals** conduct heat fast using **free (delocalised) electrons**!",
+     "who": "mole"
+    },
+    {
+     "id": "trapair",
+     "start": 515.609,
+     "end": 525.017,
+     "cap": "**Dr Patel:** Wool, loft glass-fibre, cavity foam, and double glazing insulate via **trapped air** — widely spaced air conducts poorly, AND trapped pockets prevent **convection currents**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "conv",
+     "start": 525.257,
+     "end": 539.273,
+     "cap": "**Joule:** **Thermal convection** moves a **fluid** (liquid or gas ONLY — never solids or vacuum!). Heated fluid expands so **density decreases** — NEVER write 'lighter'! Less dense warm fluid **rises**; cooler, denser fluid **sinks**, forming a **convection current**!",
+     "who": "joule"
+    },
+    {
+     "id": "breeze",
+     "start": 539.513,
+     "end": 548.879,
+     "cap": "**Rohan:** That puts room heaters near the floor — and drives coastal **sea breezes** from sea to land by day (land warms faster) and **land breezes** out to sea at night!",
+     "who": "rohan"
+    },
+    {
+     "id": "rad",
+     "start": 549.119,
+     "end": 563.945,
+     "cap": "**Joule:** **Thermal radiation** uses **infrared electromagnetic waves** — needing **NO medium**, crossing space's **vacuum**! **Dull (matt) black** = **best emitter & absorber** (solar panels); **shiny silver/white** = **poorest emitter/absorber** (best reflector)!",
+     "who": "joule"
+    },
+    {
+     "id": "flask",
+     "start": 564.185,
+     "end": 577.903,
+     "cap": "**Dr Patel:** Exam favourite — the **vacuum (Thermos) flask**! The **vacuum** stops **conduction and convection** (no particles) — NOT radiation! **Silvered inner walls** cut **radiation** (poor emitter, good reflector), and the **plastic stopper** cuts loss at the top!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 578.803,
+   "end": 666.511,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 580.603,
+     "end": 587.813,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 examiner traps — lock these in to protect every Thermal Physics mark!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 588.053,
+     "end": 609.173,
+     "cap": "**Joule:** **Kelvin Lock:** K = °C + 273, 0 K = −273 °C! **Gas Chain:** Boyle's = same speed, hits oftener; Pressure law = oftener AND harder! **Fluid & SHC:** dry pebble first, Total P = P_atm + hρg, ΔQ = m c ΔT! **Transfer Trio:** free electrons, less dense rises, vacuum = IR only!",
+     "who": "joule"
+    },
+    {
+     "id": "t1",
+     "start": 609.413,
+     "end": 620.208,
+     "cap": "**Joule:** Trap 1: **Celsius ratio crime**! **20 °C → 40 °C** is **293 K → 313 K** (+7%), NOT double kinetic energy — use **Kelvin**!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 620.448,
+     "end": 631.051,
+     "cap": "**Dr Patel:** Trap 2: sharp knives don't boost force — smaller **A** raises **P = F ÷ A**! And underwater, NEVER drop **P_atm** from **P_atm + hρg**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 631.291,
+     "end": 639.845,
+     "cap": "**Mole:** Trap 3: liquid particles are **close together**, NOT far apart — and thermal expansion increases **separation**, NOT atom size!",
+     "who": "mole"
+    },
+    {
+     "id": "t4",
+     "start": 640.085,
+     "end": 647.403,
+     "cap": "**Rohan:** Trap 4: in **Boyle's law**, constant T keeps **same average speed** — smaller volume ONLY raises **collision frequency**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 647.643,
+     "end": 658.224,
+     "cap": "**Cell:** Trap 5: never plug final T instead of **ΔT** into **ΔQ = m c ΔT**, and never omit **free delocalised electrons** inside metals!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 658.464,
+     "end": 665.611,
+     "cap": "**Dr Patel:** Trap 6: the vacuum does NOT stop radiation (**silvered walls** do!), and warm fluid rises because it is **less dense**, NOT lighter!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 666.511,
+   "end": 821.185,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 668.311,
+     "end": 675.521,
+     "cap": "**Joule:** Five rapid Thermal Physics questions! Call out each answer — in Kelvin and SI units — before the ring closes!",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 675.761,
+     "end": 684.401,
+     "cap": "**Dr Patel:** Question 1: A rigid can of gas at **100 kPa** is heated from **27 °C** to **327 °C**. Find the new pressure!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a1",
+     "start": 688.641,
+     "end": 698.561,
+     "cap": "**Rohan:** Convert to **Kelvin**: **300 K → 600 K**! **p₂ = 100 × 600 ÷ 300 = 200 kPa** (**2.0 × 10⁵ Pa**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 698.801,
+     "end": 712.199,
+     "cap": "**Mole:** Question 2: Gas at **200 kPa** and **0.30 m³** is squashed at constant T to **0.10 m³**. Give new pressure and particle reason!",
+     "who": "mole"
+    },
+    {
+     "id": "a2",
+     "start": 716.439,
+     "end": 725.612,
+     "cap": "**Joule:** **p₁V₁ = p₂V₂** gives **600 kPa**! Same average speed at constant T, smaller volume → **more frequent wall collisions**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 725.852,
+     "end": 735.495,
+     "cap": "**Joule:** Question 3: Diver **15 m** down in seawater (**ρ = 1,030 kg/m³**, **g = 10 N/kg**) under **101 kPa** air. Find TOTAL pressure!",
+     "who": "joule"
+    },
+    {
+     "id": "a3",
+     "start": 739.735,
+     "end": 753.303,
+     "cap": "**Rohan:** **hρg = 154,500 Pa** (**154.5 kPa**); add **101 kPa** air → **255,500 Pa** (**255.5 kPa**, or **256 kPa**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 753.543,
+     "end": 762.375,
+     "cap": "**Cell:** Question 4: Energy to heat **0.25 kg** water (**c = 4,200 J/(kg K)**) from **20 °C** to **100 °C**?",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 766.615,
+     "end": 774.337,
+     "cap": "**Rohan:** Subtract first: **ΔT = 80 °C**! **ΔQ = 0.25 × 4,200 × 80 = 84,000 J** (**84 kJ**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 774.577,
+     "end": 779.42,
+     "cap": "**Dr Patel:** Question 5: How does a **vacuum flask** reduce conduction, convection, AND radiation?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 783.66,
+     "end": 791.084,
+     "cap": "**Dr Patel:** **Vacuum** stops **conduction and convection** (no particles); **silvered inner walls** are poor emitters and good reflectors, cutting **radiation**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "outro",
+     "start": 791.324,
+     "end": 797.98,
+     "cap": "**Dr Patel:** Top-band Thermal Physics! Open **Practise** now for Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 798.22,
+     "end": 807.799,
+     "cap": "**Joule:** Five out of five, exact SI units, and ZERO Celsius crimes! Lifting your Kelvin probation, Rohan — welcome to the **+273 Club**!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 808.039,
+     "end": 819.985,
+     "cap": "**Rohan:** YES! Today just got twice as good — like jumping from 20 °C to 40— wait, **293 K to 586 K, which is 313 °C**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 821.185
+}

@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Rust, Slag & Cryolite",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.455,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.941,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 Chemistry tackles **Metals** — from lilac flames to blast furnaces and rust.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.221,
+     "end": 20.507,
+     "cap": "**Rohan:** Check my notes, Dr Patel! Copper fizzes in dilute acid, iron needs electrolysis, zinc rusts instead of iron, and aluminium cables are simply light. Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.787,
+     "end": 26.717,
+     "cap": "**Dr Patel:** Four classic Edexcel 4CH1 red-pen traps in ten seconds, Rohan. Zero out of four.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 26.997,
+     "end": 35.787,
+     "cap": "**Mole:** One master ladder rules every answer — the **reactivity series**, anchored by **carbon** for extraction and **hydrogen** for dilute acids!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 36.067,
+     "end": 47.437,
+     "cap": "**Joule:** Plus metallic physics! **Delocalised electrons** — never ions — carry current, different-sized atoms jam alloy layers, and recycling aluminium saves **95% of energy**!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 47.717,
+     "end": 56.037,
+     "cap": "**Cell:** Lock in that ladder to master **displacement redox**, **blast-furnace slag**, **cryolite electrolysis**, and the **three-tube rusting proof**!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 56.317,
+     "end": 60.755,
+     "cap": "**LAB NOTES LIVE** — Episode 24: Rust, Slag & Cryolite.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "reactivity",
+   "title": "Lattices & the reactivity series",
+   "short": "Reactivity",
+   "card": true,
+   "start": 62.455,
+   "end": 178.859,
+   "lines": [
+    {
+     "id": "lattice",
+     "start": 64.255,
+     "end": 83.327,
+     "cap": "**Joule:** Metals form a **giant metallic lattice** — positive ions in a sea of **delocalised** (free-moving) **electrons**. Free **electrons** carry electricity and heat, never fixed ions! Sliding layers give **malleability** and **ductility**; most shine, ring (**sonorous**), and have high melting points, except liquid **mercury** and soft **Na, K**.",
+     "who": "joule"
+    },
+    {
+     "id": "ladder",
+     "start": 83.607,
+     "end": 96.087,
+     "cap": "**Mole:** The **reactivity series** ranks metals by how readily atoms **lose electrons**: **K, Na, Ca, Mg, Al, (Carbon), Zn, Fe, (Hydrogen), Cu, Ag, Au**!",
+     "who": "mole"
+    },
+    {
+     "id": "coldwater",
+     "start": 96.367,
+     "end": 111.023,
+     "cap": "**Dr Patel:** With **cold water**, **K, Na, Ca** make **hydroxide + H₂**: **2K + 2H₂O → 2KOH + H₂** (lilac flame); **2Na + 2H₂O → 2NaOH + H₂** (melts, skates); **Ca + 2H₂O → Ca(OH)₂ + H₂** (milky — never CaOH!).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "steam",
+     "start": 111.303,
+     "end": 123.697,
+     "cap": "**Mole:** Trap! **Mg** reacts slowly with cold water, vigorously with **steam** to make the **oxide** — **Mg(s) + H₂O(g) → MgO(s) + H₂(g)** — NOT hydroxide! **Zn, Fe** need steam (**3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂**); **Cu, Ag, Au** never react.",
+     "who": "mole"
+    },
+    {
+     "id": "acid",
+     "start": 123.977,
+     "end": 140.169,
+     "cap": "**Dr Patel:** With **dilute acids**, metals **above H** make **salt + H₂** (**Mg + 2HCl → MgCl₂ + H₂**; **Zn + H₂SO₄ → ZnSO₄ + H₂**; **Fe + 2HCl → FeCl₂ + H₂**). Higher fizzes faster — gas is **H₂** (squeaky pop), never CO₂! **Cu, Ag, Au** sit below H (**NO reaction**); **K, Na, Ca** are too violent.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "oxygen",
+     "start": 140.449,
+     "end": 154.572,
+     "cap": "**Cell:** Heated in **oxygen**, metals form **oxides**: **2Mg + O₂ → 2MgO** (brilliant white flame), **2Cu + O₂ → 2CuO** (turns black), **4Fe + 3O₂ → 2Fe₂O₃**. **Gold** does not tarnish.",
+     "who": "cell"
+    },
+    {
+     "id": "alparadox",
+     "start": 154.852,
+     "end": 167.225,
+     "cap": "**Rohan:** Why don't **aluminium** cans fizz if Al sits above Zn? **Passivation!** Aluminium grows a thin, tough, impermeable **Al₂O₃** armour sealing the metal inside!",
+     "who": "rohan"
+    },
+    {
+     "id": "unknowns",
+     "start": 167.505,
+     "end": 177.959,
+     "cap": "**Dr Patel:** Rank **X, Y, Z**: **Z** fizzes cold water (top, Na); **X** fizzes dilute HCl only (between Mg and H, Fe); **Y** only turns black in hot air (below H = **Cu**). Order: **Z > X > Y**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "displacement",
+   "title": "Displacement & ionic redox",
+   "short": "Displacement",
+   "card": true,
+   "start": 178.859,
+   "end": 275.036,
+   "lines": [
+    {
+     "id": "rule",
+     "start": 180.659,
+     "end": 187.485,
+     "cap": "**Dr Patel:** In a **displacement reaction**, a **more reactive metal** pushes out a **less reactive metal** from its salt solution or solid oxide.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "zncu",
+     "start": 187.765,
+     "end": 201.163,
+     "cap": "**Mole:** Add **zinc** to blue **CuSO₄(aq)**: **Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)**. Blue **Cu²⁺** fades to **colourless** (**Zn²⁺** is colourless), **reddish-brown copper** coats the zinc, and temperature rises!",
+     "who": "mole"
+    },
+    {
+     "id": "ionic",
+     "start": 201.443,
+     "end": 211.128,
+     "cap": "**Dr Patel:** Sulfate ions (**SO₄²⁻**) are **spectator ions** — unchanged on both sides. Cancel them for the **ionic equation**: **Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "redox",
+     "start": 211.408,
+     "end": 227.472,
+     "cap": "**Joule:** Use **OIL RIG** (**Oxidation Is Loss, Reduction Is Gain** of electrons)! **Zn → Zn²⁺ + 2e⁻** (**oxidised**, **reducing agent**). **Cu²⁺ + 2e⁻ → Cu** (**reduced**, **oxidising agent**). Together, that is **redox**!",
+     "who": "joule"
+    },
+    {
+     "id": "fecu",
+     "start": 227.752,
+     "end": 240.872,
+     "cap": "**Rohan:** **Fe + CuSO₄ → FeSO₄ + Cu** turns blue to **pale green** (**Fe²⁺**) with reddish-brown copper on the nail. Reverse it — **Cu + FeSO₄**? **NO reaction** — copper sits below iron!",
+     "who": "rohan"
+    },
+    {
+     "id": "thermite",
+     "start": 241.152,
+     "end": 256.747,
+     "cap": "**Cell:** Oxide displacement — the **thermite reaction**: **2Al(s) + Fe₂O₃(s) → Al₂O₃(s) + 2Fe(l)**! Huge heat makes molten iron. **Fe₂O₃** loses oxygen (Fe³⁺ gains e⁻), so **Fe₂O₃ is reduced** and is the **oxidising agent**!",
+     "who": "cell"
+    },
+    {
+     "id": "extractlink",
+     "start": 257.027,
+     "end": 274.136,
+     "cap": "**Mole:** That links straight to **carbon**! Metals **below C** (**Zn, Fe**) are reduced by carbon or CO; metals **above C** (**K–Al**) have oxides too stable for carbon, needing **electrolysis**; **Cu, Ag, Au** can occur **native** (uncombined)!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "extraction",
+   "title": "Blast furnace & cryolite aluminium",
+   "short": "Extraction",
+   "card": true,
+   "start": 275.036,
+   "end": 377.168,
+   "lines": [
+    {
+     "id": "boundary",
+     "start": 276.836,
+     "end": 289.828,
+     "cap": "**Dr Patel:** An **ore** is rock containing enough metal compound to extract economically. Check **carbon (C)**: **below C** → cheaper **carbon reduction**; **above C** → **electrolysis** of molten ore; bottom (**Au, Ag**) → **native**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "bf_raw",
+     "start": 290.108,
+     "end": 301.713,
+     "cap": "**Mole:** Iron sits below carbon, extracted from **haematite** (**Fe₂O₃**) in a **blast furnace**! Load three solids at the top — **haematite**, **coke (C)**, and **limestone (CaCO₃)** — and blast **hot air** at the bottom!",
+     "who": "mole"
+    },
+    {
+     "id": "bf_coke",
+     "start": 301.993,
+     "end": 312.596,
+     "cap": "**Joule:** Coke does **two jobs**: it burns to heat the furnace (**C + O₂ → CO₂**), then forms **carbon monoxide** (**CO₂ + C → 2CO**), the main reducing agent!",
+     "who": "joule"
+    },
+    {
+     "id": "bf_red",
+     "start": 312.876,
+     "end": 321.58,
+     "cap": "**Dr Patel:** Upper zone: **Fe₂O₃ + 3CO → 2Fe + 3CO₂**! Balance **3CO** and **3CO₂**; dense molten **pig iron** sinks to the base tap.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "bf_slag",
+     "start": 321.86,
+     "end": 336.708,
+     "cap": "**Cell:** Limestone removes sandy **SiO₂** — it never reduces ore! **Thermal decomposition** (heat breakdown): **CaCO₃ → CaO + CO₂**; then **CaO + SiO₂ → CaSiO₃** — molten **slag**, floating above iron!",
+     "who": "cell"
+    },
+    {
+     "id": "al_cryo",
+     "start": 336.988,
+     "end": 350.62,
+     "cap": "**Joule:** Above C sits **aluminium** from **bauxite** (**Al₂O₃**), needing **electrolysis** (d.c. splitting molten ore). Molten **cryolite (Na₃AlF₆)** drops melting point **~2072 °C → ~970 °C**, slashing energy costs!",
+     "who": "joule"
+    },
+    {
+     "id": "al_elec",
+     "start": 350.9,
+     "end": 368.265,
+     "cap": "**Mole:** Graphite lining = **cathode (−)**: **Al³⁺ + 3e⁻ → Al** (liquid Al sinks). Graphite blocks = **anodes (+)**: **2O²⁻ → O₂ + 4e⁻**. Hot O₂ burns anodes (**C + O₂ → CO₂**) — replace regularly!",
+     "who": "mole"
+    },
+    {
+     "id": "al_cost",
+     "start": 368.545,
+     "end": 376.268,
+     "cap": "**Rohan:** Aluminium costs far more than iron: vast **electricity**, high melting heat, and **burning anodes**, versus cheap coke and air!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "rusting",
+   "title": "Rusting & sacrificial protection",
+   "short": "Rusting",
+   "card": true,
+   "start": 377.168,
+   "end": 472.407,
+   "lines": [
+    {
+     "id": "rustdef",
+     "start": 378.968,
+     "end": 389.101,
+     "cap": "**Dr Patel:** **Corrosion** attacks any metal, but **rusting** is **iron and steel ONLY**! Rust is **hydrated iron(III) oxide (Fe₂O₃·xH₂O)**: **4Fe + 3O₂ + 2xH₂O → 2Fe₂O₃·xH₂O** — **flaky and non-protective**, unlike aluminium's Al₂O₃ skin.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "conds",
+     "start": 389.381,
+     "end": 403.547,
+     "cap": "**Cell:** Rusting requires **BOTH water AND oxygen**! Removing either stops rust. **Salt water** speeds rusting as an **electrolyte** (higher conductivity), but salt is NOT a reactant — nor is CO₂ required!",
+     "who": "cell"
+    },
+    {
+     "id": "tubes",
+     "start": 403.827,
+     "end": 419.251,
+     "cap": "**Mole:** Classic **three-tube proof**! Tube 1: dry air + **anhydrous CaCl₂** (drying agent) → **no rust**. Tube 2: **boiled water** (no dissolved O₂) + **oil layer** (blocks air) → **no rust**. Tube 3: tap water + air → **RUSTS**!",
+     "who": "mole"
+    },
+    {
+     "id": "barrier",
+     "start": 419.531,
+     "end": 431.221,
+     "cap": "**Dr Patel:** **Barrier methods** physically exclude water and oxygen: **painting** (cars, bridges), **oiling/greasing** (tools), **plastic coating**, and **electroplating** (tin cans, chrome taps). Scratch through paint or tin, and exposed iron rusts!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sacrificial",
+     "start": 431.501,
+     "end": 444.92,
+     "cap": "**Joule:** **Sacrificial protection** bolts blocks of a **more reactive metal** (**Zn** or **Mg**) to steel ship hulls, pipelines, or rigs. Above Fe, Zn and Mg **lose electrons and oxidise preferentially**, protecting iron!",
+     "who": "joule"
+    },
+    {
+     "id": "galv",
+     "start": 445.2,
+     "end": 459.131,
+     "cap": "**Rohan:** **Galvanising** (zinc-coating steel) gives **BOTH** barrier AND sacrificial protection! Even **scratched** to bare iron, zinc STILL oxidises first (**Zn → Zn²⁺ + 2e⁻**)! Never say zinc 'rusts' — say **zinc oxidises or corrodes preferentially**!",
+     "who": "rohan"
+    },
+    {
+     "id": "compare_coat",
+     "start": 459.411,
+     "end": 471.507,
+     "cap": "**Dr Patel:** Scratch test contrast: scratch a **tin-plated** can (Sn < Fe) and iron rusts fast; scratch **galvanised** steel (Zn > Fe) and zinc keeps sacrificing electrons so iron stays bright!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "alloys",
+   "title": "Alloys, metal uses & recycling",
+   "short": "Alloys & Uses",
+   "card": true,
+   "start": 472.407,
+   "end": 562.587,
+   "lines": [
+    {
+     "id": "alloydef",
+     "start": 474.207,
+     "end": 485.065,
+     "cap": "**Mole:** Pure iron is soft and rusts easily, so we make **alloys**! An **alloy** is a **mixture** — NOT a compound — of a metal with other elements, with variable composition.",
+     "who": "mole"
+    },
+    {
+     "id": "whyhard",
+     "start": 485.345,
+     "end": 496.887,
+     "cap": "**Joule:** Pure metals have regular rows of **same-sized ions** that slide easily. In alloys, **different-sized atoms** **distort the lattice**, **preventing layers from sliding** — making them much harder and stronger!",
+     "who": "joule"
+    },
+    {
+     "id": "bigfour",
+     "start": 497.167,
+     "end": 512.335,
+     "cap": "**Dr Patel:** Four exam alloys! **Steel** (**Fe + 0.1–1.5% C**): **mild** (~0.25% C, shaped → car bodies) vs **high-carbon** (~1.5% C, hard/brittle → cutting tools). **Stainless** (**Fe + Cr + Ni** → cutlery). **Brass** (**Cu + Zn** → taps, instruments). **Bronze** (**Cu + Sn** → statues, propellers)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "uses_al",
+     "start": 512.615,
+     "end": 528.209,
+     "cap": "**Rohan:** Match uses to **scientific properties** — NEVER say 'light', say **LOW DENSITY**! **Aluminium**: **low density** (aircraft, bike frames), **good conductor + low density** (overhead cables with steel core), **Al₂O₃ corrosion resistance** (cans), malleable (foil)!",
+     "who": "rohan"
+    },
+    {
+     "id": "uses_cu_fe",
+     "start": 528.489,
+     "end": 543.935,
+     "cap": "**Mole:** **Copper**: **excellent electrical conductor** (building wiring), thermal conductor (pan bases), malleable and **unreactive with water** (plumbing pipes). **Iron/steel**: strong and cheap (bridges, girders), **magnetic** (transformer cores)!",
+     "who": "mole"
+    },
+    {
+     "id": "recycle",
+     "start": 544.215,
+     "end": 561.687,
+     "cap": "**Cell:** **Recycling** aluminium uses only **~5% of extraction energy** (**~95% saved**)! Hit all three exam pillars: saves **energy and cost**, conserves **finite ores**, and cuts **CO₂ and landfill** — and magnetic **steel** is recycled most!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 562.587,
+   "end": 666.319,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 564.387,
+     "end": 570.979,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 examiner traps — lock these in to keep every Metals mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 571.259,
+     "end": 587.408,
+     "cap": "**Rohan:** **Carbon = Extraction · Hydrogen = Acid**! **Coke heats + makes CO; Limestone mops up SiO₂ as slag**! **Rust = Fe + H₂O + O₂ ONLY; Scratched Zn = Sacrificial**! **Different-sized atoms jam layers · Say LOW DENSITY**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 587.688,
+     "end": 596.648,
+     "cap": "**Joule:** Trap 1: saying **ions** carry current in solid metals! **NO!** **Delocalised electrons** carry charge — positive ions stay fixed in the lattice!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 596.928,
+     "end": 614.101,
+     "cap": "**Mole:** Trap 2: **Mg + steam → hydroxide**, **Cu fizzing in acid**, or acid bubbles = **CO₂**! Mg + steam makes **MgO + H₂**; metals above H give **H₂**; Cu sits below H (**no reaction**)!",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 614.381,
+     "end": 627.693,
+     "cap": "**Dr Patel:** Trap 3: reversing **extraction** or saying **limestone reduces ore**! Above C (**Al**) → **electrolysis** (cryolite, ~970 °C); below C (**Fe**) → **CO reduction**; limestone only removes **SiO₂** as **slag (CaSiO₃)**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 627.973,
+     "end": 641.733,
+     "cap": "**Cell:** Trap 4: writing **'zinc rusts'** or listing salt/CO₂ as required for rusting! **ONLY iron/steel rusts!** Zinc **oxidises / corrodes preferentially**; only **water AND oxygen** are essential!",
+     "who": "cell"
+    },
+    {
+     "id": "t5",
+     "start": 642.013,
+     "end": 652.893,
+     "cap": "**Mole:** Trap 5: saying alloys are harder 'just because they are mixtures'! Marks go strictly to **different-sized atoms distorting the lattice and preventing layers from sliding**!",
+     "who": "mole"
+    },
+    {
+     "id": "t6",
+     "start": 653.173,
+     "end": 665.419,
+     "cap": "**Rohan:** Trap 6: calling aluminium **'light'** for cables, or listing just one recycling benefit! Say **low density + good conductor**, and hit **energy (~95% saved), finite ores, and CO₂/landfill**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 666.319,
+   "end": 804.34,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 668.119,
+     "end": 673.132,
+     "cap": "**Rohan:** Five rapid Metals questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 673.412,
+     "end": 680.473,
+     "cap": "**Mole:** Question 1: Equation for **magnesium + steam**, and why does **copper** ignore dilute HCl?",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 684.753,
+     "end": 692.391,
+     "cap": "**Mole:** **Mg(s) + H₂O(g) → MgO(s) + H₂(g)** (oxide, not hydroxide!); copper sits **below hydrogen**!",
+     "who": "mole"
+    },
+    {
+     "id": "q2",
+     "start": 692.671,
+     "end": 698.793,
+     "cap": "**Dr Patel:** Question 2: **Ionic equation** for **Zn + CuSO₄(aq)**, what is **oxidised**, and both colour changes?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 703.073,
+     "end": 711.82,
+     "cap": "**Rohan:** **Zn + Cu²⁺ → Zn²⁺ + Cu**! **Zn** is oxidised (loses 2e⁻); blue fades **colourless**, **reddish-brown Cu** coats Zn!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 712.1,
+     "end": 719.14,
+     "cap": "**Cell:** Question 3: Blast furnace reducing agent, **Fe₂O₃** reduction equation, and both **slag** equations!",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 723.42,
+     "end": 738.055,
+     "cap": "**Cell:** **CO**; **Fe₂O₃ + 3CO → 2Fe + 3CO₂**; **CaCO₃ → CaO + CO₂**, then **CaO + SiO₂ → CaSiO₃**!",
+     "who": "cell"
+    },
+    {
+     "id": "q4",
+     "start": 738.335,
+     "end": 744.393,
+     "cap": "**Joule:** Question 4: Why add **cryolite** to **Al₂O₃**, and why won't **scratched galvanised steel** rust?",
+     "who": "joule"
+    },
+    {
+     "id": "a4",
+     "start": 748.673,
+     "end": 760.684,
+     "cap": "**Joule:** Cryolite drops MP (**~2072 → ~970 °C**) saving energy; **Zn > Fe**, so zinc **oxidises preferentially** (never say zinc rusts)!",
+     "who": "joule"
+    },
+    {
+     "id": "q5",
+     "start": 760.964,
+     "end": 767.492,
+     "cap": "**Dr Patel:** Question 5: Why is **steel** harder than pure iron, and two scientific properties of **aluminium** for cables?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 771.772,
+     "end": 778.812,
+     "cap": "**Rohan:** **Different-sized C atoms** jam sliding layers; **low density** (never 'light'!) and **good electrical conductor**!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 779.092,
+     "end": 785.663,
+     "cap": "**Dr Patel:** Spotless metallurgy. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 785.943,
+     "end": 793.964,
+     "cap": "**Mole:** Five out of five, balanced slag, and zero vague 'light' claims! Welcome to **Chief Metallurgist of Lab S1**, Rohan!",
+     "who": "mole"
+    },
+    {
+     "id": "sting2",
+     "start": 794.244,
+     "end": 803.14,
+     "cap": "**Rohan:** Awesome! Even if I scratch my galvanised badge, the zinc won't rust— WAIT! The zinc **oxidises preferentially as my sacrificial shield**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 804.34
+}

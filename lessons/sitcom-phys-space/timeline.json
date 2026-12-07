@@ -1,0 +1,500 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Our Sun Never Goes Supernova!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 72.775,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.432,
+     "cap": "Lab S1, Singapore. Season Finale! Episode 37 reaches **Space Physics** — and Rohan has brought a cosmic apocalypse poster.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.672,
+     "end": 21.704,
+     "cap": "**Rohan:** Season Finale hot takes! Our Sun will go **supernova** into a **black hole**, **red stars** beat blue like bathroom taps, comets keep constant speed, and **Steady State** explains **CMBR**!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 21.944,
+     "end": 30.883,
+     "cap": "**Dr Patel:** Zero out of four! **Our Sun will NEVER go supernova or become a black hole** — and physics is NOT plumbing: **blue-white stars** are hottest while **red stars** are coolest!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 31.123,
+     "end": 42.173,
+     "cap": "**Joule:** Launching the **Astrophysics Shield**! We rebuild **comet ellipses**, **v = 2πr ÷ T**, **forked star life cycles**, the **HR diagram**, **redshift**, and **Big Bang CMBR**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 42.413,
+     "end": 53.464,
+     "cap": "**Mole:** Chemistry finale cameo! Heavy elements like **carbon**, **iron**, and **gold** are forged inside massive stars and scattered by **supernovae** to build rocky planets!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 53.704,
+     "end": 65.267,
+     "cap": "**Cell:** Biology finale cameo! Life relies on our stable **main-sequence Sun** — and every atom of **iron** in your red blood cells' haemoglobin was forged in an ancient exploded star!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 65.507,
+     "end": 71.075,
+     "cap": "**LAB NOTES LIVE** — Episode 37 (Season Finale): Our Sun Never Goes Supernova!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "The Solar System & comet orbits",
+   "short": "Solar System",
+   "card": true,
+   "start": 72.775,
+   "end": 147.645,
+   "lines": [
+    {
+     "id": "nebula",
+     "start": 74.575,
+     "end": 89.551,
+     "cap": "**Joule:** **4.6 billion years ago**, our Solar System formed from a rotating cloud of gas and dust called a **nebula**. Gravity pulled most mass inward to form the **Sun**, while the disc clumped by **accretion** — gradual gathering under gravity — into planets, moons, asteroids, and comets!",
+     "who": "joule"
+    },
+    {
+     "id": "order",
+     "start": 89.791,
+     "end": 104.297,
+     "cap": "**Dr Patel:** Eight planets in order: **Mercury, Venus, Earth, Mars** — small, rocky, dense **inner planets** — then the **asteroid belt**, then **Jupiter, Saturn, Uranus, Neptune** — large, gaseous or icy, less dense **outer planets**! **Moons** are natural satellites held by gravity.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "trends",
+     "start": 104.537,
+     "end": 118.34,
+     "cap": "**Rohan:** Going outward: **orbital period** — a planet's year — **increases** (**88 days** on Mercury vs **165 years** on Neptune!), **orbital speed decreases**, and **surface temperature falls** — except **Venus**, whose thick atmosphere traps heat!",
+     "who": "rohan"
+    },
+    {
+     "id": "comet",
+     "start": 118.58,
+     "end": 134.708,
+     "cap": "**Joule:** Planets trace near-circular orbits, whereas icy **comets** follow highly **elliptical** (stretched oval) orbits with the Sun at **one focus**, NOT the centre! Stronger gravity closer in converts **GPE → KE**: **FASTEST at perihelion** (closest), **SLOWEST at aphelion** (farthest)!",
+     "who": "joule"
+    },
+    {
+     "id": "tail",
+     "start": 134.948,
+     "end": 146.745,
+     "cap": "**Mole:** Near the Sun, a comet grows a bright gas-and-dust **tail** pushed by solar radiation and solar wind — so it **ALWAYS points AWAY from the Sun**, trailing going in and **leading** going out!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "orbits",
+   "title": "Orbits, gravity & v = 2πr ÷ T",
+   "short": "Orbital speed",
+   "card": true,
+   "start": 147.645,
+   "end": 250.361,
+   "lines": [
+    {
+     "id": "centripetal",
+     "start": 149.445,
+     "end": 162.693,
+     "cap": "**Joule:** Every circular orbit needs an inward **centripetal force** directed **toward the centre** — provided purely by **gravitational attraction**! Gravity continuously changes velocity's **direction**, curving the path instead of flying off straight.",
+     "who": "joule"
+    },
+    {
+     "id": "formula",
+     "start": 162.933,
+     "end": 179.232,
+     "cap": "**Dr Patel:** Lock **v = 2 π r ÷ T** (circumference ÷ period)! **r** is **orbital radius** in **metres** from the planet's **CENTRE** — NEVER altitude above the surface — and **T** is **orbital period** in **seconds**. Convert **km → m** and **hours/days → seconds** first!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "radius",
+     "start": 179.472,
+     "end": 196.048,
+     "cap": "**Joule:** Greater radius **r** means weaker gravity (**F ∝ 1 ÷ r²**), so outer bodies travel **slower** with **longer periods**: **Mars** (~1.5× Earth's radius) orbits slower (**24 km/s** vs Earth's **30 km/s**) in **1.88 Earth years**!",
+     "who": "joule"
+    },
+    {
+     "id": "moon",
+     "start": 196.288,
+     "end": 210.624,
+     "cap": "**Rohan:** Moon worked example: **r = 3.84 × 10⁸ m**, **T = 27.3 days**. Convert **T**: **27.3 × 24 × 3600 = 2.36 × 10⁶ s** → **v = 2πr ÷ T = 1020 m/s** (~**1.0 km/s**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "geo",
+     "start": 210.864,
+     "end": 229.019,
+     "cap": "**Dr Patel:** **Low Earth orbit** (~300–500 km altitude) takes ~**90 minutes**. A **geostationary satellite** sits ~**36,000 km** up — **42,300 km** (**4.23 × 10⁷ m**) from **Earth's centre** — with period **24 hours**, staying above one spot so dishes stay fixed!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "geocalc",
+     "start": 229.259,
+     "end": 249.461,
+     "cap": "**Rohan:** Geostationary check: **T = 24 × 3600 = 8.64 × 10⁴ s** → **v = (2π × 4.23 × 10⁷) ÷ (8.64 × 10⁴) = 3.08 × 10³ m/s** (≈ **3.1 × 10³ m/s**)! Earth (**1.50 × 10¹¹ m**, **3.156 × 10⁷ s**): **v ≈ 3.0 × 10⁴ m/s**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "stars",
+   "title": "The Sun & the life cycle of stars",
+   "short": "Star life cycle",
+   "card": true,
+   "start": 250.361,
+   "end": 335.989,
+   "lines": [
+    {
+     "id": "fusion",
+     "start": 252.161,
+     "end": 271.105,
+     "cap": "**Joule:** Our Sun is a stable **main-sequence star**, powered for **4.6 billion years** by **nuclear fusion** — joining light nuclei into heavier ones — in its **15 million °C** core: **4 ¹H → ⁴He + energy** (**E = mc²**)! In **equilibrium**, **inward gravity balances outward radiation and hot-gas pressure**!",
+     "who": "joule"
+    },
+    {
+     "id": "birth",
+     "start": 271.345,
+     "end": 283.42,
+     "cap": "**Dr Patel:** Every star starts as a **nebula** contracting under gravity. Falling gas converts GPE to kinetic energy, heating into a **protostar** — **no fusion yet**! Once core temperature and pressure ignite hydrogen fusion, it joins the **main sequence**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "fork",
+     "start": 283.66,
+     "end": 294.796,
+     "cap": "**Joule:** When core hydrogen runs out, fusion pauses. The core contracts and heats while outer layers expand and cool — turning huge and red. Now **initial mass** splits stars onto **TWO paths**!",
+     "who": "joule"
+    },
+    {
+     "id": "sunpath",
+     "start": 295.036,
+     "end": 306.727,
+     "cap": "**Dr Patel:** **Sun-like star:** Main Sequence → **Red Giant** → sheds a **planetary nebula**, leaving a hot dense **White Dwarf** (no fusion; slowly cools to a **Black Dwarf**). Remember: **OUR SUN NEVER GOES SUPERNOVA OR BECOMES A BLACK HOLE!**",
+     "who": "dr_patel"
+    },
+    {
+     "id": "masspath",
+     "start": 306.967,
+     "end": 321.111,
+     "cap": "**Joule:** **Massive star (much larger than our Sun):** burns fuel faster → **Red Supergiant** → violent **Supernova** explosion → collapses into an ultra-dense **Neutron Star** (up to ~**3 solar masses**) OR a **Black Hole**, where even light cannot escape!",
+     "who": "joule"
+    },
+    {
+     "id": "heavy",
+     "start": 321.351,
+     "end": 335.089,
+     "cap": "**Mole:** The Big Bang made mainly **hydrogen and helium**. Heavy elements like **carbon, iron, and gold** are forged inside massive stars and **supernovae**, then scattered into new nebulae that build planets like **Earth**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "hr",
+   "title": "Star colours, magnitude & HR diagram",
+   "short": "HR diagram",
+   "card": true,
+   "start": 335.989,
+   "end": 413.596,
+   "lines": [
+    {
+     "id": "colour",
+     "start": 337.789,
+     "end": 352.659,
+     "cap": "**Dr Patel:** Beat the **Bathroom-Tap Colour Trap**! Hotter stars emit shorter wavelengths — **HOTTEST to COOLEST**: **Blue → Blue-white → White → Yellow-white → Yellow (Sun, ~5,800 K) → Orange → Red (~3,000 K)**! Blue-white **Rigel** beats orange-red **Betelgeuse**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mag",
+     "start": 352.899,
+     "end": 370.093,
+     "cap": "**Joule:** **Apparent brightness** depends on distance — near torch vs far lighthouse. **Absolute magnitude** measures brightness at a **standard fixed distance** (**10 parsecs**, ~**32.6 ly**), showing true **luminosity** (power output). **MORE NEGATIVE = BRIGHTER** (**−5** beats **+10**)!",
+     "who": "joule"
+    },
+    {
+     "id": "hrintro",
+     "start": 370.333,
+     "end": 384.541,
+     "cap": "**Dr Patel:** On the **Hertzsprung–Russell (HR) diagram**, **y-axis** = **Luminosity** up (**Absolute Magnitude** more negative up). **TRAP:** **x-axis** runs **BACKWARDS** — **HOTTEST (30,000 K, Blue) LEFT** to **COOLEST (3,000 K, Red) RIGHT**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hrseq",
+     "start": 384.781,
+     "end": 394.04,
+     "cap": "**Rohan:** Diagonal **Main Sequence** (~**90%** of stars): hot bright blue stars **top-left**, our **yellow Sun** near the middle, cool dim red dwarfs **bottom-right**!",
+     "who": "rohan"
+    },
+    {
+     "id": "hrgiants",
+     "start": 394.28,
+     "end": 404.755,
+     "cap": "**Joule:** Luminosity depends on temperature AND **surface area**! **Red Giants** and **Red Supergiants** sit **TOP-RIGHT**: **cool** (red, right) yet **very luminous** (top) thanks to huge radii!",
+     "who": "joule"
+    },
+    {
+     "id": "hrdwarfs",
+     "start": 404.995,
+     "end": 412.696,
+     "cap": "**Rohan:** **White Dwarfs** sit **BOTTOM-LEFT**: **very hot** (white/blue-white, left) yet **very dim** (bottom) because they are tiny Earth-sized stellar cores!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "bigbang",
+   "title": "Galaxies, redshift & the Big Bang",
+   "short": "Redshift & Big Bang",
+   "card": true,
+   "start": 413.596,
+   "end": 532.275,
+   "lines": [
+    {
+     "id": "scale",
+     "start": 415.396,
+     "end": 436.516,
+     "cap": "**Cell:** A **galaxy** is billions of stars held by gravity: our barred-spiral **Milky Way** holds **200–400 billion stars** (~**100,000 ly** wide) among ~**2 trillion galaxies**! A **light-year (ly)** is a **DISTANCE** — NEVER time: **c × 1 year ≈ 9.46 × 10¹⁵ m**. Seeing **100 million ly** out means looking **100 million years back**!",
+     "who": "cell"
+    },
+    {
+     "id": "redshift",
+     "start": 436.756,
+     "end": 451.433,
+     "cap": "**Joule:** Pillar 1 — **cosmological redshift**! Dark **spectral lines** from distant galaxies shift to **longer wavelengths** (toward red) vs a lab source. Redshift does **NOT** turn light red — it proves galaxies are **moving away**, while **blueshift** (shorter wavelength) means moving toward us!",
+     "who": "joule"
+    },
+    {
+     "id": "expand",
+     "start": 451.673,
+     "end": 463.769,
+     "cap": "**Dr Patel:** **More distant galaxies show GREATER redshift**, so they **recede FASTER** (**v ∝ distance**)! Like dots on an **inflating balloon**, **space itself is stretching** — every galaxy sees all others receding with **NO special centre**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "eq",
+     "start": 464.009,
+     "end": 485.343,
+     "cap": "**Joule:** Redshift formula: **(λ − λ₀) ÷ λ₀ = Δλ ÷ λ₀ = v ÷ c** (**c = 3.0 × 10⁸ m/s**). Keep **λ** and reference **λ₀** in the **same unit** (nm)! Example: **λ₀ = 400 nm**, **λ = 420 nm** → **20 ÷ 400 = 0.05** → **v = 0.05 × 3.0 × 10⁸ = 1.5 × 10⁷ m/s**!",
+     "who": "joule"
+    },
+    {
+     "id": "eq2",
+     "start": 485.583,
+     "end": 502.82,
+     "cap": "**Rohan:** Denominator trap! **λ₀ = 656 nm**, **λ = 689 nm** → **Δλ = 33 nm**. ALWAYS divide by reference **λ₀ = 656** (NEVER 689!): **v = (33 ÷ 656) × 3.0 × 10⁸ = 1.51 × 10⁷ m/s**!",
+     "who": "rohan"
+    },
+    {
+     "id": "cmbr",
+     "start": 503.06,
+     "end": 518.527,
+     "cap": "**Dr Patel:** Reversing expansion puts the **Big Bang** ~**13.8 billion years ago** as an extremely **hot, dense point**. Pillar 2 is **Cosmic Microwave Background Radiation (CMBR)**: early high-energy radiation **stretched and cooled** into faint **microwaves arriving uniformly from EVERY direction**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "pillars",
+     "start": 518.767,
+     "end": 531.375,
+     "cap": "**Joule:** The **Big Bang PREDICTED CMBR** before **Penzias and Wilson** detected it in **1965**! The rival **Steady State** model has no hot origin — so **ONLY Big Bang explains BOTH redshift AND CMBR**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 532.275,
+   "end": 625.167,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 534.075,
+     "end": 541.349,
+     "cap": "**Dr Patel:** Season Finale vault! Four Space Physics memory hooks and six Edexcel 4PH1 examiner traps — lock these in!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 541.589,
+     "end": 563.413,
+     "cap": "**Joule:** **Orbits:** **v = 2πr ÷ T** (**r** from CENTRE, **T** in s) · Comet dive **GPE → KE** = max speed, tail **AWAY**! **Stars:** Sun → Red Giant → **White Dwarf** · Massive → **Supernova** → **Neutron Star / Black Hole**! **HR:** **Blue = HOT**, **Red = COOL** · X-axis **HOT-left → COOL-right**! **Big Bang:** **Redshift** = **Expansion** · **CMBR** = **Hot Beginning**!",
+     "who": "joule"
+    },
+    {
+     "id": "t1",
+     "start": 563.653,
+     "end": 575.195,
+     "cap": "**Mole:** Trap 1: leaving **T** in hours or days, or using altitude instead of **radius from Earth's centre** in **v = 2πr ÷ T**! Convert **km → m** and **T → s**!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 575.435,
+     "end": 583.221,
+     "cap": "**Dr Patel:** Trap 2: saying **our Sun** goes **supernova** or becomes a **black hole**! Sun-mass stars ONLY go **Red Giant → Planetary Nebula → White Dwarf**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 583.461,
+     "end": 590.907,
+     "cap": "**Joule:** Trap 3: the **Bathroom-Tap Colour Trap**! **Blue-white** is HOTTEST (~25,000–30,000 K), **Red** is COOLEST (~3,000 K)!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 591.147,
+     "end": 601.365,
+     "cap": "**Rohan:** Trap 4: reading the **HR x-axis** cold-to-hot! It runs **BACKWARDS** (**HOT left → COOL right**): **Red Giants top-right**, **White Dwarfs bottom-left**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 601.605,
+     "end": 612.763,
+     "cap": "**Cell:** Trap 5: saying **redshift** turns light red, OR dividing **Δλ** by observed **λ** instead of reference **λ₀** in **Δλ ÷ λ₀ = v ÷ c**!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 613.003,
+     "end": 624.267,
+     "cap": "**Dr Patel:** Trap 6: saying **Steady State** explains **CMBR** (**ONLY Big Bang** does!), or calling a **light-year** time — it is a **distance** (~**9.46 × 10¹⁵ m**)!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 625.167,
+   "end": 779.073,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 626.967,
+     "end": 633.089,
+     "cap": "**Joule:** Season Finale Quiz! Five rapid Space Physics questions — shout each answer before the ring closes!",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 633.329,
+     "end": 646.791,
+     "cap": "**Joule:** Question 1: A geostationary satellite orbits at **r = 4.23 × 10⁷ m** from Earth's centre with period **24 hours**. Convert **T** to seconds and find **v**!",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 651.031,
+     "end": 661.228,
+     "cap": "**Rohan:** **T = 24 × 3600 = 8.64 × 10⁴ s**; **v = (2π × 4.23 × 10⁷) ÷ (8.64 × 10⁴) = 3.08 × 10³ m/s** (≈ **3.1 × 10³ m/s**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 661.468,
+     "end": 667.036,
+     "cap": "**Dr Patel:** Question 2: After the main sequence, contrast the final stages of our **Sun** versus a **massive star**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 671.276,
+     "end": 680.577,
+     "cap": "**Mole:** **Sun:** Red Giant → Planetary Nebula → **White Dwarf** (never supernova!). **Massive:** Red Supergiant → **Supernova** → **Neutron Star** or **Black Hole**!",
+     "who": "mole"
+    },
+    {
+     "id": "q3",
+     "start": 680.817,
+     "end": 688.071,
+     "cap": "**Cell:** Question 3: On an **HR diagram**, why are **Red Giants** **top-right** while **White Dwarfs** are **bottom-left**?",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 692.311,
+     "end": 702.06,
+     "cap": "**Rohan:** X-axis runs **HOT-left to COOL-right**! Red Giants are **cool** (right) yet **huge** (top); White Dwarfs are **hot** (left) yet **tiny** (bottom)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 702.3,
+     "end": 714.609,
+     "cap": "**Joule:** Question 4: Lab **λ₀ = 400 nm** shifts to **λ = 420 nm** in a galaxy (**c = 3.0 × 10⁸ m/s**). Find recession speed **v**!",
+     "who": "joule"
+    },
+    {
+     "id": "a4",
+     "start": 718.849,
+     "end": 730.092,
+     "cap": "**Rohan:** **Δλ = 20 nm**; **20 ÷ 400 = 0.05**; **v = 0.05 × 3.0 × 10⁸ = 1.5 × 10⁷ m/s**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 730.332,
+     "end": 736.241,
+     "cap": "**Dr Patel:** Question 5: Name the **TWO** pillars of **Big Bang** evidence, and state which one **Steady State** cannot explain!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 740.481,
+     "end": 750.081,
+     "cap": "**Joule:** **(1) Redshift** of distant galaxies (expansion) AND **(2) CMBR** — uniform microwaves from all directions, explained **ONLY** by the Big Bang!",
+     "who": "joule"
+    },
+    {
+     "id": "outro",
+     "start": 750.321,
+     "end": 758.257,
+     "cap": "**Dr Patel:** That wraps Space Physics — and all 37 episodes of Lab Notes Live! Open **Practise** for Quick check, drills, and AI-marked questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 758.497,
+     "end": 770.679,
+     "cap": "**Joule:** Five out of five, Season Finale trophy unlocked, and ZERO Sun-supernova myths! Returning your **Lab S1 Season Pass**, Rohan — all 37 IGCSE Triple Science topics complete!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 770.919,
+     "end": 777.873,
+     "cap": "**Rohan:** YES! Now I can finally enjoy a nice cool blue shower — wait, a **hot red tap** shower! Physics is **NOT** plumbing!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 779.073
+}

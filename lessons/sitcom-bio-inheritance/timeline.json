@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "No Intentional Mutations",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.153,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.237,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology unzips the helix on **Inheritance & Variation**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.497,
+     "end": 19.719,
+     "cap": "**Rohan:** Check my notes, Dr Patel! A gene is a chromosome made of amino acids, three sons mean 87.5% chance of a girl next, and bacteria choose to mutate!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 19.979,
+     "end": 23.349,
+     "cap": "**Dr Patel:** Zero out of three, Rohan. Classic genetics red alert!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 23.609,
+     "end": 33.508,
+     "cap": "**Cell:** DNA is built of **nucleotides**, NEVER amino acids! A **gene** is transcribed to **mRNA** in the nucleus and translated at a **ribosome**!",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 33.768,
+     "end": 43.389,
+     "cap": "**Mole:** Sperm cells do NOT check family photo albums! Every pregnancy is an **independent 50% event** — half carry **X**, half carry **Y**!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 43.649,
+     "end": 51.884,
+     "cap": "**Joule:** And stamp this across Lab S1: **NO INTENTIONAL MUTATIONS!** Mutations are **random** — selection only filters existing variation!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 52.144,
+     "end": 56.453,
+     "cap": "**LAB NOTES LIVE** — Episode 13: No Intentional Mutations.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "dnaprotein",
+   "title": "DNA, genes & protein synthesis",
+   "short": "DNA & proteins",
+   "card": true,
+   "start": 58.153,
+   "end": 164.259,
+   "lines": [
+    {
+     "id": "dna",
+     "start": 59.953,
+     "end": 73.287,
+     "cap": "**Dr Patel:** **DNA** (deoxyribonucleic acid) is a **double helix** of two nucleotide strands — sugar, phosphate, and base — held by hydrogen bonds via **complementary base pairing**: **A–T** and **C–G**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "gene",
+     "start": 73.547,
+     "end": 90.933,
+     "cap": "**Cell:** DNA coils into **chromosomes** in the nucleus. A **gene** is a DNA length coding for one **protein**. Body cells are **diploid (2n = 46)**; gametes are **haploid (n = 23)**. Gene versions are **alleles**: **homozygous** (same) or **heterozygous** (different).",
+     "who": "cell"
+    },
+    {
+     "id": "rna",
+     "start": 91.193,
+     "end": 102.671,
+     "cap": "**Mole:** DNA stays inside the nucleus, so cells photocopy one gene onto **RNA** — **single-stranded**, ribose sugar, replacing Thymine with **Uracil (U)** so **A pairs with U**!",
+     "who": "mole"
+    },
+    {
+     "id": "transc",
+     "start": 102.931,
+     "end": 119.528,
+     "cap": "**Cell:** Stage 1 — **transcription** (nucleus): DNA unzips, a **template strand** pairs with RNA bases (**A→U, T→A, C→G, G→C**), and **mRNA** forms — copying **TAC GGA CTT** into **AUG CCU GAA**, exiting via a **nuclear pore**!",
+     "who": "cell"
+    },
+    {
+     "id": "transl",
+     "start": 119.788,
+     "end": 132.673,
+     "cap": "**Rohan:** Stage 2 — **translation** (ribosome): mRNA is read in 3-base **codons**. **tRNA** molecules with matching **anticodons** (**UAC, GGA, CUU**) dock and link amino acids (**Met–Pro–Glu**) into a **polypeptide**!",
+     "who": "rohan"
+    },
+    {
+     "id": "trnapit",
+     "start": 132.933,
+     "end": 146.715,
+     "cap": "**Dr Patel:** NEVER write that amino acids pair with codons — **tRNA anticodons** pair with mRNA codons; tRNA **carries** the amino acid! Order: Trans**C**ription (nucleus) before Trans**L**ation (ribosome)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mut",
+     "start": 146.975,
+     "end": 163.359,
+     "cap": "**Cell:** A base change can alter a codon, swap an amino acid, and warp an enzyme's **3D active site**! Yet most mutations have **zero effect** — in **non-coding DNA** or silent codons (64 codons for 20 amino acids).",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "division",
+   "title": "Mitosis vs meiosis",
+   "short": "Mitosis & meiosis",
+   "card": true,
+   "start": 164.259,
+   "end": 243.651,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 166.059,
+     "end": 175.189,
+     "cap": "**Dr Patel:** Two types of cell division do totally different jobs. Remember: **diploid (2n = 46)** means two sets of chromosomes; **haploid (n = 23)** means one set.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mito",
+     "start": 175.449,
+     "end": 188.1,
+     "cap": "**Cell:** **Mitosis** copies DNA once and divides **ONCE** to make **2 genetically identical diploid (46)** daughter cells — same alleles, same chromosome number — used for **growth**, **repair**, and **asexual reproduction**.",
+     "who": "cell"
+    },
+    {
+     "id": "meio",
+     "start": 188.36,
+     "end": 201.075,
+     "cap": "**Dr Patel:** **Meiosis** is a **reduction division** strictly for making **gametes** (sex cells). **TWO** divisions separate homologous pairs (**2n → n**), then chromatids — producing **4 genetically different haploid (23)** gametes!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "vary",
+     "start": 201.335,
+     "end": 215.201,
+     "cap": "**Cell:** Meiosis shuffles genes two ways: **crossing over** swaps DNA segments between homologous chromosomes, and **independent assortment** randomly aligns pairs at the equator for unique maternal-paternal mixes!",
+     "who": "cell"
+    },
+    {
+     "id": "fert",
+     "start": 215.461,
+     "end": 229.797,
+     "cap": "**Rohan:** Keeping gametes haploid is essential! At **fertilisation**, sperm (**23**) plus egg (**23**) restore a diploid **zygote** (**46**). With 46 in gametes, generations would explode to **92**, then **184**!",
+     "who": "rohan"
+    },
+    {
+     "id": "summary",
+     "start": 230.057,
+     "end": 242.751,
+     "cap": "**Joule:** Lock it in: **Mitosis = 1 division → 2 identical diploid clones (46)**. **Meiosis = 2 divisions → 4 varied haploid gametes (23)** — raw material for natural selection!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "punnett",
+   "title": "Punnett squares & sex determination",
+   "short": "Punnett & XX/XY",
+   "card": true,
+   "start": 243.651,
+   "end": 345.468,
+   "lines": [
+    {
+     "id": "vocab",
+     "start": 245.451,
+     "end": 258.037,
+     "cap": "**Dr Patel:** Key terms! A **dominant** allele (capital) shows in the **phenotype** (observable trait) with one copy; **recessive** (lower-case) needs two copies. **Genotype** is the allele pair: **homozygous** (BB, bb) or **heterozygous** (Bb).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "back",
+     "start": 258.297,
+     "end": 271.311,
+     "cap": "**Rohan:** Black fur (**B**) dominates white (**b**). Black × white (**bb**) gives **ALL** black pups — so the black parent MUST be homozygous **BB** (not Bb!), making all F1 offspring **Bb**!",
+     "who": "rohan"
+    },
+    {
+     "id": "grid1",
+     "start": 271.571,
+     "end": 282.493,
+     "cap": "**Mole:** Now cross **Bb × Bb** using the exam chain: **Parents** → **Gametes** (B, b each) → **2×2 Punnett square** → **Phenotypes** → **Ratio or Probability**!",
+     "who": "mole"
+    },
+    {
+     "id": "grid2",
+     "start": 282.753,
+     "end": 301.036,
+     "cap": "**Mole:** The four boxes give **BB, Bb, Bb, bb**! **Genotype ratio = 1 BB : 2 Bb : 1 bb** (**1:2:1**); **phenotype ratio = 3 black : 1 white** (**3:1**); white (**bb**) probability = **1/4 = 25%** — just like peas **Rr × Rr** (**3 round : 1 wrinkled**)!",
+     "who": "mole"
+    },
+    {
+     "id": "test",
+     "start": 301.296,
+     "end": 314.843,
+     "cap": "**Dr Patel:** To test if a black individual is **BB** or **Bb**, run a **test cross** with recessive **bb**: **Bb × bb** gives **Bb, Bb, bb, bb** — a **1:1** ratio (**50% black, 50% white**). Any white pup proves heterozygosity!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sex1",
+     "start": 315.103,
+     "end": 330.889,
+     "cap": "**Cell:** Human **sex determination** uses pair 23: females **XX**, males **XY** (Y triggers male development). Mother's eggs all carry **X**; father's sperm carry half **X**, half **Y** — so **the father determines the child's sex**!",
+     "who": "cell"
+    },
+    {
+     "id": "fallacy",
+     "start": 331.149,
+     "end": 344.568,
+     "cap": "**Dr Patel:** **XX × XY** gives **XX, XX, XY, XY** — **1:1**, or **50% girl, 50% boy**. Even after **three sons**, each pregnancy is **independent**: baby four is STILL **50%**, NEVER 87.5%!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "codom",
+   "title": "Codominance, X-linkage & pedigrees",
+   "short": "Blood & X-linkage",
+   "card": true,
+   "start": 345.468,
+   "end": 434.055,
+   "lines": [
+    {
+     "id": "codom",
+     "start": 347.268,
+     "end": 357.359,
+     "cap": "**Dr Patel:** In **codominance**, BOTH alleles are expressed in the heterozygote — neither masks the other! Like snapdragons **CᴿCᵂ** (pink) or **sickle-cell trait** (**HbᴬHbˢ**), making BOTH normal and abnormal haemoglobin!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "abo",
+     "start": 357.619,
+     "end": 375.261,
+     "cap": "**Cell:** **ABO blood groups** have three alleles: codominant **Iᴬ** (antigen A) and **Iᴮ** (antigen B), both dominant over recessive **Iᴼ** (or **i**, no antigen). **IᴬIᴬ/IᴬIᴼ = A**, **IᴮIᴮ/IᴮIᴼ = B**, **IᴬIᴮ = AB**, and **IᴼIᴼ = O**!",
+     "who": "cell"
+    },
+    {
+     "id": "abocross",
+     "start": 375.521,
+     "end": 393.484,
+     "cap": "**Mole:** Surprise 4-mark cross! Group A (**IᴬIᴼ**) × Group B (**IᴮIᴼ**) gives **IᴬIᴮ** (AB), **IᴬIᴼ** (A), **IᴮIᴼ** (B), and **IᴼIᴼ** — **25%** (**1/4**) **Group O**! Whereas **AB (IᴬIᴮ) × O (IᴼIᴼ)** gives ONLY **50% A** or **50% B** — zero O!",
+     "who": "mole"
+    },
+    {
+     "id": "xlink",
+     "start": 393.744,
+     "end": 406.139,
+     "cap": "**Dr Patel:** In **X-linked recessive** traits (**colour blindness Xⁿ**, **haemophilia Xʰ**), the larger **X** carries genes missing on **Y**. Males (**XY**) have one X so CANNOT be carriers; females (**XᴴXʰ**) can be **carriers**. ALWAYS write alleles on **X**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "haem",
+     "start": 406.399,
+     "end": 419.455,
+     "cap": "**Rohan:** Haemophilia cross: carrier **XᴴXʰ** × unaffected **XᴴY** gives **XᴴXᴴ**, **XᴴXʰ**, **XᴴY**, **XʰY** — **0%** of daughters affected, **50% of sons** (25% of all children) affected!",
+     "who": "rohan"
+    },
+    {
+     "id": "pedigree",
+     "start": 419.715,
+     "end": 433.155,
+     "cap": "**Cell:** **Pedigree charts**: **circles** = female, **squares** = male, **shaded** = affected. Golden rule: **two unaffected parents** with an **affected child** MUST be **recessive** (both carriers)! Mostly males hints X-linked!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "evolution",
+   "title": "Variation, natural selection & GM",
+   "short": "Selection & GM",
+   "card": true,
+   "start": 434.055,
+   "end": 562.308,
+   "lines": [
+    {
+     "id": "vary",
+     "start": 435.855,
+     "end": 448.548,
+     "cap": "**Dr Patel:** **Continuous variation** (height, leaf length) gives a **bell curve** — controlled by **many genes AND environment**. **Discontinuous variation** (**ABO blood group**) gives distinct **bars** — **one or few genes**, little environment.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mutagens",
+     "start": 448.808,
+     "end": 467.155,
+     "cap": "**Mole:** A **mutation** is a random DNA change: **gene** (sickle-cell **Hbˢ**) or **chromosomal** (**Down's syndrome**: three chromosome 21s). **Mutagens** (**ionising radiation**, **tobacco tar**) can cause **cancer**, yet **ONLY gamete mutations are inherited**!",
+     "who": "mole"
+    },
+    {
+     "id": "darwin",
+     "start": 467.415,
+     "end": 484.119,
+     "cap": "**Dr Patel:** **Evolution** shifts **allele frequency** over generations (Darwin, 1859). Five **natural selection** steps: **1. Random mutation → 2. Variation → 3. Selection pressure → 4. Better-adapted survive & reproduce → 5. Alleles pass on, frequency rises!**",
+     "who": "dr_patel"
+    },
+    {
+     "id": "abx",
+     "start": 484.379,
+     "end": 498.139,
+     "cap": "**Joule:** **Antibiotic-resistant bacteria**: a pre-existing **random mutation** gives resistance; the antibiotic (**selection pressure**) kills sensitive cells; resistant bacteria survive, divide rapidly, and spread the allele. **NO INTENTIONAL MUTATIONS!**",
+     "who": "joule"
+    },
+    {
+     "id": "moth",
+     "start": 498.399,
+     "end": 510.665,
+     "cap": "**Cell:** **Peppered moths (Biston betularia)**: pale moths hid on clean lichen bark; soot blackened bark so **dark (melanic) moths** evaded birds and bred — then clean-air laws let pale moths recover!",
+     "who": "cell"
+    },
+    {
+     "id": "selbreed",
+     "start": 510.925,
+     "end": 523.384,
+     "cap": "**Rohan:** **Selective breeding** (artificial selection) puts **humans** in charge instead of nature — picking high-yield crops, milky cattle, or dogs over generations. It is slow, stays within one species, and lowers diversity!",
+     "who": "rohan"
+    },
+    {
+     "id": "gm",
+     "start": 523.644,
+     "end": 543.313,
+     "cap": "**Mole:** **Genetic modification (GM)** moves genes across species! **Human insulin**: 1. Cut gene with **restriction enzyme**. 2. Cut bacterial **plasmid vector** with SAME enzyme. 3. Join with **DNA ligase** (**recombinant DNA**). 4. Grow in **fermenters**!",
+     "who": "mole"
+    },
+    {
+     "id": "clone",
+     "start": 543.573,
+     "end": 561.408,
+     "cap": "**Dr Patel:** GM also yields pest-resistant crops and **golden rice** (weigh benefits vs ecological/ethical risks). **Cloning** — plant **cuttings / tissue culture**, animal **nuclear transfer** (**Dolly, 1996**) — gives identical copies, but **low variation** risks one disease wiping them out!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 562.308,
+   "end": 660.225,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 564.108,
+     "end": 570.124,
+     "cap": "**Dr Patel:** Four high-yield memory hooks and six Edexcel 4BI1 examiner traps — guard every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 570.384,
+     "end": 588.368,
+     "cap": "**Rohan:** **C before L** (TransCription → TransLation). **2 Diploid (46) vs 4 Haploid (23)**. **Hidden Iᴼ = 25% O** and **XX × XY = ALWAYS 50%**. **Blood = Genes Only; Height = Genes + Diet** plus the **5-step selection chain**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 588.628,
+     "end": 599.892,
+     "cap": "**Cell:** Trap 1: calling a gene a chromosome made of amino acids. Zero marks! A **gene** is a **section of DNA** (nucleotides) coding for a **specific protein**!",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 600.152,
+     "end": 609.667,
+     "cap": "**Dr Patel:** Trap 2: saying amino acids pair with mRNA codons! **tRNA anticodons** pair with mRNA codons; tRNA **carries** the amino acid!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 609.927,
+     "end": 623.367,
+     "cap": "**Cell:** Trap 3: mixing up **mitosis** and **meiosis**! Mitosis = **1 division → 2 identical diploid (46)** cells; meiosis = **2 divisions → 4 varied haploid (23)** gametes!",
+     "who": "cell"
+    },
+    {
+     "id": "t4",
+     "start": 623.627,
+     "end": 634.613,
+     "cap": "**Mole:** Trap 4: the **gambler's fallacy** on sex! Three sons do NOT mean 87.5% girl next — every pregnancy is **independent: ALWAYS 50%**!",
+     "who": "mole"
+    },
+    {
+     "id": "t5",
+     "start": 634.873,
+     "end": 647.844,
+     "cap": "**Rohan:** Trap 5: forgetting **BB** vs **Bb**, or dropping **X** on sex-linked crosses! Write **XᴴXʰ** and **XʰY**, and check **sons only (50%)** vs **all children (25%)**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 648.104,
+     "end": 659.325,
+     "cap": "**Joule:** Trap 6: saying bacteria **choose to mutate** or antibiotics **cause mutations**! Random mutation comes **first**; antibiotic is only the **selection pressure** — **NO INTENTIONAL MUTATIONS!**",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 660.225,
+   "end": 800.76,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 662.025,
+     "end": 667.7,
+     "cap": "**Rohan:** Five rapid Genetics questions! Say each answer out loud before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 667.96,
+     "end": 677.923,
+     "cap": "**Cell:** Question 1: DNA template reads **TAC GGA CTT**. What complementary **mRNA** sequence forms during transcription?",
+     "who": "cell"
+    },
+    {
+     "id": "a1",
+     "start": 682.183,
+     "end": 690.055,
+     "cap": "**Cell:** **AUG CCU GAA** — RNA uses **Uracil (U)** instead of Thymine, so DNA A pairs with **U**!",
+     "who": "cell"
+    },
+    {
+     "id": "q2",
+     "start": 690.315,
+     "end": 698.016,
+     "cap": "**Dr Patel:** Question 2: Starting from **46 chromosomes**, how many cells and chromosomes per cell result from **mitosis** versus **meiosis**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 702.276,
+     "end": 710.276,
+     "cap": "**Rohan:** **Mitosis:** **2** identical diploid cells (**46** each). **Meiosis:** **4** varied haploid gametes (**23** each)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 710.536,
+     "end": 721.075,
+     "cap": "**Mole:** Question 3: Cross **Bb × Bb** (black dominant over white). Give the **genotype ratio**, **phenotype ratio**, and chance of white (**bb**)!",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 725.335,
+     "end": 733.569,
+     "cap": "**Mole:** Genotype **1 BB : 2 Bb : 1 bb** (**1:2:1**); phenotype **3 black : 1 white** (**3:1**); white (**bb**) = **1/4 = 25%**!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 733.829,
+     "end": 741.211,
+     "cap": "**Dr Patel:** Question 4: Can Blood Group **A** and **B** parents have a **Group O** baby — and after three sons, what is the chance baby four is a girl?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 745.471,
+     "end": 754.623,
+     "cap": "**Rohan:** **Yes** — if **IᴬIᴼ × IᴮIᴼ**, **25%** chance of **IᴼIᴼ** (Group O)! And baby four is STILL **50%** girl — independent event!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 754.883,
+     "end": 764.077,
+     "cap": "**Joule:** Question 5: Name the two enzymes used to insert the insulin gene into a plasmid, and explain why bacteria NEVER 'choose' antibiotic resistance!",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 768.337,
+     "end": 778.001,
+     "cap": "**Joule:** **Restriction enzyme** cuts; **DNA ligase** joins! Resistance starts from **random pre-existing mutations** — the antibiotic is only the **selection pressure**!",
+     "who": "joule"
+    },
+    {
+     "id": "outro",
+     "start": 778.261,
+     "end": 784.064,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 784.324,
+     "end": 792.58,
+     "cap": "**Cell:** Five out of five, Rohan! Zero photo-album sperm, zero intentional mutations — welcome to the Grade-9 Gene Pool!",
+     "who": "cell"
+    },
+    {
+     "id": "sting2",
+     "start": 792.84,
+     "end": 799.56,
+     "cap": "**Rohan:** YES! My brain literally chose to mutate for— wait, NO! **Zero intentional mutations**, just pure revision!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 800.76
+}

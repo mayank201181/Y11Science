@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Hot-Pink Titrations",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.169,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.323,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 hits **Acids, Bases & Salts** — burettes clamped and funnels ready!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.573,
+     "end": 18.727,
+     "cap": "**Rohan:** Check my plan! Copper in sulfuric acid, universal indicator for titrations, ethanoic acid is more dilute than HCl, and boil crystals dry!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 18.977,
+     "end": 25.868,
+     "cap": "**Dr Patel:** Zero out of four! Hand over that rainbow burette and copper strip — you will retire before copper reacts with dilute acid!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 26.118,
+     "end": 36.678,
+     "cap": "**Mole:** My ions! Acids donate **H⁺** protons, bases catch them, and every salt needs the right prep route: excess base, titration, or precipitation!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 36.928,
+     "end": 44.629,
+     "cap": "**Joule:** Watch the numbers! Every **pH** drop multiplies **H⁺** by **ten**, while free ion count drives electrical conductivity!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 44.879,
+     "end": 54.351,
+     "cap": "**Cell:** Biology lives here too! Stomach **HCl** sits near **pH 1–2**, while human blood stays buffered at **pH 7.4**!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 54.601,
+     "end": 58.569,
+     "cap": "**LAB NOTES LIVE** — Episode 23: Hot-Pink Titrations.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ph",
+   "title": "Ions, the pH ladder & indicators",
+   "short": "Ions & pH",
+   "card": true,
+   "start": 60.169,
+   "end": 154.027,
+   "lines": [
+    {
+     "id": "ions",
+     "start": 61.969,
+     "end": 72.721,
+     "cap": "**Dr Patel:** Never say 'sour'! **Acids** form **H⁺(aq)** in water (**HCl, H₂SO₄, HNO₃**); **alkalis** form **OH⁻(aq)** (**NaOH, KOH, Ca(OH)₂, NH₃(aq)**)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "venn",
+     "start": 72.971,
+     "end": 84.833,
+     "cap": "**Mole:** Subset rule! **Bases** neutralise acids (oxides, hydroxides, ammonia); **alkalis** are **SOLUBLE** bases. Insoluble **CuO** is a base only; **NH₃(aq)** is the sole metal-free alkali!",
+     "who": "mole"
+    },
+    {
+     "id": "bronsted",
+     "start": 85.083,
+     "end": 96.965,
+     "cap": "**Mole:** **Brønsted–Lowry** proton baseball: **acids are proton (H⁺) donors**, **bases are proton acceptors**! In **NH₃ + H₂O ⇌ NH₄⁺ + OH⁻**, water donates **H⁺** (acid) and ammonia catches **H⁺** (base)!",
+     "who": "mole"
+    },
+    {
+     "id": "phscale",
+     "start": 97.215,
+     "end": 106.666,
+     "cap": "**Dr Patel:** The **pH scale** runs **0–14**: **pH < 7** acidic (**HCl**, lemon, rain), **pH = 7** neutral (water), **pH > 7** alkaline (blood **7.4**, **NH₃**, **NaOH**).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "phlog",
+     "start": 106.916,
+     "end": 117.604,
+     "cap": "**Joule:** **Logarithmic** scale — each pH drop multiplies **[H⁺] by 10**! **pH 5 → 3** is **10² = 100×**; acid rain (**pH 4**) has **10³ = 1,000×** the **H⁺** of pure water (**pH 7**)!",
+     "who": "joule"
+    },
+    {
+     "id": "ind3",
+     "start": 117.854,
+     "end": 131.401,
+     "cap": "**Mole:** Three sharp **indicators**! **Litmus**: **red** acid / **blue** alkali. **Phenolphthalein**: **colourless** acid / **pink** alkali (titration star!). **Methyl orange**: **red** acid / **yellow** alkali (~pH 4 orange)!",
+     "who": "mole"
+    },
+    {
+     "id": "ui",
+     "start": 131.651,
+     "end": 140.824,
+     "cap": "**Dr Patel:** **Universal indicator** spans red-orange (**1–3**), yellow (**4–6**), green (**7**), blue (**8–10**), purple (**11–14**) to estimate pH — STAMP IT: **NEVER use it in titrations** (no sharp endpoint)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "meter",
+     "start": 141.074,
+     "end": 153.127,
+     "cap": "**Rohan:** Locked! Litmus tests acid or alkali, phenolphthalein or methyl orange nails titration endpoints, universal indicator estimates pH, and a **pH meter** reads exact values!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "strength",
+   "title": "Strong vs weak & concentration",
+   "short": "Strong vs weak",
+   "card": true,
+   "start": 154.027,
+   "end": 243.241,
+   "lines": [
+    {
+     "id": "strdef",
+     "start": 155.827,
+     "end": 165.278,
+     "cap": "**Dr Patel:** **Strength** means **degree of dissociation (ionisation)** — the fraction of acid molecules splitting into ions in water — NEVER corrosiveness or concentration!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "strongbk",
+     "start": 165.528,
+     "end": 178.136,
+     "cap": "**Mole:** Left beaker: **strong acids** (**HCl, H₂SO₄, HNO₃**) are **completely dissociated**. Write a **one-way arrow**: **HCl(aq) → H⁺(aq) + Cl⁻(aq)** — 100% split!",
+     "who": "mole"
+    },
+    {
+     "id": "weakbk",
+     "start": 178.386,
+     "end": 191.954,
+     "cap": "**Mole:** Right beaker: **weak acids** (**CH₃COOH** ethanoic, **H₂CO₃** carbonic) are **partially dissociated**. Write **⇌**: **CH₃COOH ⇌ CH₃COO⁻ + H⁺** — equilibrium lies heavily left!",
+     "who": "mole"
+    },
+    {
+     "id": "grid",
+     "start": 192.204,
+     "end": 204.001,
+     "cap": "**Dr Patel:** **Concentration** is separate: **moles per dm³**! So you can have **dilute strong acid** (**0.01 mol/dm³ HCl**) OR **concentrated weak acid** (glacial **CH₃COOH**)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "equalc",
+     "start": 204.251,
+     "end": 217.585,
+     "cap": "**Rohan:** Equal **1.0 mol/dm³** test: **HCl** gives **[H⁺] ≈ 1.0** (**pH ≈ 0**), whereas **CH₃COOH** splits only **~0.4%** (**pH ≈ 2.4**)! Same concentration, different pH!",
+     "who": "rohan"
+    },
+    {
+     "id": "cond",
+     "start": 217.835,
+     "end": 227.904,
+     "cap": "**Joule:** Electrical **conductivity** counts **free mobile ions**! At **0.1 mol/dm³**, fully ionised **HCl** lights my bulb bright while **CH₃COOH** barely glows!",
+     "who": "joule"
+    },
+    {
+     "id": "mgtrap",
+     "start": 228.154,
+     "end": 242.341,
+     "cap": "**Mole:** Magnesium trap! Equal **HCl** and **CH₃COOH**: **HCl** fizzes **faster** at first (higher instant **[H⁺]**), YET both react with the **SAME total mass of Mg** as equilibrium shifts right!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "reactions",
+   "title": "4 acid reactions & neutralisation",
+   "short": "Acid reactions",
+   "card": true,
+   "start": 243.241,
+   "end": 357.152,
+   "lines": [
+    {
+     "id": "saltdef",
+     "start": 245.041,
+     "end": 256.155,
+     "cap": "**Dr Patel:** Every **salt** forms when an acid's **H⁺** is replaced by a **metal or ammonium ion**: **HCl → chloride**, **H₂SO₄ → sulfate**, **HNO₃ → nitrate**, **H₃PO₄ → phosphate**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "door1",
+     "start": 256.405,
+     "end": 271.595,
+     "cap": "**Mole:** Door 1: **Acid + Metal → Salt + H₂**! **Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)** (Mg²⁺, never MgCl!) and **Zn + H₂SO₄ → ZnSO₄ + H₂**. Lit splint → **squeaky pop**!",
+     "who": "mole"
+    },
+    {
+     "id": "cutrap",
+     "start": 271.845,
+     "end": 282.426,
+     "cap": "**Dr Patel:** Only metals **above hydrogen** displace **H₂**. **Copper lies below hydrogen** — ZERO reaction with dilute acid! Make copper sulfate from **CuO** or **CuCO₃** instead!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "door2",
+     "start": 282.676,
+     "end": 300.041,
+     "cap": "**Mole:** Door 2: **Acid + Base/Alkali → Salt + Water**! **NaOH + HCl → NaCl + H₂O**, **CuO + H₂SO₄ → CuSO₄ + H₂O**, and antacid **Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O**!",
+     "who": "mole"
+    },
+    {
+     "id": "ionic",
+     "start": 300.291,
+     "end": 313.689,
+     "cap": "**Joule:** Cancel unchanged **spectator ions** (**Na⁺, Cl⁻**) and EVERY strong-acid neutralisation reduces to one universal ionic equation: **H⁺(aq) + OH⁻(aq) → H₂O(l)**!",
+     "who": "joule"
+    },
+    {
+     "id": "door3",
+     "start": 313.939,
+     "end": 330.429,
+     "cap": "**Mole:** Door 3: **Acid + Carbonate → Salt + Water + CO₂**! **CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂** and **Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂**. **CO₂** turns **limewater milky**!",
+     "who": "mole"
+    },
+    {
+     "id": "door4",
+     "start": 330.679,
+     "end": 344.034,
+     "cap": "**Cell:** Door 4 feeds crops! **Acid + Ammonia → Ammonium Salt ONLY** (no water!): **NH₃ + HCl → NH₄Cl**, **2NH₃ + H₂SO₄ → (NH₄)₂SO₄**, **NH₃ + HNO₃ → NH₄NO₃** — fertilisers!",
+     "who": "cell"
+    },
+    {
+     "id": "naming",
+     "start": 344.284,
+     "end": 356.252,
+     "cap": "**Rohan:** Four doors locked! Metal gives **H₂**, base gives **water**, carbonate adds **CO₂** (never H₂!), ammonia gives **salt only** — plus state symbols **(s), (l), (g), (aq)**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "oxides",
+   "title": "Oxides & gas tests",
+   "short": "Oxides & gases",
+   "card": true,
+   "start": 357.152,
+   "end": 445.469,
+   "lines": [
+    {
+     "id": "oxintro",
+     "start": 358.952,
+     "end": 366.888,
+     "cap": "**Dr Patel:** Oxides fall into four classes — **acidic**, **basic**, **amphoteric**, or **neutral** — predicted by where the element sits on the Periodic Table!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "acidbas",
+     "start": 367.138,
+     "end": 384.141,
+     "cap": "**Mole:** Non-metals form **acidic oxides** (**CO₂, SO₂, SO₃**) reacting with alkalis: **CO₂ + 2NaOH → Na₂CO₃ + H₂O**. Metals form **basic oxides** (**CuO, MgO, Na₂O**) reacting with acids!",
+     "who": "mole"
+    },
+    {
+     "id": "amph",
+     "start": 384.391,
+     "end": 400.22,
+     "cap": "**Dr Patel:** **Amphoteric oxides** react with **BOTH acids AND alkalis** — memorise **ZnO** and **Al₂O₃**! **ZnO + 2NaOH → Na₂ZnO₂ + H₂O**; **Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O** and **Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "neutral",
+     "start": 400.47,
+     "end": 413.419,
+     "cap": "**Rohan:** **Neutral oxides** react with **neither** acids nor alkalis: **CO, H₂O, and NO**! Trap alert: carbon monoxide (**CO**) is a non-metal oxide yet **NEUTRAL**, never acidic!",
+     "who": "rohan"
+    },
+    {
+     "id": "gas1",
+     "start": 413.669,
+     "end": 425.04,
+     "cap": "**Joule:** Gas tests part 1! **H₂**: **lit splint** → **squeaky pop**. **O₂**: **glowing splint** → **relights** (never mix them!). **CO₂**: bubble through **limewater** → turns **milky**!",
+     "who": "joule"
+    },
+    {
+     "id": "gas2",
+     "start": 425.29,
+     "end": 436.874,
+     "cap": "**Mole:** Damp-litmus tests! **Ammonia (NH₃)** is pungent and alkaline: turns **damp red litmus blue**. **Chlorine (Cl₂)** is yellow-green: turns **damp blue litmus red, THEN bleaches white**!",
+     "who": "mole"
+    },
+    {
+     "id": "cltrap",
+     "start": 437.124,
+     "end": 444.569,
+     "cap": "**Dr Patel:** Distinguish **Cl₂** from **CO₂**! Both acidic gases turn damp blue litmus red — ONLY **chlorine bleaches** it white!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "salts",
+   "title": "Salt prep, solubility & hydrates",
+   "short": "Salt preparation",
+   "card": true,
+   "start": 445.469,
+   "end": 555.007,
+   "lines": [
+    {
+     "id": "solrules",
+     "start": 447.269,
+     "end": 463.973,
+     "cap": "**Mole:** **Solubility rules**! ALWAYS soluble: **ALL nitrates** + **SNAP** (**Na⁺, K⁺, NH₄⁺**). **Chlorides** except **AgCl, PbCl₂**. **Sulfates** except **BaSO₄, PbSO₄, CaSO₄**. **Carbonates & hydroxides** insoluble except **SNAP**!",
+     "who": "mole"
+    },
+    {
+     "id": "route1",
+     "start": 464.223,
+     "end": 475.743,
+     "cap": "**Dr Patel:** **Route 1 — Excess Base + Acid** (**CuO + H₂SO₄ → CuSO₄ + H₂O**): warm acid → add **excess CuO** → **filter** off **residue**, keep blue **filtrate** → heat to **crystallisation point**, cool & **pat dry**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "excess",
+     "start": 475.993,
+     "end": 488.26,
+     "cap": "**Mole:** Why? **Excess** solid consumes **all acid** (zero acid contamination!). Stop at **crystallisation point** and dry below **40 °C** — NEVER boil hydrated crystals to dryness!",
+     "who": "mole"
+    },
+    {
+     "id": "route2",
+     "start": 488.51,
+     "end": 500.435,
+     "cap": "**Dr Patel:** **Route 2 — Titration** (soluble **SNAP** salts: **NaOH + HCl** or **KOH + HNO₃**): cannot filter soluble alkali! **Titrate** with **phenolphthalein** for exact titre → **repeat WITHOUT indicator** → crystallise!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "rinse",
+     "start": 500.685,
+     "end": 511.032,
+     "cap": "**Joule:** Burettes read to **±0.05 cm³** with a drop-by-drop tap! Rinse the **pipette** with its **solution** (water dilutes it); rinse the **conical flask** with **distilled water** — moles inside stay unchanged!",
+     "who": "joule"
+    },
+    {
+     "id": "route3",
+     "start": 511.282,
+     "end": 524.594,
+     "cap": "**Mole:** **Route 3 — Precipitation** (**insoluble** salts)! Mix two soluble solutions: **BaCl₂ + Na₂SO₄ → BaSO₄(s)**, white **AgCl(s)**, or yellow **PbI₂(s)** (**Pb(NO₃)₂ + 2KI**) → **filter**, **wash with distilled water**, dry!",
+     "who": "mole"
+    },
+    {
+     "id": "hydrate",
+     "start": 524.844,
+     "end": 537.793,
+     "cap": "**Dr Patel:** **Water of crystallisation** is fixed lattice water (**CuSO₄·5H₂O** blue, **MgSO₄·7H₂O**, **Na₂CO₃·10H₂O**). Heat drives it off (**⇌ CuSO₄ white**); water turns **white → blue** (test for water; **CoCl₂**: blue → pink)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "calc",
+     "start": 538.043,
+     "end": 554.107,
+     "cap": "**Rohan:** Hydrate maths! **2.50 g** blue crystals → **1.60 g** white **CuSO₄** (**0.90 g H₂O** lost)! **0.90 ÷ 18 = 0.050 mol H₂O**; **1.60 ÷ 160 = 0.010 mol CuSO₄** → **5 : 1** → **CuSO₄·5H₂O**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 555.007,
+   "end": 645.815,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 556.807,
+     "end": 562.546,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 traps — lock these in to guard every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 562.796,
+     "end": 578.945,
+     "cap": "**Rohan:** **Acid = H⁺ donor / Base = catcher** (**H⁺ + OH⁻ → H₂O**)! **Strength (→ vs ⇌) ≠ Conc**! **3 Routes: Excess Base · Titration (SNAP) · Precipitation**! **Burette ±0.05 · Pipette = Solution · Flask = Distilled H₂O**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 579.195,
+     "end": 589.307,
+     "cap": "**Mole:** Trap 1: adding **copper metal** to dilute **H₂SO₄**! Copper sits **below hydrogen** — ZERO reaction! Use insoluble **CuO** or **CuCO₃**!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 589.557,
+     "end": 598.155,
+     "cap": "**Dr Patel:** Trap 2: using **universal indicator** in titrations, or skipping the **dye-free repeat**! Use **phenolphthalein** or **methyl orange**, then repeat without indicator!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 598.405,
+     "end": 609.498,
+     "cap": "**Joule:** Trap 3: confusing **strong/weak** with **conc/dilute**, or treating pH linearly! Each pH drop is **×10**: **pH 5 → 3** is **100×**, NOT 2×!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 609.748,
+     "end": 625.321,
+     "cap": "**Rohan:** Trap 4: writing **MgCl** instead of **MgCl₂**, dropping state symbols, or calling **CO** acidic — **CO, H₂O, NO** are **neutral**; **ZnO, Al₂O₃** are **amphoteric**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 625.571,
+     "end": 635.129,
+     "cap": "**Mole:** Trap 5: boiling hydrated crystals to **dryness** (loses **·5H₂O**!) or skipping **washing precipitates with distilled water**!",
+     "who": "mole"
+    },
+    {
+     "id": "t6",
+     "start": 635.379,
+     "end": 644.915,
+     "cap": "**Cell:** Trap 6: swapping **lit splint** (**H₂** pop) with **glowing splint** (**O₂** relights), or forgetting **Cl₂** must **bleach** damp blue litmus white!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 645.815,
+   "end": 789.014,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 647.615,
+     "end": 653.929,
+     "cap": "**Rohan:** Five rapid Acids, Bases & Salts questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 654.179,
+     "end": 664.227,
+     "cap": "**Joule:** Question 1: Solution X is **pH 2**, Solution Y is **pH 5**. How many times greater is **[H⁺]** in X — and why NEVER titrate with universal indicator?",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 668.477,
+     "end": 675.795,
+     "cap": "**Joule:** **1,000×** greater (**10³**)! Universal indicator gives a **gradual rainbow** with **no sharp single-drop endpoint**!",
+     "who": "joule"
+    },
+    {
+     "id": "q2",
+     "start": 676.045,
+     "end": 683.49,
+     "cap": "**Dr Patel:** Question 2: Equal **1.0 mol/dm³ HCl** and **CH₃COOH**: which has the **lower pH**, and why in terms of **ions**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 687.74,
+     "end": 697.404,
+     "cap": "**Rohan:** **HCl** — a **strong acid** that **fully dissociates** into more **H⁺**; weak **CH₃COOH** only **partially dissociates** (**⇌**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 697.654,
+     "end": 705.739,
+     "cap": "**Mole:** Question 3: Give the **neutralisation ionic equation**, PLUS products of **acid + carbonate** and **acid + ammonia**!",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 709.989,
+     "end": 723.067,
+     "cap": "**Mole:** **H⁺(aq) + OH⁻(aq) → H₂O(l)**! Acid + carbonate → **salt + water + CO₂**; acid + ammonia → **ammonium salt ONLY**!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 723.317,
+     "end": 729.247,
+     "cap": "**Dr Patel:** Question 4: Name the **two IGCSE amphoteric oxides** and state what **amphoteric** means!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 733.497,
+     "end": 740.345,
+     "cap": "**Rohan:** **ZnO** and **Al₂O₃** — oxides that react with **BOTH acids AND alkalis** to form salts!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 740.595,
+     "end": 752.947,
+     "cap": "**Mole:** Question 5: Name the prep method for **(a) CuSO₄·5H₂O** from **CuO**, **(b) KNO₃** from **KOH**, and **(c)** insoluble **BaSO₄**!",
+     "who": "mole"
+    },
+    {
+     "id": "a5",
+     "start": 757.197,
+     "end": 769.123,
+     "cap": "**Cell:** **(a) Excess insoluble base** + filter + crystallise; **(b) Titration** + repeat without indicator; **(c) Precipitation** + filter + **wash** + dry!",
+     "who": "cell"
+    },
+    {
+     "id": "outro",
+     "start": 769.373,
+     "end": 775.154,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 775.404,
+     "end": 780.033,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is your burette back — plus Mole's **Golden Burette Badge**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 780.283,
+     "end": 787.814,
+     "cap": "**Rohan:** YES! One drop snaps hot-pink phenolphthalein colourless! Straight to the dish— WAIT: **repeat WITHOUT indicator first**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 789.014
+}

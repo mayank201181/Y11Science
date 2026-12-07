@@ -1,0 +1,626 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The 10% Energy Tax",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.872,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.195,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology heads outdoors for **Organisms & Environment**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.435,
+     "end": 19.485,
+     "cap": "**Rohan:** Fieldwork sorted, Dr Patel! I'll throw my quadrat blindfolded, draw arrows from fox to rabbit to grass, and write that fertiliser poisons fish while algae eat the oxygen!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 19.725,
+     "end": 24.76,
+     "cap": "**Dr Patel:** Drop that flying steel frame, Rohan! Zero out of three — and you nearly hit the fume cupboard.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 25.0,
+     "end": 34.344,
+     "cap": "**Cell:** Food-chain arrows show **energy transfer** — grass → rabbit → fox! Never throw quadrats: lay X–Y tapes and pick **random coordinates**!",
+     "who": "cell"
+    },
+    {
+     "id": "joule1",
+     "start": 34.584,
+     "end": 43.288,
+     "cap": "**Joule:** Respect the **10% Energy Tax**! Roughly **90%** of energy is lost at EVERY trophic level — apply 10% at each step, NEVER once!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 43.528,
+     "end": 52.723,
+     "cap": "**Mole:** In eutrophication, **aerobic decomposing bacteria** deplete dissolved oxygen, NOT algae — plus meet the **Nitrogen Bacteria Squad**!",
+     "who": "mole"
+    },
+    {
+     "id": "title",
+     "start": 52.963,
+     "end": 57.272,
+     "cap": "**LAB NOTES LIVE** — Episode 14: The 10% Energy Tax.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ecosystems",
+   "title": "Ecosystems, populations & sampling",
+   "short": "Habitats & sampling",
+   "card": true,
+   "start": 58.872,
+   "end": 176.841,
+   "lines": [
+    {
+     "id": "vocab",
+     "start": 60.672,
+     "end": 69.163,
+     "cap": "**Dr Patel:** A **habitat** is where an organism lives — its address. A **population** is all individuals of **ONE species** in an area, like all oak trees in a wood.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "comm",
+     "start": 69.403,
+     "end": 78.491,
+     "cap": "**Cell:** A **community** is all **DIFFERENT species** interacting there — oaks, squirrels, birds, fungi. An **ecosystem** adds the non-living surroundings!",
+     "who": "cell"
+    },
+    {
+     "id": "factors",
+     "start": 78.731,
+     "end": 92.213,
+     "cap": "**Mole:** **Abiotic** means non-living factors: light, temperature, pH, water, minerals, dissolved O₂. **Biotic** means living influences: competition, predation, parasitism, mutualism!",
+     "who": "mole"
+    },
+    {
+     "id": "niche",
+     "start": 92.453,
+     "end": 103.931,
+     "cap": "**Cell:** A **niche** is an organism's role — its occupation. A rocky shore is a limpet's habitat; grazing algae at high tide is its niche. No two species share identical niches!",
+     "who": "cell"
+    },
+    {
+     "id": "sigmoid",
+     "start": 104.171,
+     "end": 111.68,
+     "cap": "**Dr Patel:** Populations follow a **sigmoid** (S-shaped) curve: slow **lag phase**, rapid **log** (exponential) phase, then a flat **stationary phase**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "carry",
+     "start": 111.92,
+     "end": 122.096,
+     "cap": "**Rohan:** That plateau is the **carrying capacity** — maximum population supported, where **birth rate equals death rate** due to food shortage, competition, predation, and disease!",
+     "who": "rohan"
+    },
+    {
+     "id": "quadrat",
+     "start": 122.336,
+     "end": 138.059,
+     "cap": "**Dr Patel:** To estimate plant abundance, use a **quadrat** — a square frame, often **0.5 m × 0.5 m = 0.25 m²**. Lay X–Y tape axes and pick **random coordinates** to avoid bias, with many repeats for reliability.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "math1",
+     "start": 138.299,
+     "end": 152.955,
+     "cap": "**Joule:** **Total = (mean per quadrat ÷ quadrat area) × total area**, or **mean × (total area ÷ quadrat area)**. Example: mean **6 daisies** per **0.25 m²** quadrat in a **200 m²** field!",
+     "who": "joule"
+    },
+    {
+     "id": "math2",
+     "start": 153.195,
+     "end": 163.307,
+     "cap": "**Rohan:** Quadrats fitting = **200 ÷ 0.25 = 800**. Multiply **6 × 800 = 4,800 daisies**! (Same check: **6 ÷ 0.25 = 24/m² × 200 = 4,800**!)",
+     "who": "rohan"
+    },
+    {
+     "id": "transect",
+     "start": 163.547,
+     "end": 175.941,
+     "cap": "**Cell:** For distribution across an **environmental gradient** — like up a rocky shore — lay a **transect** tape: record species touching it (**line transect**) or place quadrats at intervals (**belt transect**)!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "title": "Food webs, pyramids & the 10% tax",
+   "short": "Energy & pyramids",
+   "card": true,
+   "start": 176.841,
+   "end": 287.067,
+   "lines": [
+    {
+     "id": "sun",
+     "start": 178.641,
+     "end": 186.684,
+     "cap": "**Dr Patel:** The **Sun** powers almost all ecosystems. Food chains start at **trophic level 1 (TL1)** — NEVER level zero — with a photosynthetic **producer**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "chain",
+     "start": 186.924,
+     "end": 198.401,
+     "cap": "**Cell:** A **trophic level** is a feeding tier. Arrows show **energy transfer**: grass (**TL1 producer**) → rabbit (**TL2 primary**) → fox (**TL3 secondary**) → eagle (**TL4 tertiary consumer**).",
+     "who": "cell"
+    },
+    {
+     "id": "web",
+     "start": 198.641,
+     "end": 211.441,
+     "cap": "**Cell:** Interlinked chains form a **food web**; **decomposers** (bacteria, fungi) recycle minerals — NEVER producers. Losing rabbits triggers a **trophic cascade**: taller grass, foxes hunt more voles!",
+     "who": "cell"
+    },
+    {
+     "id": "losses",
+     "start": 211.681,
+     "end": 223.479,
+     "cap": "**Joule:** Only **~10%** passes upward! **~90%** is lost as **heat** from **respiration** and movement, undigested faeces (**egestion**), urine (**excretion**), and **uneaten parts**!",
+     "who": "joule"
+    },
+    {
+     "id": "short",
+     "start": 223.719,
+     "end": 230.737,
+     "cap": "**Dr Patel:** Because heat cannot be recaptured, **food chains stay short** — usually **3 to 5 links** — with too little energy left for more predators!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tax",
+     "start": 230.977,
+     "end": 243.564,
+     "cap": "**Joule:** **% transfer = (next level ÷ previous level) × 100** — e.g. **9,000 ÷ 90,000 × 100 = 10%**. Always divide RECEIVED by AVAILABLE below!",
+     "who": "joule"
+    },
+    {
+     "id": "chainmath",
+     "start": 243.804,
+     "end": 255.665,
+     "cap": "**Rohan:** Clover (**200,000 kJ**) → aphid → ladybird → sparrow → hawk! Four 10% steps: **20,000** → **2,000** → **200** → hawk gets just **20 kJ**, NOT 20,000!",
+     "who": "rohan"
+    },
+    {
+     "id": "numbio",
+     "start": 255.905,
+     "end": 265.655,
+     "cap": "**Cell:** A **pyramid of numbers** counts individuals, so it can invert: **1 giant oak tree** at the narrow base supporting **1,000 caterpillars**, then **20 birds**!",
+     "who": "cell"
+    },
+    {
+     "id": "biomass",
+     "start": 265.895,
+     "end": 276.924,
+     "cap": "**Mole:** A **pyramid of biomass** measures **dry mass** (water removed!), making the oak upright. In oceans, snapshots can invert because **phytoplankton** reproduce rapidly!",
+     "who": "mole"
+    },
+    {
+     "id": "pyre",
+     "start": 277.164,
+     "end": 286.167,
+     "cap": "**Joule:** Only a **pyramid of energy** (**kJ/m²/year**) is **ALWAYS** upright — energy decreases at every level and can NEVER be gained moving up!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "cycles",
+   "title": "Carbon, nitrogen & water cycles",
+   "short": "Nutrient cycles",
+   "card": true,
+   "start": 287.067,
+   "end": 381.841,
+   "lines": [
+    {
+     "id": "matter",
+     "start": 288.867,
+     "end": 296.781,
+     "cap": "**Dr Patel:** Energy flows one way and exits as heat, whereas **matter is recycled** endlessly between living organisms and the abiotic environment.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cphoto",
+     "start": 297.021,
+     "end": 305.853,
+     "cap": "**Cell:** In the **Carbon Cycle**, **ONLY photosynthesis** removes **CO₂** from the atmosphere, fixing carbon into glucose inside plants and algae.",
+     "who": "cell"
+    },
+    {
+     "id": "creturn",
+     "start": 306.093,
+     "end": 317.144,
+     "cap": "**Mole:** Three routes release **CO₂**: **respiration**, **decomposition** (microbes respiring dead matter), and **combustion** of wood and **fossil fuels** formed by **fossilisation**!",
+     "who": "mole"
+    },
+    {
+     "id": "nintro",
+     "start": 317.384,
+     "end": 327.304,
+     "cap": "**Dr Patel:** Air is **78% N₂ gas**, yet leaves cannot absorb it. Plants absorb soil **nitrate ions (NO₃⁻)** to build **amino acids and proteins** (**assimilation**).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "nfix",
+     "start": 327.544,
+     "end": 340.579,
+     "cap": "**Mole:** Squad 1: **nitrogen-fixing bacteria** — **Rhizobium** in legume root nodules like clover, plus free-living **Azotobacter** — convert **N₂ → ammonium (NH₄⁺)**! **Lightning** also fixes nitrates.",
+     "who": "mole"
+    },
+    {
+     "id": "ndecomp",
+     "start": 340.819,
+     "end": 351.101,
+     "cap": "**Cell:** Squad 2: **decomposers** (putrefying bacteria and fungi) convert proteins and urea in dead matter into **ammonium ions** (**ammonification**).",
+     "who": "cell"
+    },
+    {
+     "id": "nnit",
+     "start": 351.341,
+     "end": 359.256,
+     "cap": "**Mole:** Squad 3: **nitrifying bacteria** in aerated soil oxidise **ammonium → nitrites → nitrates (NO₃⁻)** for roots!",
+     "who": "mole"
+    },
+    {
+     "id": "ndenit",
+     "start": 359.496,
+     "end": 371.059,
+     "cap": "**Rohan:** Villain Squad 4: **denitrifying bacteria** in **waterlogged, anaerobic soil** convert **nitrates → N₂ gas**, cutting soil fertility — so farmers drain and plough fields!",
+     "who": "rohan"
+    },
+    {
+     "id": "water",
+     "start": 371.299,
+     "end": 380.941,
+     "cap": "**Joule:** **Water Cycle**: **evaporation** plus leaf **transpiration** → clouds (**condensation**) → rain (**precipitation**) → **run-off** and soil **percolation** back to sea!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "impacts",
+   "title": "Eutrophication, climate & deforestation",
+   "short": "Human impact",
+   "card": true,
+   "start": 381.841,
+   "end": 481.288,
+   "lines": [
+    {
+     "id": "eut1",
+     "start": 383.641,
+     "end": 394.372,
+     "cap": "**Dr Patel:** **Eutrophication** — mineral enrichment causing deoxygenation — is a strict **6-step** chain! Step 1: excess **fertilisers** (nitrates, phosphates) wash into lakes by **leaching / run-off**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "eut2",
+     "start": 394.612,
+     "end": 403.956,
+     "cap": "**Cell:** Step 2: extra minerals trigger a dense surface **algal bloom**. Step 3: this green blanket **blocks sunlight** from reaching submerged water plants.",
+     "who": "cell"
+    },
+    {
+     "id": "eut3",
+     "start": 404.196,
+     "end": 418.084,
+     "cap": "**Cell:** Step 4: unable to photosynthesise, **submerged plants die**. Step 5: **aerobic decomposing bacteria** multiply rapidly decomposing them, **respiring aerobically** and depleting dissolved **O₂**!",
+     "who": "cell"
+    },
+    {
+     "id": "eut4",
+     "start": 418.324,
+     "end": 428.265,
+     "cap": "**Rohan:** Step 6: **deoxygenation** — **fish suffocate and die**! NEVER write fertiliser poisons fish or algae eat oxygen — blame **decomposing bacteria**!",
+     "who": "rohan"
+    },
+    {
+     "id": "defo",
+     "start": 428.505,
+     "end": 440.388,
+     "cap": "**Dr Patel:** **Deforestation** has four impacts: **CO₂ rises** (burning/decay + lost photosynthesis sink), **soil erosion and leaching**, **less transpiration** disrupting rain, and **biodiversity loss**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ghg",
+     "start": 440.628,
+     "end": 453.193,
+     "cap": "**Joule:** **Greenhouse gases** — **CO₂**, **methane (CH₄)** from cattle and rice paddies, and **water vapour** (NOT O₂/N₂) — absorb **outgoing infrared radiation** and re-radiate it back, warming Earth.",
+     "who": "joule"
+    },
+    {
+     "id": "ghgtrap",
+     "start": 453.433,
+     "end": 461.86,
+     "cap": "**Dr Patel:** Fossil fuels and deforestation **enhance** this effect, driving warming, extreme weather, and rising seas — NEVER confuse it with the **ozone hole**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "acid",
+     "start": 462.1,
+     "end": 472.169,
+     "cap": "**Mole:** **Acid rain** comes from **sulfur dioxide (SO₂)** and **nitrogen oxides (NOₓ)** dissolving in rain — NOT CO₂ — harming soils, lakes, and stonework.",
+     "who": "mole"
+    },
+    {
+     "id": "plastic",
+     "start": 472.409,
+     "end": 480.388,
+     "cap": "**Cell:** Non-biodegradable **plastics** last centuries; **micro-plastics** are ingested by wildlife and accumulate up food chains!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "biotech",
+   "title": "Sustainability, farming & GM biotech",
+   "short": "Farming & GM biotech",
+   "card": true,
+   "start": 481.288,
+   "end": 616.943,
+   "lines": [
+    {
+     "id": "sustain",
+     "start": 483.088,
+     "end": 495.035,
+     "cap": "**Dr Patel:** **Sustainable development** meets today's needs without harming future generations: fishing **quotas**, **larger net mesh sizes**, **closed seasons**; forestry **replanting** and **selective cutting**; plus **recycling**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "glass",
+     "start": 495.275,
+     "end": 508.16,
+     "cap": "**Joule:** **Glasshouses** lift photosynthesis limits: heaters raise **temperature** toward enzyme optimum; paraffin burners add heat and **CO₂** above **0.04%**; plus lights and **NPK fertilisers**!",
+     "who": "joule"
+    },
+    {
+     "id": "pest",
+     "start": 508.4,
+     "end": 524.272,
+     "cap": "**Cell:** **Chemical pesticides** act fast, but harm pollinators, **bioaccumulate**, and breed **resistance**. **Biological control** (ladybirds eating aphids) is **species-specific** and self-sustaining with zero toxic residue, though slower.",
+     "who": "cell"
+    },
+    {
+     "id": "fish",
+     "start": 524.512,
+     "end": 540.107,
+     "cap": "**Rohan:** **Fish farming** six pillars: aerate **O₂**; stop **INTRAspecific** cannibalism by **sorting sizes**; stop **INTERspecific** birds/seals with **nets**; antibiotics or **cleaner wrasse**; flush waste; frequent high-protein feed and selective breeding!",
+     "who": "rohan"
+    },
+    {
+     "id": "yeast",
+     "start": 540.347,
+     "end": 553.168,
+     "cap": "**Mole:** **Yeast** ferments glucose anaerobically into **ethanol + CO₂** (bread, brewing). **Biological washing powders** use **proteases, lipases, and amylases** at low temperatures.",
+     "who": "mole"
+    },
+    {
+     "id": "yoghurt",
+     "start": 553.408,
+     "end": 566.72,
+     "cap": "**Cell:** **Yoghurt**: pasteurise milk at **85–90 °C**, **cool to ~45 °C**, add **Lactobacillus** to convert **lactose → lactic acid**, lowering pH to thicken proteins!",
+     "who": "cell"
+    },
+    {
+     "id": "ferm",
+     "start": 566.96,
+     "end": 576.155,
+     "cap": "**Joule:** **Industrial fermenters** provide sterile air, paddles, pH control, and a **water cooling jacket** removing respiration heat so enzymes never denature!",
+     "who": "joule"
+    },
+    {
+     "id": "gmins",
+     "start": 576.395,
+     "end": 588.149,
+     "cap": "**Dr Patel:** **Genetic modification (GM)** moves genes between species! For **human insulin**, cut the insulin gene AND a bacterial **plasmid** with the **SAME restriction enzyme**, creating complementary **sticky ends**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "gmlig",
+     "start": 588.389,
+     "end": 603.579,
+     "cap": "**Mole:** **DNA ligase** joins them into a **recombinant plasmid** inside **E. coli** grown in fermenters! Transgenic cloning puts a GM diploid nucleus into an **enucleated egg** + **electric shock** → **surrogate**!",
+     "who": "mole"
+    },
+    {
+     "id": "gmcrop",
+     "start": 603.819,
+     "end": 616.043,
+     "cap": "**Rohan:** **GM crops** (**Bt** pest resistance, **golden rice**): balance **benefits** (yield, less pesticide, nutrition) against **concerns** (biodiversity loss, superweeds, gene escape, ethics)!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 616.943,
+   "end": 703.051,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 618.743,
+     "end": 624.247,
+     "cap": "**Dr Patel:** Four ecology memory hooks and six Edexcel 4BI1 examiner traps — lock them in!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 624.487,
+     "end": 640.551,
+     "cap": "**Rohan:** **10% Tax** per arrow (Energy Pyramid ALWAYS upright). **Nitrogen 4-Bacteria Squad**: Fix, Decompose, Nitrify, Denitrify. **6-Step Eutrophication** (bacteria eat O₂!). **Cut–Glue–Grow GM** & **90 → 45 °C** yoghurt!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 640.791,
+     "end": 649.729,
+     "cap": "**Dr Patel:** Trap 1: throwing a quadrat over your shoulder! Use **X–Y tapes + random numbers**; scale **mean × (total area ÷ quadrat area)**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t2",
+     "start": 649.969,
+     "end": 660.529,
+     "cap": "**Cell:** Trap 2: reversing food-chain arrows or calling producers TL0! Arrows show **energy transfer** (**food → feeder**); producers are **TL1**.",
+     "who": "cell"
+    },
+    {
+     "id": "t3",
+     "start": 660.769,
+     "end": 670.305,
+     "cap": "**Joule:** Trap 3: applying **10%** once! Apply 10% at **EACH arrow** — four steps from **200,000 kJ** gives **20 kJ**, NOT 20,000!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 670.545,
+     "end": 680.913,
+     "cap": "**Cell:** Trap 4: blaming **algae** for oxygen loss or toxic fertiliser! **Aerobic decomposing bacteria** breaking down dead plants deplete dissolved **O₂**.",
+     "who": "cell"
+    },
+    {
+     "id": "t5",
+     "start": 681.153,
+     "end": 690.028,
+     "cap": "**Rohan:** Trap 5: mixing **population** (ONE species) vs **community** (MANY), or **intraspecific** (sort sizes) vs **interspecific** (nets)!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 690.268,
+     "end": 702.151,
+     "cap": "**Mole:** Trap 6: swapping **restriction enzymes** (CUT) with **DNA ligase** (JOINS) — and blaming **CO₂** for acid rain instead of **SO₂ and NOₓ**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 703.051,
+   "end": 838.419,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 704.851,
+     "end": 710.141,
+     "cap": "**Rohan:** Five rapid Ecology questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 710.381,
+     "end": 719.64,
+     "cap": "**Joule:** Question 1: Mean **4 plantains** per **0.25 m²** quadrat in a **50 m × 30 m** field. Estimate the total population!",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 723.88,
+     "end": 738.941,
+     "cap": "**Rohan:** Area = **50 × 30 = 1,500 m²**. Quadrats = **1,500 ÷ 0.25 = 6,000**. Total = **4 × 6,000 = 24,000 plantains**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 739.181,
+     "end": 748.013,
+     "cap": "**Joule:** Question 2: Producers hold **50,000 kJ**. At **10% transfer** per step, how much reaches **secondary consumers (TL3)**?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 752.253,
+     "end": 758.013,
+     "cap": "**Joule:** Primary consumers get **50,000 × 0.1 = 5,000 kJ**; secondary consumers get **5,000 × 0.1 = 500 kJ**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 758.253,
+     "end": 765.315,
+     "cap": "**Mole:** Question 3: Which bacteria in **waterlogged, anaerobic soil** convert nitrates back into **N₂ gas**?",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 769.555,
+     "end": 777.555,
+     "cap": "**Mole:** **Denitrifying bacteria**! (Nitrifying bacteria convert ammonium → nitrites → nitrates in aerated soil.)",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 777.795,
+     "end": 783.704,
+     "cap": "**Cell:** Question 4: In eutrophication, what immediately kills the fish — and which organisms cause it?",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 787.944,
+     "end": 796.712,
+     "cap": "**Cell:** **Deoxygenation** (lack of dissolved O₂) caused by **aerobic decomposing bacteria** respiring as they decompose dead plants!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 796.952,
+     "end": 803.672,
+     "cap": "**Dr Patel:** Question 5: Name the **two enzymes** used to cut out the human insulin gene and join it into a bacterial plasmid!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 807.912,
+     "end": 814.888,
+     "cap": "**Dr Patel:** **Restriction enzyme** (cuts DNA and plasmid for sticky ends) and **DNA ligase** (joins the recombinant plasmid)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "outro",
+     "start": 815.128,
+     "end": 821.464,
+     "cap": "**Dr Patel:** Top-tier fieldwork! Now open **Practise** for the Quick check, flashcards, drills, and AI-marked ecology questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 821.704,
+     "end": 827.656,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is your quadrat back — plus two tape measures and a random-number generator.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 827.896,
+     "end": 837.219,
+     "cap": "**Rohan:** Legend! Off to count daisies — zero shoulder throws, arrows food to feeder, and if a lake turns green I'm blaming **aerobic decomposing bacteria**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 838.419
+}

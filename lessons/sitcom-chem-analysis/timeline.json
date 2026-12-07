@@ -1,0 +1,507 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Pen-Line Forensics",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 67.34,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.856,
+     "cap": "Lab S1, Singapore. Mole's **Chemistry Season Finale** — Edexcel 4CH1 **Experimental Techniques and Analysis**!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.136,
+     "end": 22.427,
+     "cap": "**Rohan:** Mystery jars solved! Blue ballpoint baseline under the solvent, **HCl** plus silver nitrate so every tube turned white, **dry** litmus on chlorine, and 128–134 °C aspirin marked pure!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 22.707,
+     "end": 30.707,
+     "cap": "**Dr Patel:** Zero out of four! Case compromised! Bag that smeared blue pen strip as Exhibit A — four forensic exam traps in ten seconds!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 30.987,
+     "end": 44.149,
+     "cap": "**Mole:** Not on my Chemistry Finale! Hand me the magnifying glass — we rebuild **purity**, **distillation**, **pencil Rf**, **flames and NaOH**, **acid-guarded anions**, and **five core gases**!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 44.429,
+     "end": 52.899,
+     "cap": "**Joule:** Physics joins the lab bench: sharp boiling points, **capillary action**, and **atomic emission spectroscopy** reading light wavelengths electronically!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 53.179,
+     "end": 61.349,
+     "cap": "**Cell:** Biology relies on this too: pure medicines save lives, and **locating agents** reveal colourless **amino acids** on paper!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 61.629,
+     "end": 65.64,
+     "cap": "**LAB NOTES LIVE** — Episode 27: Pen-Line Forensics.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "purity",
+   "title": "Purity & separation techniques",
+   "short": "Purity & separation",
+   "card": true,
+   "start": 67.34,
+   "end": 175.123,
+   "lines": [
+    {
+     "id": "puredef",
+     "start": 69.14,
+     "end": 83.092,
+     "cap": "**Mole:** Forget everyday 'pure orange juice'! In chemistry, a **pure substance** contains **only one type of particle** — one element or one compound. Purity is vital in medicines, food safety, and catalysts!",
+     "who": "mole"
+    },
+    {
+     "id": "mpbp",
+     "start": 83.372,
+     "end": 98.604,
+     "cap": "**Dr Patel:** Pure aspirin melts sharply at **135 °C**; impure Sample B melts over **128–134 °C** as impurities disrupt the lattice, **depressing and broadening** melting points — while **raising** boiling points!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "waterchk",
+     "start": 98.884,
+     "end": 111.129,
+     "cap": "**Rohan:** And **anhydrous** — water-free — white **CuSO₄** turning blue, or blue **CoCl₂** paper turning pink, only proves water is **present** — sharp **0 °C** and **100 °C** prove **pure** water!",
+     "who": "rohan"
+    },
+    {
+     "id": "filtr",
+     "start": 111.409,
+     "end": 126.919,
+     "cap": "**Mole:** Match **separation techniques** to physical properties! **Filtration** separates an **insoluble solid** from liquid: solid trapped on paper is the **residue**, liquid passing through is the **filtrate** — like filtering sand from rock salt solution!",
+     "who": "mole"
+    },
+    {
+     "id": "cryst",
+     "start": 127.199,
+     "end": 142.047,
+     "cap": "**Rohan:** **Crystallisation** recovers a **soluble solid**: partly evaporate solvent, then **cool slowly** so large pure crystals exclude impurities! Filter, wash cold, dry — **never evaporate to dryness**, or impurities stay trapped!",
+     "who": "rohan"
+    },
+    {
+     "id": "simpdist",
+     "start": 142.327,
+     "end": 155.105,
+     "cap": "**Joule:** **Simple distillation** separates a solvent from a dissolved solid — or liquids with boiling points **over 25 °C apart**. Keep the **thermometer bulb level with the side-arm**, and condense vapour into pure **distillate**!",
+     "who": "joule"
+    },
+    {
+     "id": "fracdist",
+     "start": 155.385,
+     "end": 174.223,
+     "cap": "**Mole:** For **miscible** liquids — liquids that mix completely — with **close boiling points**, like **ethanol (78 °C)** and **water (100 °C)**, use **fractional distillation**! Its glass-bead **fractionating column** gives repeated condensation and re-evaporation so pure ethanol distils first!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "chromato",
+   "title": "Paper chromatography & Rf values",
+   "short": "Chromatography",
+   "card": true,
+   "start": 175.123,
+   "end": 259.777,
+   "lines": [
+    {
+     "id": "phases",
+     "start": 176.923,
+     "end": 191.109,
+     "cap": "**Mole:** **Paper chromatography** separates soluble inks, dyes, and amino acids. Paper is the **stationary phase** (holds back) and solvent is the **mobile phase** (carries up) — more soluble substances travel further!",
+     "who": "mole"
+    },
+    {
+     "id": "pencil",
+     "start": 191.389,
+     "end": 202.696,
+     "cap": "**Dr Patel:** Two strict rules! Draw the baseline in **PENCIL** — graphite is **insoluble**, whereas pen ink dissolves and runs! And keep the **solvent level BELOW the baseline** so spots do not wash straight into the tank!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "spots",
+     "start": 202.976,
+     "end": 212.981,
+     "cap": "**Joule:** Solvent rises by **capillary action**. A **pure substance** forms **one spot**; a **mixture** gives **multiple spots**. Mark the **solvent front** in pencil before it dries!",
+     "who": "joule"
+    },
+    {
+     "id": "rfmath",
+     "start": 213.261,
+     "end": 234.061,
+     "cap": "**Mole:** **Rf** (Retardation factor) = **spot ÷ solvent front** from the **pencil baseline** (**0 ≤ Rf ≤ 1**, no units)! Front **9.0 cm**: A **3.6 cm → 0.40**; B **7.2 cm → 0.80**!",
+     "who": "mole"
+    },
+    {
+     "id": "refsolv",
+     "start": 234.341,
+     "end": 245.243,
+     "cap": "**Rohan:** Raw distance varies with paper length, yet **Rf** stays constant in a given solvent! Match against a **known reference**, then test in a **second solvent** to rule out coincidence!",
+     "who": "rohan"
+    },
+    {
+     "id": "locate",
+     "start": 245.523,
+     "end": 258.877,
+     "cap": "**Cell:** Colourless spots like **amino acids** need a **locating agent**: spray **ninhydrin** and warm for **purple-brown spots**, or use a **UV lamp** so spots appear dark on fluorescent paper without destroying them!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "cations",
+   "title": "Flame tests & NaOH cation precipitates",
+   "short": "Cation tests",
+   "card": true,
+   "start": 259.777,
+   "end": 346.864,
+   "lines": [
+    {
+     "id": "wireclean",
+     "start": 261.577,
+     "end": 274.249,
+     "cap": "**Dr Patel:** Unmask positive ions — **cations**! First clean a **platinum or nichrome wire** in **concentrated HCl** and heat in a blue flame until colourless, removing trace **sodium** whose persistent yellow masks other colours!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "flames",
+     "start": 274.529,
+     "end": 288.951,
+     "cap": "**Mole:** Five IGCSE flame colours! **Li⁺** burns **red** (crimson)! **Na⁺** burns **yellow**! **K⁺** burns **lilac**! **Ca²⁺** burns **orange-red**! And **Cu²⁺** burns **blue-green** — never just plain green!",
+     "who": "mole"
+    },
+    {
+     "id": "naohcol",
+     "start": 289.231,
+     "end": 305.508,
+     "cap": "**Mole:** **NaOH(aq)** forms insoluble hydroxide **precipitates**: **Cu²⁺** blue (**Cu(OH)₂**), **Fe²⁺** green (**Fe(OH)₂**, turns brown in air), **Fe³⁺** red-brown (**Fe(OH)₃**) — all insoluble in excess!",
+     "who": "mole"
+    },
+    {
+     "id": "nh4test",
+     "start": 305.788,
+     "end": 315.921,
+     "cap": "**Dr Patel:** **Ammonium, NH₄⁺**, forms NO precipitate! Add **NaOH(aq)** and **WARM gently**: **NH₄⁺ + OH⁻ → NH₃ + H₂O** releases **ammonia gas**, turning **DAMP red litmus BLUE**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "whiteppt",
+     "start": 316.201,
+     "end": 332.905,
+     "cap": "**Rohan:** **Ca²⁺**, **Al³⁺**, and **Zn²⁺** all form **white** precipitates with NaOH! In **excess NaOH**, **Ca²⁺** stays insoluble while **amphoteric** **Al(OH)₃** and **Zn(OH)₂** both **dissolve**!",
+     "who": "rohan"
+    },
+    {
+     "id": "nh3tie",
+     "start": 333.185,
+     "end": 345.964,
+     "cap": "**Mole:** Split aluminium and zinc using **excess aqueous ammonia, NH₃(aq)**: **Zn²⁺ dissolves** (colourless), while **Al³⁺ does NOT**! Bonus: **Cu²⁺** dissolves in excess ammonia to a **deep blue solution**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "anions",
+   "title": "Anion tests & the acid-guard rule",
+   "short": "Anion tests",
+   "card": true,
+   "start": 346.864,
+   "end": 429.364,
+   "lines": [
+    {
+     "id": "carb",
+     "start": 348.664,
+     "end": 359.715,
+     "cap": "**Mole:** Hunt negative ions — **anions**! For **carbonate (CO₃²⁻)**, add **dilute acid**: **effervescence** — fizzing — releases **CO₂** (**CO₃²⁻ + 2H⁺ → H₂O + CO₂**). Confirm by turning **limewater milky**!",
+     "who": "mole"
+    },
+    {
+     "id": "whyacid",
+     "start": 359.995,
+     "end": 373.285,
+     "cap": "**Dr Patel:** Before testing **sulfate** or **halides**, always **acidify first**! Interfering **carbonate or sulfite ions** cause false-positive white precipitates with barium or silver — acid removes them first, yet pick the **right acid**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sulfate",
+     "start": 373.565,
+     "end": 385.64,
+     "cap": "**Mole:** For **sulfate (SO₄²⁻)**, acidify with **dilute HCl** — NEVER **H₂SO₄**, which adds **SO₄²⁻**! Then add **barium chloride (BaCl₂)** → **white precipitate** of **BaSO₄** (**Ba²⁺ + SO₄²⁻ → BaSO₄(s)**)!",
+     "who": "mole"
+    },
+    {
+     "id": "halguard",
+     "start": 385.92,
+     "end": 400.299,
+     "cap": "**Dr Patel:** For **halides (Cl⁻, Br⁻, I⁻)**, acidify with **dilute NITRIC acid (HNO₃)** — STAMP IT: **NEVER HCl WITH AgNO₃!** Hydrochloric acid adds **Cl⁻** ions straight into the tube, faking white AgCl every time!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "halcol",
+     "start": 400.579,
+     "end": 414.723,
+     "cap": "**Rohan:** After **dilute HNO₃**, add **silver nitrate, AgNO₃(aq)** — **Milk, Cream, Butter**! **Cl⁻** → **white AgCl**, **Br⁻** → **cream AgBr**, **I⁻** → **yellow AgI** (**Ag⁺ + Cl⁻ → AgCl(s)**), confirmed by ammonia solubility!",
+     "who": "rohan"
+    },
+    {
+     "id": "nitrate",
+     "start": 415.003,
+     "end": 428.464,
+     "cap": "**Mole:** For **nitrate (NO₃⁻)**, add **NaOH(aq) plus aluminium powder** and **warm**: aluminium reduces nitrate to **ammonia gas**, turning **damp red litmus blue**! Remember **CASH IN** for all five anion tests!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "Gas tests & instrumental analysis",
+   "short": "Gases & instruments",
+   "card": true,
+   "start": 429.364,
+   "end": 505.528,
+   "lines": [
+    {
+     "id": "h2o2",
+     "start": 431.164,
+     "end": 440.743,
+     "cap": "**Joule:** Five core gas tests — state BOTH **test** AND **observation**! **Hydrogen (H₂)**: **lit burning splint** → **squeaky pop** (**2H₂ + O₂ → 2H₂O**)! **Oxygen (O₂)**: **glowing splint** → **relights**! Never swap them!",
+     "who": "joule"
+    },
+    {
+     "id": "co2gas",
+     "start": 441.023,
+     "end": 456.276,
+     "cap": "**Mole:** Gas three — **carbon dioxide (CO₂)**! Bubble through **limewater, Ca(OH)₂(aq)** → turns **milky** (white **CaCO₃** ppt). Excess CO₂ clears it again into soluble **Ca(HCO₃)₂**!",
+     "who": "mole"
+    },
+    {
+     "id": "cl2nh3",
+     "start": 456.556,
+     "end": 467.713,
+     "cap": "**Dr Patel:** Gases four and five NEED **DAMP** litmus! **Chlorine (Cl₂)** turns **damp blue litmus** red then **bleaches it white** via bleaching **HClO** — dry fails! **Ammonia (NH₃)** turns **damp red litmus BLUE**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "so2h2o",
+     "start": 467.993,
+     "end": 482.969,
+     "cap": "**Mole:** Bonus checks! Cambridge's **sulfur dioxide (SO₂)** is a reducing agent turning damp acidified **potassium manganate(VII)** **purple to colourless**. **Water vapour** turns white **CuSO₄ blue** or blue **CoCl₂ pink**!",
+     "who": "mole"
+    },
+    {
+     "id": "instpro",
+     "start": 483.249,
+     "end": 495.815,
+     "cap": "**Joule:** **Instrumental methods** — like **mass spectrometry** and **atomic emission** — beat test tubes: **more sensitive**, **more accurate**, **faster**, and **tiny sample**!",
+     "who": "joule"
+    },
+    {
+     "id": "instcon",
+     "start": 496.095,
+     "end": 504.628,
+     "cap": "**Cell:** The trade-off? Instruments are **expensive**, large, and need **trained operators** — so cheap, fast test-tube tests still power school labs!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 505.528,
+   "end": 622.694,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 507.328,
+     "end": 513.109,
+     "cap": "**Dr Patel:** Four memory hooks and six forensic exam traps for Mole's Chemistry Finale — lock every mark in!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 513.389,
+     "end": 546.151,
+     "cap": "**Rohan:** **Rf = spot ÷ front**; column for close BPs! **Flames:** Li red, Na yellow, K lilac, Ca orange-red, Cu blue-green! **Anions:** **CASH IN** + **Milk·Cream·Butter**! **Gases:** pop, relights, milky, bleaches, blue + 4 instrument pros!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 546.431,
+     "end": 556.949,
+     "cap": "**Dr Patel:** Trap 1: drawing a chromatography baseline in **pen**, starting solvent **above** the line, or measuring from the solvent surface — always **pencil baseline**, and **Rf ≤ 1**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t2",
+     "start": 557.229,
+     "end": 570.967,
+     "cap": "**Mole:** Trap 2: swapping **residue** (on paper) and **filtrate** (passes through), **evaporating to dryness**, or using simple distillation for close boiling points like **78 °C ethanol and 100 °C water**!",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 571.247,
+     "end": 586.863,
+     "cap": "**Rohan:** Trap 3: acidifying **AgNO₃** with **HCl** (adds Cl⁻!), acidifying **BaCl₂** with **H₂SO₄** (adds SO₄²⁻!), or skipping acid! Always **HNO₃ + AgNO₃** and **HCl + BaCl₂**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t4",
+     "start": 587.143,
+     "end": 601.415,
+     "cap": "**Mole:** Trap 4: swapping **Fe²⁺ (green)** and **Fe³⁺ (red-brown)**, claiming **Al³⁺** dissolves in excess NH₃ (only **Zn²⁺** does!), or forgetting **warm** NaOH + **damp** red litmus for **NH₄⁺**!",
+     "who": "mole"
+    },
+    {
+     "id": "t5",
+     "start": 601.695,
+     "end": 610.25,
+     "cap": "**Joule:** Trap 5: using **dry** litmus for **chlorine** or **ammonia**, or mixing up **lit splint** (H₂ pop) with **glowing splint** (O₂ relights)!",
+     "who": "joule"
+    },
+    {
+     "id": "t6",
+     "start": 610.53,
+     "end": 621.794,
+     "cap": "**Cell:** Trap 6: saying **CuSO₄** proves **pure** water, or claiming impurities raise melting points — impurities **depress and broaden** melting points and **elevate** boiling points!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 622.694,
+   "end": 782.433,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 624.494,
+     "end": 631.15,
+     "cap": "**Mole:** Five rapid Chemistry Finale analysis questions! Call out each answer before the timer closes!",
+     "who": "mole"
+    },
+    {
+     "id": "q1",
+     "start": 631.43,
+     "end": 644.55,
+     "cap": "**Dr Patel:** Question 1: Aspirin melts over **128–134 °C** (pure = 135 °C), and ethanol (**78 °C**) is mixed with water (**100 °C**). Pure or impure, and which distillation separates the liquids?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a1",
+     "start": 648.83,
+     "end": 656.297,
+     "cap": "**Rohan:** **Impure** (depressed, broadened melting range); **fractional distillation** with a **fractionating column** for close boiling points!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 656.577,
+     "end": 670.23,
+     "cap": "**Mole:** Question 2: Solvent front moves **15.0 cm** and a dye spot moves **9.0 cm** from the pencil baseline. Calculate **Rf**, and say why **pencil** is used!",
+     "who": "mole"
+    },
+    {
+     "id": "a2",
+     "start": 674.51,
+     "end": 685.518,
+     "cap": "**Joule:** **Rf = 9.0 ÷ 15.0 = 0.60** (no units)! Pencil **graphite is insoluble**, so it will not dissolve and run!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 685.798,
+     "end": 696.529,
+     "cap": "**Dr Patel:** Question 3: A solution gives a **blue-green** flame and a **blue** NaOH precipitate turning **deep blue** in excess NH₃. Name this ion — and which ion gives a **lilac** flame?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 700.809,
+     "end": 706.185,
+     "cap": "**Mole:** **Copper(II), Cu²⁺**! And **potassium, K⁺**, gives the **lilac** flame!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 706.465,
+     "end": 715.211,
+     "cap": "**Mole:** Question 4: Which **acid** and **reagent** test for **bromide (Br⁻)**, what precipitate colour forms, and why NEVER use **HCl**?",
+     "who": "mole"
+    },
+    {
+     "id": "a4",
+     "start": 719.491,
+     "end": 729.518,
+     "cap": "**Rohan:** **Dilute HNO₃ + AgNO₃** → **cream precipitate (AgBr)**! **HCl** adds **Cl⁻** ions and fakes white AgCl!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 729.798,
+     "end": 738.182,
+     "cap": "**Cell:** Question 5: Give the positive tests for **H₂**, **O₂**, and **Cl₂** — plus **two advantages** of instrumental analysis!",
+     "who": "cell"
+    },
+    {
+     "id": "a5",
+     "start": 742.462,
+     "end": 753.875,
+     "cap": "**Joule:** **H₂**: lit splint squeaky pop; **O₂**: glowing splint relights; **Cl₂**: **damp** blue litmus bleaches white! Instruments are **more sensitive, more accurate, faster, and need a tiny sample**!",
+     "who": "joule"
+    },
+    {
+     "id": "outro",
+     "start": 754.155,
+     "end": 760.171,
+     "cap": "**Dr Patel:** Case closed! Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 760.451,
+     "end": 769.433,
+     "cap": "**Dr Patel:** Five out of five — and a standing ovation for Mole's Chemistry Finale! Here is your **Golden Mole Trophy**, Mole — and Rohan, your **Pencil-Only Lab Badge**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 769.713,
+     "end": 781.233,
+     "cap": "**Rohan:** YES! My blue ballpoint pen is locked in evidence — **pencil baseline, HNO₃ with AgNO₃, damp litmus, and Rf = 0.60, zero units**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 782.433
+}

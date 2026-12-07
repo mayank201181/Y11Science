@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Disappearing Cross",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.252,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.176,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 hits **Rate of Reaction & Equilibrium** — stopwatches and sealed flasks ready!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.416,
+     "end": 20.168,
+     "cap": "**Rohan:** Check my mock! Powder makes more CO₂, heating just causes more collisions, equilibrium stops at equal concentrations, and iron boosts ammonia yield!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.408,
+     "end": 28.024,
+     "cap": "**Dr Patel:** Zero out of four! Hand over that stopwatch and disappearing-cross flask — every line broke an IGCSE mark-scheme rule!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 28.264,
+     "end": 35.795,
+     "cap": "**Joule:** Energy shield live! Temperature jumps particles higher over the **activation energy** wall — a **catalyst** cuts a lower tunnel through it!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 36.035,
+     "end": 44.675,
+     "cap": "**Mole:** And I guard **dynamic equilibrium**! Equal rates, **CONSTANT** — never equal — concentrations, and **ZERO** shift from a catalyst!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 44.915,
+     "end": 54.365,
+     "cap": "**Cell:** Biology joins in! **Enzymes** are protein catalysts — lower activation energy, never used up, and **denatured** above forty-five degrees!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 54.605,
+     "end": 58.552,
+     "cap": "**LAB NOTES LIVE** — Episode 22: The Disappearing Cross.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "collision",
+   "title": "Collision theory & 5 rate factors",
+   "short": "Collision theory",
+   "card": true,
+   "start": 60.252,
+   "end": 181.224,
+   "lines": [
+    {
+     "id": "theory",
+     "start": 62.052,
+     "end": 72.335,
+     "cap": "**Dr Patel:** **Collision theory** says particles react only when they collide with **correct orientation** AND energy ≥ **activation energy (Ea)** — the minimum energy for a successful collision.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "h2i2",
+     "start": 72.575,
+     "end": 82.687,
+     "cap": "**Mole:** Hydrogen and iodine vapour collide trillions of times per second at room temperature yet barely react — almost every bounce sits below **Ea**!",
+     "who": "mole"
+    },
+    {
+     "id": "wording",
+     "start": 82.927,
+     "end": 90.521,
+     "cap": "**Dr Patel:** Mark-scheme law! NEVER write bare 'more collisions' — always write **more FREQUENT successful collisions**, or **more successful collisions PER SECOND**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "concpress",
+     "start": 90.761,
+     "end": 104.201,
+     "cap": "**Mole:** Higher **concentration** (solutions) or **pressure** (gases) packs **more particles per unit volume** → more frequent successful collisions! Extra volume at the SAME concentration does NOT boost rate!",
+     "who": "mole"
+    },
+    {
+     "id": "surface",
+     "start": 104.441,
+     "end": 113.956,
+     "cap": "**Rohan:** Crushing marble lumps into powder raises the **surface area to volume ratio**, exposing more solid particles for **more frequent successful collisions**!",
+     "who": "rohan"
+    },
+    {
+     "id": "temp",
+     "start": 114.196,
+     "end": 132.927,
+     "cap": "**Joule:** Raising **temperature** gives particles more **kinetic energy**: slightly more frequent collisions AND, far more importantly, a **much higher proportion with energy ≥ Ea**! Roughly every **10 °C** doubles rate: **0.5 → 1.0 → 2.0 g/min** from **20 °C to 40 °C**!",
+     "who": "joule"
+    },
+    {
+     "id": "catdef",
+     "start": 133.167,
+     "end": 147.929,
+     "cap": "**Joule:** A **catalyst** provides an **alternative reaction pathway with a LOWER activation energy (Ea)**! Drop a **410** peak from **250** reactants (**Ea = 160**) by **90** → peak **320**, **Ea = 70 kJ/mol**, **ΔH = −100** UNCHANGED!",
+     "who": "joule"
+    },
+    {
+     "id": "catprops",
+     "start": 148.169,
+     "end": 166.559,
+     "cap": "**Mole:** Catalysts raise the **proportion** of successful collisions — NOT collision frequency! Chemically unchanged and specific: **MnO₂** splits **H₂O₂**, **iron** drives Haber, **V₂O₅** drives Contact, **Pt/Rh** clean exhausts!",
+     "who": "mole"
+    },
+    {
+     "id": "enzymes",
+     "start": 166.799,
+     "end": 180.324,
+     "cap": "**Cell:** **Enzymes** are biological protein catalysts! They lower **Ea** and are not used up, but above **40–45 °C** they are **denatured** — permanent shape change, so rate plunges. Never say 'died'!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "Measuring rate & rate graphs",
+   "short": "Rate graphs",
+   "card": true,
+   "start": 181.224,
+   "end": 317.343,
+   "lines": [
+    {
+     "id": "ratedef",
+     "start": 183.024,
+     "end": 191.6,
+     "cap": "**Dr Patel:** **Rate of reaction** = change in quantity of reactant or product ÷ time taken. Choose an apparatus matching the observable change!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "gasmass",
+     "start": 191.84,
+     "end": 206.752,
+     "cap": "**Mole:** For **CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂**, use a **gas syringe** (or inverted cylinder over water) OR track **mass loss** on a balance as **CO₂** escapes — never mass loss for light **H₂**!",
+     "who": "mole"
+    },
+    {
+     "id": "xcross",
+     "start": 206.992,
+     "end": 225.403,
+     "cap": "**Rohan:** **Disappearing cross**! Sodium thiosulfate + HCl makes yellow **sulfur precipitate**: **rate ∝ 1/time**, so **15 s** is **60 ÷ 15 = 4× faster** than **60 s**! Note: subjective endpoint, one value per run, and higher concentration does NOT make more sulfur!",
+     "who": "rohan"
+    },
+    {
+     "id": "colorim",
+     "start": 225.643,
+     "end": 232.064,
+     "cap": "**Dr Patel:** For colour changes, a **colorimeter** shines light through the mixture and measures **absorbance** continuously and objectively.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "curve",
+     "start": 232.304,
+     "end": 249.925,
+     "cap": "**Mole:** Read a **volume-vs-time curve**: **steepest at t = 0** (highest conc → max collision frequency) → **shallower** (conc falls → fewer collisions/s) → **horizontal plateau** (**limiting reactant used up**, rate = 0)!",
+     "who": "mole"
+    },
+    {
+     "id": "meanrate",
+     "start": 250.165,
+     "end": 267.509,
+     "cap": "**Joule:** **Mean rate = Δquantity ÷ time**! **48 cm³ ÷ 20 s = 2.4 cm³/s**. Overall trap: plateau at **72 cm³** by **100 s** (recorded to 120 s) → **72 ÷ 100 = 0.72 cm³/s**, NEVER ÷ 120!",
+     "who": "joule"
+    },
+    {
+     "id": "tangent",
+     "start": 267.749,
+     "end": 284.56,
+     "cap": "**Joule:** Rate at **one instant** = **gradient of a tangent** (**Δy ÷ Δx**), a straight line just kissing the curve! From **(0, 20)** to **(40, 68)**: **(68 − 20) ÷ (40 − 0) = 48 ÷ 40 = 1.2 cm³/s**!",
+     "who": "joule"
+    },
+    {
+     "id": "compare",
+     "start": 284.8,
+     "end": 300.203,
+     "cap": "**Mole:** **2 g powder** vs **2 g lumps** with identical acid: powder starts **steeper** and finishes sooner, yet hits the **EXACT SAME 72 cm³ plateau**! Only **halving the limiting reactant (1 g)** halves the plateau to **36 cm³**!",
+     "who": "mole"
+    },
+    {
+     "id": "molestrap",
+     "start": 300.443,
+     "end": 316.443,
+     "cap": "**Dr Patel:** Equal-moles check! With excess zinc, **25 cm³** of **2.0 mol/dm³ HCl** (**0.050 mol**) and **50 cm³** of **1.0 mol/dm³ HCl** (**0.050 mol**) give the **SAME final H₂ volume** — only **2.0 mol/dm³** starts steeper!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "equilibrium",
+   "title": "Reversible reactions & equilibrium",
+   "short": "Equilibrium",
+   "card": true,
+   "start": 317.343,
+   "end": 394.565,
+   "lines": [
+    {
+     "id": "revdef",
+     "start": 319.143,
+     "end": 333.159,
+     "cap": "**Dr Patel:** A **reversible reaction** (**⇌**) goes both ways with **opposite energy changes** of equal size — like **NH₄Cl(s) ⇌ NH₃(g) + HCl(g)**, decomposing on heating and recombining on cooling!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "watertests",
+     "start": 333.399,
+     "end": 349.505,
+     "cap": "**Mole:** Two reversible **tests for water**! Heat **blue** hydrated **CuSO₄·5H₂O** (endo) → **white** anhydrous **CuSO₄**; add water → turns **blue** and warms (exo)! Heat **pink** **CoCl₂·6H₂O** → **blue**; add water → **pink**!",
+     "who": "mole"
+    },
+    {
+     "id": "closed",
+     "start": 349.745,
+     "end": 359.537,
+     "cap": "**Dr Patel:** Equilibrium needs a **closed system** — a sealed vessel where NO substances enter or leave. In an open flask gases escape, so the reverse reaction can never catch up!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "dynamic",
+     "start": 359.777,
+     "end": 374.071,
+     "cap": "**Mole:** Watch our closed-flask escalator! At **t = 0**, forward rate starts **HIGH** while reverse rate starts at **ZERO** (no product yet!). Forward falls as reactants drop; reverse rises until both curves **meet**!",
+     "who": "mole"
+    },
+    {
+     "id": "constant",
+     "start": 374.311,
+     "end": 385.767,
+     "cap": "**Joule:** STAMP IT! At **dynamic equilibrium**, **forward rate = reverse rate** AND concentrations stay **CONSTANT** — NEVER say 'equal' and NEVER say reactions 'stop'! Both continue at matching speed!",
+     "who": "joule"
+    },
+    {
+     "id": "position",
+     "start": 386.007,
+     "end": 393.665,
+     "cap": "**Rohan:** **Position of equilibrium** shows the balance: **to the right** = more products; **to the left** = more reactants. Time to nudge it!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "lechatelier",
+   "title": "Le Chatelier's Principle",
+   "short": "Le Chatelier",
+   "card": true,
+   "start": 394.565,
+   "end": 474.012,
+   "lines": [
+    {
+     "id": "principle",
+     "start": 396.365,
+     "end": 405.368,
+     "cap": "**Dr Patel:** **Le Chatelier's Principle**: if a system at dynamic equilibrium is subjected to a change, equilibrium shifts in the direction that **opposes** that change!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "temprule",
+     "start": 405.608,
+     "end": 413.587,
+     "cap": "**Joule:** **Temperature**! Increase temperature → shifts **ENDOTHERMIC** (absorbs extra heat). Decrease temperature → shifts **EXOTHERMIC** (releases heat to warm back up)!",
+     "who": "joule"
+    },
+    {
+     "id": "no2flask",
+     "start": 413.827,
+     "end": 430.104,
+     "cap": "**Mole:** Sealed flask **2NO₂(g, brown) ⇌ N₂O₄(g, colourless)**, **ΔH = −58 kJ/mol** (exothermic forward)! **Cool** → shifts **right** → more colourless **N₂O₄** → **PALER**! **Heat** → shifts **left** → **DARKER brown**!",
+     "who": "mole"
+    },
+    {
+     "id": "pressrule",
+     "start": 430.344,
+     "end": 445.107,
+     "cap": "**Mole:** **Pressure (GASES ONLY!)**! Count GAS moles on both sides! **Increase pressure** → shifts to **FEWER gas moles** (**2 mol NO₂ → 1 mol N₂O₄** shifts right → paler after squashing!). **Decrease pressure** → **MORE gas moles**!",
+     "who": "mole"
+    },
+    {
+     "id": "equalmol",
+     "start": 445.347,
+     "end": 455.011,
+     "cap": "**Rohan:** Check **H₂(g) + I₂(g) ⇌ 2HI(g)**: **1 + 1 = 2 mol gas** left vs **2 mol gas** right — EQUAL! So pressure causes **NO shift**!",
+     "who": "rohan"
+    },
+    {
+     "id": "concrule",
+     "start": 455.251,
+     "end": 463.784,
+     "cap": "**Dr Patel:** **Concentration**! Add a species → shifts **AWAY** from it (adding **SCN⁻** to **Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺** shifts right → deeper red!). Remove a product → shifts **TOWARD** it!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "catshift",
+     "start": 464.024,
+     "end": 473.112,
+     "cap": "**Joule:** **CATALYST ZERO-SHIFT BADGE**! Catalysts speed up forward AND reverse rates **EQUALLY** → equilibrium reached **FASTER**, **ZERO shift** in position or yield!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "haber",
+   "title": "Haber & Contact compromises",
+   "short": "Haber & Contact",
+   "card": true,
+   "start": 474.012,
+   "end": 581.619,
+   "lines": [
+    {
+     "id": "rateyield",
+     "start": 475.812,
+     "end": 484.26,
+     "cap": "**Dr Patel:** Separate **RATE** (how fast — collision theory) from **YIELD** (how much at equilibrium — Le Chatelier). Industry runs on the **compromise** between them!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "habereq",
+     "start": 484.5,
+     "end": 502.996,
+     "cap": "**Mole:** **Haber process**: **N₂(g) + 3H₂(g) ⇌ 2NH₃(g)**, **ΔH = −92 kJ/mol** (exothermic)! Gas moles: **1 + 3 = 4 mol → 2 mol**! **N₂** from fractional distillation of liquid air; **H₂** from methane via steam reforming!",
+     "who": "mole"
+    },
+    {
+     "id": "habertemp",
+     "start": 503.236,
+     "end": 520.665,
+     "cap": "**Joule:** **~450 °C compromise**! Exothermic forward means low temperature boosts yield (**350 °C: 38% → 450 °C: 19% → 550 °C: 10%** at 200 atm), YET rate is too slow! **450 °C** balances **~15–25%** single-pass yield with economic rate!",
+     "who": "joule"
+    },
+    {
+     "id": "haberpress",
+     "start": 520.905,
+     "end": 535.903,
+     "cap": "**Mole:** **~200 atm compromise**! With **4 → 2 gas moles**, higher pressure boosts BOTH **rate** (collision frequency) AND **yield** (fewer gas moles)! Above 200 atm is too costly and risks explosion!",
+     "who": "mole"
+    },
+    {
+     "id": "habercat",
+     "start": 536.143,
+     "end": 544.889,
+     "cap": "**Dr Patel:** **Iron catalyst** speeds both directions equally — **ZERO shift** in yield, yet essential so equilibrium is reached quickly at **450 °C**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "recycle",
+     "start": 545.129,
+     "end": 561.812,
+     "cap": "**Rohan:** Cooling **liquefies NH₃** to remove product (shifts right!), and unreacted **N₂ + H₂ recycle**! Even if **500 mol N₂** leaves **420 mol** (**80 mol** reacted = **16%**, giving **160 mol NH₃**), recycling boosts overall conversion!",
+     "who": "rohan"
+    },
+    {
+     "id": "contact",
+     "start": 562.052,
+     "end": 580.719,
+     "cap": "**Dr Patel:** **Contact process** (sulfuric acid): **2SO₂(g) + O₂(g) ⇌ 2SO₃(g)** (**ΔH = −196**, **3 → 2 gas mol**) at **~450 °C**, **~1–2 atm**, **V₂O₅** catalyst! High pressure WOULD raise yield slightly — skipped ONLY because yield is already **~98%**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 581.619,
+   "end": 673.529,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 583.419,
+     "end": 590.331,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 traps — lock these in to guard every rates and equilibrium mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 590.571,
+     "end": 604.821,
+     "cap": "**Rohan:** **Wall vs Tunnel** (Temp jumps Ea; Catalyst tunnels lower)! **Steep → Shallow → Flat**! **Closed · Equal Rates · CONSTANT Conc**! **Cool → Exo · High P → Fewer GAS Moles · Catalyst = ZERO Shift**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 605.061,
+     "end": 615.6,
+     "cap": "**Joule:** Trap 1: bare 'more collisions' or omitting energy for temperature! Write **more FREQUENT successful collisions**, and for temperature stress a **greater proportion with energy ≥ Ea**!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 615.84,
+     "end": 626.656,
+     "cap": "**Mole:** Trap 2: saying powder, heat, or catalyst makes **more gas** or **more sulfur**! Rate factors steepen curves — ONLY **moles of limiting reactant** change the plateau!",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 626.896,
+     "end": 638.373,
+     "cap": "**Dr Patel:** Trap 3: dividing **72 cm³** by recording time **120 s** instead of finish time **100 s (0.72 cm³/s)**, or saying 'stir' or 'add more volume of same-conc acid'!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 638.613,
+     "end": 648.96,
+     "cap": "**Mole:** Trap 4: **DOUBLE EQUILIBRIUM SIN** — saying reactions 'stop' or concentrations are 'equal'! Both continue at **EQUAL RATES**, and concentrations stay **CONSTANT**!",
+     "who": "mole"
+    },
+    {
+     "id": "t5",
+     "start": 649.2,
+     "end": 658.309,
+     "cap": "**Joule:** Trap 5: claiming **iron catalyst** or **high temperature** raises exothermic yield! Catalysts give **ZERO shift**, and high temperature **LOWERS** exothermic yield!",
+     "who": "joule"
+    },
+    {
+     "id": "t6",
+     "start": 658.549,
+     "end": 672.629,
+     "cap": "**Cell:** Trap 6: counting non-gases for pressure, saying Contact uses 1–2 atm because gas moles are equal (**3 → 2**, yield already **~98%**!), or saying hot enzymes 'die' — they **DENATURE**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 673.529,
+   "end": 812.076,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 675.329,
+     "end": 682.156,
+     "cap": "**Rohan:** Five rapid Rates & Equilibrium questions! Call out each mark-scheme answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 682.396,
+     "end": 688.988,
+     "cap": "**Joule:** Question 1: Explain via collision theory why higher temperature boosts rate — name BOTH effects and the bigger one!",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 693.228,
+     "end": 702.764,
+     "cap": "**Joule:** More **kinetic energy** → **more frequent collisions** AND, crucially, a **greater proportion have energy ≥ Ea** → more successful collisions per second!",
+     "who": "joule"
+    },
+    {
+     "id": "q2",
+     "start": 703.004,
+     "end": 712.22,
+     "cap": "**Dr Patel:** Question 2: **48 cm³** of CO₂ forms in **20 s**. Find **mean rate** with units — and how to find rate at **one instant**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 716.46,
+     "end": 727.596,
+     "cap": "**Rohan:** Mean rate = **48 ÷ 20 = 2.4 cm³/s**! Instantaneous rate = **gradient of a tangent** (**Δy ÷ Δx**) at that point!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 727.836,
+     "end": 734.641,
+     "cap": "**Mole:** Question 3: State the **two features** of **dynamic equilibrium** in a closed system — exact wording!",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 738.881,
+     "end": 745.26,
+     "cap": "**Mole:** **Forward rate = reverse rate** (both ongoing!) AND concentrations stay **CONSTANT** (NOT equal)!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 745.5,
+     "end": 755.633,
+     "cap": "**Dr Patel:** Question 4: For **2NO₂(g, brown) ⇌ N₂O₄(g, colourless)** (**ΔH = −58 kJ/mol**), how do position and colour change when **cooled**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 759.873,
+     "end": 766.785,
+     "cap": "**Rohan:** Cooling shifts **RIGHT** (exothermic) → more colourless **N₂O₄** → mixture turns **PALER / less brown**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 767.025,
+     "end": 779.015,
+     "cap": "**Mole:** Question 5: Haber process (**N₂ + 3H₂ ⇌ 2NH₃**): give gas-mole ratio, **three conditions**, and iron catalyst's effect on **yield**!",
+     "who": "mole"
+    },
+    {
+     "id": "a5",
+     "start": 783.255,
+     "end": 792.407,
+     "cap": "**Cell:** **4 → 2 gas moles**; **~450 °C, ~200 atm, iron**; reaches equilibrium **faster** with **ZERO effect on yield**!",
+     "who": "cell"
+    },
+    {
+     "id": "outro",
+     "start": 792.647,
+     "end": 798.449,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 798.689,
+     "end": 804.172,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is your stopwatch back — plus Mole's **Master of Equilibrium Badge**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 804.412,
+     "end": 810.876,
+     "cap": "**Rohan:** YES! My grades and focus reached equal— wait: **CONSTANT** levels, at **EQUAL** forward and reverse effort!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 812.076
+}

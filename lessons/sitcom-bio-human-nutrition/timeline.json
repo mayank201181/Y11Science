@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Bile Is Not an Enzyme",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 56.959,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.597,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology opens the lunchbox on **Human Nutrition**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 7.857,
+     "end": 18.844,
+     "cap": "**Rohan:** Check my poster, Dr Patel! Bile is a fat-digesting enzyme made in the gall bladder, fibre gives slow glucose, and egestion equals excretion. Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 19.104,
+     "end": 24.224,
+     "cap": "**Dr Patel:** Three red-pen disasters before lunch, Rohan. That first line alone is a **triple error**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 24.484,
+     "end": 35.001,
+     "cap": "**Mole:** Drop the pen — I brought **dish soap**! **Bile is NOT an enzyme!** Made in the **liver**, stored in the **gall bladder**, it physically **emulsifies** fat and neutralises acid!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 35.261,
+     "end": 44.392,
+     "cap": "**Cell:** Humans make ZERO cellulase for fibre, **villi** fold the ileum into a **200 m²** tennis court, and **egestion** is NEVER **excretion**!",
+     "who": "cell"
+    },
+    {
+     "id": "joule1",
+     "start": 44.652,
+     "end": 51.244,
+     "cap": "**Joule:** And burn a biscuit under cold water without dividing by food mass and your **calorimetry** drops half its marks!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 51.504,
+     "end": 55.259,
+     "cap": "**LAB NOTES LIVE** — Episode 6: Bile Is Not an Enzyme.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "diet",
+   "title": "Balanced diet, deficiencies & energy",
+   "short": "Diet & energy",
+   "card": true,
+   "start": 56.959,
+   "end": 167.079,
+   "lines": [
+    {
+     "id": "bal",
+     "start": 58.759,
+     "end": 70.172,
+     "cap": "**Dr Patel:** A **balanced diet** supplies all **seven** nutrient classes in the right proportions: **carbohydrates, fats, proteins, vitamins, minerals, fibre, and water** — never count starch or glucose separately!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "macro",
+     "start": 70.432,
+     "end": 87.776,
+     "cap": "**Mole:** **Carbohydrates** (4 kcal/g; bread, rice) are our main energy fuel. **Fats** (9 kcal/g; oils, butter) store **twice** the energy per gram, insulate, and build membranes. **Proteins** (amino acids; meat, eggs, legumes) drive growth, repair, and enzymes.",
+     "who": "mole"
+    },
+    {
+     "id": "vitc",
+     "start": 88.036,
+     "end": 100.537,
+     "cap": "**Cell:** **Vitamin C** (ascorbic acid; citrus, peppers) builds **collagen** for connective tissue. Without it — like 1700s sailors — you get **scurvy**: bleeding gums and slow wound healing!",
+     "who": "cell"
+    },
+    {
+     "id": "vitd",
+     "start": 100.797,
+     "end": 113.256,
+     "cap": "**Dr Patel:** **Vitamin D** (oily fish, eggs, sunlight) aids **calcium** absorption and bone mineralisation; deficiency causes **rickets** (soft, deformed bones). **Calcium** (dairy, greens) builds bones, teeth, and muscle contraction.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "iron",
+     "start": 113.516,
+     "end": 126.359,
+     "cap": "**Cell:** **Iron** (red meat, spinach, lentils) builds **haemoglobin** in red blood cells. Deficiency causes **anaemia** — less oxygen carried, less respiration, causing tiredness and breathlessness.",
+     "who": "cell"
+    },
+    {
+     "id": "fibre",
+     "start": 126.619,
+     "end": 139.717,
+     "cap": "**Rohan:** **Dietary fibre** is plant **cellulose** — zero human **cellulase**, so zero glucose! It adds bulk for **peristalsis**, preventing constipation. **Water** is the solvent for reactions, transport, and sweat cooling.",
+     "who": "rohan"
+    },
+    {
+     "id": "bmr",
+     "start": 139.977,
+     "end": 153.481,
+     "cap": "**Joule:** **Basal metabolic rate (BMR)** is resting energy use. Demand rises with **growth**, muscle mass in **males**, **size**, **cold**, **pregnancy** (+300 kcal/day), and **activity** — athletes exceed **4,000 kcal/day**!",
+     "who": "joule"
+    },
+    {
+     "id": "mal",
+     "start": 153.741,
+     "end": 166.179,
+     "cap": "**Dr Patel:** **Malnutrition** means ANY unbalanced diet: **undernutrition** causes **kwashiorkor** (protein lack) or **marasmus** (total lack), while **overnutrition** causes **obesity**, type 2 diabetes, and heart disease.",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "canal",
+   "title": "Alimentary canal, peristalsis & pH",
+   "short": "Alimentary canal",
+   "card": true,
+   "start": 167.079,
+   "end": 270.991,
+   "lines": [
+    {
+     "id": "route",
+     "start": 168.879,
+     "end": 179.737,
+     "cap": "**Dr Patel:** Trace the **alimentary canal**: **mouth → oesophagus → stomach → duodenum → ileum → colon → rectum → anus**. Food NEVER enters **liver**, **gall bladder**, or **pancreas** — they are **accessory organs**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "five",
+     "start": 179.997,
+     "end": 194.312,
+     "cap": "**Cell:** Five processes in order: **ingestion** (eating), **digestion** (large insoluble → small soluble), **absorption** (into blood or lymph), **assimilation** (cells using nutrients), and **egestion** (faeces out).",
+     "who": "cell"
+    },
+    {
+     "id": "mech",
+     "start": 194.572,
+     "end": 209.825,
+     "cap": "**Mole:** **Mechanical digestion** breaks food physically without changing molecules, boosting surface area — via **stomach churning** and **teeth** (incisors cut, canines tear, premolars and molars grind; cut sugar frequency and use fluoride against bacterial acid!).",
+     "who": "mole"
+    },
+    {
+     "id": "peri",
+     "start": 210.085,
+     "end": 221.605,
+     "cap": "**Cell:** Swallowed food reaches your stomach even upside down by **peristalsis**! **Circular muscle** contracts behind the **bolus** to push it forward, while **longitudinal muscle** widens the gut ahead!",
+     "who": "cell"
+    },
+    {
+     "id": "stom",
+     "start": 221.865,
+     "end": 233.215,
+     "cap": "**Dr Patel:** The **stomach** churns food and secretes **pepsin** (protease) plus **HCl (pH ≈ 2)** to kill bacteria and give pepsin's optimum pH — while thick alkaline **mucus** protects the lining!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ph",
+     "start": 233.475,
+     "end": 245.805,
+     "cap": "**Joule:** Track the gut **pH shift**: neutral **pH 7** in the mouth, plunging to **pH 2** in the stomach, then rising to **pH 7–8** in the **duodenum** via alkaline bile and pancreatic **sodium hydrogencarbonate**!",
+     "who": "joule"
+    },
+    {
+     "id": "colon",
+     "start": 246.065,
+     "end": 256.796,
+     "cap": "**Rohan:** After the ileum, the **colon** absorbs remaining water and mineral salts — rushing through in **diarrhoea** causes **dehydration**. The **rectum** stores faeces for the **anus**.",
+     "who": "rohan"
+    },
+    {
+     "id": "egest",
+     "start": 257.056,
+     "end": 270.091,
+     "cap": "**Cell:** Exam siren! **Egestion is NOT excretion!** Faeces are undigested fibre never inside cells; **excretion** removes metabolic waste like **urea** and **CO₂**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "enzymes",
+   "title": "Digestive enzymes & bile emulsification",
+   "short": "Enzymes & bile",
+   "card": true,
+   "start": 270.991,
+   "end": 377.829,
+   "lines": [
+    {
+     "id": "hydro",
+     "start": 272.791,
+     "end": 284.161,
+     "cap": "**Mole:** **Chemical digestion** uses specific enzymes for **hydrolysis** — adding water to split bonds in large, insoluble polymers into small, soluble molecules.",
+     "who": "mole"
+    },
+    {
+     "id": "starch",
+     "start": 284.421,
+     "end": 295.643,
+     "cap": "**Dr Patel:** First, the **starch relay**: **salivary amylase** (mouth) and **pancreatic amylase** (duodenum) break **starch → maltose**; then **maltase** on the small intestine wall splits **maltose → glucose**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "denat",
+     "start": 295.903,
+     "end": 307.999,
+     "cap": "**Cell:** Starch digestion stops in the stomach because **HCl at pH 2** **denatures** salivary amylase — warping its active site so starch cannot bind! Never say acid 'kills' it!",
+     "who": "cell"
+    },
+    {
+     "id": "prot",
+     "start": 308.259,
+     "end": 319.288,
+     "cap": "**Dr Patel:** Second, **proteases** break **proteins**: **pepsin** acts in the stomach at **pH 2**, and pancreatic protease like **trypsin** finishes breakdown to **amino acids** at **pH 7–8**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "lip",
+     "start": 319.548,
+     "end": 330.599,
+     "cap": "**Mole:** Third, **lipase** — from the **pancreas**, acting in the **small intestine** at **pH 7–8** — splits **fats → fatty acids AND glycerol**. Never omit glycerol!",
+     "who": "mole"
+    },
+    {
+     "id": "bile1",
+     "start": 330.859,
+     "end": 340.565,
+     "cap": "**Mole:** Siren time: **BILE IS NOT AN ENZYME!** It is **produced in the liver**, **stored in the gall bladder**, and released into the **duodenum** via the bile duct.",
+     "who": "mole"
+    },
+    {
+     "id": "emul",
+     "start": 340.825,
+     "end": 352.303,
+     "cap": "**Mole:** Job one: **emulsification** — like dish soap! Bile salts physically break fat globules into tiny droplets, boosting **surface area** for **lipase** — zero bonds broken!",
+     "who": "mole"
+    },
+    {
+     "id": "neut",
+     "start": 352.563,
+     "end": 362.76,
+     "cap": "**Dr Patel:** Job two: **neutralisation**! Alkaline bile (with sodium hydrogencarbonate) neutralises acidic **chyme** from the stomach for optimum pancreatic **pH 7–8**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "exp",
+     "start": 363.02,
+     "end": 376.929,
+     "cap": "**Joule:** At **37 °C**, mix milk, **lipase**, alkali, and pink **phenolphthalein**. Tube A gets **bile**; Tube B gets **water (control!)**. Acidic fatty acids turn pink colourless — Tube A clears **faster**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "villi",
+   "title": "Ileum villi, absorption & the liver",
+   "short": "Villi & liver",
+   "card": true,
+   "start": 377.829,
+   "end": 481.681,
+   "lines": [
+    {
+     "id": "area",
+     "start": 379.629,
+     "end": 392.003,
+     "cap": "**Cell:** The **6 m** ileum uses folds, **villi**, and brush-border **microvilli** to reach **~200 m²** — a tennis court, **400 times** a smooth 0.5 m² tube!",
+     "who": "cell"
+    },
+    {
+     "id": "villus",
+     "start": 392.263,
+     "end": 404.295,
+     "cap": "**Cell:** Match **villus** features to Fick's factors: **villi and microvilli** give huge **surface area**; a **single epithelial cell layer** gives a short **diffusion distance**; rhythmic swaying mixes contents!",
+     "who": "cell"
+    },
+    {
+     "id": "blood",
+     "start": 404.555,
+     "end": 415.093,
+     "cap": "**Dr Patel:** Dense **blood capillaries** carry **glucose and amino acids** away to keep a steep **gradient** — while **active transport** (using **ATP** from mitochondria) pumps remaining glucose uphill!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "lacteal",
+     "start": 415.353,
+     "end": 427.087,
+     "cap": "**Mole:** **Fatty acids and glycerol** reassemble into triglycerides, package as **chylomicrons**, and enter the central **lacteal** (lymph vessel). NEVER put glucose in the lacteal!",
+     "who": "mole"
+    },
+    {
+     "id": "portal",
+     "start": 427.347,
+     "end": 435.709,
+     "cap": "**Rohan:** Absorbed **glucose and amino acids** do not head straight to the heart — the **hepatic portal vein** delivers them straight to the **liver** first!",
+     "who": "rohan"
+    },
+    {
+     "id": "assim",
+     "start": 435.969,
+     "end": 446.636,
+     "cap": "**Dr Patel:** **Absorption** moves nutrients into blood or lymph; **assimilation** is body cells taking up and **using** them — glucose for respiration, amino acids for proteins, fats for membranes.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "glyc",
+     "start": 446.896,
+     "end": 457.456,
+     "cap": "**Cell:** The **liver** stores excess glucose as insoluble, branched **glycogen** — NEVER starch! — aided by **insulin**, releasing glucose when levels fall (**homeostasis**).",
+     "who": "cell"
+    },
+    {
+     "id": "deam",
+     "start": 457.716,
+     "end": 469.321,
+     "cap": "**Mole:** Surplus **amino acids** cannot be stored, so the liver performs **deamination**: converting the amino group to **urea** (excreted by **kidneys**) while respiring the carbon part.",
+     "who": "mole"
+    },
+    {
+     "id": "liver2",
+     "start": 469.581,
+     "end": 480.781,
+     "cap": "**Dr Patel:** The liver also builds plasma proteins (**fibrinogen, albumin**), stores **iron and vitamins A and D**, recycles old red blood cells (pigment → **bile**!), and **detoxifies** alcohol.",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "calorimetry",
+   "title": "Core Practical: energy in food (2.33B)",
+   "short": "Food calorimetry",
+   "card": true,
+   "start": 481.681,
+   "end": 562.887,
+   "lines": [
+    {
+     "id": "setup",
+     "start": 483.481,
+     "end": 494.788,
+     "cap": "**Joule:** Practical 2.33B — **food calorimetry**! Put **20 cm³ (= 20 g)** water in a boiling tube and note **T₁**. Weigh dry food on a **mounted needle**, burn underneath, stir, and record peak **T₂**!",
+     "who": "joule"
+    },
+    {
+     "id": "form",
+     "start": 495.048,
+     "end": 508.104,
+     "cap": "**Dr Patel:** Specific heat capacity of water is **4.2 J/(g °C)**. **Energy (J) = m_water × 4.2 × ΔT** (with **ΔT = T₂ − T₁**). Divide by **food mass** for **J/g** — fair comparison across sizes!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ex1",
+     "start": 508.364,
+     "end": 525.495,
+     "cap": "**Joule:** Example: a **0.50 g** biscuit heats **25 g** water from **20 °C to 40 °C** (**ΔT = 20 °C**). **25 × 4.2 × 20 = 2,100 J**. Divide by **0.50 g**: **4,200 J/g** (**4.2 kJ/g**)!",
+     "who": "joule"
+    },
+    {
+     "id": "crisp",
+     "start": 525.755,
+     "end": 541.029,
+     "cap": "**Rohan:** My **1.0 g** crisp warmed **20 g** water by **30 °C**: **20 × 4.2 × 30 = 2,520 J/g** (**≈ 2.5 kJ/g**) — yet the packet says **21 kJ/g**! Why?",
+     "who": "rohan"
+    },
+    {
+     "id": "loss",
+     "start": 541.289,
+     "end": 551.807,
+     "cap": "**Mole:** Nearly 90% escaped! Quote **BOTH** causes: (1) **heat lost to air**, glass tube, and needle; and (2) **incomplete combustion**, leaving black carbon soot!",
+     "who": "mole"
+    },
+    {
+     "id": "upgrade",
+     "start": 552.067,
+     "end": 561.987,
+     "cap": "**Dr Patel:** Improve accuracy with an **insulated foil draught shield**, a **lid**, stirring, and repeating — while food labels use a sealed **bomb calorimeter** with a water jacket and **pure oxygen**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 562.887,
+   "end": 652.655,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 564.687,
+     "end": 570.148,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 Human Nutrition traps — lock these in.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 570.408,
+     "end": 586.941,
+     "cap": "**Rohan:** **Dish-soap bile** (liver makes, gall bladder stores). **Amylase → Maltose; Maltase → Glucose**. **Villi Fick's trio** (microvilli, 1-cell wall, capillaries & lacteal). And **E (J/g) = (m × 4.2 × ΔT) ÷ m_food**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 587.201,
+     "end": 598.444,
+     "cap": "**Mole:** Trap 1 — the triple error: calling **bile** an enzyme made in the gall bladder! Made in the **liver**, **NOT an enzyme**, it physically **emulsifies** fat and neutralises acid!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 598.704,
+     "end": 606.96,
+     "cap": "**Cell:** Trap 2: claiming **cellulose fibre** releases glucose! Humans have ZERO **cellulase** — fibre adds bulk for **peristalsis**.",
+     "who": "cell"
+    },
+    {
+     "id": "t3",
+     "start": 607.22,
+     "end": 617.503,
+     "cap": "**Dr Patel:** Trap 3: calling faeces **excretion**! Faeces are **egested** undigested food; **excretion** removes metabolic waste like **urea** and **CO₂**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 617.763,
+     "end": 629.859,
+     "cap": "**Rohan:** Trap 4: saying amylase makes glucose directly, or omitting **glycerol** from lipase! Amylase → **maltose** (maltase → **glucose**); lipase → **fatty acids + glycerol**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 630.119,
+     "end": 641.98,
+     "cap": "**Cell:** Trap 5: routing **glucose** into the **lacteal**, or storing glucose as starch! Glucose & amino acids → **blood capillaries → liver (glycogen)**; fats → **lacteal**!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 642.24,
+     "end": 651.755,
+     "cap": "**Joule:** Trap 6: forgetting to **divide by food mass** in calorimetry, citing only one heat-loss cause, or forgetting a **water control tube** in the bile-and-lipase test!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 652.655,
+   "end": 781.925,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 654.455,
+     "end": 660.129,
+     "cap": "**Rohan:** Five rapid Human Nutrition questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 660.389,
+     "end": 665.915,
+     "cap": "**Mole:** Question 1: Where is **bile** produced, where is it stored, and what are its **two functions**?",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 670.175,
+     "end": 679.86,
+     "cap": "**Mole:** Made in the **liver**, stored in the **gall bladder**; (1) **emulsifies fats** for larger surface area for lipase, and (2) **neutralises** stomach acid!",
+     "who": "mole"
+    },
+    {
+     "id": "q2",
+     "start": 680.12,
+     "end": 685.475,
+     "cap": "**Dr Patel:** Question 2: Name the **two enzymes** that turn **starch** completely into **glucose**, and each product!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 689.735,
+     "end": 696.327,
+     "cap": "**Dr Patel:** **Amylase** turns **starch → maltose**; **maltase** on the small intestine wall turns **maltose → glucose**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q3",
+     "start": 696.587,
+     "end": 704.053,
+     "cap": "**Cell:** Question 3: In a **villus**, what absorbs **glucose and amino acids**, and what absorbs **fatty acids and glycerol**?",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 708.313,
+     "end": 715.673,
+     "cap": "**Cell:** **Blood capillaries** absorb **glucose and amino acids**; the central **lacteal** absorbs **fatty acids and glycerol**!",
+     "who": "cell"
+    },
+    {
+     "id": "q4",
+     "start": 715.933,
+     "end": 720.179,
+     "cap": "**Dr Patel:** Question 4: Why is expelling faeces called **egestion** and NOT **excretion**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 724.439,
+     "end": 734.231,
+     "cap": "**Rohan:** Faeces are **undigested food** that never entered cells; **excretion** removes metabolic wastes like **urea** and **CO₂**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 734.491,
+     "end": 743.835,
+     "cap": "**Joule:** Question 5: A **0.50 g** biscuit warms **25 g** water by **20 °C** (c = 4.2 J/g °C). Energy per gram?",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 748.095,
+     "end": 758.207,
+     "cap": "**Rohan:** **25 × 4.2 × 20 = 2,100 J**, divided by **0.50 g** equals **4,200 J/g** (**4.2 kJ/g**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 758.467,
+     "end": 764.12,
+     "cap": "**Dr Patel:** Spot-on. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 764.38,
+     "end": 771.783,
+     "cap": "**Mole:** Five out of five, Rohan! Presenting your Official Dish-Soap Emulsifier Badge — strictly zero '-ase' suffix!",
+     "who": "mole"
+    },
+    {
+     "id": "sting2",
+     "start": 772.043,
+     "end": 780.725,
+     "cap": "**Rohan:** YES! My liver is literally secreting enzymes— wait, **alkaline bile salts that physically emulsify fat**, stored in the gall bladder!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 781.925
+}

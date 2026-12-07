@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Cold Syringes & Hot Air",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.339,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.6,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 hits **Chemistry of the Environment** — from drinking water to Earth's climate!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.86,
+     "end": 20.999,
+     "cap": "**Rohan:** Check my mock! Hot copper syringe got 17% O₂, blue CuSO₄ proved salt water pure, petrol nitrogen makes NOₓ, and CO₂ melts the ozone hole!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 21.259,
+     "end": 27.467,
+     "cap": "**Dr Patel:** Zero out of four! Hand over that glowing 'Ozone Hole' poster — four exam traps in one sentence!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 27.727,
+     "end": 38.671,
+     "cap": "**Mole:** Atmosphere inspection live! We rebuild **water purity**, **78% N₂ and 21% O₂** dry air, **acid rain**, and **sacrificial zinc**!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 38.931,
+     "end": 45.309,
+     "cap": "**Joule:** Physics backup: **short-wave solar** in, **long-wave infrared** trapped out, and **2000 °C** engine sparks!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 45.569,
+     "end": 55.041,
+     "cap": "**Cell:** Biology too: **CO** hijacking haemoglobin, **photosynthesis** in the carbon cycle, and **eutrophication** crashing oxygen!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 55.301,
+     "end": 59.739,
+     "cap": "**LAB NOTES LIVE** — Episode 25: Cold Syringes & Hot Air.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "Water tests, purity & domestic treatment",
+   "short": "Water & purity",
+   "card": true,
+   "start": 61.339,
+   "end": 142.697,
+   "lines": [
+    {
+     "id": "cuso4",
+     "start": 63.139,
+     "end": 74.957,
+     "cap": "**Mole:** Two tests show water is **present**. **Anhydrous** (without water) **copper(II) sulfate** turns **white to blue**: **CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s)** — reversible on heating!",
+     "who": "mole"
+    },
+    {
+     "id": "cocl2",
+     "start": 75.217,
+     "end": 81.34,
+     "cap": "**Dr Patel:** Second: dry **cobalt(II) chloride paper** turns **blue to pink** when wet. Never swap those two colour changes!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "prespur",
+     "start": 81.6,
+     "end": 94.528,
+     "cap": "**Dr Patel:** Stamp it: **PRESENCE ≠ PURITY!** Chemical tests only confirm water is present. Prove **purity** with sharp constants at 1 atm: melting point **0 °C**, boiling point **100 °C**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "impure",
+     "start": 94.788,
+     "end": 109.316,
+     "cap": "**Rohan:** Dissolved solutes **lower** MP below **0 °C** and **raise** BP above **100 °C**! Turning CuSO₄ blue and boiling at **102 °C** means water is **impure** — and filtering only removes suspended solids!",
+     "who": "rohan"
+    },
+    {
+     "id": "treat",
+     "start": 109.576,
+     "end": 124.915,
+     "cap": "**Mole:** Making reservoir water **potable** (safe to drink) takes two stages! **1. Filtration** through **sand and gravel** removes suspended solids, NOT bacteria. **2. Chlorination** adds chlorine to **kill harmful bacteria and pathogens**!",
+     "who": "mole"
+    },
+    {
+     "id": "cldose",
+     "start": 125.175,
+     "end": 132.364,
+     "cap": "**Cell:** Control that chlorine dose: too little leaves pathogens alive; too much ruins taste and makes harmful by-products!",
+     "who": "cell"
+    },
+    {
+     "id": "distill",
+     "start": 132.624,
+     "end": 141.797,
+     "cap": "**Joule:** **Distillation** gives ultra-pure water, yet boiling whole city supplies uses far too much **energy** and costs too much — filtration plus chlorination wins!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "title": "Clean dry air & the 21% oxygen practical",
+   "short": "Air & 21% O₂",
+   "card": true,
+   "start": 142.697,
+   "end": 235.896,
+   "lines": [
+    {
+     "id": "aircomp",
+     "start": 144.497,
+     "end": 161.223,
+     "cap": "**Mole:** **Clean dry air** (variable **1–4% water vapour** removed) is **~78% N₂**, **~21% O₂**, **~1% argon** and noble gases, and **~0.04% CO₂** — never 0.4% or 4%!",
+     "who": "mole"
+    },
+    {
+     "id": "n2bond",
+     "start": 161.483,
+     "end": 171.701,
+     "cap": "**Dr Patel:** Nitrogen is NOT a noble gas — **argon** is! Nitrogen is unreactive at room temperature because of its strong **N≡N triple bond** (~945 kJ/mol).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "curig",
+     "start": 171.961,
+     "end": 186.703,
+     "cap": "**Mole:** Edexcel's **% O₂ practical**: push **100 cm³** air between syringes over **excess heated copper**: **2Cu + O₂ → 2CuO**. Pink copper turns **black copper(II) oxide**, removing **O₂ only**!",
+     "who": "mole"
+    },
+    {
+     "id": "cumath",
+     "start": 186.963,
+     "end": 204.285,
+     "cap": "**Joule:** Volume drops **100 → 79 cm³**: **((100 − 79) ÷ 100) × 100 = 21% O₂**! Exam drill: **250 cm³** air loses **21% × 250 = 52.5 cm³** O₂, leaving **197.5 cm³** — mostly **nitrogen**!",
+     "who": "joule"
+    },
+    {
+     "id": "altprac",
+     "start": 204.545,
+     "end": 212.417,
+     "cap": "**Dr Patel:** Damp **iron wool** rusting in a sealed tube, or burning **phosphorus** over water, gives the same **~21%** (**one-fifth**) water rise!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cooltrap",
+     "start": 212.677,
+     "end": 223.28,
+     "cap": "**Rohan:** Why **17%** instead of **21%**? Either **insufficient copper** (pink Cu must remain!) or reading **before cooling to room temperature** — hot gas expands!",
+     "who": "rohan"
+    },
+    {
+     "id": "co2uses",
+     "start": 223.54,
+     "end": 234.996,
+     "cap": "**Mole:** **CO₂** uses! **Fire extinguishers**: denser than air and non-flammable, smothering O₂. **Fizzy drinks**: dissolves **under pressure**, forming weak **carbonic acid (H₂CO₃)**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "pollutants",
+   "title": "Combustion, air pollutants & acid rain",
+   "short": "Pollutants & acid",
+   "card": true,
+   "start": 235.896,
+   "end": 353.905,
+   "lines": [
+    {
+     "id": "combust",
+     "start": 237.696,
+     "end": 254.315,
+     "cap": "**Joule:** **Complete combustion** (plenty of O₂, blue flame) gives **most energy**: **CH₄ + 2O₂ → CO₂ + 2H₂O**. **Incomplete combustion** (limited O₂, yellow flame) gives **less energy**, toxic **CO** (**2CH₄ + 3O₂ → 2CO + 4H₂O**) and **soot**!",
+     "who": "joule"
+    },
+    {
+     "id": "co",
+     "start": 254.575,
+     "end": 264.921,
+     "cap": "**Cell:** **Carbon monoxide (CO)** is colourless, odourless, and toxic — binding strongly to **haemoglobin** to form **carboxyhaemoglobin**, slashing blood's **O₂ transport**!",
+     "who": "cell"
+    },
+    {
+     "id": "so2",
+     "start": 265.181,
+     "end": 280.669,
+     "cap": "**Mole:** **Sulfur dioxide (SO₂)** comes from **sulfur impurities in fossil fuels** (**S + O₂ → SO₂**), causing acid rain and lung damage. **Particulates (PM2.5)** — diesel soot — lodge deep in lungs, causing respiratory and heart disease!",
+     "who": "mole"
+    },
+    {
+     "id": "nox",
+     "start": 280.929,
+     "end": 297.271,
+     "cap": "**Joule:** STAMP IT: **PETROL HAS ALMOST ZERO NITROGEN!** **NOₓ** forms at **2000 °C** in engines (or lightning) when **air N₂ + O₂ → 2NO → 2NO₂** — causing acid rain and **photochemical smog** in sunlight!",
+     "who": "joule"
+    },
+    {
+     "id": "catconv",
+     "start": 297.531,
+     "end": 316.944,
+     "cap": "**Mole:** **Catalytic converters** (**Pt / Rh** catalysts) run **2CO + 2NO → 2CO₂ + N₂**! At that **2:1** ratio, **48 dm³ CO** yields **24 dm³ N₂** — converters cut CO and NOₓ, NOT CO₂!",
+     "who": "mole"
+    },
+    {
+     "id": "acidform",
+     "start": 317.204,
+     "end": 333.439,
+     "cap": "**Dr Patel:** **Acid rain** has **pH < 5.6**. Sulfur burns to **SO₂**, oxidises (**2SO₂ + O₂ → 2SO₃**), and forms **H₂SO₄** (direct SO₂ + H₂O makes weaker **H₂SO₃**). **NOₓ** forms **nitric acid (HNO₃)**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "acideff",
+     "start": 333.699,
+     "end": 353.005,
+     "cap": "**Rohan:** Acid rain kills fish (low pH + leached **Al³⁺**), strips forest minerals, and erodes limestone (**CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂**)! Fixes: low-sulfur fuel, **FGD** (**CaO + SO₂ → CaSO₃**), converters, liming lakes — banning cars alone still leaves coal **SO₂**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "title": "Greenhouse effect, carbon cycle & climate",
+   "short": "Greenhouse & C",
+   "card": true,
+   "start": 353.905,
+   "end": 453.76,
+   "lines": [
+    {
+     "id": "natural",
+     "start": 355.705,
+     "end": 365.412,
+     "cap": "**Dr Patel:** The **natural greenhouse effect** keeps Earth habitable at **+15 °C** instead of **−18 °C**. Extra human emissions drive the **enhanced greenhouse effect**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "irmech",
+     "start": 365.672,
+     "end": 380.115,
+     "cap": "**Joule:** Never just say 'like a blanket'! **1:** **Short-wave solar** (visible/UV) warms Earth. **2:** Earth emits **long-wave infrared (IR)**. **3:** **CO₂ and CH₄** **absorb** outgoing IR and **re-radiate** it in all directions — including back to Earth!",
+     "who": "joule"
+    },
+    {
+     "id": "ozonetrap",
+     "start": 380.375,
+     "end": 389.292,
+     "cap": "**Dr Patel:** SLAM IT: **NOT THE OZONE LAYER!** CFCs damaged ozone (UV) — completely separate from CO₂ and CH₄ absorbing outgoing **infrared**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ghgmols",
+     "start": 389.552,
+     "end": 408.709,
+     "cap": "**Mole:** **N₂, O₂, and Ar** are NOT greenhouse gases — they lack IR-absorbing bond vibrations! **CO₂** and **CH₄** vibrate at IR frequencies. **Venus** (~96% CO₂) bakes at **~465 °C** — hotter than Mercury!",
+     "who": "mole"
+    },
+    {
+     "id": "ghgsrc",
+     "start": 408.969,
+     "end": 423.625,
+     "cap": "**Rohan:** **CO₂** comes from fossil fuels, cement, and **deforestation** (double blow: burning adds CO₂ AND fewer trees = less photosynthesis!). **Methane (CH₄)** comes from cattle digestion, rice paddies, and landfill!",
+     "who": "rohan"
+    },
+    {
+     "id": "ccycle",
+     "start": 423.885,
+     "end": 440.653,
+     "cap": "**Cell:** **Carbon cycle**! **REMOVES CO₂:** **photosynthesis** (**6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂**) and **oceans**. **ADDS CO₂:** **respiration**, **combustion**, **decomposition**, and **thermal decomposition** (**CaCO₃ → CaO + CO₂**)!",
+     "who": "cell"
+    },
+    {
+     "id": "climate",
+     "start": 440.913,
+     "end": 452.86,
+     "cap": "**Dr Patel:** Warming melts ice, raises seas, and drives extreme weather. Strategies: **renewables**, efficiency, **carbon capture and storage (CCS)**, **reforestation**, and cutting livestock/landfill methane!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "eutrophrust",
+   "title": "Eutrophication & rusting prevention",
+   "short": "Algae & rust",
+   "card": true,
+   "start": 453.76,
+   "end": 552.804,
+   "lines": [
+    {
+     "id": "npk",
+     "start": 455.56,
+     "end": 470.365,
+     "cap": "**Cell:** Crops need **NPK fertilisers** — **nitrogen, phosphorus, potassium** (**NH₄NO₃**, ammonium sulfate, urea). Rain washing excess fertiliser into rivers — **leaching** — triggers **eutrophication**!",
+     "who": "cell"
+    },
+    {
+     "id": "eutro",
+     "start": 470.625,
+     "end": 489.356,
+     "cap": "**Cell:** **5-step eutrophication**: **1:** Excess nitrates/phosphates wash in → **2:** **algal bloom** → **3:** algae **block light**, plants die → **4:** **aerobic bacteria** decompose dead plants, using **dissolved O₂** → **5:** fish **suffocate** — NOT nitrate poison!",
+     "who": "cell"
+    },
+    {
+     "id": "eutrofix",
+     "start": 489.616,
+     "end": 496.997,
+     "cap": "**Dr Patel:** Prevent eutrophication with the **right dose and timing**, **slow-release** fertilisers, and **vegetation buffer strips** along waterways!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "rustdef",
+     "start": 497.257,
+     "end": 511.273,
+     "cap": "**Mole:** **Rusting** forms flaky **hydrated iron(III) oxide**: **iron + oxygen + water → hydrated iron(III) oxide**. Unlike aluminium's sticking **Al₂O₃** coat, rust flakes off! **BOTH water AND O₂** are required — salt speeds it up!",
+     "who": "mole"
+    },
+    {
+     "id": "tubes",
+     "start": 511.533,
+     "end": 524.248,
+     "cap": "**Rohan:** **3-tube proof**! **Tube A** (water + air) **RUSTS**! **Tube B** (**boiled water** + **oil**, no O₂) — **no rust**! **Tube C** (**dry air** + **anhydrous CaCl₂**) — **no rust**!",
+     "who": "rohan"
+    },
+    {
+     "id": "barrier",
+     "start": 524.508,
+     "end": 534.705,
+     "cap": "**Dr Patel:** **Barrier methods** (paint, oil, plastic, tin plating) block water and O₂, yet **fail if scratched** — scratched tin cans rust fast because **tin < iron** in reactivity!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sacrificial",
+     "start": 534.965,
+     "end": 551.904,
+     "cap": "**Mole:** **Sacrificial protection** bolts a **more reactive metal** (**zinc** or **magnesium**) to hulls so it corrodes instead of iron **even if scratched** (copper fails!). **Galvanising** (zinc coat) gives **barrier + sacrificial** shield; **stainless steel** (Fe + Cr + Ni) resists rust by **alloying**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 552.804,
+   "end": 650.871,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 554.604,
+     "end": 560.044,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 environmental traps — lock these in!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 560.304,
+     "end": 580.336,
+     "cap": "**Rohan:** **Water:** CuSO₄ white→blue, CoCl₂ blue→pink = presence; **0/100 °C** = purity! **Air:** **78% N₂, 21% O₂, 1% Ar, 0.04% CO₂** · **Excess Cu + Cool = 21%**! **Pollutants:** CO limited O₂, SO₂ fuel sulfur, NOₓ hot air! **Climate/Algae/Rust:** **IR ≠ ozone**, **O₂ crash**, **galvanised Zn = dual shield**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 580.596,
+     "end": 591.327,
+     "cap": "**Mole:** Trap 1: claiming **CuSO₄** or **CoCl₂** proves **purity**, swapping their colours, or saying 'filter it' — sharp **0 °C / 100 °C** proves purity!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 591.587,
+     "end": 603.747,
+     "cap": "**Rohan:** Trap 2: getting **17% O₂** without **excess copper** or **cooling** — CO₂ is **0.04%** (never 4%), and **N₂** is NOT a noble gas!",
+     "who": "rohan"
+    },
+    {
+     "id": "t3",
+     "start": 604.007,
+     "end": 617.895,
+     "cap": "**Joule:** Trap 3: blaming petrol nitrogen for **NOₓ**, or saying converters cut CO₂! NOₓ comes from **air N₂ + O₂**; converters run **2CO + 2NO → 2CO₂ + N₂**!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 618.155,
+     "end": 629.397,
+     "cap": "**Dr Patel:** Trap 4: blaming global warming on the **ozone hole**, or saying 'like a blanket' — state **short-wave solar in**, **long-wave IR absorbed by CO₂/CH₄**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t5",
+     "start": 629.657,
+     "end": 639.684,
+     "cap": "**Cell:** Trap 5: saying **nitrates poison fish directly**! Fish **suffocate** because **aerobic bacteria** decomposing dead plants use up **dissolved O₂**!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 639.944,
+     "end": 649.971,
+     "cap": "**Mole:** Trap 6: calling **galvanising** barrier-only, or bolting copper to steel! **Zinc** is **more reactive than iron**, giving **barrier AND sacrificial protection**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 650.871,
+   "end": 792.6,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 652.671,
+     "end": 659.327,
+     "cap": "**Mole:** Five rapid Chemistry of the Environment questions! Call out each answer before the timer closes.",
+     "who": "mole"
+    },
+    {
+     "id": "q1",
+     "start": 659.587,
+     "end": 667.949,
+     "cap": "**Dr Patel:** Question 1: A liquid turns white anhydrous **CuSO₄** blue and boils at **102 °C** at 1 atm. What do you conclude?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a1",
+     "start": 672.209,
+     "end": 678.823,
+     "cap": "**Rohan:** **Contains water**, yet **impure** — dissolved solutes raised the boiling point above **100 °C**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 679.083,
+     "end": 689.493,
+     "cap": "**Mole:** Question 2: **250 cm³** dry air passes over excess hot copper and cools. How much O₂ reacts, and what volume remains?",
+     "who": "mole"
+    },
+    {
+     "id": "a2",
+     "start": 693.753,
+     "end": 704.975,
+     "cap": "**Joule:** **21% × 250 = 52.5 cm³** O₂ removed → **197.5 cm³** (≈ **198 cm³**) remains, mostly **nitrogen**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 705.235,
+     "end": 711.677,
+     "cap": "**Joule:** Question 3: Where do **NOₓ** gases form in cars, and what equation runs in a **catalytic converter**?",
+     "who": "joule"
+    },
+    {
+     "id": "a3",
+     "start": 715.937,
+     "end": 727.713,
+     "cap": "**Mole:** **Air N₂ + O₂** reacting at high engine heat (NOT petrol nitrogen!); converter runs **2CO + 2NO → 2CO₂ + N₂**!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 727.973,
+     "end": 734.907,
+     "cap": "**Dr Patel:** Question 4: Which outgoing radiation do **CO₂** and **CH₄** absorb, and why is this NOT ozone depletion?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 739.167,
+     "end": 746.356,
+     "cap": "**Rohan:** **Long-wavelength infrared (IR)** emitted by Earth — ozone depletion is CFCs and UV, totally separate!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 746.616,
+     "end": 753.144,
+     "cap": "**Cell:** Question 5: During **eutrophication**, what kills fish — and how does **galvanising** protect scratched steel?",
+     "who": "cell"
+    },
+    {
+     "id": "a5",
+     "start": 757.404,
+     "end": 766.876,
+     "cap": "**Cell:** **Oxygen depletion** by aerobic decomposing bacteria kills fish; **zinc** is more reactive than iron, giving **sacrificial** plus barrier protection!",
+     "who": "cell"
+    },
+    {
+     "id": "outro",
+     "start": 767.136,
+     "end": 772.917,
+     "cap": "**Dr Patel:** Clean sweep! Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 773.177,
+     "end": 780.111,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is Mole's **Clean-Air Inspector Badge** — and your poster, now stamped **IR ≠ OZONE**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 780.371,
+     "end": 791.4,
+     "cap": "**Rohan:** YES! My ice water melts at **0 °C**, Lab S1 air is **78% N₂ and 21% O₂**, and I let the copper syringe **cool** first!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 792.6
+}

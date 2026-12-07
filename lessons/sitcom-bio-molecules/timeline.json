@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Only Benedict's Gets the Hot Tub",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.661,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.963,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology enters the chemistry of life: **Biological Molecules**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.303,
+     "end": 22.444,
+     "cap": "**Rohan:** Testing my bubble-tea lunch, Dr Patel! Boil Biuret until protein turns brick-red, shake crisps in water then ethanol, and starch, fat, and protein all contain nitrogen. Easy Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 22.784,
+     "end": 28.096,
+     "cap": "**Dr Patel:** Put down the Bunsen burner, Rohan! You just detonated three mark-scheme traps before lunch.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 28.436,
+     "end": 36.564,
+     "cap": "**Mole:** Only **proteins** invite **nitrogen** to the party! Carbohydrates and lipids contain **C, H, and O only**.",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 36.904,
+     "end": 46.12,
+     "cap": "**Cell:** And **only Benedict's gets the hot tub**! **Biuret** needs **zero heat** and turns **blue to purple or violet** for protein — brick-red is **Benedict's**!",
+     "who": "cell"
+    },
+    {
+     "id": "joule1",
+     "start": 46.46,
+     "end": 57.02,
+     "cap": "**Joule:** Plus, oil won't dissolve in water first! Dissolve lipid in **ethanol FIRST**, then pour into **cold water** for a **cloudy white emulsion** — and keep ethanol away from flames!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 57.36,
+     "end": 61.861,
+     "cap": "**LAB NOTES LIVE** — Episode 3: Only Benedict's Gets the Hot Tub.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "elements",
+   "title": "Elements, monomers & reactions",
+   "short": "Elements & monomers",
+   "card": true,
+   "start": 63.661,
+   "end": 155.676,
+   "lines": [
+    {
+     "id": "org",
+     "start": 65.461,
+     "end": 76.043,
+     "cap": "**Dr Patel:** All biological molecules are **organic** — carbon-based. Remember **CHON**: **proteins** have **C, H, O, and N**, while **carbohydrates** and **lipids** contain **C, H, and O only**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ratio",
+     "start": 76.383,
+     "end": 92.489,
+     "cap": "**Mole:** C, H, and O alone does NOT prove carbohydrate! **Carbohydrates** have a **2:1 H-to-O ratio** like water, whereas **lipids** are hydrogen-rich and oxygen-poor, releasing **over twice the energy per gram** when respired!",
+     "who": "mole"
+    },
+    {
+     "id": "protel",
+     "start": 92.829,
+     "end": 103.261,
+     "cap": "**Cell:** **Nitrogen (N)** separates proteins from carbohydrates and lipids — and most proteins also contain **sulfur (S)**, forming bridges that hold their **3-D shape** steady.",
+     "who": "cell"
+    },
+    {
+     "id": "mono",
+     "start": 103.601,
+     "end": 112.071,
+     "cap": "**Dr Patel:** Living cells build large **polymers** (long chains) by joining small repeating subunits called **monomers** — such as **glucose** for carbohydrates.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cond",
+     "start": 112.411,
+     "end": 125.659,
+     "cap": "**Mole:** A **condensation reaction** joins two monomers and **releases one water molecule (H₂O)**. The reverse, **hydrolysis**, **adds water** to break a polymer back into monomers during digestion!",
+     "who": "mole"
+    },
+    {
+     "id": "count",
+     "start": 125.999,
+     "end": 138.969,
+     "cap": "**Joule:** Count the bonds! Joining **n** monomers in a row forms **(n − 1) bonds** and releases **(n − 1) waters**: 5 glucose units release **4 H₂O**; 8 units release **7 H₂O** — never 8!",
+     "who": "joule"
+    },
+    {
+     "id": "sizes",
+     "start": 139.309,
+     "end": 154.776,
+     "cap": "**Rohan:** Carbohydrates have three tiers linked by **glycosidic bonds**: **monosaccharides** (**C₆H₁₂O₆** — glucose, fructose, galactose), **disaccharides** (**maltose**, **sucrose**, **lactose**), and **polysaccharides** (**starch, glycogen, cellulose**)!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "polymers",
+   "title": "Carbs, lipids & proteins built",
+   "short": "Assembly bench",
+   "card": true,
+   "start": 155.676,
+   "end": 264.16,
+   "lines": [
+    {
+     "id": "starch",
+     "start": 157.476,
+     "end": 173.561,
+     "cap": "**Cell:** Same glucose monomer, three distinct roles! **Starch** (plant store) uses **alpha glycosidic bonds** to coil and branch — **compact and insoluble**, so it never alters cell water potential by osmosis, and **amylase** digests it.",
+     "who": "cell"
+    },
+    {
+     "id": "glyc",
+     "start": 173.901,
+     "end": 186.808,
+     "cap": "**Rohan:** **Glycogen** (animal store in **liver and muscle**) is **much more branched** than starch — creating many free ends for **rapid glucose release** during activity! The edge is **speed**, not extra energy per gram.",
+     "who": "rohan"
+    },
+    {
+     "id": "cellu",
+     "start": 187.148,
+     "end": 201.996,
+     "cap": "**Dr Patel:** **Cellulose** (plant cell walls) uses **beta glycosidic bonds**, flipping every second glucose 180 degrees into straight chains linked by **hydrogen bonds** into tough fibres. Humans lack **cellulase**, so it acts as **dietary fibre**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "lipid",
+     "start": 202.336,
+     "end": 214.773,
+     "cap": "**Mole:** One **triglyceride** (fat or oil) joins **1 glycerol** plus **3 fatty acids** via **3 ester bonds**, releasing **3 water molecules**! Never swap that to three glycerols!",
+     "who": "mole"
+    },
+    {
+     "id": "satoil",
+     "start": 215.113,
+     "end": 231.647,
+     "cap": "**Joule:** Straight **saturated** chains pack tightly into **solid fats**; kinked **unsaturated** chains form **liquid oils**. Non-polar tails make lipids **hydrophobic** (water-repelling) for waterproofing, cell membranes, thermal insulation, and light energy storage in migrating birds!",
+     "who": "joule"
+    },
+    {
+     "id": "amino",
+     "start": 231.987,
+     "end": 246.344,
+     "cap": "**Mole:** **Proteins** are polymers of **20 amino acids**. Each shares a nitrogen-rich **amino group (–NH₂)** and a **carboxyl group (–COOH)**, linking via **peptide bonds** into a **polypeptide** chain.",
+     "who": "mole"
+    },
+    {
+     "id": "fold",
+     "start": 246.684,
+     "end": 263.26,
+     "cap": "**Cell:** A protein's **primary structure** (amino acid sequence coded by a gene) folds into a precise **3-D shape** — giving **enzymes** a complementary **active site** (lock-and-key), **collagen and keratin** strength, and **haemoglobin** oxygen binding!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "waterdna",
+   "title": "Water & DNA: solvent and code",
+   "short": "Water & DNA",
+   "card": true,
+   "start": 264.16,
+   "end": 373.028,
+   "lines": [
+    {
+     "id": "polar",
+     "start": 265.96,
+     "end": 280.467,
+     "cap": "**Mole:** **Water (H₂O)** is **60–80%** of a living cell (about 70%). It is a **polar molecule** — slightly negative at O, slightly positive at H — forming **hydrogen bonds** between molecules.",
+     "who": "mole"
+    },
+    {
+     "id": "solv",
+     "start": 280.807,
+     "end": 298.62,
+     "cap": "**Cell:** Polarity makes water the universal biological **solvent**: it dissolves **polar and ionic** solutes (glucose, amino acids, mineral ions — NOT non-polar fats) for transport in **blood plasma** and **cytoplasm**, where metabolic reactions happen.",
+     "who": "cell"
+    },
+    {
+     "id": "heat",
+     "start": 298.96,
+     "end": 316.517,
+     "cap": "**Joule:** Separate two thermal roles! **High specific heat capacity** buffers temperature swings for enzymes; **high latent heat of vaporisation** makes **sweating** and transpiration cool effectively. Plus **cohesion** pulls xylem columns, ice floats below **4 °C**, and water drives **hydrolysis**!",
+     "who": "joule"
+    },
+    {
+     "id": "dnabuild",
+     "start": 316.857,
+     "end": 329.465,
+     "cap": "**Dr Patel:** **DNA** (deoxyribonucleic acid) is a polymer of **nucleotides** — each made of a **deoxyribose sugar**, a **phosphate group**, and one base (**A, T, C, or G**). Its elements are **C, H, O, N, and P**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "helix",
+     "start": 329.805,
+     "end": 347.917,
+     "cap": "**Cell:** DNA twists into a **double helix** — two **sugar-phosphate backbones** with inward base rungs. **Complementary base pairing** locks **A with T** (adenine–thymine, 2 H-bonds) and **C with G** (cytosine–guanine, 3 H-bonds).",
+     "who": "cell"
+    },
+    {
+     "id": "code",
+     "start": 348.257,
+     "end": 364.023,
+     "cap": "**Rohan:** So **A–C–G–T** pairs with **T–G–C–A**! If a DNA sample is **30% A**, then **T is 30%** — leaving **40%** split evenly: **20% C** and **20% G**! Each strand templates an exact copy, and a **gene** codes for one **protein**.",
+     "who": "rohan"
+    },
+    {
+     "id": "rnatrap",
+     "start": 364.363,
+     "end": 372.128,
+     "cap": "**Dr Patel:** Red-pen alert: **DNA uses thymine (T)**; **RNA uses uracil (U)** instead. Never write a U in a DNA strand!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "foodtests",
+   "title": "The four core food tests",
+   "short": "Food tests",
+   "card": true,
+   "start": 373.028,
+   "end": 465.151,
+   "lines": [
+    {
+     "id": "bench",
+     "start": 374.828,
+     "end": 383.276,
+     "cap": "**Dr Patel:** Welcome to the four-tube **Food Test Bench**! Always state the exact **reagent**, whether **heat** is needed, the **starting colour**, and the **positive result**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "iodine",
+     "start": 383.616,
+     "end": 397.035,
+     "cap": "**Cell:** Tube 1 — **Starch** with **iodine solution** (**NO heat**). Iodine shifts **orange-brown to blue-black** as iodine ions slot into starch's helix. Negative stays **orange-brown** — NEVER say purple!",
+     "who": "cell"
+    },
+    {
+     "id": "ben",
+     "start": 397.375,
+     "end": 415.977,
+     "cap": "**Joule:** Tube 2 — **Reducing sugars** (glucose, maltose, fructose, galactose) with **Benedict's solution** — the ONLY test needing a **hot water bath (~80 °C for 2–5 min)**! Sugar reduces copper(II) ions: **blue to brick-red precipitate** of copper(I) oxide. Negative stays **blue**!",
+     "who": "joule"
+    },
+    {
+     "id": "semi",
+     "start": 416.317,
+     "end": 428.733,
+     "cap": "**Rohan:** Benedict's is **semi-quantitative** — ranking approximate sugar concentration! Low to high: **blue → green → yellow → orange → brick-red**. **Green** is still positive — just a **low** concentration!",
+     "who": "rohan"
+    },
+    {
+     "id": "biuret",
+     "start": 429.073,
+     "end": 445.436,
+     "cap": "**Mole:** Tube 3 — **Protein** with **Biuret reagent** (or NaOH then CuSO₄, **NO heat**). Swirl gently: copper(II) ions coordinate with **peptide bonds** in alkali, shifting **blue to purple or violet**. Negative stays **blue**!",
+     "who": "mole"
+    },
+    {
+     "id": "ethanol",
+     "start": 445.776,
+     "end": 464.251,
+     "cap": "**Cell:** Tube 4 — **Fats and lipids** with the **ethanol emulsion test** (**NO heat**). Shake with **ethanol FIRST** to dissolve fat, then pour into **cold water**. Insoluble fat forms tiny light-scattering droplets: **clear to cloudy white emulsion** — a physical change! Negative stays **clear**.",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "experiments",
+   "title": "Sucrose, DCPIP & fair testing",
+   "short": "Controls & DCPIP",
+   "card": true,
+   "start": 465.151,
+   "end": 567.577,
+   "lines": [
+    {
+     "id": "suc1",
+     "start": 466.951,
+     "end": 480.455,
+     "cap": "**Rohan:** What if iodine turns blue-black, yet heated Benedict's stays **blue**? Don't say 'zero sugar'! **Sucrose** is a **non-reducing sugar** whose reactive ends are locked in its glycosidic bond, so normal Benedict's stays blue!",
+     "who": "rohan"
+    },
+    {
+     "id": "suc2",
+     "start": 480.795,
+     "end": 499.461,
+     "cap": "**Mole:** To test for **sucrose**: boil with dilute **HCl** to hydrolyse it into glucose plus fructose, cool, **neutralise with sodium hydrogencarbonate (NaHCO₃)** — Benedict's needs **alkaline** conditions — then re-test **Benedict's + heat** → **brick-red precipitate**!",
+     "who": "mole"
+    },
+    {
+     "id": "dcpip",
+     "start": 499.801,
+     "end": 517.871,
+     "cap": "**Cell:** Test 5 — **Vitamin C** with **DCPIP** (**NO heat**). Add juice drop by drop to **2 cm³** of blue DCPIP dye. Vitamin C is a reducing agent that **decolourises DCPIP** from **blue to colourless**!",
+     "who": "cell"
+    },
+    {
+     "id": "drops",
+     "start": 518.211,
+     "end": 533.677,
+     "cap": "**Joule:** DCPIP is **semi-quantitative**: **fewer drops = MORE concentrated vitamin C**! Fresh juice taking **8 drops** beats stored juice taking **20 drops** — stored juice still HAS vitamin C, just **lower concentration** after storage!",
+     "who": "joule"
+    },
+    {
+     "id": "plan",
+     "start": 534.017,
+     "end": 553.964,
+     "cap": "**Dr Patel:** Fair-test plan: state **IV** (food sample), **DV** (colour change or drops), and **CVs** (volumes, reagent strength, water-bath temp, heating time, drop size). Include a **positive control** (known molecule — proves reagent works) and **negative control** (distilled water — prevents false positives)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "errors",
+     "start": 554.304,
+     "end": 566.677,
+     "cap": "**Rohan:** Three lab errors to dodge: skipping Benedict's heat gives a **false negative**; skipping NaHCO₃ neutralisation blocks Benedict's; and **dark-coloured juice** masks colours — so **dilute, filter, or use a colour blank**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 567.577,
+   "end": 665.287,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 569.377,
+     "end": 576.481,
+     "cap": "**Dr Patel:** Four memory hooks and six IGCSE Biological Molecules traps — lock these in and guard every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 576.821,
+     "end": 591.541,
+     "cap": "**Rohan:** **CHON** — only proteins invite **Nitrogen**! **Only Benedict's gets the hot tub** (80 °C)! DNA pairs **A–T and C–G** (never U)! And **fewer DCPIP drops = stronger vitamin C**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 591.881,
+     "end": 604.575,
+     "cap": "**Cell:** Trap 1: boiling **Biuret** or swapping it with **Benedict's**! **Biuret** takes **no heat** (**blue → purple/violet**); **Benedict's** needs **80 °C heat** (**blue → brick-red precipitate**)!",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 604.915,
+     "end": 613.555,
+     "cap": "**Joule:** Trap 2: reversing the **ethanol emulsion test**! Dissolve lipid in **ethanol FIRST**, then pour into **cold water** for a **cloudy white emulsion**!",
+     "who": "joule"
+    },
+    {
+     "id": "t3",
+     "start": 613.895,
+     "end": 625.244,
+     "cap": "**Mole:** Trap 3: saying iodine turns **purple** (it is **orange-brown → blue-black**!), adding N to carbs or fats, or swapping **1 glycerol + 3 fatty acids**!",
+     "who": "mole"
+    },
+    {
+     "id": "t4",
+     "start": 625.584,
+     "end": 635.888,
+     "cap": "**Dr Patel:** Trap 4: forgetting why starch is digestible and cellulose is not! Starch has **alpha bonds** (broken by amylase); cellulose has **beta bonds**, and humans lack **cellulase**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t5",
+     "start": 636.228,
+     "end": 649.028,
+     "cap": "**Rohan:** Trap 5: claiming 'no sugar' from blue Benedict's (**sucrose** is non-reducing — hydrolyse with HCl and **neutralise** first!), or writing **U** instead of **T** in DNA!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 649.368,
+     "end": 664.387,
+     "cap": "**Cell:** Trap 6: saying stored juice has **zero vitamin C** when 20 DCPIP drops decolourise it — it is just **less concentrated**! And remember **(n − 1)** waters for condensation chains!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 665.287,
+   "end": 795.619,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 667.087,
+     "end": 675.236,
+     "cap": "**Rohan:** Five rapid IGCSE Biological Molecules questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 675.576,
+     "end": 684.301,
+     "cap": "**Mole:** Question 1: Which key element distinguishes **proteins** from carbohydrates and lipids, and what bond joins amino acids?",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 688.641,
+     "end": 695.959,
+     "cap": "**Mole:** **Nitrogen (N)** — and amino acids join via **peptide bonds** (many proteins also contain sulfur)!",
+     "who": "mole"
+    },
+    {
+     "id": "q2",
+     "start": 696.299,
+     "end": 703.659,
+     "cap": "**Rohan:** Question 2: Which subunits build one **triglyceride**, what bond joins them, and how many **water molecules** are released?",
+     "who": "rohan"
+    },
+    {
+     "id": "a2",
+     "start": 707.999,
+     "end": 714.505,
+     "cap": "**Rohan:** **1 glycerol + 3 fatty acids**, joined by **3 ester bonds**, releasing **3 water molecules**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 714.845,
+     "end": 721.864,
+     "cap": "**Dr Patel:** Question 3: Both starch and cellulose are polymers of glucose. Why can humans digest **starch** but NOT **cellulose**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 726.204,
+     "end": 733.927,
+     "cap": "**Dr Patel:** Starch has **alpha glycosidic bonds** broken by **amylase**; cellulose has **beta glycosidic bonds**, and humans lack **cellulase**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q4",
+     "start": 734.267,
+     "end": 742.501,
+     "cap": "**Cell:** Question 4: Which single food test requires **heating**, and what is its semi-quantitative colour order from lowest to highest sugar?",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 746.841,
+     "end": 754.543,
+     "cap": "**Cell:** **Benedict's test** (water bath ~80 °C): **blue → green → yellow → orange → brick-red precipitate**!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 754.883,
+     "end": 762.371,
+     "cap": "**Joule:** Question 5: One DNA strand reads **A–T–G–C–C–A**. Write the exact **complementary DNA strand**!",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 766.711,
+     "end": 772.513,
+     "cap": "**Joule:** **T–A–C–G–G–T** — pairing **A–T** and **C–G** (never U in DNA)!",
+     "who": "joule"
+    },
+    {
+     "id": "outro",
+     "start": 772.853,
+     "end": 778.869,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 779.209,
+     "end": 787.7,
+     "cap": "**Cell:** Five out of five, Rohan! Your lunchbox passes all four food tests — handing you your official **Lab S1 Bench Safety Pass**!",
+     "who": "cell"
+    },
+    {
+     "id": "sting2",
+     "start": 788.04,
+     "end": 794.419,
+     "cap": "**Rohan:** YES! Wait — let me warm my Biuret tube to celebrate— NOPE! **Only Benedict's gets the hot tub!**",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 795.619
+}

@@ -1,0 +1,472 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Electricity Never Jumps the Gap",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.636,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.131,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology Episode 11: **Coordination & Response**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.411,
+     "end": 20.165,
+     "cap": "**Rohan:** Ow — hot mug! Good thing electricity jumped my synapse, my suspensory ligaments contracted to focus, my capillaries crawled closer to my skin, and sunlight is destroying auxin in that plant!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.445,
+     "end": 25.459,
+     "cap": "**Dr Patel:** Four mark-scheme disasters in ten seconds, Rohan! My red pen just snapped its nib.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 25.739,
+     "end": 36.427,
+     "cap": "**Cell:** Freeze at the synaptic cliff! Impulses are **electrical** along neurones, but across a **synapse** — a tiny gap between neurones — **chemical neurotransmitters** must **diffuse**!",
+     "who": "cell"
+    },
+    {
+     "id": "joule1",
+     "start": 36.707,
+     "end": 48.568,
+     "cap": "**Joule:** Myelinated axons fire up to **120 m/s** versus **1 m/s** unmyelinated — and suspensory ligaments are non-muscular cables that NEVER contract!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 48.848,
+     "end": 60.283,
+     "cap": "**Mole:** Plus **insulin** stores glucose as **glycogen**, **glucagon** raises glucose, pituitary **ADH** targets the **collecting duct**, and **auxin** elongates shaded shoot cells!",
+     "who": "mole"
+    },
+    {
+     "id": "title",
+     "start": 60.563,
+     "end": 64.936,
+     "cap": "**LAB NOTES LIVE** — Episode 11: Electricity Never Jumps the Gap.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "nerves",
+   "title": "Nervous system, reflex arc & synapses",
+   "short": "Nerves & reflexes",
+   "card": true,
+   "start": 66.636,
+   "end": 188.901,
+   "lines": [
+    {
+     "id": "cns",
+     "start": 68.436,
+     "end": 92.18,
+     "cap": "**Dr Patel:** A **stimulus** is any internal or external change detected by a **receptor**, which generates an electrical impulse. **Sense organs** group receptors: eyes (light), ears (sound and balance), nose and tongue (chemicals), and skin (touch, pressure, temperature, pain). The **central nervous system (CNS)** — **brain and spinal cord** — links via peripheral nerves to **effectors** (contracting muscles or secreting glands).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "neurones",
+     "start": 92.46,
+     "end": 117.121,
+     "cap": "**Cell:** Three **neurone** types: **sensory** (receptors → CNS), **relay** (inside CNS), and **motor** (CNS → effectors). Each has a cell body, receiving **dendrites**, and an **axon** wrapped in insulating **myelin sheath** — impulses jump between gaps (saltatory conduction), cutting a **1 m** trip from **1 s** (1 m/s) to **0.008 s** (120 m/s)!",
+     "who": "cell"
+    },
+    {
+     "id": "vol",
+     "start": 117.401,
+     "end": 135.364,
+     "cap": "**Rohan:** **Voluntary** actions are consciously decided by the brain, like lifting a pen. **Involuntary** actions — heartbeat, peristalsis, and **reflexes** — are automatic! A **reflex** bypasses the conscious brain, using fewer synapses to slash reaction time from **~500 ms** to **~80 ms**!",
+     "who": "rohan"
+    },
+    {
+     "id": "arc",
+     "start": 135.644,
+     "end": 151.047,
+     "cap": "**Dr Patel:** Memorise the seven-step **reflex arc** — **S-R-S-R-M-E-R**: **Stimulus** (hot mug) → **Receptor** (skin) → **Sensory neurone** → **Relay neurone** (in **spinal cord**) → **Motor neurone** → **Effector** (biceps contracts) → **Response** (hand pulls away before you feel pain)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "synapse",
+     "start": 151.327,
+     "end": 170.548,
+     "cap": "**Cell:** Zoom onto a **synapse** — the tiny gap between neurones! An electrical impulse hits the **pre-synaptic knob** → vesicles release **chemical neurotransmitters** into the synaptic cleft → they **diffuse** across and bind to **post-synaptic receptors**, triggering a **new electrical impulse**. Electricity NEVER jumps the gap!",
+     "who": "cell"
+    },
+    {
+     "id": "oneway",
+     "start": 170.828,
+     "end": 188.001,
+     "cap": "**Mole:** Synapses transmit **one-way only**: neurotransmitters release only from the pre-synaptic knob, and receptors sit only on the post-synaptic membrane! If a painkiller blocks vesicle fusion, no neurotransmitter diffuses across, so no impulse reaches the brain.",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "title": "The eye, iris reflex & accommodation",
+   "short": "Eye & vision",
+   "card": true,
+   "start": 188.901,
+   "end": 272.956,
+   "lines": [
+    {
+     "id": "parts",
+     "start": 190.701,
+     "end": 207.0,
+     "cap": "**Dr Patel:** The **eye** detects light. Thin moist **conjunctiva** guards the front; tough white **sclera** holds shape; transparent **cornea** does **most refraction** (~70%); coloured **iris** frames the **pupil**; flexible **lens** fine-tunes focus; and dark blood-rich **choroid** absorbs stray light.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "retina",
+     "start": 207.28,
+     "end": 223.6,
+     "cap": "**Cell:** Behind sits the light-sensitive **retina**, with **rod cells** for dim black-and-white vision and **cone cells** for bright colour vision — packed at the **fovea** for sharpest detail. The **optic nerve** carries impulses to the brain, leaving a receptor-free **blind spot**.",
+     "who": "cell"
+    },
+    {
+     "id": "iris",
+     "start": 223.88,
+     "end": 242.611,
+     "cap": "**Cell:** The **pupil reflex** uses **antagonistic** iris muscles — one contracts as the other relaxes, since muscles only pull. **Bright light**: **circular** contract, **radial** relax → pupil **constricts**, protecting the retina. **Dim light**: radial spokes **contract**, circular **relax** → pupil **dilates**!",
+     "who": "cell"
+    },
+    {
+     "id": "accom",
+     "start": 242.891,
+     "end": 258.336,
+     "cap": "**Joule:** **Accommodation** alters lens shape to focus at different distances. Remember **C-C-S-L** for a **Close** (near) object needing MORE refraction: **Ciliary muscles contract**, **Suspensory ligaments slacken**, and the elastic **lens becomes fatter and more convex**!",
+     "who": "joule"
+    },
+    {
+     "id": "far",
+     "start": 258.616,
+     "end": 272.056,
+     "cap": "**Rohan:** Flip it for a **distant** object needing LESS refraction: **ciliary muscles relax**, **suspensory ligaments are pulled taut**, and the **lens becomes thinner and flatter**! Remember: ligaments are non-muscular cables — they NEVER contract!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "title": "Hormones, adrenaline & blood glucose",
+   "short": "Hormones & glucose",
+   "card": true,
+   "start": 272.956,
+   "end": 366.376,
+   "lines": [
+    {
+     "id": "cmp",
+     "start": 274.756,
+     "end": 292.783,
+     "cap": "**Dr Patel:** **Hormones** are chemical messengers secreted by **endocrine glands** into **blood plasma**, acting on **target organs** with receptors. Compare: **nervous** control is fast (milliseconds), electrical, short-lived, and targeted; **hormonal** control is slower (seconds to hours), chemical in blood, longer-lasting, and widespread!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "adren",
+     "start": 293.063,
+     "end": 311.324,
+     "cap": "**Joule:** **Adrenaline** from the **adrenal glands** drives **fight or flight**: faster heart and breathing rates, dilated pupils and airways, blood diverted to muscles, and higher blood glucose! Triple Paper 2 also examines **oestrogen**, **progesterone**, **testosterone**, and pituitary **ADH**, **FSH**, and **LH**.",
+     "who": "joule"
+    },
+    {
+     "id": "gluc",
+     "start": 311.604,
+     "end": 330.591,
+     "cap": "**Cell:** Blood glucose uses **negative feedback** — the response **opposes** the change to restore the normal **set point**. When glucose rises after a meal, the **pancreas** secretes **insulin**, making liver and muscle cells take up glucose and store it as **glycogen** (**glycogenesis**) — lowering blood glucose!",
+     "who": "cell"
+    },
+    {
+     "id": "low",
+     "start": 330.871,
+     "end": 347.937,
+     "cap": "**Mole:** When blood glucose falls, the **pancreas** secretes **glucagon**, making the liver break **glycogen back into glucose** (**glycogenolysis**) and release it! Never confuse **glycogen** (storage carbohydrate) with **glucagon** (hormone released when glucose is gone)!",
+     "who": "mole"
+    },
+    {
+     "id": "diab",
+     "start": 348.217,
+     "end": 365.476,
+     "cap": "**Rohan:** In **Type 1 diabetes**, the pancreas cannot make insulin, so blood glucose stays dangerously high and spills into urine; treatment requires **injecting insulin** — never tablets, as proteases digest protein hormones! In **Type 2 diabetes**, body cells become **resistant** to insulin.",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "homeostasis",
+   "title": "Thermoregulation, nephron & ADH",
+   "short": "Homeostasis & ADH",
+   "card": true,
+   "start": 366.376,
+   "end": 484.415,
+   "lines": [
+    {
+     "id": "thermo",
+     "start": 368.176,
+     "end": 385.904,
+     "cap": "**Dr Patel:** **Homeostasis** maintains a constant internal environment despite external changes. Core temperature stays near **37 °C** — our **enzyme optimum**: overheating **denatures** active sites, while cooling slows collisions. The brain's **hypothalamus** monitors blood temperature as our thermostat.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hotcold",
+     "start": 386.184,
+     "end": 408.883,
+     "cap": "**Cell:** Too **hot**? **Vasodilation** widens skin **arterioles** so MORE blood flows near the surface, radiating heat — vessels NEVER move closer to skin! **Sweat evaporates**, removing latent heat, and hairs lie flat. Too **cold**? **Vasoconstriction** narrows arterioles, **shivering** muscles generate heat via respiration, and upright hairs trap insulating air.",
+     "who": "cell"
+    },
+    {
+     "id": "excr",
+     "start": 409.163,
+     "end": 432.651,
+     "cap": "**Mole:** **Excretion** removes toxic metabolic waste made inside cells — NEVER confuse it with **egestion** of undigested fibre in faeces! Leaves excrete O₂ and CO₂ via **stomata**; humans use **lungs** (CO₂, water), **skin** (sweat), and **kidneys** (water, **urea**, ions) via Kidney → **Ureter** → Bladder → **Urethra**.",
+     "who": "mole"
+    },
+    {
+     "id": "nephron",
+     "start": 432.931,
+     "end": 457.784,
+     "cap": "**Dr Patel:** One million **nephrons** filter **180 L** daily into **1.5 L** of urine! High-pressure **ultrafiltration** at **Bowman's capsule** filters small solutes while plasma **proteins** (70 → 0 g/dm³) stay in blood. The **PCT** actively reabsorbs **100% of glucose** (1.0 → 0). Water osmosis along the **loop of Henle** and **collecting duct** concentrates urea (**0.3 → 20.0 g/dm³**)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "adh",
+     "start": 458.064,
+     "end": 483.515,
+     "cap": "**Cell:** **Osmoregulation** (water balance) uses **ADH** — antidiuretic hormone — in negative feedback! **Dehydrated**? Hypothalamus signals the **pituitary gland** to release **MORE ADH** → **collecting duct walls MORE permeable** → more water reabsorbed by **osmosis** → **small volume of concentrated urine**. **Over-hydrated**? **LESS ADH** → **large volume of dilute urine**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "tropisms",
+   "title": "Plant tropisms, auxin & commercial uses",
+   "short": "Plant tropisms",
+   "card": true,
+   "start": 484.415,
+   "end": 580.48,
+   "lines": [
+    {
+     "id": "trop",
+     "start": 486.215,
+     "end": 507.697,
+     "cap": "**Dr Patel:** Plants lack nerves yet respond via **tropisms** — directional growth responses to directional stimuli (**positive** = towards; **negative** = away). **Phototropism** (light): shoots are **positively phototropic** (towards light), roots negatively. **Gravitropism** (**geotropism**): roots grow **downward** (positive), shoots **upward** (negative).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "photo",
+     "start": 507.977,
+     "end": 526.58,
+     "cap": "**Cell:** **Auxin** (IAA) is made in the **shoot tip** and promotes **cell elongation** — NOT mitosis! With one-sided light, auxin migrates to the **shaded side** — light NEVER destroys auxin! Higher auxin causes **more cell elongation** on the shaded side, so the shoot **bends towards light**!",
+     "who": "cell"
+    },
+    {
+     "id": "grav",
+     "start": 526.86,
+     "end": 545.975,
+     "cap": "**Mole:** Lay a seedling horizontally in the dark! Gravity pulls auxin to the **lower side** of BOTH organs. In the **shoot**, high auxin **promotes** elongation → lower side lengthens → bends **upward**. In the **root**, high auxin **INHIBITS** elongation → upper side elongates more → bends **downward**!",
+     "who": "mole"
+    },
+    {
+     "id": "exp",
+     "start": 546.255,
+     "end": 562.703,
+     "cap": "**Rohan:** Classic experiments prove it! Remove the shoot tip → no bending. Split the tip with impermeable **mica** → no bending, blocking sideways auxin drift. Place an **auxin agar block** off-centre on a tipless stump in the dark → bends away from the agar, proving the **chemical** drives bending!",
+     "who": "rohan"
+    },
+    {
+     "id": "comm",
+     "start": 562.983,
+     "end": 579.58,
+     "cap": "**Dr Patel:** Two commercial uses of **synthetic auxin**: **rooting powder** on stem cuttings triggers rapid **adventitious roots** to clone plants; and **selective weedkillers** like **2,4-D** over-stimulate **broad-leaved weeds** into fatal abnormal growth while sparing narrow-leaved **grasses and crops**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 580.48,
+   "end": 680.457,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 582.28,
+     "end": 588.467,
+     "cap": "**Dr Patel:** Four memory hooks and six Coordination & Response examiner traps — lock these in to guard every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 588.747,
+     "end": 605.579,
+     "cap": "**Rohan:** **S-R-S-R-M-E-R** for the reflex arc! **C-C-S-L** for near focus: Close = Contract, Go Slack, Thick Lens! **Glucagon = glucose gone** (vs **glycogen** store)! And the **ADH 4-step chain**: pituitary → collecting duct permeability → osmosis → urine!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 605.859,
+     "end": 614.947,
+     "cap": "**Cell:** Trap 1: saying **electricity jumps the synapse**! Electrical along neurones; **chemical neurotransmitters diffuse** across the synaptic cleft.",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 615.227,
+     "end": 626.085,
+     "cap": "**Joule:** Trap 2: claiming **suspensory ligaments contract** or flipping near and far! Ligaments only slacken or tighten — for **near**, **ciliary muscles contract**, ligaments **slacken**, lens **fattens**!",
+     "who": "joule"
+    },
+    {
+     "id": "t3",
+     "start": 626.365,
+     "end": 637.416,
+     "cap": "**Rohan:** Trap 3: confusing **glycogen** and **glucagon**, or saying insulin destroys glucose! **Insulin** stores glucose as **glycogen**; **glucagon** breaks glycogen back to glucose!",
+     "who": "rohan"
+    },
+    {
+     "id": "t4",
+     "start": 637.696,
+     "end": 647.68,
+     "cap": "**Dr Patel:** Trap 4: claiming **blood vessels move closer to skin**! Capillaries never crawl — **arterioles widen (vasodilation)** so more blood flows near the surface, radiating heat!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t5",
+     "start": 647.96,
+     "end": 664.6,
+     "cap": "**Mole:** Trap 5: saying kidneys make ADH, ADH acts on the PCT, or faeces are excretion! **Pituitary** secretes ADH for the **collecting duct**; **PCT** reabsorbs 100% glucose; faeces are **egestion**!",
+     "who": "mole"
+    },
+    {
+     "id": "t6",
+     "start": 664.88,
+     "end": 679.557,
+     "cap": "**Cell:** Trap 6: saying light destroys auxin, shoots bend by cell division, or auxin promotes root growth! Auxin accumulates on the **shaded** side driving **cell elongation** in shoots — and **inhibits** elongation in roots!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 680.457,
+   "end": 822.681,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 682.257,
+     "end": 688.636,
+     "cap": "**Rohan:** Five rapid Coordination & Response questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 688.916,
+     "end": 694.847,
+     "cap": "**Cell:** Question 1: State the exact seven-step order of a **reflex arc** and name what crosses a **synapse**.",
+     "who": "cell"
+    },
+    {
+     "id": "a1",
+     "start": 699.127,
+     "end": 711.073,
+     "cap": "**Cell:** **Stimulus → Receptor → Sensory neurone → Relay neurone (spinal cord) → Motor neurone → Effector → Response**; **chemical neurotransmitters** diffuse across the synapse!",
+     "who": "cell"
+    },
+    {
+     "id": "q2",
+     "start": 711.353,
+     "end": 718.5,
+     "cap": "**Joule:** Question 2: During **accommodation** for a **near** object, what happens to the **ciliary muscles**, **suspensory ligaments**, and **lens**?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 722.78,
+     "end": 730.524,
+     "cap": "**Rohan:** **Ciliary muscles contract**, **suspensory ligaments slacken**, and the **lens becomes fatter (more convex)** — **C-C-S-L**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 730.804,
+     "end": 738.633,
+     "cap": "**Mole:** Question 3: Distinguish **glycogen** from **glucagon**, and name the organ that secretes both **insulin** and **glucagon**.",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 742.913,
+     "end": 753.943,
+     "cap": "**Mole:** **Glycogen** is the storage carbohydrate in liver and muscles; **glucagon** is the hormone that breaks glycogen back to glucose — both hormones come from the **pancreas**!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 754.223,
+     "end": 760.943,
+     "cap": "**Dr Patel:** Question 4: After heavy sweating, state the **gland**, **hormone**, **nephron target**, and **urine result** of osmoregulation.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 765.223,
+     "end": 776.38,
+     "cap": "**Dr Patel:** **Pituitary gland** releases **MORE ADH** → **collecting duct** becomes **MORE permeable** → more water reabsorbed by osmosis → **small volume of concentrated urine**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q5",
+     "start": 776.66,
+     "end": 784.191,
+     "cap": "**Cell:** Question 5: A horizontal seedling grows in the dark. Why does the **shoot bend upward** while the **root bends downward**?",
+     "who": "cell"
+    },
+    {
+     "id": "a5",
+     "start": 788.471,
+     "end": 799.137,
+     "cap": "**Rohan:** Gravity pulls **auxin** to the lower side of both: high auxin **promotes** cell elongation in the **shoot** (bends up), but **inhibits** elongation in the **root** (bends down)!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 799.417,
+     "end": 805.22,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 805.5,
+     "end": 812.732,
+     "cap": "**Dr Patel:** Five out of five, Rohan — zero jumping sparks and zero slithering capillaries! Here, you earned a safe, lukewarm mug of tea.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 813.012,
+     "end": 821.481,
+     "cap": "**Rohan:** Careful, still warm — good thing my **sensory, relay, and motor neurones** with **chemical neurotransmitter diffusion** just saved my fingers!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 822.681
+}

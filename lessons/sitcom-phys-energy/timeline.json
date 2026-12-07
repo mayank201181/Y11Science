@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Energy Is Never Used Up!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.055,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.152,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 hits **Energy, Work & Power** — **Joule's signature episode**!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.392,
+     "end": 23.987,
+     "cap": "**Rohan:** Grade my mock! Electricity is a store, a 25% lamp destroys 75%, heated water particles puff up so heat rises, 3 kg at 4 m/s is 6 J, and 500 W × 4 min is 2,000 J!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 24.227,
+     "end": 32.696,
+     "cap": "**Dr Patel:** Zero out of five! And set down that **matte-black** boba mug — matte black is the **best emitter of infrared radiation**, so your drink is cooling fastest!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 32.936,
+     "end": 45.629,
+     "cap": "**Joule:** My name IS the SI unit of energy! Shield up for **8 stores**, **4 pathways**, **Sankey diagrams**, **thermal transfers**, **GPE**, **KE**, **W = Fd**, and **P = E ÷ t**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 45.869,
+     "end": 53.379,
+     "cap": "**Mole:** I guard the **chemical store** in bonds — and ban anyone from claiming water molecules expand like marshmallows!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 53.619,
+     "end": 60.275,
+     "cap": "**Cell:** Biology obeys too! Food holds a **chemical store** that muscles transfer into **kinetic** and **thermal** energy!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 60.515,
+     "end": 64.355,
+     "cap": "**LAB NOTES LIVE** — Episode 30: Energy Is Never Used Up!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "stores",
+   "title": "Stores, pathways, efficiency & Sankey",
+   "short": "Stores & Sankey",
+   "card": true,
+   "start": 66.055,
+   "end": 173.155,
+   "lines": [
+    {
+     "id": "law",
+     "start": 67.855,
+     "end": 76.772,
+     "cap": "**Dr Patel:** **Conservation of energy**: energy cannot be created or destroyed — only transferred between **stores** via **pathways**. Total energy stays constant.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "stores8",
+     "start": 77.012,
+     "end": 93.012,
+     "cap": "**Joule:** Learn all **8 stores**: **kinetic** (motion), **GPE** (height), **chemical** (food, fuel, batteries), **elastic** (springs), **nuclear** (nuclei), **internal/thermal** (particle energy), **electrostatic** (charges), and **magnetic** (magnets)!",
+     "who": "joule"
+    },
+    {
+     "id": "paths4",
+     "start": 93.252,
+     "end": 105.668,
+     "cap": "**Dr Patel:** Energy moves by **4 transfer pathways**: **mechanical work** (force × distance), **electrical working** (charge through voltage), **heating**, and **waves** (light, infrared, sound). **Electricity is a pathway — NEVER a store!**",
+     "who": "dr_patel"
+    },
+    {
+     "id": "chain",
+     "start": 105.908,
+     "end": 117.791,
+     "cap": "**Rohan:** Torch chain: battery **chemical** → **electrical working** → bulb → **light waves** + **heating**. Spring launching a ball upward: **elastic** → mechanical work → **kinetic** → **GPE** at the peak!",
+     "who": "rohan"
+    },
+    {
+     "id": "dissip",
+     "start": 118.031,
+     "end": 128.911,
+     "cap": "**Joule:** **Dissipation** is wasted energy spreading into the **thermal store of the surroundings** (and sound). A **25%** lamp dissipates **75%** — **NEVER say used up or destroyed!**",
+     "who": "joule"
+    },
+    {
+     "id": "eff",
+     "start": 129.151,
+     "end": 141.823,
+     "cap": "**Dr Patel:** **Efficiency** = **(useful output ÷ total input) × 100%**, for energy or power. Because real devices always dissipate some heat, efficiency is **ALWAYS ≤ 100%**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sankey",
+     "start": 142.063,
+     "end": 160.751,
+     "cap": "**Joule:** **Sankey diagrams** scale **arrow widths proportional to energy**! Our motor: **5,000 J** input → **4,000 J** useful GPE (**80%**) + **1,000 J** downward wasted heat (**20%**). Filament lamp: **100 J** → **10 J** light (**10%**) + **90 J** heat!",
+     "who": "joule"
+    },
+    {
+     "id": "reduce",
+     "start": 160.991,
+     "end": 172.255,
+     "cap": "**Mole:** Cut wasted energy with **lubrication** (oil cuts **friction** — an oiled toy axle rolls further), **streamlining** (cuts air **drag**), and **thermal insulation** (cuts heat loss).",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "thermal",
+   "title": "Conduction, convection & radiation",
+   "short": "Thermal transfers",
+   "card": true,
+   "start": 173.155,
+   "end": 260.345,
+   "lines": [
+    {
+     "id": "cond",
+     "start": 174.955,
+     "end": 187.52,
+     "cap": "**Mole:** **Conduction** flows through **solids**: heated particles **vibrate faster** and collide with neighbours. Metals conduct best via zipping **free electrons**; non-metals and **trapped air** are **insulators**.",
+     "who": "mole"
+    },
+    {
+     "id": "conv",
+     "start": 187.76,
+     "end": 201.093,
+     "cap": "**Joule:** **Convection** occurs only in **fluids** (liquids and gases). Heated particles move **faster and further apart**, so the **bulk fluid expands**, becomes **LESS DENSE**, and **rises** while cooler denser fluid sinks — a **convection current**!",
+     "who": "joule"
+    },
+    {
+     "id": "convstamp",
+     "start": 201.333,
+     "end": 210.443,
+     "cap": "**Dr Patel:** Two mark-scheme bans! **Particles NEVER expand** — only spacing grows! And **NEVER write 'heat rises'** — always write **warm, less-dense fluid rises**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ir",
+     "start": 210.683,
+     "end": 220.048,
+     "cap": "**Joule:** **Infrared radiation** is an **electromagnetic wave** needing **NO particles** — the ONLY thermal transfer that crosses a **VACUUM**, like sunlight reaching Earth!",
+     "who": "joule"
+    },
+    {
+     "id": "surface",
+     "start": 220.288,
+     "end": 230.528,
+     "cap": "**Rohan:** **Matte black** is the **best emitter and best absorber** of infrared (cooling my boba fast!). **Shiny silver** is the **worst emitter, worst absorber, and best reflector**!",
+     "who": "rohan"
+    },
+    {
+     "id": "fairtest",
+     "start": 230.768,
+     "end": 243.227,
+     "cap": "**Dr Patel:** Fair IR test: identical **matte-black** and **shiny-silver** cans, **equal water mass** and **start temperature**, **insulated lids**, **same distance** from one radiant heater — after 10 minutes, **matte black** warms most!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "flask",
+     "start": 243.467,
+     "end": 259.445,
+     "cap": "**Joule:** **3-Defences Blueprint**! **Vacuum flask**: vacuum stops **conduction & convection** (NEVER radiation!), **silvered walls** reflect **IR**, plastic lid blocks convection. **Loft fibreglass** traps air (poor conductor, stops convection) while **shiny foil** reflects **IR**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "gpeke",
+   "title": "GPE, kinetic energy & free fall",
+   "short": "GPE ↔ KE maths",
+   "card": true,
+   "start": 260.345,
+   "end": 369.381,
+   "lines": [
+    {
+     "id": "gpe",
+     "start": 262.145,
+     "end": 276.375,
+     "cap": "**Joule:** **Gravitational potential energy**: **ΔGPE = mgh** (in **J**), with **m** in **kg**, **g = 10 N/kg**, **Δh** in **m**. Lift a **1.5 kg** book **2 m**: **1.5 × 10 × 2 = 30 J**!",
+     "who": "joule"
+    },
+    {
+     "id": "ke",
+     "start": 276.615,
+     "end": 288.241,
+     "cap": "**Dr Patel:** **Kinetic energy**: **Ek = ½mv²** (in **J**), with **m** in **kg** and speed **v** in **m/s**. **ONLY v is squared** — so **doubling speed quadruples kinetic energy**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ketrap",
+     "start": 288.481,
+     "end": 303.735,
+     "cap": "**Rohan:** **Speed-Squared Trap**! For **3 kg** at **4 m/s**, NEVER do ½ × 3 × 4 = 6 J, NEVER **(½mv)² = 36 J**, NEVER drop ½ for 48 J! Square **v** first: **4² = 16**, then **½ × 3 × 16 = 24 J**!",
+     "who": "rohan"
+    },
+    {
+     "id": "brake",
+     "start": 303.975,
+     "end": 317.393,
+     "cap": "**Mole:** Braking audit! A **1,000 kg** car at **20 m/s** stops: **Ek = ½ × 1,000 × 20² = ½ × 1,000 × 400 = 200,000 J** dissipated into the **thermal store** of the brakes!",
+     "who": "mole"
+    },
+    {
+     "id": "coaster",
+     "start": 317.633,
+     "end": 336.065,
+     "cap": "**Joule:** Live **GPE ↔ KE Swap**! No friction means **mgh = ½mv²**. Mass **m cancels** → **v = √(2gh)**! Drop **2 kg** by **5 m**: **GPE = 100 J → KE = 100 J**, **v = √(2 × 10 × 5) = √100 = 10 m/s**!",
+     "who": "joule"
+    },
+    {
+     "id": "skier",
+     "start": 336.305,
+     "end": 353.948,
+     "cap": "**Dr Patel:** Energy beats kinematics! A **70 kg** skier drops **40 m**: **GPE = 70 × 10 × 40 = 28,000 J**, so **v = √800 ≈ 28.3 m/s**. A **0.5 kg** pendulum raised **0.2 m**: **1 J → v = 2 m/s**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "friction",
+     "start": 354.188,
+     "end": 368.481,
+     "cap": "**Joule:** With friction: a **500 kg** coaster drops **30 m** (**GPE = 150,000 J**). Friction dissipates **30,000 J**, leaving **KE = 150,000 − 30,000 = 120,000 J** — total energy stays conserved!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "workpower",
+   "title": "Work done, power & efficiency maths",
+   "short": "Work & Power",
+   "card": true,
+   "start": 369.381,
+   "end": 462.689,
+   "lines": [
+    {
+     "id": "work",
+     "start": 371.181,
+     "end": 386.52,
+     "cap": "**Joule:** **Work done** is energy transferred by a force moving **in its direction**: **W = F × d** (**1 J = 1 N m**). Push **50 N** for **6 m**: **W = 300 J**. Lifting steadily uses weight **mg**, so **W = mgh**!",
+     "who": "joule"
+    },
+    {
+     "id": "perp",
+     "start": 386.76,
+     "end": 393.736,
+     "cap": "**Dr Patel:** Direction trap! If force and motion are **perpendicular** — like gravity on a satellite in circular orbit — **ZERO work is done**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "power",
+     "start": 393.976,
+     "end": 411.043,
+     "cap": "**Joule:** **Power** is the **rate of energy transfer**: **P = W ÷ t = E ÷ t**, in **watts (1 W = 1 J/s)**. At constant force and speed, **P = Fv** — **800 N × 25 m/s = 20,000 W (20 kW)**!",
+     "who": "joule"
+    },
+    {
+     "id": "heater",
+     "start": 411.283,
+     "end": 428.307,
+     "cap": "**Rohan:** SI Alarm! **500 W** heater for **4.0 minutes**: convert **4 × 60 = 240 s** (NEVER 4!) → **E = 500 × 240 = 120,000 J (120 kJ)**! Minus **12,000 J** wasted = **108,000 J** useful → **90%** efficient!",
+     "who": "rohan"
+    },
+    {
+     "id": "crane",
+     "start": 428.547,
+     "end": 445.955,
+     "cap": "**Joule:** Crane classic! **500 W** motor runs **8 s** lifting **150 kg** by **2.0 m**. Useful **GPE = 150 × 10 × 2.0 = 3,000 J**. Input **Pt = 500 × 8 = 4,000 J**. **Efficiency = (3,000 ÷ 4,000) × 100% = 75%**!",
+     "who": "joule"
+    },
+    {
+     "id": "pump",
+     "start": 446.195,
+     "end": 461.789,
+     "cap": "**Dr Patel:** **Reverse-Efficiency Trap**! Pump lifts **200 kg/s** up **15 m**: useful **P = 200 × 10 × 15 = 30,000 W (30 kW)**. At **60%** efficiency, **DIVIDE**: **30,000 ÷ 0.60 = 50,000 W (50 kW)** — NEVER multiply for 18 kW!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "resources",
+   "title": "Renewable vs non-renewable resources",
+   "short": "Energy resources",
+   "card": true,
+   "start": 462.689,
+   "end": 564.915,
+   "lines": [
+    {
+     "id": "nonren",
+     "start": 464.489,
+     "end": 478.164,
+     "cap": "**Dr Patel:** **Non-renewable** resources — **fossil fuels** (coal, oil, gas) and **nuclear** (uranium-235) — cannot be replenished quickly. All thermal stations share one chain: **fuel → boiler heat → steam → turbine → generator**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "nuc",
+     "start": 478.404,
+     "end": 498.756,
+     "cap": "**Mole:** Fossil stations use **combustion** (reliable, high density, yet finite + **CO₂** climate change + **SO₂** acid rain). **Nuclear** uses **fission** (splitting uranium-235, NOT burning!): reliable and low **CO₂**, yet **radioactive waste** and high build cost!",
+     "who": "mole"
+    },
+    {
+     "id": "ren1",
+     "start": 498.996,
+     "end": 513.972,
+     "cap": "**Joule:** **Renewables** replenish naturally! **Solar PV** converts light directly to electricity; **solar thermal** heats water (daylight-only). **Wind** has free fuel and zero **CO₂ during operation** (always add **during operation**!), yet is **intermittent**.",
+     "who": "joule"
+    },
+    {
+     "id": "ren2",
+     "start": 514.212,
+     "end": 533.007,
+     "cap": "**Cell:** **Hydroelectric** releases stored reservoir GPE — **very reliable**, fast start-up, yet floods valleys. **Geothermal** uses hot underground rocks (location-limited). **Tidal** is predictable yet costly; **wave** varies; **biofuel** is carbon-neutral ONLY if replanted!",
+     "who": "cell"
+    },
+    {
+     "id": "origin",
+     "start": 533.247,
+     "end": 545.577,
+     "cap": "**Dr Patel:** Ultimate source! **Solar, wind, wave, hydroelectric, and biofuel** all trace to the **Sun**. Big exception: **TIDAL** comes from the **Moon's gravity and Earth's rotation** — NOT the Sun! (Nor do **geothermal** or **nuclear**.)",
+     "who": "dr_patel"
+    },
+    {
+     "id": "stages",
+     "start": 545.817,
+     "end": 564.015,
+     "cap": "**Joule:** Multi-stage efficiency multiplies **decimals**: **0.40 × 0.98 × 0.97 ≈ 0.38 = 38%** — always less than each stage! **CHP** (Combined Heat and Power) reuses waste heat, boosting useful efficiency to **70–80%**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 564.915,
+   "end": 659.385,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 566.715,
+     "end": 572.688,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 traps — lock these in to protect every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 572.928,
+     "end": 591.531,
+     "cap": "**Rohan:** **8 Stores, 4 Pathways — Dissipated, NEVER Destroyed!** **Trapped Air stops Conduction & Convection; Shiny Foil bounces IR!** **KE = ½mv²** (square ONLY v!) and **v = √(2gh)**! **Useful mgh ÷ Input Pt = % Efficiency** (min → s)!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 591.771,
+     "end": 601.733,
+     "cap": "**Joule:** Trap 1: calling electricity a store or saying energy is 'destroyed'! Electricity is a **pathway**, and wasted energy **dissipates** to the thermal store of the surroundings!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 601.973,
+     "end": 611.595,
+     "cap": "**Mole:** Trap 2: writing 'particles expand' or 'heat rises'! **Particles NEVER expand** — bulk fluid becomes **less dense**, so **warm fluid rises**!",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 611.835,
+     "end": 620.987,
+     "cap": "**Dr Patel:** Trap 3: saying a vacuum stops radiation! Vacuum stops **conduction & convection**; **silvered walls** reflect **infrared** — and **matte black** emits and absorbs best!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 621.227,
+     "end": 632.021,
+     "cap": "**Joule:** Trap 4: squaring **(½mv)²**, forgetting **v²**, or keeping **minutes**! Square **ONLY v** in **KE = ½mv²**, and convert **minutes × 60 → seconds**!",
+     "who": "joule"
+    },
+    {
+     "id": "t5",
+     "start": 632.261,
+     "end": 645.488,
+     "cap": "**Rohan:** Trap 5: multiplying instead of **dividing** by efficiency for input power, or writing > 100%! **30 kW ÷ 0.60 = 50 kW** — never 18 kW!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 645.728,
+     "end": 658.485,
+     "cap": "**Cell:** Trap 6: claiming **tidal** comes from the Sun, or wind has 'zero pollution anywhere'! Tidal is **Moon's gravity & Earth's rotation**, and wind has zero **CO₂ during operation**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 659.385,
+   "end": 796.119,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 661.185,
+     "end": 668.375,
+     "cap": "**Joule:** Five rapid Energy, Work & Power questions! Call out each answer — with SI units — before the timer ring closes.",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 668.615,
+     "end": 675.079,
+     "cap": "**Joule:** Question 1: A **3 kg** ball rolls at **4 m/s**. What is its kinetic energy — with units?",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 679.319,
+     "end": 686.807,
+     "cap": "**Rohan:** **24 J**! **Ek = ½ × 3 × 4² = ½ × 3 × 16 = 24 J** — square ONLY **v**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 687.047,
+     "end": 697.82,
+     "cap": "**Dr Patel:** Question 2: A **500 W** crane runs for **8 s** lifting **150 kg** by **2.0 m** (**g = 10 N/kg**). Calculate its % efficiency!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 702.06,
+     "end": 714.22,
+     "cap": "**Joule:** **75%**! Useful **GPE = 3,000 J**; input **Pt = 4,000 J**; **(3,000 ÷ 4,000) × 100% = 75%**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 714.46,
+     "end": 720.54,
+     "cap": "**Mole:** Question 3: Why does the mark scheme reject **'water particles expand and heat rises'**?",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 724.78,
+     "end": 732.097,
+     "cap": "**Rohan:** **Particles NEVER expand!** Faster, further-apart molecules make the **bulk fluid less dense**, so **warm fluid rises**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 732.337,
+     "end": 741.297,
+     "cap": "**Dr Patel:** Question 4: A **2 kg** ball drops from rest through **5 m** (no air resistance, **g = 10 N/kg**). Speed before landing?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 745.537,
+     "end": 755.671,
+     "cap": "**Joule:** **10 m/s**! Mass cancels in **mgh = ½mv²**, so **v = √(2gh) = √100 = 10 m/s**!",
+     "who": "joule"
+    },
+    {
+     "id": "q5",
+     "start": 755.911,
+     "end": 761.393,
+     "cap": "**Cell:** Question 5: Which renewable resource does **NOT** trace back to the Sun — and what drives it?",
+     "who": "cell"
+    },
+    {
+     "id": "a5",
+     "start": 765.633,
+     "end": 772.332,
+     "cap": "**Cell:** **Tidal** — driven by the **Moon's gravity and Earth's rotation**! (Plus **geothermal** from **radioactive decay**!)",
+     "who": "cell"
+    },
+    {
+     "id": "outro",
+     "start": 772.572,
+     "end": 778.375,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 778.615,
+     "end": 784.652,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is your matte-black boba mug back — wrapped in Joule's **Shiny Silver Foil Sleeve**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 784.892,
+     "end": 794.919,
+     "cap": "**Rohan:** YES! Low emissivity, high reflectivity, lid blocking convection — zero dissipated boba heat... wait, **REDUCED** dissipated heat! Conservation of energy!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 796.119
+}

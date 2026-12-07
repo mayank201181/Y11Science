@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Flat Line Doesn't Mean Stopped!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 69.169,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.917,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 Physics launches with **Motion** — and Joule owns the spotlight!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.157,
+     "end": 23.176,
+     "cap": "**Rohan:** Grade my mock! A 400 m lap in 50 s gives velocity 8 m/s, a flat v–t line at 15 m/s means stopped, triangle area is base times height, and a parachute flies my hairdryer skydiver upwards!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 23.416,
+     "end": 31.501,
+     "cap": "**Dr Patel:** Zero out of four! Stopped at 15 m/s is running a red light at 54 km/h. Hand over that hairdryer!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 31.741,
+     "end": 45.459,
+     "cap": "**Joule:** Physics shield live! Velocity needs **direction**, flat v–t is **constant speed**, triangles keep **½**, parachutes NEVER fly up — and state **SI units** (**m, s, m/s, m/s²**)!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 45.699,
+     "end": 55.789,
+     "cap": "**Cell:** Biology cameo! Human **reaction time** — seeing a drop and pressing a stopwatch — is about **0.2 s**, ruining short hand-timed falls!",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 56.029,
+     "end": 63.027,
+     "cap": "**Mole:** And air molecules slamming upward on a falling skydiver create the **drag** behind terminal velocity!",
+     "who": "mole"
+    },
+    {
+     "id": "title",
+     "start": 63.267,
+     "end": 67.469,
+     "cap": "**LAB NOTES LIVE** — Episode 28: Flat Line Doesn't Mean Stopped!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "vectors",
+   "title": "Scalars, vectors & acceleration",
+   "short": "Scalars & accel",
+   "card": true,
+   "start": 69.169,
+   "end": 168.205,
+   "lines": [
+    {
+     "id": "sv",
+     "start": 70.969,
+     "end": 82.148,
+     "cap": "**Joule:** A **scalar** has **magnitude** (size) only: **distance, speed, mass, time, energy**. A **vector** has **magnitude AND direction**: **displacement, velocity, acceleration, force, momentum**!",
+     "who": "joule"
+    },
+    {
+     "id": "dd",
+     "start": 82.388,
+     "end": 94.889,
+     "cap": "**Dr Patel:** **Distance** is total path length (scalar). **Displacement** is straight-line distance from start to finish in a direction (vector). **Speed** is rate of distance; **velocity** is **speed in a stated direction**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "lap",
+     "start": 95.129,
+     "end": 113.753,
+     "cap": "**Joule:** Full **400 m** lap in **50 s**: **average speed = 400 ÷ 50 = 8.0 m/s**, but **displacement = 0 m**, so **average velocity = 0 m/s**! Run **300 m north** then **400 m east**: distance **700 m**, Pythagoras displacement **500 m**!",
+     "who": "joule"
+    },
+    {
+     "id": "circle",
+     "start": 113.993,
+     "end": 121.503,
+     "cap": "**Rohan:** If a runner orbits a circular track at a steady **5 m/s**, constant speed means constant velocity, right?",
+     "who": "rohan"
+    },
+    {
+     "id": "circfix",
+     "start": 121.743,
+     "end": 129.465,
+     "cap": "**Dr Patel:** No! Because **direction** changes continuously around the circle, **velocity changes** — so the runner is **accelerating** even at constant speed!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "accel",
+     "start": 129.705,
+     "end": 141.716,
+     "cap": "**Joule:** **Acceleration** is rate of change of velocity: **a = (v − u) ÷ t**, unit **m/s²** (**u** initial, **v** final, **t** time). **Deceleration** is **negative acceleration** — slowing down!",
+     "who": "joule"
+    },
+    {
+     "id": "ex1",
+     "start": 141.956,
+     "end": 158.447,
+     "cap": "**Rohan:** Car from rest (**u = 0**) to **20 m/s** in **8 s**: **a = (20 − 0) ÷ 8 = 2.5 m/s²**. Train slowing **30** to **10 m/s** in **5 s**: **a = (10 − 30) ÷ 5 = −4 m/s²** (deceleration **4 m/s²**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "apex",
+     "start": 158.687,
+     "end": 167.305,
+     "cap": "**Joule:** Throw a ball straight up: at the apex, speed is momentarily **0 m/s**, yet gravity still pulls at **10 m/s² downward**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "Distance–time & velocity–time graphs",
+   "short": "Motion graphs",
+   "card": true,
+   "start": 168.205,
+   "end": 252.041,
+   "lines": [
+    {
+     "id": "dt",
+     "start": 170.005,
+     "end": 183.723,
+     "cap": "**Dr Patel:** Check the **y-axis first**! On a **distance–time graph**, **gradient** (slope, rise ÷ run) = **speed**. Flat = **stationary**; straight slope = **constant speed**; curve steeper = **accelerating**; curve shallower = **decelerating**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tangent",
+     "start": 183.963,
+     "end": 192.752,
+     "cap": "**Joule:** Draw a **large triangle** on straight sections for accuracy. On a curve, find **instantaneous speed** from the gradient of a **tangent** just touching the curve!",
+     "who": "joule"
+    },
+    {
+     "id": "vt",
+     "start": 192.992,
+     "end": 206.261,
+     "cap": "**Joule:** On a **velocity–time graph**, **gradient = acceleration**! So a **flat line at 15 m/s** means **CONSTANT VELOCITY** (**a = 0**), NOT stationary! Stopped means **v = 0** on the x-axis!",
+     "who": "joule"
+    },
+    {
+     "id": "arearule",
+     "start": 206.501,
+     "end": 217.296,
+     "cap": "**Dr Patel:** And the **area under a velocity–time graph** equals **distance travelled**! Units prove it: **m/s × s = m**. Split into triangles, rectangles, and trapezia!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "area1",
+     "start": 217.536,
+     "end": 237.717,
+     "cap": "**Joule:** Car rises **0 → 24 m/s** in **6 s** (**a = 4 m/s²**), then holds **24 m/s** for **4 s** (to **10 s**). Triangle: **½ × 6 × 24 = 72 m** — keep **½**! Rectangle: **4 × 24 = 96 m** (duration **10 − 6**). Total = **168 m**!",
+     "who": "joule"
+    },
+    {
+     "id": "trap",
+     "start": 237.957,
+     "end": 251.141,
+     "cap": "**Rohan:** Slowing uniformly from **24** to **8 m/s** over **4 s** forms a **trapezium**! Area = **½ × (24 + 8) × 4 = 16 × 4 = 64 m**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "suvat",
+   "title": "Equations of motion (SUVAT)",
+   "short": "SUVAT equations",
+   "card": true,
+   "start": 252.041,
+   "end": 347.056,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 253.841,
+     "end": 269.329,
+     "cap": "**Joule:** For **uniform (constant) acceleration** ONLY, use **SUVAT**: **s** displacement (**m**), **u** initial, **v** final velocity (**m/s**), **a** acceleration (**m/s²**), **t** time (**s**). From rest: **u = 0**; to rest: **v = 0**!",
+     "who": "joule"
+    },
+    {
+     "id": "pick",
+     "start": 269.569,
+     "end": 288.663,
+     "cap": "**Dr Patel:** Omit the letter you don't need! No **s** → **v = u + at**. No **a** → **s = ½(u + v)t**. No **t** → **v² = u² + 2as** — Edexcel words: **(final speed)² = (initial speed)² + (2 × acceleration × distance moved)**. No **v** → **s = ut + ½at²**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ex1",
+     "start": 288.903,
+     "end": 306.033,
+     "cap": "**Joule:** Accelerate **8 → 20 m/s** over **56 m** — no time! Use **v² = u² + 2as**: **20² = 8² + 2a(56)** → **400 = 64 + 112a** → **336 ÷ 112 = 3.0 m/s²**!",
+     "who": "joule"
+    },
+    {
+     "id": "brake",
+     "start": 306.273,
+     "end": 316.94,
+     "cap": "**Rohan:** Brake **30 m/s** to rest (**v = 0**) at deceleration **5 m/s²** (**a = −5 m/s²**): **0 = 30² + 2(−5)s** → **0 = 900 − 10s** → braking distance **s = 90 m**!",
+     "who": "rohan"
+    },
+    {
+     "id": "train",
+     "start": 317.18,
+     "end": 331.132,
+     "cap": "**Dr Patel:** Train from rest (**u = 0**) at **0.5 m/s²** for **40 s**: **s = ut + ½at² = ½ × 0.5 × 40² = 0.25 × 1,600 = 400 m**. Always square **t**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "stop",
+     "start": 331.372,
+     "end": 346.156,
+     "cap": "**Cell:** **Stopping = thinking + braking**. **Tiredness** → **thinking distance only** (reaction time). **Ice, tyres, heavier mass** → **braking only**. Higher **speed** raises **BOTH** (thinking linear in **v**, braking grows as **v²**)!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "practical",
+   "title": "Measuring speed, acceleration & g",
+   "short": "Lab practicals",
+   "card": true,
+   "start": 347.056,
+   "end": 419.303,
+   "lines": [
+    {
+     "id": "react",
+     "start": 348.856,
+     "end": 359.821,
+     "cap": "**Dr Patel:** Ruler plus stopwatch gives **average speed = distance ÷ time**, but **~0.2 s** human **reaction time** ruins short runs. Use **electronic timing**, plus **repeat and average**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "gates",
+     "start": 360.061,
+     "end": 371.837,
+     "cap": "**Joule:** A **light gate** times a card of width **L** breaking a beam! Gate 1 gives **u = L ÷ t₁**; Gate 2 gives **v = L ÷ t₂**; travel time **T** gives **a = (v − u) ÷ T**!",
+     "who": "joule"
+    },
+    {
+     "id": "ticker",
+     "start": 372.077,
+     "end": 389.165,
+     "cap": "**Mole:** A **ticker-tape timer** prints **50 dots/s** (**0.02 s** apart)! Equal spacing = **constant speed**; widening = **accelerating**; closing = **decelerating**. Five-space (**0.1 s**) strips build a speed–time chart!",
+     "who": "mole"
+    },
+    {
+     "id": "grig",
+     "start": 389.405,
+     "end": 404.915,
+     "cap": "**Joule:** Measure **g** by dropping a steel ball from rest through height **h** onto an electronic **trapdoor**! From **h = ½gt²**, **g = 2h ÷ t²** — or plot **h vs t²** so **g = 2 × gradient ≈ 10 m/s²**!",
+     "who": "joule"
+    },
+    {
+     "id": "drop",
+     "start": 405.155,
+     "end": 418.403,
+     "cap": "**Rohan:** Check a **3.0 s** drop (**g = 10 m/s²**): **v = 10 × 3.0 = 30 m/s**, **h = ½ × 10 × 3.0² = 45 m**, and **g = (2 × 45) ÷ 9 = 10 m/s²**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "terminal",
+   "title": "Free fall & terminal velocity",
+   "short": "Terminal velocity",
+   "card": true,
+   "start": 419.303,
+   "end": 500.904,
+   "lines": [
+    {
+     "id": "vac",
+     "start": 421.103,
+     "end": 433.412,
+     "cap": "**Joule:** **Free fall** means **gravity alone** acts — zero air resistance! Every mass accelerates at **g = 10 m/s²** because larger weight cancels larger mass. In a **vacuum**, coin and feather land together!",
+     "who": "joule"
+    },
+    {
+     "id": "forces",
+     "start": 433.652,
+     "end": 446.26,
+     "cap": "**Dr Patel:** In air, two forces act: **constant downward weight (W = mg)** and **upward air resistance (drag)**, which grows with speed. At release, **drag = 0**, so large downward **resultant force** accelerates her at **10 m/s²**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "curve",
+     "start": 446.5,
+     "end": 457.764,
+     "cap": "**Mole:** As speed rises, **drag increases**, so downward **resultant force decreases** and **acceleration decreases** — the v–t curve bends shallower, still speeding up!",
+     "who": "mole"
+    },
+    {
+     "id": "term1",
+     "start": 458.004,
+     "end": 469.609,
+     "cap": "**Joule:** When **drag = weight**, **resultant force = 0 N** and **a = 0 m/s²** — flat **terminal velocity**! She hasn't stopped moving, only stopped **accelerating**, with balanced forces acting!",
+     "who": "joule"
+    },
+    {
+     "id": "chute",
+     "start": 469.849,
+     "end": 480.495,
+     "cap": "**Joule:** Ripcord! Huge **parachute** area makes **drag >> weight**, giving an **UPWARD resultant force** opposite to motion — she **DECELERATES** while STILL falling down! NEVER flies upwards!",
+     "who": "joule"
+    },
+    {
+     "id": "term2",
+     "start": 480.735,
+     "end": 489.716,
+     "cap": "**Rohan:** As she slows, drag drops until **drag = weight again** — zero resultant force at a **new, lower terminal velocity** for a safe landing!",
+     "who": "rohan"
+    },
+    {
+     "id": "heavy",
+     "start": 489.956,
+     "end": 500.004,
+     "cap": "**Dr Patel:** Why does a **heavier skydiver** (same shape) reach a **higher terminal velocity**? Same **g**, but greater **weight** needs larger balancing **drag**, achieved only at a **higher speed**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 500.904,
+   "end": 586.5,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 502.704,
+     "end": 508.613,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 examiner traps — protect every Motion mark!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 508.853,
+     "end": 528.395,
+     "cap": "**Joule:** **d–t vs v–t**: d–t slope = speed, flat = stopped; v–t slope = accel, flat = steady speed, **AREA = distance**! **SUVAT**: constant a only! **Light Gates & g**: **L ÷ t** and **g = 2h ÷ t²**! **Skydiver**: Speed ↑ → Drag ↑ → Resultant ↓ → Drag = Weight!",
+     "who": "joule"
+    },
+    {
+     "id": "t1",
+     "start": 528.635,
+     "end": 538.747,
+     "cap": "**Joule:** Trap 1: calling a flat **v–t** line at **15 m/s** 'stationary'! That is **constant velocity** — stopped means **v = 0** on the x-axis!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 538.987,
+     "end": 547.051,
+     "cap": "**Dr Patel:** Trap 2: saying a skydiver **flies upwards** when opening her parachute! Upward resultant force causes **deceleration** while still falling down!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 547.291,
+     "end": 554.885,
+     "cap": "**Rohan:** Trap 3: dropping **½** on a **v–t** triangle (**½bh**), using end time instead of duration, or forgetting **trapezia**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t4",
+     "start": 555.125,
+     "end": 564.128,
+     "cap": "**Joule:** Trap 4: calling **velocity** a scalar, or claiming constant-speed circular motion isn't accelerating — direction changes, so **velocity changes**!",
+     "who": "joule"
+    },
+    {
+     "id": "t5",
+     "start": 564.368,
+     "end": 575.376,
+     "cap": "**Mole:** Trap 5: forgetting to subtract **u** in **a = (v − u) ÷ t**, forgetting to square in **v² = u² + 2as**, or dropping **minus** for deceleration!",
+     "who": "mole"
+    },
+    {
+     "id": "t6",
+     "start": 575.616,
+     "end": 585.6,
+     "cap": "**Cell:** Trap 6: claiming balanced forces make a falling object stop! At terminal velocity it stops **accelerating**, NOT moving, and weight equals drag!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 586.5,
+   "end": 727.927,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 588.3,
+     "end": 594.145,
+     "cap": "**Joule:** Five rapid Motion questions! Call out each answer — WITH SI units — before the ring closes!",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 594.385,
+     "end": 602.663,
+     "cap": "**Dr Patel:** Question 1: A runner completes one full **400 m** circular lap in **50 s**, ending at the start. State BOTH average speed AND average velocity!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a1",
+     "start": 606.903,
+     "end": 614.881,
+     "cap": "**Rohan:** Average speed = **400 ÷ 50 = 8.0 m/s**; displacement = **0 m**, so average velocity = **0 m/s**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 615.121,
+     "end": 625.383,
+     "cap": "**Joule:** Question 2: On a **v–t** graph, speed rises **0 → 24 m/s** in **6 s**, then stays flat at **24 m/s** for **4 s**. Find total distance!",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 629.623,
+     "end": 636.215,
+     "cap": "**Joule:** Triangle **½ × 6 × 24 = 72 m** plus rectangle **4 × 24 = 96 m** = **168 m**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 636.455,
+     "end": 646.076,
+     "cap": "**Dr Patel:** Question 3: A car brakes from **30 m/s** to rest at **a = −5 m/s²**, no time given. Name the equation and braking distance!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 650.316,
+     "end": 658.551,
+     "cap": "**Rohan:** **v² = u² + 2as**! **0 = 900 − 10s**, so braking distance **s = 90 m**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 658.791,
+     "end": 665.447,
+     "cap": "**Mole:** Question 4: How do two **light gates** and card width **L** find acceleration, and why beat a stopwatch?",
+     "who": "mole"
+    },
+    {
+     "id": "a4",
+     "start": 669.687,
+     "end": 679.692,
+     "cap": "**Cell:** **u = L ÷ t₁**, **v = L ÷ t₂**, then **a = (v − u) ÷ T** — removing **~0.2 s** human **reaction-time** error!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 679.932,
+     "end": 688.081,
+     "cap": "**Joule:** Question 5: A skydiver at terminal velocity opens her parachute. Describe her **resultant force** and **motion** immediately after!",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 692.321,
+     "end": 701.239,
+     "cap": "**Rohan:** **Drag > weight** gives an **upward resultant force** that **decelerates** her — still falling down, NEVER flying up — to a lower **terminal velocity**!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 701.479,
+     "end": 708.007,
+     "cap": "**Dr Patel:** Sharp Physics! Now open **Practise** for the Quick check, flashcards, drills, and AI-marked Motion exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 708.247,
+     "end": 717.185,
+     "cap": "**Joule:** Five out of five, exact SI units, and zero flying-upwards parachutes! Returning your hairdryer skydiver, Rohan — Physics Badge unlocked!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 717.425,
+     "end": 726.727,
+     "cap": "**Rohan:** YES! Watch her fly upw— uh, I mean **slow down and decelerate smoothly under upward resultant drag to a lower downward terminal velocity**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 727.927
+}

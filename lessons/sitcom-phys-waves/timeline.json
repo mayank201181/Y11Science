@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Measure From the Normal!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.521,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.261,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 Physics enters **Waves & Light** — and Rohan has aimed a ray box at the mark scheme.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.501,
+     "end": 20.659,
+     "cap": "**Rohan:** Grade my paper! Pond ripples push leaves to shore, wavelength is crest-to-trough, **35° to a mirror** reflects at **35°**, and red light drops frequency in glass!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.899,
+     "end": 30.989,
+     "cap": "**Dr Patel:** Zero out of four! **35° to the surface** is **55° from the normal** — and if frequency changed in glass, red light would change colour inside your spectacles!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 31.229,
+     "end": 40.488,
+     "cap": "**Joule:** Locking the **90° Normal Shield**! We rebuild **v = f λ**, **Doppler wavefronts**, **Snell's law**, **total internal reflection**, **diffraction**, and **prisms**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 40.728,
+     "end": 49.581,
+     "cap": "**Mole:** Matter NEVER travels with a wave! Particles oscillate in place — **perpendicular** in transverse waves, **parallel** in longitudinal sound!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 49.821,
+     "end": 59.848,
+     "cap": "**Cell:** Biology cameo! Your eye uses a **converging lens** on the retina — and doctors steer light through optical-fibre **endoscopes** using total internal reflection!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 60.088,
+     "end": 63.821,
+     "cap": "**LAB NOTES LIVE** — Episode 32: Measure From the Normal!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "waves",
+   "title": "Waves, equations & the Doppler effect",
+   "short": "Waves & Doppler",
+   "card": true,
+   "start": 65.521,
+   "end": 171.827,
+   "lines": [
+    {
+     "id": "energy",
+     "start": 67.321,
+     "end": 78.351,
+     "cap": "**Joule:** Rule one: waves transfer **energy and information** WITHOUT transferring **matter**! A pond leaf bobs in place while ripples spread. **Wavefronts** join all points at the same **phase** — like every crest!",
+     "who": "joule"
+    },
+    {
+     "id": "types",
+     "start": 78.591,
+     "end": 98.303,
+     "cap": "**Mole:** **Transverse waves** oscillate **perpendicular** (90°) to travel: light and all **EM waves**, water ripples, strings, and seismic **S-waves** (**crests & troughs**). **Longitudinal waves** oscillate **parallel** to travel: **sound** and seismic **P-waves** (high-pressure **compressions** & low-pressure **rarefactions**)!",
+     "who": "mole"
+    },
+    {
+     "id": "quant",
+     "start": 98.543,
+     "end": 114.884,
+     "cap": "**Dr Patel:** **Wavelength (λ)** is crest-to-crest in **m** — NEVER crest-to-trough (**½ λ**)! **Amplitude (A)** is **rest-to-crest** (NOT peak-to-trough; energy ∝ **A²**)! **Frequency (f)** is waves per second (**Hz**), **period (T)** is time for one wave (**s**): **T = 1 ÷ f**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "eq1",
+     "start": 115.124,
+     "end": 130.42,
+     "cap": "**Joule:** Lock the **wave equation**: **v = f × λ** (**m/s** = **Hz** × **m**)! Water wave at **0.5 Hz**, **λ = 3.0 m**: **v = 0.5 × 3.0 = 1.5 m/s**. Medium sets speed; source sets frequency!",
+     "who": "joule"
+    },
+    {
+     "id": "eq2",
+     "start": 130.66,
+     "end": 147.492,
+     "cap": "**Rohan:** Sound at **340 m/s**, **T = 2.5 × 10⁻³ s** (0.0025 s): **f = 1 ÷ 0.0025 = 400 Hz**, **λ = 340 ÷ 400 = 0.85 m**! And **40 waves in 8 s** gives **f = 5 Hz**, **T = 0.20 s**!",
+     "who": "rohan"
+    },
+    {
+     "id": "doppler",
+     "start": 147.732,
+     "end": 156.82,
+     "cap": "**Joule:** **Doppler effect**: observed **wavelength** and **frequency** shift when a source moves relative to you — while **wave speed v stays CONSTANT**, so **f = v ÷ λ**!",
+     "who": "joule"
+    },
+    {
+     "id": "amb",
+     "start": 157.06,
+     "end": 170.927,
+     "cap": "**Rohan:** Moving ambulance! **Approaching**: wavefronts **bunch** (**shorter λ**) → **higher frequency** (higher pitch / **blue-shift**). **Receding**: wavefronts **stretch** (**longer λ**) → **lower frequency** (lower pitch / **red-shift**)!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "reflect",
+   "title": "Reflection & plane mirror images",
+   "short": "Reflection",
+   "card": true,
+   "start": 171.827,
+   "end": 232.297,
+   "lines": [
+    {
+     "id": "normal",
+     "start": 173.627,
+     "end": 185.296,
+     "cap": "**Dr Patel:** First draw the **normal**: a dashed line **perpendicular (90°)** to the surface at the hit point. Both **angle of incidence (i)** and **angle of reflection (r)** are ALWAYS measured from the **normal**, NEVER the surface!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "law",
+     "start": 185.536,
+     "end": 200.725,
+     "cap": "**Joule:** **Law of reflection**: **i = r**! If a ray strikes a plane mirror at **35° to the surface**, subtract from **90°** first: **90° − 35° = 55°**, so **i = 55°** and **r = 55°**!",
+     "who": "joule"
+    },
+    {
+     "id": "mirror",
+     "start": 200.965,
+     "end": 210.864,
+     "cap": "**Rohan:** **Plane mirror image**: **virtual**, **upright**, **same size**, **laterally inverted** (left and right swapped), and **equal distance behind** the mirror as the object sits in front!",
+     "who": "rohan"
+    },
+    {
+     "id": "raycon",
+     "start": 211.104,
+     "end": 222.069,
+     "cap": "**Dr Patel:** Ray construction: draw **two rays** from the object to the mirror, reflect both with **i = r** into the eye, then trace **dashed lines behind the mirror** — where they meet locates the **virtual image**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "virtual",
+     "start": 222.309,
+     "end": 231.397,
+     "cap": "**Joule:** **Virtual** means no real light actually reaches behind the mirror, so you **cannot project it onto a screen** — your brain simply traces reflected rays straight back!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "refract",
+   "title": "Refraction, Snell's law & glass practical",
+   "short": "Refraction & Snell",
+   "card": true,
+   "start": 232.297,
+   "end": 337.6,
+   "lines": [
+    {
+     "id": "bend",
+     "start": 234.097,
+     "end": 249.607,
+     "cap": "**Joule:** **Refraction** bends a wave when its **speed** changes at a boundary (except along the normal, **i = 0°**, straight on!). Entering **denser** glass: **slows down**, bends **TOWARDS normal** (**r < i**). Entering **less dense** air: **speeds up**, bends **AWAY** (**r > i**)!",
+     "who": "joule"
+    },
+    {
+     "id": "freq",
+     "start": 249.847,
+     "end": 267.127,
+     "cap": "**Dr Patel:** Neon rule: **FREQUENCY NEVER CHANGES during refraction!** With **v = f λ** and constant **f**, slowing down shrinks **wavelength**: **λ_glass = λ_air ÷ n** — so **600 nm** red light becomes **400 nm** in glass (**n = 1.5**), still red!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "snell",
+     "start": 267.367,
+     "end": 283.025,
+     "cap": "**Joule:** **Refractive index (n)** has **NO unit**! **Snell's law**: **n = sin i ÷ sin r** (**i** in air, **r** in glass — NEVER invert!). Also **n = c ÷ v**: in glass (**n = 1.5**), **v = 3.0 × 10⁸ ÷ 1.5 = 2.0 × 10⁸ m/s**!",
+     "who": "joule"
+    },
+    {
+     "id": "worked",
+     "start": 283.265,
+     "end": 298.988,
+     "cap": "**Rohan:** Air to glass at **i = 40°**, **r = 25°** — calculator in **DEGREES**: **n = sin 40° ÷ sin 25° = 0.6428 ÷ 0.4226 = 1.52** (zero units)!",
+     "who": "rohan"
+    },
+    {
+     "id": "depth",
+     "start": 299.228,
+     "end": 311.004,
+     "cap": "**Mole:** That causes **apparent depth**: light from a submerged coin or straw bends **away from the normal** leaving water, so your brain traces it straight back — pools look **shallower** and straws look bent!",
+     "who": "mole"
+    },
+    {
+     "id": "prac",
+     "start": 311.244,
+     "end": 325.516,
+     "cap": "**Dr Patel:** Glass-block practical: draw the block outline, aim a **narrow ray-box beam** (or sight optical pins directly above to avoid parallax), mark beam centres with sharp crosses far apart, join entry and exit dots, draw the **normal**, and measure **i** and **r**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "graph",
+     "start": 325.756,
+     "end": 336.7,
+     "cap": "**Dr Patel:** Repeat for **at least 5 angles** (**20° to 60°**) and plot **sin i** (y-axis) vs **sin r** (x-axis): a straight line through the origin confirms Snell's law, with **gradient = n**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "tir",
+   "title": "Critical angle, TIR & optical fibres",
+   "short": "TIR & fibres",
+   "card": true,
+   "start": 337.6,
+   "end": 437.505,
+   "lines": [
+    {
+     "id": "cond",
+     "start": 339.4,
+     "end": 351.517,
+     "cap": "**Joule:** Send light from **MORE dense to LESS dense** (glass → air): it bends **away** from the normal. Widen **i** until at the **critical angle (c)**, the refracted ray grazes the surface at **r = 90°**!",
+     "who": "joule"
+    },
+    {
+     "id": "tirdef",
+     "start": 351.757,
+     "end": 365.517,
+     "cap": "**Dr Patel:** Push **i > c** and **Total Internal Reflection (TIR)** triggers: **100%** reflects inside (**i = r**), zero refraction! Lock BOTH mandatory conditions: **(1) denser → less dense**, AND **(2) i > c**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "formula",
+     "start": 365.757,
+     "end": 376.211,
+     "cap": "**Joule:** At **i = c**, **r = 90°** and **sin 90° = 1** — so Snell's law gives **sin c = 1 ÷ n** (equivalently **n = 1 ÷ sin c**)!",
+     "who": "joule"
+    },
+    {
+     "id": "calc",
+     "start": 376.451,
+     "end": 393.901,
+     "cap": "**Rohan:** Glass (**n = 1.5**): **sin c = 1 ÷ 1.5 = 0.667 → c = 41.8°** (≈ 42°); at **50° > 41.8°**, **100% TIR**! **Diamond** (**n = 2.42**): **sin c = 0.413 → c = 24.4°**, trapping light to sparkle!",
+     "who": "rohan"
+    },
+    {
+     "id": "fibre",
+     "start": 394.141,
+     "end": 408.115,
+     "cap": "**Cell:** **Optical fibres** — carrying **broadband internet** pulses and lighting medical **endoscopes** — bounce light round bends via repeated **TIR** (**i > c**) with minimal loss! NEVER say 'tiny mirrors'!",
+     "who": "cell"
+    },
+    {
+     "id": "clad",
+     "start": 408.355,
+     "end": 422.456,
+     "cap": "**Dr Patel:** Fibres wrap a **high-n glass core** inside a **lower-n glass cladding**: ensuring **n_core > n_cladding** for TIR, protecting from scratches and moisture, and stopping light leaking between fibres!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "prism",
+     "start": 422.696,
+     "end": 436.605,
+     "cap": "**Joule:** In **periscopes**, **binoculars**, and **SLR cameras**, **45°–45°–90° glass prisms** turn beams by **90° or 180°** via TIR — because **45° > 42°**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "spread",
+   "title": "Diffraction, prism dispersion & lenses",
+   "short": "Diffraction & prisms",
+   "card": true,
+   "start": 437.505,
+   "end": 546.755,
+   "lines": [
+    {
+     "id": "diff",
+     "start": 439.305,
+     "end": 449.844,
+     "cap": "**Joule:** **Diffraction** is waves **spreading out** through a **gap** or round an **obstacle** — shown in a **ripple tank** and proving wave behaviour. Plane wavefronts curve out while **wavelength λ stays unchanged**!",
+     "who": "joule"
+    },
+    {
+     "id": "gap",
+     "start": 450.084,
+     "end": 461.391,
+     "cap": "**Dr Patel:** Wide gap vs λ → slight edge spreading; **gap ≈ λ** → **maximum semicircular spreading**! For MORE diffraction: use a **narrower gap** and/or **longer wavelength** (lower frequency)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "door",
+     "start": 461.631,
+     "end": 476.564,
+     "cap": "**Rohan:** Speech sound (**λ ≈ 1 m**) diffracts round a **1 m doorway**, whereas visible light (**λ ≈ 5 × 10⁻⁷ m**) barely spreads! Same reason long **radio waves** bend over hills better than short **TV signals**!",
+     "who": "rohan"
+    },
+    {
+     "id": "disp",
+     "start": 476.804,
+     "end": 494.895,
+     "cap": "**Mole:** Edexcel 3.17 **dispersion**: white light mixes all visible colours. In glass, shorter wavelengths slow more (higher **n**), so **violet refracts MOST** and **red LEAST**, splitting into **ROYGBIV**!",
+     "who": "mole"
+    },
+    {
+     "id": "lens",
+     "start": 495.135,
+     "end": 510.815,
+     "cap": "**Dr Patel:** Extension — a **converging (convex) lens** focuses parallel rays at **principal focus (F)**, **focal length (f)** from the **optical centre** (power **P = 1 ÷ f** in **dioptres**). Three rays: parallel → **F**; **centre** → straight; **F** → parallel!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "img",
+     "start": 511.055,
+     "end": 528.847,
+     "cap": "**Cell:** Object **beyond F** → **real, inverted** image on a screen (**camera/eye** beyond 2F, **projector** between F and 2F). Object **inside F** → **virtual, upright, magnified** (**magnifying glass**; also corrects **long sight / hyperopia**)!",
+     "who": "cell"
+    },
+    {
+     "id": "mag",
+     "start": 529.087,
+     "end": 545.855,
+     "cap": "**Rohan:** **Magnification** = **image height ÷ object height** = **image distance ÷ object distance** (**NO unit**)! **2.0 cm** object at **30 cm**, image at **15 cm**: **M = 15 ÷ 30 = 0.5**, image height = **0.5 × 2.0 = 1.0 cm**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 546.755,
+   "end": 637.919,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 548.555,
+     "end": 555.595,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 examiner traps — lock these in to guard every Waves & Light mark!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 555.835,
+     "end": 577.552,
+     "cap": "**Joule:** **Wave Core:** Energy NOT matter · **v = f λ**, **f = 1 ÷ T** · Doppler **v** constant! **Normal Rule:** 90° normal · Mirror **V-U-S-L**! **Refraction Lock:** Denser = slower & towards normal · **f constant** · **n = sin i ÷ sin r**! **TIR & Spread:** Denser → less dense + **i > c** (**sin c = 1 ÷ n**) · Gap ≈ λ · **Violet bends MOST**!",
+     "who": "joule"
+    },
+    {
+     "id": "t1",
+     "start": 577.792,
+     "end": 588.736,
+     "cap": "**Mole:** Trap 1: saying waves transfer **matter** — ONLY **energy & information** move! And NEVER measure **λ** crest-to-trough (**½ λ**) or **A** peak-to-trough (**2 A**)!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 588.976,
+     "end": 597.765,
+     "cap": "**Dr Patel:** Trap 2: measuring **i** or **r** from the **surface**! Draw the **90° normal** first — **35° to the surface** is **55° from the normal**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 598.005,
+     "end": 605.984,
+     "cap": "**Joule:** Trap 3: saying **frequency drops** in glass! **FREQUENCY NEVER CHANGES** during refraction — only speed **v** and wavelength **λ** decrease!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 606.224,
+     "end": 614.181,
+     "cap": "**Rohan:** Trap 4: flipping Snell's law to **sin r ÷ sin i** (giving **n < 1**!), forgetting **DEGREES** mode, or swapping **T** and **f**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 614.421,
+     "end": 629.653,
+     "cap": "**Cell:** Trap 5: dropping one TIR condition (**denser → less dense** AND **i > c**), or saying optical fibres use **tiny mirrors** instead of TIR inside lower-n cladding!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 629.893,
+     "end": 637.019,
+     "cap": "**Dr Patel:** Trap 6: saying **red** bends most in a prism (**VIOLET** bends most!), or forgetting **constant wave speed v** in Doppler answers!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 637.919,
+   "end": 784.38,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 639.719,
+     "end": 646.076,
+     "cap": "**Joule:** Five rapid Waves & Light questions! Call out each answer — measured from the normal — before the ring closes!",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 646.316,
+     "end": 655.895,
+     "cap": "**Dr Patel:** Question 1: Sound travels at **340 m/s** with period **T = 0.0025 s**. Find its frequency and wavelength!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a1",
+     "start": 660.135,
+     "end": 671.292,
+     "cap": "**Rohan:** **f = 1 ÷ 0.0025 = 400 Hz**; then **λ = 340 ÷ 400 = 0.85 m**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 671.532,
+     "end": 678.359,
+     "cap": "**Joule:** Question 2: A ray hits a plane mirror at **35° to the mirror surface**. What is its angle of reflection?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 682.599,
+     "end": 690.983,
+     "cap": "**Rohan:** From the **normal**: **90° − 35° = 55°** — so by **i = r**, angle of reflection is **55°**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 691.223,
+     "end": 699.948,
+     "cap": "**Mole:** Question 3: Red light enters glass (**n = 1.5**) from air. What happens to **speed**, **wavelength**, and **frequency**?",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 704.188,
+     "end": 712.124,
+     "cap": "**Dr Patel:** **Speed decreases** (to **2.0 × 10⁸ m/s**), **wavelength decreases**, and **frequency stays CONSTANT**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q4",
+     "start": 712.364,
+     "end": 721.815,
+     "cap": "**Cell:** Question 4: Glass has **n = 1.5**. Find critical angle **c**, and state what happens if glass-to-air light hits at **50°**!",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 726.055,
+     "end": 738.321,
+     "cap": "**Joule:** **sin c = 1 ÷ 1.5 = 0.667 → c = 41.8°** (≈ 42°). Since **50° > 41.8°** (glass → air), **100% TIR** occurs!",
+     "who": "joule"
+    },
+    {
+     "id": "q5",
+     "start": 738.561,
+     "end": 746.156,
+     "cap": "**Dr Patel:** Question 5: A receding ambulance siren — how do observed λ and f shift? And in a prism, which colour bends **MOST**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 750.396,
+     "end": 759.655,
+     "cap": "**Rohan:** Receding: wavefronts stretch → **longer λ**, **lower f** (constant **v**!). In a prism: **VIOLET** bends most!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 759.895,
+     "end": 766.337,
+     "cap": "**Dr Patel:** Spot-on Waves & Light! Open **Practise** now for Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 766.577,
+     "end": 774.428,
+     "cap": "**Joule:** Five out of five, zero surface-angle crimes, and zero mirror-fibre myths! Returning your Lab S1 **Ray Box Pass**, Rohan!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 774.668,
+     "end": 783.18,
+     "cap": "**Rohan:** YES! Watch me bounce this laser at 35° to the mirror — wait, **55° from the normal**, and **zero frequency change**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 784.38
+}

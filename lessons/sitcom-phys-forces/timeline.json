@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Crash Test Crisis",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 54.04,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.424,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 Physics tackles **Forces & Momentum**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 6.684,
+     "end": 17.628,
+     "cap": "**Rohan:** Behold my solid-steel egg crash cart! Moving cars need constant force, seatbelts absorb momentum, and a 50 kg astronaut weighs 50 kg on the Moon!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 17.888,
+     "end": 23.136,
+     "cap": "**Dr Patel:** Freeze that cart, Rohan. Three mechanics myths — your egg and your exam grade would both shatter.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 23.396,
+     "end": 30.735,
+     "cap": "**Joule:** Shield up! Crumple zones and seatbelts NEVER cut the **change in momentum** — they stretch **collision time** to slash **impact force**!",
+     "who": "joule"
+    },
+    {
+     "id": "joule2",
+     "start": 30.995,
+     "end": 38.12,
+     "cap": "**Joule:** Steady motion needs **zero resultant force**, and weight is in **newtons** using **g = 10 N/kg** on Earth!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 38.38,
+     "end": 42.732,
+     "cap": "**Cell:** Double speed and **thinking distance** doubles — while **braking distance** quadruples!",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 42.992,
+     "end": 48.283,
+     "cap": "**Mole:** Plus **Hooke's law** uses **extension**, not total length, and seesaws obey **moments**!",
+     "who": "mole"
+    },
+    {
+     "id": "title",
+     "start": 48.543,
+     "end": 52.34,
+     "cap": "**LAB NOTES LIVE** — Episode 29: Crash Test Crisis.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "newton",
+   "title": "Forces, Newton's laws & weight",
+   "short": "Newton's 3 laws",
+   "card": true,
+   "start": 54.04,
+   "end": 171.9,
+   "lines": [
+    {
+     "id": "what",
+     "start": 55.84,
+     "end": 71.84,
+     "cap": "**Dr Patel:** A **force** is a push or pull changing **shape, speed, or direction** — speeding up and slowing down count as one effect! **Contact forces** touch (friction, drag, tension, normal, upthrust); **non-contact field forces** act at a distance (gravity, electrostatic, magnetic).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "vec",
+     "start": 72.1,
+     "end": 90.319,
+     "cap": "**Joule:** Force is a **vector** (newtons, **N**, plus direction). Draw a **free-body diagram** for the **resultant force** (single combined force): **12 N right − 7 N left = 5 N right**. Perpendicular forces use Pythagoras: **3 N east** and **4 N north** give **√(3² + 4²) = 5 N**!",
+     "who": "joule"
+    },
+    {
+     "id": "n1l",
+     "start": 90.579,
+     "end": 103.592,
+     "cap": "**Joule:** **Newton's First Law** (law of **inertia**, resisting motion change): **balanced forces** (resultant = **0 N**) keep an object at rest OR moving at **constant velocity** in a straight line. Moving objects need NO force to keep moving!",
+     "who": "joule"
+    },
+    {
+     "id": "n2l",
+     "start": 103.852,
+     "end": 122.54,
+     "cap": "**Rohan:** **Newton's Second Law**: **F = ma** (N = kg × m/s²). Push a **2 kg** book with **8 N** against **5 N** friction: resultant = **3 N**, so **a = 3 ÷ 2 = 1.5 m/s²**. Double mass to **4 kg** and acceleration halves to **0.75 m/s²**!",
+     "who": "rohan"
+    },
+    {
+     "id": "n3l",
+     "start": 122.8,
+     "end": 137.136,
+     "cap": "**Dr Patel:** **Newton's Third Law**: object A's force on B meets an **equal and opposite** force from B on A — always the **same force type** on **two DIFFERENT bodies**, never cancelling! Earth's gravity on a book pairs with the **book's gravity on Earth**, NOT the table's normal force!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "masswt",
+     "start": 137.396,
+     "end": 158.111,
+     "cap": "**Joule:** **Mass** (scalar, **kg**) is the amount of matter — constant everywhere. **Weight** (vector, **N**) is gravitational force: **W = mg** (**g = 10 N/kg** on Earth). A **90 kg** astronaut weighs **900 N** on Earth and **144 N** on the Moon (**g = 1.6 N/kg**) — still **90 kg** mass!",
+     "who": "joule"
+    },
+    {
+     "id": "term",
+     "start": 158.371,
+     "end": 171.0,
+     "cap": "**Cell:** **Drag** (air resistance) rises with speed. A falling skydiver accelerates until **drag equals weight**: **resultant = 0 N**, **a = 0 m/s²** — steady **terminal velocity**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "stopping",
+   "title": "Stopping distance & circular motion",
+   "short": "Stopping & orbits",
+   "card": true,
+   "start": 171.9,
+   "end": 255.989,
+   "lines": [
+    {
+     "id": "split",
+     "start": 173.7,
+     "end": 185.817,
+     "cap": "**Dr Patel:** **Stopping distance = thinking distance + braking distance**. **Thinking distance** is travelled at steady speed during **reaction time** (**speed × reaction time**); **braking distance** is travelled while braking to rest.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "factors",
+     "start": 186.077,
+     "end": 201.459,
+     "cap": "**Cell:** **Speed** increases **BOTH**! **Thinking-only** factors slow reaction: **tiredness, alcohol, drugs, distractions**. **Braking-only** factors cut grip or add mass: **worn tyres or brakes**, **wet, icy, or oily roads**, and **greater mass**!",
+     "who": "cell"
+    },
+    {
+     "id": "quad",
+     "start": 201.719,
+     "end": 221.708,
+     "cap": "**Joule:** Braking work removes kinetic energy: **F × d = ½mv²**, so braking distance **d ∝ v²**! At **10 m/s**: **6 m** thinking + **6 m** braking = **12 m**. Double speed to **20 m/s**: thinking doubles to **12 m**, while braking **quadruples** to **4 × 6 = 24 m** — **36 m** total!",
+     "who": "joule"
+    },
+    {
+     "id": "circ",
+     "start": 221.968,
+     "end": 228.688,
+     "cap": "**Rohan:** Wait — on a roundabout at steady **10 m/s**, constant speed means zero resultant force, right?",
+     "who": "rohan"
+    },
+    {
+     "id": "centri",
+     "start": 228.948,
+     "end": 238.057,
+     "cap": "**Joule:** Wrong! Changing **direction** changes **velocity**, so the car IS **accelerating**! It needs an inward resultant force towards the centre: the **centripetal force**.",
+     "who": "joule"
+    },
+    {
+     "id": "supply",
+     "start": 238.317,
+     "end": 248.152,
+     "cap": "**Dr Patel:** Centripetal force is supplied by **friction** (cornering tyres), **tension** (string), or **gravity** (orbits) — larger for **greater speed**, **greater mass**, or **smaller radius**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tangent",
+     "start": 248.412,
+     "end": 255.089,
+     "cap": "**Joule:** Lose tyre grip on ice and there is NO outward force — by **Newton's 1st Law**, you fly off straight along the **tangent**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "hooke",
+   "title": "Hooke's law & spring graphs",
+   "short": "Hooke's law",
+   "card": true,
+   "start": 255.989,
+   "end": 341.504,
+   "lines": [
+    {
+     "id": "law",
+     "start": 257.789,
+     "end": 272.68,
+     "cap": "**Mole:** **Hooke's Law**: **F = kx** — spring **extension x** is directly proportional to force **F**, up to the **limit of proportionality**. **k** is the **spring constant** (stiffness, **N/m**): stiffer spring, bigger **k**.",
+     "who": "mole"
+    },
+    {
+     "id": "prac",
+     "start": 272.94,
+     "end": 284.652,
+     "cap": "**Dr Patel:** Practical rule: read the ruler with an **eye-level pointer** to avoid **parallax error** (angle misreading). Add **1 N** masses and ALWAYS subtract original length: **extension = new − original**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "trap",
+     "start": 284.912,
+     "end": 302.619,
+     "cap": "**Rohan:** If a **12 cm** spring stretches to **18 cm** under **3 N**, NEVER divide by 18! Extension **x = 18 − 12 = 6 cm = 0.06 m**, so **k = 3 ÷ 0.06 = 50 N/m** (**0.5 N/cm**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "graph",
+     "start": 302.879,
+     "end": 320.607,
+     "cap": "**Joule:** Below the limit, a **Force–Extension graph** is a **straight line through the origin** with **gradient = k**! Convert **cm to m** first: **4 cm = 0.04 m** under **6 N** gives **k = 6 ÷ 0.04 = 150 N/m**!",
+     "who": "joule"
+    },
+    {
+     "id": "limits",
+     "start": 320.867,
+     "end": 333.944,
+     "cap": "**Mole:** Past the **limit of proportionality**, the line curves and Hooke's law ends. Slightly further is the **elastic limit**: below it, **elastic behaviour** snaps back; past it, **permanent deformation** stays stretched!",
+     "who": "mole"
+    },
+    {
+     "id": "epe",
+     "start": 334.204,
+     "end": 340.604,
+     "cap": "**Joule:** And the **area under the F–x graph** equals stored **elastic potential energy**: **E = ½kx²**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "moments",
+   "title": "Moments, stability & pressure",
+   "short": "Moments & pressure",
+   "card": true,
+   "start": 341.504,
+   "end": 442.72,
+   "lines": [
+    {
+     "id": "def",
+     "start": 343.304,
+     "end": 355.336,
+     "cap": "**Dr Patel:** A **moment** is a force's turning effect about a **pivot**: **M = F × d** — force times **perpendicular distance** from pivot to the force's line of action. Unit: **N m** (never N/m!).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "seesaw",
+     "start": 355.596,
+     "end": 372.492,
+     "cap": "**Joule:** **Principle of Moments**: at **equilibrium**, **total clockwise = total anticlockwise**. On a central pivot, **20 N** at **0.8 m** left gives **16 N m** anticlockwise. Balance with **16 N** right: **16 × d = 16**, so **d = 1 m**!",
+     "who": "joule"
+    },
+    {
+     "id": "multi",
+     "start": 372.752,
+     "end": 390.16,
+     "cap": "**Rohan:** Three-weight trap: **30 N** at **0.6 m** left gives **18 N m** anticlockwise; an existing **20 N** at **0.5 m** right already gives **10 N m** clockwise. So a third **10 N** weight needs only **18 − 10 = 8 N m** → **d = 0.8 m** right!",
+     "who": "rohan"
+    },
+    {
+     "id": "stab",
+     "start": 390.42,
+     "end": 402.431,
+     "cap": "**Mole:** **Centre of mass** is where total weight effectively acts. Stability holds while a vertical line from it falls inside the **base area**: **wide base + low centre of mass** stays upright!",
+     "who": "mole"
+    },
+    {
+     "id": "solidp",
+     "start": 402.691,
+     "end": 421.144,
+     "cap": "**Dr Patel:** **Pressure** is perpendicular force per unit area: **p = F ÷ A** in **pascals (Pa = N/m²)** — use **m²**! Tiny knife edge gives huge pressure (**60 N ÷ 0.02 m² = 3,000 Pa**); wide snowshoes give low pressure.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "fluidp",
+     "start": 421.404,
+     "end": 441.82,
+     "cap": "**Joule:** Static **liquid pressure** rises with depth: **p = ρgh** (density **ρ**, **g = 10 N/kg**, depth **h**). At **5 m** in water (**1,000 kg/m³**), **p = 1,000 × 10 × 5 = 50,000 Pa** (**50 kPa**) — acting **equally in all directions** (**Pascal's principle**, powering **hydraulics**)!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "momentum",
+   "title": "Momentum & car safety",
+   "short": "Momentum & safety",
+   "card": true,
+   "start": 442.72,
+   "end": 563.968,
+   "lines": [
+    {
+     "id": "def",
+     "start": 444.52,
+     "end": 462.397,
+     "cap": "**Joule:** **Momentum** is **p = mv** (**kg m/s** or **N s**), a **vector** where signs matter! In a **closed system**, **conservation of momentum** (from N3L) says total momentum before equals after: **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**.",
+     "who": "joule"
+    },
+    {
+     "id": "trolley",
+     "start": 462.657,
+     "end": 481.345,
+     "cap": "**Rohan:** A **2 kg** trolley at **4 m/s** hits and sticks to a stationary **3 kg** trolley. Momentum before = **2 × 4 = 8 kg m/s**; combined mass = **5 kg**; velocity = **8 ÷ 5 = 1.6 m/s right**! It is **inelastic** — momentum is conserved while some KE turns to heat and sound.",
+     "who": "rohan"
+    },
+    {
+     "id": "recoil",
+     "start": 481.605,
+     "end": 502.128,
+     "cap": "**Mole:** Explosion sign check! A stationary **50 kg** skater throws a **5 kg** ball at **+8 m/s**. Zero before means zero after: **(5 × 8) + (50 × v) = 0** → **40 + 50v = 0** → **v = −0.8 m/s** (**0.8 m/s backwards**)!",
+     "who": "mole"
+    },
+    {
+     "id": "rate",
+     "start": 502.388,
+     "end": 527.903,
+     "cap": "**Dr Patel:** Resultant force = **rate of change of momentum**: **F = Δp ÷ Δt = (mv − mu) ÷ t**, and **impulse = F × Δt = Δp**. A **0.4 kg** ball hits a wall at **+6 m/s** and rebounds at **−4 m/s** in **0.05 s**: **Δp = 0.4 × (−4 − 6) = −4 kg m/s**, so **F = −4 ÷ 0.05 = −80 N**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "safety",
+     "start": 528.163,
+     "end": 549.283,
+     "cap": "**Joule:** Number-one IGCSE Physics point! A **0.5 kg** egg cart stopping from **4 m/s** undergoes the **EXACT SAME Δp = −2 kg m/s** against steel or cardboard! Steel stops in **0.05 s** (**40 N** — cracked egg); a **crumple zone** stretches impact to **0.5 s** (**4 N** — safe egg)!",
+     "who": "joule"
+    },
+    {
+     "id": "exam",
+     "start": 549.543,
+     "end": 563.068,
+     "cap": "**Dr Patel:** Three-mark wording for **crumple zones, airbags, and seatbelts**: **same change in momentum (Δp)**, **longer collision time (Δt)**, reducing the **rate of change of momentum and impact force (F)** — NEVER say they absorb momentum!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 563.968,
+   "end": 659.432,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 565.768,
+     "end": 570.888,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 examiner traps — lock these in.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 571.148,
+     "end": 590.455,
+     "cap": "**Rohan:** **N1-2-3 & g = 10 N/kg** (0 resultant = steady v, F = ma, W = mg). **Stopping v vs v²** (2× speed, 4× braking). **Hooke, Moments & Pressure** (x = new − original, M = F × d⊥, p = F ÷ A, p = ρgh). **Same Δp, Longer t → Lower F**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 590.715,
+     "end": 602.96,
+     "cap": "**Joule:** Trap 1: claiming steady motion needs constant force, or pairing gravity with the normal force! Zero resultant keeps **constant velocity**; **N3L pairs** share the **same type** on **two different bodies**!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 603.22,
+     "end": 612.991,
+     "cap": "**Dr Patel:** Trap 2: swapping **mass (kg, scalar)** with **weight (W = mg, N, vector)**, OR forgetting **speed raises BOTH** thinking (×2) and braking (×4)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 613.251,
+     "end": 625.411,
+     "cap": "**Mole:** Trap 3: dividing by **total spring length** instead of **extension (new − original)**, skipping **cm to m**, or confusing **limit of proportionality** with **elastic limit**!",
+     "who": "mole"
+    },
+    {
+     "id": "t4",
+     "start": 625.671,
+     "end": 636.508,
+     "cap": "**Rohan:** Trap 4: forgetting **perpendicular distance** in **M = F × d**, writing **N/m** instead of **N m**, or missing an existing weight on a multi-weight beam!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 636.768,
+     "end": 648.352,
+     "cap": "**Cell:** Trap 5: saying constant-speed circular motion has zero resultant force! Changing direction needs inward **centripetal force**; lose grip and you go straight along the **tangent**!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 648.612,
+     "end": 658.532,
+     "cap": "**Joule:** Trap 6: writing that **crumple zones or seatbelts absorb momentum** — ZERO MARKS! State **same Δp**, **longer time Δt**, **smaller impact force F**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 659.432,
+   "end": 802.228,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 661.232,
+     "end": 667.333,
+     "cap": "**Rohan:** Five rapid Forces & Momentum questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 667.593,
+     "end": 674.74,
+     "cap": "**Joule:** Question 1: A **2 kg** book is pushed with **8 N** against **5 N** friction. Calculate its acceleration!",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 679.0,
+     "end": 689.432,
+     "cap": "**Rohan:** Resultant = **8 − 5 = 3 N**. By **F = ma**, **a = 3 ÷ 2 = 1.5 m/s²**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 689.692,
+     "end": 698.908,
+     "cap": "**Cell:** Question 2: Braking distance at **10 m/s** is **6 m**. With the same braking force, what is it at **20 m/s**, and why?",
+     "who": "cell"
+    },
+    {
+     "id": "a2",
+     "start": 703.168,
+     "end": 715.157,
+     "cap": "**Cell:** **24 m**! Since **F × d = ½mv²**, braking distance **∝ v²** — doubling speed quadruples it (**4 × 6 = 24 m**)!",
+     "who": "cell"
+    },
+    {
+     "id": "q3",
+     "start": 715.417,
+     "end": 725.359,
+     "cap": "**Mole:** Question 3: A **12 cm** spring stretches to **18 cm** under **3 N**. Find spring constant **k** in **N/m**!",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 729.619,
+     "end": 740.861,
+     "cap": "**Rohan:** Extension = **18 − 12 = 6 cm = 0.06 m**. So **k = 3 ÷ 0.06 = 50 N/m**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 741.121,
+     "end": 749.121,
+     "cap": "**Dr Patel:** Question 4: On a central pivot, **20 N** hangs **0.8 m** left. How far right must **16 N** hang to balance?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 753.381,
+     "end": 762.597,
+     "cap": "**Dr Patel:** Anticlockwise = **20 × 0.8 = 16 N m**. For balance, **16 × d = 16**, so **d = 1 m** right!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q5",
+     "start": 762.857,
+     "end": 768.425,
+     "cap": "**Joule:** Question 5: Using momentum, explain why a **crumple zone** reduces injury in a crash!",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 772.685,
+     "end": 781.261,
+     "cap": "**Rohan:** **Same change in momentum (Δp)**, **longer collision time (Δt)**, decreasing **rate of change of momentum** and **impact force (F)**!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 781.521,
+     "end": 787.303,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 787.563,
+     "end": 792.96,
+     "cap": "**Joule:** Five out of five, Rohan! Here is your rebuilt cardboard crumple-zone egg cart — ready to drop!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 793.22,
+     "end": 801.028,
+     "cap": "**Rohan:** YES! Watch cardboard absorb momentum— wait, NO! **Same Δp, longer collision time, smaller force!** Zero cracks!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 802.228
+}

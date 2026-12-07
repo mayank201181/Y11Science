@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The DC Transformer",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 72.429,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.811,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 Physics tackles **Magnetism & Electromagnetism**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.071,
+     "end": 21.553,
+     "cap": "**Rohan:** Behold my bench of genius! A **12 V DC** battery wired to a step-up transformer for **240 V DC**, a stationary magnet in a coil for free voltage, and my magnetic **copper** coin!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 21.813,
+     "end": 28.085,
+     "cap": "**Dr Patel:** Unplug that bench, Rohan. Three exam myths, zero marks, and every meter reads **0.0 V**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 28.345,
+     "end": 38.095,
+     "cap": "**Joule:** Shield up! A **transformer** needs **alternating current (AC)** to make a **changing magnetic field** in its soft-iron core — steady **DC** gives **ZERO** continuous output!",
+     "who": "joule"
+    },
+    {
+     "id": "joule2",
+     "start": 38.355,
+     "end": 46.269,
+     "cap": "**Joule:** Plus I am enforcing **Fleming's Left-Hand Rule** for the **motor effect**, and the **split-ring commutator** flipping coil current every half-turn!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 46.529,
+     "end": 55.212,
+     "cap": "**Mole:** Only **iron, steel, nickel, and cobalt** are magnetic — never copper or aluminium — with **soft iron** temporary and **hard steel** permanent!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 55.472,
+     "end": 66.309,
+     "cap": "**Cell:** A **stationary magnet** cuts zero field lines, **AC generators** use **slip rings**, and the **National Grid** steps voltage up to slash **I²R** heat loss!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 66.569,
+     "end": 70.729,
+     "cap": "**LAB NOTES LIVE** — Episode 35: The DC Transformer.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "fields",
+   "title": "Magnets, fields & hard vs soft",
+   "short": "Fields & cores",
+   "card": true,
+   "start": 72.429,
+   "end": 172.156,
+   "lines": [
+    {
+     "id": "poles",
+     "start": 74.229,
+     "end": 86.496,
+     "cap": "**Dr Patel:** Every magnet has **north (N)** and **south (S)** poles: **like poles repel; unlike poles attract**. Only **iron, steel, nickel, and cobalt** are **magnetic** — **copper, aluminium, wood, and plastic** are **non-magnetic** (unaffected).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "lines",
+     "start": 86.756,
+     "end": 99.215,
+     "cap": "**Joule:** A **magnetic field** is the region where magnetic force acts. Map **field lines** with a **plotting compass**: arrows run **North to South outside** (S to N inside), **never cross**, and sit **closer** where the field is **stronger**!",
+     "who": "joule"
+    },
+    {
+     "id": "patterns",
+     "start": 99.475,
+     "end": 115.027,
+     "cap": "**Rohan:** Between **unlike poles (N–S)**, parallel evenly spaced lines make a **uniform field**. Between **like poles (N–N)**, lines bow out leaving a zero-field **neutral point**! And Earth's geographic North acts as a **magnetic south pole**!",
+     "who": "rohan"
+    },
+    {
+     "id": "domains",
+     "start": 115.287,
+     "end": 128.023,
+     "cap": "**Mole:** Cut a bar magnet in half and you get **two complete N–S magnets**, never one isolated pole! Tiny aligned atomic regions called **magnetic domains** stay lined up in both pieces.",
+     "who": "mole"
+    },
+    {
+     "id": "induced",
+     "start": 128.283,
+     "end": 141.147,
+     "cap": "**Dr Patel:** **Induced magnetism** occurs when unmagnetised iron or steel enters a field: the near end becomes the **opposite pole** (attracting). Since unmagnetised iron attracts too, **only repulsion** proves a bar is already a magnet!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hardsoft",
+     "start": 141.407,
+     "end": 155.956,
+     "cap": "**Joule:** **Soft iron** is **magnetically soft** — it magnetises strongly AND demagnetises easily (temporary magnet for electromagnet and transformer cores). **Hard steel** is **magnetically hard** — it **retains** magnetism for **permanent magnets**!",
+     "who": "joule"
+    },
+    {
+     "id": "magdemag",
+     "start": 156.216,
+     "end": 171.256,
+     "cap": "**Cell:** **Magnetise** steel by **stroking** one way with one pole or inside a **DC solenoid**. **Demagnetise** by jumbling domains: **heating** strongly, **hammering**, or withdrawing slowly from an **AC solenoid**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "electromag",
+   "title": "Currents, solenoids & electromagnets",
+   "short": "Electromagnets",
+   "card": true,
+   "start": 172.156,
+   "end": 261.319,
+   "lines": [
+    {
+     "id": "wire",
+     "start": 173.956,
+     "end": 188.42,
+     "cap": "**Joule:** Electric current makes a magnetic field! Around a **straight wire**, field lines form **concentric circles** (closest near the wire). By the **right-hand grip rule**, **thumb** points along **conventional current (+ to −)** and **curled fingers** show field direction!",
+     "who": "joule"
+    },
+    {
+     "id": "solenoid",
+     "start": 188.68,
+     "end": 200.136,
+     "cap": "**Dr Patel:** A **solenoid** (long wire coil carrying DC) produces a **bar-magnet field**: strong and **uniform inside**, looping **N to S outside**. Reversing current swaps the N and S poles!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "endrule",
+     "start": 200.396,
+     "end": 213.58,
+     "cap": "**Rohan:** **Solenoid end rule**: look end-on — **anticlockwise** current traces an **N** (North pole); **clockwise** traces an **S** (South pole)! Or right-hand grip: fingers follow current, thumb points out of **N**.",
+     "who": "rohan"
+    },
+    {
+     "id": "strength",
+     "start": 213.84,
+     "end": 230.224,
+     "cap": "**Mole:** Boost an **electromagnet** three ways: **more current**, **more turns**, or a **soft-iron core** (amplifying and concentrating flux). Double current (**3 A → 6 A**) AND double turns (**200 → 400**): strength multiplies by **2 × 2 = 4**!",
+     "who": "mole"
+    },
+    {
+     "id": "relay",
+     "start": 230.484,
+     "end": 244.713,
+     "cap": "**Dr Patel:** In a **relay**, a **small control current** magnetises an electromagnet, pulling a pivoted **soft-iron armature** to close contacts in a **separate, isolated high-current circuit**. Switch off control: soft iron demagnetises and a spring opens the load!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "bellcrane",
+     "start": 244.973,
+     "end": 260.419,
+     "cap": "**Cell:** An **electric bell** repeats a **make-and-break** loop: electromagnet pulls striker → hits gong and breaks contact → core demagnetises → spring resets! And a **scrapyard crane** drops iron scrap instantly when current switches off!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "title": "Motor effect, FLHR & DC motor",
+   "short": "Motors & FLHR",
+   "card": true,
+   "start": 261.319,
+   "end": 361.088,
+   "lines": [
+    {
+     "id": "effect",
+     "start": 263.119,
+     "end": 276.025,
+     "cap": "**Joule:** A current-carrying wire in a magnetic field feels a **force** — the **motor effect**! The wire's circular field and magnet's uniform field **reinforce** on one side and **cancel** on the other, pushing the wire from strong to weak field!",
+     "who": "joule"
+    },
+    {
+     "id": "flhr",
+     "start": 276.285,
+     "end": 292.051,
+     "cap": "**Joule:** Use **Fleming's Left-Hand Rule (FLHR)** — three **LEFT-hand** fingers mutually perpendicular at 90°! **First finger = Field (N → S)**, **seCond finger = Conventional Current (+ → −)**, **thuMb = Motion or Force** — mnemonic **F-B-I**!",
+     "who": "joule"
+    },
+    {
+     "id": "example",
+     "start": 292.311,
+     "end": 304.343,
+     "cap": "**Rohan:** Worked check! Field **vertically down**, conventional current **east**: First finger down, seCond east → Left thuMb pushes **north**! For negative **electrons**, point seCond finger **OPPOSITE** to electron motion!",
+     "who": "rohan"
+    },
+    {
+     "id": "size",
+     "start": 304.603,
+     "end": 316.357,
+     "cap": "**Dr Patel:** Larger force comes from a **stronger field**, **larger current**, or **longer wire / more turns** (extension formula **F = BIL**). Force is **maximum** at **90° (perpendicular)** and **ZERO** when **parallel (0°)**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "dcmotor",
+     "start": 316.617,
+     "end": 331.487,
+     "cap": "**Joule:** In a **DC motor**, opposite coil sides carry opposite currents, so FLHR pushes one side **up** and the other **down** — creating **torque** (turning effect)! Torque peaks when coil plane is **parallel** to the field and hits **zero** at vertical **dead-centre**.",
+     "who": "joule"
+    },
+    {
+     "id": "commutator",
+     "start": 331.747,
+     "end": 347.277,
+     "cap": "**Dr Patel:** The **split-ring commutator** (via sliding **carbon brushes**) **reverses coil current every half-turn (180°)** at dead-centre so torque stays in the **SAME direction**! Swap ONLY battery OR magnet to reverse spin; swap BOTH and spin stays unchanged!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "speaker",
+     "start": 347.537,
+     "end": 360.188,
+     "cap": "**Cell:** A **moving-coil loudspeaker** uses the motor effect too: **AC** in a coil inside a permanent magnet feels a **reversing force**, vibrating the **paper cone** back and forth to create **sound waves**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "induction",
+   "title": "Induction, Lenz's law & AC generator",
+   "short": "Induction & AC gen",
+   "card": true,
+   "start": 361.088,
+   "end": 455.076,
+   "lines": [
+    {
+     "id": "what",
+     "start": 362.888,
+     "end": 375.325,
+     "cap": "**Dr Patel:** **Electromagnetic induction** produces a voltage — an **electromotive force (e.m.f.)**, driving current in a complete circuit — whenever a conductor **cuts magnetic field lines** or **magnetic flux** changes.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "zero",
+     "start": 375.585,
+     "end": 382.775,
+     "cap": "**Rohan:** Wait — my huge neodymium magnet sitting **stationary** inside a 10,000-turn coil induces **ZERO volts**?!",
+     "who": "rohan"
+    },
+    {
+     "id": "zeroans",
+     "start": 383.035,
+     "end": 394.469,
+     "cap": "**Joule:** **ZERO!** Stationary magnet means constant flux — zero lines cut! Push IN: **galvanometer** deflects one way. Pull OUT: deflection **reverses**. Hold STILL: needle drops straight to **ZERO**!",
+     "who": "joule"
+    },
+    {
+     "id": "factors",
+     "start": 394.729,
+     "end": 404.841,
+     "cap": "**Mole:** Three ways to boost **induced e.m.f.** (faster flux change): **move or spin faster**, use a **stronger magnet**, or wind **more turns** on the coil!",
+     "who": "mole"
+    },
+    {
+     "id": "lenz",
+     "start": 405.101,
+     "end": 419.885,
+     "cap": "**Dr Patel:** **Lenz's Law**: induced current ALWAYS **opposes the change** causing it (pushing N in induces an N face to repel it) — obeying **conservation of energy**! For a moving wire, **Fleming's Right-Hand Rule** links **motion** (cause) to **induced current** (effect).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "generator",
+     "start": 420.145,
+     "end": 436.465,
+     "cap": "**Joule:** An **AC generator (alternator)** spins a coil so sides cut field lines, inducing an **alternating e.m.f.**! Two continuous **slip rings** keep each coil end on the same terminal, delivering **AC** — **MAX** when coil plane is **parallel** to field, **ZERO** when perpendicular!",
+     "who": "joule"
+    },
+    {
+     "id": "mic",
+     "start": 436.725,
+     "end": 454.176,
+     "cap": "**Cell:** Contrast for 4 marks! **Loudspeaker = Motor effect** (AC → reversing force → vibrating cone). **Moving-coil microphone = Induction** (sound vibrates diaphragm and coil in magnet → cuts field lines → induces **alternating voltage**)!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "transformers",
+   "title": "Transformers & the National Grid",
+   "short": "Transformers & Grid",
+   "card": true,
+   "start": 455.076,
+   "end": 584.204,
+   "lines": [
+    {
+     "id": "how",
+     "start": 456.876,
+     "end": 470.977,
+     "cap": "**Dr Patel:** A **transformer** changes AC voltage by **mutual induction**: a **primary coil (Np)** and **secondary coil (Ns)** share a **laminated soft-iron core** — soft iron channels flux cleanly, and laminations reduce eddy-current heating.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "aconly",
+     "start": 471.237,
+     "end": 487.856,
+     "cap": "**Joule:** Why did **12 V DC** fail? **Transformers require AC!** Primary AC makes a **continuously changing magnetic field** in the core, cutting the secondary to induce AC voltage. Steady **DC** gives constant flux — **zero output**! That is why mains is **50 Hz AC**!",
+     "who": "joule"
+    },
+    {
+     "id": "turns",
+     "start": 488.116,
+     "end": 507.657,
+     "cap": "**Mole:** Turns ratio: **Vp ÷ Vs = Np ÷ Ns**! **Ns > Np** steps voltage **up**; **Ns < Np** steps **down**. With **200 primary** and **1,000 secondary turns** on **230 V AC**: **Vs = 230 × (1,000 ÷ 200) = 1,150 V**!",
+     "who": "mole"
+    },
+    {
+     "id": "power",
+     "start": 507.917,
+     "end": 525.005,
+     "cap": "**Rohan:** Ideal **100% efficient** transformer: **Vp × Ip = Vs × Is**! If **230 V** primary draws **0.5 A** (**115 W**), then at **1,150 V**, **Is = 115 ÷ 1,150 = 0.1 A**! Voltage **×5**, current **÷5** — power conserved!",
+     "who": "rohan"
+    },
+    {
+     "id": "stepdown",
+     "start": 525.265,
+     "end": 539.047,
+     "cap": "**Dr Patel:** **Step-down** check: **800 primary** and **200 secondary turns** on **240 V AC** gives **Vs = 240 × (200 ÷ 800) = 60 V**! Never flip the ratio — fewer secondary turns always means lower voltage!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "grid",
+     "start": 539.307,
+     "end": 553.408,
+     "cap": "**Joule:** On the **National Grid**, power stations generate **25 kV**, **step-up transformers** boost it to **132–400 kV** for overhead cables, and **step-down transformers** lower it safely to **230 V** for homes!",
+     "who": "joule"
+    },
+    {
+     "id": "loss",
+     "start": 553.668,
+     "end": 565.465,
+     "cap": "**Joule:** Why ultra-high voltage? For fixed **P = VI**, high **V** forces **current I down**! Cable heat loss is **P_loss = I²R**, so halving current cuts wasted heat to **one quarter**!",
+     "who": "joule"
+    },
+    {
+     "id": "numbers",
+     "start": 565.725,
+     "end": 583.304,
+     "cap": "**Cell:** Proof! Sending **1 MW** through **10 Ω** cables at **1,000 V** needs **1,000 A**, wasting **1,000² × 10 = 10 MW**! Step up 100× to **100,000 V**: **I = 10 A**, and loss falls to **10² × 10 = 1,000 W (1 kW)** — **10,000× less heat**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 584.204,
+   "end": 681.353,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 586.004,
+     "end": 591.807,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 Magnetism examiner traps — lock these in.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 592.067,
+     "end": 612.056,
+     "cap": "**Rohan:** **N → S & Hard vs Soft** (Fe, Steel, Ni, Co; soft iron = core, steel = permanent). **FLHR FBI & Split-Ring 180°** (Left = Motor; Speaker = Motor, Mic = Induction). **Cut Flux or 0 V** (Right = Generator + slip rings; Lenz opposes). **AC Transformer & Grid I²R** (**Vp÷Vs = Np÷Ns**, **VpIp = VsIs**, **↑V ↓I ↓↓I²R**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 612.316,
+     "end": 626.268,
+     "cap": "**Mole:** Trap 1: calling **copper or aluminium** magnetic, or saying soft iron 'cannot be magnetised'! Only **iron, steel, nickel, cobalt** are magnetic; **soft iron** magnetises AND demagnetises easily!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 626.528,
+     "end": 636.661,
+     "cap": "**Joule:** Trap 2: swapping **Left Hand (motor)** and **Right Hand (generator)**, forgetting **parallel wire = ZERO force**, or using electron flow instead of **conventional current (+ → −)**!",
+     "who": "joule"
+    },
+    {
+     "id": "t3",
+     "start": 636.921,
+     "end": 649.124,
+     "cap": "**Dr Patel:** Trap 3: saying the **split-ring commutator** 'keeps current the same way' or fits an AC generator! It **reverses** coil current every half-turn in a **DC motor**; **AC generators** use **slip rings**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 649.384,
+     "end": 657.725,
+     "cap": "**Rohan:** Trap 4: claiming a **stationary magnet** inside a huge coil induces continuous voltage! **NO relative motion = ZERO VOLTS!**",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 657.985,
+     "end": 670.188,
+     "cap": "**Cell:** Trap 5: wiring **DC** to a transformer, or flipping **Vp ÷ Vs = Np ÷ Ns**! Transformers need **AC** for changing flux, and fewer secondary turns always means lower voltage!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 670.448,
+     "end": 680.453,
+     "cap": "**Joule:** Trap 6: saying high-voltage grid lines 'give more power', or using **P = VI** for cable heat loss! Power is fixed; high **V** lowers **I**, slashing **P_loss = I²R**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 681.353,
+   "end": 827.2,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 683.153,
+     "end": 690.279,
+     "cap": "**Rohan:** Five rapid Magnetism & Electromagnetism questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 690.539,
+     "end": 697.344,
+     "cap": "**Mole:** Question 1: Why is **soft iron** used for an electromagnet or transformer core instead of **hard steel**?",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 701.604,
+     "end": 710.5,
+     "cap": "**Rohan:** **Soft iron** magnetises strongly AND demagnetises easily when current stops or alternates; **steel** retains permanent magnetism!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 710.76,
+     "end": 719.016,
+     "cap": "**Joule:** Question 2: A horizontal wire carries conventional current **east** in a magnetic field pointing **vertically downward**. Which way is the force?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 723.276,
+     "end": 729.036,
+     "cap": "**Joule:** **North!** By **FLHR**, First finger (Field) down and seCond (Current) east points Left thuMb (Force) **north**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 729.296,
+     "end": 736.4,
+     "cap": "**Dr Patel:** Question 3: State the job of the **split-ring commutator** in a **DC motor**, and what replaces it in an **AC generator**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 740.66,
+     "end": 751.156,
+     "cap": "**Rohan:** The **split-ring commutator** reverses coil current **every half-turn (180°)** for continuous one-way spin; an **AC generator** uses **slip rings**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 751.416,
+     "end": 759.757,
+     "cap": "**Cell:** Question 4: A strong magnet sits **stationary** inside a 10,000-turn coil linked to a voltmeter. What does it read, and why?",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 764.017,
+     "end": 774.364,
+     "cap": "**Cell:** **Zero volts!** Electromagnetic induction needs a **changing magnetic flux** (cutting field lines) — stationary flux induces zero e.m.f.!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 774.624,
+     "end": 785.589,
+     "cap": "**Joule:** Question 5: A transformer has **500 primary** and **50 secondary turns** on **240 V AC**. Find **Vs**, and explain why the National Grid steps voltage **UP**!",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 789.849,
+     "end": 802.415,
+     "cap": "**Dr Patel:** **Vs = 240 × (50 ÷ 500) = 24 V** (step-down)! On the Grid, stepping **V up** lowers **I** (**P = VI**), slashing **P_loss = I²R** heat loss!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "outro",
+     "start": 802.675,
+     "end": 808.456,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 808.716,
+     "end": 817.228,
+     "cap": "**Joule:** Five out of five, Rohan! Here is your rebuilt transformer — wired to **12 V AC** with **100 primary** and **500 secondary turns**!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 817.488,
+     "end": 826.0,
+     "cap": "**Rohan:** YES! **60 V AC** on the meter! And watch me hold this magnet still inside my coil — **ZERO VOLTS!** Best zero I ever measured!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 827.2
+}

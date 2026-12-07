@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Orange to Clear",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 67.484,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.176,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 hits **Organic Chemistry** — crude-oil towers, carbon chains, and esters ready!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.416,
+     "end": 22.877,
+     "cap": "**Rohan:** Check my mock! Crude oil is a compound so bitumen fuels cars, alkenes turn bromine water clear, methanol plus propanoic acid makes propyl methanoate, and poly(ethene) keeps its C=C bond!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 23.117,
+     "end": 29.24,
+     "cap": "**Dr Patel:** Zero out of four! Hand over that bromine dropper — orange bromine water turns **COLOURLESS**, NEVER 'clear'!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 29.48,
+     "end": 39.848,
+     "cap": "**Mole:** Carbon chains on my watch! We are rebuilding fractional distillation, isomers, cracking ledgers, addition reactions, fruity esters, and repeat units!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 40.088,
+     "end": 50.413,
+     "cap": "**Joule:** Energy shield live! Boiling overcomes weak forces **between** molecules — **cracking** needs **600–700 °C** to snap strong C–C covalent bonds!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 50.653,
+     "end": 61.917,
+     "cap": "**Cell:** Biology joins in! Yeast enzyme **zymase** ferments glucose into ethanol at **35 °C**, and **non-biodegradable** plastics persist in oceans for centuries!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 62.157,
+     "end": 65.784,
+     "cap": "**LAB NOTES LIVE** — Episode 26: Orange to Clear.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "crude",
+   "title": "Crude oil & fractional distillation",
+   "short": "Crude oil",
+   "card": true,
+   "start": 67.484,
+   "end": 152.259,
+   "lines": [
+    {
+     "id": "hydro",
+     "start": 69.284,
+     "end": 80.271,
+     "cap": "**Dr Patel:** A **hydrocarbon** contains **carbon and hydrogen ONLY**. **Crude oil** is a finite, non-renewable **mixture** of hydrocarbons from ancient marine organisms — separated **physically**, never chemically!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tower",
+     "start": 80.511,
+     "end": 97.663,
+     "cap": "**Mole:** **Fractional distillation** separates liquids by boiling point! Vaporised crude oil enters a column **hot at the bottom (~350 °C)** and **cool at the top (~25 °C)** — each vapour rises and **condenses** where temperature matches its boiling point!",
+     "who": "mole"
+    },
+    {
+     "id": "topfrac",
+     "start": 97.903,
+     "end": 113.732,
+     "cap": "**Mole:** Top four fractions: **Refinery gas** (C1–C4, <25 °C, LPG), **Gasoline/petrol** (C5–C10, cars), **Naphtha** (C8–C12, plastics feedstock), and **Kerosene** (C10–C16, jet fuel)!",
+     "who": "mole"
+    },
+    {
+     "id": "botfrac",
+     "start": 113.972,
+     "end": 127.583,
+     "cap": "**Rohan:** Bottom three: **Diesel** (C14–C20, lorries and trains), **Fuel oil** (C20–C70, ships and boilers), and **Bitumen** (C70+, >400 °C residue) — for **roads and roofing**, NOT car fuel!",
+     "who": "rohan"
+    },
+    {
+     "id": "trends",
+     "start": 127.823,
+     "end": 137.572,
+     "cap": "**Dr Patel:** Going **DOWN** the tower: **chain length increases**, **boiling point increases**, **viscosity** — how thick and slow-flowing a liquid is — **increases**, and **flammability decreases**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "forces",
+     "start": 137.812,
+     "end": 151.359,
+     "cap": "**Joule:** Longer chains have more electrons and surface area, creating stronger **intermolecular dispersion (van der Waals) forces** **BETWEEN** molecules, needing more heat to separate — boiling NEVER breaks covalent bonds inside molecules!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "alkanes",
+   "title": "Homologous series, alkanes & isomers",
+   "short": "Alkanes & isomers",
+   "card": true,
+   "start": 152.259,
+   "end": 274.804,
+   "lines": [
+    {
+     "id": "homol",
+     "start": 154.059,
+     "end": 167.499,
+     "cap": "**Dr Patel:** A **homologous series** shares four traits: **same general formula**, **same functional group** — the reactive atom group giving **similar chemical properties** — a **gradual change in physical properties**, and a **–CH₂–** step between members!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "stems",
+     "start": 167.739,
+     "end": 183.184,
+     "cap": "**Mole:** Organic names pair a carbon **stem** — **meth- (1)**, **eth- (2)**, **prop- (3)**, **but- (4)**, **pent- (5)**, **hex- (6)** — with a suffix: **-ane** (alkane), **-ene** (alkene), **-ol** (alcohol), **-oic acid** (carboxylic acid)!",
+     "who": "mole"
+    },
+    {
+     "id": "alkanedef",
+     "start": 183.424,
+     "end": 200.277,
+     "cap": "**Mole:** **Alkanes** (**CₙH₂ₙ₊₂**) are **saturated** hydrocarbons — single C–C bonds only, max hydrogen: **methane (CH₄)**, **ethane (C₂H₆)**, **propane (C₃H₈)**, **butane (C₄H₁₀)**! A **displayed formula** shows every atom and bond (4 per C, 1 per H).",
+     "who": "mole"
+    },
+    {
+     "id": "isomers",
+     "start": 200.517,
+     "end": 217.627,
+     "cap": "**Rohan:** **Structural isomers** share the **same molecular formula** but have a **different displayed formula**! **C₄H₁₀** gives straight **butane** (−0.5 °C) and branched **2-methylpropane** (−12 °C) — compact branching weakens dispersion forces, lowering boiling point!",
+     "who": "rohan"
+    },
+    {
+     "id": "posiso",
+     "start": 217.867,
+     "end": 226.955,
+     "cap": "**Dr Patel:** Shifting a functional group also creates isomers — like **but-1-ene** vs **but-2-ene** (C=C position) and **propan-1-ol** vs **propan-2-ol** (–OH position)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "combust",
+     "start": 227.195,
+     "end": 246.16,
+     "cap": "**Joule:** **Complete combustion** (excess O₂) yields **CO₂ + H₂O**: **CH₄ + 2O₂ → CO₂ + 2H₂O** and **C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O**! **Incomplete combustion** (limited O₂) makes toxic **carbon monoxide (CO)** and/or **soot (C)** plus **H₂O**!",
+     "who": "joule"
+    },
+    {
+     "id": "cotoxic",
+     "start": 246.4,
+     "end": 255.339,
+     "cap": "**Cell:** Colourless, odourless **carbon monoxide** binds strongly to **haemoglobin** in red blood cells, reducing oxygen transport around the body!",
+     "who": "cell"
+    },
+    {
+     "id": "uvsub",
+     "start": 255.579,
+     "end": 273.904,
+     "cap": "**Mole:** Alkanes are unreactive (strong non-polar single bonds), so halogens need **UV light** for **substitution** — swapping one H atom for **TWO products**: **CH₄ + Cl₂ → CH₃Cl + HCl**, or **CH₄ + Br₂ → CH₃Br + HBr**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "alkenes",
+   "title": "Alkenes, cracking & bromine water",
+   "short": "Alkenes & cracking",
+   "card": true,
+   "start": 274.804,
+   "end": 385.291,
+   "lines": [
+    {
+     "id": "alkenedef",
+     "start": 276.604,
+     "end": 290.684,
+     "cap": "**Dr Patel:** **Alkenes** (**CₙH₂ₙ**) are **unsaturated** hydrocarbons with a **C=C double bond**: **ethene (C₂H₄)** and **propene (C₃H₆)** — never 'methene'! That double bond opens easily, making alkenes far more reactive than alkanes.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "crackwhy",
+     "start": 290.924,
+     "end": 304.833,
+     "cap": "**Rohan:** Surplus long chains like fuel oil have low demand, while petrol and plastics boom! **Cracking** is **thermal decomposition** breaking long alkanes into **shorter alkanes** (petrol) **AND alkenes** (monomers for plastics)!",
+     "who": "rohan"
+    },
+    {
+     "id": "crackcond",
+     "start": 305.073,
+     "end": 319.025,
+     "cap": "**Joule:** Snapping strong **C–C covalent bonds** needs intense heat: **catalytic cracking** runs at **600–700 °C** over a **silica or alumina catalyst**, or **steam cracking** at very high temperature with steam!",
+     "who": "joule"
+    },
+    {
+     "id": "crackeq",
+     "start": 319.265,
+     "end": 339.105,
+     "cap": "**Mole:** Check my **Atom Ledger**! **C₁₀H₂₂ → C₈H₁₈ + C₂H₄** (decane → octane + ethene): carbons **10 = 8 + 2 ✓**, hydrogens **22 = 18 + 4 ✓**! Same rule: **C₁₂H₂₆ → C₁₀H₂₂ + C₂H₄**!",
+     "who": "mole"
+    },
+    {
+     "id": "bromine",
+     "start": 339.345,
+     "end": 356.284,
+     "cap": "**Mole:** Test for **C=C**: shake with orange **bromine water** **in the dark** (blocking UV substitution!). **Ethane** stays orange. **Ethene** adds Br₂ across C=C (**BrCH₂–CH₂Br**, 1,2-dibromoethane) and **decolourises orange → COLOURLESS**!",
+     "who": "mole"
+    },
+    {
+     "id": "notclear",
+     "start": 356.524,
+     "end": 363.564,
+     "cap": "**Dr Patel:** STAMP IT! **COLOURLESS, NOT CLEAR!** Orange bromine water is ALREADY clear (see-through) — always write **orange to colourless**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "additions",
+     "start": 363.804,
+     "end": 384.391,
+     "cap": "**Mole:** **Addition reactions** open C=C to make **ONE product**! **Hydrogenation**: **C₂H₄ + H₂ → C₂H₆** (**nickel, ~150 °C**); **Hydration**: **C₂H₄ + H₂O(g) → C₂H₅OH** (**H₃PO₄, ~300 °C, ~60 atm**); plus **+ HBr → CH₃CH₂Br**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "alcohols",
+   "title": "Alcohols, carboxylic acids & esters",
+   "short": "Alcohols & esters",
+   "card": true,
+   "start": 385.291,
+   "end": 501.217,
+   "lines": [
+    {
+     "id": "alcdef",
+     "start": 387.091,
+     "end": 402.003,
+     "cap": "**Dr Patel:** **Alcohols** have the **–OH (hydroxyl)** group — **methanol (CH₃OH)** and **ethanol (C₂H₅OH)**, used as a **fuel** and **solvent**! Combustion: **C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O** — remember ethanol's own O atom!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ferment",
+     "start": 402.243,
+     "end": 421.976,
+     "cap": "**Cell:** Route 1 — **fermentation**: **C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂**! Yeast enzyme **zymase** breaks down glucose at **~30–37 °C**, **anaerobic** (no air). **Renewable** and low energy, yet a **slow batch** giving impure **~15%** ethanol needing distillation!",
+     "who": "cell"
+    },
+    {
+     "id": "hydrate",
+     "start": 422.216,
+     "end": 435.869,
+     "cap": "**Joule:** Route 2 — **hydration of ethene**: **C₂H₄ + H₂O(g) → C₂H₅OH** with **phosphoric acid (H₃PO₄)** at **~300 °C** and **~60 atm**! **Fast, continuous**, and **high purity**, yet uses **non-renewable** crude oil and high energy!",
+     "who": "joule"
+    },
+    {
+     "id": "oxidise",
+     "start": 436.109,
+     "end": 449.613,
+     "cap": "**Dr Patel:** **Oxidation of ethanol** gives **ethanoic acid (CH₃COOH)**: **CH₃CH₂OH + 2[O] → CH₃COOH + H₂O** — warmed with **potassium dichromate(VI) in dilute sulfuric acid** (**orange → green**), OR by air and bacteria, souring open wine!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "carbacid",
+     "start": 449.853,
+     "end": 470.291,
+     "cap": "**Mole:** **Carboxylic acids** (**–COOH**) like ethanoic acid are **weak acids** — **partially ionising** (**CH₃COOH ⇌ CH₃COO⁻ + H⁺**; never say 'dilute'!). Reactions: **+ Mg → salt + H₂**, **+ NaOH → salt + H₂O**, **+ Na₂CO₃ → salt + H₂O + CO₂**!",
+     "who": "mole"
+    },
+    {
+     "id": "ester",
+     "start": 470.531,
+     "end": 484.44,
+     "cap": "**Dr Patel:** **Esterification**: **acid + alcohol ⇌ ester + water** — **reversible**, warmed with a **concentrated sulfuric acid (H₂SO₄) catalyst**! **Esters** (**–COO–**) smell sweet and fruity, used in **flavourings, perfumes, and solvents**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "estername",
+     "start": 484.68,
+     "end": 500.317,
+     "cap": "**Rohan:** Naming rule: **ALCOHOL → -yl FIRST**, **ACID → -anoate SECOND**! **CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O** is **ethyl ethanoate** — and methanol + propanoic acid is **methyl propanoate**, NOT propyl methanoate!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "polymers",
+   "title": "Addition vs condensation polymers",
+   "short": "Polymers & plastics",
+   "card": true,
+   "start": 501.217,
+   "end": 603.443,
+   "lines": [
+    {
+     "id": "addpoly",
+     "start": 503.017,
+     "end": 519.721,
+     "cap": "**Mole:** In **addition polymerisation**, small unsaturated **monomers** (with **C=C**) join into a long **polymer** chain with **NO other product**! **n CH₂=CH₂ → –(CH₂–CH₂)ₙ–** (**poly(ethene)**): the double bond **opens** into single C–C bonds!",
+     "who": "mole"
+    },
+    {
+     "id": "repeatrule",
+     "start": 519.961,
+     "end": 534.127,
+     "cap": "**Dr Patel:** STAMP IT! **NO C=C IN THE POLYMER!** Draw the **repeat unit** inside square brackets with **continuation bonds crossing both brackets** and subscript **n**: **poly(propene)** **–CH₂–CH(CH₃)–**, **PVC** **–CH₂–CHCl–**, **PTFE** **–CF₂–CF₂–**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "revmono",
+     "start": 534.367,
+     "end": 550.751,
+     "cap": "**Rohan:** Two quick tricks! To find the **monomer**, strip brackets and **restore C=C**: **–CH₂–CHCl– → CH₂=CHCl** (**chloroethene**)! And **–CH₂–CH₂–** has **Mr = 28**, so a **56,000** chain holds **56,000 ÷ 28 = 2,000** monomers!",
+     "who": "rohan"
+    },
+    {
+     "id": "condpoly",
+     "start": 550.991,
+     "end": 569.188,
+     "cap": "**Mole:** In **condensation polymerisation**, monomers need **two reactive functional groups** each (no C=C!) and **eliminate a small molecule — usually water (H₂O)**: **diol + dicarboxylic acid → PET polyester (–COO–)**; **diamine + dicarboxylic acid → nylon (–CO–NH–)**!",
+     "who": "mole"
+    },
+    {
+     "id": "disposal",
+     "start": 569.428,
+     "end": 584.127,
+     "cap": "**Cell:** Plastics are strong, lightweight, waterproof, and **chemically inert** — yet that inertness makes most addition polymers **non-biodegradable**, meaning microbes cannot break them down, so waste persists for centuries harming wildlife!",
+     "who": "cell"
+    },
+    {
+     "id": "solutions",
+     "start": 584.367,
+     "end": 602.543,
+     "cap": "**Joule:** Disposal trade-offs: **landfill** wastes space and leaches; **incineration** recovers energy yet releases **CO₂**, and burning **PVC** releases **toxic, corrosive HCl gas**; **recycling** conserves finite crude oil and cuts landfill — without making plastic biodegradable!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 603.443,
+   "end": 708.367,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 605.243,
+     "end": 612.645,
+     "cap": "**Dr Patel:** Four Organic Chemistry memory hooks and six Edexcel 4CH1 traps — lock these in to protect every wording mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 612.885,
+     "end": 628.48,
+     "cap": "**Rohan:** **Down the Tower**: Chain ↑, BP ↑, Viscosity ↑, Flammability ↓! **Cracking**: count C and H! **Bromine**: Orange → **COLOURLESS**! **Esters**: Alcohol **-yl** + Acid **-anoate**! **Polymers**: Addition opens **C=C**; Condensation pops **H₂O**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 628.72,
+     "end": 639.024,
+     "cap": "**Dr Patel:** Trap 1: calling crude oil a 'compound', omitting **ONLY** in hydrocarbon, or claiming boiling breaks covalent bonds — boiling overcomes **intermolecular dispersion forces**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t2",
+     "start": 639.264,
+     "end": 649.76,
+     "cap": "**Mole:** Trap 2: writing bromine water turns **'clear'** or omitting **'in the dark'** — write **decolourises orange to COLOURLESS** (alkenes), **no change** (alkanes)!",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 650.0,
+     "end": 666.448,
+     "cap": "**Joule:** Trap 3: confusing cracking with polymerisation or miscounting atoms — cracking breaks long alkanes (**600–700 °C, silica/alumina**) into shorter alkane + alkene (**C₁₀H₂₂ → C₈H₁₈ + C₂H₄**)!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 666.688,
+     "end": 683.627,
+     "cap": "**Cell:** Trap 4: mixing fermentation and hydration, or omitting **anaerobic**! Fermentation = **glucose + yeast, ~35 °C, anaerobic, renewable**; Hydration = **ethene + steam, H₃PO₄, ~300 °C, ~60 atm**!",
+     "who": "cell"
+    },
+    {
+     "id": "t5",
+     "start": 683.867,
+     "end": 695.813,
+     "cap": "**Rohan:** Trap 5: backwards ester names ('propyl methanoate') or calling weak acid 'dilute'! **Methanol + propanoic acid → methyl propanoate**; weak = **partially ionised**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 696.053,
+     "end": 707.467,
+     "cap": "**Dr Patel:** Trap 6: leaving **C=C** inside a polymer repeat unit, dropping continuation bonds, or forgetting burning **PVC** releases **toxic, corrosive HCl gas**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 708.367,
+   "end": 849.623,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 710.167,
+     "end": 716.183,
+     "cap": "**Rohan:** Five rapid Organic Chemistry questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 716.423,
+     "end": 723.441,
+     "cap": "**Joule:** Question 1: Why do longer hydrocarbons have higher boiling points in fractional distillation — name the exact forces!",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 727.681,
+     "end": 737.623,
+     "cap": "**Joule:** More electrons and surface area → stronger **intermolecular dispersion (van der Waals) forces** between molecules → more heat to separate (NOT covalent bonds)!",
+     "who": "joule"
+    },
+    {
+     "id": "q2",
+     "start": 737.863,
+     "end": 749.276,
+     "cap": "**Mole:** Question 2: **C₁₀H₂₂ → C₈H₁₈ + X**. State X's formula, name, and its result with **bromine water**!",
+     "who": "mole"
+    },
+    {
+     "id": "a2",
+     "start": 753.516,
+     "end": 763.436,
+     "cap": "**Rohan:** **X = C₂H₄ (ethene)** (C: 10 − 8 = 2; H: 22 − 18 = 4) — it **decolourises bromine water orange → COLOURLESS**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 763.676,
+     "end": 770.247,
+     "cap": "**Cell:** Question 3: Give the conditions AND one advantage each for **fermentation** vs **hydration of ethene**!",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 774.487,
+     "end": 789.207,
+     "cap": "**Cell:** **Fermentation**: glucose + yeast, **~35 °C, anaerobic** → **renewable & low energy**! **Hydration**: ethene + steam, **H₃PO₄, ~300 °C, ~60 atm** → **fast, continuous & pure**!",
+     "who": "cell"
+    },
+    {
+     "id": "q4",
+     "start": 789.447,
+     "end": 797.063,
+     "cap": "**Dr Patel:** Question 4: **Methanol** + **propanoic acid** with **conc. H₂SO₄** catalyst — name the **ester** and other product!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 801.303,
+     "end": 805.463,
+     "cap": "**Rohan:** **Methyl propanoate** (alcohol -yl first, acid -anoate second!) plus **water**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 805.703,
+     "end": 815.068,
+     "cap": "**Mole:** Question 5: Repeat unit **–[CH₂–CHCl]ₙ–** — name its **monomer**, **polymerisation type**, and burning hazard!",
+     "who": "mole"
+    },
+    {
+     "id": "a5",
+     "start": 819.308,
+     "end": 829.271,
+     "cap": "**Dr Patel:** Monomer = **CH₂=CHCl (chloroethene)** (restore C=C!); **addition polymerisation**; burning PVC releases **toxic, corrosive HCl gas**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "outro",
+     "start": 829.511,
+     "end": 835.313,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 835.553,
+     "end": 841.591,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is your bromine dropper back — plus Mole's **Carbon-Chain Certified Badge**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 841.831,
+     "end": 848.423,
+     "cap": "**Rohan:** YES! Everything is crystal clear— wait: **COLOURLESS**, single-bonded, and **100% mark-scheme pure**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 849.623
+}

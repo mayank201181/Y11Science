@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Strong Bonds, Weak Forces",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.124,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.299,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 Chemistry tackles **Chemical Bonding & Structure**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 7.579,
+     "end": 19.952,
+     "cap": "**Rohan:** Check my cheat sheet, Dr Patel! Solid salt has free electrons, boiling methane snaps C–H covalent bonds, C₆₀ is giant covalent, and alloys have stronger bonds. Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.232,
+     "end": 25.053,
+     "cap": "**Dr Patel:** Four classic Edexcel red-pen traps in one breath, Rohan. Zero out of four.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 25.333,
+     "end": 34.443,
+     "cap": "**Mole:** Lab S1 intervention! Ionic compounds conduct ONLY when molten or dissolved — via **free-moving ions**, NEVER free electrons!",
+     "who": "mole"
+    },
+    {
+     "id": "mole2",
+     "start": 34.723,
+     "end": 42.893,
+     "cap": "**Mole:** And boiling methane NEVER breaks strong covalent bonds! You only overcome **weak intermolecular forces** between molecules!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 43.173,
+     "end": 49.701,
+     "cap": "**Joule:** Every property tracks back to two things: which **charge carriers** can move, and how much **energy** overcomes the forces!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 49.981,
+     "end": 59.005,
+     "cap": "**Cell:** Pure **carbon** alone builds drill-hard diamond, conducting graphite, rolling C₆₀ footballs, plus simple CO₂ and CH₄!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 59.285,
+     "end": 63.424,
+     "cap": "**LAB NOTES LIVE** — Episode 18: Strong Bonds, Weak Forces.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ionic",
+   "title": "Ionic bonding & giant ionic lattices",
+   "short": "Ionic lattices",
+   "card": true,
+   "start": 65.124,
+   "end": 172.44,
+   "lines": [
+    {
+     "id": "def",
+     "start": 66.924,
+     "end": 78.273,
+     "cap": "**Dr Patel:** A **metal** transfers electrons to a **non-metal**, forming a positive **cation** and negative **anion**. **Strong electrostatic attraction** — the pull between opposite charges — creates an **ionic bond**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "dnc",
+     "start": 78.553,
+     "end": 95.172,
+     "cap": "**Mole:** Watch our **dot-and-cross diagram** — outer shells only, dots for one element, crosses for the other! Sodium (**2,8,1**) transfers one electron to chlorine (**2,8,7**), giving full shells: **Na⁺ (2,8)** and **Cl⁻ (2,8,8)**!",
+     "who": "mole"
+    },
+    {
+     "id": "form",
+     "start": 95.452,
+     "end": 111.516,
+     "cap": "**Mole:** Group 1 forms **+1**, Group 2 **+2**, Group 6 **−2**, Group 7 **−1**. Balance charges to zero: **NaCl**, **MgF₂**, **Al₂O₃** (**2×+3 + 3×−2 = 0**), **Ca₃N₂** — NEVER say ionic molecules!",
+     "who": "mole"
+    },
+    {
+     "id": "mgo",
+     "start": 111.796,
+     "end": 129.311,
+     "cap": "**Joule:** Ions pack into a **giant ionic lattice** — a 3D grid needing huge energy to melt. **MgO** melts far higher than **NaCl** because **Mg²⁺** and **O²⁻** carry **double the charge** (4 vs 1), giving much stronger electrostatic attraction!",
+     "who": "joule"
+    },
+    {
+     "id": "cond1",
+     "start": 129.591,
+     "end": 139.553,
+     "cap": "**Rohan:** Flip the conductivity switch on **solid NaCl**! Wait — the bulb stays dead! It DOES contain Na⁺ and Cl⁻ ions, so why zero current?",
+     "who": "rohan"
+    },
+    {
+     "id": "cond2",
+     "start": 139.833,
+     "end": 150.671,
+     "cap": "**Mole:** In a **solid**, ions are **fixed in position** and **cannot move**! Melt or dissolve it in water, the lattice breaks down, the bulb blazes — **FREE IONS, NOT ELECTRONS!**",
+     "who": "mole"
+    },
+    {
+     "id": "sugar",
+     "start": 150.951,
+     "end": 160.807,
+     "cap": "**Dr Patel:** Dissolving **salt** releases mobile **Na⁺ and Cl⁻ ions**, so it conducts. Dissolving **sugar** releases **neutral molecules** with no mobile charges — zero conduction!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "brit",
+     "start": 161.087,
+     "end": 171.54,
+     "cap": "**Cell:** Ionic crystals are **brittle** — shifting a layer aligns like charges that repel and shatter it — and many **dissolve in water** as polar water molecules pull ions free.",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "covalent",
+   "title": "Covalent bonding & simple molecules",
+   "short": "Simple molecules",
+   "card": true,
+   "start": 172.44,
+   "end": 286.988,
+   "lines": [
+    {
+     "id": "def",
+     "start": 174.24,
+     "end": 185.675,
+     "cap": "**Dr Patel:** A **covalent bond** is a **shared pair of electrons** between two **non-metals**, attracted to both nuclei. Hydrogen needs **2** outer electrons; others aim for **8**. Unbonded outer pairs are **lone pairs**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "single",
+     "start": 185.955,
+     "end": 201.315,
+     "cap": "**Mole:** Put each shared pair in the **overlap**! Single bonds share **1 pair (2e⁻)**: **H₂** (0 lone pairs), **Cl₂** (3 lone pairs each Cl), and **HCl** (H reaches 2; Cl reaches 8 with 3 lone pairs)!",
+     "who": "mole"
+    },
+    {
+     "id": "h2o",
+     "start": 201.595,
+     "end": 218.128,
+     "cap": "**Mole:** Next trio: **H₂O** has **2** single bonds plus **2 lone pairs** on O; **NH₃** has **3** single bonds plus **1 lone pair** on N; **CH₄** has **4** single bonds and **zero lone pairs** on C!",
+     "who": "mole"
+    },
+    {
+     "id": "multi",
+     "start": 218.408,
+     "end": 233.96,
+     "cap": "**Joule:** Multiple bonds! **O₂** has a **double bond** (2 shared pairs, 2 lone pairs per O). **CO₂** is linear **O=C=O** (2 double bonds). **N₂** has a super-strong **triple bond** (3 shared pairs, 1 lone pair per N), making nitrogen very unreactive!",
+     "who": "joule"
+    },
+    {
+     "id": "boil1",
+     "start": 234.24,
+     "end": 248.789,
+     "cap": "**Rohan:** Heat **simple molecular** substances — small, discrete molecules like **CH₄** (boils at **−161 °C**) and **CO₂** (sublimes at **−78 °C**)! Watch the dashed lines between molecules snap!",
+     "who": "rohan"
+    },
+    {
+     "id": "boil2",
+     "start": 249.069,
+     "end": 263.555,
+     "cap": "**Mole:** Biggest IGCSE Chemistry trap! Those dashed lines are **weak intermolecular forces** BETWEEN molecules. Little energy overcomes them — **STRONG COVALENT BONDS INSIDE MOLECULES DO NOT BREAK!**",
+     "who": "mole"
+    },
+    {
+     "id": "trend",
+     "start": 263.835,
+     "end": 276.187,
+     "cap": "**Dr Patel:** Boiling-point trend: **hexane (C₆H₁₄)** boils higher than **methane (CH₄)** because larger molecules with a **bigger Mr** have **stronger intermolecular forces**, needing more thermal energy to overcome!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "nocond",
+     "start": 276.467,
+     "end": 286.088,
+     "cap": "**Joule:** Simple molecules NEVER conduct electricity! All electrons are locked in localised covalent bonds, with **no free ions** and **no delocalised electrons**.",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "giant",
+   "title": "Giant covalent & carbon allotropes",
+   "short": "Giant covalent",
+   "card": true,
+   "start": 286.988,
+   "end": 407.979,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 288.788,
+     "end": 300.82,
+     "cap": "**Dr Patel:** A **giant covalent (macromolecular) lattice** links millions of atoms by strong covalent bonds throughout — no small molecules. **Allotropes** are different structural forms of the **same element** in the same state.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "diam",
+     "start": 301.1,
+     "end": 317.463,
+     "cap": "**Mole:** **Diamond**: each carbon forms **4 strong covalent bonds** in a rigid 3D tetrahedral network → **extremely hard** (drill bits), **very high MP (>3500 °C)**, and **does NOT conduct** (all 4 electrons locked)!",
+     "who": "mole"
+    },
+    {
+     "id": "graph1",
+     "start": 317.743,
+     "end": 333.593,
+     "cap": "**Mole:** **Graphite**: each carbon forms **3 strong covalent bonds** in flat hexagonal layers. **Weak forces** between layers let **layers slide** — **soft and slippery** (lubricant, pencils) — while strong bonds inside keep its MP **very high**!",
+     "who": "mole"
+    },
+    {
+     "id": "graph2",
+     "start": 333.873,
+     "end": 345.329,
+     "cap": "**Joule:** Carbon's fourth outer electron is **delocalised** — not tied to one atom, **free to move along the layers** to carry current! So graphite (and single-layer **graphene**) **conducts electricity** for electrodes!",
+     "who": "joule"
+    },
+    {
+     "id": "c60a",
+     "start": 345.609,
+     "end": 361.695,
+     "cap": "**Cell:** **Buckminsterfullerene (C₆₀)** is **NOT giant covalent** — it is **SIMPLE MOLECULAR**! Discrete 60-atom hollow football cages roll softly with **weak intermolecular forces** between them, subliming much lower around **600 °C**!",
+     "who": "cell"
+    },
+    {
+     "id": "c60b",
+     "start": 361.975,
+     "end": 375.479,
+     "cap": "**Dr Patel:** NEVER write 'C₆₀ has weak covalent bonds' — zero marks! C–C bonds inside each cage stay intact. And solid **C₆₀** is a **poor conductor** because delocalised electrons **cannot jump between separate cages**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sio2",
+     "start": 375.759,
+     "end": 392.932,
+     "cap": "**Rohan:** **Silicon(IV) oxide (SiO₂)**: each Si bonds to **4 O** and each O to **2 Si** — a giant covalent network melting around **1710 °C** for glass, unlike simple molecular **ice (0 °C)** and **CO₂ (−78 °C)**!",
+     "who": "rohan"
+    },
+    {
+     "id": "trio",
+     "start": 393.212,
+     "end": 407.079,
+     "cap": "**Mole:** Carbon scoreboard! **Diamond** (4 bonds, giant, hard, insulator); **Graphite** (3 bonds, giant layers, soft, conducts); **C₆₀** (simple molecular cages, lower MP, soft, poor bulk conductor)!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "metallic",
+   "title": "Metallic bonding, malleability & alloys",
+   "short": "Metals & alloys",
+   "card": true,
+   "start": 407.979,
+   "end": 479.94,
+   "lines": [
+    {
+     "id": "def",
+     "start": 409.779,
+     "end": 421.576,
+     "cap": "**Dr Patel:** Metal atoms release outer electrons into a shared **sea of delocalised electrons**, leaving a regular lattice of **positive metal ions**. **Metallic bonding** is the strong electrostatic attraction between them.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cond",
+     "start": 421.856,
+     "end": 432.885,
+     "cap": "**Joule:** Under voltage, **delocalised electrons** drift freely through the lattice, carrying charge and thermal energy! Unlike ionic compounds, metals conduct in **both solid AND molten states**!",
+     "who": "joule"
+    },
+    {
+     "id": "mp",
+     "start": 433.165,
+     "end": 444.963,
+     "cap": "**Mole:** Most metals also have **high melting points** — lots of energy is needed to overcome the strong attraction between positive ions and the electron sea throughout the giant lattice!",
+     "who": "mole"
+    },
+    {
+     "id": "mall",
+     "start": 445.243,
+     "end": 456.805,
+     "cap": "**Rohan:** Pure metals are **malleable** (hammered into sheets) and **ductile** (drawn into wires) because layers of identical positive ions **slide over each other** while the electron sea reforms around them!",
+     "who": "rohan"
+    },
+    {
+     "id": "alloy1",
+     "start": 457.085,
+     "end": 469.16,
+     "cap": "**Mole:** Mix in foreign atoms to make an **alloy** — like **brass** (copper plus zinc) or **steel**! Watch: **different-sized atoms distort the regular layers**, so layers **JAM** and **cannot slide easily**!",
+     "who": "mole"
+    },
+    {
+     "id": "alloy2",
+     "start": 469.44,
+     "end": 479.04,
+     "cap": "**Dr Patel:** Mark-scheme rule: alloys are harder than pure metals because **different-sized atoms disrupt the lattice so layers cannot slide** — NEVER write 'alloys have stronger bonds'!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "synthesis",
+   "title": "Structure-to-property exam decoder",
+   "short": "4-type matrix",
+   "card": true,
+   "start": 479.94,
+   "end": 559.005,
+   "lines": [
+    {
+     "id": "matrix",
+     "start": 481.74,
+     "end": 496.695,
+     "cap": "**Dr Patel:** Four fingerprints! **Ionic** (high MP, conducts molten/aq), **Simple Molecular** (low MP, never conducts), **Giant Covalent** (very high MP, only graphite conducts), **Metallic** (high MP, conducts solid & molten)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "steps",
+     "start": 496.975,
+     "end": 509.327,
+     "cap": "**Mole:** Follow our 4-step exam blueprint: 1) **Structure & bonding**; 2) **Particles present**; 3) **Forces overcome** (strong/weak) or **mobile charge carriers**; 4) **Link to the property**!",
+     "who": "mole"
+    },
+    {
+     "id": "det1",
+     "start": 509.607,
+     "end": 523.452,
+     "cap": "**Rohan:** Data detective! **Substance A** (mp **801 °C**, conducts ONLY molten/aq) → **Giant Ionic**! **Substance B** (mp **−182 °C**, never conducts) → **Simple Molecular**!",
+     "who": "rohan"
+    },
+    {
+     "id": "det2",
+     "start": 523.732,
+     "end": 537.471,
+     "cap": "**Joule:** **Substance C** (mp **1083 °C**, conducts solid, malleable) → **Giant Metallic**! **Substance D** (mp **3550 °C**, extremely hard, never conducts) → **Giant Covalent**!",
+     "who": "joule"
+    },
+    {
+     "id": "twist",
+     "start": 537.751,
+     "end": 548.46,
+     "cap": "**Cell:** The **Graphite Twist**: only **metals** and **graphite** conduct as solids — both via **delocalised electrons**! If a solid conducts AND is soft and layered, pick **graphite**!",
+     "who": "cell"
+    },
+    {
+     "id": "carrier",
+     "start": 548.74,
+     "end": 558.105,
+     "cap": "**Dr Patel:** Golden 6-mark rule: **copper** and **graphite** conduct by moving **delocalised electrons**, whereas **molten or aqueous NaCl** conducts by moving **free ions**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 559.005,
+   "end": 656.444,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 560.805,
+     "end": 567.12,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 examiner traps — lock these in to guard every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 567.4,
+     "end": 582.696,
+     "cap": "**Rohan:** **2+/2− = Super-Glue Lattice**! **Bigger Mr = Stronger IMFs = Higher BP**! **4-Bond Diamond, 3-Bond + Free e⁻ Graphite, Simple C₆₀**! **Pure Layers Slide; Alloy Layers Jam**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 582.976,
+     "end": 593.451,
+     "cap": "**Mole:** Trap 1: saying methane boils low because 'covalent bonds are weak'. Covalent bonds are **STRONG** — only **weak intermolecular forces** between molecules break!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 593.731,
+     "end": 606.317,
+     "cap": "**Dr Patel:** Trap 2: saying solid NaCl conducts — or molten NaCl uses 'free electrons'! Solid ions are **fixed**; molten/aqueous ionic compounds conduct via **free ions**, NEVER electrons!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 606.597,
+     "end": 620.272,
+     "cap": "**Cell:** Trap 3: calling **C₆₀** giant covalent or saying 'weak covalent bonds'! C₆₀ is **simple molecular** with weak IMFs between cages, and electrons cannot jump between cages!",
+     "who": "cell"
+    },
+    {
+     "id": "t4",
+     "start": 620.552,
+     "end": 632.349,
+     "cap": "**Mole:** Trap 4: saying graphite is soft because 'covalent bonds are weak'! Bonds inside layers are **strong** (high MP); **weak forces BETWEEN layers** let layers slide!",
+     "who": "mole"
+    },
+    {
+     "id": "t5",
+     "start": 632.629,
+     "end": 646.24,
+     "cap": "**Joule:** Trap 5: saying 'SiO₂ has stronger bonds than H₂O' — or calling NaCl 'ionic molecules'! Compare **giant covalent vs simple molecular**; ionic compounds are **giant lattices**, never molecules!",
+     "who": "joule"
+    },
+    {
+     "id": "t6",
+     "start": 646.52,
+     "end": 655.544,
+     "cap": "**Rohan:** Trap 6: saying alloys are harder from 'stronger bonds'! Different-sized atoms **distort the regular metallic layers** so layers cannot slide!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 656.444,
+   "end": 799.223,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 658.244,
+     "end": 663.919,
+     "cap": "**Rohan:** Five rapid Chemical Bonding questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 664.199,
+     "end": 671.367,
+     "cap": "**Mole:** Question 1: Why does **molten NaCl** conduct electricity while **solid NaCl** does not?",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 675.647,
+     "end": 686.569,
+     "cap": "**Mole:** In solid NaCl, **ions are fixed** and cannot move; when molten, the lattice breaks down so **ions are free to move** and carry charge (never electrons!).",
+     "who": "mole"
+    },
+    {
+     "id": "q2",
+     "start": 686.849,
+     "end": 696.407,
+     "cap": "**Dr Patel:** Question 2: Methane (**CH₄**) boils at **−161 °C**. Which forces are overcome on boiling, and what happens to its **C–H covalent bonds**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 700.687,
+     "end": 708.815,
+     "cap": "**Rohan:** Only the **weak intermolecular forces** between CH₄ molecules are overcome; the **strong C–H covalent bonds do NOT break**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 709.095,
+     "end": 716.839,
+     "cap": "**Cell:** Question 3: Contrast structure type and conductivity across **diamond**, **graphite**, and **C₆₀ fullerene**.",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 721.119,
+     "end": 739.38,
+     "cap": "**Cell:** **Diamond** (giant, 4 bonds/C): 0 free e⁻, insulator. **Graphite** (giant layers, 3 bonds/C): 1 delocalised e⁻/C, **conducts**! **C₆₀** (simple molecular): e⁻ trapped on cages, poor conductor!",
+     "who": "cell"
+    },
+    {
+     "id": "q4",
+     "start": 739.66,
+     "end": 746.06,
+     "cap": "**Joule:** Question 4: How many shared pairs and lone pairs are in **N₂**, and why is nitrogen gas so unreactive?",
+     "who": "joule"
+    },
+    {
+     "id": "a4",
+     "start": 750.34,
+     "end": 758.852,
+     "cap": "**Joule:** **Three shared pairs** (a **triple covalent bond**) plus **1 lone pair** per nitrogen — the triple bond is very strong and takes lots of energy to break!",
+     "who": "joule"
+    },
+    {
+     "id": "q5",
+     "start": 759.132,
+     "end": 763.441,
+     "cap": "**Dr Patel:** Question 5: Why is **brass** (an alloy of copper and zinc) harder than **pure copper**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 767.721,
+     "end": 775.316,
+     "cap": "**Rohan:** Zinc atoms are a **different size** from copper atoms, **distorting the regular metallic layers** so layers cannot easily slide!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 775.596,
+     "end": 782.017,
+     "cap": "**Dr Patel:** Brilliant bonding work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 782.297,
+     "end": 789.295,
+     "cap": "**Mole:** Five out of five and zero red-pen slips, Rohan! Welcome to the **Lab S1 Bonding Hall of Fame**!",
+     "who": "mole"
+    },
+    {
+     "id": "sting2",
+     "start": 789.575,
+     "end": 798.023,
+     "cap": "**Rohan:** Celebrate with tea! Let me boil the kettle and snap those weak covalent— WAIT! **Weak intermolecular forces between H₂O molecules!**",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 799.223
+}

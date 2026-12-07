@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Dead Enzyme Crime",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.069,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.405,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology opens the case file on **Enzymes**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 7.745,
+     "end": 21.057,
+     "cap": "**Rohan:** Check my report, Dr Patel! At 60 °C amylase was killed dead, freezing at −10 °C ruined it forever, and starch has the same shape as the active site. Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 21.397,
+     "end": 27.669,
+     "cap": "**Dr Patel:** Three red-pen crimes in one breath, Rohan — including your signature felony. Proteins do not have a pulse!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 28.009,
+     "end": 38.335,
+     "cap": "**Cell:** Drop the stethoscope! Heat **denatures** an enzyme by permanently changing its **active-site shape** — and the substrate has a **complementary** shape, NEVER the same shape!",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 38.675,
+     "end": 49.171,
+     "cap": "**Mole:** Cold NEVER denatures enzymes — freezing slows collisions reversibly. And enzymes are **biological catalysts**, reused without being used up!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 49.511,
+     "end": 59.004,
+     "cap": "**Joule:** Warmer molecules gain **kinetic energy** for more frequent successful collisions — and **rate ∝ 1 ÷ time**, so shorter time means faster rate!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 59.344,
+     "end": 63.269,
+     "cap": "**LAB NOTES LIVE** — Episode 4: The Dead Enzyme Crime.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "lockkey",
+   "title": "Catalysts & the lock-and-key model",
+   "short": "Lock & key",
+   "card": true,
+   "start": 65.069,
+   "end": 165.275,
+   "lines": [
+    {
+     "id": "cat",
+     "start": 66.869,
+     "end": 76.107,
+     "cap": "**Dr Patel:** A **catalyst** speeds up a reaction without being used up. An **enzyme** is a **protein** acting as a **biological catalyst** — reused thousands of times per second!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "act",
+     "start": 76.447,
+     "end": 86.9,
+     "cap": "**Joule:** **Activation energy** is the minimum energy barrier needed to react. Enzymes **lower activation energy** by orienting or straining bonds — NEVER by supplying energy!",
+     "who": "joule"
+    },
+    {
+     "id": "meta",
+     "start": 87.24,
+     "end": 106.035,
+     "cap": "**Cell:** Enzymes drive digestion, respiration, photosynthesis, and DNA replication. Most end in **-ase**: **amylase** (starch → maltose), **proteases** (proteins → amino acids), and **lipases** (lipids → fatty acids and glycerol)!",
+     "who": "cell"
+    },
+    {
+     "id": "liver",
+     "start": 106.375,
+     "end": 119.388,
+     "cap": "**Mole:** Raw liver **catalase** breaks down hydrogen peroxide: **2H₂O₂ → 2H₂O + O₂**. Add fresh peroxide and it fizzes again — catalase is released **unchanged**!",
+     "who": "mole"
+    },
+    {
+     "id": "site",
+     "start": 119.728,
+     "end": 128.517,
+     "cap": "**Cell:** The **active site** is a precise **3D pocket** of folded amino acid side chains; the **substrate** is the molecule it acts upon.",
+     "who": "cell"
+    },
+    {
+     "id": "lock",
+     "start": 128.857,
+     "end": 140.377,
+     "cap": "**Dr Patel:** Emil Fischer's **lock-and-key model**: the substrate has a **complementary shape** to the active site — NEVER identical! Binding forms an **enzyme–substrate complex**, releasing **products** and the **free enzyme**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "spec",
+     "start": 140.717,
+     "end": 152.365,
+     "cap": "**Rohan:** That causes **specificity**: amylase digests starch, NOT protein, because protein is not **complementary**. Never write that an enzyme chooses or recognises its substrate!",
+     "who": "rohan"
+    },
+    {
+     "id": "induce",
+     "start": 152.705,
+     "end": 164.375,
+     "cap": "**Cell:** Extended: Koshland's **induced-fit model** shows the active site flexes slightly around the substrate — still **complementary**; use lock-and-key at IGCSE!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "temperature",
+   "title": "Temperature, kinetic energy & denaturation",
+   "short": "Temperature curve",
+   "card": true,
+   "start": 165.275,
+   "end": 249.695,
+   "lines": [
+    {
+     "id": "phases",
+     "start": 167.075,
+     "end": 176.056,
+     "cap": "**Dr Patel:** Rate versus temperature forms an asymmetric **bell-shaped curve**. Always describe **three phases** — rising, peak, and falling — quoting axis values!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "rise",
+     "start": 176.396,
+     "end": 187.809,
+     "cap": "**Joule:** Phase 1 — **below optimum** (10 to 37 °C): more **kinetic energy** gives faster motion and **more frequent successful collisions**, forming more complexes per second!",
+     "who": "joule"
+    },
+    {
+     "id": "opt",
+     "start": 188.149,
+     "end": 200.864,
+     "cap": "**Cell:** Phase 2 — **optimum temperature** (maximum rate): ~**37 °C** for human enzymes (~40 °C in lab curves), yet hot-spring **thermophilic bacteria** peak **above 70 °C**!",
+     "who": "cell"
+    },
+    {
+     "id": "denat",
+     "start": 201.204,
+     "end": 212.489,
+     "cap": "**Mole:** Phase 3 — **above optimum** (to 60 °C): heat breaks **hydrogen and ionic bonds**, so the **active site changes shape permanently** — **denatured**, NEVER killed!",
+     "who": "mole"
+    },
+    {
+     "id": "cool",
+     "start": 212.829,
+     "end": 226.205,
+     "cap": "**Rohan:** Cooling to 4 °C, −10 °C, or −80 °C slows enzymes **reversibly** (warming restores rate). Boiling to 60–80 °C then cooling to 37 °C never recovers — **irreversible**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q10",
+     "start": 226.545,
+     "end": 235.825,
+     "cap": "**Dr Patel:** **Q₁₀** is the rate at **T + 10 °C** divided by rate at **T**. Below optimum, **Q₁₀ ≈ 2** — rate roughly doubles every **10 °C**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q10calc",
+     "start": 236.165,
+     "end": 248.795,
+     "cap": "**Joule:** Example: **Q₁₀ = 2**, rate **6 units** at **20 °C**. At **40 °C** (two 10 °C steps): **6 × 2 = 12** at 30 °C, then **12 × 2 = 24 units**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "phsat",
+   "title": "pH curves & substrate saturation",
+   "short": "pH & saturation",
+   "card": true,
+   "start": 249.695,
+   "end": 349.729,
+   "lines": [
+    {
+     "id": "phintro",
+     "start": 251.495,
+     "end": 260.007,
+     "cap": "**Dr Patel:** Every enzyme has an **optimum pH** where rate peaks. Moving acidic or alkaline drops activity, forming a symmetric **bell-shaped curve**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "phmech",
+     "start": 260.347,
+     "end": 278.288,
+     "cap": "**Mole:** Acid **H⁺ ions** or alkali **OH⁻ ions** change side-chain charges, breaking ionic and hydrogen bonds and warping the active site. Extreme pH (1 or 12) **denatures** permanently — never say it dislikes the pH!",
+     "who": "mole"
+    },
+    {
+     "id": "phtrio",
+     "start": 278.628,
+     "end": 294.756,
+     "cap": "**Cell:** Match enzyme to location! Stomach **pepsin** peaks at **pH 2** (gastric acid); salivary **amylase** and **catalase** at **pH 7**; small-intestine **trypsin** at **pH 8** (neutralised by alkaline bile and pancreatic juice)!",
+     "who": "cell"
+    },
+    {
+     "id": "peptrap",
+     "start": 295.096,
+     "end": 305.805,
+     "cap": "**Rohan:** Not every enzyme peaks at pH 7! Put stomach **pepsin** into the small intestine at **pH 7 to 8** — far from pH 2 — and its activity plunges!",
+     "who": "rohan"
+    },
+    {
+     "id": "subintro",
+     "start": 306.145,
+     "end": 316.023,
+     "cap": "**Dr Patel:** Third factor: **substrate concentration**. Adding substrate **NEVER denatures** the enzyme, so the curve rises steeply then levels off into a **plateau** — and NEVER falls!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tills",
+     "start": 316.363,
+     "end": 330.997,
+     "cap": "**Cell:** Think **supermarket tills**! At low substrate, spare tills mean more collisions and complexes — rate rises proportionally. On the **plateau**, every site is full (**saturated**), so **enzyme concentration** is limiting!",
+     "who": "cell"
+    },
+    {
+     "id": "enzconc",
+     "start": 331.337,
+     "end": 339.252,
+     "cap": "**Rohan:** Whereas adding more **enzyme** — more open tills — with excess substrate keeps raising the rate because more active sites work at once!",
+     "who": "rohan"
+    },
+    {
+     "id": "three",
+     "start": 339.592,
+     "end": 348.829,
+     "cap": "**Joule:** Compare all **three rate graphs**: **Temperature** = bell curve; **pH** = bell curve; **Substrate concentration** = rise then **plateau** (NEVER falls)!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "practical",
+   "title": "Practicals: iodine tile & catalase rate",
+   "short": "Enzyme practicals",
+   "card": true,
+   "start": 349.729,
+   "end": 464.591,
+   "lines": [
+    {
+     "id": "iodine",
+     "start": 351.529,
+     "end": 367.871,
+     "cap": "**Mole:** Practical 1 tests **amylase and starch**. Orange-brown **iodine** turns **blue-black** inside helical starch coils. Once amylase digests all starch to **maltose**, iodine **stays orange-brown** — it detects starch, NEVER amylase!",
+     "who": "mole"
+    },
+    {
+     "id": "tile",
+     "start": 368.211,
+     "end": 379.069,
+     "cap": "**Dr Patel:** Hold starch, amylase, and a **buffer** in a **water bath** (never a direct flame). Mix, then every **30 s** drop a sample onto iodine on a **spotting tile** until it **stays orange-brown**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "vars",
+     "start": 379.409,
+     "end": 397.052,
+     "cap": "**Cell:** Change ONE **independent variable** — temp, or buffer pH (4, 6, 7, 8, 10) at 37 °C. Measure **dependent variable** (time until starch vanishes). Control volumes and concentrations; **repeat 3+ times** for a **mean**!",
+     "who": "cell"
+    },
+    {
+     "id": "rate1",
+     "start": 397.392,
+     "end": 415.184,
+     "cap": "**Joule:** Use **rate ∝ 1 ÷ time**! Starch vanishes in **50 s** at 30 °C (**0.02 s⁻¹**) vs **25 s** at 40 °C (**0.04 s⁻¹**). **50 ÷ 25 = 2**: **40 °C is twice as fast**!",
+     "who": "joule"
+    },
+    {
+     "id": "yaxis",
+     "start": 415.524,
+     "end": 423.951,
+     "cap": "**Rohan:** Always check the **y-axis**! A graph of **rate** peaks high at the optimum, while a graph of **time** dips to its **lowest** trough at the optimum!",
+     "who": "rohan"
+    },
+    {
+     "id": "catrig",
+     "start": 424.291,
+     "end": 440.269,
+     "cap": "**Mole:** Practical 2 tests **catalase** (equal potato or liver discs) on **hydrogen peroxide**: **2H₂O₂ → 2H₂O + O₂**. Collect oxygen in a **gas syringe** (or inverted cylinder) in a water bath!",
+     "who": "mole"
+    },
+    {
+     "id": "rate2",
+     "start": 440.609,
+     "end": 454.625,
+     "cap": "**Joule:** **Mean rate = volume ÷ time**! **36 cm³** of oxygen in **30 s** gives **36 ÷ 30 = 1.2 cm³/s** — never flip it, and keep units!",
+     "who": "joule"
+    },
+    {
+     "id": "runout",
+     "start": 454.965,
+     "end": 463.691,
+     "cap": "**Dr Patel:** If **total oxygen volume vs time** rises steeply then flattens, catalase did NOT denature — the **hydrogen peroxide substrate ran out**!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "uses",
+   "title": "Enzymes at home & in industry",
+   "short": "Uses of enzymes",
+   "card": true,
+   "start": 464.591,
+   "end": 539.135,
+   "lines": [
+    {
+     "id": "why",
+     "start": 466.391,
+     "end": 476.439,
+     "cap": "**Dr Patel:** Industry uses enzymes because they are fast, specific, reused in tiny amounts, and work in **mild conditions** — low temperature without harsh acids or alkalis.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "wash",
+     "start": 476.779,
+     "end": 490.603,
+     "cap": "**Rohan:** **Biological washing powders** pack **proteases** for protein stains (blood, egg, grass → soluble amino acids) and **lipases** for grease (→ fatty acids and glycerol) at **30 to 40 °C**!",
+     "who": "rohan"
+    },
+    {
+     "id": "washpros",
+     "start": 490.943,
+     "end": 503.764,
+     "cap": "**Cell:** Give an **advantage** (cool washes save energy, money, and delicate fabrics) and a **limitation**: **90 °C** washes **denature** enzymes, some get **allergies**, and hard water lowers efficiency!",
+     "who": "cell"
+    },
+    {
+     "id": "food1",
+     "start": 504.104,
+     "end": 514.749,
+     "cap": "**Mole:** **Pectinase** digests fruit cell-wall pectin for **higher yield and clearer juice**. **Lactase** splits lactose into **glucose and galactose** for **lactose-free milk**!",
+     "who": "mole"
+    },
+    {
+     "id": "food2",
+     "start": 515.089,
+     "end": 526.609,
+     "cap": "**Dr Patel:** **Carbohydrases** (amylases) turn starch into **sugar syrup**; **isomerase** turns glucose into sweeter **fructose** for diet foods; and **proteases** pre-digest protein in **baby foods**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "immob",
+     "start": 526.949,
+     "end": 538.235,
+     "cap": "**Cell:** **Immobilised enzymes** are fixed onto inert **alginate beads**. Milk flows past lactase beads continuously — the enzyme is **reused** and the milk stays **enzyme-free**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 539.135,
+   "end": 630.785,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 540.935,
+     "end": 547.761,
+     "cap": "**Dr Patel:** Four memory hooks and six IGCSE examiner traps — lock these in to guard every mark on Enzymes.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 548.101,
+     "end": 565.957,
+     "cap": "**Rohan:** **Lock & Key:** complementary active site → E–S complex → unchanged enzyme. **Temp:** collisions up → optimum → denatured cliff. **Practicals:** buffer fixes pH, water bath fixes temp, orange-brown = starch gone. **3 Graphs:** Temp & pH bells; Substrate plateaus!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 566.297,
+     "end": 576.132,
+     "cap": "**Cell:** Trap 1: saying heat **kills** enzymes! Zero marks — proteins are not alive. Say **denatured**: the **active site changes shape permanently**!",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 576.472,
+     "end": 583.811,
+     "cap": "**Dr Patel:** Trap 2: saying the substrate has the **same shape** or the enzyme **chooses** it! Always say **complementary shape** to the active site.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 584.151,
+     "end": 595.116,
+     "cap": "**Mole:** Trap 3: claiming **cold denatures** enzymes or enzymes get **used up**! Cold slows collisions **reversibly**, and catalysts are regenerated unchanged.",
+     "who": "mole"
+    },
+    {
+     "id": "t4",
+     "start": 595.456,
+     "end": 607.936,
+     "cap": "**Cell:** Trap 4: claiming every enzyme peaks at **37 °C** and **pH 7**! Thermophiles peak **>70 °C**; **pepsin** peaks at **pH 2**; **trypsin** peaks at **pH 8**.",
+     "who": "cell"
+    },
+    {
+     "id": "t5",
+     "start": 608.276,
+     "end": 619.092,
+     "cap": "**Rohan:** Trap 5: blaming **denaturation** for flat plateaus! High substrate = **saturated** sites (enzyme limiting); flat oxygen-vs-time = **substrate ran out**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 619.432,
+     "end": 629.885,
+     "cap": "**Joule:** Trap 6: confusing **time** with **rate**, or saying iodine tests amylase! Iodine detects **starch**, and **rate ∝ 1 ÷ time** — shorter time means faster rate!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 630.785,
+   "end": 764.339,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 632.585,
+     "end": 639.519,
+     "cap": "**Rohan:** Five rapid IGCSE Enzymes questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 639.859,
+     "end": 646.045,
+     "cap": "**Cell:** Question 1: Using the lock-and-key model, why can **amylase** digest starch but NOT protein?",
+     "who": "cell"
+    },
+    {
+     "id": "a1",
+     "start": 650.385,
+     "end": 660.753,
+     "cap": "**Cell:** The **active site** of amylase has a specific 3D shape **complementary** only to starch; protein cannot bind, so no **enzyme–substrate complex** forms!",
+     "who": "cell"
+    },
+    {
+     "id": "q2",
+     "start": 661.093,
+     "end": 671.504,
+     "cap": "**Dr Patel:** Question 2: An enzyme is heated to **80 °C**, then cooled to **37 °C**. Does activity recover, and what is the correct scientific term?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 675.844,
+     "end": 682.863,
+     "cap": "**Rohan:** **No!** It is irreversibly **denatured** — bonds broke and the **active site changed shape permanently** (NEVER killed!).",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 683.203,
+     "end": 690.029,
+     "cap": "**Mole:** Question 3: State the optimum pH of **pepsin** in the stomach and **trypsin** in the small intestine.",
+     "who": "mole"
+    },
+    {
+     "id": "a3",
+     "start": 694.369,
+     "end": 702.177,
+     "cap": "**Mole:** **Pepsin = pH 2** (acidic stomach); **trypsin = pH 8** (slightly alkaline small intestine)!",
+     "who": "mole"
+    },
+    {
+     "id": "q4",
+     "start": 702.517,
+     "end": 713.867,
+     "cap": "**Joule:** Question 4: Starch vanishes in **50 s** at 30 °C and **25 s** at 40 °C. Using **rate ∝ 1 ÷ time**, how many times faster is 40 °C?",
+     "who": "joule"
+    },
+    {
+     "id": "a4",
+     "start": 718.207,
+     "end": 724.159,
+     "cap": "**Rohan:** **Twice as fast!** Half the time means double the rate: **50 ÷ 25 = 2**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 724.499,
+     "end": 729.875,
+     "cap": "**Dr Patel:** Question 5: Why does the rate **level off into a plateau** at very high substrate concentration?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 734.215,
+     "end": 741.724,
+     "cap": "**Cell:** Every active site is occupied — the enzyme is **saturated** — so **enzyme concentration** becomes the **limiting factor**!",
+     "who": "cell"
+    },
+    {
+     "id": "outro",
+     "start": 742.064,
+     "end": 748.08,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 748.42,
+     "end": 754.905,
+     "cap": "**Dr Patel:** Five out of five and zero dead-enzyme felonies, Rohan! Case closed — here is your Lab S1 pass back.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 755.245,
+     "end": 763.139,
+     "cap": "**Rohan:** YES! My grades are peaking at 37 °C — zero chance of getting killed— uh, **irreversibly denatured**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 764.339
+}

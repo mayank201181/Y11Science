@@ -1,0 +1,493 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Half-Life, Full Meltdown!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 73.671,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 hits **Nuclear Physics** — and Rohan is wearing oven mitts.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 7.987,
+     "end": 24.2,
+     "cap": "**Rohan:** Back off! Your gamma-sterilised strawberries are radioactive! Also grade my mock: electrons repel alphas, outer-shell beta turns carbon-14 into boron-14, 1,640 halves thrice to 205, and graphite control rods slow neutrons!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 24.44,
+     "end": 33.549,
+     "cap": "**Dr Patel:** Zero out of five, Rohan — pass my lunchbox! External gamma exposure is **irradiation**: it kills microbes and **NEVER makes strawberries radioactive**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 33.789,
+     "end": 44.904,
+     "cap": "**Joule:** Shield up! Today we nail **Rutherford scattering**, **alpha, beta and gamma**, **decay equations**, **half-life minus background**, **irradiation versus contamination**, and **fission versus fusion**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 45.144,
+     "end": 56.109,
+     "cap": "**Mole:** I guard **nuclide notation** — proton number **Z** defines the element, nucleon number **A** counts protons plus neutrons, and **isotopes** swap neutrons only!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 56.349,
+     "end": 67.677,
+     "cap": "**Cell:** Biology watches too! **Ionising radiation** damages **DNA** in living cells, so injected **medical tracers** must be short-half-life **gamma** emitters — never alpha!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 67.917,
+     "end": 71.971,
+     "cap": "**LAB NOTES LIVE** — Episode 36: Half-Life, Full Meltdown!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "nucleus",
+   "title": "Nuclear model, nuclides & isotopes",
+   "short": "Nuclear atom",
+   "card": true,
+   "start": 73.671,
+   "end": 166.893,
+   "lines": [
+    {
+     "id": "plum",
+     "start": 75.471,
+     "end": 84.623,
+     "cap": "**Dr Patel:** Before 1911, J. J. Thomson's **plum-pudding model** pictured a diffuse positive blob studded with electrons — predicting only tiny deflections.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ruth",
+     "start": 84.863,
+     "end": 101.631,
+     "cap": "**Joule:** Enter the **Geiger–Marsden (Rutherford) gold-foil experiment**! Positive **alphas** hit a rotating **zinc-sulfide** flash screen. Most went **straight through** — atoms are **mostly empty space**! Yet **1 in 8,000** deflected past **90°** or bounced straight back (**180°**)!",
+     "who": "joule"
+    },
+    {
+     "id": "whyback",
+     "start": 101.871,
+     "end": 113.369,
+     "cap": "**Dr Patel:** Rare back-scatter proved almost all mass and **all positive charge** sit in a **tiny, dense central nucleus** repelling positive alphas via the **Coulomb force** — **NEVER say electrons repel alphas!**",
+     "who": "dr_patel"
+    },
+    {
+     "id": "scale",
+     "start": 113.609,
+     "end": 129.673,
+     "cap": "**Joule:** Nucleus diameter is **10⁻¹⁴ m** versus atom **10⁻¹⁰ m** — **10,000 times smaller**! Inside sit **protons** (**+1**, mass **1**) and **neutrons** (**0**, mass **1**); **electrons** (**−1**, mass **1/2000**) orbit outside!",
+     "who": "joule"
+    },
+    {
+     "id": "nuclide",
+     "start": 129.913,
+     "end": 150.969,
+     "cap": "**Mole:** Nuclide notation **ᴬᴢX**: bottom **Z** is **proton number** (element); top **A** is **nucleon number** (p + n), so **neutrons N = A − Z**! **²³⁸₉₂U** has **146** neutrons, **²³⁵₉₂U** has **143**, **¹⁴₆C** has **8**, **⁴₂He** has **2**!",
+     "who": "mole"
+    },
+    {
+     "id": "isotopes",
+     "start": 151.209,
+     "end": 165.993,
+     "cap": "**Rohan:** **Isotopes** are atoms of the **same element** (same **Z**, same electrons, **identical chemistry**) with **different neutron numbers** (different **A**) — like carbon-12 vs carbon-14, or uranium-235 vs uranium-238!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "radiation",
+   "title": "Alpha, beta, gamma & decay equations",
+   "short": "α β γ & equations",
+   "card": true,
+   "start": 166.893,
+   "end": 281.62,
+   "lines": [
+    {
+     "id": "ionise",
+     "start": 168.693,
+     "end": 181.877,
+     "cap": "**Dr Patel:** Unstable nuclei emit **ionising radiation**, knocking electrons off atoms to make ions. Decay is **random** (unpredictable per nucleus) and **spontaneous** (unaffected by temperature, pressure, or chemical bonding).",
+     "who": "dr_patel"
+    },
+    {
+     "id": "barrier",
+     "start": 182.117,
+     "end": 204.112,
+     "cap": "**Joule:** **P-A-L Penetration Wall**! **Alpha (⁴₂He**, 2p+2n, **+2**, mass 4): **MOST ionising, LEAST penetrating**, stopped by **paper** or a few cm of air. **Beta (⁰₋₁e**, fast electron, **−1**): moderate, stopped by mm of **aluminium**. **Gamma (γ**, EM wave, **0** charge/mass): **LEAST ionising, MOST penetrating**, **reduced** — never fully stopped — by thick **lead** or concrete!",
+     "who": "joule"
+    },
+    {
+     "id": "fields",
+     "start": 204.352,
+     "end": 225.024,
+     "cap": "**Joule:** In fields, opposite charges bend **opposite ways**: positive **alpha** curves slightly, lightweight **beta** bends **far MORE** the opposite way, and neutral **gamma** goes straight! Absorption test: paper drops **500 → 360** (**alpha**); aluminium drops **360 → 40** near background (**beta**); nothing left above background means **no gamma**!",
+     "who": "joule"
+    },
+    {
+     "id": "alphaeq",
+     "start": 225.264,
+     "end": 242.139,
+     "cap": "**Mole:** Conserve BOTH top **A** and bottom **Z**! **Alpha decay** emits **⁴₂He** (**A − 4, Z − 2**): **²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He** (**226 = 222 + 4**, **88 = 86 + 2**), and **²¹⁴₈₃Bi → ²¹⁰₈₁Tl + ⁴₂He**!",
+     "who": "mole"
+    },
+    {
+     "id": "betaeq",
+     "start": 242.379,
+     "end": 262.923,
+     "cap": "**Dr Patel:** Beta NEVER comes from outer shells — a **nuclear neutron becomes a proton plus fast electron**! **A stays unchanged** and **Z rises by +1**: **¹⁴₆C → ¹⁴₇N + ⁰₋₁e** (**6 = 7 + (−1)** — nitrogen-14, NEVER boron-14!) and **⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "gammaeq",
+     "start": 263.163,
+     "end": 280.72,
+     "cap": "**Rohan:** **Gamma emission** sheds energy as a photon — **A and Z stay unchanged**! **Activity** is decays per second in **becquerel (Bq)** (**1 Bq = 1 decay/s**), detected by a **Geiger–Müller (GM) tube** (gas ionisation pulse) or **photographic film** darkening in workers' **film badges**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "halflife",
+   "title": "Background radiation & half-life curves",
+   "short": "Half-life & Bq",
+   "card": true,
+   "start": 281.62,
+   "end": 405.051,
+   "lines": [
+    {
+     "id": "bg",
+     "start": 283.42,
+     "end": 302.919,
+     "cap": "**Dr Patel:** **Background radiation** is ever-present low-level ionising radiation. Mostly **natural**: **radon gas** from rocks and soil is the **largest source (~50%)**, plus granite rocks, **cosmic rays**, and **food** (potassium-40, carbon-14). The small **artificial** part is mainly **medical** X-rays and radiotherapy.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "defhl",
+     "start": 303.159,
+     "end": 321.42,
+     "cap": "**Joule:** **Half-life (t½)** is the average time for **half the unstable nuclei** to decay — or for **activity (Bq)** or corrected count rate to halve! Constant for any isotope regardless of size, heat, or chemistry. After **n** half-lives, fraction left is **(1/2)ⁿ**: **1 → 1/2 → 1/4 → 1/8 → 1/16**!",
+     "who": "joule"
+    },
+    {
+     "id": "curve",
+     "start": 321.66,
+     "end": 340.753,
+     "cap": "**Joule:** Watch this **decay curve**! Raw GM counts scatter randomly and flatten at the constant **40 counts/min background floor**! Subtract background FIRST, fit a **smooth curve**, and check TWO halvings: **1,000 → 500** takes **6 hours**, and **500 → 250** also takes **6 hours** — **t½ = 6 hours**!",
+     "who": "joule"
+    },
+    {
+     "id": "bgcalc",
+     "start": 340.993,
+     "end": 358.465,
+     "cap": "**Rohan:** Mock fix! Measured **1,640**, background **40**, **t½ = 5 min** — find measured count after **15 min**! Subtract FIRST: **1,640 − 40 = 1,600** (NEVER halve 1,640 to 205!). **15 ÷ 5 = 3 half-lives**: **1,600 → 800 → 400 → 200**. Add background back: **200 + 40 = 240 counts/min**!",
+     "who": "rohan"
+    },
+    {
+     "id": "examples",
+     "start": 358.705,
+     "end": 380.145,
+     "cap": "**Dr Patel:** Two exam traps! Corrected **640 → 80** in **30 min** is **3 halvings**, so **t½ = 30 ÷ 3 = 10 min** (never 640 ÷ 3!). And if **80 g** has **75 g decayed** in **36 h**, **5 g remains** — **5 ÷ 80 = 1/16**, **4 half-lives**, so **t½ = 36 ÷ 4 = 9 hours**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "dating",
+     "start": 380.385,
+     "end": 404.151,
+     "cap": "**Mole:** Half-lives span **²¹²Po** (**0.3 µs**) to **²³⁸U** (**4.5 × 10⁹ years** for **rock dating**)! Living things absorb **carbon-14** (**t½ ≈ 5,730 years**); uptake stops at death, dating fossils up to **~50,000 years** — **1/4** left = **2 half-lives = 11,460 years**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Irradiation, contamination, uses & safety",
+   "short": "Uses & safety",
+   "card": true,
+   "start": 405.051,
+   "end": 513.521,
+   "lines": [
+    {
+     "id": "bench",
+     "start": 406.851,
+     "end": 428.525,
+     "cap": "**Dr Patel:** Compare **irradiation** and **contamination**! **Irradiation** exposes an object to **external** radiation — it **does NOT become radioactive**, and stops once shielded, like switching off a torch! That is why gamma-sterilised syringes and strawberries are safe immediately. **Contamination** puts **radioactive atoms ON or INSIDE** an object or body — emitting until decayed or excreted!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hazard",
+     "start": 428.765,
+     "end": 451.699,
+     "cap": "**Cell:** Ionising radiation damages **DNA** — causing mutations, cell death, **cancer risk**, or radiation sickness. **Outside** the body, **gamma** is worst (penetrates organs; dead skin stops alpha). **Inside** (**internal contamination**), **alpha** is MOST dangerous — intensely ionising, dumping ALL its energy into a tiny patch of living tissue!",
+     "who": "cell"
+    },
+    {
+     "id": "medical",
+     "start": 451.939,
+     "end": 473.357,
+     "cap": "**Dr Patel:** Match medical isotopes! **Medical tracers** (**technetium-99m**, **t½ = 6 h**) must emit **gamma** (escapes the body to a gamma camera, weakly ionising — NEVER alpha) with a **short half-life** to minimise patient dose! **Radiotherapy** aims **rotated external gamma beams** intersecting on a **tumour**, killing cancer cells while sparing healthy tissue.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "industry",
+     "start": 473.597,
+     "end": 495.827,
+     "cap": "**Joule:** Match industrial uses! **Smoke detectors** use **americium-241** (**alpha** + **long t½**): alpha ionises the air gap to carry tiny current; smoke absorbs alpha, current drops, alarm sounds — safe inside its casing! **Foil thickness gauges** use **beta** + **long t½**: alpha is blocked, gamma passes unchanged, while **beta** varies with thickness to adjust roller pressure!",
+     "who": "joule"
+    },
+    {
+     "id": "precautions",
+     "start": 496.067,
+     "end": 512.621,
+     "cap": "**Rohan:** Four Lab S1 safety rules: store in **lead-lined boxes**, hold with **long-handled tongs** away from eyes, **minimise time** and **maximise distance** (**I ∝ 1/d²**), wear **film badges** to log dose, and bury nuclear waste in shielded approved sites!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "fissionfusion",
+   "title": "Nuclear fission, reactors & star fusion",
+   "short": "Fission & fusion",
+   "card": true,
+   "start": 513.521,
+   "end": 615.725,
+   "lines": [
+    {
+     "id": "fission",
+     "start": 515.321,
+     "end": 537.06,
+     "cap": "**Joule:** **Nuclear fission** splits heavy **U-235** after absorbing a **slow neutron** → **two daughter nuclei**, **2–3 fast neutrons**, and energy: **²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n** (**A: 236**, **Z: 92**)! Released neutrons spark a **chain reaction** — **controlled** in a reactor, **uncontrolled** in a bomb!",
+     "who": "joule"
+    },
+    {
+     "id": "reactor",
+     "start": 537.3,
+     "end": 555.903,
+     "cap": "**Dr Patel:** Inside a reactor core, NEVER mix these up! **Fuel rods** hold **U-235**. The **moderator** (**graphite or water**) is a **speed bump** — **SLOWING** fast neutrons so U-235 absorbs them! **Control rods** (**boron/cadmium**) are a **sponge** — **ABSORBING** surplus neutrons to steady or shut down the chain reaction!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "station",
+     "start": 556.143,
+     "end": 569.092,
+     "cap": "**Mole:** A **coolant** carries core heat to boil water into **steam**, driving a **turbine** and **generator** for electricity — while thick **concrete shielding** absorbs escaping gamma rays and neutrons to protect workers!",
+     "who": "mole"
+    },
+    {
+     "id": "fusion",
+     "start": 569.332,
+     "end": 583.369,
+     "cap": "**Joule:** Inside stars like our Sun, **nuclear fusion** **joins two light nuclei** into a heavier one! Hydrogen isotopes fuse to helium: **²₁H + ³₁H → ⁴₂He + ¹₀n** (deuterium + tritium → helium-4 + neutron; **A: 5 = 5**, **Z: 2 = 2**)!",
+     "who": "joule"
+    },
+    {
+     "id": "conditions",
+     "start": 583.609,
+     "end": 601.316,
+     "cap": "**Dr Patel:** Fusion needs extreme **temperature (> 10⁷ K)** and **high pressure**! Positive hydrogen nuclei feel strong **electrostatic repulsion** — million-degree temperatures give huge **kinetic energy** to overcome repulsion and fuse, while high pressure boosts collisions, making fusion hard to sustain on Earth!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "emc2",
+     "start": 601.556,
+     "end": 614.825,
+     "cap": "**Joule:** Both **fission** (splitting heavy) and **fusion** (joining light) release huge energy because the products have **less total mass** than the starting nuclei — that lost mass becomes energy via **E = mc²**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 615.725,
+   "end": 711.903,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 617.525,
+     "end": 624.352,
+     "cap": "**Dr Patel:** Four Nuclear Physics memory hooks and six Edexcel 4PH1 traps — lock these in and stay meltdown-free.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 624.592,
+     "end": 642.448,
+     "cap": "**Rohan:** **P-A-L**: Paper stops Alpha (**A−4, Z−2**), Aluminium stops Beta (**A** same, **Z+1** from NUCLEUS!), Lead reduces Gamma! **Subtract background FIRST!** **Irradiation ≠ radioactive; Contamination = radioactive atoms!** **Moderator = Speed Bump (Slows); Boron Control Rods = Sponge (Absorb)!**",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 642.688,
+     "end": 651.776,
+     "cap": "**Joule:** Trap 1: saying **electrons** repel alphas or sit in the nucleus! The **tiny, dense, positive nucleus** repels alphas; electrons orbit outside!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 652.016,
+     "end": 665.968,
+     "cap": "**Mole:** Trap 2: claiming beta comes from shells or writing **¹⁴₆C → ¹⁴₅B**! A **nuclear neutron → proton + electron**, so **Z rises by +1** (**¹⁴₇N**)!",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 666.208,
+     "end": 674.485,
+     "cap": "**Dr Patel:** Trap 3: saying lead 'stops' gamma, or alpha and beta bend equally! Lead only **reduces** gamma, and lightweight **beta** bends **far more** than alpha!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 674.725,
+     "end": 687.163,
+     "cap": "**Rohan:** Trap 4: halving without **subtracting background**, or dividing by **n** instead of **2ⁿ**! Subtract **40** first: **1,600 → 200**, then **+ 40 = 240**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 687.403,
+     "end": 699.776,
+     "cap": "**Cell:** Trap 5: claiming **irradiated** items turn radioactive, or injecting an **alpha** tracer! Irradiation leaves zero radioactive atoms; tracers need **gamma + short half-life**!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 700.016,
+     "end": 711.003,
+     "cap": "**Joule:** Trap 6: swapping **moderator** and **control rods**, or fission and fusion! Graphite **moderator slows**; boron **control rods absorb**; **fission splits heavy**, **fusion joins light**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 711.903,
+   "end": 849.404,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 713.703,
+     "end": 719.207,
+     "cap": "**Joule:** Five rapid Nuclear Physics questions! Call out each answer before the timer ring closes.",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 719.447,
+     "end": 727.596,
+     "cap": "**Mole:** Question 1: Carbon-14 (**¹⁴₆C**) undergoes **beta-minus** decay. State the daughter's **A**, **Z**, and element!",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 731.836,
+     "end": 742.545,
+     "cap": "**Rohan:** **A = 14, Z = 7 — Nitrogen-14 (¹⁴₇N)**! A nuclear neutron becomes a proton + electron: **A** stays 14, **Z** rises by 1!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 742.785,
+     "end": 751.639,
+     "cap": "**Joule:** Question 2: Measured count is **1,640 counts/min**, background **40**, **t½ = 5 min**. Measured count after **15 min**?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 755.879,
+     "end": 766.567,
+     "cap": "**Joule:** **240 counts/min**! **1,640 − 40 = 1,600**; **3 halvings** → **200**; add background back: **200 + 40 = 240**!",
+     "who": "joule"
+    },
+    {
+     "id": "q3",
+     "start": 766.807,
+     "end": 773.313,
+     "cap": "**Cell:** Question 3: Why can nurses handle **gamma-sterilised** plastic syringes immediately with bare hands?",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 777.553,
+     "end": 785.575,
+     "cap": "**Dr Patel:** **Irradiation** does **NOT** make objects radioactive — gamma kills microbes leaving **zero radioactive atoms** (unlike contamination)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q4",
+     "start": 785.815,
+     "end": 791.233,
+     "cap": "**Dr Patel:** Question 4: Distinguish the **moderator** and **control rods** in a uranium-235 reactor!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 795.473,
+     "end": 806.567,
+     "cap": "**Rohan:** **Moderator** (graphite/water) **slows** fast neutrons for U-235; **control rods** (boron) **absorb** excess neutrons to control the chain reaction!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 806.807,
+     "end": 813.356,
+     "cap": "**Joule:** Question 5: Why does **nuclear fusion** in stars need temperatures above **10⁷ K** and high pressure?",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 817.596,
+     "end": 827.772,
+     "cap": "**Joule:** Positive hydrogen nuclei **repel** electrostatically — extreme temperature gives huge **kinetic energy** to overcome repulsion and fuse; high pressure boosts collisions!",
+     "who": "joule"
+    },
+    {
+     "id": "outro",
+     "start": 828.012,
+     "end": 833.815,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 834.055,
+     "end": 839.772,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Ditch the oven mitts — have a gamma-sterilised strawberry from my lunchbox.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 840.012,
+     "end": 848.204,
+     "cap": "**Rohan:** Yum! Geiger counter still reads **40 counts/min** — pure background radon! Irradiated, **NOT** contaminated — zero meltdown!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 849.404
+}

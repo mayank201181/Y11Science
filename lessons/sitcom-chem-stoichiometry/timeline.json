@@ -1,0 +1,591 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "One Mole to Rule Them All",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.815,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.832,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 reaches Mole's signature episode: **Stoichiometry & The Mole**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.112,
+     "end": 20.016,
+     "cap": "**Rohan:** Check my mock, Dr Patel! I wrote H₂O₂ to balance O, used Mr(2H₂O) = 36, got 5 mol in a 25 cm³ pipette, and 115% yield!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.296,
+     "end": 27.528,
+     "cap": "**Dr Patel:** Five moles in one tiny pipette?! And 115% yield breaks conservation of mass. Zero out of four.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mole1",
+     "start": 27.808,
+     "end": 40.821,
+     "cap": "**Mole:** MY headline episode! Meet **Mole Central Hub**: **6.02 × 10²³** particles, **n = m ÷ M**, **24 dm³** gases, and **n = c × V**!",
+     "who": "mole"
+    },
+    {
+     "id": "mole2",
+     "start": 41.101,
+     "end": 49.549,
+     "cap": "**Mole:** One road-map rules all: convert to **moles**, apply the **mole ratio**, convert back — NEVER stuff coefficients into **Mr**!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 49.829,
+     "end": 61.243,
+     "cap": "**Joule:** Sound the **÷ 1000** alarm! Volume MUST be in **dm³**: **25 cm³ ÷ 1000 = 0.025 dm³** → **0.005 mol**, not 5!",
+     "who": "joule"
+    },
+    {
+     "id": "cell1",
+     "start": 61.523,
+     "end": 70.909,
+     "cap": "**Cell:** Glucose **C₆H₁₂O₆** scales from empirical **CH₂O**, and fertiliser **NH₄NO₃** hides **TWO** nitrogen atoms!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 71.189,
+     "end": 75.115,
+     "cap": "**LAB NOTES LIVE** — Episode 19: One Mole to Rule Them All.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "molehub",
+   "title": "Equations, Mr & the Mole Central Hub",
+   "short": "Mole Central Hub",
+   "card": true,
+   "start": 76.815,
+   "end": 187.867,
+   "lines": [
+    {
+     "id": "stoich",
+     "start": 78.615,
+     "end": 91.777,
+     "cap": "**Dr Patel:** **Stoichiometry** links reacting amounts via balanced equations. Balance with **coefficients** — **4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)** — NEVER edit subscripts; add **state symbols (s), (l), (g), (aq)**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ionic",
+     "start": 92.057,
+     "end": 103.748,
+     "cap": "**Mole:** A **net ionic equation** cancels unchanged **spectator ions** — drop **2Na⁺(aq)** and **2Cl⁻(aq)** to leave **Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)**!",
+     "who": "mole"
+    },
+    {
+     "id": "armr",
+     "start": 104.028,
+     "end": 115.313,
+     "cap": "**Dr Patel:** **Relative atomic mass (Ar)** is weighted mean atom mass relative to **1/12 of carbon-12** (unitless). **Relative formula mass (Mr)** sums all **Ar** values in one formula unit.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "mrcalc",
+     "start": 115.593,
+     "end": 127.241,
+     "cap": "**Mole:** Count brackets! **Mr(H₂O) = 18**, **Mr(CaCO₃) = 40 + 12 + 48 = 100**, and **Mr(Al₂(SO₄)₃) = 54 + 3×96 = 342**!",
+     "who": "mole"
+    },
+    {
+     "id": "pctn",
+     "start": 127.521,
+     "end": 139.895,
+     "cap": "**Cell:** **% element = (atoms × Ar ÷ Mr) × 100**. **NH₄NO₃** (**Mr = 80**) has **TWO** N atoms: **(28 ÷ 80) × 100 = 35.0%**, never 17.5%!",
+     "who": "cell"
+    },
+    {
+     "id": "avog",
+     "start": 140.175,
+     "end": 150.948,
+     "cap": "**Mole:** One **mole (mol)** holds **6.02 × 10²³** particles — the **Avogadro constant (Nₐ)** — so **molar mass (M)** in **g/mol** equals **Mr**!",
+     "who": "mole"
+    },
+    {
+     "id": "hub1",
+     "start": 151.228,
+     "end": 166.033,
+     "cap": "**Mole:** Behold **Mole Central Hub**! Four spokes meet at **moles (n)**: **Mass** (**m ÷ M**), **Particles** (**× 6.02 × 10²³**), **Gas** (**× 24 dm³**), and **Solutions** (**c × V** in **dm³**)!",
+     "who": "mole"
+    },
+    {
+     "id": "hub2",
+     "start": 166.313,
+     "end": 175.593,
+     "cap": "**Rohan:** Mass spoke check: **2.24 g** iron (**Ar = 56**) gives **n = 2.24 ÷ 56 = 0.04 mol** — one mole weighs **56 g**!",
+     "who": "rohan"
+    },
+    {
+     "id": "hub3",
+     "start": 175.873,
+     "end": 186.967,
+     "cap": "**Joule:** Chain to particles: **9.0 g H₂O** (**Mr = 18**) = **0.50 mol** × **6.02 × 10²³** = **3.01 × 10²³** molecules!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "masses",
+   "title": "Reacting masses, limiting & % yield",
+   "short": "Reacting masses",
+   "card": true,
+   "start": 187.867,
+   "end": 293.969,
+   "lines": [
+    {
+     "id": "bridge",
+     "start": 189.667,
+     "end": 199.309,
+     "cap": "**Dr Patel:** Every reacting-mass problem crosses one **3-step bridge**: **Mass → Moles (÷ Mr) → Mole Ratio → Mass (× Mr)**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "waterex",
+     "start": 199.589,
+     "end": 212.56,
+     "cap": "**Mole:** Burn **8 g H₂**: **2H₂ + O₂ → 2H₂O**. **n(H₂) = 8 ÷ 2 = 4 mol** → **2 : 2 (1 : 1)** → **4 mol H₂O** → **4 × 18 = 72 g**!",
+     "who": "mole"
+    },
+    {
+     "id": "coefftrap",
+     "start": 212.84,
+     "end": 219.197,
+     "cap": "**Rohan:** Wait — why **18** instead of **36** for **2H₂O**? Whoa, Mole's stamp just crushed my worksheet!",
+     "who": "rohan"
+    },
+    {
+     "id": "limdef",
+     "start": 219.477,
+     "end": 228.075,
+     "cap": "**Dr Patel:** NEVER put coefficients inside **Mr** — the ratio already counts them! Next: the **limiting reactant** runs out first; the **excess reactant** remains.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "limbot",
+     "start": 228.355,
+     "end": 241.219,
+     "cap": "**Mole:** Divide **moles ÷ coefficient** — **smallest wins**! In **N₂ + 3H₂ → 2NH₃** with **1 mol N₂** and **4 mol H₂**: **1 ÷ 1 = 1.00**, **4 ÷ 3 = 1.33** → **N₂** limits!",
+     "who": "mole"
+    },
+    {
+     "id": "fetrap",
+     "start": 241.499,
+     "end": 254.043,
+     "cap": "**Joule:** NEVER compare grams! In **Fe + S → FeS**, **4.00 g Fe** (**Ar = 56**) outweighs **3.20 g S** (**Ar = 32**), yet **0.0714 mol Fe < 0.100 mol S** — **Fe limits**!",
+     "who": "joule"
+    },
+    {
+     "id": "yielddef",
+     "start": 254.323,
+     "end": 265.352,
+     "cap": "**Dr Patel:** **% yield = (actual ÷ theoretical) × 100%** — always **≤ 100%** if pure and dry. Losses come from reversible or side reactions, transfer loss, or impurities.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "yieldex",
+     "start": 265.632,
+     "end": 279.904,
+     "cap": "**Mole:** Heating **8.0 g CaCO₃** (**Mr = 100**) gives **0.080 mol CaO** (**Mr = 56**) = **4.48 g** theoretical. Actual **3.92 g** → **(3.92 ÷ 4.48) × 100 = 87.5%**!",
+     "who": "mole"
+    },
+    {
+     "id": "purityex",
+     "start": 280.184,
+     "end": 293.069,
+     "cap": "**Rohan:** **% purity = (pure ÷ total) × 100%**! **5.00 g** impure **CaCO₃** giving **0.0400 mol CO₂** holds **4.00 g** pure → **(4.00 ÷ 5.00) × 100 = 80.0%**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "empirical",
+   "title": "Empirical, molecular & hydrated salts",
+   "short": "Empirical & salts",
+   "card": true,
+   "start": 293.969,
+   "end": 392.048,
+   "lines": [
+    {
+     "id": "defs",
+     "start": 295.769,
+     "end": 304.516,
+     "cap": "**Dr Patel:** The **empirical formula** is the simplest whole-number atom ratio. The **molecular formula** shows actual atoms per molecule — a whole-number multiple of it.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "table1",
+     "start": 304.796,
+     "end": 319.559,
+     "cap": "**Mole:** Empirical table for **40.0% C**, **6.7% H**, **53.3% O**! Divide by **Ar** (NEVER **Mr(O₂) = 32**!): **C = 3.33**, **H = 6.7**, **O = 3.33**.",
+     "who": "mole"
+    },
+    {
+     "id": "table2",
+     "start": 319.839,
+     "end": 331.892,
+     "cap": "**Mole:** Divide by smallest (**3.33**): **1 : 2 : 1** → **CH₂O**! Ends in **.5**? Multiply all by **2**! Ends in **.33**? Multiply all by **3**!",
+     "who": "mole"
+    },
+    {
+     "id": "molec",
+     "start": 332.172,
+     "end": 343.628,
+     "cap": "**Cell:** Empirical mass of **CH₂O = 12 + 2 + 16 = 30**. With **Mr = 180**, **n = 180 ÷ 30 = 6** → **C₆H₁₂O₆** — glucose!",
+     "who": "cell"
+    },
+    {
+     "id": "cruc1",
+     "start": 343.908,
+     "end": 350.479,
+     "cap": "**Rohan:** When burning magnesium in a crucible to find **MgO**, why keep lifting and closing the lid?",
+     "who": "rohan"
+    },
+    {
+     "id": "cruc2",
+     "start": 350.759,
+     "end": 361.02,
+     "cap": "**Dr Patel:** **Peek for O₂, shut for smoke, heat to constant mass!** Escaping white **MgO** smoke lowers final mass; a shut lid traps unreacted **Mg** — reheat to **constant mass**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hyddef",
+     "start": 361.3,
+     "end": 370.921,
+     "cap": "**Dr Patel:** **Water of crystallisation** is water locked in a **hydrated salt** (**salt·xH₂O**). Heating leaves the **anhydrous salt** — find **x** like an empirical ratio!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hydex",
+     "start": 371.201,
+     "end": 391.148,
+     "cap": "**Mole:** Heat **6.25 g** blue **CuSO₄·xH₂O** → **4.00 g** white **CuSO₄** (**Mr = 160**); water lost = **2.25 g** (**Mr = 18**). **0.025 mol : 0.125 mol = 1 : 5** → **CuSO₄·5H₂O**!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "Molar gas volume & 24 dm³ balloons",
+   "short": "24 dm³ gas volume",
+   "card": true,
+   "start": 392.048,
+   "end": 474.081,
+   "lines": [
+    {
+     "id": "rtp",
+     "start": 393.848,
+     "end": 408.909,
+     "cap": "**Mole:** At **r.t.p. (25 °C, 1 atm)**, one mole of ANY gas fills **24 dm³** (**24,000 cm³**) — the **molar gas volume**. Remember: **1 dm³ = 1,000 cm³**, and IGCSE uses **24**, not 22.4!",
+     "who": "mole"
+    },
+    {
+     "id": "balloons",
+     "start": 409.189,
+     "end": 423.291,
+     "cap": "**Mole:** **1 mol H₂ (2 g)**, **1 mol O₂ (32 g)**, and **1 mol CO₂ (44 g)** all inflate to **24 dm³** — **Avogadro's law**: equal gas volumes at equal T and P hold equal moles!",
+     "who": "mole"
+    },
+    {
+     "id": "gasform",
+     "start": 423.571,
+     "end": 435.155,
+     "cap": "**Joule:** At r.t.p., **V (dm³) = n × 24** and **n = V (dm³) ÷ 24** — or divide **cm³** straight by **24,000**!",
+     "who": "joule"
+    },
+    {
+     "id": "caco3",
+     "start": 435.435,
+     "end": 446.656,
+     "cap": "**Rohan:** Decompose **10 g CaCO₃** (**Mr = 100**): **CaCO₃(s) → CaO(s) + CO₂(g)**. **n = 10 ÷ 100 = 0.1 mol CO₂** → **0.1 × 24 = 2.4 dm³**!",
+     "who": "rohan"
+    },
+    {
+     "id": "avoshort",
+     "start": 446.936,
+     "end": 454.403,
+     "cap": "**Mole:** **Avogadro's law shortcut**: for **gases ONLY**, the mole ratio IS the volume ratio — skip moles completely!",
+     "who": "mole"
+    },
+    {
+     "id": "methane",
+     "start": 454.683,
+     "end": 466.203,
+     "cap": "**Rohan:** Burn **50 cm³ CH₄**: **CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)**. Ratio **1 : 2 : 1** needs **100 cm³ O₂** and makes **50 cm³ CO₂**!",
+     "who": "rohan"
+    },
+    {
+     "id": "liqtrap",
+     "start": 466.483,
+     "end": 473.181,
+     "cap": "**Dr Patel:** Watch **2H₂O(l)**! Water is **liquid** at r.t.p. — NEVER count **H₂O(l)** in a gas-volume ratio!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "titration",
+   "title": "Concentration & titration burette maths",
+   "short": "Titration & ÷1000",
+   "card": true,
+   "start": 474.081,
+   "end": 597.208,
+   "lines": [
+    {
+     "id": "concdef",
+     "start": 475.881,
+     "end": 488.767,
+     "cap": "**Dr Patel:** **Concentration** is solute per **dm³**: **c = n ÷ V**, so **n = c × V** (**V** in **dm³**). Multiply **mol/dm³** by **M** for **g/dm³**; divide by **M** to go back!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "concex",
+     "start": 489.047,
+     "end": 502.7,
+     "cap": "**Mole:** **0.250 mol/dm³ NaOH** (**M = 40**) = **10.0 g/dm³**. For **500 cm³** (**0.500 dm³**), **n = 0.250 × 0.500 = 0.125 mol** → **0.125 × 40 = 5.0 g**!",
+     "who": "mole"
+    },
+    {
+     "id": "alarm",
+     "start": 502.98,
+     "end": 517.444,
+     "cap": "**Joule:** Pipette alarm! **25 cm³** of **0.2 mol/dm³ NaOH** is NOT **5.0 mol**! Divide by **1,000** → **0.025 dm³**, so **n = 0.2 × 0.025 = 0.005 mol**!",
+     "who": "joule"
+    },
+    {
+     "id": "titdef",
+     "start": 517.724,
+     "end": 524.956,
+     "cap": "**Dr Patel:** **Titration** drips known acid from a **burette** into alkali in a **conical flask** until the indicator changes at the **equivalence point**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "concord",
+     "start": 525.236,
+     "end": 532.639,
+     "cap": "**Dr Patel:** Discard the rough titre and average ONLY **concordant results** — within **0.10 cm³** — to cut random error!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hcl1",
+     "start": 532.919,
+     "end": 551.393,
+     "cap": "**Mole:** **18.60 cm³** of **0.100 mol/dm³ HCl** neutralises **25.0 cm³ NaOH** (**1 : 1**). Step 1: **n(HCl) = 0.100 × 0.01860 = 0.00186 mol**!",
+     "who": "mole"
+    },
+    {
+     "id": "hcl2",
+     "start": 551.673,
+     "end": 565.412,
+     "cap": "**Rohan:** Step 2: **1 : 1** gives **0.00186 mol NaOH**. Step 3: **c = 0.00186 ÷ 0.0250 dm³ = 0.0744 mol/dm³**!",
+     "who": "rohan"
+    },
+    {
+     "id": "h2so4",
+     "start": 565.692,
+     "end": 587.687,
+     "cap": "**Mole:** Watch diprotic **H₂SO₄ + 2NaOH**! **20.0 cm³** of **0.100 mol/dm³ H₂SO₄** = **0.00200 mol** → **× 2 = 0.00400 mol NaOH** → **÷ 0.0250 = 0.160 mol/dm³** (**6.40 g/dm³**)!",
+     "who": "mole"
+    },
+    {
+     "id": "backtit",
+     "start": 587.967,
+     "end": 596.308,
+     "cap": "**Cell:** Bonus: **back-titration** adds excess acid to an insoluble or slow sample, then titrates the leftover acid and subtracts!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 597.208,
+   "end": 679.223,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 599.008,
+     "end": 605.877,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 traps — lock these in to protect every stoichiometry mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 606.157,
+     "end": 619.341,
+     "cap": "**Rohan:** **Mole Hub**: **m ÷ M**, **× 6.02×10²³**, **× 24 dm³**, **c × V**! **3-Step Bridge**! **Crucible**: peek, shut, constant mass! **Hydrated salt**: mass lost ÷ 18!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 619.621,
+     "end": 627.344,
+     "cap": "**Joule:** Trap 1: forgetting **÷ 1,000** from **cm³** to **dm³** in **n = c × V**! Five moles never fit in a **25 cm³** pipette!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 627.624,
+     "end": 638.461,
+     "cap": "**Mole:** Trap 2: multiplying **Mr** by the balancing coefficient (**Mr(2H₂O) = 36 ✗**) or editing subscripts! **Mr** is ONE formula unit (**18 ✓**).",
+     "who": "mole"
+    },
+    {
+     "id": "t3",
+     "start": 638.741,
+     "end": 645.547,
+     "cap": "**Dr Patel:** Trap 3: picking the **limiting reactant** by smaller gram mass! Always divide **moles ÷ coefficient** — smallest wins.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 645.827,
+     "end": 657.005,
+     "cap": "**Cell:** Trap 4: dividing by **Mr(O₂) = 32** instead of **Ar(O) = 16** in empirical formulae — or missing the second N in **NH₄NO₃** (**35%**, not 17.5%)!",
+     "who": "cell"
+    },
+    {
+     "id": "t5",
+     "start": 657.285,
+     "end": 669.317,
+     "cap": "**Mole:** Trap 5: using **1 : 1** for diprotic **H₂SO₄ + 2NaOH**, or averaging the rough titre — use **1 : 2** and **concordant titres** within **0.10 cm³**!",
+     "who": "mole"
+    },
+    {
+     "id": "t6",
+     "start": 669.597,
+     "end": 678.323,
+     "cap": "**Rohan:** Trap 6: flipping **% yield** over 100%! Always **(actual ÷ theoretical) × 100%** — never above **100%**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 679.223,
+   "end": 819.548,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 681.023,
+     "end": 688.084,
+     "cap": "**Mole:** Five rapid Stoichiometry questions! Call out each answer — with units — before the timer ring closes.",
+     "who": "mole"
+    },
+    {
+     "id": "q1",
+     "start": 688.364,
+     "end": 696.62,
+     "cap": "**Mole:** Question 1: Find the **moles** in **11.0 g CO₂** (**Mr = 44**) and its **volume** at r.t.p.!",
+     "who": "mole"
+    },
+    {
+     "id": "a1",
+     "start": 700.9,
+     "end": 707.833,
+     "cap": "**Rohan:** **11.0 ÷ 44 = 0.25 mol**! Volume = **0.25 × 24 = 6.0 dm³**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 708.113,
+     "end": 716.071,
+     "cap": "**Dr Patel:** Question 2: For **N₂ + 3H₂ → 2NH₃**, **2.0 mol N₂** meets **3.0 mol H₂**. Which is **limiting**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 720.351,
+     "end": 726.537,
+     "cap": "**Dr Patel:** **H₂**! **N₂ = 2.0 ÷ 1 = 2.0**, **H₂ = 3.0 ÷ 3 = 1.0** — smaller value limits!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q3",
+     "start": 726.817,
+     "end": 733.985,
+     "cap": "**Cell:** Question 3: Empirical **CH₂** (**EFM = 14**), **Mr = 56**. What is the **molecular formula**?",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 738.265,
+     "end": 744.857,
+     "cap": "**Cell:** **C₄H₈**! **n = 56 ÷ 14 = 4**, so **CH₂ × 4 = C₄H₈**!",
+     "who": "cell"
+    },
+    {
+     "id": "q4",
+     "start": 745.137,
+     "end": 752.007,
+     "cap": "**Mole:** Question 4: Theoretical yield **25.0 g**, actual **20.0 g**. What is the **% yield**?",
+     "who": "mole"
+    },
+    {
+     "id": "a4",
+     "start": 756.287,
+     "end": 762.217,
+     "cap": "**Rohan:** **80%**! **(20.0 ÷ 25.0) × 100 = 80.0%** — actual on top!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 762.497,
+     "end": 775.916,
+     "cap": "**Joule:** Question 5: **25.0 cm³** of **0.200 mol/dm³ H₂SO₄** neutralises **50.0 cm³ NaOH** (**1 : 2**). Find **c(NaOH)**!",
+     "who": "joule"
+    },
+    {
+     "id": "a5",
+     "start": 780.196,
+     "end": 793.572,
+     "cap": "**Joule:** **0.200 mol/dm³**! **0.00500 mol H₂SO₄** → **0.0100 mol NaOH** → **÷ 0.0500 dm³ = 0.200 mol/dm³**!",
+     "who": "joule"
+    },
+    {
+     "id": "outro",
+     "start": 793.852,
+     "end": 799.655,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 799.935,
+     "end": 808.105,
+     "cap": "**Mole:** Five out of five, Rohan! Coefficients out of **Mr**, divided by **1,000** — take my **Golden Avogadro Badge**!",
+     "who": "mole"
+    },
+    {
+     "id": "sting2",
+     "start": 808.385,
+     "end": 818.348,
+     "cap": "**Rohan:** YES! Let's celebrate with **25 cm³** of boba tea — wait, **0.025 dm³**! Zero pipette alarms!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 819.548
+}

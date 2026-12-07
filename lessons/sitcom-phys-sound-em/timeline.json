@@ -1,0 +1,514 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "No Sound in Space!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 73.671,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.539,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 Physics enters **Sound & the EM Spectrum** — and Rohan just handed in his mock.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.779,
+     "end": 25.736,
+     "cap": "**Rohan:** Full marks incoming! Space supernovae boom loudly while gamma beats radio, an **85 m** cliff echo in **0.50 s** is **170 m/s**, taller oscilloscope peaks mean higher pitch, and microwaves are radioactive!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 25.976,
+     "end": 37.368,
+     "cap": "**Dr Patel:** Zero out of four! Sound **cannot travel in a vacuum**, ALL **EM waves** share **3.0 × 10⁸ m/s** in a vacuum, echoes go **there and back**, and your noodles are **non-ionising**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 37.608,
+     "end": 46.888,
+     "cap": "**Joule:** Sealing the **Lab S1 Bell-Jar**! We rebuild **longitudinal sound**, **echoes**, **oscilloscope traces**, **ultrasound**, **Doppler**, and all **seven EM bands**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 47.128,
+     "end": 56.643,
+     "cap": "**Mole:** Sound needs vibrating particles in a **medium**; **EM waves** are oscillating **electric and magnetic fields** needing zero particles!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 56.883,
+     "end": 67.933,
+     "cap": "**Cell:** Biology link! Doctors scan babies with safe **non-ionising ultrasound** — while **UV, X-rays, and gamma** are **ionising** and mutate **DNA**!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 68.173,
+     "end": 71.971,
+     "cap": "**LAB NOTES LIVE** — Episode 33: No Sound in Space!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "title": "Longitudinal sound, medium & echoes",
+   "short": "Sound & echoes",
+   "card": true,
+   "start": 73.671,
+   "end": 184.627,
+   "lines": [
+    {
+     "id": "longi",
+     "start": 75.471,
+     "end": 93.625,
+     "cap": "**Joule:** Sound comes from a **vibrating object** like a speaker cone. It is a **longitudinal wave**: particles vibrate **parallel** to travel, making high-pressure **compressions** (squeezed) and low-pressure **rarefactions** (spread apart). **Wavelength (λ)** runs compression to compression — particles oscillate about **rest**, never drifting along!",
+     "who": "joule"
+    },
+    {
+     "id": "belljar",
+     "start": 93.865,
+     "end": 106.58,
+     "cap": "**Mole:** Ring a bell inside a **bell-jar** and pump out the air to form a **vacuum** — zero particles! The sound fades to silence while you still see the clapper hitting, proving **sound needs a medium** while **light** does not!",
+     "who": "mole"
+    },
+    {
+     "id": "speeds",
+     "start": 106.82,
+     "end": 123.268,
+     "cap": "**Dr Patel:** Speed of sound is **330–340 m/s** in air, faster in liquids like seawater (**1,500 m/s**), and fastest in solids like steel (**5,100 m/s**) — closer particles, stiffer bonds! By **v = f × λ**, at **170 Hz** in air, **λ = 340 ÷ 170 = 2.0 m**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "reflect",
+     "start": 123.508,
+     "end": 136.905,
+     "cap": "**Joule:** Sound obeys **angle of incidence = angle of reflection**. An **echo** is a reflected sound heard distinctly (wall ≥ **17 m**: **340 × 0.1 ÷ 2**). Multiple hall reflections create **reverberation**, reduced by soft furnishings!",
+     "who": "joule"
+    },
+    {
+     "id": "echo",
+     "start": 137.145,
+     "end": 154.276,
+     "cap": "**Dr Patel:** Fix Rohan's cliff echo! Stand **d = 85 m** away; echo returns in **0.50 s**. Sound goes **THERE AND BACK (2d)**: **v = 2d ÷ t = 170 ÷ 0.50 = 340 m/s** — NEVER skip the factor of 2!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "thunder",
+     "start": 154.516,
+     "end": 167.444,
+     "cap": "**Rohan:** Contrast **lightning and thunder**: light arrives almost instantly, and thunder is **one-way** — NO factor of 2! A **3 s** delay gives **d = 340 × 3 = 1,020 m**, about **1 km**!",
+     "who": "rohan"
+    },
+    {
+     "id": "twomic",
+     "start": 167.684,
+     "end": 183.727,
+     "cap": "**Joule:** Zero reaction-time error lab method: place **two microphones** a measured distance **d** apart (**2.00 m**) wired to a fast **electronic timer** or **dual-beam oscilloscope**. Tap metal blocks at Mic 1 to start, Mic 2 stops it, and find **v = d ÷ t**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "cro",
+   "title": "Oscilloscope traces, pitch & loudness",
+   "short": "Oscilloscope CRO",
+   "card": true,
+   "start": 184.627,
+   "end": 275.375,
+   "lines": [
+    {
+     "id": "pitchloud",
+     "start": 186.427,
+     "end": 201.147,
+     "cap": "**Dr Patel:** Never swap these! **Frequency** — complete vibrations per second, in **hertz (Hz)** — controls **PITCH** (**440 Hz** is high, **80 Hz** bass is low). **Amplitude** — maximum displacement from rest — controls **LOUDNESS** (larger amplitude = louder, more energy)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "crointro",
+     "start": 201.387,
+     "end": 217.387,
+     "cap": "**Joule:** A **cathode-ray oscilloscope (CRO)** plots microphone **voltage vertically** against **time horizontally**. Sound is STILL **longitudinal** — this is just a voltage-time graph! **Time-base** sets time per horizontal division; **y-gain** sets voltage per vertical division.",
+     "who": "joule"
+    },
+    {
+     "id": "traces",
+     "start": 217.627,
+     "end": 230.832,
+     "cap": "**Joule:** Compare traces ONLY at **identical settings**! **Closer-together waves** (more cycles per screen, narrower period) mean **higher frequency → higher pitch**. **Taller peaks** from the **centre line** mean **larger amplitude → louder sound**!",
+     "who": "joule"
+    },
+    {
+     "id": "indep",
+     "start": 231.072,
+     "end": 241.973,
+     "cap": "**Rohan:** Pitch and loudness are **independent**! If **Trace 1** has waves twice as close together while **Trace 2** has peaks twice as tall, **Trace 1** is **higher-pitched** and **Trace 2** is **louder**!",
+     "who": "rohan"
+    },
+    {
+     "id": "calc1",
+     "start": 242.213,
+     "end": 260.219,
+     "cap": "**Dr Patel:** Calculate frequency from a grid! **Time-base = 2 ms/div**, one full wave = **4 divisions**. Step 1: period **T = 4 × 2 = 8 ms**. Step 2: convert **ms → s (÷ 1,000)**: **T = 0.008 s**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "calc2",
+     "start": 260.459,
+     "end": 274.475,
+     "cap": "**Rohan:** Step 3: **f = 1 ÷ T = 1 ÷ 0.008 = 125 Hz**! Skipping **ms → s** gives **1 ÷ 8 = 0.125 Hz** — instant two-mark trap!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "ultrasound",
+   "title": "Hearing range, ultrasound & Doppler",
+   "short": "Ultrasound & Doppler",
+   "card": true,
+   "start": 275.375,
+   "end": 391.365,
+   "lines": [
+    {
+     "id": "range",
+     "start": 277.175,
+     "end": 295.948,
+     "cap": "**Cell:** Human hearing spans **20 Hz to 20,000 Hz (20 kHz)**, narrowing with age from the top down. Below **20 Hz** is **infrasound** (earthquakes, elephants). Above **20 kHz** is **ultrasound** (bats, dolphins, scanners), made by vibrating **piezoelectric crystals**!",
+     "who": "cell"
+    },
+    {
+     "id": "prenatal",
+     "start": 296.188,
+     "end": 316.049,
+     "cap": "**Cell:** Use 1: **pre-natal scanning**! Ultrasound pulses **partly reflect** at boundaries between tissues of different density; echo delays map depth into 2-D/3-D images. Preferred over X-rays because it is **non-ionising** (safe for foetal DNA), and its **shorter wavelength** gives sharper resolution!",
+     "who": "cell"
+    },
+    {
+     "id": "sonar",
+     "start": 316.289,
+     "end": 331.649,
+     "cap": "**Joule:** Use 2: **sonar** (Sound Navigation And Ranging)! Echo goes down AND up, so **depth = (v × t) ÷ 2**! Seawater **v = 1,500 m/s**, return **t = 0.40 s**: total **600 m**, so **depth = 600 ÷ 2 = 300 m**!",
+     "who": "joule"
+    },
+    {
+     "id": "clean",
+     "start": 331.889,
+     "end": 350.833,
+     "cap": "**Mole:** Use 3: **industrial cleaning** — rapid pressure swings form and collapse tiny bubbles (**cavitation**) to dislodge dirt! And a kidney-stone echo (**v = 1,540 m/s**, **t = 80 × 10⁻⁶ s**): **(1,540 × 80 × 10⁻⁶) ÷ 2 = 0.0616 m ≈ 6.2 cm**!",
+     "who": "mole"
+    },
+    {
+     "id": "doppler",
+     "start": 351.073,
+     "end": 362.529,
+     "cap": "**Joule:** Edexcel 3.8: the **Doppler effect** is the apparent shift in observed **frequency and wavelength** when a source moves relative to an observer — like an ambulance siren dropping pitch as it passes!",
+     "who": "joule"
+    },
+    {
+     "id": "doprule",
+     "start": 362.769,
+     "end": 376.508,
+     "cap": "**Rohan:** **Approaching:** source chases wave peaks, **bunching wavefronts** → **shorter λ** → **higher f** (higher pitch / **blue-shift**). **Moving away:** wavefronts **stretch apart** → **longer λ** → **lower f** (lower pitch / **red-shift**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "doptrap",
+     "start": 376.748,
+     "end": 390.465,
+     "cap": "**Dr Patel:** Always write this 1-mark anchor: **wave speed v in air stays CONSTANT** (~340 m/s)! Never say the sound speeds up — by **f = v ÷ λ**, only spacing **λ** changes!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "emorder",
+   "title": "The 7-band EM spectrum & c = f λ",
+   "short": "EM spectrum",
+   "card": true,
+   "start": 391.365,
+   "end": 486.657,
+   "lines": [
+    {
+     "id": "props",
+     "start": 393.165,
+     "end": 410.381,
+     "cap": "**Joule:** Every **electromagnetic (EM) wave** is **transverse** — oscillating **electric and magnetic fields** at right angles to travel. They need **NO medium**, obey **c = f × λ**, and ALL travel in a vacuum at **c = 3.0 × 10⁸ m/s**!",
+     "who": "joule"
+    },
+    {
+     "id": "supernova",
+     "start": 410.621,
+     "end": 421.587,
+     "cap": "**Dr Patel:** Goodbye, supernova myth! Gamma rays do **NOT** beat radio waves across space — **radio, visible, X-rays, and gamma** all tie at **3.0 × 10⁸ m/s** in a vacuum!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ribbon",
+     "start": 421.827,
+     "end": 438.595,
+     "cap": "**Rohan:** All **seven continuous EM bands** from **longest λ / lowest f** to **shortest λ / highest f**: **Radio → Microwaves → Infrared → Visible → Ultraviolet → X-rays → Gamma rays**! Hook: **Raging Martians Invaded Venus Using X-ray Guns**!",
+     "who": "rohan"
+    },
+    {
+     "id": "trends",
+     "start": 438.835,
+     "end": 456.861,
+     "cap": "**Mole:** At constant **c**, **f** and **λ** are **inversely proportional**! Radio → Gamma: **λ shrinks**, while **frequency and energy per wave climb**. Inside **Visible**, increasing frequency is **Red, Orange, Yellow, Green, Blue, Indigo, Violet** — **Red** longest λ, **Violet** shortest!",
+     "who": "mole"
+    },
+    {
+     "id": "xraycalc",
+     "start": 457.101,
+     "end": 471.693,
+     "cap": "**Joule:** Worked **c = f × λ**: X-rays at **f = 3.0 × 10¹⁸ Hz** give **λ = (3.0 × 10⁸) ÷ (3.0 × 10¹⁸) = 1.0 × 10⁻¹⁰ m**! Check indices: **8 − 18 = −10**, NOT +10!",
+     "who": "joule"
+    },
+    {
+     "id": "satcalc",
+     "start": 471.933,
+     "end": 485.757,
+     "cap": "**Rohan:** Satellite relay: **36,000 km** up plus **36,000 km** down = **72,000 km = 7.2 × 10⁷ m**! Convert km to m first: **t = (7.2 × 10⁷) ÷ (3.0 × 10⁸) = 0.24 s**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "emuses",
+   "title": "EM uses, hazards & ionising shield",
+   "short": "Uses & dangers",
+   "card": true,
+   "start": 486.657,
+   "end": 583.869,
+   "lines": [
+    {
+     "id": "radiomicro",
+     "start": 488.457,
+     "end": 507.615,
+     "cap": "**Mole:** Non-ionising left side! **Radio waves**: **broadcasting, Wi-Fi, MRI** (no normal hazard). **Microwaves**: **ovens, satellites, mobiles** — water and fat absorb energy to heat food with **ZERO radioactivity**! High-intensity hazard: **internal heating of body tissue**.",
+     "who": "mole"
+    },
+    {
+     "id": "irvis",
+     "start": 507.855,
+     "end": 522.511,
+     "cap": "**Joule:** **Infrared (IR)**: **TV remotes** (short line-of-sight, won't pass walls), **thermal imaging, optical fibres, grills/heaters** — hazard: **skin burns**! **Visible light**: **vision, photography, optical fibres** — intense bright light can **damage the retina**!",
+     "who": "joule"
+    },
+    {
+     "id": "iondef",
+     "start": 522.751,
+     "end": 539.412,
+     "cap": "**Cell:** Past visible sits the **IONISING DANGER ZONE**! Higher frequency = **greater energy per wave**: **UV, X-rays, and gamma** are **ionising radiation** — knocking electrons off atoms, **damaging DNA**, causing **mutations and cancer**!",
+     "who": "cell"
+    },
+    {
+     "id": "uv",
+     "start": 539.652,
+     "end": 552.921,
+     "cap": "**Dr Patel:** **Ultraviolet (UV)** uses: **sterilisation, fluorescence, forged banknotes, sun lamps**. Hazards: **sunburn, skin cancer, eye damage (cataracts / snow blindness)**. Precautions: **sunscreen** and **UV-absorbing glasses**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "xgamma",
+     "start": 553.161,
+     "end": 567.647,
+     "cap": "**Joule:** **X-rays**: **medical bone imaging** and **airport security**. **Gamma rays**: **radiotherapy** (killing cancer cells), **sterilising medical kit**, **tracing tumours** — high doses are **lethal**! Safety steps: **lead shielding, lead screen, film-badge dosimeters**!",
+     "who": "joule"
+    },
+    {
+     "id": "matrix",
+     "start": 567.887,
+     "end": 582.969,
+     "cap": "**Rohan:** Hazard split locked! **Microwaves → internal heating**; **IR → skin burns**; **Visible → retina**; **UV, X-rays, Gamma → IONISING DNA damage & cancer** — shorter λ packs a stronger ionising punch!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 583.869,
+   "end": 678.553,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 585.669,
+     "end": 592.283,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 traps — lock these in to guard every Sound & EM mark!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 592.523,
+     "end": 616.117,
+     "cap": "**Joule:** **Sound & Echo:** Longitudinal C & R · Needs medium · **v = 2d ÷ t** · Two mics! **CRO & Ultra:** Height = loudness · Spacing = pitch · **ms → s** · **20 Hz–20 kHz**! **Doppler & EM:** Constant **v** · **Raging Martians Invaded Venus Using X-ray Guns** · ALL **3.0 × 10⁸ m/s**! **Dangers:** Short λ = high ionising punch (**UV, X, Gamma**)!",
+     "who": "joule"
+    },
+    {
+     "id": "t1",
+     "start": 616.357,
+     "end": 627.259,
+     "cap": "**Mole:** Trap 1: claiming sound crosses a **vacuum**, or particles **travel with the wave**! Particles oscillate about fixed rest positions; vacuums have zero particles!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 627.499,
+     "end": 636.331,
+     "cap": "**Dr Patel:** Trap 2: dropping the **factor of 2** in echoes/sonar (**v = 2d ÷ t**, **d = v t ÷ 2**) — OR dividing by 2 on **one-way** thunder!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 636.571,
+     "end": 645.616,
+     "cap": "**Joule:** Trap 3: swapping **pitch and loudness** on a CRO, or skipping **ms → s (÷ 1,000)** before **f = 1 ÷ T**!",
+     "who": "joule"
+    },
+    {
+     "id": "t4",
+     "start": 645.856,
+     "end": 653.941,
+     "cap": "**Rohan:** Trap 4: saying sound **speeds up** ahead of a moving siren! Wave speed **v** in air stays **CONSTANT** — only **λ** and **f** shift!",
+     "who": "rohan"
+    },
+    {
+     "id": "t5",
+     "start": 654.181,
+     "end": 665.04,
+     "cap": "**Dr Patel:** Trap 5: claiming **gamma is faster** than radio in a vacuum, or swapping **IR and UV** around Visible! ALL EM waves share **3.0 × 10⁸ m/s**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t6",
+     "start": 665.28,
+     "end": 677.653,
+     "cap": "**Cell:** Trap 6: calling microwave ovens **radioactive**, or **IR ionising**! Microwaves heat water; IR burns skin — ONLY **UV, X-rays, and gamma** are ionising!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 678.553,
+   "end": 827.063,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 680.353,
+     "end": 686.625,
+     "cap": "**Joule:** Five rapid Sound & EM Spectrum questions! Call out each answer before the timer ring closes!",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 686.865,
+     "end": 694.823,
+     "cap": "**Dr Patel:** Question 1: Clap **85 m** from a flat cliff; echo returns after **0.50 s**. Find the speed of sound!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a1",
+     "start": 699.063,
+     "end": 709.473,
+     "cap": "**Rohan:** Round trip = **2 × 85 = 170 m**; **v = 170 ÷ 0.50 = 340 m/s**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 709.713,
+     "end": 717.329,
+     "cap": "**Joule:** Question 2: CRO time-base is **2 ms/div**, one full wave spans **4 divisions**. What is its frequency?",
+     "who": "joule"
+    },
+    {
+     "id": "a2",
+     "start": 721.569,
+     "end": 732.919,
+     "cap": "**Rohan:** **T = 4 × 2 = 8 ms = 0.008 s**; **f = 1 ÷ 0.008 = 125 Hz**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q3",
+     "start": 733.159,
+     "end": 743.996,
+     "cap": "**Cell:** Question 3: Sonar pulse (**1,500 m/s**) returns in **0.40 s**. Find seabed depth — and state **ultrasound** frequency!",
+     "who": "cell"
+    },
+    {
+     "id": "a3",
+     "start": 748.236,
+     "end": 757.196,
+     "cap": "**Joule:** **depth = (1,500 × 0.40) ÷ 2 = 300 m**! Ultrasound is **above 20 kHz** (non-ionising)!",
+     "who": "joule"
+    },
+    {
+     "id": "q4",
+     "start": 757.436,
+     "end": 764.561,
+     "cap": "**Mole:** Question 4: List all **seven EM bands** from **lowest to highest frequency**, and state their vacuum speed!",
+     "who": "mole"
+    },
+    {
+     "id": "a4",
+     "start": 768.801,
+     "end": 778.785,
+     "cap": "**Rohan:** **Radio, Microwaves, Infrared, Visible, Ultraviolet, X-rays, Gamma** — ALL at **3.0 × 10⁸ m/s** in a vacuum!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 779.025,
+     "end": 784.529,
+     "cap": "**Dr Patel:** Question 5: Which **three EM bands** are **ionising**, and why does a **receding** siren drop pitch?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 788.769,
+     "end": 801.399,
+     "cap": "**Cell:** **UV, X-rays, and gamma** are ionising (damage DNA). A receding siren stretches wavefronts (**longer λ**) at **constant v** → **lower f**!",
+     "who": "cell"
+    },
+    {
+     "id": "outro",
+     "start": 801.639,
+     "end": 808.956,
+     "cap": "**Dr Patel:** Spot-on Sound & EM Spectrum! Open **Practise** now for Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 809.196,
+     "end": 818.753,
+     "cap": "**Joule:** Five out of five, zero echo-doubling crimes, and zero radioactive noodles! Unsealing the Lab S1 **Bell-Jar** and returning your **Spectrum Pass**, Rohan!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 818.993,
+     "end": 825.863,
+     "cap": "**Rohan:** YES! Let me blast a victory horn inside the evacuated bell-jar — wait, **zero particles, zero sound**!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 827.063
+}

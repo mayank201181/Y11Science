@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Pollination Is Not Fertilisation",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 57.079,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.829,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology Episode 12: **Reproduction**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 7.109,
+     "end": 18.736,
+     "cap": "**Rohan:** Check my desk lamp over these buried seeds, Dr Patel! Seeds need light, pollination IS fertilisation, human fertilisation happens in the uterus, and mother's blood pours into the fetus!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 19.016,
+     "end": 23.603,
+     "cap": "**Dr Patel:** Four exam mark-scheme disasters in one breath, Rohan. Unplug that lamp!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 23.883,
+     "end": 35.211,
+     "cap": "**Cell:** Freeze! **Pollination** only lands pollen on a **stigma** — **fertilisation** fuses gamete nuclei inside the **ovule**! And human fertilisation happens in the **oviduct**, NEVER the uterus!",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 35.491,
+     "end": 43.747,
+     "cap": "**Mole:** Maternal and fetal blood **NEVER mix** across the **placenta** — dissolved substances cross by **diffusion** and **active transport**!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 44.027,
+     "end": 50.533,
+     "cap": "**Joule:** And buried seeds do NOT need light! Germination runs on **W-O-W** — **Water, Oxygen, and Warmth**!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 50.813,
+     "end": 55.379,
+     "cap": "**LAB NOTES LIVE** — Episode 12: Pollination Is Not Fertilisation.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "asexual",
+   "title": "Asexual vs sexual reproduction",
+   "short": "Asexual vs sexual",
+   "card": true,
+   "start": 57.079,
+   "end": 143.4,
+   "lines": [
+    {
+     "id": "def",
+     "start": 58.879,
+     "end": 70.335,
+     "cap": "**Dr Patel:** **Asexual reproduction** uses **one parent**, **mitosis**, and zero gametes — making genetically identical **clones**, like bacterial **binary fission**, budding **yeast**, **strawberry runners**, and **potato tubers**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sex",
+     "start": 70.615,
+     "end": 85.804,
+     "cap": "**Cell:** **Sexual reproduction** fuses two **gametes** (sex cells, one per parent) into a **zygote** (fertilised egg). Each gamete is **haploid** (one chromosome set), so fusion restores the **diploid** number (two sets) with **genetic variation**!",
+     "who": "cell"
+    },
+    {
+     "id": "meio",
+     "start": 86.084,
+     "end": 100.804,
+     "cap": "**Cell:** Variation comes from **meiosis** — cell division shuffling alleles via crossing over and independent assortment. From 23 human chromosome pairs, meiosis makes over **8 million** gamete types, plus random fertilisation!",
+     "who": "cell"
+    },
+    {
+     "id": "adv",
+     "start": 101.084,
+     "end": 110.513,
+     "cap": "**Rohan:** **Asexual reproduction** is fast, needs no mate, lets all offspring reproduce, and locks in sweet high-yield crops — ideal in a **stable environment**!",
+     "who": "rohan"
+    },
+    {
+     "id": "blight",
+     "start": 110.793,
+     "end": 121.695,
+     "cap": "**Mole:** Until a new disease hits! If **blight** strikes identical potato clones, zero variation wipes out the whole field — while a nearby strawberry patch stays untouched.",
+     "who": "mole"
+    },
+    {
+     "id": "insure",
+     "start": 121.975,
+     "end": 132.279,
+     "cap": "**Dr Patel:** **Sexual reproduction** is slower, needs a mate, and only females bear offspring — yet variation lets some offspring survive new diseases or climate change by **natural selection**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hook",
+     "start": 132.559,
+     "end": 142.5,
+     "cap": "**Rohan:** **Clones lock perfection; sexual reproduction buys plague insurance!** Never list 'clones' and 'identical' as two separate exam differences — that scores one mark!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "plants",
+   "title": "Flowers, pollination & germination",
+   "short": "Flowers & seeds",
+   "card": true,
+   "start": 143.4,
+   "end": 290.511,
+   "lines": [
+    {
+     "id": "parts",
+     "start": 145.2,
+     "end": 155.952,
+     "cap": "**Dr Patel:** Male **stamen** = **anther** (makes pollen grains) on a **filament**. Female **carpel** = sticky **stigma**, **style**, **ovary**, and **ovule** (egg cell) — plus **petals** and bud-protecting **sepals**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "insect",
+     "start": 156.232,
+     "end": 169.8,
+     "cap": "**Cell:** **Insect-pollinated** flowers (buttercup, clover) have bright **petals**, **scent**, and **nectar** to attract insects. Small amounts of **sticky or spiky pollen** cling to bees, with **anthers** and sticky **stigma** **inside**!",
+     "who": "cell"
+    },
+    {
+     "id": "wind",
+     "start": 170.08,
+     "end": 182.411,
+     "cap": "**Joule:** **Wind-pollinated** flowers (grass, hazel) have tiny dull petals, no scent or nectar. Dangling **anthers** shed vast clouds of light, **smooth pollen** (offsetting wind waste), trapped by large **feathery stigmas**!",
+     "who": "joule"
+    },
+    {
+     "id": "selfx",
+     "start": 182.691,
+     "end": 194.531,
+     "cap": "**Dr Patel:** Always link feature to function! **Self-pollination** (same flower or plant) gives less variation; **cross-pollination** (different plants, same species) gives more variation — staggered ripening forces it.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tube",
+     "start": 194.811,
+     "end": 208.763,
+     "cap": "**Cell:** **Pollination** only transfers pollen from anther to stigma — **POLLINATION ≠ FERTILISATION!** Next, the pollen grain grows a **pollen tube** down the **style** using enzymes, entering the **ovule** via the **micropyle**.",
+     "who": "cell"
+    },
+    {
+     "id": "fert",
+     "start": 209.043,
+     "end": 219.837,
+     "cap": "**Cell:** The **male gamete nucleus** — NEVER the whole pollen grain! — travels down the tube and **fuses with the egg nucleus** in the ovule: **fertilisation**, forming a diploid zygote!",
+     "who": "cell"
+    },
+    {
+     "id": "fruit",
+     "start": 220.117,
+     "end": 229.611,
+     "cap": "**Mole:** The zygote divides by **mitosis** into an embryo: the **ovule becomes the seed**, the **ovary wall becomes the fruit**, and petals wither away!",
+     "who": "mole"
+    },
+    {
+     "id": "disp",
+     "start": 229.891,
+     "end": 244.12,
+     "cap": "**Rohan:** **Seed dispersal** cuts competition for **light, water, minerals, and space** and colonises new areas: **wind** (sycamore, dandelion), **animal hooks** (burdock) or **eaten fruits** (blackberry), **water** (coconut), and **explosive** pods like peas!",
+     "who": "rohan"
+    },
+    {
+     "id": "wow",
+     "start": 244.4,
+     "end": 257.925,
+     "cap": "**Joule:** **Germination** (embryo resuming growth) needs **W-O-W**: **Water** (activates enzymes, splits coat), **Oxygen** (aerobic respiration releasing **ATP**), and **Warmth** (optimum enzyme temperature).",
+     "who": "joule"
+    },
+    {
+     "id": "dark",
+     "start": 258.205,
+     "end": 273.288,
+     "cap": "**Rohan:** In our 4-tube test, Tube 1 in total **darkness** has W-O-W — and sprouts! **Light is NOT required**: **cotyledon** food reserves fuel growth until green leaves photosynthesise. Dry, oxygen-free, or cold tubes fail!",
+     "who": "rohan"
+    },
+    {
+     "id": "calc",
+     "start": 273.568,
+     "end": 289.611,
+     "cap": "**Dr Patel:** At **5 °C** enzymes work slowly; near **20 °C** germination peaks; at **40 °C** enzymes **denature** — never 'killed'! And **42 of 50** seeds sprouting = **(42 ÷ 50) × 100 = 84%**.",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "humans",
+   "title": "Human reproductive systems & gametes",
+   "short": "Human systems",
+   "card": true,
+   "start": 290.511,
+   "end": 388.696,
+   "lines": [
+    {
+     "id": "male",
+     "start": 292.311,
+     "end": 305.537,
+     "cap": "**Dr Patel:** Male system: **testes** in the cooler **scrotum** make **sperm** and **testosterone**; the **sperm duct** carries sperm past fluid-adding **glands** to form **semen**, exiting via the **urethra** (carries semen or urine, never both) in the **penis**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "female",
+     "start": 305.817,
+     "end": 320.58,
+     "cap": "**Cell:** Female system: **ovaries** make **eggs (ova)** by meiosis plus **oestrogen** and **progesterone**; ciliated **oviducts** (Fallopian tubes) waft eggs to the **uterus** (lined with **endometrium**), above the **cervix** and **vagina**.",
+     "who": "cell"
+    },
+    {
+     "id": "sperm",
+     "start": 320.86,
+     "end": 334.791,
+     "cap": "**Cell:** **Sperm**: streamlined head with **acrosome** enzymes digesting the egg's jelly coat, **haploid nucleus (23)**, midpiece packed with **mitochondria** releasing **ATP**, and a swimming **flagellum**!",
+     "who": "cell"
+    },
+    {
+     "id": "egg",
+     "start": 335.071,
+     "end": 347.465,
+     "cap": "**Mole:** **Egg**: large cell with **yolk food reserves** for the early embryo, **haploid nucleus (23)**, and a **jelly coat** that **hardens** after one sperm enters — preventing **polyspermy**!",
+     "who": "mole"
+    },
+    {
+     "id": "oviduct",
+     "start": 347.745,
+     "end": 358.348,
+     "cap": "**Dr Patel:** Exam rule: **human fertilisation happens in the OVIDUCT**, NEVER the uterus! Sperm (**23**) + egg (**23**) restores the **diploid zygote (46 chromosomes)**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "implant",
+     "start": 358.628,
+     "end": 368.036,
+     "cap": "**Rohan:** The zygote divides by **mitosis** — keeping **46**, NEVER meiosis! — into an **embryo** that **implants** in the **endometrium** **6–10 days** later!",
+     "who": "rohan"
+    },
+    {
+     "id": "puberty",
+     "start": 368.316,
+     "end": 380.519,
+     "cap": "**Cell:** At puberty, hormones drive **secondary sexual characteristics** (non-reproductive changes): **testosterone** drives deeper voice, facial and pubic hair, muscle growth, and sperm production.",
+     "who": "cell"
+    },
+    {
+     "id": "oestpub",
+     "start": 380.799,
+     "end": 387.796,
+     "cap": "**Dr Patel:** **Oestrogen** drives breast development, wider hips, pubic and underarm hair, growth of ovaries and uterus, and menstruation!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "menstrual",
+   "title": "Menstrual cycle, placenta & birth",
+   "short": "Menstrual & placenta",
+   "card": true,
+   "start": 388.696,
+   "end": 516.793,
+   "lines": [
+    {
+     "id": "days",
+     "start": 390.496,
+     "end": 404.341,
+     "cap": "**Dr Patel:** The **28-day cycle**: **Days 1–5**, **menstruation** sheds the lining. **Days 6–13**, lining thickens. **Day 14**, **ovulation** releases an egg. **Days 15–28**, lining holds — or sheds without fertilisation.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "squad",
+     "start": 404.621,
+     "end": 415.203,
+     "cap": "**Cell:** Meet the **4-Hormone Squad**: **Acronyms (FSH, LH) come from the Pituitary gland; Full Names (Oestrogen, Progesterone) come from the Ovary!**",
+     "who": "cell"
+    },
+    {
+     "id": "fsho",
+     "start": 415.483,
+     "end": 430.288,
+     "cap": "**Cell:** Pituitary **FSH** (follicle-stimulating hormone) matures an ovarian follicle and triggers **oestrogen**. **Oestrogen** thickens the lining, **inhibits FSH**, and sparks a pituitary **LH surge**!",
+     "who": "cell"
+    },
+    {
+     "id": "lhp",
+     "start": 430.568,
+     "end": 445.395,
+     "cap": "**Mole:** That **LH** (luteinising hormone) surge around Day 13–14 triggers **ovulation** and forms the **corpus luteum**, secreting **progesterone** to **maintain** the lining and **inhibit FSH and LH**!",
+     "who": "mole"
+    },
+    {
+     "id": "daymath",
+     "start": 445.675,
+     "end": 460.437,
+     "cap": "**Joule:** Exam twist: ovulation is ~**14 days BEFORE the next period**, so a **30-day** cycle ovulates on **30 − 14 = Day 16**! In pregnancy, high **progesterone** keeps inhibiting FSH/LH and pauses cycles!",
+     "who": "joule"
+    },
+    {
+     "id": "placenta",
+     "start": 460.717,
+     "end": 469.72,
+     "cap": "**Dr Patel:** The **placenta** embeds in the uterine wall, linked to the fetus by blood vessels in the **umbilical cord**. Golden rule: **maternal and fetal blood NEVER mix**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "exch",
+     "start": 470.0,
+     "end": 487.579,
+     "cap": "**Mole:** **O₂, glucose, amino acids, water, minerals, vitamins, and antibodies** pass **mother → fetus** by **diffusion and active transport**; **CO₂ and urea** pass **fetus → mother**. **Villi** give vast surface area, **thin walls** cut distance, rich blood keeps steep gradients!",
+     "who": "mole"
+    },
+    {
+     "id": "amnio",
+     "start": 487.859,
+     "end": 504.179,
+     "cap": "**Cell:** **Amniotic fluid** in the amniotic sac cushions knocks, holds temperature, and allows movement. Across **40 weeks** of **gestation**, antenatal care needs **iron** (haemoglobin), **calcium** (bones), and **folic acid** — no alcohol or smoking!",
+     "who": "cell"
+    },
+    {
+     "id": "birth",
+     "start": 504.459,
+     "end": 515.893,
+     "cap": "**Dr Patel:** At **birth (labour)**, **progesterone falls** and **oxytocin** triggers uterine contractions: the **cervix dilates**, the sac breaks, contractions push the baby out, and the placenta follows as **afterbirth**.",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "fertility",
+   "title": "Fertility, contraception & HIV/AIDS",
+   "short": "Fertility & STIs",
+   "card": true,
+   "start": 516.793,
+   "end": 597.032,
+   "lines": [
+    {
+     "id": "opposite",
+     "start": 518.593,
+     "end": 523.351,
+     "cap": "**Rohan:** Wait — how do hormones BOTH treat infertility AND prevent pregnancy in the pill?",
+     "who": "rohan"
+    },
+    {
+     "id": "lever",
+     "start": 523.631,
+     "end": 537.135,
+     "cap": "**Dr Patel:** **Fertility drugs** and **IVF** (in-vitro fertilisation) give **FSH and LH** directly to mature eggs and trigger ovulation; in IVF, eggs are fertilised outside the body and embryos placed in the uterus.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "pill",
+     "start": 537.415,
+     "end": 549.767,
+     "cap": "**Cell:** The **contraceptive pill** gives **oestrogen and/or progesterone**: high levels **inhibit FSH** and suppress the **LH surge** — so **ovulation stops** and no egg is released!",
+     "who": "cell"
+    },
+    {
+     "id": "contra",
+     "start": 550.047,
+     "end": 565.449,
+     "cap": "**Mole:** Four **contraception** groups: **natural** (abstinence, rhythm), **barrier** (**condom** or diaphragm — **condoms also block STIs**!), **chemical** (spermicides, hormonal pill/implant), and **surgical** (cutting sperm ducts or oviducts).",
+     "who": "mole"
+    },
+    {
+     "id": "hiv",
+     "start": 565.729,
+     "end": 578.636,
+     "cap": "**Dr Patel:** **STIs** include bacterial **gonorrhoea** and **HIV** (Human Immunodeficiency Virus). HIV spreads via body fluids — unprotected sex, shared needles, infected blood, or mother to child — **NEVER** casual contact!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "aids",
+     "start": 578.916,
+     "end": 596.132,
+     "cap": "**Cell:** HIV destroys **T-helper lymphocytes**, collapsing immunity into **AIDS**, where **opportunistic infections** (pneumonia, tuberculosis) become fatal. Prevent via **condoms**, clean needles, blood screening, and **antiretroviral therapy (ART)**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 597.032,
+   "end": 694.641,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 598.832,
+     "end": 603.952,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 Reproduction traps — lock them in!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 604.232,
+     "end": 621.448,
+     "cap": "**Rohan:** **Clones lock perfection; sex buys plague insurance**. **Pollen Tube → Ovule = Seed, Ovary = Fruit**. **W-O-W Germination** (Water, Oxygen, Warmth — NO light). **Acronyms = Pituitary (FSH, LH); Full Names = Ovary (Oestrogen, Progesterone)**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 621.728,
+     "end": 632.395,
+     "cap": "**Cell:** Trap 1: confusing **pollination** with **fertilisation**, or saying whole pollen fertilises the egg. The **male nucleus** travels down the **pollen tube** to fuse in the ovule!",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 632.675,
+     "end": 641.805,
+     "cap": "**Joule:** Trap 2: listing flower traits with zero function! Pair every feature with WHY — e.g. **feathery stigma** gives **large surface area** to trap airborne pollen!",
+     "who": "joule"
+    },
+    {
+     "id": "t3",
+     "start": 642.085,
+     "end": 651.792,
+     "cap": "**Rohan:** Trap 3: saying buried seeds need **light**! Germination needs ONLY **Water, Oxygen, and Warmth** — **cotyledon** food stores fuel growth underground!",
+     "who": "rohan"
+    },
+    {
+     "id": "t4",
+     "start": 652.072,
+     "end": 666.664,
+     "cap": "**Dr Patel:** Trap 4: putting human fertilisation in the uterus or dividing the zygote by meiosis! **Fertilisation = oviduct** (**23 + 23 = 46**); zygote divides by **mitosis**; **implantation = uterus**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t5",
+     "start": 666.944,
+     "end": 680.043,
+     "cap": "**Cell:** Trap 5: swapping **oestrogen** and **progesterone**, or making FSH and LH in the ovary! **Oestrogen builds**; **progesterone maintains**; **FSH and LH** are **pituitary**!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 680.323,
+     "end": 693.741,
+     "cap": "**Mole:** Trap 6: claiming **mother's blood enters the fetus**! Blood supplies **NEVER mix** — O₂, glucose, amino acids, antibodies, CO₂, and urea cross thin **villi** by diffusion and active transport!",
+     "who": "mole"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 694.641,
+   "end": 825.068,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 696.441,
+     "end": 701.881,
+     "cap": "**Rohan:** Five rapid Reproduction questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 702.161,
+     "end": 707.665,
+     "cap": "**Joule:** Question 1: Name the **three conditions** needed for germination — and why **light** is NOT required.",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 711.945,
+     "end": 720.713,
+     "cap": "**Joule:** **Water, oxygen, and a suitable warm temperature (W-O-W)** — stored food reserves fuel growth until green leaves photosynthesise!",
+     "who": "joule"
+    },
+    {
+     "id": "q2",
+     "start": 720.993,
+     "end": 727.415,
+     "cap": "**Cell:** Question 2: Contrast **pollination** and **fertilisation** — and what do the **ovule** and **ovary wall** become?",
+     "who": "cell"
+    },
+    {
+     "id": "a2",
+     "start": 731.695,
+     "end": 742.511,
+     "cap": "**Cell:** **Pollination** moves pollen from anther to stigma; **fertilisation** fuses the **male nucleus** with the egg in the ovule. **Ovule → seed**; **ovary wall → fruit**!",
+     "who": "cell"
+    },
+    {
+     "id": "q3",
+     "start": 742.791,
+     "end": 748.7,
+     "cap": "**Dr Patel:** Question 3: Where does **human fertilisation** happen, and what **diploid chromosome number** is restored?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 752.98,
+     "end": 762.196,
+     "cap": "**Rohan:** In the **oviduct** (Fallopian tube)! Two **haploid** gametes (**23 + 23**) fuse into a **diploid zygote** with **46 chromosomes**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 762.476,
+     "end": 770.455,
+     "cap": "**Cell:** Question 4: Which **pituitary** hormone triggers **ovulation** around Day 14, and which hormone **maintains** the lining afterwards?",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 774.735,
+     "end": 782.265,
+     "cap": "**Cell:** An **LH surge** triggers ovulation; **progesterone** from the **corpus luteum** maintains the uterine lining!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 782.545,
+     "end": 791.356,
+     "cap": "**Mole:** Question 5: Why is it WRONG to say mother's blood enters the fetus via the **placenta**, and which **two wastes** pass fetus → mother?",
+     "who": "mole"
+    },
+    {
+     "id": "a5",
+     "start": 795.636,
+     "end": 805.983,
+     "cap": "**Mole:** Maternal and fetal blood **NEVER mix** — exchange crosses thin villi by **diffusion and active transport**; **CO₂ and urea** pass fetus → mother!",
+     "who": "mole"
+    },
+    {
+     "id": "outro",
+     "start": 806.263,
+     "end": 812.065,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 812.345,
+     "end": 818.489,
+     "cap": "**Joule:** Five out of five, Rohan! And peek in the dark cupboard — your buried pea seeds sprouted without that desk lamp!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 818.769,
+     "end": 823.868,
+     "cap": "**Rohan:** YES! Unplug the lamp! No sunlight needed — just **Water, Oxygen, and Warmth**... W-O-W!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 825.068
+}

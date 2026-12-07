@@ -1,0 +1,528 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Current Is Never Used Up!",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 63.601,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.768,
+     "cap": "Lab S1, Singapore. Edexcel 4PH1 hits **Electricity & Circuits** — **Joule** takes the spotlight!",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.008,
+     "end": 20.253,
+     "cap": "**Rohan:** Mark my mock! Protons rub onto a rod, bulbs use up current, lamps curve from AC, parallel branches raise resistance, and a 5 A fuse fits a 1,200 W kettle!",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 20.493,
+     "end": 28.387,
+     "cap": "**Dr Patel:** Zero out of five! And unplug that frayed metal toaster — without a proper **earth wire** and **live-wire fuse**, nobody survives Period 3!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 28.627,
+     "end": 41.491,
+     "cap": "**Joule:** Shield up! Remember **1 volt = 1 joule per coulomb**! Today we master **Q = It**, **E = QV**, **V = IR**, **I–V graphs**, **sensors**, **circuits**, **P = IV**, and **mains safety**!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 41.731,
+     "end": 49.133,
+     "cap": "**Mole:** Metal rule: **delocalised electrons** carry current, while **protons** stay locked in nuclei — NEVER rubbed off by wool!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 49.373,
+     "end": 57.608,
+     "cap": "**Cell:** Biology backs safety too: **30 milliamps** through a human heart can be fatal — so **residual current devices** trip in milliseconds!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 57.848,
+     "end": 61.901,
+     "cap": "**LAB NOTES LIVE** — Episode 34: Current Is Never Used Up!",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "Charge, current, voltage & static",
+   "short": "Charge & Static",
+   "card": true,
+   "start": 63.601,
+   "end": 164.573,
+   "lines": [
+    {
+     "id": "curr",
+     "start": 65.401,
+     "end": 80.164,
+     "cap": "**Joule:** **Current** is **rate of flow of charge**: **I = Q ÷ t** (**Q = It**), in **amps (A)**, **coulombs (C)** — 1 C = 1 A for 1 s — and **seconds (s)**. Metal **delocalised electrons** flow **− to +**; **conventional current** points **+ to −**!",
+     "who": "joule"
+    },
+    {
+     "id": "neverused",
+     "start": 80.404,
+     "end": 90.111,
+     "cap": "**Dr Patel:** **CURRENT IS NEVER USED UP!** Identical current flows around a series loop. Wire an **ammeter in SERIES** (low R) and a **voltmeter in PARALLEL** (high R)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "volt",
+     "start": 90.351,
+     "end": 106.009,
+     "cap": "**Joule:** **Voltage** is **energy transferred per unit charge**: **1 V = 1 J/C**, giving **E = Q × V**! **e.m.f.** (electromotive force) is energy a source gives TO the circuit; **p.d.** (potential difference) is energy a component transfers FROM it.",
+     "who": "joule"
+    },
+    {
+     "id": "calc",
+     "start": 106.249,
+     "end": 119.092,
+     "cap": "**Rohan:** Check! **2 A** for **5 min** (**300 s**) → **Q = 2 × 300 = 600 C**. Transferring **3,600 J** → **V = 3,600 ÷ 600 = 6 V**! And **40 C × 9 V = 360 J**!",
+     "who": "rohan"
+    },
+    {
+     "id": "static",
+     "start": 119.332,
+     "end": 133.988,
+     "cap": "**Mole:** In **static electricity**, friction moves **ONLY electrons** — NEVER protons! Rub **polythene** with **wool**: electrons jump **cloth → rod** (rod **−**, cloth **+**). **Like repels; unlike attracts!**",
+     "who": "mole"
+    },
+    {
+     "id": "fields",
+     "start": 134.228,
+     "end": 147.284,
+     "cap": "**Dr Patel:** Charged objects create an **electric field** (a region where charges feel a force; lines **+ to −**, closer = stronger) and attract **neutral** paper by **induction** — pushing like charges far, pulling unlike nearer!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "uses",
+     "start": 147.524,
+     "end": 163.673,
+     "cap": "**Joule:** **Uses**: **spray painting** (**+** droplets repel into even mist and hug the **−** metal frame), **inkjet printers**, **photocopiers**, **smoke precipitators**! **Danger**: refuelling **sparks** ignite fuel vapour — stopped by **earthing** to ground!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "ivgraphs",
+   "title": "Ohm's law, I–V graphs & sensors",
+   "short": "I–V & Sensors",
+   "card": true,
+   "start": 164.573,
+   "end": 271.092,
+   "lines": [
+    {
+     "id": "ohm",
+     "start": 166.373,
+     "end": 185.189,
+     "cap": "**Joule:** **Resistance (R)** is opposition to current, in **ohms (Ω)**: **R = V ÷ I** (**V = IR**). **Ohm's Law**: current is **directly proportional** to p.d. **at constant temperature**! Longer wire → **higher R**; wider cross-sectional area → **lower R**.",
+     "who": "joule"
+    },
+    {
+     "id": "resistor",
+     "start": 185.429,
+     "end": 198.443,
+     "cap": "**Dr Patel:** Three **I–V graphs**! First, a **fixed resistor** (an **ohmic conductor**, constant R at constant T): a **straight line through the origin** because **I ∝ V** and gradient **1 ÷ R** stays constant.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "lamp",
+     "start": 198.683,
+     "end": 214.64,
+     "cap": "**Mole:** Second, a **filament lamp**: a symmetric **S-curve that flattens**! Higher current heats the tungsten → positive **ions vibrate more vigorously** → electrons **collide more frequently** → **resistance INCREASES**! Temperature — NEVER alternating current!",
+     "who": "mole"
+    },
+    {
+     "id": "diode",
+     "start": 214.88,
+     "end": 227.787,
+     "cap": "**Joule:** Third, a **diode** — a one-way component conducting in the **forward direction only**! Reverse bias gives **zero** current; forward bias shoots steeply upward past silicon's **0.6–0.7 V** threshold!",
+     "who": "joule"
+    },
+    {
+     "id": "ldr",
+     "start": 228.027,
+     "end": 240.933,
+     "cap": "**Rohan:** Two non-ohmic sensors! A **light-dependent resistor (LDR)** has **LOW resistance in bright light** and **HIGH resistance in the dark** — light frees charge carriers! Used in **street lights** and security lamps.",
+     "who": "rohan"
+    },
+    {
+     "id": "therm",
+     "start": 241.173,
+     "end": 252.416,
+     "cap": "**Dr Patel:** An **NTC thermistor** (heat-sensitive resistor) has **LOW resistance when hot** and **HIGH resistance when cold** — **OPPOSITE** to a filament lamp! Used in **thermostats**, **fire alarms**, and cooling fans.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "divider",
+     "start": 252.656,
+     "end": 270.192,
+     "cap": "**Joule:** In a **potential divider** (series resistors sharing V), **V_out = V_s × R₂ ÷ (R₁ + R₂)**! Across **6 V**, thermistor (**2,000 Ω** cold) + **1,000 Ω** fixed gives **V_fixed = 2 V**; warm (**500 Ω**) gives **4 V** — triggering a cooling fan!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "circuits",
+   "title": "Series vs parallel circuits",
+   "short": "Series & Parallel",
+   "card": true,
+   "start": 271.092,
+   "end": 353.824,
+   "lines": [
+    {
+     "id": "serrule",
+     "start": 272.892,
+     "end": 284.775,
+     "cap": "**Dr Patel:** **Series circuits** share **one loop**: **same current everywhere** (**I = I₁ = I₂**), **p.d.s add** (**V_T = V₁ + V₂**), **resistances add** (**R_T = R₁ + R₂**). Adding a series resistor raises **R_T** and cuts current!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sercalc",
+     "start": 285.015,
+     "end": 296.812,
+     "cap": "**Rohan:** **6 Ω** + **4 Ω** across **20 V**: NEVER divide 20 V by one resistor! **R_T = 10 Ω** → **I = 20 ÷ 10 = 2 A** → **V₁ = 12 V**, **V₂ = 8 V** (**12 + 8 = 20 V**!).",
+     "who": "rohan"
+    },
+    {
+     "id": "parrule",
+     "start": 297.052,
+     "end": 307.676,
+     "cap": "**Joule:** **Parallel circuits** use **separate branches** across the same nodes: **same p.d. across each branch** (**V = V₁ = V₂**), **branch currents add** (**I_T = I₁ + I₂**), and **R_T < smallest branch**!",
+     "who": "joule"
+    },
+    {
+     "id": "pardrop",
+     "start": 307.916,
+     "end": 319.521,
+     "cap": "**Dr Patel:** Adding a parallel branch **DECREASES total R** — like opening a **second checkout lane**! Extra paths raise supply current: **1 ÷ R_T = 1 ÷ R₁ + 1 ÷ R₂**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "parcalc",
+     "start": 319.761,
+     "end": 332.412,
+     "cap": "**Joule:** **6 Ω** and **3 Ω** in parallel across **12 V**: **I₁ = 2 A**, **I₂ = 4 A**, **I_T = 6 A**! Check: **R_T = (6 × 3) ÷ (6 + 3) = 2 Ω** (< 3 Ω!), **12 ÷ 2 = 6 A**!",
+     "who": "joule"
+    },
+    {
+     "id": "vans",
+     "start": 332.652,
+     "end": 347.244,
+     "cap": "**Cell:** Coulombs act like **delivery vans** carrying joule parcels: series splits one van's load, while **parallel home wiring** gives every light full **230 V** and independent switches — if one bulb blows, others stay lit!",
+     "who": "cell"
+    },
+    {
+     "id": "meters",
+     "start": 347.484,
+     "end": 352.924,
+     "cap": "**Rohan:** Lock the probes: **ammeter in SERIES**, **voltmeter in PARALLEL** — and **CURRENT IS NEVER USED UP**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Electrical power, energy & bills",
+   "short": "Power & Bills",
+   "card": true,
+   "start": 353.824,
+   "end": 438.492,
+   "lines": [
+    {
+     "id": "pform",
+     "start": 355.624,
+     "end": 368.232,
+     "cap": "**Joule:** **Electrical power** is rate of energy transfer: **P = I × V**, in **watts (1 W = 1 J/s)**. Plugging in **V = IR** gives **P = I²R** (no V needed) and **P = V² ÷ R** (no I needed)!",
+     "who": "joule"
+    },
+    {
+     "id": "pcalc",
+     "start": 368.472,
+     "end": 381.379,
+     "cap": "**Rohan:** Match your knowns! **4 Ω** carrying **3 A**: **P = I²R = 3² × 4 = 9 × 4 = 36 W**. **12 V** across **8 Ω**: **P = V² ÷ R = 144 ÷ 8 = 18 W**!",
+     "who": "rohan"
+    },
+    {
+     "id": "eform",
+     "start": 381.619,
+     "end": 391.795,
+     "cap": "**Dr Patel:** Link the whole **Formula Hub**: substitute **Q = It** into **E = QV** to get **E = I × V × t = P × t**, in **joules (J)** with time **t** in **seconds**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ecalc",
+     "start": 392.035,
+     "end": 405.091,
+     "cap": "**Joule:** A **60 W** lamp uses **60 J per second**. Over **1 hour** (**3,600 s**): **E = 60 × 3,600 = 216,000 J**! Always convert to seconds for joules!",
+     "who": "joule"
+    },
+    {
+     "id": "kwh",
+     "start": 405.331,
+     "end": 420.243,
+     "cap": "**Mole:** Home bills use the **kilowatt-hour (kWh)** — energy used by **1 kW** for **1 hour**: **1 kWh = 3,600,000 J (3.6 MJ)**! **Cost = Power (kW) × Time (h) × Price per kWh**.",
+     "who": "mole"
+    },
+    {
+     "id": "bill",
+     "start": 420.483,
+     "end": 437.592,
+     "cap": "**Rohan:** **500 W** (**0.5 kW**) for **2 h** at **$0.30/kWh** = **1 kWh → $0.30**! **2 kW** kettle for **5 min** (**5 ÷ 60 h**) at **$0.28/kWh** = **1/6 kWh ≈ 5 cents**! Convert **W → kW** and **min → h**!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "title": "Mains electricity, plugs & safety",
+   "short": "Mains & Safety",
+   "card": true,
+   "start": 438.492,
+   "end": 534.173,
+   "lines": [
+    {
+     "id": "acdc",
+     "start": 440.292,
+     "end": 456.527,
+     "cap": "**Joule:** **Direct current (d.c.)** flows **one way only** (cells, batteries). **Alternating current (a.c.)** repeatedly **reverses direction** (generators, mains). UK and Singapore mains are **230 V a.c. at 50 Hz** — easy to step up or down with transformers!",
+     "who": "joule"
+    },
+    {
+     "id": "plug",
+     "start": 456.767,
+     "end": 469.033,
+     "cap": "**Dr Patel:** Inside a **UK 3-pin plug**: **Live (brown)** at bottom right carries **230 V**; **Neutral (blue)** at bottom left returns at **~0 V**; **Earth (green/yellow)** at top links a **metal case** to ground (**0 V**)!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "livefuse",
+     "start": 469.273,
+     "end": 478.831,
+     "cap": "**Joule:** A **fuse** is a thin wire melting on excess current. Both **fuse and switch go in the LIVE wire** — NEVER neutral — isolating lethal **230 V** when blown!",
+     "who": "joule"
+    },
+    {
+     "id": "fuserate",
+     "start": 479.071,
+     "end": 490.996,
+     "cap": "**Rohan:** Pick a fuse **just ABOVE** normal current (**3 A, 5 A, 13 A**): **1,200 W** kettle at **230 V** draws **I = 1,200 ÷ 230 ≈ 5.2 A** → **5 A** blows, so fit **13 A**!",
+     "who": "rohan"
+    },
+    {
+     "id": "earthchain",
+     "start": 491.236,
+     "end": 503.929,
+     "cap": "**Dr Patel:** 4-mark **Earth + Fuse Fault Chain**: frayed **live touches metal case** → huge **surge current** flows down low-resistance **earth wire** to ground → **melts thin fuse in live wire** → breaks circuit → safe!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "doubleins",
+     "start": 504.169,
+     "end": 516.479,
+     "cap": "**Mole:** Plastic hair dryers use **double insulation** (Class II, **double-square symbol**): **two insulating layers** around live parts mean the casing **cannot become live** — so **NO earth wire is needed**!",
+     "who": "mole"
+    },
+    {
+     "id": "breakers",
+     "start": 516.719,
+     "end": 533.273,
+     "cap": "**Cell:** A **circuit breaker** trips electromagnetically on overcurrent and **can be reset**. A **residual current device (RCD)** detects tiny **30 mA** live-neutral leaks through a person and cuts power in **milliseconds** — far faster than a fuse!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 534.173,
+   "end": 623.076,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 535.973,
+     "end": 542.587,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4PH1 electricity traps — lock these in to protect every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 542.827,
+     "end": 560.683,
+     "cap": "**Rohan:** **1 V = 1 J/C (E = QV)**, **Q = It**, **V = IR**, **P = IV** — **Current is NEVER used up!** **Hotter → Thermistor R ↓ → I ↑ → V_fixed ↑**! **Live hits Metal → Earth Surge → Fuse Melts!** Static: **ONLY electrons move**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 560.923,
+     "end": 568.624,
+     "cap": "**Mole:** Trap 1: saying **protons** rub off a rod! **ONLY electrons transfer** by friction — protons stay locked in nuclei!",
+     "who": "mole"
+    },
+    {
+     "id": "t2",
+     "start": 568.864,
+     "end": 576.181,
+     "cap": "**Joule:** Trap 2: claiming bulbs **use up current**! Current is **identical everywhere in series** — **Ammeter in SERIES**, **Voltmeter in PARALLEL**!",
+     "who": "joule"
+    },
+    {
+     "id": "t3",
+     "start": 576.421,
+     "end": 585.637,
+     "cap": "**Dr Patel:** Trap 3: blaming a **filament lamp's curve** on AC! Hotter filament → ions vibrate more → more collisions → **resistance INCREASES**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t4",
+     "start": 585.877,
+     "end": 597.611,
+     "cap": "**Joule:** Trap 4: thinking a **parallel branch raises R**, or dividing supply **V** by one series resistor! Parallel paths **LOWER R**; in series, **add R₁ + R₂ first**!",
+     "who": "joule"
+    },
+    {
+     "id": "t5",
+     "start": 597.851,
+     "end": 609.733,
+     "cap": "**Rohan:** Trap 5: picking a **5 A fuse** for a **1,200 W** kettle (**5.2 A**!), or wiring a fuse in **neutral**! Fit **13 A** in **LIVE**; double-insulated plastic needs **NO earth**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 609.973,
+     "end": 622.176,
+     "cap": "**Cell:** Trap 6: leaving **minutes** in **Q = It** or **E = Pt**, or forgetting **W → kW**! Use **seconds** for C and J; **kW × hours** for **kWh**!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 623.076,
+   "end": 753.388,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 624.876,
+     "end": 632.193,
+     "cap": "**Joule:** Five rapid Electricity & Circuits questions! Call out each answer — with SI units — before the timer ring closes.",
+     "who": "joule"
+    },
+    {
+     "id": "q1",
+     "start": 632.433,
+     "end": 637.873,
+     "cap": "**Joule:** Question 1: A current of **2 A** flows for **5 minutes**. How much charge flows — with units?",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 642.113,
+     "end": 650.284,
+     "cap": "**Rohan:** **600 C**! **5 × 60 = 300 s**, then **Q = I × t = 2 × 300 = 600 coulombs**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q2",
+     "start": 650.524,
+     "end": 656.433,
+     "cap": "**Mole:** Question 2: Why does a **filament lamp's I–V graph** curve and flatten at higher voltage?",
+     "who": "mole"
+    },
+    {
+     "id": "a2",
+     "start": 660.673,
+     "end": 668.993,
+     "cap": "**Mole:** Higher current heats the filament → **ions vibrate more** → electrons **collide more often** → **resistance INCREASES**!",
+     "who": "mole"
+    },
+    {
+     "id": "q3",
+     "start": 669.233,
+     "end": 675.505,
+     "cap": "**Dr Patel:** Question 3: A **6 Ω** and **3 Ω** resistor sit in **parallel** across **12 V**. Total battery current?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 679.745,
+     "end": 687.937,
+     "cap": "**Joule:** **6 A**! **I₁ = 12 ÷ 6 = 2 A**, **I₂ = 12 ÷ 3 = 4 A**, total **6 A** (**R_T = 2 Ω < 3 Ω**)!",
+     "who": "joule"
+    },
+    {
+     "id": "q4",
+     "start": 688.177,
+     "end": 695.964,
+     "cap": "**Dr Patel:** Question 4: A **1,200 W** kettle runs on **230 V** mains. Pick **3 A, 5 A, or 13 A** fuse — and which wire?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a4",
+     "start": 700.204,
+     "end": 711.105,
+     "cap": "**Rohan:** **13 A in the LIVE wire**! **1,200 ÷ 230 ≈ 5.2 A** blows 5 A; live wire isolates **230 V**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q5",
+     "start": 711.345,
+     "end": 718.044,
+     "cap": "**Cell:** Question 5: A **polythene rod** rubbed with **wool** turns **negative**. Which particles moved, and which way?",
+     "who": "cell"
+    },
+    {
+     "id": "a5",
+     "start": 722.284,
+     "end": 727.959,
+     "cap": "**Mole:** **Electrons ONLY** moved **from woollen cloth to polythene rod** — protons NEVER move!",
+     "who": "mole"
+    },
+    {
+     "id": "outro",
+     "start": 728.199,
+     "end": 734.001,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 734.241,
+     "end": 741.943,
+     "cap": "**Dr Patel:** Five out of five, Rohan! Here is your toaster back — fresh **13 A fuse in the live wire** and **green-and-yellow earth wire** bolted tight.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting2",
+     "start": 742.183,
+     "end": 752.188,
+     "cap": "**Rohan:** YES! Live brown, neutral blue, earth striped — wait, why is my hair standing up from that polythene rod?! Relax, **electrons only** — zero rogue protons!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 753.388
+}

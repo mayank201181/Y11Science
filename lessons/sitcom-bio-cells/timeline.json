@@ -1,0 +1,591 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "No Nucleus, No Entry",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.412,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.96,
+     "cap": "Lab S1, Singapore. Edexcel 4BI1 Biology begins with **Cell Structure & Organisation**.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 8.24,
+     "end": 17.349,
+     "cap": "**Rohan:** Check my flashcard, Dr Patel! All cells have a nucleus, mitochondria make energy, and bacteria have cellulose walls. Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 17.629,
+     "end": 22.536,
+     "cap": "**Dr Patel:** Three red-pen errors in one sentence, Rohan. Half your marks gone before page two.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cell1",
+     "start": 22.816,
+     "end": 32.885,
+     "cap": "**Cell:** Freeze at my **selectively permeable** velvet rope! Mitochondria NEVER make energy — they **release** energy as **ATP** by **aerobic respiration**!",
+     "who": "cell"
+    },
+    {
+     "id": "cell2",
+     "start": 33.165,
+     "end": 41.08,
+     "cap": "**Cell:** Bacteria are **prokaryotes** — zero nucleus! Even mature mammal red blood cells lose their nucleus for extra haemoglobin.",
+     "who": "cell"
+    },
+    {
+     "id": "mole1",
+     "start": 41.36,
+     "end": 48.613,
+     "cap": "**Mole:** Plant walls are **cellulose**, bacterial walls are **murein**, and fungal walls are **chitin** — three different polymers!",
+     "who": "mole"
+    },
+    {
+     "id": "joule1",
+     "start": 48.893,
+     "end": 55.656,
+     "cap": "**Joule:** Divide millimetres by micrometres without converting first and your magnification is out by a factor of a **thousand**!",
+     "who": "joule"
+    },
+    {
+     "id": "title",
+     "start": 55.936,
+     "end": 59.712,
+     "cap": "**LAB NOTES LIVE** — Episode 1: No Nucleus, No Entry.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "organelles",
+   "title": "Animal, plant & bacterial cells",
+   "short": "Cell blueprints",
+   "card": true,
+   "start": 61.412,
+   "end": 184.84,
+   "lines": [
+    {
+     "id": "euk",
+     "start": 63.212,
+     "end": 70.828,
+     "cap": "**Dr Patel:** An **organelle** is a specialised structure inside a cell. Animal and plant cells are **eukaryotes** — they have a true membrane-bound **nucleus**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "shared",
+     "start": 71.108,
+     "end": 86.148,
+     "cap": "**Cell:** Animal and plant cells share five core parts. The **nucleus**, inside a double nuclear envelope, holds DNA chromosomes and controls cell activities. **Cytoplasm** is the jelly-like fluid where reactions occur.",
+     "who": "cell"
+    },
+    {
+     "id": "memb",
+     "start": 86.428,
+     "end": 94.705,
+     "cap": "**Cell:** The **cell membrane** is **selectively permeable**, or partially permeable — controlling what enters and leaves. Never claim it supports the cell!",
+     "who": "cell"
+    },
+    {
+     "id": "mito",
+     "start": 94.985,
+     "end": 108.553,
+     "cap": "**Cell:** **Mitochondria** carry out **aerobic respiration**, releasing energy as **ATP** from glucose and oxygen. Folded inner membranes called **cristae** increase surface area for ATP enzymes.",
+     "who": "cell"
+    },
+    {
+     "id": "ribo",
+     "start": 108.833,
+     "end": 120.183,
+     "cap": "**Rohan:** **Ribosomes** are tiny structures with no membrane, free in cytoplasm or on endoplasmic reticulum, doing **protein synthesis** by translating mRNA!",
+     "who": "rohan"
+    },
+    {
+     "id": "ccv",
+     "start": 120.463,
+     "end": 129.679,
+     "cap": "**Dr Patel:** Plant cells add three extra structures — **C-C-V**: a rigid **cellulose cell wall**, **chloroplasts**, and a **permanent sap vacuole**. Animal cells lack all three.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "plant",
+     "start": 129.959,
+     "end": 140.007,
+     "cap": "**Cell:** The freely permeable **cellulose cell wall** gives support and stops bursting when water fills the **sap vacuole**, bounded by the **tonoplast**, keeping cells **turgid**.",
+     "who": "cell"
+    },
+    {
+     "id": "chloro",
+     "start": 140.287,
+     "end": 150.911,
+     "cap": "**Mole:** **Chloroplasts** hold green **chlorophyll** and **thylakoid** membranes for **photosynthesis** — though underground root cells get no light, so they have zero chloroplasts!",
+     "who": "mole"
+    },
+    {
+     "id": "bact",
+     "start": 151.191,
+     "end": 171.671,
+     "cap": "**Dr Patel:** **Bacteria** are **prokaryotes** — before nucleus. No nucleus, mitochondria, or chloroplasts! They have free **circular DNA**, extra DNA rings called **plasmids** (often carrying antibiotic-resistance genes), a **murein** (peptidoglycan) wall, smaller **70S ribosomes** versus eukaryotic **80S**, plus often a **capsule** and **flagellum**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "all3",
+     "start": 171.951,
+     "end": 183.94,
+     "cap": "**Rohan:** So **ALL** cells — animal, plant, and bacterial — share **cell membrane, cytoplasm, and ribosomes**! And antibiotics hit bacterial walls or 70S ribosomes without harming our cells!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "specialised",
+   "title": "Specialised cells & stem cells",
+   "short": "Specialised cells",
+   "card": true,
+   "start": 184.84,
+   "end": 300.969,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 186.64,
+     "end": 193.936,
+     "cap": "**Dr Patel:** A **specialised cell** has a modified structure adapted for one job. On every exam question, link **structure to function**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "rbc",
+     "start": 194.216,
+     "end": 207.016,
+     "cap": "**Cell:** The **red blood cell**: its **biconcave disc** shape maximises surface area for oxygen diffusion, **no nucleus** leaves more space for **haemoglobin**, and its flexible membrane squeezes through capillaries.",
+     "who": "cell"
+    },
+    {
+     "id": "cilia",
+     "start": 207.296,
+     "end": 217.536,
+     "cap": "**Cell:** The **ciliated epithelial cell** in airways uses beating hair-like **cilia** — powered by many **mitochondria** — to sweep mucus and trapped pathogens up from the lungs.",
+     "who": "cell"
+    },
+    {
+     "id": "gamete",
+     "start": 217.816,
+     "end": 231.0,
+     "cap": "**Rohan:** A **sperm cell** has a streamlined head, a pointed **acrosome** with enzymes to digest the egg's jelly coat (**zona pellucida**), a midpiece full of **mitochondria** — NEVER chloroplasts — and a swimming **flagellum**!",
+     "who": "rohan"
+    },
+    {
+     "id": "eggnerve",
+     "start": 231.28,
+     "end": 242.864,
+     "cap": "**Dr Patel:** The **egg cell** is large with yolk nutrients, many mitochondria, and a jelly coat blocking extra sperm. A **nerve cell** (neurone) has a long **axon**, insulating **myelin sheath**, and many **dendrites**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "plantsp",
+     "start": 243.144,
+     "end": 254.536,
+     "cap": "**Cell:** A **root hair cell** grows a long extension for huge surface area — plus a thin wall — to absorb water by osmosis and minerals by active transport, with zero chloroplasts.",
+     "who": "cell"
+    },
+    {
+     "id": "palxyl",
+     "start": 254.816,
+     "end": 271.157,
+     "cap": "**Mole:** Upper-leaf **palisade mesophyll cells** are tall columns packed with chloroplasts for light capture. **Xylem vessels** are **dead, hollow tubes** — no cytoplasm, nucleus, or cross-walls — strengthened with waterproof **lignin** for passive upward water flow!",
+     "who": "mole"
+    },
+    {
+     "id": "stem",
+     "start": 271.437,
+     "end": 281.251,
+     "cap": "**Dr Patel:** Every specialised cell begins as a **stem cell** — an unspecialised cell that can **divide repeatedly** by mitosis and **differentiate** by switching specific genes on and off.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "stemcmp",
+     "start": 281.531,
+     "end": 300.069,
+     "cap": "**Rohan:** **Embryonic stem cells** form any cell type; **adult stem cells** like **bone marrow** form limited blood cells; plant **meristems** at root and shoot tips divide all life. Evaluating medical uses (leukaemia, diabetes, paralysis): give one clinical benefit, one risk like **immune rejection** or tumours, and one ethical point!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "organisation",
+   "title": "Organisation & variety of life",
+   "short": "Organisation & life",
+   "card": true,
+   "start": 300.969,
+   "end": 405.277,
+   "lines": [
+    {
+     "id": "ladder",
+     "start": 302.769,
+     "end": 309.937,
+     "cap": "**Dr Patel:** Complex life stacks in six levels — **O-C-T-O-OS-O**: **organelle**, **cell**, **tissue**, **organ**, **organ system**, **organism**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "tissorg",
+     "start": 310.217,
+     "end": 324.127,
+     "cap": "**Cell:** Separate tissue from organ! A **tissue** is a group of **similar** cells, like muscle or xylem. An **organ** contains **two or more different tissues** — like the heart, or a **leaf** built from epidermis, mesophyll, xylem, and phloem!",
+     "who": "cell"
+    },
+    {
+     "id": "sys",
+     "start": 324.407,
+     "end": 332.151,
+     "cap": "**Rohan:** Organs team up into an **organ system** — like the circulatory system or plant shoot system — building the complete **organism**.",
+     "who": "rohan"
+    },
+    {
+     "id": "mrs",
+     "start": 332.431,
+     "end": 347.919,
+     "cap": "**Dr Patel:** Eight life processes define living things — Edexcel **MRS C GREN**: Movement, Respiration, Sensitivity, **Control** (homeostasis), Growth, Reproduction, **Excretion** of toxic metabolic waste like carbon dioxide and urea — not faeces — and Nutrition.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "euk4",
+     "start": 348.199,
+     "end": 361.212,
+     "cap": "**Cell:** Four **eukaryote** groups: **Plants** (cellulose walls, chloroplasts, store **starch** or sucrose — maize, pea) and **Animals** (no walls, nervous system, store **glycogen** — humans, mosquitoes).",
+     "who": "cell"
+    },
+    {
+     "id": "fungi",
+     "start": 361.492,
+     "end": 378.345,
+     "cap": "**Mole:** **Fungi** — **yeast** or bread mould **Mucor** with multinucleate **hyphae** forming a **mycelium** — have **chitin** walls, no chloroplasts, store **glycogen** NOT starch, and use **saprotrophic nutrition**, secreting **extracellular enzymes** and absorbing soluble products!",
+     "who": "mole"
+    },
+    {
+     "id": "proto",
+     "start": 378.625,
+     "end": 386.689,
+     "cap": "**Cell:** Mostly single-celled **protoctists**: **Amoeba** is animal-like, **Chlorella** has chloroplasts, and **Plasmodium** causes **malaria**.",
+     "who": "cell"
+    },
+    {
+     "id": "prokvir",
+     "start": 386.969,
+     "end": 404.377,
+     "cap": "**Dr Patel:** Named **bacteria** are rod-shaped **Lactobacillus bulgaricus** (yoghurt) and spherical **Pneumococcus** (pneumonia). **Viruses** — **Tobacco Mosaic Virus**, **influenza**, **HIV** — are **non-living particles**: protein **capsid** around DNA or RNA hijacking host cells, so antibiotics fail!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "magnification",
+   "title": "Magnification, units & resolution",
+   "short": "Magnification & µm",
+   "card": true,
+   "start": 405.277,
+   "end": 528.7,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 407.077,
+     "end": 420.709,
+     "cap": "**Joule:** SI-unit check! A **micrometre** (µm) is one thousandth of a millimetre; a **nanometre** (nm) is one thousandth of a micrometre: **1 mm = 1,000 µm**, **1 µm = 1,000 nm**.",
+     "who": "joule"
+    },
+    {
+     "id": "tri",
+     "start": 420.989,
+     "end": 432.531,
+     "cap": "**Joule:** Formula triangle: **I** (Image size) on top, **A × M** (Actual size times Magnification) below. So **M = I ÷ A**, and **A = I ÷ M**.",
+     "who": "joule"
+    },
+    {
+     "id": "rule",
+     "start": 432.811,
+     "end": 441.067,
+     "cap": "**Dr Patel:** Golden rule: Image size and Actual size MUST share the **SAME unit** before dividing. Magnification is unitless — write **×400**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ex1",
+     "start": 441.347,
+     "end": 455.939,
+     "cap": "**Rohan:** Example one: a cell drawing is **24 mm** long at **×400**. Actual size = **24 mm ÷ 400 = 0.06 mm**. Times **1,000** gives **60 µm**!",
+     "who": "rohan"
+    },
+    {
+     "id": "ex2",
+     "start": 456.219,
+     "end": 473.819,
+     "cap": "**Joule:** Example two — the unit trap! A bacterium measures **15 mm** in a photo and **3 µm** in real life. Multiply **15 by 1,000** to get **15,000 µm**, then divide **15,000 by 3 = ×5,000**! Skip converting and you get 5 — a thousand times too small!",
+     "who": "joule"
+    },
+    {
+     "id": "scale",
+     "start": 474.099,
+     "end": 490.504,
+     "cap": "**Dr Patel:** Same for **45 mm** at **×750**: **45,000 µm ÷ 750 = 60 µm**. For a **scale bar**, measure its length in mm, convert to match its real length — say **10 µm** — and divide!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "total",
+     "start": 490.784,
+     "end": 504.352,
+     "cap": "**Rohan:** Microscope **total magnification = eyepiece × objective**. A **×10** eyepiece with **×4**, **×10**, or **×40** objectives gives **×40**, **×100**, and **×400**!",
+     "who": "rohan"
+    },
+    {
+     "id": "res",
+     "start": 504.632,
+     "end": 527.8,
+     "cap": "**Cell:** **Magnification** is how many times larger an image looks; **resolution** is the smallest gap between two points still seen as separate. Visible light (**400–700 nm** wavelength) caps light microscopes near **200 nm** — magnifying more just blurs. **Electron microscopes** use shorter wavelengths, revealing **25 nm ribosomes** and cristae!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "microscope",
+   "title": "Using a light microscope safely",
+   "short": "Microscope skills",
+   "card": true,
+   "start": 528.7,
+   "end": 598.189,
+   "lines": [
+    {
+     "id": "parts",
+     "start": 530.5,
+     "end": 542.319,
+     "cap": "**Dr Patel:** Light microscope parts: **eyepiece lens** (×10), turret of **objective lenses** (×4, ×10, ×40), **stage** with clips over a light hole, **light source**, and **coarse and fine focus knobs**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "slide",
+     "start": 542.599,
+     "end": 554.993,
+     "cap": "**Cell:** Temporary slide: place a thin layer — onion epidermis or cheek cells — on glass, and add **stain** (**iodine** for plants, **methylene blue** for animals) for **contrast** so the nucleus appears.",
+     "who": "cell"
+    },
+    {
+     "id": "cover",
+     "start": 555.273,
+     "end": 561.46,
+     "cap": "**Mole:** Lower the **coverslip gently at an angle** with a mounted needle to avoid trapping **air bubbles**.",
+     "who": "mole"
+    },
+    {
+     "id": "crack",
+     "start": 561.74,
+     "end": 569.591,
+     "cap": "**Rohan:** Easy! Clip slide, swing straight to **×40**, look down the eyepiece, crank coarse focus UP — **CRACK!** Wait... got spare coverslips?",
+     "who": "rohan"
+    },
+    {
+     "id": "focus",
+     "start": 569.871,
+     "end": 581.817,
+     "cap": "**Dr Patel:** Two classic errors! Start on **lowest-power objective (×4)** for the widest field of view. Watch **from the side** while racking lens and slide close with **coarse focus**, then look down the eyepiece and move them **apart**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "fine",
+     "start": 582.097,
+     "end": 585.937,
+     "cap": "**Dr Patel:** Once centred, switch to higher power and touch **ONLY the fine focus knob**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "draw",
+     "start": 586.217,
+     "end": 597.289,
+     "cap": "**Cell:** **Biological drawing** rules: sharp pencil, unbroken lines, **no shading**, draw what you see filling the space, plus title, magnification, and **ruled non-crossing labels**.",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 598.189,
+   "end": 681.377,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 599.989,
+     "end": 604.789,
+     "cap": "**Dr Patel:** Four memory hooks and six examiner traps — lock these in and guard every mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 605.069,
+     "end": 617.869,
+     "cap": "**Rohan:** **C-C-V** (Cellulose wall, Chloroplasts, Vacuole). **O-C-T-O-OS-O** (Organelle to Organism). **MRS C GREN** (keep C for Control!). And **I = A × M** with matched units!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 618.149,
+     "end": 627.109,
+     "cap": "**Cell:** Trap 1: saying mitochondria **make** or **store** energy. Zero marks! They **release energy as ATP** by **aerobic respiration**.",
+     "who": "cell"
+    },
+    {
+     "id": "t2",
+     "start": 627.389,
+     "end": 635.24,
+     "cap": "**Dr Patel:** Trap 2: giving **bacteria** a nucleus or cellulose wall! Prokaryotes have free circular DNA, **plasmids**, and a **murein** wall.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 635.52,
+     "end": 646.229,
+     "cap": "**Mole:** Trap 3: saying **Mucor** stores starch or eats bread! Fungi have **chitin** walls, store **glycogen**, and feed saprotrophically via **extracellular enzymes**.",
+     "who": "mole"
+    },
+    {
+     "id": "t4",
+     "start": 646.509,
+     "end": 656.365,
+     "cap": "**Cell:** Trap 4: swapping **cell wall** and **cell membrane**. The cellulose wall supports and stops bursting; the selectively permeable membrane controls transport.",
+     "who": "cell"
+    },
+    {
+     "id": "t5",
+     "start": 656.645,
+     "end": 667.867,
+     "cap": "**Rohan:** Trap 5: calling similar cells an **organ** — that is a **tissue**; an organ has two or more tissues, like a leaf! And red blood cells lose nuclei for **haemoglobin space**, not division.",
+     "who": "rohan"
+    },
+    {
+     "id": "t6",
+     "start": 668.147,
+     "end": 680.477,
+     "cap": "**Joule:** Trap 6: dividing mm by µm without multiplying by **1,000** first, dropping units, or blaming magnification instead of **resolution** for unseen 25 nm ribosomes!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 681.377,
+   "end": 807.687,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 683.177,
+     "end": 688.852,
+     "cap": "**Rohan:** Five rapid Cell Biology questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 689.132,
+     "end": 694.743,
+     "cap": "**Cell:** Question 1: Name the three structures found in a plant cell that are absent from an animal cell.",
+     "who": "cell"
+    },
+    {
+     "id": "a1",
+     "start": 699.023,
+     "end": 703.951,
+     "cap": "**Cell:** **Cellulose cell wall, chloroplasts, and a permanent sap vacuole** — **C-C-V**!",
+     "who": "cell"
+    },
+    {
+     "id": "q2",
+     "start": 704.231,
+     "end": 709.991,
+     "cap": "**Dr Patel:** Question 2: Why can antibiotics kill **Pneumococcus** yet have zero effect on the **influenza virus**?",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a2",
+     "start": 714.271,
+     "end": 724.383,
+     "cap": "**Dr Patel:** **Pneumococcus** is a living bacterium with a **peptidoglycan wall** and **70S ribosomes**; **influenza** is a **non-living virus** (protein coat + RNA) with neither!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "q3",
+     "start": 724.663,
+     "end": 732.833,
+     "cap": "**Joule:** Question 3: A bacterium measures **15 mm** in a photo and its actual length is **3 µm**. Calculate the magnification!",
+     "who": "joule"
+    },
+    {
+     "id": "a3",
+     "start": 737.113,
+     "end": 744.879,
+     "cap": "**Rohan:** Convert **15 mm = 15,000 µm**, then divide **15,000 ÷ 3 = ×5,000**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 745.159,
+     "end": 751.324,
+     "cap": "**Cell:** Question 4: Give two adaptations of a **red blood cell** and how each aids oxygen transport.",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 755.604,
+     "end": 763.519,
+     "cap": "**Cell:** **Biconcave disc shape** gives large surface area for oxygen diffusion, and **no nucleus** leaves more space for **haemoglobin**!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 763.799,
+     "end": 769.857,
+     "cap": "**Dr Patel:** Question 5: Order smallest to largest: organ, organelle, tissue, cell, organism, organ system.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 774.137,
+     "end": 782.031,
+     "cap": "**Rohan:** Smallest to largest: **organelle → cell → tissue → organ → organ system → organism** — **O-C-T-O-OS-O**!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 782.311,
+     "end": 788.113,
+     "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 788.393,
+     "end": 798.505,
+     "cap": "**Cell:** Five out of five and zero red-pen slips, Rohan! Unclipping my selectively permeable velvet rope — welcome to the VIP Eukaryote Lounge!",
+     "who": "cell"
+    },
+    {
+     "id": "sting2",
+     "start": 798.785,
+     "end": 806.487,
+     "cap": "**Rohan:** YES! My mitochondria are literally making— wait, **releasing ATP energy by aerobic respiration** right now!",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 807.687
+}

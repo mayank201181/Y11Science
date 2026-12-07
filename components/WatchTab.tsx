@@ -5,6 +5,7 @@ import type { Topic } from "@/lib/types";
 import { optionOrder } from "@/lib/optionOrder";
 import { getMemoryVault, type TopicMemoryVault } from "@/lib/memoryPitfalls";
 import { useStore } from "@/lib/store";
+import { ClaudeSitcomCard } from "./ClaudeSitcomCard";
 
 import {
   masterclassDoneKey,
@@ -640,6 +641,7 @@ export function WatchTab({
 
   return (
     <div className="space-y-4">
+      <ClaudeSitcomCard topic={topic} />
       <div className="grid sm:grid-cols-3 gap-3">
         <button
           type="button"

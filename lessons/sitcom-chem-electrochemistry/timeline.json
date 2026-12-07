@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "PANIC at the Electrodes",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.316,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.581,
+     "cap": "Lab S1, Singapore. Edexcel 4CH1 Chemistry plugs into **Electrochemistry** — with Joule co-starring on electricity.",
+     "who": "narr"
+    },
+    {
+     "id": "rohan1",
+     "start": 9.861,
+     "end": 23.323,
+     "cap": "**Rohan:** Check my notes, Dr Patel! Electrons swim through molten salt, aqueous KBr plates potassium metal, solid salt has no ions, and Al₂O₃ melts on a Bunsen. Grade 9?",
+     "who": "rohan"
+    },
+    {
+     "id": "patel1",
+     "start": 23.603,
+     "end": 28.595,
+     "cap": "**Dr Patel:** Four classic Edexcel red-pen traps in ten seconds, Rohan. Zero out of four.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "joule1",
+     "start": 28.875,
+     "end": 38.667,
+     "cap": "**Joule:** Crossover alert! **Electrons NEVER swim through an electrolyte!** Electrons flow ONLY in external wires and electrodes; mobile **ions** carry charge through the liquid!",
+     "who": "joule"
+    },
+    {
+     "id": "mole1",
+     "start": 38.947,
+     "end": 49.272,
+     "cap": "**Mole:** Two mnemonics govern every cell: **PANIC** — Positive is Anode, Negative is Cathode — plus **OIL RIG** — Oxidation Is Loss, Reduction Is Gain of electrons!",
+     "who": "mole"
+    },
+    {
+     "id": "cell1",
+     "start": 49.552,
+     "end": 60.539,
+     "cap": "**Cell:** Master those rules to unlock aluminium in cryolite, the chlor-alkali brine trio, copper refining, silver-plated spoons, and hydrogen–oxygen fuel cells!",
+     "who": "cell"
+    },
+    {
+     "id": "title",
+     "start": 60.819,
+     "end": 64.616,
+     "cap": "**LAB NOTES LIVE** — Episode 20: PANIC at the Electrodes.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "basics",
+   "title": "Electrolysis, PANIC & OIL RIG",
+   "short": "PANIC & OIL RIG",
+   "card": true,
+   "start": 66.316,
+   "end": 149.352,
+   "lines": [
+    {
+     "id": "def",
+     "start": 68.116,
+     "end": 81.748,
+     "cap": "**Dr Patel:** **Electrolysis** decomposes — breaks down — an ionic compound using **direct current (d.c.)**. The **electrolyte** must be **molten** or **aqueous** (dissolved in water) so ions move freely — solid salt DOES contain ions, they are just fixed!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "panic",
+     "start": 82.028,
+     "end": 89.196,
+     "cap": "**Joule:** Two conducting rods or plates dipped in are **electrodes**. Memorise **PANIC**: **Positive is Anode**; **Negative is Cathode**!",
+     "who": "joule"
+    },
+    {
+     "id": "ions",
+     "start": 89.476,
+     "end": 100.399,
+     "cap": "**Mole:** Opposite charges attract! Positive ions — **cations** — migrate to the negative **cathode**. Negative ions — **anions** — migrate to the positive **anode**!",
+     "who": "mole"
+    },
+    {
+     "id": "carriers",
+     "start": 100.679,
+     "end": 113.073,
+     "cap": "**Joule:** Watch the full circuit! **Electrons** flow ONLY through external wires and electrodes, from anode via the supply to cathode. Inside the electrolyte, **ONLY mobile ions** move — **NO ELECTRONS IN SOLUTION!**",
+     "who": "joule"
+    },
+    {
+     "id": "discharge",
+     "start": 113.353,
+     "end": 125.129,
+     "cap": "**Dr Patel:** When ions reach an electrode and gain or lose electrons to form neutral atoms or molecules, that is **discharge**. Remember **OIL RIG**: **Oxidation Is Loss**; **Reduction Is Gain** of electrons!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "where",
+     "start": 125.409,
+     "end": 136.823,
+     "cap": "**Mole:** So the **cathode (−)** ALWAYS **reduces** cations (gain e⁻, written on the **LEFT**), and the **anode (+)** ALWAYS **oxidises** anions (lose e⁻, written on the **RIGHT**)!",
+     "who": "mole"
+    },
+    {
+     "id": "inert",
+     "start": 137.103,
+     "end": 148.452,
+     "cap": "**Cell:** **Inert electrodes** — **carbon (graphite)** or **platinum** — conduct without reacting with the electrolyte or products. Later we'll meet **active electrodes** made of the same metal that dissolve!",
+     "who": "cell"
+    }
+   ]
+  },
+  {
+   "id": "molten",
+   "title": "Molten electrolysis & aluminium",
+   "short": "Molten & Al₂O₃",
+   "card": true,
+   "start": 149.352,
+   "end": 253.724,
+   "lines": [
+    {
+     "id": "pure",
+     "start": 151.152,
+     "end": 162.757,
+     "cap": "**Dr Patel:** In a **molten** ionic compound there is NO water — only that salt's two ions exist, so **no competition**. Metal **cation** discharges at cathode; non-metal **anion** discharges at anode.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "pbbr",
+     "start": 163.037,
+     "end": 177.651,
+     "cap": "**Mole:** Molten **PbBr₂** (~400 °C): cathode **Pb²⁺ + 2e⁻ → Pb** (silvery liquid lead, >327 °C); anode **2Br⁻ → Br₂ + 2e⁻** (orange-brown bromine vapour)!",
+     "who": "mole"
+    },
+    {
+     "id": "diatom",
+     "start": 177.931,
+     "end": 191.307,
+     "cap": "**Rohan:** Never write Br⁻ → Br + e⁻! Halogens are **diatomic** (**Br₂, Cl₂**), so **2Br⁻ → Br₂ + 2e⁻** — and in molten CaCl₂, **2Cl⁻ → Cl₂ + 2e⁻**!",
+     "who": "rohan"
+    },
+    {
+     "id": "whyal",
+     "start": 191.587,
+     "end": 201.891,
+     "cap": "**Dr Patel:** Industrial case study: **extracting aluminium**. Aluminium is **more reactive than carbon**, so carbon cannot reduce it — we must electrolyse purified **aluminium oxide (Al₂O₃)**.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cryo",
+     "start": 202.171,
+     "end": 213.776,
+     "cap": "**Joule:** Pure **Al₂O₃** melts at **~2050 °C**! Dissolving it in molten **cryolite (Na₃AlF₆)** lowers operating temperature to **~950 °C**, saving huge energy and money!",
+     "who": "joule"
+    },
+    {
+     "id": "aleq",
+     "start": 214.056,
+     "end": 227.752,
+     "cap": "**Mole:** The carbon lining is the **cathode (−)**: **Al³⁺ + 3e⁻ → Al** (molten aluminium tapped off). Hanging carbon blocks are **anodes (+)**: **2O²⁻ → O₂ + 4e⁻** (oxygen gas)!",
+     "who": "mole"
+    },
+    {
+     "id": "burn",
+     "start": 228.032,
+     "end": 239.808,
+     "cap": "**Cell:** Why replace **carbon anodes regularly**? At **950 °C**, hot oxygen burns the carbon blocks away: **C + O₂ → CO₂** — a major running cost and CO₂ emission!",
+     "who": "cell"
+    },
+    {
+     "id": "overall",
+     "start": 240.088,
+     "end": 252.824,
+     "cap": "**Dr Patel:** Electron check: multiply cathode by **4** and anode by **3** so **12e⁻** cancel — **4Al³⁺ + 6O²⁻ → 4Al + 3O₂**, atoms and charges balanced!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "aqueous",
+   "title": "Aqueous selectivity & brine",
+   "short": "Aqueous & Brine",
+   "card": true,
+   "start": 253.724,
+   "end": 371.685,
+   "lines": [
+    {
+     "id": "water",
+     "start": 255.524,
+     "end": 267.919,
+     "cap": "**Dr Patel:** In **aqueous** solution, water partially ionises: **H₂O ⇌ H⁺ + OH⁻**. Now **four ions** compete — two cations, two anions — governed by **selective (preferential) discharge**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "cathrule",
+     "start": 268.199,
+     "end": 285.969,
+     "cap": "**Mole:** **Cathode (−) Traffic Light**: metals **below H** (**Cu²⁺, Ag⁺, Au**) deposit as **metal** (**Cu²⁺ + 2e⁻ → Cu**). Metals **above H** (**K⁺, Na⁺, Ca²⁺, Mg²⁺, Zn²⁺**) stay as ions, so **H₂** forms: **2H⁺ + 2e⁻ → H₂**!",
+     "who": "mole"
+    },
+    {
+     "id": "anrule",
+     "start": 286.249,
+     "end": 301.161,
+     "cap": "**Joule:** **Anode (+) Traffic Light** (inert): **concentrated halide** (**Cl⁻, Br⁻, I⁻**) gives **halogen** (**2Cl⁻ → Cl₂ + 2e⁻**). All other cases give **O₂**: **4OH⁻ → O₂ + 2H₂O + 4e⁻**!",
+     "who": "joule"
+    },
+    {
+     "id": "conc",
+     "start": 301.441,
+     "end": 316.545,
+     "cap": "**Dr Patel:** Why does **concentrated NaCl(aq)** give **Cl₂** while **dilute NaCl(aq)** gives **O₂**? **OH⁻** is easier to oxidise, so it wins when halide is dilute; crowded **Cl⁻** ions overwhelm it at high concentration — NEVER say halide 'runs out'!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "acid",
+     "start": 316.825,
+     "end": 332.079,
+     "cap": "**Mole:** **Dilute H₂SO₄** (inert): cathode **2H⁺ + 2e⁻ → H₂**; anode **4OH⁻ → O₂ + 2H₂O + 4e⁻**. Water splits into **H₂ and O₂ (2 : 1 by volume)**; H₂SO₄ remains!",
+     "who": "mole"
+    },
+    {
+     "id": "brine",
+     "start": 332.359,
+     "end": 343.345,
+     "cap": "**Rohan:** **Concentrated brine (NaCl aq)** — the **chlor-alkali process**! Cathode: **H₂** (**2H⁺ + 2e⁻ → H₂**). Anode: **Cl₂** (**2Cl⁻ → Cl₂ + 2e⁻**). Left behind: **NaOH(aq)** — the Brine Trio!",
+     "who": "rohan"
+    },
+    {
+     "id": "uses",
+     "start": 343.625,
+     "end": 357.172,
+     "cap": "**Cell:** **Chlor-alkali uses**: **Cl₂** (water treatment, bleach, HCl, **PVC**); **H₂** (**ammonia** via Haber, **margarine**, fuel); **NaOH** (**soap**, purifying bauxite, paper, pH)!",
+     "who": "cell"
+    },
+    {
+     "id": "tests",
+     "start": 357.452,
+     "end": 370.785,
+     "cap": "**Dr Patel:** Electrode **gas tests**! **H₂**: colourless bubbles, lit splint gives a **squeaky pop**. **O₂**: **relights a glowing splint**. **Cl₂**: pale yellow-green choking gas, **bleaches damp litmus paper white** (often red first)!",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "equations",
+   "title": "CuSO₄ electrodes & half-equations",
+   "short": "CuSO₄ & Half-Eqs",
+   "card": true,
+   "start": 371.685,
+   "end": 461.953,
+   "lines": [
+    {
+     "id": "split",
+     "start": 373.485,
+     "end": 382.04,
+     "cap": "**Joule:** Split-tank test with blue **CuSO₄(aq)** (**Cu²⁺, SO₄²⁻, H⁺, OH⁻**): tank one uses **inert carbon** electrodes, tank two uses **active copper** electrodes!",
+     "who": "joule"
+    },
+    {
+     "id": "inertcu",
+     "start": 382.32,
+     "end": 395.461,
+     "cap": "**Mole:** Tank one (**inert carbon**): **pink-brown copper** coats cathode (**Cu²⁺ + 2e⁻ → Cu**); **O₂ bubbles** at anode (**4OH⁻ → O₂ + 2H₂O + 4e⁻**). Removing Cu²⁺ makes the **blue colour FADE**!",
+     "who": "mole"
+    },
+    {
+     "id": "activecu",
+     "start": 395.741,
+     "end": 409.587,
+     "cap": "**Dr Patel:** Tank two (**active copper** — same metal as the cation): cathode grows copper (**Cu²⁺ + 2e⁻ → Cu**), while the **copper anode DISSOLVES**: **Cu → Cu²⁺ + 2e⁻**! Lost Cu²⁺ is replaced, so **[Cu²⁺] and blue colour stay CONSTANT**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "halfdef",
+     "start": 409.867,
+     "end": 418.101,
+     "cap": "**Mole:** A **half-equation** shows ONE electrode only, includes electrons (**e⁻**) explicitly, and must balance BOTH **atoms** AND **total charge**!",
+     "who": "mole"
+    },
+    {
+     "id": "foursteps",
+     "start": 418.381,
+     "end": 431.501,
+     "cap": "**Dr Patel:** Four steps: 1) Write ion and product. 2) Balance main atoms (diatomic **H₂, Cl₂, Br₂, O₂**). 3) Balance O with **H₂O**, H with **H⁺**. 4) Add **e⁻** to the more positive side — **cathode = e⁻ LEFT; anode = e⁻ RIGHT**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "ohcheck",
+     "start": 431.781,
+     "end": 444.923,
+     "cap": "**Rohan:** Audit **4OH⁻ → O₂ + 2H₂O + 4e⁻**! Atoms: **4 O = 2 + 2 O** and **4 H = 4 H**. Charge: **4 × (−1) = −4** on left equals **0 + 0 + 4 × (−1) = −4** on right — spotless!",
+     "who": "rohan"
+    },
+    {
+     "id": "combine",
+     "start": 445.203,
+     "end": 461.053,
+     "cap": "**Joule:** In a series circuit, electrons lost equal electrons gained! Double cathode (**2Cu²⁺ + 4e⁻ → 2Cu**), add **4OH⁻ → O₂ + 2H₂O + 4e⁻**, cancel **4e⁻** → **2Cu²⁺ + 4OH⁻ → 2Cu + O₂ + 2H₂O**!",
+     "who": "joule"
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "title": "Electroplating, refining & fuel cells",
+   "short": "Plating & Fuels",
+   "card": true,
+   "start": 461.953,
+   "end": 561.757,
+   "lines": [
+    {
+     "id": "plate",
+     "start": 463.753,
+     "end": 476.233,
+     "cap": "**Dr Patel:** **Electroplating** coats an object in a thin metal layer for appearance, corrosion protection, or lower cost: **object = CATHODE (−)**, **plating metal = ANODE (+)**, **electrolyte = salt solution of that metal**!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "spoon",
+     "start": 476.513,
+     "end": 490.209,
+     "cap": "**Mole:** Silver-plating a spoon: **cathode (−)** = spoon (**Ag⁺ + e⁻ → Ag**); **anode (+)** = silver rod (**Ag → Ag⁺ + e⁻**); electrolyte = **AgNO₃(aq)**. Carbon anode? **O₂** bubbles, **[Ag⁺]** drops, plating stops!",
+     "who": "mole"
+    },
+    {
+     "id": "purify",
+     "start": 490.489,
+     "end": 503.311,
+     "cap": "**Rohan:** **Copper purification**: **impure Cu anode (+)** dissolves (**Cu → Cu²⁺ + 2e⁻**); **pure Cu cathode (−)** grows (**Cu²⁺ + 2e⁻ → Cu**) in **CuSO₄(aq)**. Impurities drop as **anode sludge** (precious **Ag, Au, Pt**)!",
+     "who": "rohan"
+    },
+    {
+     "id": "fuelintro",
+     "start": 503.591,
+     "end": 519.74,
+     "cap": "**Cell:** Stretch (Cambridge 0620, beyond Edexcel core): the **hydrogen–oxygen fuel cell** converts chemical energy of **H₂** and **O₂** directly into **electricity** without burning, via porous electrodes and an electrolyte!",
+     "who": "cell"
+    },
+    {
+     "id": "fueleq",
+     "start": 520.02,
+     "end": 534.441,
+     "cap": "**Joule:** Polarity flips when **generating** electricity! **H₂** oxidises at the **negative anode** (**H₂ → 2H⁺ + 2e⁻** acidic); **O₂** reduces at the **positive cathode** (**O₂ + 4H⁺ + 4e⁻ → 2H₂O**). Overall: **2H₂ + O₂ → 2H₂O**!",
+     "who": "joule"
+    },
+    {
+     "id": "fuelpro",
+     "start": 534.721,
+     "end": 549.377,
+     "cap": "**Cell:** **Fuel cell pros**: higher efficiency than combustion (**~60% vs ~25%**), **only product is water** (no CO₂), **no moving parts**, and continuous operation while fuel flows!",
+     "who": "cell"
+    },
+    {
+     "id": "fuelcon",
+     "start": 549.657,
+     "end": 560.857,
+     "cap": "**Dr Patel:** **Fuel cell cons**: **H₂** is flammable and hard to store or transport, H₂ production often uses **fossil fuels**, **platinum catalysts** are expensive, and infrastructure is limited.",
+     "who": "dr_patel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 561.757,
+   "end": 666.897,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 563.557,
+     "end": 571.003,
+     "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 examiner traps — lock these in to protect every electrochemistry mark.",
+     "who": "dr_patel"
+    },
+    {
+     "id": "hooks",
+     "start": 571.283,
+     "end": 586.728,
+     "cap": "**Rohan:** **PANIC & OIL RIG**! **Brine Trio: H₂ + Cl₂ + NaOH left in the tub**! **Non-Halide Anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻**! **Object to coat ALWAYS = Negative Cathode**!",
+     "who": "rohan"
+    },
+    {
+     "id": "t1",
+     "start": 587.008,
+     "end": 596.821,
+     "cap": "**Joule:** Trap 1: saying 'electrons swim through the electrolyte'. **NEVER!** Electrons move ONLY in external wires and electrodes; mobile **ions** carry charge in the liquid!",
+     "who": "joule"
+    },
+    {
+     "id": "t2",
+     "start": 597.101,
+     "end": 605.571,
+     "cap": "**Dr Patel:** Trap 2: claiming 'solid ionic compounds have no ions'. They **DO have ions** — ions are simply **fixed in the lattice** until molten or aqueous!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "t3",
+     "start": 605.851,
+     "end": 620.464,
+     "cap": "**Mole:** Trap 3: saying aqueous **KBr** or **NaCl** plates potassium or sodium metal! Both are above hydrogen — **H₂ gas** forms instead (**2H⁺ + 2e⁻ → H₂**)!",
+     "who": "mole"
+    },
+    {
+     "id": "t4",
+     "start": 620.744,
+     "end": 638.131,
+     "cap": "**Mole:** Trap 4: writing **Br⁻ → Br + e⁻** or saying dilute KBr 'runs out' of bromide! Halogens are **diatomic** (**2Br⁻ → Br₂ + 2e⁻**), and dilute halide gives O₂ by **preferential discharge of OH⁻**!",
+     "who": "mole"
+    },
+    {
+     "id": "t5",
+     "start": 638.411,
+     "end": 652.747,
+     "cap": "**Cell:** Trap 5: forgetting **cryolite** and **anode replacement** in aluminium extraction! Cryolite drops temperature **~2050 °C → ~950 °C**; hot O₂ burns carbon anodes (**C + O₂ → CO₂**)!",
+     "who": "cell"
+    },
+    {
+     "id": "t6",
+     "start": 653.027,
+     "end": 665.997,
+     "cap": "**Rohan:** Trap 6: writing 'spoon on one electrode' or muddling **CuSO₄(aq)** colour! Specify **spoon = cathode (−)**; blue CuSO₄ **fades** with carbon electrodes but stays **constant** with copper!",
+     "who": "rohan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 666.897,
+   "end": 812.876,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 668.697,
+     "end": 674.585,
+     "cap": "**Rohan:** Five rapid Electrochemistry questions! Call out each answer before the timer ring closes.",
+     "who": "rohan"
+    },
+    {
+     "id": "q1",
+     "start": 674.865,
+     "end": 681.905,
+     "cap": "**Joule:** Question 1: In molten **PbBr₂** electrolysis, what carries charge in the wires, and what carries charge in the liquid?",
+     "who": "joule"
+    },
+    {
+     "id": "a1",
+     "start": 686.185,
+     "end": 693.524,
+     "cap": "**Joule:** **Electrons** in the external wires and electrodes ONLY; mobile **Pb²⁺ and Br⁻ ions** in the molten electrolyte!",
+     "who": "joule"
+    },
+    {
+     "id": "q2",
+     "start": 693.804,
+     "end": 702.935,
+     "cap": "**Mole:** Question 2: In aluminium extraction, why dissolve **Al₂O₃** in **cryolite**, and why replace the **carbon anodes** regularly?",
+     "who": "mole"
+    },
+    {
+     "id": "a2",
+     "start": 707.215,
+     "end": 720.143,
+     "cap": "**Mole:** **Cryolite** lowers temperature (**~2050 °C → ~950 °C**) to save energy; hot **O₂** burns anodes away (**C + O₂ → CO₂**)!",
+     "who": "mole"
+    },
+    {
+     "id": "q3",
+     "start": 720.423,
+     "end": 729.297,
+     "cap": "**Dr Patel:** Question 3: Name all **three products** of electrolysing **concentrated brine (NaCl aq)** with carbon electrodes, plus both half-equations!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a3",
+     "start": 733.577,
+     "end": 746.484,
+     "cap": "**Rohan:** Cathode: **H₂** (**2H⁺ + 2e⁻ → H₂**); Anode: **Cl₂** (**2Cl⁻ → Cl₂ + 2e⁻**); Solution left: **NaOH(aq)**!",
+     "who": "rohan"
+    },
+    {
+     "id": "q4",
+     "start": 746.764,
+     "end": 754.849,
+     "cap": "**Cell:** Question 4: Write the inert-anode half-equation for **dilute NaCl(aq)** or **Na₂SO₄(aq)**, and state the gas test!",
+     "who": "cell"
+    },
+    {
+     "id": "a4",
+     "start": 759.129,
+     "end": 767.535,
+     "cap": "**Cell:** **4OH⁻ → O₂ + 2H₂O + 4e⁻** — colourless **oxygen**, which **relights a glowing splint**!",
+     "who": "cell"
+    },
+    {
+     "id": "q5",
+     "start": 767.815,
+     "end": 774.535,
+     "cap": "**Dr Patel:** Question 5: Compare the **anode** and **blue colour** of **CuSO₄(aq)** with **carbon** vs **copper** electrodes!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "a5",
+     "start": 778.815,
+     "end": 789.46,
+     "cap": "**Rohan:** **Carbon**: O₂ bubbles, blue **fades**. **Copper**: anode **dissolves (Cu → Cu²⁺ + 2e⁻)**, replacing Cu²⁺ so blue stays **constant**!",
+     "who": "rohan"
+    },
+    {
+     "id": "outro",
+     "start": 789.74,
+     "end": 796.972,
+     "cap": "**Dr Patel:** Sharp electrochemistry work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
+     "who": "dr_patel"
+    },
+    {
+     "id": "sting1",
+     "start": 797.252,
+     "end": 804.057,
+     "cap": "**Joule:** Five out of five and zero electrons swimming in the beaker! Welcome to **Chief Electrolysis Safety Officer**, Rohan!",
+     "who": "joule"
+    },
+    {
+     "id": "sting2",
+     "start": 804.337,
+     "end": 811.676,
+     "cap": "**Rohan:** Awesome! Let me silver-plate my trophy spoon on the anode— WAIT! **Object to coat ALWAYS goes on the negative cathode!**",
+     "who": "rohan"
+    }
+   ]
+  }
+ ],
+ "total": 812.876
+}
