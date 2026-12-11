@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Nucleus, No Entry",
     "dek": "Rohan claims every cell owns a nucleus and mitochondria make energy, so Cell mans the selectively permeable velvet rope while Dr Patel, Mole and Joule rebuild organelles, specialised cells, classification, magnification and microscope skills — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "owX0eBCvr5E"
   },
   "bio-transport-cell": {
     "href": "/lessons/sitcom-bio-transport-cell.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Shrivelled Fries & The ATP Escalator",
     "dek": "Rohan claims salt attracts water out of his fries and glucose crosses membranes by osmosis, so Cell opens the passive water slide and paid ATP escalator while Dr Patel, Mole and Joule master diffusion, osmosis, plant vs animal cells, potato core graphs and SA:V ratios — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "2dq8M64wtE4"
   },
   "bio-molecules": {
     "href": "/lessons/sitcom-bio-molecules.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Only Benedict's Gets the Hot Tub",
     "dek": "Rohan tries to boil Biuret reagent and pour water onto crisps before ethanol, so Dr Patel, Cell, Mole and Joule rebuild CHON elements, monomers and polymers, water, DNA base pairing, all five food tests, and fair-test controls — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-PfZyJ2qLCo"
   },
   "bio-enzymes": {
     "href": "/lessons/sitcom-bio-enzymes.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Dead Enzyme Crime",
     "dek": "Rohan swears boiling amylase kills it dead and freezing ruins it forever, so Dr Patel, Cell, Mole and Joule put the lock-and-key active site, temperature and pH curves, substrate saturation, spotting-tile practicals and biological washing powders on trial — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "nYnjCvdwjvg"
   },
   "bio-plant-nutrition": {
     "href": "/lessons/sitcom-bio-plant-nutrition.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Solar Leaves & Foil Tan-Lines",
     "dek": "Rohan claims plants stop respiring in sunlight, plateaus mean tired leaves, and ethanol belongs on a Bunsen flame, so Dr Patel, Cell, Mole and Joule rebuild photosynthesis equations, leaf blueprints, limiting-factor graphs, starch tests and mineral ions — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "x64wX9etSFo"
   },
   "bio-human-nutrition": {
     "href": "/lessons/sitcom-bio-human-nutrition.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Bile Is Not an Enzyme",
     "dek": "Rohan insists bile is a fat-digesting enzyme made in the gall bladder and fibre gives slow-release glucose, so Mole grabs dish soap while Dr Patel, Cell and Joule trace balanced diets, peristalsis, enzymes, villi, the liver and food calorimetry — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Iyjrx_epPBk"
   },
   "bio-transport-plants": {
     "href": "/lessons/sitcom-bio-transport-plants.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Dead Straws & Sugar Couriers",
     "dek": "Rohan claims phloem pumps glucose downward, root hairs pack chloroplasts, wind slows transpiration, and potometer shoots get cut in mid-air, so Dr Patel, Cell, Mole and Joule rebuild xylem vs phloem, root uptake, the transpiration stream, four factors and potometer maths — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "QMxq1r0M03s"
   },
   "bio-transport-animals": {
     "href": "/lessons/sitcom-bio-transport-animals.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Double Pumps & Biconcave Donuts",
     "dek": "Rohan claims every artery carries oxygenated blood, muscles snap heart valves shut, capillaries pack thick walls, and phagocytes shoot antibodies, so Dr Patel, Cell, Mole and Joule rebuild double circulation, the four-chamber heart, vessels, blood components, CHD and cardiac-output maths — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "MeGFZUMnN7g"
   },
   "bio-disease-immunity": {
     "href": "/lessons/sitcom-bio-disease-immunity.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Antibiotics for Your Flu",
     "dek": "Rohan sneezes into Lab S1 demanding penicillin for influenza and claiming bacteria mutate because they want to survive, so Cell deploys the 3-Way Anti-Confusion Shield while Dr Patel, Mole and Joule rebuild pathogens, barriers, white blood cells, vaccines, immunity graphs, antibiotics and MRSA — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "XQLYHBy8IbI"
   },
   "bio-gas-respiration": {
     "href": "/lessons/sitcom-bio-gas-respiration.html",
@@ -89,7 +99,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Respiration Is Not Breathing",
     "dek": "Rohan sprints into Lab S1 gasping that his lungs expand themselves, respiration makes energy, and carbon monoxide causes lung cancer, so Dr Patel, Cell, Mole and Joule rebuild ventilation, alveoli, aerobic and anaerobic equations, leaf gas exchange, and smoking damage — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "H2NPa9wq76Q"
   },
   "bio-coordination": {
     "href": "/lessons/sitcom-bio-coordination.html",
@@ -97,7 +108,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Electricity Never Jumps the Gap",
     "dek": "Rohan grabs a hot mug in Lab S1 and claims electricity jumps synapses, ligaments contract, capillaries crawl toward skin, and sunlight destroys auxin, so Dr Patel, Cell, Mole and Joule rebuild reflexes, the eye, hormones, homeostasis, the nephron and plant tropisms — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "dGBrxx5JkmE"
   },
   "bio-reproduction": {
     "href": "/lessons/sitcom-bio-reproduction.html",
@@ -105,7 +117,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Pollination Is Not Fertilisation",
     "dek": "Rohan shines a desk lamp at buried pea seeds and claims pollination is fertilisation, babies fertilise in the uterus, and maternal blood floods the fetus, so Dr Patel, Cell, Mole and Joule rebuild flowers, W-O-W germination, gametes, the 4-hormone menstrual cycle, the placenta, contraception and HIV — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "v_xeLPZO3Vc"
   },
   "bio-inheritance": {
     "href": "/lessons/sitcom-bio-inheritance.html",
@@ -113,7 +126,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Intentional Mutations",
     "dek": "Rohan claims genes are chromosomes made of amino acids, three sons guarantee a girl next, and bacteria choose to mutate, so Dr Patel, Cell, Mole and Joule rebuild DNA, protein synthesis, mitosis vs meiosis, Punnett squares, codominance, sex linkage, natural selection and genetic engineering — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "yul5kroFwl0"
   },
   "bio-ecology": {
     "href": "/lessons/sitcom-bio-ecology.html",
@@ -121,7 +135,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 10% Energy Tax",
     "dek": "Rohan throws a metal quadrat over his shoulder, draws food-chain arrows backwards, and blames algae for eating pond oxygen, so Dr Patel, Cell, Mole and Joule rebuild ecosystems, random sampling, energy pyramids, nutrient cycles, eutrophication and GM biotechnology — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "bENIP7X6Mho"
   },
   "chem-particles": {
     "href": "/lessons/sitcom-chem-particles.html",
@@ -129,7 +144,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Covalent Bonds Were Harmed",
     "dek": "Rohan claims boiling water snaps covalent bonds and liquid particles float far apart, so Mole confiscates the Lab S1 kettle while Dr Patel, Joule and Cell rebuild particle states, flat heating plateaus, gas collisions, the NH₃ vs HCl smoke-ring race and saturated solutions — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "kbJ5CMRlBak"
   },
   "chem-atoms": {
     "href": "/lessons/sitcom-chem-atoms.html",
@@ -137,7 +153,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Protons Never Move",
     "dek": "Rohan thinks chlorine hides half a neutron, potassium crams nine electrons into shell three, and forming an ion moves protons, so Mole locks the Nucleus Vault while Dr Patel, Joule and Cell rebuild sub-atomic particles, isotopes, weighted Ar, 2,8,8,2 electron shells, ions and elements vs compounds vs mixtures — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "wcV-oos8RaA"
   },
   "chem-periodic": {
     "href": "/lessons/sitcom-chem-periodic.html",
@@ -145,7 +162,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Lilac Flames & Halogen Muggers",
     "dek": "Rohan claims hydrogen makes Group I water alkaline, bromine mugs chloride, sulfur dioxide makes alkaline rain and noble gases have zero electrons, so Mole deploys the Lilac Flame Shield while Dr Patel, Joule and Cell rebuild groups, periods, Period 3 oxides, Group I, Group VII displacement redox, Group 0 and transition metals — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "vhg0vIElw_k"
   },
   "chem-bonding": {
     "href": "/lessons/sitcom-chem-bonding.html",
@@ -153,7 +171,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Strong Bonds, Weak Forces",
     "dek": "Rohan claims solid salt conducts via free electrons, boiling methane snaps covalent bonds, C60 is giant covalent, and alloys have stronger bonds, so Mole, Dr Patel, Joule and Cell rebuild ionic lattices, covalent dot-and-cross diagrams, intermolecular forces, carbon allotropes, metals and alloys — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "FsmBW3wwVK0"
   },
   "chem-stoichiometry": {
     "href": "/lessons/sitcom-chem-stoichiometry.html",
@@ -161,7 +180,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "One Mole to Rule Them All",
     "dek": "Mole finally takes centre stage in Lab S1 after Rohan edits formula subscripts, folds balancing coefficients into Mr, ignores limiting ratios and squeezes five moles into a 25 cm³ pipette — so Dr Patel, Mole, Joule and Cell rebuild balancing, the Mole Central Hub, reacting masses, limiting reactants, empirical formulae, 24 dm³ gas volumes and titration maths — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ia1pDe7_SUw"
   },
   "chem-electrochemistry": {
     "href": "/lessons/sitcom-chem-electrochemistry.html",
@@ -169,7 +189,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "PANIC at the Electrodes",
     "dek": "Rohan claims electrons swim through molten salt, aqueous potassium bromide plates shiny potassium metal, solid salt has no ions, and aluminium oxide melts on a Bunsen burner, so Joule and Mole seize the d.c. supply while Dr Patel and Cell rebuild PANIC, OIL RIG, molten PbBr₂ & Al₂O₃ in cryolite, aqueous selectivity, brine, CuSO₄ electrodes, half-equations, electroplating and fuel cells — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Kw9aRjPhbps"
   },
   "chem-energetics": {
     "href": "/lessons/sitcom-chem-energetics.html",
@@ -177,7 +198,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Boba Cups & Bond Breakups",
     "dek": "Rohan claims breaking C–H bonds releases heat, labels a cold pack negative ΔH, measures activation energy from zero, and plugs fuel mass into q = mcΔT — so Dr Patel confiscates his insulated polystyrene boba cup while Joule, Mole and Cell rebuild exothermic vs endothermic signs, energy level diagrams, BENDO/MEXO bond maths and 4-step calorimetry — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "SzUEasJ27Jk"
   },
   "chem-rates": {
     "href": "/lessons/sitcom-chem-rates.html",
@@ -185,7 +207,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Disappearing Cross",
     "dek": "Rohan claims powder makes more CO₂, heating works only via more collisions, equilibrium stops with equal concentrations, and iron boosts Haber yield — so Dr Patel confiscates his disappearing-cross flask while Joule, Mole and Cell rebuild collision theory, tangent gradients, closed-flask equilibrium, Le Chatelier and industrial compromises — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "SB42kUjKU9I"
   },
   "chem-acids-bases": {
     "href": "/lessons/sitcom-chem-acids-bases.html",
@@ -193,7 +216,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Hot-Pink Titrations",
     "dek": "Rohan drops copper metal into sulfuric acid, titrates with universal indicator, calls ethanoic acid more dilute, and bakes blue copper sulfate to white dust — so Dr Patel confiscates his burette while Mole, Joule and Cell rebuild ion definitions, the pH ladder, strong versus weak acids, four acid reactions, oxides and all three salt-prep routes — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "hUiUaQGdvz4"
   },
   "chem-metals": {
     "href": "/lessons/sitcom-chem-metals.html",
@@ -201,7 +225,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Rust, Slag & Cryolite",
     "dek": "Rohan claims copper fizzes in acid, iron needs electrolysis, zinc rusts instead of iron, and aluminium cables are simply light, so Dr Patel slams the red pen while Mole, Joule and Cell rebuild the reactivity ladder, displacement redox, blast-furnace slag, cryolite aluminium, the three-tube rusting proof, alloys and recycling — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "vZhqaI_yzbw"
   },
   "chem-environment": {
     "href": "/lessons/sitcom-chem-environment.html",
@@ -209,7 +234,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Cold Syringes & Hot Air",
     "dek": "Rohan logs 17% oxygen from a hot copper syringe, claims blue copper sulfate proves salt water is pure, blames petrol nitrogen for NOₓ, and mixes up global warming with the ozone hole — so Dr Patel confiscates his poster while Mole, Joule and Cell rebuild water tests, clean dry air, pollutants, acid rain, the greenhouse effect, eutrophication and rusting — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ozn6QcPHhog"
   },
   "chem-organic": {
     "href": "/lessons/sitcom-chem-organic.html",
@@ -217,7 +243,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Orange to Clear",
     "dek": "Rohan writes that bromine water turns clear, bitumen fuels cars, methanol plus propanoic acid makes propyl methanoate, and poly(ethene) keeps its double bond — so Dr Patel confiscates his bromine dropper while Mole, Joule and Cell rebuild fractional distillation, cracking, isomers, esters and polymers — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "LHz8VNTpwAQ"
   },
   "chem-analysis": {
     "href": "/lessons/sitcom-chem-analysis.html",
@@ -225,7 +252,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Pen-Line Forensics",
     "dek": "For Mole's Chemistry Finale, Rohan tries to solve a mystery salt mix-up by drawing his chromatography baseline in blue ballpoint pen under the solvent, adding hydrochloric acid to silver nitrate, and poking dry litmus at chlorine — so Dr Patel stamps his file Compromised while Mole, Joule and Cell rebuild purity, separation, Rf values, flame & precipitate cation tests, acid-guarded anions, and the five core gas tests — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "sK8rGelY4ZA"
   },
   "phys-motion": {
     "href": "/lessons/sitcom-phys-motion.html",
@@ -233,7 +261,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Flat Line Doesn't Mean Stopped!",
     "dek": "Rohan claims a flat velocity-time line at 15 m/s means the car stopped, drops the half from triangle areas, and insists his hairdryer skydiver flies upwards when her parachute opens — so Joule takes centre stage in Lab S1 alongside Dr Patel, Mole and Cell to rebuild vectors, motion graphs, SUVAT equations, light-gate practicals and terminal velocity — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "SNmnWCFmu5I"
   },
   "phys-forces": {
     "href": "/lessons/sitcom-phys-forces.html",
@@ -241,7 +270,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Crash Test Crisis",
     "dek": "Rohan wheels a solid-steel egg crash cart into Lab S1 claiming moving cars need constant force and seatbelts absorb momentum, so Joule activates the Energy Shield while Dr Patel, Cell and Mole rebuild Newton's laws, stopping distances, Hooke's law, moments, pressure and momentum — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "0_zrk56V11w"
   },
   "phys-energy": {
     "href": "/lessons/sitcom-phys-energy.html",
@@ -249,7 +279,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Energy Is Never Used Up!",
     "dek": "Rohan claims electricity is a store, water particles puff up so heat rises, a 3 kg ball at 4 m/s has 6 J of KE, and 500 W for 4 minutes is 2,000 J — so Dr Patel calls out his matte-black boba mug while Joule takes centre stage for his signature episode with Mole and Cell to rebuild stores, Sankey diagrams, thermal transfers, GPE-to-KE free fall, work, power and energy resources — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "5ga1HCKCUKg"
   },
   "phys-thermal": {
     "href": "/lessons/sitcom-phys-thermal.html",
@@ -257,7 +288,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Absolute Zero Excuses",
     "dek": "Rohan claims heating a gas from 20 °C to 40 °C doubles kinetic energy, sharpening a knife boosts his hand force, liquid particles sit far apart, and a Thermos vacuum stops radiation — so Joule locks him into the +273 Kelvin zone alongside Dr Patel, Mole and Cell to rebuild density, fluid pressure, gas laws, specific heat capacity and heat transfer — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "wrEm6D-_IB0"
   },
   "phys-waves": {
     "href": "/lessons/sitcom-phys-waves.html",
@@ -265,7 +297,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Measure From the Normal!",
     "dek": "Rohan claims pond waves sweep leaves to shore, measures mirror angles from the surface, drops red light's frequency inside glass, and puts tiny mirrors in optical fibres — so Joule locks him into the 90° Normal Shield alongside Dr Patel, Mole and Cell to rebuild wave equations, Doppler wavefronts, Snell's law, total internal reflection, diffraction and prism dispersion — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "z3jNyS3UGhg"
   },
   "phys-sound-em": {
     "href": "/lessons/sitcom-phys-sound-em.html",
@@ -273,7 +306,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "No Sound in Space!",
     "dek": "Rohan insists space supernovae boom loudly, gamma rays outrun radio waves in vacuum, cliff echoes skip the return trip, and kitchen microwaves are radioactive — so Joule seals the Lab S1 bell-jar alongside Dr Patel, Mole and Cell to master longitudinal sound, echoes, oscilloscope traces, ultrasound, Doppler wavefronts, and all seven EM bands — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-ze6V3yXcs4"
   },
   "phys-electricity": {
     "href": "/lessons/sitcom-phys-electricity.html",
@@ -281,7 +315,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Current Is Never Used Up!",
     "dek": "Rohan claims protons rub off plastic rods, bulbs use up current, filament lamps curve because of alternating current, parallel branches raise resistance, and a 5 A fuse fits a 1,200 W kettle — so Dr Patel unplugs his frayed toaster while Joule leads Mole and Cell through charge, voltage, I–V curves, sensors, series and parallel circuits, power bills and mains safety — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "3qBnmRp31bA"
   },
   "phys-magnetism": {
     "href": "/lessons/sitcom-phys-magnetism.html",
@@ -289,7 +324,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The DC Transformer",
     "dek": "Rohan wires a 12 V DC battery to a step-up transformer, parks a stationary magnet inside a coil expecting free power, and tests a copper coin on a bar magnet — so Joule activates Fleming's Left-Hand Rule while Dr Patel, Mole and Cell rebuild magnetic fields, electromagnets, DC motors, electromagnetic induction, AC generators, transformers and the National Grid — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "7gecVPN8dXQ"
   },
   "phys-nuclear": {
     "href": "/lessons/sitcom-phys-nuclear.html",
@@ -297,7 +333,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Half-Life, Full Meltdown!",
     "dek": "Rohan dives under Lab S1's bench in oven mitts over gamma-sterilised strawberries, claims beta particles escape outer electron shells to turn carbon-14 into boron-14, halves a count rate without subtracting background, and swaps graphite moderators with boron control rods — so Joule, Dr Patel, Mole and Cell stage a nuclear intervention from gold-foil scattering to star fusion — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "EAEea9raEhM"
   },
   "phys-space": {
     "href": "/lessons/sitcom-phys-space.html",
@@ -305,6 +342,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Our Sun Never Goes Supernova!",
     "dek": "For our Lab S1 Season Finale, Rohan predicts our Sun will explode into a black hole, insists red stars beat blue stars like bathroom taps, gives comets constant speed, and hands CMBR credit to the Steady State model — so Joule launches the Astrophysics Shield alongside Dr Patel, Mole and Cell to rebuild orbits, v = 2πr ÷ T, star life cycles, the HR diagram, redshift and the Big Bang — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-4VeSrFV99I"
   }
 };
