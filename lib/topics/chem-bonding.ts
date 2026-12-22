@@ -130,7 +130,7 @@ After transfer each ion has a full outer shell — the same electron configurati
         idea: "Sodium has 1 outer electron it can donate; chlorine needs 1 to complete its outer shell. One electron transfers Na → Cl, giving Na⁺ (2,8) and Cl⁻ (2,8,8) — both have noble-gas configurations. The 1:1 ratio gives the formula NaCl.",
       },
       whyItWorks: "Electrostatic attraction between opposite charges follows Coulomb's law: force ∝ charge × charge / distance². The small, highly charged ions in an ionic lattice sit very close together, so the attraction is extremely strong — hence the high melting points and low compressibility of ionic crystals.",
-      strategies: ["Identify group number to find charge", "Draw outer shell only in dot-and-cross", "Check formula by balancing charges"],
+      strategies: ["Identify group number to find charge", "Draw outer shells only in dot-and-cross, unless the question asks for every shell", "Check formula by balancing charges"],
     },
 
     {
@@ -2229,7 +2229,7 @@ For melting/boiling point questions, always state **which forces must be overcom
             markScheme: [
               "A = ionic, because it conducts only when molten or dissolved (ions free to move)",
               "B = simple molecular, because of its very low melting point (weak intermolecular forces) / it never conducts",
-              "C = metallic, because it conducts as a solid and is malleable",
+              "C = metallic, because it conducts as a solid / is malleable",
               "C justification: delocalised electrons / sliding layers of ions",
               "D = giant covalent, because of its extremely high melting point / great hardness",
               "D justification: many strong covalent bonds in a rigid network / no mobile charges, so no conduction",

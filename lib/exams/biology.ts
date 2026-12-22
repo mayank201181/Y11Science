@@ -477,11 +477,11 @@ export const biologyExam: ComprehensiveExam = {
             "Carbon dioxide concentration",
             "Temperature",
             "Light intensity",
-            "Water as a raw material being completely absent",
+            "Water supply",
           ],
           answerIndex: 2,
           explanation:
-            "If brighter light makes no difference, light is not the limiting factor. Something else must be holding the rate back, most often the CO2 concentration or the temperature. (Water is rarely the limiting factor, because photosynthesis uses only a small part of the water that a plant takes up.)",
+            "If brighter light makes no difference, light is not the limiting factor. Something else must be holding the rate back, most often the CO2 concentration or the temperature. (Water is rarely the limiting factor, because photosynthesis uses only a small part of the water that a plant takes up, but this result alone does not rule it out.)",
           difficulty: "core",
           hints: [
             "A limiting factor is the one in shortest supply.",
@@ -1132,12 +1132,12 @@ export const biologyExam: ComprehensiveExam = {
           options: ["A or B", "AB only", "O only", "A, B, AB or O"],
           answerIndex: 0,
           explanation:
-            "Father is I^A I^B; mother is I^O I^O. The child receives I^A or I^B from the father and I^O from the mother, giving I^A I^O (group A) or I^B I^O (group B).",
+            "Father is Iᴬ Iᴮ; mother is Iᴼ Iᴼ. The child receives Iᴬ or Iᴮ from the father and Iᴼ from the mother, giving Iᴬ Iᴼ (group A) or Iᴮ Iᴼ (group B).",
           difficulty: "challenge",
           hints: [
-            "Write the genotypes: AB is I^A I^B, O is I^O I^O.",
+            "Write the genotypes: AB is Iᴬ Iᴮ, O is Iᴼ Iᴼ.",
             "List the gametes each parent can produce.",
-            "Combine them — I^O is recessive.",
+            "Combine them — Iᴼ is recessive.",
           ],
         },
         {
@@ -1239,7 +1239,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p4-02",
           question:
-            "Which group do organisms with cells that have no nucleus belong to?",
+            "Which group of organisms has cells that do not contain a nucleus?",
           options: [
             "Plants (multicellular autotrophs)",
             "Animals (multicellular heterotrophs)",
@@ -1669,7 +1669,7 @@ export const biologyExam: ComprehensiveExam = {
             "A student observes onion epidermal cells under a light microscope at a magnification of x400. The image of one cell measures 8 mm across.\n\n(a) Calculate the real width of the cell in micrometres (µm). Show your working. [2]\n(b) State one structure visible in the onion cell that would NOT be present in a human cheek cell. [1]",
           marks: 3,
           modelAnswer:
-            "(a) Real size = image size / magnification = 8 mm / 400 = 0.02 mm. Convert to micrometres: 0.02 x 1000 = 20 µm.\n\n(b) Cellulose cell wall (or a large permanent vacuole). Chloroplasts are not a correct answer here: onion bulb cells grow underground, out of the light, and have none.",
+            "(a) Real size = image size / magnification = 8 mm / 400 = 0.02 mm. Convert to micrometres: 0.02 × 1000 = 20 µm.\n\n(b) Cellulose cell wall (or a large permanent vacuole). Chloroplasts are not a correct answer here: onion bulb cells grow underground, out of the light, and have none.",
           markScheme: [
             "(a) real size = image / magnification = 8/400 = 0.02 mm [1]",
             "(a) converted correctly to 20 µm [1]",
@@ -1684,7 +1684,7 @@ export const biologyExam: ComprehensiveExam = {
               steps: [
                 "magnification = image size / real size, so real size = image size / magnification",
                 "real size = 8 mm / 400 = 0.02 mm",
-                "0.02 mm x 1000 µm/mm = 20 µm",
+                "0.02 mm × 1000 µm/mm = 20 µm",
               ],
             },
           ],
@@ -1711,7 +1711,7 @@ export const biologyExam: ComprehensiveExam = {
             "The enzyme catalase breaks down hydrogen peroxide into water and oxygen. A student investigates how temperature affects the rate by measuring the volume of oxygen collected in 60 seconds.\n\n(a) Suggest two variables the student must keep constant for a fair test. [2]\n(b) The rate increases from 10 to 40 degrees C, then falls sharply above 45 degrees C. Explain this pattern. [4]",
           marks: 6,
           modelAnswer:
-            "(a) Any two of: concentration/volume of hydrogen peroxide; concentration/mass of catalase (e.g. same source/amount); pH; volume of solution; same apparatus.\n\n(b) As temperature rises from 10 to 40 degrees C, the enzyme and substrate molecules gain kinetic energy and move faster, so there are more frequent successful collisions and more enzyme-substrate complexes form per second, increasing the rate. Above about 45 degrees C the high temperature breaks the bonds holding the enzyme's tertiary structure, so the active site changes shape (denaturation). The substrate can no longer fit, fewer complexes form, and the rate falls sharply.",
+            "(a) Any two of: concentration of hydrogen peroxide; volume of hydrogen peroxide; concentration, mass or source of catalase; pH; total volume of solution.\n\n(b) As temperature rises from 10 to 40 degrees C, the enzyme and substrate molecules gain kinetic energy and move faster, so there are more frequent successful collisions and more enzyme-substrate complexes form per second, increasing the rate. Above about 45 degrees C the high temperature breaks the bonds holding the enzyme's tertiary structure, so the active site changes shape (denaturation). The substrate can no longer fit, fewer complexes form, and the rate falls sharply.",
           markScheme: [
             "(a) One controlled variable: concentration of hydrogen peroxide / volume of hydrogen peroxide / concentration, mass or source of catalase / pH / total volume of solution",
             "(a) A second, different controlled variable: concentration of hydrogen peroxide / volume of hydrogen peroxide / concentration, mass or source of catalase / pH / total volume of solution",
@@ -1777,7 +1777,7 @@ export const biologyExam: ComprehensiveExam = {
             "A potato cylinder of initial mass 5.00 g is left in a sucrose solution. After 30 minutes its mass is 4.40 g.\n\n(a) Calculate the percentage change in mass. Show your working. [2]\n(b) Explain, in terms of water potential, why the mass changed. [3]",
           marks: 5,
           modelAnswer:
-            "(a) Change in mass = 4.40 - 5.00 = -0.60 g. Percentage change = (-0.60 / 5.00) x 100 = -12% (a 12% decrease).\n\n(b) The sucrose solution has a lower water potential (more concentrated, less free water) than the cell sap of the potato cells. Water therefore moves out of the cells, down the water potential gradient, by osmosis through the partially permeable cell membranes. The cells lose water and become flaccid, so the cylinder loses mass.",
+            "(a) Change in mass = 4.40 - 5.00 = -0.60 g. Percentage change = (-0.60 / 5.00) × 100 = -12% (a 12% decrease).\n\n(b) The sucrose solution has a lower water potential (more concentrated, less free water) than the cell sap of the potato cells. Water therefore moves out of the cells, down the water potential gradient, by osmosis through the partially permeable cell membranes. The cells lose water and become flaccid, so the cylinder loses mass.",
           markScheme: [
             "(a) mass change = -0.60 g and divides by original mass [1]",
             "(a) = -12% / 12% decrease [1]",
@@ -1789,7 +1789,7 @@ export const biologyExam: ComprehensiveExam = {
             "Dividing by the final mass instead of the original, or forgetting the minus sign / that it is a decrease.",
           difficulty: "core",
           hints: [
-            "Percentage change = (change / original) x 100.",
+            "Percentage change = (change / original) × 100.",
             "Original mass is 5.00 g.",
             "Mass fell, so water must have left the cells.",
           ],
@@ -1798,8 +1798,8 @@ export const biologyExam: ComprehensiveExam = {
               label: "Percentage change in mass",
               steps: [
                 "change = final - initial = 4.40 - 5.00 = -0.60 g",
-                "percentage change = (change / original) x 100",
-                "= (-0.60 / 5.00) x 100 = -12% (12% decrease)",
+                "percentage change = (change / original) × 100",
+                "= (-0.60 / 5.00) × 100 = -12% (12% decrease)",
               ],
             },
           ],
@@ -1942,7 +1942,7 @@ export const biologyExam: ComprehensiveExam = {
             "In pea plants, the allele for round seeds (R) is dominant to the allele for wrinkled seeds (r). A heterozygous round-seeded plant is crossed with a wrinkled-seeded plant.\n\n(a) State the genotypes of the two parents. [1]\n(b) Draw a genetic diagram (Punnett square) to show the offspring genotypes and give the expected phenotype ratio. [4]",
           marks: 5,
           modelAnswer:
-            "(a) Heterozygous round = Rr; wrinkled = rr.\n\n(b) Parents: Rr x rr. Gametes from Rr are R and r; gametes from rr are r and r.\nPunnett square:\n\n|  | r | r |\n| --- | --- | --- |\n| **R** | Rr | Rr |\n| **r** | rr | rr |\n\nOffspring genotypes: 2 Rr : 2 rr, i.e. 1 Rr : 1 rr.\nPhenotypes: Rr is round and rr is wrinkled, so the ratio is 1 round : 1 wrinkled (1 : 1).",
+            "(a) Heterozygous round = Rr; wrinkled = rr.\n\n(b) Parents: Rr × rr. Gametes from Rr are R and r; gametes from rr are r and r.\nPunnett square:\n\n|  | r | r |\n| --- | --- | --- |\n| **R** | Rr | Rr |\n| **r** | rr | rr |\n\nOffspring genotypes: 2 Rr : 2 rr, i.e. 1 Rr : 1 rr.\nPhenotypes: Rr is round and rr is wrinkled, so the ratio is 1 round : 1 wrinkled (1 : 1).",
           markScheme: [
             "(a) parents Rr and rr [1]",
             "(b) correct gametes R and r / r and r [1]",
@@ -1960,9 +1960,9 @@ export const biologyExam: ComprehensiveExam = {
           ],
           solutions: [
             {
-              label: "Monohybrid cross Rr x rr",
+              label: "Monohybrid cross Rr × rr",
               steps: [
-                "Parents: Rr x rr",
+                "Parents: Rr × rr",
                 "Gametes: R or r (from Rr); r only (from rr)",
                 "Offspring: Rr, Rr, rr, rr = 1 Rr : 1 rr",
                 "Phenotype: round (R_) : wrinkled (rr) = 1 : 1",
@@ -2057,9 +2057,9 @@ export const biologyExam: ComprehensiveExam = {
             "Cystic fibrosis is caused by a recessive allele (f); the normal allele (F) is dominant. Two parents who are both carriers have a child.\n\n(a) Using a genetic diagram, find the probability that the child has cystic fibrosis. [3]\n(b) Explain why two unaffected parents can have an affected child. [2]",
           marks: 5,
           modelAnswer:
-            "(a) Both parents are carriers: Ff x Ff. Gametes: F and f from each.\nPunnett square:\n\n|  | F | f |\n| --- | --- | --- |\n| **F** | FF | Ff |\n| **f** | Ff | ff |\n\nOffspring: 1 FF : 2 Ff : 1 ff. Only ff has cystic fibrosis, so the probability is 1 in 4 (25%).\n\n(b) Each parent is heterozygous (Ff): they carry one recessive f allele but are unaffected because the dominant F allele produces a functional protein. If both pass on their f allele, the child is ff and is affected.",
+            "(a) Both parents are carriers: Ff × Ff. Gametes: F and f from each.\nPunnett square:\n\n|  | F | f |\n| --- | --- | --- |\n| **F** | FF | Ff |\n| **f** | Ff | ff |\n\nOffspring: 1 FF : 2 Ff : 1 ff. Only ff has cystic fibrosis, so the probability is 1 in 4 (25%).\n\n(b) Each parent is heterozygous (Ff): they carry one recessive f allele but are unaffected because the dominant F allele produces a functional protein. If both pass on their f allele, the child is ff and is affected.",
           markScheme: [
-            "(a) parents Ff x Ff with correct gametes [1]",
+            "(a) parents Ff × Ff with correct gametes [1]",
             "(a) Punnett square giving FF, Ff, Ff, ff [1]",
             "(a) probability of cystic fibrosis = 1/4 or 25% [1]",
             "(b) parents are carriers / heterozygous Ff [1]",
@@ -2077,7 +2077,7 @@ export const biologyExam: ComprehensiveExam = {
             {
               label: "Probability of cystic fibrosis",
               steps: [
-                "Parents both carriers: Ff x Ff",
+                "Parents both carriers: Ff × Ff",
                 "Punnett square gives 1 FF : 2 Ff : 1 ff",
                 "Affected = ff = 1 out of 4 outcomes",
                 "Probability = 1/4 = 25%",
@@ -2400,7 +2400,7 @@ export const biologyExam: ComprehensiveExam = {
             "fall in progesterone leads to menstruation [1]",
           ],
           commonError:
-            "Mixing up which hormone triggers ovulation (LH) and which thickens the lining (oestrogen/progesterone).",
+            "Mixing up which hormone triggers ovulation (LH) and which thickens the lining (oestrogen) and which maintains it (progesterone).",
           difficulty: "challenge",
           hints: [
             "Two hormones come from the pituitary, two from the ovary.",
@@ -2497,18 +2497,18 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p2-18",
           question:
-            "A field of 600 m² contains dandelions. A student places ten 0.5 m x 0.5 m quadrats at random positions and counts a mean of 4 dandelions per quadrat.\n\n(a) Calculate the estimated total number of dandelions in the field. Show your working. [3]\n(b) Give one way the student could improve the reliability of the estimate. [1]",
+            "A field of 600 m² contains dandelions. A student places ten 0.5 m × 0.5 m quadrats at random positions and counts a mean of 4 dandelions per quadrat.\n\n(a) Calculate the estimated total number of dandelions in the field. Show your working. [3]\n(b) Give one way the student could improve the reliability of the estimate. [1]",
           marks: 4,
           modelAnswer:
-            "(a) Area of one quadrat = 0.5 x 0.5 = 0.25 m². Mean density = 4 dandelions / 0.25 m² = 16 dandelions per m². Estimated total = 16 x 600 = 9600 dandelions. (Or: 600 / 0.25 = 2400 quadrats would fit in the field, and 2400 x 4 = 9600.)\n\n(b) Use more quadrats / a larger number of samples (to give a more representative mean and reduce the effect of anomalies).",
+            "(a) Area of one quadrat = 0.5 × 0.5 = 0.25 m². Mean density = 4 dandelions / 0.25 m² = 16 dandelions per m². Estimated total = 16 × 600 = 9600 dandelions. (Or: 600 / 0.25 = 2400 quadrats would fit in the field, and 2400 × 4 = 9600.)\n\n(b) Use more quadrats / a larger number of samples (to give a more representative mean and reduce the effect of anomalies).",
           markScheme: [
             "(a) quadrat area = 0.25 m² [1]",
             "(a) density = 4 / 0.25 = 16 per m² (or 600 / 0.25 = 2400 quadrats would fit in the field) [1]",
-            "(a) total = 16 x 600 = 9600 (or 2400 x 4 = 9600) [1]",
+            "(a) total = 16 × 600 = 9600 (or 2400 × 4 = 9600) [1]",
             "(b) take more quadrats / more samples [1]",
           ],
           commonError:
-            "Forgetting to allow for the size of the quadrat before scaling up (4 x 600 = 2400 dandelions is wrong because the quadrat is not 1 m²).",
+            "Forgetting to allow for the size of the quadrat before scaling up (4 × 600 = 2400 dandelions is wrong because the quadrat is not 1 m²).",
           difficulty: "core",
           hints: [
             "First find the area of one quadrat.",
@@ -2519,9 +2519,9 @@ export const biologyExam: ComprehensiveExam = {
             {
               label: "Estimating population from quadrats",
               steps: [
-                "quadrat area = 0.5 m x 0.5 m = 0.25 m²",
+                "quadrat area = 0.5 m × 0.5 m = 0.25 m²",
                 "density = mean count / quadrat area = 4 / 0.25 = 16 per m²",
-                "total = density x field area = 16 x 600 = 9600 dandelions",
+                "total = density × field area = 16 × 600 = 9600 dandelions",
               ],
             },
           ],
@@ -2602,13 +2602,8 @@ export const biologyExam: ComprehensiveExam = {
             "Describe how you could demonstrate osmosis using Visking (dialysis) tubing, sugar solution and water, and predict the result. [4]",
           marks: 4,
           modelAnswer:
-            "Fill a length of Visking tubing with concentrated sucrose (sugar) solution, tie both ends, and record its starting mass (or fix the open end to a capillary tube to watch the level). Place the tubing in a beaker of distilled water. Leave it for a set time. Water has a higher water potential outside than inside, so water moves into the tubing by osmosis through the partially permeable Visking membrane. The tubing increases in mass / the level in the capillary rises, showing that water has moved in by osmosis. The sucrose molecules are too large to pass out easily.",
-          markScheme: [
-            "set up: sugar solution in Visking tubing placed in water [1]",
-            "water has higher water potential outside than inside / the liquid outside is more dilute than the solution inside [1]",
-            "water moves in by osmosis through the partially permeable membrane [1]",
-            "result: tubing gains mass / level rises [1]",
-          ],
+            "Fill a length of Visking tubing with concentrated sucrose (sugar) solution, tie both ends, and record its starting mass. (Or tie only one end and fix the other to a capillary tube, so that you can watch the level.) Place the tubing in a beaker of distilled water. Leave it for a set time, then find its mass (or read the level) again. Water has a higher water potential outside than inside, so water moves into the tubing by osmosis through the partially permeable Visking membrane. The tubing increases in mass / the level in the capillary rises, showing that water has moved in by osmosis. The sucrose molecules are too large to pass out easily.",
+          markScheme: ["set up: sugar solution in Visking tubing placed in water [1]","measure the mass of the tubing (or the level) at the start and again after a set time [1]","water has higher water potential outside than inside / the liquid outside is more dilute than the solution inside [1]","water moves in by osmosis through the partially permeable membrane [1]","result: tubing gains mass / level rises [1]"],
           commonError:
             "Saying that sugar moves out instead of water moving in (sucrose molecules are too large to pass through easily).",
           difficulty: "core",
@@ -2843,10 +2838,10 @@ export const biologyExam: ComprehensiveExam = {
             "Compare sexual and asexual reproduction. Give one advantage of each to an organism. [4]",
           marks: 4,
           modelAnswer:
-            "Sexual reproduction involves the fusion of two haploid gametes (fertilisation) from two parents, producing genetically different offspring. Asexual reproduction involves a single parent and produces genetically identical offspring (clones) without gametes. An advantage of sexual reproduction is that the genetic variation produced means some offspring may be better adapted to survive environmental change (raw material for natural selection). An advantage of asexual reproduction is that it is faster and needs only one parent, so a large population of well-adapted organisms can be produced quickly when conditions are favourable.",
+            "Sexual reproduction involves the fusion of two haploid gametes (fertilisation), usually from two parents, producing genetically different offspring. Asexual reproduction involves a single parent and produces genetically identical offspring (clones) without gametes. An advantage of sexual reproduction is that the genetic variation produced means some offspring may be better adapted to survive environmental change (raw material for natural selection). An advantage of asexual reproduction is that it is faster and needs only one parent, so a large population of well-adapted organisms can be produced quickly when conditions are favourable.",
           markScheme: [
-            "sexual: fusion of gametes / two parents / genetically varied offspring [1]",
-            "asexual: one parent / no gametes / genetically identical offspring [1]",
+            "sexual: gametes fuse (fertilisation) / offspring genetically varied ('two parents' alone does not score) [1]",
+            "asexual: no gametes / no fertilisation / offspring genetically identical, clones ('one parent' alone does not score) [1]",
             "advantage of sexual: variation aids survival/adaptation [1]",
             "advantage of asexual: fast / only one parent needed / spreads good genotype [1]",
           ],
@@ -2854,7 +2849,7 @@ export const biologyExam: ComprehensiveExam = {
             "Listing differences but not giving a clear advantage of each.",
           difficulty: "core",
           hints: [
-            "How many parents and what about variation in each type?",
+            "Do gametes fuse? Are the offspring identical or varied?",
             "Variation is the key benefit of sexual reproduction.",
             "Speed and a single parent benefit asexual reproduction.",
           ],
@@ -2865,16 +2860,16 @@ export const biologyExam: ComprehensiveExam = {
             "In tomato plants, red fruit (R) is dominant to yellow fruit (r). A cross between two plants gives 152 red and 148 yellow fruited offspring.\n\n(a) State the most likely genotypes of the two parents. [2]\n(b) Explain how the offspring ratio supports your answer. [3]",
           marks: 5,
           modelAnswer:
-            "(a) The offspring are roughly 1 red : 1 yellow. This is the result of a cross Rr x rr (a test cross). So one parent is heterozygous red (Rr) and the other is yellow (rr).\n\n(b) An Rr x rr cross gives gametes R or r from the heterozygous parent and r only from the yellow parent, producing offspring Rr (red) and rr (yellow) in a 1 : 1 ratio. The observed numbers (152 : 148) are approximately 1 : 1, which matches the expected ratio (small differences are due to the random nature of fertilisation), supporting the genotypes Rr and rr.",
+            "(a) The offspring are roughly 1 red : 1 yellow. This is the result of a cross Rr × rr (a test cross). So one parent is heterozygous red (Rr) and the other is yellow (rr).\n\n(b) An Rr × rr cross gives gametes R or r from the heterozygous parent and r only from the yellow parent, producing offspring Rr (red) and rr (yellow) in a 1 : 1 ratio. The observed numbers (152 : 148) are approximately 1 : 1, which matches the expected ratio (small differences are due to the random nature of fertilisation), supporting the genotypes Rr and rr.",
           markScheme: [
             "(a) one parent Rr (heterozygous red) [1]",
             "(a) other parent rr (yellow) [1]",
-            "(b) Rr x rr gives offspring Rr and rr [1]",
+            "(b) Rr × rr gives offspring Rr and rr [1]",
             "(b) expected ratio 1 red : 1 yellow [1]",
             "(b) observed ~152:148 is approximately 1:1, supporting this [1]",
           ],
           commonError:
-            "Choosing Rr x Rr (which would give a 3 : 1 ratio, not the observed 1 : 1).",
+            "Choosing Rr × Rr (which would give a 3 : 1 ratio, not the observed 1 : 1).",
           difficulty: "challenge",
           hints: [
             "What ratio do the numbers approximate to?",
@@ -2886,7 +2881,7 @@ export const biologyExam: ComprehensiveExam = {
               label: "Deducing parents from the ratio",
               steps: [
                 "152 : 148 is approximately 1 : 1",
-                "A 1 : 1 phenotype ratio comes from Rr x rr",
+                "A 1 : 1 phenotype ratio comes from Rr × rr",
                 "Gametes: R or r (from Rr); r only (from rr)",
                 "Offspring: Rr (red) and rr (yellow) in a 1 : 1 ratio - matches the data",
               ],
@@ -3117,11 +3112,11 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p4-05",
           question:
-            "Explain how the products of photosynthesis (glucose) are used and stored by a plant. Give three uses. [4]",
+            "Explain how a plant uses and stores the glucose made in photosynthesis. Give four different ways. [4]",
           marks: 4,
           modelAnswer:
-            "Glucose made in photosynthesis is used by the plant in several ways: (1) it is used in respiration to release energy for the plant's processes; (2) it is converted to starch for storage (an insoluble store that does not affect water potential); (3) it is converted to cellulose to build cell walls; (4) it is used with nitrate ions to make amino acids and then proteins; (5) it is converted to lipids/oils for storage (e.g. in seeds), or to sucrose for transport. (Any three uses, plus storage as starch.)",
-          markScheme: ["used in respiration to release energy [1]","stored as starch / an insoluble store [1]","converted to cellulose for cell walls [1]","used with nitrate ions to make amino acids / proteins [1]","converted to lipids / oils, stored in seeds [1]","converted to sucrose for transport in the phloem [1]"],
+            "Glucose made in photosynthesis is used by the plant in several ways: (1) it is used in respiration to release energy for the plant's processes; (2) it is converted to starch for storage (an insoluble store that does not affect water potential); (3) it is converted to cellulose to build cell walls; (4) it is used with nitrate ions to make amino acids and then proteins; (5) it is converted to lipids/oils for storage (e.g. in seeds); (6) it is converted to sucrose for transport in the phloem. (Any four of these.)",
+          markScheme: ["used in respiration to release energy [1]","stored as starch / an insoluble store [1]","converted to cellulose for cell walls [1]","used with nitrate ions to make amino acids / proteins [1]","converted to lipids / oils (for example, stored in seeds) [1]","made into sucrose / carried in the phloem as sucrose [1]"],
           commonError:
             "Saying glucose is stored directly (it is converted to starch for storage, as glucose would affect water potential).",
           difficulty: "core",
@@ -3278,9 +3273,9 @@ export const biologyExam: ComprehensiveExam = {
             "(a) The adrenal glands (on top of the kidneys).\n\n(b) Adrenaline increases the heart rate, so blood (carrying oxygen and glucose) is delivered faster to the muscles for respiration. It increases the breathing rate and depth, so more oxygen is taken in and more carbon dioxide removed. It causes the liver to release glucose (from glycogen), raising blood glucose to provide more substrate for respiration in the muscles. It can also dilate the pupils and divert blood to the muscles. These changes prepare the body for 'fight or flight'.",
           markScheme: [
             "(a) adrenal gland(s) [1]",
-            "(b) increases heart rate [1]",
-            "(b) increases breathing rate [1]",
-            "(b) raises blood glucose (from liver glycogen) / another correct effect, e.g. more blood sent to the muscles, wider pupils [1]",
+            "(b) one effect: increases heart rate / increases breathing rate / raises blood glucose (from liver glycogen) / sends more blood to the muscles / widens the pupils [1]",
+            "(b) a second, different effect: increases heart rate / increases breathing rate / raises blood glucose (from liver glycogen) / sends more blood to the muscles / widens the pupils [1]",
+            "(b) a third, different effect: increases heart rate / increases breathing rate / raises blood glucose (from liver glycogen) / sends more blood to the muscles / widens the pupils [1]",
             "(b) explains how an effect prepares the body, e.g. muscles get more oxygen and glucose, so they respire faster and release more energy for action [1]",
           ],
           commonError:
@@ -3324,9 +3319,9 @@ export const biologyExam: ComprehensiveExam = {
           markScheme: [
             "(a) mitosis: growth / repair / cloning / asexual reproduction [1]",
             "(a) meiosis: produces gametes for sexual reproduction [1]",
-            "(b) meiosis halves chromosome number / mitosis keeps it the same [1]",
-            "(b) meiosis gives genetically varied cells / mitosis gives identical cells [1]",
-            "(b) meiosis four cells/two divisions vs mitosis two cells/one division [1]",
+            "(b) one difference: meiosis halves the chromosome number, mitosis keeps it the same / meiosis gives genetically different cells, mitosis gives identical cells / meiosis makes four cells, mitosis makes two / meiosis has two divisions, mitosis has one [1]",
+            "(b) a second difference (not the same one): meiosis halves the chromosome number, mitosis keeps it the same / meiosis gives genetically different cells, mitosis gives identical cells / meiosis makes four cells, mitosis makes two / meiosis has two divisions, mitosis has one [1]",
+            "(b) a third difference (not one already given): meiosis halves the chromosome number, mitosis keeps it the same / meiosis gives genetically different cells, mitosis gives identical cells / meiosis makes four cells, mitosis makes two / meiosis has two divisions, mitosis has one [1]",
           ],
           commonError:
             "Saying mitosis produces gametes (it does not - meiosis does).",
@@ -3377,29 +3372,29 @@ export const biologyExam: ComprehensiveExam = {
             "A scientist counts a bacterial population. It starts at 500 cells and doubles every 30 minutes under ideal conditions.\n\n(a) Calculate the number of bacteria after 2 hours. Show your working. [3]\n(b) Suggest why this exponential growth does not continue indefinitely in a closed flask. [2]",
           marks: 5,
           modelAnswer:
-            "(a) In 2 hours there are 2 x 60 / 30 = 4 doubling periods. Number = 500 x 2^4 = 500 x 16 = 8000 bacteria.\n\n(b) In a closed flask the nutrients (food) become used up and toxic waste products build up; there is also limited space. These factors slow and then stop reproduction (and increase death), so the population cannot keep doubling and levels off (or declines).",
+            "(a) In 2 hours there are 2 × 60 / 30 = 4 doubling periods. Number = 500 × 2⁴ = 500 × 16 = 8000 bacteria.\n\n(b) In a closed flask the nutrients (food) become used up and toxic waste products build up; there is also limited space. These factors slow and then stop reproduction (and increase death), so the population cannot keep doubling and levels off (or declines).",
           markScheme: [
             "(a) number of doublings = 4 [1]",
-            "(a) 500 x 2^4 = 500 x 16 [1]",
+            "(a) 500 × 2⁴ = 500 × 16 [1]",
             "(a) = 8000 bacteria [1]",
             "(b) nutrients run out / toxic waste builds up / limited space [1]",
             "(b) reproduction slows or stops / population levels off [1]",
           ],
           commonError:
-            "Multiplying 500 by 4 (the number of periods) instead of by 2^4, or using the wrong number of doublings.",
+            "Multiplying 500 by 4 (the number of periods) instead of by 2⁴, or using the wrong number of doublings.",
           difficulty: "challenge",
           hints: [
             "How many 30-minute periods are in 2 hours?",
             "Each period multiplies the number by 2.",
-            "Number = start x 2^(number of doublings).",
+            "Number = start × 2^(number of doublings).",
           ],
           solutions: [
             {
               label: "Exponential bacterial growth",
               steps: [
                 "2 hours = 120 minutes; doublings = 120 / 30 = 4",
-                "final number = initial x 2^(doublings) = 500 x 2^4",
-                "2^4 = 16, so 500 x 16 = 8000 bacteria",
+                "final number = initial × 2^(doublings) = 500 × 2⁴",
+                "2⁴ = 16, so 500 × 16 = 8000 bacteria",
               ],
             },
           ],

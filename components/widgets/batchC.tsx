@@ -42,6 +42,7 @@ function OsmosisExplorer() {
   const baseR = 42;
   const r = baseR + t * 16; // 26 .. 58
   const wallSide = 86; // plant cell wall is a fixed square
+  const half = diff > 8 ? 36 - (diff / 50) * 10 : 40; // plant membrane: against the wall unless plasmolysed
 
   const concLabel =
     diff < -8 ? "Dilute (higher water potential)" : diff > 8 ? "Concentrated (lower water potential)" : "Same as cell (isotonic)";
@@ -61,8 +62,18 @@ function OsmosisExplorer() {
             <>
               {/* plant cell wall (fixed) */}
               <rect x={110 - wallSide / 2} y={75 - wallSide / 2} width={wallSide} height={wallSide} rx="6" fill="none" stroke="#fbbf24" strokeWidth="4" />
-              {/* membrane + contents pull away from wall when plasmolysed */}
-              <ellipse cx="110" cy="75" rx={Math.min(40, r)} ry={Math.min(40, r)} fill="#1d4ed8" fillOpacity="0.4" stroke="#34d399" strokeWidth="2" />
+              {/* membrane + contents press against the wall, and pull away from it only when plasmolysed */}
+              <rect
+                x={110 - half}
+                y={75 - half}
+                width={2 * half}
+                height={2 * half}
+                rx={diff > 8 ? 14 : 4}
+                fill="#1d4ed8"
+                fillOpacity="0.4"
+                stroke="#34d399"
+                strokeWidth="2"
+              />
             </>
           )}
           {/* water movement arrow */}
@@ -119,16 +130,17 @@ function Transpiration() {
   // Build a relative index (1.0 ≈ baseline). Each factor pushes correctly:
   // hot ↑, dry (low humidity) ↑, windy ↑, bright ↑.
   const tempF = 0.4 + (temp / 20) * 0.6; // 5°C→0.55, 20°C→1.0, 40°C→1.6
-  const humF = 1.4 - (humidity / 100) * 1.2; // 0%→1.4, 50%→0.8, 100%→0.2
+  const humF = 1.6 * (1 - humidity / 100); // 0%→1.6, 50%→0.8, 100%→0 (saturated air: no gradient)
   const windF = 0.5 + wind * 0.3; // 0→0.5, 2→1.1, 5→2.0
-  const lightF = 0.4 + (light / 100) * 1.0; // 0%→0.4, 50%→0.9, 100%→1.4
+  const lit = light / 100;
+  const lightF = 0.05 + 2.25 * lit - 1.1 * lit * lit; // dark→0.05 (stomata closed), 50%→0.9, 100%→1.2 (levels off)
   const raw = tempF * humF * windF * lightF;
   // Normalise so the default (20°C,50%,wind2,50%) ≈ 1.0; clamp display.
   const baseline = 1.0 * 0.8 * 1.1 * 0.9; // ≈ 0.792
   const rel = raw / baseline;
-  const relClamped = Math.max(0.05, Math.min(5, rel));
+  const relClamped = Math.max(0.05, Math.min(8, rel));
 
-  const barW = Math.round((relClamped / 5) * 180);
+  const barW = Math.round((relClamped / 8) * 180);
   const speedWord = rel < 0.5 ? "very slow" : rel < 0.9 ? "slow" : rel < 1.3 ? "moderate" : rel < 2.2 ? "fast" : "very fast";
 
   return (
@@ -250,10 +262,16 @@ function BondPredictor() {
 
   const bothNonMetal = !a.metal && !b.metal;
   const oneEach = a.metal !== b.metal;
+  const noIonic = oneEach && (a.sym === "C" || b.sym === "C"); // carbon does not form simple ions
 
   let bondType: string;
   let detail: ReactNode;
-  if (oneEach) {
+  if (noIonic) {
+    bondType = "Not ionic";
+    detail = (
+      <>Carbon would have to gain 4 electrons to fill its outer shell, so it does not form simple ions with metals.</>
+    );
+  } else if (oneEach) {
     bondType = "Ionic";
     const metal = a.metal ? a : b;
     const nonmetal = a.metal ? b : a;
@@ -261,8 +279,8 @@ function BondPredictor() {
       <>
         Electrons are <strong>transferred</strong> from {metal.name} to {nonmetal.name}:{" "}
         {metal.sym}
-        <sup>{metal.valence}+</sup> and {nonmetal.sym}
-        <sup>{nonmetal.valence}−</sup>.
+        <sup>{metal.valence > 1 && metal.valence}+</sup> and {nonmetal.sym}
+        <sup>{nonmetal.valence > 1 && nonmetal.valence}−</sup>.
       </>
     );
   } else if (bothNonMetal) {
@@ -276,7 +294,10 @@ function BondPredictor() {
     bondType = "Metallic";
     detail = (
       <>
-        Two metals form an <strong>alloy / metallic</strong> bonding — positive ions in a sea of delocalised electrons (not a simple compound).
+        <strong>Metallic</strong> bonding: positive ions in a sea of delocalised electrons.{" "}
+        {a.sym === b.sym
+          ? `This is just pure ${a.name.toLowerCase()}.`
+          : "Mixing two metals gives an alloy, not a compound with a fixed formula."}
       </>
     );
   }
@@ -287,11 +308,13 @@ function BondPredictor() {
   if (oneEach) {
     const metal = a.metal ? a : b;
     const nonmetal = a.metal ? b : a;
-    formula = combineFormula(metal, nonmetal);
+    formula = noIonic ? "none" : combineFormula(metal, nonmetal);
   } else if (bothNonMetal) {
-    formula = combineFormula(a, b);
+    const rank = ["C", "H", "Cl", "O", "F"]; // the usual writing order: CH₄, HCl, Cl₂O, OF₂
+    if (a.sym === b.sym) formula = a.sym === "C" ? "C (diamond, graphite)" : `${a.sym}₂`;
+    else formula = rank.indexOf(a.sym) < rank.indexOf(b.sym) ? combineFormula(a, b) : combineFormula(b, a);
   } else {
-    formula = `${a.sym}/${b.sym} mixture`;
+    formula = a.sym === b.sym ? `${a.sym} (pure metal)` : `${a.sym}/${b.sym} alloy`;
   }
 
   const typeColor = bondType === "Ionic" ? "#fbbf24" : bondType === "Covalent" ? "#34d399" : "#a78bfa";
@@ -307,8 +330,8 @@ function BondPredictor() {
           <circle cx="150" cy="40" r="24" fill="none" stroke={b.metal ? "#38bdf8" : "#a78bfa"} strokeWidth="2.5" />
           <text x="150" y="45" textAnchor="middle" fontSize="16" fontWeight="bold" fill={b.metal ? "#38bdf8" : "#a78bfa"}>{b.sym}</text>
           <text x="150" y="72" textAnchor="middle" fontSize="8" fill="#b7bce0">{b.metal ? "metal" : "non-metal"}</text>
-          {oneEach ? (
-            <path d="M98,40 L122,40" stroke="#fbbf24" strokeWidth="2.5" markerEnd="url(#bt)" />
+          {noIonic ? null : oneEach ? (
+            <path d={a.metal ? "M98,40 L122,40" : "M122,40 L98,40"} stroke="#fbbf24" strokeWidth="2.5" markerEnd="url(#bt)" />
           ) : (
             <line x1="98" y1="40" x2="122" y2="40" stroke={typeColor} strokeWidth="2.5" />
           )}
@@ -334,12 +357,13 @@ function BondPredictor() {
 
       <Caption>
         {detail}{" "}
-        {oneEach
-          ? "A metal + a non-metal → ionic bonding (electron transfer)."
-          : bothNonMetal
-            ? "A non-metal + a non-metal → covalent bonding (electron sharing)."
-            : "Two metals do not form a compound this way."}{" "}
-        The formula is found by balancing combining powers so the charges cancel.
+        {noIonic
+          ? "Carbon normally bonds covalently, with other non-metals."
+          : oneEach
+            ? "A metal + a non-metal → ionic bonding (electron transfer). The formula is found by making the + and − charges cancel."
+            : bothNonMetal
+              ? "A non-metal + a non-metal → covalent bonding (electron sharing). The formula is found from the number of bonds each atom needs to form."
+              : ""}
       </Caption>
     </Wrap>
   );
@@ -384,8 +408,8 @@ function RfCalculator() {
           <line x1="48" y1={baseY} x2="48" y2={spotY} stroke="#34d399" strokeWidth="1.2" markerEnd="url(#rfa)" />
           <line x1="34" y1={baseY} x2="34" y2={frontY} stroke="#fbbf24" strokeWidth="1.2" markerEnd="url(#rfb)" />
           <defs>
-            <marker id="rfa" markerWidth="7" markerHeight="7" refX="3" refY="3" orient="auto"><path d="M0,6 L3,0 L6,6 z" fill="#34d399" /></marker>
-            <marker id="rfb" markerWidth="7" markerHeight="7" refX="3" refY="3" orient="auto"><path d="M0,6 L3,0 L6,6 z" fill="#fbbf24" /></marker>
+            <marker id="rfa" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#34d399" /></marker>
+            <marker id="rfb" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#fbbf24" /></marker>
           </defs>
         </svg>
       </div>

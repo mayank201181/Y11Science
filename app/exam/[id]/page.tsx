@@ -46,6 +46,9 @@ export default function ExamPage() {
           <button className="chip" onClick={() => setOpenPaper(null)}>
             ← All papers
           </button>
+          {current.description && (
+            <p className="card p-3 text-sm text-ink-soft">{current.description}</p>
+          )}
           <PaperRunner
             title={current.title}
             items={current.questions.map((q) =>
@@ -66,7 +69,13 @@ export default function ExamPage() {
                 className="card p-4 text-left hover:-translate-y-0.5 transition"
               >
                 <div className="font-bold">{p.title}</div>
-                <div className="text-xs text-ink-soft">{p.questions.length} questions</div>
+                <div className="text-xs text-ink-soft">
+                  {p.questions.length} questions
+                  {p.kind === "qa"
+                    ? ` · ${p.questions.reduce((n, q) => n + ("marks" in q ? (q.marks ?? 0) : 0), 0)} marks`
+                    : ""}
+                </div>
+                {p.description && <p className="text-sm text-ink-soft mt-1">{p.description}</p>}
               </button>
             ) : (
               <div key={p.id} className="card p-4 opacity-60">

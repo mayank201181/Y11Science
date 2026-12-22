@@ -1372,7 +1372,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             question: "Glucose can be stored as starch in plant cells. Explain two ways in which the properties of starch make it suitable for storing glucose. [4]",
             marks: 4,
             modelAnswer: "Starch is insoluble in water, so it does not dissolve and does not lower the water potential of the cell — therefore it does not cause water to enter the cell by osmosis, and it stays where it is stored. Starch is also compact: its glucose units are coiled (alpha glycosidic bonds) and branched, so a large amount of glucose can be packed into a small space. When glucose is needed, the starch can be hydrolysed back to glucose by enzymes.",
-            markScheme: ["Insoluble / another correct property (1)","Why that helps: does not lower the water potential / no water enters by osmosis / does not dissolve away (1)","Compact because it is coiled or branched / easily hydrolysed by enzymes / a second correct property (1)","Why that helps: a lot of glucose fits into a small space / glucose is released when the cell needs it (1)"],
+            markScheme: ["Insoluble / another correct property (1)","Why that helps: does not lower the water potential / no water enters by osmosis / does not dissolve away (1)","Compact (its chains are coiled and branched) / easily hydrolysed by enzymes / a second correct property (1)","Why that helps: a lot of glucose fits into a small space / glucose is released when the cell needs it (1)"],
             commonError: "Saying starch is used because it 'has more energy' than glucose — it simply stores the same glucose units conveniently. Forgetting the osmosis/water-potential link.",
             difficulty: "core",
             hints: [
@@ -1750,7 +1750,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
               "Add ethanol and shake to dissolve fat (1)",
               "Pour into (cold) water (1)",
               "Fat is soluble in ethanol but insoluble in water (1)",
-              "so it comes out as tiny droplets / an emulsion, which scatter light and look cloudy white (1)",
+              "so it comes out as tiny droplets / an emulsion, which look cloudy white (accept: the droplets scatter light) (1)",
             ],
             commonError: "Saying a chemical reaction occurs — the test is physical: fat simply comes out of solution as droplets when ethanol meets water.",
             difficulty: "core",

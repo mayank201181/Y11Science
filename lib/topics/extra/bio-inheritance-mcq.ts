@@ -303,7 +303,7 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-inheritance-bm2-15",
     question:
-      "Down's syndrome is a chromosomal mutation in which an individual's body cells contain three copies of chromosome 21 instead of two. How does this condition usually arise?",
+      "Extension (beyond 4BI1): Down's syndrome is a chromosomal mutation in which an individual's body cells contain three copies of chromosome 21 instead of two. How does this condition usually arise?",
     options: [
       "A single base is replaced inside the haemoglobin gene during transcription",
       "Ionising UV radiation mutates adult skin cells many years after birth",
@@ -731,28 +731,28 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-inheritance-bm4-15",
     question:
-      "In the human ABO blood group system, three alleles control red blood cell surface antigens: I^A, I^B, and i. Which statement correctly describes their dominance relationships and the antigens they produce?",
+      "In the human ABO blood group system, three alleles control red blood cell surface antigens: Iᴬ, Iᴮ, and i. Which statement correctly describes their dominance relationships and the antigens they produce?",
     options: [
-      "I^A and I^B are codominant producing antigens A and B respectively, while both are dominant over i which makes no antigen",
-      "I^A is completely dominant over I^B, while i is codominant with both and produces antigen O on red blood cells",
-      "All three alleles I^A, I^B, and i are equally codominant, so every individual makes three different surface antigens",
-      "Only the recessive allele i produces surface antigens on red blood cells, while I^A and I^B suppress antigen production",
+      "Iᴬ and Iᴮ are codominant producing antigens A and B respectively, while both are dominant over i which makes no antigen",
+      "Iᴬ is completely dominant over Iᴮ, while i is codominant with both and produces antigen O on red blood cells",
+      "All three alleles Iᴬ, Iᴮ, and i are equally codominant, so every individual makes three different surface antigens",
+      "Only the recessive allele i produces surface antigens on red blood cells, while Iᴬ and Iᴮ suppress antigen production",
     ],
     answerIndex: 0,
     explanation:
-      "In the ABO multiple-allele system, I^A codes for antigen A, I^B codes for antigen B, and i produces no antigen; I^A and I^B are codominant (both expressed together in blood group AB) and both are dominant over i. A common misconception is thinking the i allele produces an 'O antigen', whereas blood group O (ii) actually lacks both A and B antigens.",
+      "In the ABO multiple-allele system, Iᴬ codes for antigen A, Iᴮ codes for antigen B, and i produces no antigen; Iᴬ and Iᴮ are codominant (both expressed together in blood group AB) and both are dominant over i. A common misconception is thinking the i allele produces an 'O antigen', whereas blood group O (ii) actually lacks both A and B antigens.",
     difficulty: "core",
     hints: [
-      "Think about why a person with genotype I^A I^B has blood group AB rather than just A or just B.",
+      "Think about why a person with genotype Iᴬ Iᴮ has blood group AB rather than just A or just B.",
       "Does the recessive allele i code for a surface antigen, or does it produce no antigen at all?",
     ],
-    strategy: "Separate codominance (I^A with I^B) from complete dominance (both over i)",
+    strategy: "Separate codominance (Iᴬ with Iᴮ) from complete dominance (both over i)",
     guideRef: "Codominance, Blood Groups and Sex Determination",
   },
   {
     id: "bio-inheritance-bm4-16",
     question:
-      "Extension (beyond 4BI1): Red-green colour blindness is X-linked recessive (X^N = normal vision, X^n = colour blind). A colour-blind man (X^n Y) and a carrier woman (X^N X^n) have children. What percentage of their DAUGHTERS are expected to be colour blind?",
+      "Extension (beyond 4BI1): Red-green colour blindness is X-linked recessive (Xᴺ = normal vision, Xⁿ = colour blind). A colour-blind man (Xⁿ Y) and a carrier woman (Xᴺ Xⁿ) have children. What percentage of their DAUGHTERS are expected to be colour blind?",
     options: [
       "0%",
       "25%",
@@ -761,11 +761,11 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Every daughter inherits X^n from her colour-blind father and either X^N or X^n from her carrier mother, giving daughters in a 1 : 1 ratio of X^N X^n (normal vision carrier) to X^n X^n (colour blind) — so 50% of daughters are expected to be colour blind. Students often mistakenly pick 25% (the proportion of ALL children who are colour-blind daughters) or 0% (wrongly thinking females cannot be colour blind).",
+      "Every daughter inherits Xⁿ from her colour-blind father and either Xᴺ or Xⁿ from her carrier mother, giving daughters in a 1 : 1 ratio of Xᴺ Xⁿ (normal vision carrier) to Xⁿ Xⁿ (colour blind) — so 50% of daughters are expected to be colour blind. Students often mistakenly pick 25% (the proportion of ALL children who are colour-blind daughters) or 0% (wrongly thinking females cannot be colour blind).",
     difficulty: "challenge",
     hints: [
       "Which sex chromosome does a father ALWAYS pass to his daughters?",
-      "List the two equally likely genotypes for daughters only from X^n Y × X^N X^n.",
+      "List the two equally likely genotypes for daughters only from Xⁿ Y × Xᴺ Xⁿ.",
       "Check the wording: percentage of their DAUGHTERS, not percentage of all children.",
     ],
     strategy: "Restrict the denominator to the specified sex (daughters only)",
@@ -870,7 +870,7 @@ const paper5Questions: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "A foreign gene inserted into another organism during genetic engineering is called a transgene, and the modified recipient is called a transgenic (or GM) organism. A common trap is confusing the transgene with a plasmid, which is the circular bacterial DNA loop acting as the carrier vector.",
+      "A foreign gene inserted into another organism during genetic engineering is called a transgene, and the organism that receives it is now genetically modified (GM). If the gene came from a different species, the organism is also called transgenic. A common trap is confusing the transgene with a plasmid, which is the circular bacterial DNA loop acting as the carrier vector.",
     difficulty: "warmup",
     hints: [
       "Link this word to the adjective 'transgenic' used for genetically modified organisms.",
@@ -1392,14 +1392,14 @@ const paper6Questions: MCQ[] = [
     question:
       "A baby has blood group O (genotype ii), and her mother has blood group A. Which genotype could the baby's biological father NOT have?",
     options: [
-      "I^A i (blood group A)",
-      "I^B i (blood group B)",
+      "Iᴬ i (blood group A)",
+      "Iᴮ i (blood group B)",
       "ii (blood group O)",
-      "I^A I^B (blood group AB)",
+      "Iᴬ Iᴮ (blood group AB)",
     ],
     answerIndex: 3,
     explanation:
-      "To inherit blood group O (ii), the baby must receive one recessive i allele from her mother (making the mother I^A i) and one i allele from her biological father. A father with genotype I^A I^B carries no i allele and can only pass on I^A or I^B, so he cannot have a blood group O child. A common trap is assuming a blood group A or B father cannot father an O child, forgetting that I^A i and I^B i both carry i.",
+      "To inherit blood group O (ii), the baby must receive one recessive i allele from her mother (making the mother Iᴬ i) and one i allele from her biological father. A father with genotype Iᴬ Iᴮ carries no i allele and can only pass on Iᴬ or Iᴮ, so he cannot have a blood group O child. A common trap is assuming a blood group A or B father cannot father an O child, forgetting that Iᴬ i and Iᴮ i both carry i.",
     difficulty: "core",
     hints: [
       "For a baby to be ii, what allele must EVERY possible biological father be able to contribute?",
@@ -1411,20 +1411,20 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-07",
     question:
-      "Extension (beyond 4BI1): Haemophilia is an X-linked recessive condition (X^H = normal clotting, X^h = haemophilia). An affected father (X^h Y) and a homozygous unaffected mother (X^H X^H) have children. What are the expected genotypes and phenotypes of all their children?",
+      "Extension (beyond 4BI1): Haemophilia is an X-linked recessive condition (Xᴴ = normal clotting, Xʰ = haemophilia). An affected father (Xʰ Y) and a homozygous unaffected mother (Xᴴ Xᴴ) have children. What are the expected genotypes and phenotypes of all their children?",
     options: [
-      "All daughters are unaffected carriers (X^H X^h), and all sons are unaffected (X^H Y)",
-      "All sons have haemophilia (X^h Y), and all daughters are homozygous normal (X^H X^H)",
-      "Half of the sons have haemophilia (X^h Y), and half of the daughters are affected",
-      "All daughters have haemophilia (X^h X^h), and all sons are unaffected carriers (X^H Y)",
+      "All daughters are unaffected carriers (Xᴴ Xʰ), and all sons are unaffected (Xᴴ Y)",
+      "All sons have haemophilia (Xʰ Y), and all daughters are homozygous normal (Xᴴ Xᴴ)",
+      "Half of the sons have haemophilia (Xʰ Y), and half of the daughters are affected",
+      "All daughters have haemophilia (Xʰ Xʰ), and all sons are unaffected carriers (Xᴴ Y)",
     ],
     answerIndex: 0,
     explanation:
-      "The affected father (X^h Y) passes his X^h chromosome to all daughters (who also get X^H from their mother, making every daughter an unaffected carrier X^H X^h) and passes his Y chromosome to all sons (who get X^H from their mother, making every son unaffected X^H Y). A very common misconception is thinking an affected father passes an X-linked disorder directly to his sons.",
+      "The affected father (Xʰ Y) passes his Xʰ chromosome to all daughters (who also get Xᴴ from their mother, making every daughter an unaffected carrier Xᴴ Xʰ) and passes his Y chromosome to all sons (who get Xᴴ from their mother, making every son unaffected Xᴴ Y). A very common misconception is thinking an affected father passes an X-linked disorder directly to his sons.",
     difficulty: "challenge",
     hints: [
-      "An affected father passes Y to his sons and X^h to his daughters.",
-      "The mother is X^H X^H, so she gives X^H to every child — combine this with the father's gametes.",
+      "An affected father passes Y to his sons and Xʰ to his daughters.",
+      "The mother is Xᴴ Xᴴ, so she gives Xᴴ to every child — combine this with the father's gametes.",
     ],
     strategy: "Remember: fathers NEVER pass X-linked traits to sons, but ALWAYS pass their X to daughters",
     guideRef: "Codominance, Blood Groups and Sex Determination",
@@ -1432,7 +1432,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-08",
     question:
-      "Extension (beyond 4BI1): When writing genotypes for X-linked traits such as colour blindness or haemophilia, why must alleles always be written attached to the X chromosome (e.g. X^H X^h and X^h Y) rather than as bare letters?",
+      "Extension (beyond 4BI1): When writing genotypes for X-linked traits such as colour blindness or haemophilia, why must alleles always be written attached to the X chromosome (e.g. Xᴴ Xʰ and Xʰ Y) rather than as bare letters?",
     options: [
       "Bare letters are reserved exclusively for codominant blood groups and never for recessive traits",
       "Attaching alleles to the X preserves the fact that males carry only one copy while females carry two",
@@ -1444,7 +1444,7 @@ const paper6Questions: MCQ[] = [
       "Writing sex-linked alleles attached to the X chromosome (with no matching allele on the Y) retains the crucial information that males carry only one copy of the gene while females carry two, which explains why males cannot be carriers. Dropping the X leads students to accidentally give males two alleles like an autosomal gene.",
     difficulty: "challenge",
     hints: [
-      "Compare the genotype X^h Y with writing just 'h' or 'hh' — what crucial genetic information disappears?",
+      "Compare the genotype Xʰ Y with writing just 'h' or 'hh' — what crucial genetic information disappears?",
       "Think about why males and females inherit X-linked traits differently.",
     ],
     strategy: "Keep alleles attached to X so male hemizygosity (one copy) is never lost",
@@ -1474,7 +1474,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-10",
     question:
-      "Which comparison correctly distinguishes sickle-cell anaemia from Down's syndrome in terms of the scale of genetic mutation?",
+      "Extension (beyond 4BI1): Which comparison correctly distinguishes sickle-cell anaemia from Down's syndrome in terms of the scale of genetic mutation?",
     options: [
       "Sickle-cell anaemia involves an extra chromosome 21, while Down's syndrome is a single-base swap",
       "Both conditions arise from somatic skin-cell mutations caused by UV light after birth",

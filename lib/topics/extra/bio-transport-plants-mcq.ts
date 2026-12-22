@@ -197,7 +197,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Transpiration and translocation happen simultaneously in the same vascular bundle: dissolved mineral ions (potassium) travel upward only in dead xylem vessels, while organic solutes (sucrose) are translocated both upward and downward in living phloem toward sinks. Mixing up which tissue carries minerals versus sugars is a frequent error.",
+      "The transpiration stream and translocation happen at the same time in the same vascular bundle: dissolved mineral ions (potassium) travel upward only in dead xylem vessels, while organic solutes (sucrose) are translocated both upward and downward in living phloem toward sinks. Mixing up which tissue carries minerals versus sugars is a frequent error.",
     hints: [
       "Classify each tracer first: organic sugar vs inorganic mineral ion.",
       "Match each substance to its vascular tissue and permitted direction of travel.",

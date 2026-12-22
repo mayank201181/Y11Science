@@ -317,7 +317,7 @@ export function CramSheet({
               🚨 Rapid Pre-Test Cram &amp; Mark-Saver Sheet · {packs[0]?.specRefs}
             </div>
             <p className="text-sm text-ink-soft mt-0.5">
-              Everything Edexcel examiners reward — and every red-pen trap that loses marks in{" "}
+              Key points that earn marks, and common slips that lose them, in{" "}
               <strong className="text-ink">{packs[0]?.title}</strong>.
             </p>
           </div>
@@ -464,7 +464,7 @@ export function CramSheet({
               (pack.examMistakes.length > 0 || pack.questionTraps.length > 0) ? (
                 <section className="space-y-3">
                   <h3 className="flex items-center gap-2 text-base font-black tone-rose">
-                    <span aria-hidden>⚠️</span> Real Structured-Paper Mark Losers
+                    <span aria-hidden>⚠️</span> Structured-Question Mark Losers
                   </h3>
                   {pack.questionTraps.length > 0 ? (
                     <div className="grid gap-2.5 sm:grid-cols-2">

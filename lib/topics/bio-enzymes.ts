@@ -129,7 +129,7 @@ export const bioEnzymes: Topic = {
       },
       whyItWorks:
         "The enzyme's 3D shape is maintained by many weak interactions — hydrogen bonds, ionic bonds, and van der Waals forces — between amino acid side chains. " +
-        "Each of these bonds is weak, so at high temperatures the molecule vibrates strongly enough to break it. " +
+        "Each of these bonds is weak, so at high temperatures the molecule vibrates strongly enough to break many of them. " +
         "When the temperature exceeds a threshold, enough bonds break simultaneously that the polypeptide chain collapses into a different, non-functional conformation. " +
         "Cooling does not undo this: the chain is now tangled, so the same bonds cannot re-form in their original arrangement.",
       strategies: ["Sketch the rate–temperature curve first", "Distinguish reversible vs irreversible", "Use 'denatured' not 'killed'"],

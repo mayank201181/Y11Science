@@ -744,7 +744,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "An ammeter reads 0.5 A for 4 minutes. What charge flows?",
             options: ["2 C", "8 C", "120 C", "480 C"],
             answerIndex: 2,
-            explanation: "Q = I x t = 0.5 x (4 x 60) = 0.5 x 240 = 120 C. Convert minutes to seconds first.",
+            explanation: "Q = I × t = 0.5 × (4 × 60) = 0.5 × 240 = 120 C. Convert minutes to seconds first.",
             difficulty: "warmup",
             guideRef: "Current, Charge and EMF"
           },
@@ -778,23 +778,23 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm1-06",
-            question: "A lamp has a resistance of 40 Ohm when a current of 0.5 A flows through it. What is the potential difference across the lamp?",
+            question: "A lamp has a resistance of 40 Ω when a current of 0.5 A flows through it. What is the potential difference across the lamp?",
             options: ["0.0125 V", "20 V", "40.5 V", "80 V"],
             answerIndex: 1,
-            explanation: "V = IR = 0.5 x 40 = 20 V.",
+            explanation: "V = IR = 0.5 × 40 = 20 V.",
             difficulty: "core",
             hints: [
               "Use V = IR",
-              "Substitute I = 0.5 A and R = 40 Ohm"
+              "Substitute I = 0.5 A and R = 40 Ω"
             ],
             guideRef: "Resistance and Ohm's Law"
           },
           {
             id: "phys-electricity-bm1-07",
-            question: "A potential difference of 9 V is applied across a 1500 Ohm resistor. What current flows?",
+            question: "A potential difference of 9 V is applied across a 1500 Ω resistor. What current flows?",
             options: ["0.006 A (6 mA)", "0.06 A (60 mA)", "0.6 A (600 mA)", "167 A"],
             answerIndex: 0,
-            explanation: "I = V/R = 9/1500 = 0.006 A (= 6 x 10^-3 A = 6 mA). Dividing the wrong way round (1500 / 9) gives 167 A, while 0.06 A and 0.6 A are decimal-place slips.",
+            explanation: "I = V/R = 9/1500 = 0.006 A (= 6 × 10⁻³ A = 6 mA). Dividing the wrong way round (1500 / 9) gives 167 A, while 0.06 A and 0.6 A are decimal-place slips.",
             difficulty: "core",
             hints: [
               "I = V/R — divide voltage by resistance",
@@ -838,15 +838,15 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm1-10",
-            question: "The charge on one electron is 1.6 x 10^-19 C. How many electrons pass a point in 2 s when the current is 3.2 A?",
-            options: ["4 x 10^18", "2 x 10^19", "4 x 10^19", "6.4 x 10^19"],
+            question: "The charge on one electron is 1.6 × 10⁻¹⁹ C. How many electrons pass a point in 2 s when the current is 3.2 A?",
+            options: ["4 × 10¹⁸", "2 × 10¹⁹", "4 × 10¹⁹", "6.4 × 10¹⁹"],
             answerIndex: 2,
-            explanation: "Q = It = 3.2 x 2 = 6.4 C. Number of electrons = Q/e = 6.4 / (1.6 x 10^-19) = 4 x 10^19.",
+            explanation: "Q = It = 3.2 × 2 = 6.4 C. Number of electrons = Q/e = 6.4 / (1.6 × 10⁻¹⁹) = 4 × 10^19.",
             difficulty: "challenge",
             hints: [
               "First find total charge: Q = It",
               "Then divide by charge per electron: n = Q/e",
-              "6.4 / (1.6 x 10^-19) = 4 x 10^19"
+              "6.4 / (1.6 × 10⁻¹⁹) = 4 × 10¹⁹"
             ],
             guideRef: "Current, Charge and EMF"
           }
@@ -882,10 +882,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm2-03",
-            question: "Three 12 Ohm resistors are connected in series. What is the total resistance?",
-            options: ["4 Ohm", "12 Ohm", "36 Ohm", "144 Ohm"],
+            question: "Three 12 Ω resistors are connected in series. What is the total resistance?",
+            options: ["4 Ω", "12 Ω", "36 Ω", "144 Ω"],
             answerIndex: 2,
-            explanation: "In series: R_T = 12 + 12 + 12 = 36 Ohm.",
+            explanation: "In series: R_T = 12 + 12 + 12 = 36 Ω.",
             difficulty: "warmup",
             guideRef: "Series and Parallel Circuits"
           },
@@ -894,12 +894,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A nichrome wire has resistance R. A second wire of the same material has half the length and twice the cross-sectional area. What is its resistance?",
             options: ["R/4", "R/2", "R", "2R"],
             answerIndex: 0,
-            explanation: "R is proportional to L/A. Halving L multiplies R by 1/2; doubling A multiplies R by 1/2. Combined factor = 1/2 x 1/2 = 1/4. New R = R/4.",
+            explanation: "R is proportional to L/A. Halving L multiplies R by 1/2; doubling A multiplies R by 1/2. Combined factor = 1/2 × 1/2 = 1/4. New R = R/4.",
             difficulty: "core",
             hints: [
               "R is proportional to L/A — both length AND area change",
               "Half length gives factor 1/2; double area gives factor 1/2",
-              "Multiply the two factors: 1/2 x 1/2 = 1/4"
+              "Multiply the two factors: 1/2 × 1/2 = 1/4"
             ],
             guideRef: "Resistance and Ohm's Law"
           },
@@ -923,14 +923,14 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm2-06",
-            question: "A 6 Ohm and a 12 Ohm resistor are connected in parallel. What is the combined resistance?",
-            options: ["2 Ohm", "4 Ohm", "6 Ohm", "18 Ohm"],
+            question: "A 6 Ω and a 12 Ω resistor are connected in parallel. What is the combined resistance?",
+            options: ["2 Ω", "4 Ω", "6 Ω", "18 Ω"],
             answerIndex: 1,
-            explanation: "R_T = (6 x 12)/(6 + 12) = 72/18 = 4 Ohm. The combined parallel resistance is always less than the smallest individual resistance (4 < 6).",
+            explanation: "R_T = (6 × 12)/(6 + 12) = 72/18 = 4 Ω. The combined parallel resistance is always less than the smallest individual resistance (4 < 6).",
             difficulty: "core",
             hints: [
-              "Use R_T = R1 x R2 / (R1 + R2)",
-              "Numerator: 6 x 12 = 72; denominator: 6 + 12 = 18",
+              "Use R_T = R1 × R2 / (R1 + R2)",
+              "Numerator: 6 × 12 = 72; denominator: 6 + 12 = 18",
               "72/18 = 4"
             ],
             guideRef: "Series and Parallel Circuits"
@@ -946,23 +946,23 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm2-08",
-            question: "A 5 Ohm and a 20 Ohm resistor are connected in parallel across a 10 V supply. What is the current through the 20 Ohm resistor?",
+            question: "A 5 Ω and a 20 Ω resistor are connected in parallel across a 10 V supply. What is the current through the 20 Ω resistor?",
             options: ["0.4 A", "0.5 A", "2 A", "2.5 A"],
             answerIndex: 1,
             explanation: "In parallel, the same 10 V appears across each branch. I = V/R = 10/20 = 0.5 A.",
             difficulty: "core",
             hints: [
               "In parallel, what is the pd across each branch?",
-              "Apply Ohm's law to the 20 Ohm branch alone: I = 10/20"
+              "Apply Ohm's law to the 20 Ω branch alone: I = 10/20"
             ],
             guideRef: "Series and Parallel Circuits"
           },
           {
             id: "phys-electricity-bm2-09",
-            question: "Two resistors, 8 Ohm and 24 Ohm, are connected in parallel. This combination is connected in series with a 4 Ohm resistor and a 20 V supply. What is the current through the 4 Ohm resistor?",
+            question: "Two resistors, 8 Ω and 24 Ω, are connected in parallel. This combination is connected in series with a 4 Ω resistor and a 20 V supply. What is the current through the 4 Ω resistor?",
             options: ["0.67 A", "2 A", "2.5 A", "5 A"],
             answerIndex: 1,
-            explanation: "R_parallel = (8 x 24)/(8 + 24) = 192/32 = 6 Ohm. R_T = 6 + 4 = 10 Ohm. I = V/R_T = 20/10 = 2 A. The full 2 A passes through the 4 Ohm series resistor.",
+            explanation: "R_parallel = (8 × 24)/(8 + 24) = 192/32 = 6 Ω. R_T = 6 + 4 = 10 Ω. I = V/R_T = 20/10 = 2 A. The full 2 A passes through the 4 Ω series resistor.",
             difficulty: "challenge",
             hints: [
               "Find the parallel combination resistance first",
@@ -974,14 +974,14 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm2-10",
-            question: "Using the same circuit as the previous question (8 Ohm and 24 Ohm in parallel, in series with 4 Ohm and 20 V), what is the current through the 8 Ohm resistor?",
+            question: "Using the same circuit as the previous question (8 Ω and 24 Ω in parallel, in series with 4 Ω and 20 V), what is the current through the 8 Ω resistor?",
             options: ["0.5 A", "1.0 A", "1.5 A", "2.0 A"],
             answerIndex: 2,
-            explanation: "The p.d. across the parallel pair = I_total x R_parallel = 2 x 6 = 12 V. Current through 8 Ohm: I = 12/8 = 1.5 A. (Check: I through 24 Ohm = 12/24 = 0.5 A; 1.5 + 0.5 = 2 A.)",
+            explanation: "The p.d. across the parallel pair = I_total × R_parallel = 2 × 6 = 12 V. Current through 8 Ω: I = 12/8 = 1.5 A. (Check: I through 24 Ω = 12/24 = 0.5 A; 1.5 + 0.5 = 2 A.)",
             difficulty: "challenge",
             hints: [
-              "Find the p.d. across the parallel combination: V = I_total x R_parallel",
-              "Then apply Ohm's law to the 8 Ohm branch alone"
+              "Find the p.d. across the parallel combination: V = I_total × R_parallel",
+              "Then apply Ohm's law to the 8 Ω branch alone"
             ],
             guideRef: "Series and Parallel Circuits"
           }
@@ -997,39 +997,39 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A 60 W lamp is left on for 1 hour. How much energy does it transfer?",
             options: ["60 J", "216 J", "3600 J", "216 000 J"],
             answerIndex: 3,
-            explanation: "E = Pt = 60 W x 3600 s = 216 000 J. One hour = 3600 s.",
+            explanation: "E = Pt = 60 W × 3600 s = 216 000 J. One hour = 3600 s.",
             difficulty: "warmup",
             guideRef: "Electrical Power and Energy"
           },
           {
             id: "phys-electricity-bm3-02",
             question: "What is 1 kWh in joules?",
-            options: ["1000 J", "3600 J", "3.6 x 10^5 J", "3.6 x 10^6 J"],
+            options: ["1000 J", "3600 J", "3.6 × 10⁵ J", "3.6 × 10⁶ J"],
             answerIndex: 3,
-            explanation: "1 kWh = 1000 W x 3600 s = 3 600 000 J = 3.6 x 10^6 J.",
+            explanation: "1 kWh = 1000 W × 3600 s = 3 600 000 J = 3.6 × 10⁶ J.",
             difficulty: "warmup",
             guideRef: "Electrical Power and Energy"
           },
           {
             id: "phys-electricity-bm3-03",
-            question: "A 4 Ohm resistor carries a current of 3 A. What power is dissipated?",
+            question: "A 4 Ω resistor carries a current of 3 A. What power is dissipated?",
             options: ["12 W", "36 W", "48 W", "144 W"],
             answerIndex: 1,
-            explanation: "P = I^2 x R = 3^2 x 4 = 9 x 4 = 36 W.",
+            explanation: "P = I² × R = 3² × 4 = 9 × 4 = 36 W.",
             difficulty: "warmup",
             guideRef: "Electrical Power and Energy"
           },
           {
             id: "phys-electricity-bm3-04",
-            question: "An iron has a resistance of 52 Ohm and is connected to a 230 V mains supply. What is its power rating?",
+            question: "An iron has a resistance of 52 Ω and is connected to a 230 V mains supply. What is its power rating?",
             options: ["4.4 W", "442 W", "1017 W", "2756 W"],
             answerIndex: 2,
             explanation: "P = V^2/R = 230^2/52 = 52900/52 = 1017.3 W, approximately 1017 W.",
             difficulty: "core",
             hints: [
               "Which power formula uses only V and R?",
-              "P = V^2/R — substitute V = 230 V and R = 52 Ohm",
-              "230^2 = 52900; divide by 52"
+              "P = V^2/R — substitute V = 230 V and R = 52 Ω",
+              "230² = 52900; divide by 52"
             ],
             guideRef: "Electrical Power and Energy"
           },
@@ -1038,12 +1038,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A 2.5 kW electric shower runs for 8 minutes. How much energy is transferred in kWh?",
             options: ["0.02 kWh", "0.33 kWh", "1.2 kWh", "20 kWh"],
             answerIndex: 1,
-            explanation: "Time = 8/60 h. E = 2.5 x (8/60) = 20/60 = 1/3 kWh, approximately 0.33 kWh.",
+            explanation: "Time = 8/60 h. E = 2.5 × (8/60) = 20/60 = 1/3 kWh, approximately 0.33 kWh.",
             difficulty: "core",
             hints: [
               "Convert 8 minutes to hours: 8/60",
-              "E = P(kW) x t(h)",
-              "2.5 x (8/60) = 0.333 kWh"
+              "E = P(kW) × t(h)",
+              "2.5 × (8/60) = 0.333 kWh"
             ],
             guideRef: "Electrical Power and Energy"
           },
@@ -1052,21 +1052,21 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "Electricity costs $0.32 per kWh. An 800 W microwave is used for 15 minutes every day for 30 days. What is the total cost?",
             options: ["$0.32", "$0.96", "$1.92", "$3.84"],
             answerIndex: 2,
-            explanation: "Total time = (15/60) h x 30 = 7.5 h. E = 0.8 kW x 7.5 h = 6 kWh. Cost = 6 x $0.32 = $1.92.",
+            explanation: "Total time = (15/60) h × 30 = 7.5 h. E = 0.8 kW × 7.5 h = 6 kWh. Cost = 6 x $0.32 = $1.92.",
             difficulty: "core",
             hints: [
-              "Find total time in hours: (15 min / 60) x 30 days",
-              "E = 0.8 kW x total hours",
-              "Cost = E x price per kWh"
+              "Find total time in hours: (15 min / 60) × 30 days",
+              "E = 0.8 kW × total hours",
+              "Cost = E × price per kWh"
             ],
             guideRef: "Electrical Power and Energy"
           },
           {
             id: "phys-electricity-bm3-07",
             question: "Which formula gives the correct power dissipated in a resistor when only the current and resistance are known?",
-            options: ["P = V/I", "P = IV", "P = I^2 x R", "P = V^2 x R"],
+            options: ["P = V/I", "P = IV", "P = I² × R", "P = V² × R"],
             answerIndex: 2,
-            explanation: "P = I^2 x R is used when current and resistance are known (no need to find voltage first). P = V/I is dimensionally incorrect. P = IV requires both I and V. P = V^2 x R is wrong — it should be P = V^2/R.",
+            explanation: "P = I² × R is used when current and resistance are known (no need to find voltage first). P = V/I is dimensionally incorrect. P = IV requires both I and V. P = V² × R is wrong — it should be P = V^2/R.",
             difficulty: "core",
             guideRef: "Electrical Power and Energy"
           },
@@ -1075,7 +1075,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A resistor dissipates 48 W when a potential difference of 12 V is across it. What current flows through it?",
             options: ["0.25 A", "4 A", "576 A", "Cannot be determined without resistance"],
             answerIndex: 1,
-            explanation: "P = IV, so I = P/V = 48/12 = 4 A. Alternatively R = V^2/P = 144/48 = 3 Ohm, then I = V/R = 12/3 = 4 A.",
+            explanation: "P = IV, so I = P/V = 48/12 = 4 A. Alternatively R = V^2/P = 144/48 = 3 Ω, then I = V/R = 12/3 = 4 A.",
             difficulty: "challenge",
             hints: [
               "P = IV; rearrange for I = P/V",
@@ -1093,22 +1093,22 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "When the 60 W lamp uses AC and the 100 W lamp uses DC"
             ],
             answerIndex: 1,
-            explanation: "When connected in series, the same current flows through both. Power = I^2 x R. The 60 W lamp has a higher resistance (at rated conditions, R = V^2/P = 230^2/60 = 882 Ohm) compared to the 100 W lamp (R = 230^2/100 = 529 Ohm). So in series, the 60 W lamp dissipates more power and is brighter.",
+            explanation: "When connected in series, the same current flows through both. Power = I² × R. The 60 W lamp has a higher resistance (at rated conditions, R = V^2/P = 230^2/60 = 882 Ω) compared to the 100 W lamp (R = 230^2/100 = 529 Ω). So in series, the 60 W lamp dissipates more power and is brighter.",
             difficulty: "challenge",
             hints: [
               "In series, current is the same for both",
-              "Use P = I^2 x R — which lamp has higher R?",
+              "Use P = I² × R — which lamp has higher R?",
               "R = V^2/P at rated conditions: which has larger R?"
             ],
-            strategy: "Check which power formula (P = IV vs P = I^2 x R vs P = V^2/R) is most appropriate for the circuit type",
+            strategy: "Check which power formula (P = IV vs P = I² × R vs P = V^2/R) is most appropriate for the circuit type",
             guideRef: "Electrical Power and Energy"
           },
           {
             id: "phys-electricity-bm3-10",
-            question: "A 10 Ohm and a 40 Ohm resistor are connected in parallel across a 20 V supply. What is the total power delivered by the supply?",
+            question: "A 10 Ω and a 40 Ω resistor are connected in parallel across a 20 V supply. What is the total power delivered by the supply?",
             options: ["10 W", "40 W", "50 W", "500 W"],
             answerIndex: 2,
-            explanation: "P(10 Ohm) = V^2/R = 400/10 = 40 W. P(40 Ohm) = 400/40 = 10 W. Total = 50 W. Or: R_T = (10 x 40)/(10 + 40) = 400/50 = 8 Ohm; P = V^2/R_T = 400/8 = 50 W.",
+            explanation: "P(10 Ω) = V^2/R = 400/10 = 40 W. P(40 Ω) = 400/40 = 10 W. Total = 50 W. Or: R_T = (10 × 40)/(10 + 40) = 400/50 = 8 Ω; P = V^2/R_T = 400/8 = 50 W.",
             difficulty: "challenge",
             hints: [
               "In parallel, each branch has the same voltage (20 V)",
@@ -1217,15 +1217,15 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bm4-07",
-            question: "A circuit has a 4 Ohm and a 12 Ohm resistor in series, connected to a 32 V supply. What is the p.d. across the 12 Ohm resistor?",
+            question: "A circuit has a 4 Ω and a 12 Ω resistor in series, connected to a 32 V supply. What is the p.d. across the 12 Ω resistor?",
             options: ["8 V", "16 V", "24 V", "32 V"],
             answerIndex: 2,
-            explanation: "R_T = 4 + 12 = 16 Ohm. I = 32/16 = 2 A. V(12 Ohm) = I x R = 2 x 12 = 24 V. (Check: V(4 Ohm) = 2 x 4 = 8 V; 8 + 24 = 32 V.)",
+            explanation: "R_T = 4 + 12 = 16 Ω. I = 32/16 = 2 A. V(12 Ω) = I × R = 2 × 12 = 24 V. (Check: V(4 Ω) = 2 × 4 = 8 V; 8 + 24 = 32 V.)",
             difficulty: "core",
             hints: [
-              "Find total resistance: 4 + 12 = 16 Ohm",
+              "Find total resistance: 4 + 12 = 16 Ω",
               "Find current: I = 32/16 = 2 A",
-              "V across 12 Ohm = I x R = 2 x 12"
+              "V across 12 Ω = I × R = 2 × 12"
             ],
             guideRef: "Series and Parallel Circuits"
           },
@@ -1234,26 +1234,26 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A toaster rated 1150 W is used for 3 minutes. Electricity costs $0.25 per kWh. What is the cost?",
             options: ["$0.0014", "$0.0144", "$0.0575", "$0.144"],
             answerIndex: 1,
-            explanation: "Time = 3/60 = 0.05 h. E = 1.15 kW x 0.05 h = 0.0575 kWh. Cost = 0.0575 x $0.25 = $0.014375, approximately $0.0144.",
+            explanation: "Time = 3/60 = 0.05 h. E = 1.15 kW × 0.05 h = 0.0575 kWh. Cost = 0.0575 x $0.25 = $0.014375, approximately $0.0144.",
             difficulty: "core",
             hints: [
               "Convert 3 minutes to hours: 3/60 = 0.05 h",
-              "E = 1.15 kW x 0.05 h = 0.0575 kWh",
+              "E = 1.15 kW × 0.05 h = 0.0575 kWh",
               "Cost = 0.0575 x $0.25"
             ],
             guideRef: "Electrical Power and Energy"
           },
           {
             id: "phys-electricity-bm4-09",
-            question: "A 15 Ohm and a 30 Ohm resistor are connected in parallel. This combination is in series with a 5 Ohm resistor and a 30 V battery. What is the power dissipated in the 5 Ohm resistor?",
+            question: "A 15 Ω and a 30 Ω resistor are connected in parallel. This combination is in series with a 5 Ω resistor and a 30 V battery. What is the power dissipated in the 5 Ω resistor?",
             options: ["20 W", "45 W", "80 W", "180 W"],
             answerIndex: 0,
-            explanation: "R_parallel = (15 x 30)/(15 + 30) = 450/45 = 10 Ohm. R_T = 10 + 5 = 15 Ohm. I = 30/15 = 2 A. P(5 Ohm) = I^2 x R = 2^2 x 5 = 4 x 5 = 20 W.",
+            explanation: "R_parallel = (15 × 30)/(15 + 30) = 450/45 = 10 Ω. R_T = 10 + 5 = 15 Ω. I = 30/15 = 2 A. P(5 Ω) = I² × R = 2² × 5 = 4 × 5 = 20 W.",
             difficulty: "challenge",
             hints: [
               "Find R_parallel first",
               "Add series R to get R_T",
-              "I = V/R_T; then P = I^2 x R for the 5 Ohm"
+              "I = V/R_T; then P = I² × R for the 5 Ω"
             ],
             strategy: "Always find the current through a series resistor using the full circuit analysis",
             guideRef: "Series and Parallel Circuits"
@@ -1315,7 +1315,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq1-03",
             question: "A current of 0.4 A flows through a resistor. (a) Calculate the charge that flows through the resistor in 5 minutes. [2] (b) State the unit of charge. [1]",
             marks: 3,
-            modelAnswer: "(a) Q = It = 0.4 x (5 x 60) = 0.4 x 300 = 120 C. (b) Coulomb (C).",
+            modelAnswer: "(a) Q = It = 0.4 × (5 × 60) = 0.4 × 300 = 120 C. (b) Coulomb (C).",
             markScheme: [
               "t = 300 s (or t in seconds seen in working) (1 mark)",
               "Q = 120 C (1 mark)",
@@ -1349,10 +1349,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq1-05",
             question: "A student investigates a resistor. She measures I = 0.20 A when V = 4.0 V, and I = 0.40 A when V = 8.0 V. (a) Calculate the resistance at each pair of values. [2] (b) State whether the resistor is ohmic. Justify your answer. [2]",
             marks: 4,
-            modelAnswer: "(a) R1 = V/I = 4.0/0.20 = 20 Ohm; R2 = V/I = 8.0/0.40 = 20 Ohm. (b) The resistor is ohmic because its resistance is the same (20 Ohm) at both measurements, confirming that I is proportional to V (constant R at constant temperature).",
+            modelAnswer: "(a) R1 = V/I = 4.0/0.20 = 20 Ω; R2 = V/I = 8.0/0.40 = 20 Ω. (b) The resistor is ohmic because its resistance is the same (20 Ω) at both measurements, confirming that I is proportional to V (constant R at constant temperature).",
             markScheme: [
               "R = V/I used (1 mark)",
-              "Both values give R = 20 Ohm (1 mark)",
+              "Both values give R = 20 Ω (1 mark)",
               "Ohmic stated (1 mark)",
               "Reason: constant resistance / I proportional to V (1 mark)"
             ],
@@ -1369,19 +1369,19 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq1-06",
             question: "A lamp is rated 12 V, 3 W. (a) Calculate the normal operating current. [2] (b) Calculate the resistance of the filament at its normal operating temperature. [2]",
             marks: 4,
-            modelAnswer: "(a) I = P/V = 3/12 = 0.25 A. (b) R = V/I = 12/0.25 = 48 Ohm (or R = V^2/P = 144/3 = 48 Ohm).",
+            modelAnswer: "(a) I = P/V = 3/12 = 0.25 A. (b) R = V/I = 12/0.25 = 48 Ω (or R = V^2/P = 144/3 = 48 Ω).",
             markScheme: [
               "I = P/V (1 mark)",
               "I = 0.25 A (1 mark)",
               "R = V/I or V^2/P (1 mark)",
-              "R = 48 Ohm (1 mark)"
+              "R = 48 Ω (1 mark)"
             ],
-            commonError: "Using P = I^2 x R without first finding I — not wrong, but students often make algebra errors without finding I first.",
+            commonError: "Using P = I² × R without first finding I — not wrong, but students often make algebra errors without finding I first.",
             difficulty: "core",
             hints: [
               "P = IV — rearrange for I = P/V",
               "Then use R = V/I",
-              "Check: I x V = 0.25 x 12 = 3 W"
+              "Check: I × V = 0.25 × 12 = 3 W"
             ],
             guideRef: "Resistance and Ohm's Law"
           },
@@ -1422,15 +1422,15 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq1-09",
-            question: "A torch uses two 1.5 V cells in series to power a lamp. The lamp has a resistance of 6 Ohm. (a) State the total emf of the two cells in series. [1] (b) Calculate the current through the lamp. [2] (c) Calculate the charge that flows through the lamp in 10 minutes. [2] (d) Calculate the energy transferred by the battery to the circuit in 10 minutes. [1]",
+            question: "A torch uses two 1.5 V cells in series to power a lamp. The lamp has a resistance of 6 Ω. (a) State the total emf of the two cells in series. [1] (b) Calculate the current through the lamp. [2] (c) Calculate the charge that flows through the lamp in 10 minutes. [2] (d) Calculate the energy transferred by the battery to the circuit in 10 minutes. [1]",
             marks: 6,
-            modelAnswer: "(a) emf = 1.5 + 1.5 = 3.0 V. (b) I = V/R = 3.0/6 = 0.5 A. (c) Q = It = 0.5 x 600 = 300 C. (d) E = emf x Q = 3.0 x 300 = 900 J. (Or E = Pt = IVt = 0.5 x 3.0 x 600 = 900 J.)",
+            modelAnswer: "(a) emf = 1.5 + 1.5 = 3.0 V. (b) I = V/R = 3.0/6 = 0.5 A. (c) Q = It = 0.5 × 600 = 300 C. (d) E = emf × Q = 3.0 × 300 = 900 J. (Or E = Pt = IVt = 0.5 × 3.0 × 600 = 900 J.)",
             markScheme: [
               "emf = 3.0 V (1 mark)",
               "I = V/R = 3/6 (1 mark)",
               "I = 0.5 A (1 mark)",
               "t = 600 s / 10 min converted to seconds (1 mark)",
-              "Q = 0.5 x 600 = 300 C (1 mark)",
+              "Q = 0.5 × 600 = 300 C (1 mark)",
               "E = 900 J (1 mark)"
             ],
             commonError: "Using t = 10 for the charge calculation (minutes instead of seconds).",
@@ -1439,7 +1439,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "Cells in series: add emfs",
               "I = V/R using total emf",
               "Q = It — convert minutes to seconds",
-              "E = emf x Q or E = IVt"
+              "E = emf × Q or E = IVt"
             ],
             solutions: [
               {
@@ -1447,9 +1447,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                 steps: [
                   "emf_total = 1.5 + 1.5 = 3.0 V",
                   "I = V/R = 3.0/6 = 0.5 A",
-                  "t = 10 x 60 = 600 s",
-                  "Q = It = 0.5 x 600 = 300 C",
-                  "E = emf x Q = 3.0 x 300 = 900 J"
+                  "t = 10 × 60 = 600 s",
+                  "Q = It = 0.5 × 600 = 300 C",
+                  "E = emf × Q = 3.0 × 300 = 900 J"
                 ]
               }
             ],
@@ -1459,12 +1459,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq1-10",
             question: "A student wants to find the resistance of an unknown component X using an ammeter and voltmeter. (a) Describe how to connect the meters correctly to measure the resistance of X. [2] (b) She obtains these readings: V = 3 V, I = 150 mA. Calculate the resistance. [2] (c) She repeats the measurement and finds that as she increases V, the ratio V/I also increases. What does this tell her about component X? Suggest what X might be. [2]",
             marks: 6,
-            modelAnswer: "(a) Connect the ammeter in series with X (to measure current through X). Connect the voltmeter in parallel with X (to measure p.d. across X). (b) I = 150 mA = 0.15 A. R = V/I = 3/0.15 = 20 Ohm. (c) V/I = R is increasing, so the resistance of X is increasing as voltage (and therefore current and temperature) increases. X is likely a filament lamp.",
+            modelAnswer: "(a) Connect the ammeter in series with X (to measure current through X). Connect the voltmeter in parallel with X (to measure p.d. across X). (b) I = 150 mA = 0.15 A. R = V/I = 3/0.15 = 20 Ω. (c) V/I = R is increasing, so the resistance of X is increasing as voltage (and therefore current and temperature) increases. X is likely a filament lamp.",
             markScheme: [
               "Ammeter in series with X (1 mark)",
               "Voltmeter in parallel with X (1 mark)",
               "I = 0.15 A (unit conversion) (1 mark)",
-              "R = 20 Ohm (1 mark)",
+              "R = 20 Ω (1 mark)",
               "Resistance is increasing (1 mark)",
               "Filament lamp suggested (accept a metal wire that heats up; NOT an ntc thermistor, whose resistance falls as it warms) (1 mark)"
             ],
@@ -1499,25 +1499,25 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-02",
-            question: "Two identical 10 Ohm resistors are connected in series to a 20 V battery. Calculate (a) total resistance [1], (b) current [1], (c) pd across one resistor [1].",
+            question: "Two identical 10 Ω resistors are connected in series to a 20 V battery. Calculate (a) total resistance [1], (b) current [1], (c) pd across one resistor [1].",
             marks: 3,
-            modelAnswer: "(a) R_T = 10 + 10 = 20 Ohm. (b) I = V/R = 20/20 = 1 A. (c) V = IR = 1 x 10 = 10 V.",
+            modelAnswer: "(a) R_T = 10 + 10 = 20 Ω. (b) I = V/R = 20/20 = 1 A. (c) V = IR = 1 × 10 = 10 V.",
             markScheme: [
-              "R_T = 20 Ohm (1 mark)",
+              "R_T = 20 Ω (1 mark)",
               "I = 1 A (1 mark)",
               "V = 10 V (1 mark)"
             ],
-            commonError: "Dividing 20 V by 10 Ohm directly without first finding total resistance.",
+            commonError: "Dividing 20 V by 10 Ω directly without first finding total resistance.",
             difficulty: "warmup",
             guideRef: "Series and Parallel Circuits"
           },
           {
             id: "phys-electricity-bq2-03",
-            question: "Two 6 Ohm resistors are connected in parallel across a 12 V supply. Calculate (a) combined resistance [1], (b) total current [1], (c) current through each resistor [1].",
+            question: "Two 6 Ω resistors are connected in parallel across a 12 V supply. Calculate (a) combined resistance [1], (b) total current [1], (c) current through each resistor [1].",
             marks: 3,
-            modelAnswer: "(a) R_T = (6 x 6)/(6 + 6) = 36/12 = 3 Ohm. (b) I_total = V/R_T = 12/3 = 4 A. (c) Each resistor has 12 V across it: I = 12/6 = 2 A. (Check: 2 + 2 = 4 A.)",
+            modelAnswer: "(a) R_T = (6 × 6)/(6 + 6) = 36/12 = 3 Ω. (b) I_total = V/R_T = 12/3 = 4 A. (c) Each resistor has 12 V across it: I = 12/6 = 2 A. (Check: 2 + 2 = 4 A.)",
             markScheme: [
-              "R_T = 3 Ohm (1 mark)",
+              "R_T = 3 Ω (1 mark)",
               "I_total = 4 A (1 mark)",
               "I each = 2 A (1 mark)"
             ],
@@ -1527,15 +1527,15 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-04",
-            question: "A circuit has a battery of emf 24 V (internal resistance negligible) connected to three resistors: R1 = 6 Ohm in series with a parallel combination of R2 = 8 Ohm and R3 = 24 Ohm. (a) Calculate the combined resistance of R2 and R3. [2] (b) Calculate the total circuit resistance. [1] (c) Calculate the total current. [1] (d) Calculate the pd across R1. [2]",
+            question: "A circuit has a battery of emf 24 V (internal resistance negligible) connected to three resistors: R1 = 6 Ω in series with a parallel combination of R2 = 8 Ω and R3 = 24 Ω. (a) Calculate the combined resistance of R2 and R3. [2] (b) Calculate the total circuit resistance. [1] (c) Calculate the total current. [1] (d) Calculate the pd across R1. [2]",
             marks: 6,
-            modelAnswer: "(a) R_parallel = (8 x 24)/(8 + 24) = 192/32 = 6 Ohm. (b) R_T = 6 + 6 = 12 Ohm. (c) I = 24/12 = 2 A. (d) V_R1 = I x R1 = 2 x 6 = 12 V.",
+            modelAnswer: "(a) R_parallel = (8 × 24)/(8 + 24) = 192/32 = 6 Ω. (b) R_T = 6 + 6 = 12 Ω. (c) I = 24/12 = 2 A. (d) V_R1 = I × R1 = 2 × 6 = 12 V.",
             markScheme: [
               "R_parallel calculation shown (1 mark)",
-              "R_parallel = 6 Ohm (1 mark)",
-              "R_T = 12 Ohm (1 mark)",
+              "R_parallel = 6 Ω (1 mark)",
+              "R_T = 12 Ω (1 mark)",
               "I = 2 A (1 mark)",
-              "V = IR for R1, or shares the 24 V in proportion to resistance: 24 x 6/12 (1 mark)",
+              "V = IR for R1, or shares the 24 V in proportion to resistance: 24 × 6/12 (1 mark)",
               "V_R1 = 12 V (1 mark)"
             ],
             commonError: "Adding all three resistances in series instead of recognising the parallel combination.",
@@ -1544,16 +1544,16 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "Identify the parallel pair first — reduce it to one equivalent resistance",
               "Add that to R1 in series",
               "Use I = V/R_T to find total current",
-              "V1 = I x R1 — the same total current flows through R1"
+              "V1 = I × R1 — the same total current flows through R1"
             ],
             solutions: [
               {
                 label: "Method",
                 steps: [
-                  "R_p = (8 x 24)/(8 + 24) = 192/32 = 6 Ohm",
-                  "R_T = R1 + R_p = 6 + 6 = 12 Ohm",
+                  "R_p = (8 × 24)/(8 + 24) = 192/32 = 6 Ω",
+                  "R_T = R1 + R_p = 6 + 6 = 12 Ω",
                   "I = V/R_T = 24/12 = 2 A",
-                  "V_R1 = I x R1 = 2 x 6 = 12 V"
+                  "V_R1 = I × R1 = 2 × 6 = 12 V"
                 ]
               }
             ],
@@ -1561,9 +1561,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-05",
-            question: "Continuing from the previous question (24 V, R1 = 6 Ohm in series with R2 = 8 Ohm parallel R3 = 24 Ohm): (a) Calculate the pd across the parallel combination. [1] (b) Calculate the current through R2. [2] (c) Verify by calculating the current through R3 and checking that branch currents add to the total current. [2]",
+            question: "Continuing from the previous question (24 V, R1 = 6 Ω in series with R2 = 8 Ω parallel R3 = 24 Ω): (a) Calculate the pd across the parallel combination. [1] (b) Calculate the current through R2. [2] (c) Verify by calculating the current through R3 and checking that branch currents add to the total current. [2]",
             marks: 5,
-            modelAnswer: "(a) V_parallel = V_total - V_R1 = 24 - 12 = 12 V. (Or V_parallel = I x R_p = 2 x 6 = 12 V.) (b) I2 = V_parallel/R2 = 12/8 = 1.5 A. (c) I3 = V_parallel/R3 = 12/24 = 0.5 A. Check: I2 + I3 = 1.5 + 0.5 = 2.0 A = I_total.",
+            modelAnswer: "(a) V_parallel = V_total - V_R1 = 24 - 12 = 12 V. (Or V_parallel = I × R_p = 2 × 6 = 12 V.) (b) I2 = V_parallel/R2 = 12/8 = 1.5 A. (c) I3 = V_parallel/R3 = 12/24 = 0.5 A. Check: I2 + I3 = 1.5 + 0.5 = 2.0 A = I_total.",
             markScheme: [
               "V_parallel = 12 V (1 mark)",
               "I2 = V/R2 = 12/8 (1 mark)",
@@ -1582,7 +1582,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               {
                 label: "Verification",
                 steps: [
-                  "V_parallel = 24 - 12 = 12 V (or 2 x 6 = 12 V)",
+                  "V_parallel = 24 - 12 = 12 V (or 2 × 6 = 12 V)",
                   "I2 = 12/8 = 1.5 A",
                   "I3 = 12/24 = 0.5 A",
                   "I2 + I3 = 1.5 + 0.5 = 2.0 A = I_total confirmed"
@@ -1593,21 +1593,21 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-06",
-            question: "A student connects four 20 Ohm resistors. Calculate the total resistance when they are connected: (a) all in series [1], (b) all in parallel [2], (c) two in series, and this series pair in parallel with the other two in series [2].",
+            question: "A student connects four 20 Ω resistors. Calculate the total resistance when they are connected: (a) all in series [1], (b) all in parallel [2], (c) two in series, and this series pair in parallel with the other two in series [2].",
             marks: 5,
-            modelAnswer: "(a) R_T = 4 x 20 = 80 Ohm. (b) All 4 in parallel: 1/R_T = 4/20 = 1/5, so R_T = 5 Ohm. (c) Each pair in series: R_pair = 20 + 20 = 40 Ohm. Two 40 Ohm in parallel: R_T = (40 x 40)/(40 + 40) = 1600/80 = 20 Ohm.",
+            modelAnswer: "(a) R_T = 4 × 20 = 80 Ω. (b) All 4 in parallel: 1/R_T = 4/20 = 1/5, so R_T = 5 Ω. (c) Each pair in series: R_pair = 20 + 20 = 40 Ω. Two 40 Ω in parallel: R_T = (40 × 40)/(40 + 40) = 1600/80 = 20 Ω.",
             markScheme: [
-              "R_T = 4 x 20 = 80 Ohm (1 mark)",
+              "R_T = 4 × 20 = 80 Ω (1 mark)",
               "All in parallel method: 1/R_T = 4/20 = 1/5 (1 mark)",
-              "All in parallel answer: R_T = 5 Ohm (1 mark)",
-              "Each series pair = 20 + 20 = 40 Ohm (1 mark)",
-              "Two 40 Ohm in parallel: R_T = 20 Ohm (1 mark)"
+              "All in parallel answer: R_T = 5 Ω (1 mark)",
+              "Each series pair = 20 + 20 = 40 Ω (1 mark)",
+              "Two 40 Ω in parallel: R_T = 20 Ω (1 mark)"
             ],
-            commonError: "For part (c), not recognising that two resistors in series first form a 40 Ohm equivalent before combining in parallel.",
+            commonError: "For part (c), not recognising that two resistors in series first form a 40 Ω equivalent before combining in parallel.",
             difficulty: "core",
             hints: [
               "(a) Add all four",
-              "(b) 1/R_T = 1/R x 4; or R/n for n identical",
+              "(b) 1/R_T = 1/R × 4; or R/n for n identical",
               "(c) Build up in stages: series pair first, then parallel of two pairs"
             ],
             guideRef: "Series and Parallel Circuits"
@@ -1630,7 +1630,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq2-08",
             question: "A voltmeter reads 0 V when connected across a lamp in a series circuit, even though the battery is good. What is the likely fault, and explain why the voltmeter reads 0 V? [4]",
             marks: 4,
-            modelAnswer: "The likely fault is a short circuit across the lamp — a wire or low-resistance connection directly across it. If the lamp is bypassed by a short circuit, effectively R_lamp = 0, so V = IR = I x 0 = 0 V. (A break elsewhere in the series circuit would also give 0 V across the lamp, because no current flows and V = IR = 0; accept this as an alternative fault. Note: if the lamp itself were open-circuit, no current flows and the full supply pd would appear across the lamp, NOT 0 V.)",
+            modelAnswer: "The likely fault is a short circuit across the lamp — a wire or low-resistance connection directly across it. If the lamp is bypassed by a short circuit, effectively R_lamp = 0, so V = IR = I × 0 = 0 V. (A break elsewhere in the series circuit would also give 0 V across the lamp, because no current flows and V = IR = 0; accept this as an alternative fault. Note: if the lamp itself were open-circuit, no current flows and the full supply pd would appear across the lamp, NOT 0 V.)",
             markScheme: ["Names a fault that gives 0 V: a short circuit across the lamp, OR a break somewhere else in the circuit (1 mark)","Short circuit: the lamp is bypassed, so the resistance across it is almost zero; OR break elsewhere: no current flows in the series circuit (1 mark)","Uses V = IR for the lamp (1 mark)","R = 0 (short circuit) or I = 0 (break) gives V = 0, so the voltmeter reads 0 V (1 mark)"],
             commonError: "Saying the lamp has an open-circuit fault — if the lamp were open-circuit, no current flows anywhere in the series circuit, so the full supply pd appears across the lamp (not 0 V).",
             difficulty: "core",
@@ -1642,36 +1642,36 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-09",
-            question: "A battery of emf 12 V and negligible internal resistance is connected to a 3 Ohm resistor in series with two parallel branches — branch A contains a 4 Ohm resistor, branch B contains a 12 Ohm resistor. (a) Calculate the resistance of the parallel combination. [2] (b) Calculate the total circuit resistance. [1] (c) Calculate the current from the battery. [1] (d) Calculate the current in branch A (4 Ohm). [2] (e) Calculate the power dissipated in the 3 Ohm series resistor. [1]",
+            question: "A battery of emf 12 V and negligible internal resistance is connected to a 3 Ω resistor in series with two parallel branches — branch A contains a 4 Ω resistor, branch B contains a 12 Ω resistor. (a) Calculate the resistance of the parallel combination. [2] (b) Calculate the total circuit resistance. [1] (c) Calculate the current from the battery. [1] (d) Calculate the current in branch A (4 Ω). [2] (e) Calculate the power dissipated in the 3 Ω series resistor. [1]",
             marks: 7,
-            modelAnswer: "(a) R_p = (4 x 12)/(4 + 12) = 48/16 = 3 Ohm. (b) R_T = 3 + 3 = 6 Ohm. (c) I = 12/6 = 2 A. (d) V_p = I x R_p = 2 x 3 = 6 V. I_A = V_p/4 = 6/4 = 1.5 A. (e) P = I^2 x R = 2^2 x 3 = 12 W.",
+            modelAnswer: "(a) R_p = (4 × 12)/(4 + 12) = 48/16 = 3 Ω. (b) R_T = 3 + 3 = 6 Ω. (c) I = 12/6 = 2 A. (d) V_p = I × R_p = 2 × 3 = 6 V. I_A = V_p/4 = 6/4 = 1.5 A. (e) P = I² × R = 2² × 3 = 12 W.",
             markScheme: [
-              "R_p = (4 x 12)/(4 + 12) (1 mark)",
-              "R_p = 3 Ohm (1 mark)",
-              "R_T = 6 Ohm (1 mark)",
+              "R_p = (4 × 12)/(4 + 12) (1 mark)",
+              "R_p = 3 Ω (1 mark)",
+              "R_T = 6 Ω (1 mark)",
               "I = 2 A (1 mark)",
-              "V_p = 2 x 3 = 6 V (1 mark)",
+              "V_p = 2 × 3 = 6 V (1 mark)",
               "I_A = 6/4 = 1.5 A (1 mark)",
-              "P = 2^2 x 3 = 12 W (1 mark)"
+              "P = 2² × 3 = 12 W (1 mark)"
             ],
             commonError: "Using the full 12 V across branch A instead of finding the pd across the parallel combination first.",
             difficulty: "challenge",
             hints: [
               "Find R_p first",
               "R_T = R_series + R_p; I = V/R_T",
-              "V_p = I x R_p (not the full 12 V)",
+              "V_p = I × R_p (not the full 12 V)",
               "I_A = V_p / R_A"
             ],
             solutions: [
               {
                 label: "Full solution",
                 steps: [
-                  "R_p = (4 x 12)/(4 + 12) = 48/16 = 3 Ohm",
-                  "R_T = 3 + 3 = 6 Ohm",
+                  "R_p = (4 × 12)/(4 + 12) = 48/16 = 3 Ω",
+                  "R_T = 3 + 3 = 6 Ω",
                   "I = 12/6 = 2 A",
-                  "V_p = 2 x 3 = 6 V",
+                  "V_p = 2 × 3 = 6 V",
                   "I_A = 6/4 = 1.5 A",
-                  "P(3 Ohm) = I^2 x R = 4 x 3 = 12 W"
+                  "P(3 Ω) = I² × R = 4 × 3 = 12 W"
                 ]
               }
             ],
@@ -1679,33 +1679,33 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-10",
-            question: "A battery of emf 18 V (negligible internal resistance) is connected to a circuit with R1 = 2 Ohm in series with the battery, and R2 = 6 Ohm in parallel with R3 = 3 Ohm. (a) Calculate the equivalent resistance of R2 parallel R3. [2] (b) Find R_total. [1] (c) Find the total current. [1] (d) Find the pd across R1. [1] (e) Find the pd across the parallel combination. [1] (f) Find the power dissipated in R2. [1]",
+            question: "A battery of emf 18 V (negligible internal resistance) is connected to a circuit with R1 = 2 Ω in series with the battery, and R2 = 6 Ω in parallel with R3 = 3 Ω. (a) Calculate the equivalent resistance of R2 parallel R3. [2] (b) Find R_total. [1] (c) Find the total current. [1] (d) Find the pd across R1. [1] (e) Find the pd across the parallel combination. [1] (f) Find the power dissipated in R2. [1]",
             marks: 7,
-            modelAnswer: "(a) R_p = (6 x 3)/(6 + 3) = 18/9 = 2 Ohm. (b) R_T = 2 + 2 = 4 Ohm. (c) I = 18/4 = 4.5 A. (d) V_R1 = 4.5 x 2 = 9 V. (e) V_p = 18 - 9 = 9 V. (Or V_p = I x R_p = 4.5 x 2 = 9 V.) (f) P_R2 = V_p^2/R2 = 9^2/6 = 81/6 = 13.5 W.",
+            modelAnswer: "(a) R_p = (6 × 3)/(6 + 3) = 18/9 = 2 Ω. (b) R_T = 2 + 2 = 4 Ω. (c) I = 18/4 = 4.5 A. (d) V_R1 = 4.5 × 2 = 9 V. (e) V_p = 18 - 9 = 9 V. (Or V_p = I × R_p = 4.5 × 2 = 9 V.) (f) P_R2 = V_p^2/R2 = 9^2/6 = 81/6 = 13.5 W.",
             markScheme: [
-              "R_p = (6 x 3)/(6 + 3) (1 mark)",
-              "R_p = 2 Ohm (1 mark)",
-              "R_T = 4 Ohm (1 mark)",
+              "R_p = (6 × 3)/(6 + 3) (1 mark)",
+              "R_p = 2 Ω (1 mark)",
+              "R_T = 4 Ω (1 mark)",
               "I = 18/4 = 4.5 A (1 mark)",
               "V_R1 = 9 V (1 mark)",
               "V_p = 9 V (1 mark)",
               "P_R2 = 81/6 = 13.5 W (1 mark)"
             ],
-            commonError: "Using the total current (4.5 A) in P = I^2 x R for R2 — the 4.5 A does not all go through R2; it splits at the parallel junction.",
+            commonError: "Using the total current (4.5 A) in P = I² × R for R2 — the 4.5 A does not all go through R2; it splits at the parallel junction.",
             difficulty: "challenge",
             hints: [
               "Find R_p; then R_T; then I",
-              "V_R1 = I x R1; V_p = V_total - V_R1",
+              "V_R1 = I × R1; V_p = V_total - V_R1",
               "P_R2 = V_p^2/R2 — use the pd across the parallel combination"
             ],
             solutions: [
               {
                 label: "Step by step",
                 steps: [
-                  "R_p = (6 x 3)/(6 + 3) = 2 Ohm",
-                  "R_T = 2 + 2 = 4 Ohm",
+                  "R_p = (6 × 3)/(6 + 3) = 2 Ω",
+                  "R_T = 2 + 2 = 4 Ω",
                   "I_total = 18/4 = 4.5 A",
-                  "V_R1 = 4.5 x 2 = 9 V",
+                  "V_R1 = 4.5 × 2 = 9 V",
                   "V_p = 18 - 9 = 9 V",
                   "P_R2 = V_p^2/R2 = 81/6 = 13.5 W"
                 ]
@@ -1724,10 +1724,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-01",
             question: "State the three forms of the power formula for an electrical component.",
             marks: 2,
-            modelAnswer: "P = IV; P = I^2 x R; P = V^2/R.",
+            modelAnswer: "P = IV; P = I² × R; P = V^2/R.",
             markScheme: [
               "P = IV (1 mark)",
-              "P = I^2 x R AND P = V^2/R (1 mark)"
+              "P = I² × R AND P = V^2/R (1 mark)"
             ],
             commonError: "Writing P = V/I — this is not a power formula; that expression equals resistance.",
             difficulty: "warmup",
@@ -1737,13 +1737,13 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-02",
             question: "A 40 W lamp is switched on for 6 hours. (a) Calculate the energy transferred in joules. [2] (b) Convert this energy to kWh. [1]",
             marks: 3,
-            modelAnswer: "(a) E = Pt = 40 W x (6 x 3600) s = 40 x 21600 = 864 000 J. (b) 864 000 / 3 600 000 = 0.24 kWh. (Or: 0.04 kW x 6 h = 0.24 kWh directly.)",
+            modelAnswer: "(a) E = Pt = 40 W × (6 × 3600) s = 40 × 21600 = 864 000 J. (b) 864 000 / 3 600 000 = 0.24 kWh. (Or: 0.04 kW × 6 h = 0.24 kWh directly.)",
             markScheme: [
               "E = Pt with t in seconds (1 mark)",
               "E = 864 000 J (1 mark)",
               "0.24 kWh (1 mark)"
             ],
-            commonError: "Calculating in kWh directly as 40 x 6 = 240 kWh — forgetting to convert watts to kilowatts.",
+            commonError: "Calculating in kWh directly as 40 × 6 = 240 kWh — forgetting to convert watts to kilowatts.",
             difficulty: "warmup",
             guideRef: "Electrical Power and Energy"
           },
@@ -1751,7 +1751,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-03",
             question: "Calculate the power of a 230 V appliance that draws a current of 5 A, and state the unit.",
             marks: 3,
-            modelAnswer: "P = IV = 5 x 230 = 1150 W. Unit: watt (W).",
+            modelAnswer: "P = IV = 5 × 230 = 1150 W. Unit: watt (W).",
             markScheme: [
               "P = IV used (1 mark)",
               "P = 1150 W (or 1.15 kW) (1 mark)",
@@ -1763,31 +1763,31 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq3-04",
-            question: "An electric heater has a resistance of 23 Ohm and is connected to the 230 V mains supply. (a) Calculate the current through the heater. [2] (b) Calculate the power of the heater. [1] (c) The heater is used for 2.5 hours. Calculate the energy transferred in kWh and joules. [2]",
+            question: "An electric heater has a resistance of 23 Ω and is connected to the 230 V mains supply. (a) Calculate the current through the heater. [2] (b) Calculate the power of the heater. [1] (c) The heater is used for 2.5 hours. Calculate the energy transferred in kWh and joules. [2]",
             marks: 5,
-            modelAnswer: "(a) I = V/R = 230/23 = 10 A. (b) P = IV = 10 x 230 = 2300 W = 2.3 kW. (Or P = V^2/R = 230^2/23 = 52900/23 = 2300 W.) (c) E = 2.3 kW x 2.5 h = 5.75 kWh. In joules: 5.75 x 3.6 x 10^6 = 2.07 x 10^7 J.",
+            modelAnswer: "(a) I = V/R = 230/23 = 10 A. (b) P = IV = 10 × 230 = 2300 W = 2.3 kW. (Or P = V^2/R = 230^2/23 = 52900/23 = 2300 W.) (c) E = 2.3 kW × 2.5 h = 5.75 kWh. In joules: 5.75 × 3.6 × 10⁶ = 2.07 × 10⁷ J.",
             markScheme: [
               "I = V/R (1 mark)",
               "I = 10 A (1 mark)",
               "P = 2300 W (1 mark)",
               "E = 5.75 kWh (1 mark)",
-              "E = 2.07 x 10^7 J (1 mark)"
+              "E = 2.07 × 10⁷ J (1 mark)"
             ],
-            commonError: "Computing P = I^2 x R = 100 x 23 = 2300 W correctly but then stating kWh incorrectly by not dividing by 1000.",
+            commonError: "Computing P = I² × R = 100 × 23 = 2300 W correctly but then stating kWh incorrectly by not dividing by 1000.",
             difficulty: "core",
             hints: [
               "I = V/R; then P = IV or P = V^2/R",
-              "E in kWh = P(kW) x t(h)",
-              "E in joules = kWh x 3.6 x 10^6"
+              "E in kWh = P(kW) × t(h)",
+              "E in joules = kWh x 3.6 × 10⁶"
             ],
             solutions: [
               {
                 label: "Via current",
                 steps: [
                   "I = 230/23 = 10 A",
-                  "P = IV = 10 x 230 = 2300 W = 2.3 kW",
-                  "E = 2.3 x 2.5 = 5.75 kWh",
-                  "E = 5.75 x 3 600 000 = 2.07 x 10^7 J"
+                  "P = IV = 10 × 230 = 2300 W = 2.3 kW",
+                  "E = 2.3 × 2.5 = 5.75 kWh",
+                  "E = 5.75 × 3 600 000 = 2.07 × 10⁷ J"
                 ]
               }
             ],
@@ -1797,7 +1797,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-05",
             question: "A student uses a 900 W microwave for 5 minutes and a 1500 W kettle for 3 minutes each day for 20 days. Electricity costs $0.28 per kWh. Calculate (a) the energy used by each appliance in kWh over 20 days [3] and (b) the total cost [2].",
             marks: 5,
-            modelAnswer: "(a) Microwave: E = 0.9 kW x (5/60) h x 20 = 1.5 kWh. Kettle: E = 1.5 kW x (3/60) h x 20 = 1.5 kWh. (b) Total E = 1.5 + 1.5 = 3.0 kWh. Cost = 3.0 x $0.28 = $0.84.",
+            modelAnswer: "(a) Microwave: E = 0.9 kW × (5/60) h × 20 = 1.5 kWh. Kettle: E = 1.5 kW × (3/60) h × 20 = 1.5 kWh. (b) Total E = 1.5 + 1.5 = 3.0 kWh. Cost = 3.0 x $0.28 = $0.84.",
             markScheme: [
               "Time converted from minutes to hours, e.g. 5/60 h per day (or 100 min = 1.67 h over 20 days) (1 mark)",
               "Microwave energy = 1.5 kWh (1 mark)",
@@ -1805,21 +1805,21 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "Total = 3.0 kWh (or the cost of each appliance = 1.5 x $0.28 = $0.42) (1 mark)",
               "Cost = $0.84 (1 mark)"
             ],
-            commonError: "Using minutes instead of hours: getting 0.9 x 5 x 20 = 90 kWh (factor of 60 error).",
+            commonError: "Using minutes instead of hours: getting 0.9 × 5 × 20 = 90 kWh (factor of 60 error).",
             difficulty: "core",
             hints: [
               "Convert minutes to hours for each appliance",
-              "E = P(kW) x t(h) x days",
+              "E = P(kW) × t(h) × days",
               "Total cost = total kWh x price/kWh"
             ],
             solutions: [
               {
                 label: "Detailed",
                 steps: [
-                  "Microwave: t = 5/60 h; E = 0.9 x (5/60) x 20 = 1.5 kWh",
-                  "Kettle: t = 3/60 h; E = 1.5 x (3/60) x 20 = 1.5 kWh",
+                  "Microwave: t = 5/60 h; E = 0.9 × (5/60) × 20 = 1.5 kWh",
+                  "Kettle: t = 3/60 h; E = 1.5 × (3/60) × 20 = 1.5 kWh",
                   "Total = 3.0 kWh",
-                  "Cost = 3.0 x 0.28 = $0.84"
+                  "Cost = 3.0 × 0.28 = $0.84"
                 ]
               }
             ],
@@ -1827,11 +1827,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq3-06",
-            question: "A 12 V battery is connected to a resistor of 8 Ohm. (a) Calculate the power dissipated. [2] (b) Calculate the energy transferred in 5 minutes. [2]",
+            question: "A 12 V battery is connected to a resistor of 8 Ω. (a) Calculate the power dissipated. [2] (b) Calculate the energy transferred in 5 minutes. [2]",
             marks: 4,
-            modelAnswer: "(a) P = V^2/R = 144/8 = 18 W. (Or: I = 12/8 = 1.5 A; P = IV = 1.5 x 12 = 18 W.) (b) E = Pt = 18 x (5 x 60) = 18 x 300 = 5400 J.",
+            modelAnswer: "(a) P = V^2/R = 144/8 = 18 W. (Or: I = 12/8 = 1.5 A; P = IV = 1.5 × 12 = 18 W.) (b) E = Pt = 18 × (5 × 60) = 18 × 300 = 5400 J.",
             markScheme: [
-              "P = V^2/R, or P = IV or P = I^2 x R with I = 12/8 = 1.5 A found first (1 mark)",
+              "P = V^2/R, or P = IV or P = I² × R with I = 12/8 = 1.5 A found first (1 mark)",
               "P = 18 W (1 mark)",
               "E = Pt with t in seconds (1 mark)",
               "E = 5400 J (1 mark)"
@@ -1847,8 +1847,8 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                 label: "Method",
                 steps: [
                   "P = V^2/R = 144/8 = 18 W",
-                  "t = 5 x 60 = 300 s",
-                  "E = Pt = 18 x 300 = 5400 J"
+                  "t = 5 × 60 = 300 s",
+                  "E = Pt = 18 × 300 = 5400 J"
                 ]
               }
             ],
@@ -1858,25 +1858,25 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-07",
             question: "A component dissipates 75 W when a current of 5 A passes through it. (a) Calculate the resistance of the component. [2] (b) Calculate the pd across it. [2]",
             marks: 4,
-            modelAnswer: "(a) P = I^2 x R, so R = P/I^2 = 75/25 = 3 Ohm. (b) V = IR = 5 x 3 = 15 V. (Or V = P/I = 75/5 = 15 V.)",
+            modelAnswer: "(a) P = I² × R, so R = P/I² = 75/25 = 3 Ω. (b) V = IR = 5 × 3 = 15 V. (Or V = P/I = 75/5 = 15 V.)",
             markScheme: [
-              "R = P/I^2, or V = P/I = 15 V then R = V/I (1 mark)",
-              "R = 3 Ohm (1 mark)",
+              "R = P/I², or V = P/I = 15 V then R = V/I (1 mark)",
+              "R = 3 Ω (1 mark)",
               "V = IR or P/I (1 mark)",
               "V = 15 V (1 mark)"
             ],
             commonError: "Using P = IV and V = IR together but substituting incorrectly — always rearrange first for the unknown.",
             difficulty: "core",
             hints: [
-              "P = I^2 x R — rearrange for R = P/I^2",
+              "P = I² × R — rearrange for R = P/I²",
               "Then V = IR or use P/I"
             ],
             solutions: [
               {
                 label: "Method",
                 steps: [
-                  "R = P/I^2 = 75/5^2 = 75/25 = 3 Ohm",
-                  "V = IR = 5 x 3 = 15 V"
+                  "R = P/I² = 75/5² = 75/25 = 3 Ω",
+                  "V = IR = 5 × 3 = 15 V"
                 ]
               }
             ],
@@ -1884,11 +1884,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq3-08",
-            question: "A student investigates two resistors A (10 Ohm) and B (40 Ohm) connected in series to a 20 V supply. (a) Find the current. [2] (b) Find the power dissipated in each resistor. [2] (c) Show that the total power equals the supply power. [1]",
+            question: "A student investigates two resistors A (10 Ω) and B (40 Ω) connected in series to a 20 V supply. (a) Find the current. [2] (b) Find the power dissipated in each resistor. [2] (c) Show that the total power equals the supply power. [1]",
             marks: 5,
-            modelAnswer: "(a) R_T = 50 Ohm; I = 20/50 = 0.4 A. (b) P_A = I^2 x R_A = (0.4)^2 x 10 = 0.16 x 10 = 1.6 W; P_B = I^2 x R_B = 0.16 x 40 = 6.4 W. (c) P_total = 1.6 + 6.4 = 8.0 W. Supply power: P = IV = 0.4 x 20 = 8.0 W.",
+            modelAnswer: "(a) R_T = 50 Ω; I = 20/50 = 0.4 A. (b) P_A = I² × R_A = (0.4)² × 10 = 0.16 × 10 = 1.6 W; P_B = I² × R_B = 0.16 × 40 = 6.4 W. (c) P_total = 1.6 + 6.4 = 8.0 W. Supply power: P = IV = 0.4 × 20 = 8.0 W.",
             markScheme: [
-              "R_T = 50 Ohm (1 mark)",
+              "R_T = 50 Ω (1 mark)",
               "I = 0.4 A (1 mark)",
               "P_A = 1.6 W (1 mark)",
               "P_B = 6.4 W (1 mark)",
@@ -1898,18 +1898,18 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             difficulty: "core",
             hints: [
               "Series: find I first using total R",
-              "P = I^2 x R for each resistor",
+              "P = I² × R for each resistor",
               "Check: sum of resistor powers = supply power"
             ],
             solutions: [
               {
                 label: "Series power check",
                 steps: [
-                  "R_T = 10 + 40 = 50 Ohm",
+                  "R_T = 10 + 40 = 50 Ω",
                   "I = 20/50 = 0.4 A",
-                  "P_A = 0.4^2 x 10 = 1.6 W",
-                  "P_B = 0.4^2 x 40 = 6.4 W",
-                  "Total = 8.0 W = 0.4 x 20 = 8.0 W confirmed"
+                  "P_A = 0.4² × 10 = 1.6 W",
+                  "P_B = 0.4² × 40 = 6.4 W",
+                  "Total = 8.0 W = 0.4 × 20 = 8.0 W confirmed"
                 ]
               }
             ],
@@ -1919,31 +1919,31 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-09",
             question: "A household uses the following appliances daily: a 2.5 kW tumble dryer for 45 minutes, a 1.8 kW dishwasher for 1.5 hours, and six 8 W LED lamps for 4 hours. Electricity costs $0.30 per kWh. (a) Calculate the daily energy consumption in kWh. [3] (b) Calculate the monthly cost (30 days). [2] (c) Suggest one way the household could reduce its electricity bill. [1]",
             marks: 6,
-            modelAnswer: "(a) Dryer: 2.5 x (45/60) = 2.5 x 0.75 = 1.875 kWh. Dishwasher: 1.8 x 1.5 = 2.7 kWh. LEDs: (6 x 0.008) x 4 = 0.048 x 4 = 0.192 kWh. Daily total = 1.875 + 2.7 + 0.192 = 4.767 kWh. (b) Monthly energy = 4.767 x 30 = 143.0 kWh. Cost = 143.0 x $0.30 = $42.90. (c) Any one of: use the dryer less / only run the dishwasher when full / switch to lower-wattage lights / reduce dryer time.",
+            modelAnswer: "(a) Dryer: 2.5 × (45/60) = 2.5 × 0.75 = 1.875 kWh. Dishwasher: 1.8 × 1.5 = 2.7 kWh. LEDs: (6 × 0.008) × 4 = 0.048 × 4 = 0.192 kWh. Daily total = 1.875 + 2.7 + 0.192 = 4.767 kWh. (b) Monthly energy = 4.767 × 30 = 143.0 kWh. Cost = 143.0 x $0.30 = $42.90. (c) Any one of: use the dryer less / only run the dishwasher when full / switch to lower-wattage lights / reduce dryer time.",
             markScheme: [
-              "Dryer: 2.5 x 0.75 = 1.875 kWh (1 mark)",
-              "Dishwasher: 1.8 x 1.5 = 2.7 kWh (1 mark)",
-              "LEDs: 6 x 0.008 x 4 = 0.192 kWh and daily total = 4.767 kWh (1 mark)",
-              "Monthly energy = 4.767 x 30 = 143.0 kWh, or daily cost = 4.767 x $0.30 = $1.43 (1 mark)",
+              "Dryer: 2.5 × 0.75 = 1.875 kWh (1 mark)",
+              "Dishwasher: 1.8 × 1.5 = 2.7 kWh (1 mark)",
+              "LEDs: 6 × 0.008 × 4 = 0.192 kWh and daily total = 4.767 kWh (1 mark)",
+              "Monthly energy = 4.767 × 30 = 143.0 kWh, or daily cost = 4.767 x $0.30 = $1.43 (1 mark)",
               "Monthly cost = 143.0 x $0.30 = $42.90 (1 mark)",
               "One sensible energy-saving suggestion (e.g. use dryer less / full dishwasher loads / lower-wattage lights) (1 mark)"
             ],
-            commonError: "Not converting LED power from W to kW before using E = P(kW) x t(h).",
+            commonError: "Not converting LED power from W to kW before using E = P(kW) × t(h).",
             difficulty: "challenge",
             hints: [
               "Convert all powers to kW",
-              "E = P(kW) x t(h) for each appliance",
-              "Total kWh per day x 30 days x price/kWh"
+              "E = P(kW) × t(h) for each appliance",
+              "Total kWh per day × 30 days × price/kWh"
             ],
             solutions: [
               {
                 label: "Detailed",
                 steps: [
-                  "Dryer: 2.5 x (45/60) = 1.875 kWh/day",
-                  "Dishwasher: 1.8 x 1.5 = 2.7 kWh/day",
-                  "LEDs: 6 x 0.008 kW x 4 = 0.192 kWh/day",
+                  "Dryer: 2.5 × (45/60) = 1.875 kWh/day",
+                  "Dishwasher: 1.8 × 1.5 = 2.7 kWh/day",
+                  "LEDs: 6 × 0.008 kW × 4 = 0.192 kWh/day",
                   "Daily = 4.767 kWh",
-                  "Monthly = 4.767 x 30 = 143.01 kWh",
+                  "Monthly = 4.767 × 30 = 143.01 kWh",
                   "Cost = 143.01 x $0.30 = $42.90"
                 ]
               }
@@ -1954,10 +1954,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-10",
             question: "A 230 V, 60 W incandescent lamp and a 230 V, 12 W LED lamp give roughly the same light output. Both are used 5 hours per day for a year (365 days). Electricity costs $0.25 per kWh. (a) Calculate the annual energy used by each lamp in kWh. [2] (b) Calculate the annual saving in electricity cost by using the LED. [2] (c) The LED costs $12 to buy; the incandescent lamp costs $1. How long (to the nearest month) will it take for the LED to pay for itself in energy savings? [2]",
             marks: 6,
-            modelAnswer: "(a) Incandescent: 0.06 kW x 5 h x 365 = 109.5 kWh. LED: 0.012 kW x 5 h x 365 = 21.9 kWh. (b) Energy saving = 109.5 - 21.9 = 87.6 kWh/year. Cost saving = 87.6 x $0.25 = $21.90/year. (c) Extra cost of LED = $12 - $1 = $11. Time to pay back = $11 / $21.90 per year = 0.502 years, approximately 6 months.",
+            modelAnswer: "(a) Incandescent: 0.06 kW × 5 h × 365 = 109.5 kWh. LED: 0.012 kW × 5 h × 365 = 21.9 kWh. (b) Energy saving = 109.5 - 21.9 = 87.6 kWh/year. Cost saving = 87.6 x $0.25 = $21.90/year. (c) Extra cost of LED = $12 - $1 = $11. Time to pay back = $11 / $21.90 per year = 0.502 years, approximately 6 months.",
             markScheme: [
-              "Incandescent annual energy: 0.06 x 5 x 365 = 109.5 kWh (1 mark)",
-              "LED annual energy: 0.012 x 5 x 365 = 21.9 kWh (1 mark)",
+              "Incandescent annual energy: 0.06 × 5 × 365 = 109.5 kWh (1 mark)",
+              "LED annual energy: 0.012 × 5 × 365 = 21.9 kWh (1 mark)",
               "Annual energy saving = 109.5 - 21.9 = 87.6 kWh, or the two yearly costs $27.38 and $5.48 (1 mark)",
               "Annual cost saving = 87.6 x $0.25 = $21.90 (1 mark)",
               "Extra purchase cost of LED = $12 - $1 = $11 (1 mark)",
@@ -1966,7 +1966,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             commonError: "Not subtracting the purchase price of the incandescent lamp from the LED cost when finding the net extra expenditure.",
             difficulty: "challenge",
             hints: [
-              "E = P(kW) x hours/day x 365 for each lamp",
+              "E = P(kW) × hours/day × 365 for each lamp",
               "Annual saving = difference in cost",
               "Extra LED cost = price difference; payback = extra cost / annual saving"
             ],
@@ -1974,8 +1974,8 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               {
                 label: "Method",
                 steps: [
-                  "E_incand = 0.06 x 5 x 365 = 109.5 kWh; Cost = 109.5 x 0.25 = $27.375",
-                  "E_LED = 0.012 x 5 x 365 = 21.9 kWh; Cost = 21.9 x 0.25 = $5.475",
+                  "E_incand = 0.06 × 5 × 365 = 109.5 kWh; Cost = 109.5 × 0.25 = $27.375",
+                  "E_LED = 0.012 × 5 × 365 = 21.9 kWh; Cost = 21.9 × 0.25 = $5.475",
                   "Annual saving = 27.375 - 5.475 = $21.90",
                   "Net extra cost of LED = 12 - 1 = $11",
                   "Payback = 11/21.90 = 0.502 years, approximately 6 months"
@@ -2034,30 +2034,30 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq4-04",
-            question: "A student investigates resistance by connecting different lengths of constantan wire (diameter 0.4 mm) to a circuit and measuring resistance. Results: 0.20 m gives 1.4 Ohm; 0.40 m gives 2.8 Ohm; 0.60 m gives 4.2 Ohm. (a) What conclusion can be drawn about the relationship between length and resistance? [2] (b) Predict the resistance of 0.80 m of the same wire. [1] (c) A second wire of the same material and length (0.40 m) has diameter 0.8 mm. Predict its resistance. [2]",
+            question: "A student investigates resistance by connecting different lengths of constantan wire (diameter 0.4 mm) to a circuit and measuring resistance. Results: 0.20 m gives 1.4 Ω; 0.40 m gives 2.8 Ω; 0.60 m gives 4.2 Ω. (a) What conclusion can be drawn about the relationship between length and resistance? [2] (b) Predict the resistance of 0.80 m of the same wire. [1] (c) A second wire of the same material and length (0.40 m) has diameter 0.8 mm. Predict its resistance. [2]",
             marks: 5,
-            modelAnswer: "(a) Resistance is directly proportional to length (doubling length doubles resistance). The ratio R/L = 1.4/0.20 = 7 Ohm/m is constant. (b) R = 7 x 0.80 = 5.6 Ohm. (c) Doubling the diameter quadruples the cross-sectional area (A is proportional to d^2). R is proportional to 1/A, so resistance is divided by 4. R = 2.8/4 = 0.7 Ohm.",
+            modelAnswer: "(a) Resistance is directly proportional to length (doubling length doubles resistance). The ratio R/L = 1.4/0.20 = 7 Ω/m is constant. (b) R = 7 × 0.80 = 5.6 Ω. (c) Doubling the diameter quadruples the cross-sectional area (A is proportional to d²). R is proportional to 1/A, so resistance is divided by 4. R = 2.8/4 = 0.7 Ω.",
             markScheme: [
               "R proportional to L / resistance proportional to length stated or shown (1 mark)",
-              "Evidence: constant R/L ratio = 7 Ohm/m / doubling length doubles R (1 mark)",
-              "R = 5.6 Ohm (1 mark)",
+              "Evidence: constant R/L ratio = 7 Ω/m / doubling length doubles R (1 mark)",
+              "R = 5.6 Ω (1 mark)",
               "Diameter doubled gives CSA x 4, so R / 4 (1 mark)",
-              "R = 0.7 Ohm (1 mark)"
+              "R = 0.7 Ω (1 mark)"
             ],
-            commonError: "Doubling diameter and saying area doubles — area goes as d^2, so doubling d quadruples area.",
+            commonError: "Doubling diameter and saying area doubles — area goes as d², so doubling d quadruples area.",
             difficulty: "core",
             hints: [
               "Check whether R/L is constant",
               "Predict using the constant ratio",
-              "CSA = pi x (d/2)^2 — squaring the diameter relationship"
+              "CSA = π × (d/2)² — squaring the diameter relationship"
             ],
             solutions: [
               {
                 label: "Method",
                 steps: [
-                  "R/L = 1.4/0.20 = 7 Ohm/m (constant, so R is proportional to L)",
-                  "R at 0.80 m = 7 x 0.80 = 5.6 Ohm",
-                  "Diameter doubled gives area x 4, so R = 2.8/4 = 0.7 Ohm"
+                  "R/L = 1.4/0.20 = 7 Ω/m (constant, so R is proportional to L)",
+                  "R at 0.80 m = 7 × 0.80 = 5.6 Ω",
+                  "Diameter doubled gives area x 4, so R = 2.8/4 = 0.7 Ω"
                 ]
               }
             ],
@@ -2138,11 +2138,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq4-08",
-            question: "A student sets up a circuit with a 6 V battery, an ammeter (in series), and two identical lamps (each 3 Ohm) connected in parallel. (a) Calculate the reading on the ammeter. [3] (b) One lamp fails as an open circuit. State the new ammeter reading and explain what happens to the brightness of the remaining lamp. [2]",
+            question: "A student sets up a circuit with a 6 V battery, an ammeter (in series), and two identical lamps (each 3 Ω) connected in parallel. (a) Calculate the reading on the ammeter. [3] (b) One lamp fails as an open circuit. State the new ammeter reading and explain what happens to the brightness of the remaining lamp. [2]",
             marks: 5,
-            modelAnswer: "(a) R_parallel = (3 x 3)/(3 + 3) = 9/6 = 1.5 Ohm. I = V/R = 6/1.5 = 4 A. (b) New R = 3 Ohm (only one lamp). I = 6/3 = 2 A. The remaining lamp now has the full 6 V across it (same as before, since it is in parallel across the battery), so its brightness is unchanged.",
+            modelAnswer: "(a) R_parallel = (3 × 3)/(3 + 3) = 9/6 = 1.5 Ω. I = V/R = 6/1.5 = 4 A. (b) New R = 3 Ω (only one lamp). I = 6/3 = 2 A. The remaining lamp now has the full 6 V across it (same as before, since it is in parallel across the battery), so its brightness is unchanged.",
             markScheme: [
-              "R_parallel = 1.5 Ohm, or I = 6/3 = 2 A in each lamp (1 mark)",
+              "R_parallel = 1.5 Ω, or I = 6/3 = 2 A in each lamp (1 mark)",
               "I = V/R = 6/1.5, or I_total = 2 + 2 (1 mark)",
               "I = 4 A (1 mark)",
               "New I = 2 A (1 mark)",
@@ -2151,7 +2151,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             commonError: "Saying the remaining lamp gets brighter because it now 'gets all the current' — the current through the single lamp is V/R = 6/3 = 2 A both before and after (unchanged), because the pd is still 6 V.",
             difficulty: "core",
             hints: [
-              "Find R_parallel for two identical 3 Ohm lamps",
+              "Find R_parallel for two identical 3 Ω lamps",
               "I = V/R_parallel",
               "After failure: only one lamp remains across the same 6 V — what is its current?"
             ],
@@ -2159,12 +2159,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq4-09",
-            question: "A battery of emf 20 V (negligible internal resistance) is connected to: resistor P (5 Ohm) in series with the battery, and resistors Q (10 Ohm) and R (10 Ohm) in parallel with each other, themselves in series with P. (a) Find the equivalent resistance of Q and R in parallel. [1] (b) Find total circuit resistance. [1] (c) Find the current through P. [1] (d) Find the pd across the parallel combination (Q and R). [1] (e) Calculate I through Q and the power in Q. [2] (f) Confirm energy conservation: show that the power supplied by the battery equals the total power dissipated. [2]",
+            question: "A battery of emf 20 V (negligible internal resistance) is connected to: resistor P (5 Ω) in series with the battery, and resistors Q (10 Ω) and R (10 Ω) in parallel with each other, themselves in series with P. (a) Find the equivalent resistance of Q and R in parallel. [1] (b) Find total circuit resistance. [1] (c) Find the current through P. [1] (d) Find the pd across the parallel combination (Q and R). [1] (e) Calculate I through Q and the power in Q. [2] (f) Confirm energy conservation: show that the power supplied by the battery equals the total power dissipated. [2]",
             marks: 8,
-            modelAnswer: "(a) R_QR = (10 x 10)/(10 + 10) = 100/20 = 5 Ohm. (b) R_T = R_P + R_QR = 5 + 5 = 10 Ohm. (c) I = V/R_T = 20/10 = 2 A (through P). (d) V_QR = I x R_QR = 2 x 5 = 10 V. (e) I_Q = V_QR/R_Q = 10/10 = 1 A; P_Q = I_Q^2 x R_Q = 1 x 10 = 10 W. (f) P_supply = emf x I_total = 20 x 2 = 40 W. P_P = I^2 x R_P = 4 x 5 = 20 W. P_Q = 10 W. P_R = I_R^2 x R_R = 1^2 x 10 = 10 W. Total dissipated = 20 + 10 + 10 = 40 W = P_supply.",
+            modelAnswer: "(a) R_QR = (10 × 10)/(10 + 10) = 100/20 = 5 Ω. (b) R_T = R_P + R_QR = 5 + 5 = 10 Ω. (c) I = V/R_T = 20/10 = 2 A (through P). (d) V_QR = I × R_QR = 2 × 5 = 10 V. (e) I_Q = V_QR/R_Q = 10/10 = 1 A; P_Q = I_Q² × R_Q = 1 × 10 = 10 W. (f) P_supply = emf × I_total = 20 × 2 = 40 W. P_P = I² × R_P = 4 × 5 = 20 W. P_Q = 10 W. P_R = I_R² × R_R = 1² × 10 = 10 W. Total dissipated = 20 + 10 + 10 = 40 W = P_supply.",
             markScheme: [
-              "R_QR = 5 Ohm (1 mark)",
-              "R_T = 10 Ohm (1 mark)",
+              "R_QR = 5 Ω (1 mark)",
+              "R_T = 10 Ω (1 mark)",
               "I = 2 A (1 mark)",
               "V_QR = 10 V (1 mark)",
               "I_Q = 1 A / method shown (1 mark)",
@@ -2177,20 +2177,20 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             hints: [
               "Q and R are in parallel — find R_QR",
               "I through P = total current from battery",
-              "V across Q = I_total x R_QR (not the full 20 V)",
+              "V across Q = I_total × R_QR (not the full 20 V)",
               "I_Q = V_QR / R_Q"
             ],
             solutions: [
               {
                 label: "Full solution",
                 steps: [
-                  "R_QR = (10 x 10)/20 = 5 Ohm",
-                  "R_T = 5 + 5 = 10 Ohm",
+                  "R_QR = (10 × 10)/20 = 5 Ω",
+                  "R_T = 5 + 5 = 10 Ω",
                   "I = 20/10 = 2 A",
-                  "V_QR = 2 x 5 = 10 V",
-                  "I_Q = 10/10 = 1 A; P_Q = 1^2 x 10 = 10 W",
-                  "P_P = 2^2 x 5 = 20 W; P_R = 1^2 x 10 = 10 W",
-                  "P_supply = 20 x 2 = 40 W = 20 + 10 + 10 confirmed"
+                  "V_QR = 2 × 5 = 10 V",
+                  "I_Q = 10/10 = 1 A; P_Q = 1² × 10 = 10 W",
+                  "P_P = 2² × 5 = 20 W; P_R = 1² × 10 = 10 W",
+                  "P_supply = 20 × 2 = 40 W = 20 + 10 + 10 confirmed"
                 ]
               }
             ],
@@ -2198,13 +2198,13 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq4-10",
-            question: "A 230 V mains supply powers a circuit: a 10 Ohm resistor X in series with the supply, and a 40 Ohm resistor Y in parallel with a 60 Ohm resistor Z (this parallel pair in series with X). (a) Calculate R_YZ. [2] (b) Calculate total resistance. [1] (c) Calculate total current. [1] (d) Calculate the pd across X. [1] (e) Calculate the pd across Y. [1] (f) Calculate the total power dissipated. [1] (g) A student says 'the power in Y equals V_supply^2/R_Y'. Identify the error and give the correct approach. [1]",
+            question: "A 230 V mains supply powers a circuit: a 10 Ω resistor X in series with the supply, and a 40 Ω resistor Y in parallel with a 60 Ω resistor Z (this parallel pair in series with X). (a) Calculate R_YZ. [2] (b) Calculate total resistance. [1] (c) Calculate total current. [1] (d) Calculate the pd across X. [1] (e) Calculate the pd across Y. [1] (f) Calculate the total power dissipated. [1] (g) A student says 'the power in Y equals V_supply^2/R_Y'. Identify the error and give the correct approach. [1]",
             marks: 8,
-            modelAnswer: "(a) R_YZ = (40 x 60)/(40 + 60) = 2400/100 = 24 Ohm. (b) R_T = 10 + 24 = 34 Ohm. (c) I = 230/34 = 6.76 A. (d) V_X = I x R_X = 6.76 x 10 = 67.6 V. (e) V_YZ = 230 - 67.6 = 162.4 V. (f) P_total = V x I = 230 x 6.76 = 1555 W. (g) Error: the student used the full supply voltage (230 V) rather than the pd across Y (162.4 V). Correct value: P_Y = V_YZ^2/R_Y = (162.4)^2/40 = 26374/40 = 659 W.",
+            modelAnswer: "(a) R_YZ = (40 × 60)/(40 + 60) = 2400/100 = 24 Ω. (b) R_T = 10 + 24 = 34 Ω. (c) I = 230/34 = 6.76 A. (d) V_X = I × R_X = 6.76 × 10 = 67.6 V. (e) V_YZ = 230 - 67.6 = 162.4 V. (f) P_total = V × I = 230 × 6.76 = 1555 W. (g) Error: the student used the full supply voltage (230 V) rather than the pd across Y (162.4 V). Correct value: P_Y = V_YZ^2/R_Y = (162.4)^2/40 = 26374/40 = 659 W.",
             markScheme: [
-              "R_YZ = (40 x 60)/100 (1 mark)",
-              "R_YZ = 24 Ohm (1 mark)",
-              "R_T = 34 Ohm (1 mark)",
+              "R_YZ = (40 × 60)/100 (1 mark)",
+              "R_YZ = 24 Ω (1 mark)",
+              "R_T = 34 Ω (1 mark)",
               "I = 6.76 A (accept 6.8 A) (1 mark)",
               "V_X = 67.6 V (accept 67–68 V) (1 mark)",
               "V_YZ = 162.4 V (accept 162–163 V) (1 mark)",
@@ -2214,20 +2214,20 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             commonError: "Using the supply voltage when the parallel combination does not span the full supply — this is exactly the error in part (g).",
             difficulty: "challenge",
             hints: [
-              "R_YZ = R_Y x R_Z / (R_Y + R_Z)",
-              "V_YZ = V_supply - V_X (or I x R_YZ)",
+              "R_YZ = R_Y × R_Z / (R_Y + R_Z)",
+              "V_YZ = V_supply - V_X (or I × R_YZ)",
               "Power formula for Y uses only the pd across Y"
             ],
             solutions: [
               {
                 label: "Step by step",
                 steps: [
-                  "R_YZ = (40 x 60)/100 = 24 Ohm",
-                  "R_T = 10 + 24 = 34 Ohm",
+                  "R_YZ = (40 × 60)/100 = 24 Ω",
+                  "R_T = 10 + 24 = 34 Ω",
                   "I = 230/34 = 6.765 A",
-                  "V_X = 6.765 x 10 = 67.65 V",
+                  "V_X = 6.765 × 10 = 67.65 V",
                   "V_YZ = 230 - 67.65 = 162.35 V",
-                  "P_total = 230 x 6.765 = 1556 W",
+                  "P_total = 230 × 6.765 = 1556 W",
                   "P_Y = 162.35^2/40 = 26358/40 = 659 W (not 230^2/40 = 1322.5 W as student's error gives)"
                 ]
               }

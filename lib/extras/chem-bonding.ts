@@ -48,7 +48,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Use one colour of sweet to represent Na+ ions and a second colour to represent Cl− ions.",
-        "Build a 3 x 3 x 3 section of an NaCl lattice: alternate the two colours so every ion is surrounded only by the opposite type, joined with cocktail sticks.",
+        "Build a 3 × 3 × 3 section of an NaCl lattice: alternate the two colours so every ion is surrounded only by the opposite type, joined with cocktail sticks.",
         "Count how many nearest neighbours the ion at the very centre has — you should find six (this is the coordination number of NaCl).",
         "Now use the same sweets and sticks to build a single water molecule (one large sweet = O, two small sweets = H, with stick 'bonds' at roughly 104° angles) and then a cluster of three such molecules held loosely together.",
         "Compare the two models: how easy is it to separate a single unit from the lattice versus from the molecular cluster? What does this tell you about melting points?"

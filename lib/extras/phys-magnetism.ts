@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "Earth's magnetic field reverses polarity on average every 200 000–300 000 years. The last reversal (the Brunhes–Matuyama reversal) occurred about 780 000 years ago, but reversals come at random intervals, so another one is not 'overdue'. Each takes hundreds to thousands of years; it does not happen overnight.",
     "Maglev trains in Japan (SCMaglev) use superconducting electromagnets to levitate the train about 10 cm above the track, eliminating friction with the track and allowing speeds exceeding 600 km/h in test runs.",
     "The aurora borealis (northern lights) is caused by charged particles from the solar wind spiralling along magnetic field lines and exciting atmospheric gases — oxygen glows green and red, nitrogen glows blue and purple.",
-    "A magnetar (a type of neutron star) can have a magnetic field about 10^15 times stronger than Earth's — so powerful that within 1 000 km it would disrupt the atoms in your body, and from halfway to the Moon it could wipe every credit card on Earth.",
+    "A magnetar (a type of neutron star) can have a magnetic field about 10¹⁵ times stronger than Earth's — so powerful that within 1 000 km it would disrupt the atoms in your body, and from halfway to the Moon it could wipe every credit card on Earth.",
   ],
   experiments: [
     {

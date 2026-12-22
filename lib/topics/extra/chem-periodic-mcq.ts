@@ -368,7 +368,7 @@ const p2Extra: MCQ[] = [
     guideRef: "Transition Elements",
     difficulty: "core",
     hints: [
-      "Match the three classic IGCSE industrial catalysts: Haber, Contact, and hydrogenation.",
+      "Match the three classic industrial catalysts: Haber, Contact, and hydrogenation.",
       "Does a catalyst get consumed in the overall chemical reaction?",
     ],
   },

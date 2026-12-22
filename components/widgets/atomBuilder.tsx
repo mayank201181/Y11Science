@@ -27,6 +27,9 @@ const ELEMENTS: { sym: string; name: string }[] = [
   { sym: "Ca", name: "Calcium" },
 ];
 
+// Neutrons in the most common isotope of each element, H to Ca (for the reality check in the caption).
+const USUAL_NEUTRONS = [0, 2, 4, 5, 6, 6, 7, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 22, 20, 20];
+
 // Fill electron shells 2, 8, 8, 2 for up to 20 electrons.
 function shells(electrons: number): number[] {
   const cap = [2, 8, 8, 2];
@@ -52,6 +55,8 @@ export function AtomBuilder() {
   const isAtom = charge === 0;
   const chargeStr = charge === 0 ? "0" : charge > 0 ? `${charge}+` : `${-charge}−`;
   const sh = shells(e);
+  // Simple ions of elements 1–20 have a full outer shell (or are H⁺) and a charge of at most 3.
+  const oddIon = !isAtom && (Math.abs(charge) > 3 || !([2, 10, 18].includes(e) || (p === 1 && e === 0)));
 
   const cx = 150;
   const cy = 95;
@@ -133,6 +138,10 @@ export function AtomBuilder() {
           : charge > 0
             ? `It lost ${charge} electron(s), so it is a ${chargeStr} ion.`
             : `It gained ${-charge} electron(s), so it is a ${chargeStr} ion.`}
+        {oddIon &&
+          " This ion does not form in normal reactions: atoms lose or gain only enough electrons (3 at most) to get a full outer shell."}
+        {Math.abs(n - USUAL_NEUTRONS[p - 1]) > 4 &&
+          ` No ${el.name.toLowerCase()} atom like this exists in nature: the most common isotope has ${USUAL_NEUTRONS[p - 1]} neutrons.`}
       </Caption>
     </Wrap>
   );

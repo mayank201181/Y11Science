@@ -627,7 +627,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
         markScheme: [
           "Correct use of formula: Actual size = Image size / Magnification",
           "Correct arithmetic: 45 / 750 = 0.06 mm (or equivalent)",
-          "Correct unit conversion to µm: 0.06 × 1000 = 60 µm (accept 6 × 10^1 µm)"
+          "Correct unit conversion to µm: 0.06 × 1000 = 60 µm (accept 6 × 10¹ µm)"
         ],
         commonError: "Forgetting to convert mm to µm at the end, giving 0.06 as the final answer without units or with wrong units.",
         guideRef: "Magnification and Actual Size Calculations",

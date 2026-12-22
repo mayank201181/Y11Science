@@ -313,7 +313,7 @@ depth = (1500 × 0.40) / 2 = **300 m**`,
       heading: "The Electromagnetic Spectrum",
       body: `The **electromagnetic (EM) spectrum** is a family of transverse waves that:
 
-- All travel at the **speed of light c ≈ 3 × 10^8 m/s** in a vacuum.
+- All travel at the **speed of light c ≈ 3 × 10⁸ m/s** in a vacuum.
 - Require **no medium** — they can travel through a vacuum.
 - Consist of oscillating **electric and magnetic fields** perpendicular to each other and to the direction of travel.
 - Obey **v = f × λ** just like any wave.
@@ -412,7 +412,7 @@ All EM waves travel at the same speed c in a vacuum, so f and λ are inversely r
   <text x="228" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Ionising/DNA</text>
   <text x="281" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Ionising/lethal</text>
   <!-- speed note -->
-  <text x="160" y="158" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">All EM waves: v = c = 3 x 10^8 m/s in vacuum</text>
+  <text x="160" y="158" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">All EM waves: v = c = 3 × 10⁸ m/s in vacuum</text>
   <!-- ROYGBIV label -->
   <text x="155" y="175" text-anchor="middle" font-size="8" fill="#eef0ff" font-family="sans-serif">Visible: Red-Orange-Yellow-Green-Blue-Indigo-Violet</text>
   <text x="155" y="188" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">(lowest f to highest f within visible)</text>
@@ -420,7 +420,7 @@ All EM waves travel at the same speed c in a vacuum, so f and λ are inversely r
         },
       ],
       keyPoints: [
-        "All EM waves are transverse and travel at c ≈ 3 × 10^8 m/s in a vacuum.",
+        "All EM waves are transverse and travel at c ≈ 3 × 10⁸ m/s in a vacuum.",
         "Order (low f to high f): Radio, Microwaves, Infrared, Visible, UV, X-rays, Gamma rays.",
         "Higher frequency means shorter wavelength (f = c/λ, so f and λ are inversely proportional).",
         "UV, X-rays, and gamma rays are ionising — they can damage DNA and cause cancer.",
@@ -490,7 +490,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
     keyFacts: [
       "Doppler effect (3.8): approaching source bunches wavefronts (smaller \u03bb, higher f, constant v); receding source stretches wavefronts (larger \u03bb, lower f, constant v).",
       "Sound is a longitudinal wave requiring a material medium — it cannot travel through a vacuum.",
-      "Speed of sound in air ≈ 340 m/s; speed of EM waves in vacuum c ≈ 3 × 10^8 m/s.",
+      "Speed of sound in air ≈ 340 m/s; speed of EM waves in vacuum c ≈ 3 × 10⁸ m/s.",
       "Human audible range: 20 Hz to 20 000 Hz (20 kHz).",
       "Ultrasound (>20 kHz) is used in pre-natal scanning, sonar, and industrial cleaning.",
       "All EM waves are transverse; all travel at c in a vacuum.",
@@ -513,7 +513,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
       { front: "State the human audible frequency range.", back: "20 Hz to 20 000 Hz (20 kHz)." },
       { front: "What is ultrasound?", back: "Sound with frequency above 20 kHz — above the human hearing limit." },
       { front: "Give three uses of ultrasound.", back: "Pre-natal scanning, sonar/depth-finding, industrial cleaning." },
-      { front: "State two properties shared by all EM waves.", back: "All are transverse waves; all travel at c ≈ 3 × 10^8 m/s in a vacuum." },
+      { front: "State two properties shared by all EM waves.", back: "All are transverse waves; all travel at c ≈ 3 × 10⁸ m/s in a vacuum." },
       { front: "List the EM spectrum from lowest to highest frequency.", back: "Radio, Microwaves, Infrared, Visible, UV, X-rays, Gamma rays." },
       { front: "Which EM waves are ionising?", back: "UV, X-rays, and gamma rays — they carry enough energy to remove electrons from atoms and damage DNA." },
       { front: "What are the uses of X-rays?", back: "Medical imaging (bones/dense tissue), airport security scanning." },
@@ -533,7 +533,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
       { term: "Electromagnetic spectrum", definition: "The complete family of transverse waves consisting of oscillating electric and magnetic fields, ranging from radio waves to gamma rays." },
       { term: "Transverse wave", definition: "A wave in which the particle vibrations (or field oscillations) are perpendicular to the direction of energy transfer." },
       { term: "Ionising radiation", definition: "Radiation with sufficient energy to remove electrons from atoms, potentially damaging DNA (UV, X-rays, gamma rays)." },
-      { term: "Speed of light (c)", definition: "The speed at which all electromagnetic waves travel in a vacuum: c ≈ 3 × 10^8 m/s." },
+      { term: "Speed of light (c)", definition: "The speed at which all electromagnetic waves travel in a vacuum: c ≈ 3 × 10⁸ m/s." },
       { term: "Sonar", definition: "Sound Navigation And Ranging — a technique that uses timed ultrasound echoes to measure distances underwater." },
       { term: "Oscilloscope (CRO)", definition: "An instrument that displays how a voltage (e.g. from a microphone) varies with time, drawing a sound as a waveform so pitch (wave spacing) and loudness (wave height) can be compared." },
       { term: "Pitch", definition: "How high or low a sound seems; determined by frequency — a higher frequency gives a higher pitch." },
@@ -611,10 +611,10 @@ An **echo** is a reflected sound that is heard separately from the original soun
           "They require a medium to travel through.",
           "Different regions travel at different speeds in a vacuum.",
           "They are all longitudinal waves.",
-          "They all travel at approximately 3 × 10^8 m/s in a vacuum.",
+          "They all travel at approximately 3 × 10⁸ m/s in a vacuum.",
         ],
         answerIndex: 3,
-        explanation: "All EM waves travel at c ≈ 3 × 10^8 m/s in a vacuum, regardless of frequency. So ‘They require a medium to travel through’ is wrong (they need no medium), ‘Different regions travel at different speeds in a vacuum’ is wrong (they all share c), and ‘They are all longitudinal waves’ is wrong (they are transverse).",
+        explanation: "All EM waves travel at c ≈ 3 × 10⁸ m/s in a vacuum, regardless of frequency. So ‘They require a medium to travel through’ is wrong (they need no medium), ‘Different regions travel at different speeds in a vacuum’ is wrong (they all share c), and ‘They are all longitudinal waves’ is wrong (they are transverse).",
         guideRef: "The Electromagnetic Spectrum",
         difficulty: "warmup",
       },
@@ -656,12 +656,12 @@ An **echo** is a reflected sound that is heard separately from the original soun
       },
       {
         id: "phys-sound-em-qa-q02",
-        question: "A doctor uses an ultrasound scanner to find a kidney stone. A pulse is sent into the body and an echo is detected 80 microseconds (80 × 10^-6 s) after the pulse was emitted. The speed of ultrasound in body tissue is 1540 m/s.\n(a) Calculate the depth of the kidney stone below the surface.\n(b) State one reason why ultrasound is preferred over X-rays for this internal scan.",
+        question: "A doctor uses an ultrasound scanner to find a kidney stone. A pulse is sent into the body and an echo is detected 80 microseconds (80 × 10⁻⁶ s) after the pulse was emitted. The speed of ultrasound in body tissue is 1540 m/s.\n(a) Calculate the depth of the kidney stone below the surface.\n(b) State one reason why ultrasound is preferred over X-rays for this internal scan.",
         marks: 4,
-        modelAnswer: "(a) depth = (v × t) / 2 = (1540 × 80 × 10^-6) / 2 = (0.1232) / 2 = 0.0616 m ≈ 6.2 cm.\n(b) Ultrasound is non-ionising, so it does not damage DNA or increase the risk of cancer, making it safer for routine internal scans.",
+        modelAnswer: "(a) depth = (v × t) / 2 = (1540 × 80 × 10⁻⁶) / 2 = (0.1232) / 2 = 0.0616 m ≈ 6.2 cm.\n(b) Ultrasound is non-ionising, so it does not damage DNA or increase the risk of cancer, making it safer for routine internal scans.",
         markScheme: [
           "(a) Use of depth = (v × t) / 2 (or equivalent)",
-          "(a) Correct substitution: 1540 × 80 × 10^-6",
+          "(a) Correct substitution: 1540 × 80 × 10⁻⁶",
           "(a) Answer: 0.0616 m / 6.16 cm (accept 6.1–6.2 cm)",
           "(b) Ultrasound is non-ionising / does not damage DNA / safer than X-rays for soft tissue",
         ],
@@ -671,7 +671,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
         hints: [
           "The pulse travels TO the kidney stone and then BACK.",
           "Total distance = v × t; depth = half of that.",
-          "Convert 80 microseconds: 80 × 10^-6 s.",
+          "Convert 80 microseconds: 80 × 10⁻⁶ s.",
           "For (b), think about ionising vs non-ionising radiation.",
         ],
         strategy: "depth = (v × t) / 2 — careful unit conversion",
@@ -679,16 +679,16 @@ An **echo** is a reflected sound that is heard separately from the original soun
           {
             label: "Method 1: Formula substitution",
             steps: [
-              "Identify: v = 1540 m/s, t = 80 × 10^-6 s",
+              "Identify: v = 1540 m/s, t = 80 × 10⁻⁶ s",
               "depth = (v × t) / 2",
-              "depth = (1540 × 80 × 10^-6) / 2",
+              "depth = (1540 × 80 × 10⁻⁶) / 2",
               "depth = 0.1232 / 2 = 0.0616 m ≈ 6.2 cm",
             ],
           },
           {
             label: "Method 2: Find total distance first",
             steps: [
-              "Total distance = v × t = 1540 × 80 × 10^-6 = 0.1232 m",
+              "Total distance = v × t = 1540 × 80 × 10⁻⁶ = 0.1232 m",
               "This is the round-trip distance (to stone and back).",
               "Depth (one-way) = 0.1232 / 2 = 0.0616 m",
             ],
@@ -815,16 +815,16 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm1-07",
-            question: "A radio station broadcasts at a frequency of 100 MHz. Using c = 3 × 10^8 m/s, what is the wavelength of the radio waves? (1 MHz = 10^6 Hz)",
+            question: "A radio station broadcasts at a frequency of 100 MHz. Using c = 3 × 10⁸ m/s, what is the wavelength of the radio waves? (1 MHz = 10⁶ Hz)",
             options: ["0.33 m", "3.0 m", "30 m", "300 m"],
             answerIndex: 1,
-            explanation: "λ = c / f = (3 × 10^8) / (100 × 10^6) = (3 × 10^8) / (1 × 10^8) = 3.0 m. Watch the powers of ten: 100 MHz = 1 × 10^8 Hz.",
+            explanation: "λ = c / f = (3 × 10⁸) / (100 × 10⁶) = (3 × 10⁸) / (1 × 10⁸) = 3.0 m. Watch the powers of ten: 100 MHz = 1 × 10⁸ Hz.",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "core",
             hints: [
-              "Convert 100 MHz to hertz: 100 × 10^6 = 1 × 10^8 Hz.",
+              "Convert 100 MHz to hertz: 100 × 10⁶ = 1 × 10⁸ Hz.",
               "Use λ = c / f.",
-              "Divide 3 × 10^8 by 1 × 10^8.",
+              "Divide 3 × 10⁸ by 1 × 10^8.",
             ],
             strategy: "λ = c / f, mind the powers of ten",
           },
@@ -851,16 +851,16 @@ An **echo** is a reflected sound that is heard separately from the original soun
           {
             id: "phys-sound-em-bm1-09",
             question: "An ultrasound transducer sends a pulse of frequency 2.0 MHz into body tissue where the speed of sound is 1540 m/s. What is the wavelength of this ultrasound in the tissue?",
-            options: ["7.7 × 10^-4 m", "3.85 × 10^-3 m", "1.3 × 10^3 m", "3.08 × 10^9 m"],
+            options: ["7.7 × 10⁻⁴ m", "3.85 × 10⁻³ m", "1.3 × 10³ m", "3.08 × 10⁹ m"],
             answerIndex: 0,
-            explanation: "λ = v / f = 1540 / (2.0 × 10^6) = 7.7 × 10^-4 m (0.77 mm). The very short wavelength is what gives ultrasound its fine imaging resolution. ‘3.08 × 10^9 m’ multiplies v by f instead of dividing.",
+            explanation: "λ = v / f = 1540 / (2.0 × 10⁶) = 7.7 × 10⁻⁴ m (0.77 mm). The very short wavelength is what gives ultrasound its fine imaging resolution. ‘3.08 × 10⁹ m’ multiplies v by f instead of dividing.",
             guideRef: "Ultrasound and Its Uses",
             difficulty: "challenge",
             hints: [
               "Use λ = v / f (the wave equation rearranged).",
               "Use the speed in tissue, 1540 m/s — not the speed in air.",
-              "Convert 2.0 MHz = 2.0 × 10^6 Hz.",
-              "Divide: 1540 ÷ (2.0 × 10^6).",
+              "Convert 2.0 MHz = 2.0 × 10⁶ Hz.",
+              "Divide: 1540 ÷ (2.0 × 10⁶).",
             ],
             strategy: "λ = v / f using the medium's own speed",
           },
@@ -901,7 +901,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             question: "All electromagnetic waves travelling through a vacuum have the same:",
             options: ["frequency", "wavelength", "speed", "amount of energy per photon"],
             answerIndex: 2,
-            explanation: "Every EM wave travels at the same speed c ≈ 3 × 10^8 m/s in a vacuum. They differ in frequency, wavelength and photon energy across the spectrum.",
+            explanation: "Every EM wave travels at the same speed c ≈ 3 × 10⁸ m/s in a vacuum. They differ in frequency, wavelength and photon energy across the spectrum.",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "warmup",
           },
@@ -968,9 +968,9 @@ An **echo** is a reflected sound that is heard separately from the original soun
           {
             id: "phys-sound-em-bm2-07",
             question: "A bat emits ultrasound at 50 kHz. The speed of sound in air is 340 m/s. What is the wavelength of this ultrasound in air?",
-            options: ["6.8 × 10^-3 m", "1.5 × 10^-2 m", "0.15 m", "1.7 × 10^7 m"],
+            options: ["6.8 × 10⁻³ m", "1.5 × 10⁻² m", "0.15 m", "1.7 × 10⁷ m"],
             answerIndex: 0,
-            explanation: "λ = v / f = 340 / (50 000) = 6.8 × 10^-3 m (6.8 mm). Convert 50 kHz to 50 000 Hz before dividing. ‘1.7 × 10^7 m’ multiplies instead of dividing.",
+            explanation: "λ = v / f = 340 / (50 000) = 6.8 × 10⁻³ m (6.8 mm). Convert 50 kHz to 50 000 Hz before dividing. ‘1.7 × 10⁷ m’ multiplies instead of dividing.",
             guideRef: "Ultrasound and Its Uses",
             difficulty: "core",
             hints: [
@@ -1011,21 +1011,21 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm2-10",
-            question: "A sound wave and a radio wave both have a frequency of 500 Hz. Sound travels at 340 m/s and the radio wave at 3 × 10^8 m/s. How many times longer is the wavelength of the radio wave than that of the sound wave?",
+            question: "A sound wave and a radio wave both have a frequency of 500 Hz. Sound travels at 340 m/s and the radio wave at 3 × 10⁸ m/s. How many times longer is the wavelength of the radio wave than that of the sound wave?",
             options: [
               "About 880 000 times",
               "About 1700 times",
               "They are equal",
-              "About 1.1 × 10^-6 times",
+              "About 1.1 × 10⁻⁶ times",
             ],
             answerIndex: 0,
-            explanation: "At the same frequency, λ = v / f, so the ratio of wavelengths equals the ratio of speeds: (3 × 10^8) / 340 ≈ 8.8 × 10^5 ≈ 880 000. (Check: λ_radio = 3 × 10^8 / 500 = 6 × 10^5 m; λ_sound = 340 / 500 = 0.68 m; 6 × 10^5 / 0.68 ≈ 8.8 × 10^5.)",
+            explanation: "At the same frequency, λ = v / f, so the ratio of wavelengths equals the ratio of speeds: (3 × 10⁸) / 340 ≈ 8.8 × 10⁵ ≈ 880 000. (Check: λ_radio = 3 × 10⁸ / 500 = 6 × 10⁵ m; λ_sound = 340 / 500 = 0.68 m; 6 × 10⁵ / 0.68 ≈ 8.8 × 10^5.)",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "challenge",
             hints: [
               "At the same frequency, λ is proportional to wave speed.",
               "So the ratio of wavelengths = ratio of speeds.",
-              "Divide 3 × 10^8 by 340.",
+              "Divide 3 × 10⁸ by 340.",
               "You don't even need the 500 Hz value once you spot this.",
             ],
             strategy: "Same f → wavelength ratio = speed ratio",
@@ -1105,7 +1105,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
               "Our eyes react more quickly than our ears",
             ],
             answerIndex: 1,
-            explanation: "Light travels at about 3 × 10^8 m/s, roughly a million times faster than sound (~340 m/s), so it reaches us almost instantly while the sound is delayed. The wave type and absorption are not the cause of the time gap.",
+            explanation: "Light travels at about 3 × 10⁸ m/s, roughly a million times faster than sound (~340 m/s), so it reaches us almost instantly while the sound is delayed. The wave type and absorption are not the cause of the time gap.",
             guideRef: "Speed of Sound and Measuring It",
             difficulty: "warmup",
           },
@@ -1126,17 +1126,17 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm3-07",
-            question: "Green light has a wavelength of 5.0 × 10^-7 m. Using c = 3 × 10^8 m/s, what is its frequency?",
-            options: ["1.5 × 10^2 Hz", "6.0 × 10^14 Hz", "1.5 × 10^15 Hz", "6.0 × 10^-15 Hz"],
+            question: "Green light has a wavelength of 5.0 × 10⁻⁷ m. Using c = 3 × 10⁸ m/s, what is its frequency?",
+            options: ["1.5 × 10² Hz", "6.0 × 10¹⁴ Hz", "1.5 × 10¹⁵ Hz", "6.0 × 10⁻¹⁵ Hz"],
             answerIndex: 1,
-            explanation: "f = c / λ = (3 × 10^8) / (5.0 × 10^-7) = 0.6 × 10^15 = 6.0 × 10^14 Hz. Take care with the negative power of ten: dividing by 10^-7 is the same as multiplying by 10^7.",
+            explanation: "f = c / λ = (3 × 10⁸) / (5.0 × 10⁻⁷) = 0.6 × 10¹⁵ = 6.0 × 10¹⁴ Hz. Take care with the negative power of ten: dividing by 10⁻⁷ is the same as multiplying by 10^7.",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "core",
             hints: [
               "Use f = c / λ.",
-              "Dividing by 10^-7 means multiplying by 10^7.",
-              "3 × 10^8 ÷ (5.0 × 10^-7) = 0.6 × 10^15.",
-              "Write in standard form: 6.0 × 10^14 Hz.",
+              "Dividing by 10⁻⁷ means multiplying by 10^7.",
+              "3 × 10⁸ ÷ (5.0 × 10⁻⁷) = 0.6 × 10^15.",
+              "Write in standard form: 6.0 × 10¹⁴ Hz.",
             ],
             strategy: "f = c / λ, careful with negative indices",
           },
@@ -1271,16 +1271,16 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm4-06",
-            question: "A microwave of frequency 1.2 × 10^10 Hz travels through a vacuum. Using c = 3 × 10^8 m/s, what is its wavelength?",
-            options: ["2.5 × 10^-2 m", "4.0 × 10^1 m", "3.6 × 10^18 m", "2.5 × 10^2 m"],
+            question: "A microwave of frequency 1.2 × 10¹⁰ Hz travels through a vacuum. Using c = 3 × 10⁸ m/s, what is its wavelength?",
+            options: ["2.5 × 10⁻² m", "4.0 × 10¹ m", "3.6 × 10¹⁸ m", "2.5 × 10² m"],
             answerIndex: 0,
-            explanation: "λ = c / f = (3 × 10^8) / (1.2 × 10^10) = 2.5 × 10^-2 m (2.5 cm), a typical microwave wavelength. ‘3.6 × 10^18 m’ multiplies c by f instead of dividing.",
+            explanation: "λ = c / f = (3 × 10⁸) / (1.2 × 10¹⁰) = 2.5 × 10⁻² m (2.5 cm), a typical microwave wavelength. ‘3.6 × 10¹⁸ m’ multiplies c by f instead of dividing.",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "core",
             hints: [
               "Use λ = c / f.",
-              "Divide 3 × 10^8 by 1.2 × 10^10.",
-              "Subtract the powers of ten: 10^8 / 10^10 = 10^-2.",
+              "Divide 3 × 10⁸ by 1.2 × 10^10.",
+              "Subtract the powers of ten: 10⁸ / 10¹⁰ = 10^-2.",
             ],
             strategy: "λ = c / f, subtract powers of ten",
           },
@@ -1291,10 +1291,10 @@ An **echo** is a reflected sound that is heard separately from the original soun
               "Both sound waves and EM waves are longitudinal and both require a material medium",
               "Sound is longitudinal and needs a medium; EM waves are transverse and need no medium",
               "Sound is transverse and needs no medium; EM waves are longitudinal and need a medium",
-              "Both sound waves and EM waves travel at 3 × 10^8 m/s through a vacuum",
+              "Both sound waves and EM waves travel at 3 × 10⁸ m/s through a vacuum",
             ],
             answerIndex: 1,
-            explanation: "Sound is a longitudinal mechanical wave requiring a medium, while EM waves are transverse and travel through a vacuum at c. Sound cannot travel through a vacuum at all, so they certainly do not share the speed 3 × 10^8 m/s.",
+            explanation: "Sound is a longitudinal mechanical wave requiring a medium, while EM waves are transverse and travel through a vacuum at c. Sound cannot travel through a vacuum at all, so they certainly do not share the speed 3 × 10⁸ m/s.",
             guideRef: "Sound as a Longitudinal Wave",
             difficulty: "core",
             hints: [
@@ -1307,7 +1307,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           {
             id: "phys-sound-em-bm4-08",
             question: "A person sees lightning and hears the thunder 6.0 s later. Taking the speed of sound as 340 m/s and treating light as instantaneous, how far away is the storm?",
-            options: ["57 m", "340 m", "2040 m", "1.8 × 10^9 m"],
+            options: ["57 m", "340 m", "2040 m", "1.8 × 10⁹ m"],
             answerIndex: 2,
             explanation: "distance = speed × time = 340 × 6.0 = 2040 m (about 2 km). Light arrives essentially instantly, so the 6.0 s delay is the sound's travel time. There is no echo here, so the distance is NOT halved.",
             guideRef: "Speed of Sound and Measuring It",
@@ -1322,9 +1322,9 @@ An **echo** is a reflected sound that is heard separately from the original soun
           {
             id: "phys-sound-em-bm4-09",
             question: "An ultrasound scanner sends a pulse that reflects off a boundary 4.5 cm deep in tissue. The speed of ultrasound in the tissue is 1500 m/s. How long after emission is the echo received?",
-            options: ["3.0 × 10^-5 s", "6.0 × 10^-5 s", "3.0 × 10^-2 s", "1.5 × 10^-5 s"],
+            options: ["3.0 × 10⁻⁵ s", "6.0 × 10⁻⁵ s", "3.0 × 10⁻² s", "1.5 × 10⁻⁵ s"],
             answerIndex: 1,
-            explanation: "Convert depth: 4.5 cm = 0.045 m. Total path (there and back) = 2 × 0.045 = 0.090 m. time = distance / speed = 0.090 / 1500 = 6.0 × 10^-5 s (60 microseconds). Forgetting the return trip gives 3.0 × 10^-5 s.",
+            explanation: "Convert depth: 4.5 cm = 0.045 m. Total path (there and back) = 2 × 0.045 = 0.090 m. time = distance / speed = 0.090 / 1500 = 6.0 × 10⁻⁵ s (60 microseconds). Forgetting the return trip gives 3.0 × 10⁻⁵ s.",
             guideRef: "Ultrasound and Its Uses",
             difficulty: "challenge",
             hints: [
@@ -1337,15 +1337,15 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm4-10",
-            question: "A radar pulse (a radio/microwave EM pulse) is sent from a station to an aircraft and the reflected pulse returns 1.2 × 10^-4 s later. EM waves travel at 3 × 10^8 m/s. How far away is the aircraft?",
+            question: "A radar pulse (a radio/microwave EM pulse) is sent from a station to an aircraft and the reflected pulse returns 1.2 × 10⁻⁴ s later. EM waves travel at 3 × 10⁸ m/s. How far away is the aircraft?",
             options: ["9.0 km", "18 km", "36 km", "72 km"],
             answerIndex: 1,
-            explanation: "Total distance = c × t = (3 × 10^8) × (1.2 × 10^-4) = 3.6 × 10^4 m = 36 km. This is the round trip, so the aircraft's distance is half: 18 km. The same 'divide by 2' echo logic applies to EM radar as to sonar.",
+            explanation: "Total distance = c × t = (3 × 10⁸) × (1.2 × 10⁻⁴) = 3.6 × 10⁴ m = 36 km. This is the round trip, so the aircraft's distance is half: 18 km. The same 'divide by 2' echo logic applies to EM radar as to sonar.",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "challenge",
             hints: [
               "First find the total path: distance = c × t.",
-              "c = 3 × 10^8 m/s, t = 1.2 × 10^-4 s.",
+              "c = 3 × 10⁸ m/s, t = 1.2 × 10⁻⁴ s.",
               "That total is the there-and-back distance.",
               "Halve it to get the distance to the aircraft, then convert to km.",
             ],
@@ -1468,9 +1468,9 @@ An **echo** is a reflected sound that is heard separately from the original soun
             id: "phys-sound-em-bq1-05",
             question: "State two properties that are shared by every wave in the electromagnetic spectrum.",
             marks: 2,
-            modelAnswer: "They are all transverse waves, and they all travel at the same speed (c ≈ 3 × 10^8 m/s) in a vacuum. (Other acceptable points: they all transfer energy; they all need no medium; they all obey v = f × λ.)",
+            modelAnswer: "They are all transverse waves, and they all travel at the same speed (c ≈ 3 × 10⁸ m/s) in a vacuum. (Other acceptable points: they all transfer energy; they all need no medium; they all obey v = f × λ.)",
             markScheme: [
-              "One shared property: all transverse / all travel at the same speed (c ≈ 3 × 10^8 m/s) in a vacuum / need no medium / transfer energy / obey v = f × λ",
+              "One shared property: all transverse / all travel at the same speed (c ≈ 3 × 10⁸ m/s) in a vacuum / need no medium / transfer energy / obey v = f × λ",
               "A second, different shared property: transverse / same speed (c) in a vacuum / need no medium / transfer energy / obey v = f × λ",
             ],
             commonError: "Giving a property that differs between regions (e.g. 'same frequency' or 'same wavelength'), which is wrong.",
@@ -1493,13 +1493,13 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq1-07",
-            question: "A radio transmitter emits waves of wavelength 1500 m. Using c = 3 × 10^8 m/s, calculate the frequency of the radio waves.",
+            question: "A radio transmitter emits waves of wavelength 1500 m. Using c = 3 × 10⁸ m/s, calculate the frequency of the radio waves.",
             marks: 3,
-            modelAnswer: "Use c = f × λ, so f = c / λ. f = (3 × 10^8) / 1500 = 2.0 × 10^5 Hz (200 kHz).",
+            modelAnswer: "Use c = f × λ, so f = c / λ. f = (3 × 10⁸) / 1500 = 2.0 × 10⁵ Hz (200 kHz).",
             markScheme: [
               "Rearrange / state f = c / λ",
-              "Correct substitution: (3 × 10^8) / 1500",
-              "f = 2.0 × 10^5 Hz / 200 kHz",
+              "Correct substitution: (3 × 10⁸) / 1500",
+              "f = 2.0 × 10⁵ Hz / 200 kHz",
             ],
             commonError: "Dividing 1500 by c instead of c by 1500, giving a tiny, wrong frequency.",
             guideRef: "The Electromagnetic Spectrum",
@@ -1507,7 +1507,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             hints: [
               "Start from c = f × λ.",
               "Rearrange to f = c / λ.",
-              "Divide 3 × 10^8 by 1500.",
+              "Divide 3 × 10⁸ by 1500.",
             ],
             strategy: "f = c / λ",
             solutions: [
@@ -1516,8 +1516,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
                 steps: [
                   "c = f × λ",
                   "f = c / λ",
-                  "f = (3 × 10^8) / 1500",
-                  "f = 2.0 × 10^5 Hz = 200 kHz",
+                  "f = (3 × 10⁸) / 1500",
+                  "f = 2.0 × 10⁵ Hz = 200 kHz",
                 ],
               },
             ],
@@ -1577,21 +1577,21 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq1-10",
-            question: "An aircraft's radar sends a microwave pulse towards a storm cloud and receives the reflection 8.0 × 10^-4 s later. EM waves travel at 3 × 10^8 m/s. Calculate the distance from the aircraft to the cloud.",
+            question: "An aircraft's radar sends a microwave pulse towards a storm cloud and receives the reflection 8.0 × 10⁻⁴ s later. EM waves travel at 3 × 10⁸ m/s. Calculate the distance from the aircraft to the cloud.",
             marks: 4,
-            modelAnswer: "Total distance travelled by the pulse = speed × time = (3 × 10^8) × (8.0 × 10^-4) = 2.4 × 10^5 m. This is the round-trip (to the cloud and back), so the distance to the cloud = 2.4 × 10^5 / 2 = 1.2 × 10^5 m = 120 km.",
+            modelAnswer: "Total distance travelled by the pulse = speed × time = (3 × 10⁸) × (8.0 × 10⁻⁴) = 2.4 × 10⁵ m. This is the round-trip (to the cloud and back), so the distance to the cloud = 2.4 × 10⁵ / 2 = 1.2 × 10⁵ m = 120 km.",
             markScheme: [
-              "Total distance = speed × time = (3 × 10^8) × (8.0 × 10^-4)",
-              "Total distance = 2.4 × 10^5 m",
+              "Total distance = speed × time = (3 × 10⁸) × (8.0 × 10⁻⁴)",
+              "Total distance = 2.4 × 10⁵ m",
               "Divide by 2 for one-way distance (echo)",
-              "Distance to cloud = 1.2 × 10^5 m / 120 km",
+              "Distance to cloud = 1.2 × 10⁵ m / 120 km",
             ],
             commonError: "Forgetting that the pulse reflects and returns, so not dividing by 2 (giving 240 km).",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "challenge",
             hints: [
               "First find the total path with distance = speed × time.",
-              "Use c = 3 × 10^8 m/s and t = 8.0 × 10^-4 s.",
+              "Use c = 3 × 10⁸ m/s and t = 8.0 × 10⁻⁴ s.",
               "The pulse goes there and back, so halve the total.",
               "Convert metres to kilometres at the end.",
             ],
@@ -1600,9 +1600,9 @@ An **echo** is a reflected sound that is heard separately from the original soun
               {
                 label: "Method: EM echo (radar)",
                 steps: [
-                  "Total distance = c × t = (3 × 10^8) × (8.0 × 10^-4)",
-                  "Total distance = 2.4 × 10^5 m (round trip)",
-                  "Distance to cloud = total / 2 = 1.2 × 10^5 m",
+                  "Total distance = c × t = (3 × 10⁸) × (8.0 × 10⁻⁴)",
+                  "Total distance = 2.4 × 10⁵ m (round trip)",
+                  "Distance to cloud = total / 2 = 1.2 × 10⁵ m",
                   "= 120 km",
                 ],
               },
@@ -1683,21 +1683,21 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq2-04",
-            question: "A medical ultrasound pulse is reflected from an organ. The echo is received 9.0 × 10^-5 s after the pulse is sent. The speed of ultrasound in the body tissue is 1500 m/s. Calculate the depth of the organ below the skin.",
+            question: "A medical ultrasound pulse is reflected from an organ. The echo is received 9.0 × 10⁻⁵ s after the pulse is sent. The speed of ultrasound in the body tissue is 1500 m/s. Calculate the depth of the organ below the skin.",
             marks: 4,
-            modelAnswer: "Total distance travelled = v × t = 1500 × (9.0 × 10^-5) = 0.135 m. This is the there-and-back path, so the depth = 0.135 / 2 = 0.0675 m ≈ 6.8 cm.",
+            modelAnswer: "Total distance travelled = v × t = 1500 × (9.0 × 10⁻⁵) = 0.135 m. This is the there-and-back path, so the depth = 0.135 / 2 = 0.0675 m ≈ 6.8 cm.",
             markScheme: [
-              "Total distance = v × t = 1500 × 9.0 × 10^-5",
+              "Total distance = v × t = 1500 × 9.0 × 10⁻⁵",
               "Total distance = 0.135 m",
               "Divide by 2 (there and back)",
               "depth = 0.0675 m ≈ 6.8 cm",
             ],
-            commonError: "Not dividing by 2, giving 0.135 m, or mishandling the 10^-5 power.",
+            commonError: "Not dividing by 2, giving 0.135 m, or mishandling the 10⁻⁵ power.",
             guideRef: "Ultrasound and Its Uses",
             difficulty: "challenge",
             hints: [
               "Find the total path first: distance = v × t.",
-              "v = 1500 m/s, t = 9.0 × 10^-5 s.",
+              "v = 1500 m/s, t = 9.0 × 10⁻⁵ s.",
               "This path is to the organ and back, so halve it.",
               "Convert metres to centimetres if helpful.",
             ],
@@ -1706,7 +1706,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
               {
                 label: "Method: ultrasound echo depth",
                 steps: [
-                  "Total distance = v × t = 1500 × (9.0 × 10^-5)",
+                  "Total distance = v × t = 1500 × (9.0 × 10⁻⁵)",
                   "Total distance = 0.135 m (round trip)",
                   "depth = 0.135 / 2",
                   "depth = 0.0675 m ≈ 6.8 cm",
@@ -1833,13 +1833,13 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq2-10",
-            question: "Visible light has frequencies from about 4.3 × 10^14 Hz (red) to about 7.5 × 10^14 Hz (violet). Using c = 3 × 10^8 m/s, calculate the wavelength of red light and state whether violet light has a longer or shorter wavelength than red.",
+            question: "Visible light has frequencies from about 4.3 × 10¹⁴ Hz (red) to about 7.5 × 10¹⁴ Hz (violet). Using c = 3 × 10⁸ m/s, calculate the wavelength of red light and state whether violet light has a longer or shorter wavelength than red.",
             marks: 4,
-            modelAnswer: "λ_red = c / f = (3 × 10^8) / (4.3 × 10^14) = 7.0 × 10^-7 m (700 nm). Because violet has a higher frequency than red, and λ = c / f means wavelength is inversely proportional to frequency at fixed speed, violet light has a shorter wavelength than red.",
+            modelAnswer: "λ_red = c / f = (3 × 10⁸) / (4.3 × 10¹⁴) = 7.0 × 10⁻⁷ m (700 nm). Because violet has a higher frequency than red, and λ = c / f means wavelength is inversely proportional to frequency at fixed speed, violet light has a shorter wavelength than red.",
             markScheme: [
               "Use of λ = c / f",
-              "Substitution: (3 × 10^8) / (4.3 × 10^14)",
-              "λ_red ≈ 7.0 × 10^-7 m (accept 6.9–7.0 × 10^-7 m)",
+              "Substitution: (3 × 10⁸) / (4.3 × 10¹⁴)",
+              "λ_red ≈ 7.0 × 10⁻⁷ m (accept 6.9–7.0 × 10⁻⁷ m)",
               "Violet has a shorter wavelength (higher f ⇒ shorter λ)",
             ],
             commonError: "Concluding violet has a longer wavelength because its frequency is higher — frequency and wavelength are inversely related.",
@@ -1847,7 +1847,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             difficulty: "challenge",
             hints: [
               "Use λ = c / f for the red light.",
-              "Divide 3 × 10^8 by 4.3 × 10^14.",
+              "Divide 3 × 10⁸ by 4.3 × 10^14.",
               "Higher frequency means shorter or longer wavelength?",
               "Violet has the higher frequency of the two.",
             ],
@@ -1857,8 +1857,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
                 label: "Method: wavelength of red, then compare",
                 steps: [
                   "λ = c / f",
-                  "λ_red = (3 × 10^8) / (4.3 × 10^14)",
-                  "λ_red ≈ 7.0 × 10^-7 m (700 nm)",
+                  "λ_red = (3 × 10⁸) / (4.3 × 10¹⁴)",
+                  "λ_red ≈ 7.0 × 10⁻⁷ m (700 nm)",
                   "Violet has higher f, so by λ = c / f its wavelength is shorter than red's",
                 ],
               },
@@ -1964,9 +1964,9 @@ An **echo** is a reflected sound that is heard separately from the original soun
             id: "phys-sound-em-bq3-05",
             question: "All electromagnetic waves travel at the same speed in a vacuum. State this speed, and explain what this means for the relationship between the frequency and wavelength of different EM waves.",
             marks: 3,
-            modelAnswer: "The speed is c ≈ 3 × 10^8 m/s. Because v = f × λ and v (= c) is the same for every EM wave in a vacuum, frequency and wavelength must be inversely proportional: an EM wave with a higher frequency has a shorter wavelength, and vice versa.",
+            modelAnswer: "The speed is c ≈ 3 × 10⁸ m/s. Because v = f × λ and v (= c) is the same for every EM wave in a vacuum, frequency and wavelength must be inversely proportional: an EM wave with a higher frequency has a shorter wavelength, and vice versa.",
             markScheme: [
-              "Speed c ≈ 3 × 10^8 m/s",
+              "Speed c ≈ 3 × 10⁸ m/s",
               "Since v = f × λ and v is fixed at c",
               "f and λ are inversely proportional (higher f ⇒ shorter λ)",
             ],
@@ -1982,21 +1982,21 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq3-06",
-            question: "An X-ray machine produces X-rays of frequency 3.0 × 10^18 Hz. Using c = 3 × 10^8 m/s, calculate their wavelength.",
+            question: "An X-ray machine produces X-rays of frequency 3.0 × 10¹⁸ Hz. Using c = 3 × 10⁸ m/s, calculate their wavelength.",
             marks: 3,
-            modelAnswer: "λ = c / f = (3 × 10^8) / (3.0 × 10^18) = 1.0 × 10^-10 m. This very short wavelength is typical of X-rays.",
+            modelAnswer: "λ = c / f = (3 × 10⁸) / (3.0 × 10¹⁸) = 1.0 × 10⁻¹⁰ m. This very short wavelength is typical of X-rays.",
             markScheme: [
               "Use λ = c / f",
-              "Substitution: (3 × 10^8) / (3.0 × 10^18)",
-              "λ = 1.0 × 10^-10 m",
+              "Substitution: (3 × 10⁸) / (3.0 × 10¹⁸)",
+              "λ = 1.0 × 10⁻¹⁰ m",
             ],
-            commonError: "Mishandling the powers of ten, e.g. 10^8 / 10^18 = 10^-10 (not 10^10).",
+            commonError: "Mishandling the powers of ten, e.g. 10⁸ / 10¹⁸ = 10⁻¹⁰ (not 10¹⁰).",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "core",
             hints: [
               "Use λ = c / f.",
               "Divide the numbers: 3 / 3.0 = 1.0.",
-              "Subtract the powers: 10^8 / 10^18 = 10^-10.",
+              "Subtract the powers: 10⁸ / 10¹⁸ = 10^-10.",
             ],
             strategy: "λ = c / f, subtract indices",
             solutions: [
@@ -2004,8 +2004,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
                 label: "Method: wavelength of X-rays",
                 steps: [
                   "λ = c / f",
-                  "λ = (3 × 10^8) / (3.0 × 10^18)",
-                  "λ = 1.0 × 10^-10 m",
+                  "λ = (3 × 10⁸) / (3.0 × 10¹⁸)",
+                  "λ = 1.0 × 10⁻¹⁰ m",
                 ],
               },
             ],
@@ -2084,12 +2084,12 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq3-10",
-            question: "An electromagnetic wave has a wavelength of 0.030 m. (a) Calculate its frequency using c = 3 × 10^8 m/s. (b) State which region of the EM spectrum this wavelength corresponds to, and give one use of that region.",
+            question: "An electromagnetic wave has a wavelength of 0.030 m. (a) Calculate its frequency using c = 3 × 10⁸ m/s. (b) State which region of the EM spectrum this wavelength corresponds to, and give one use of that region.",
             marks: 4,
-            modelAnswer: "(a) f = c / λ = (3 × 10^8) / 0.030 = 1.0 × 10^10 Hz (10 GHz). (b) A wavelength of a few centimetres and a frequency of about 10 GHz lies in the microwave region, which is used for satellite/mobile-phone communication (or radar). (Note: microwave wavelengths run from about 1 mm to tens of centimetres, so 3 cm is well inside the microwave region.)",
+            modelAnswer: "(a) f = c / λ = (3 × 10⁸) / 0.030 = 1.0 × 10¹⁰ Hz (10 GHz). (b) A wavelength of a few centimetres and a frequency of about 10 GHz lies in the microwave region, which is used for satellite/mobile-phone communication (or radar). (Note: microwave wavelengths run from about 1 mm to tens of centimetres, so 3 cm is well inside the microwave region.)",
             markScheme: [
               "(a) Use f = c / λ",
-              "(a) f = (3 × 10^8) / 0.030 = 1.0 × 10^10 Hz",
+              "(a) f = (3 × 10⁸) / 0.030 = 1.0 × 10¹⁰ Hz",
               "(b) This is the microwave region",
               "(b) A correct microwave use: cooking (microwave ovens) / satellite / mobile phone or Wi-Fi communication / radar",
             ],
@@ -2098,7 +2098,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             difficulty: "challenge",
             hints: [
               "Use f = c / λ.",
-              "Divide 3 × 10^8 by 0.030.",
+              "Divide 3 × 10⁸ by 0.030.",
               "Express in standard form and in GHz.",
               "A few-cm wavelength at ~10 GHz is which region?",
             ],
@@ -2107,8 +2107,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
               {
                 label: "Method: frequency and region",
                 steps: [
-                  "f = c / λ = (3 × 10^8) / 0.030",
-                  "f = 1.0 × 10^10 Hz = 10 GHz",
+                  "f = c / λ = (3 × 10⁸) / 0.030",
+                  "f = 1.0 × 10¹⁰ Hz = 10 GHz",
                   "Wavelength ~3 cm, f ~10 GHz ⇒ microwave region",
                   "Use: satellite / mobile communication / radar",
                 ],
@@ -2264,7 +2264,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             id: "phys-sound-em-bq4-07",
             question: "A student claims: 'Sound and light are the same kind of wave because both can be reflected.' Give two ways in which sound and light waves are fundamentally different.",
             marks: 2,
-            modelAnswer: "Sound is a longitudinal mechanical wave, whereas light is a transverse electromagnetic wave. Sound needs a medium and cannot travel through a vacuum, whereas light needs no medium and travels through a vacuum. (Also acceptable: they travel at very different speeds — light ≈ 3 × 10^8 m/s, sound ≈ 340 m/s in air.)",
+            modelAnswer: "Sound is a longitudinal mechanical wave, whereas light is a transverse electromagnetic wave. Sound needs a medium and cannot travel through a vacuum, whereas light needs no medium and travels through a vacuum. (Also acceptable: they travel at very different speeds — light ≈ 3 × 10⁸ m/s, sound ≈ 340 m/s in air.)",
             markScheme: [
               "One difference: sound is longitudinal, light is transverse / sound needs a medium, light does not / light travels much faster / sound is a mechanical wave, light is electromagnetic",
               "A second, different difference: longitudinal vs transverse / needs a medium vs does not / much slower vs much faster / mechanical vs electromagnetic",
@@ -2275,13 +2275,13 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq4-08",
-            question: "A microwave signal is sent from Earth to a satellite 36 000 km above the surface and is then relayed straight back to a different ground station the same distance away. EM waves travel at 3 × 10^8 m/s. Calculate the total time for the signal to travel up to the satellite and back down (total path 72 000 km).",
+            question: "A microwave signal is sent from Earth to a satellite 36 000 km above the surface and is then relayed straight back to a different ground station the same distance away. EM waves travel at 3 × 10⁸ m/s. Calculate the total time for the signal to travel up to the satellite and back down (total path 72 000 km).",
             marks: 4,
-            modelAnswer: "Total path = 72 000 km = 7.2 × 10^7 m. time = distance / speed = (7.2 × 10^7) / (3 × 10^8) = 0.24 s.",
+            modelAnswer: "Total path = 72 000 km = 7.2 × 10⁷ m. time = distance / speed = (7.2 × 10⁷) / (3 × 10⁸) = 0.24 s.",
             markScheme: [
-              "Convert 72 000 km to metres: 7.2 × 10^7 m",
+              "Convert 72 000 km to metres: 7.2 × 10⁷ m",
               "time = distance / speed",
-              "time = (7.2 × 10^7) / (3 × 10^8)",
+              "time = (7.2 × 10⁷) / (3 × 10⁸)",
               "time = 0.24 s",
             ],
             commonError: "Not converting km to m, or using the speed of sound instead of the speed of EM waves.",
@@ -2290,7 +2290,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             hints: [
               "Convert 72 000 km to metres first.",
               "Use time = distance / speed.",
-              "Use the EM speed 3 × 10^8 m/s, not the speed of sound.",
+              "Use the EM speed 3 × 10⁸ m/s, not the speed of sound.",
               "Divide carefully with the powers of ten.",
             ],
             strategy: "Convert units, then t = d / c",
@@ -2298,8 +2298,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
               {
                 label: "Method: signal travel time",
                 steps: [
-                  "Total distance = 72 000 km = 7.2 × 10^7 m",
-                  "time = distance / speed = (7.2 × 10^7) / (3 × 10^8)",
+                  "Total distance = 72 000 km = 7.2 × 10⁷ m",
+                  "time = distance / speed = (7.2 × 10⁷) / (3 × 10⁸)",
                   "time = 0.24 s",
                 ],
               },

@@ -1990,13 +1990,13 @@ export const bioDiseaseImmunity: Topic = {
             question: "During an outbreak of an airborne viral disease, a government introduces vaccination, isolation of infected people, and a public information campaign on hygiene. Explain how each measure helps to control the outbreak, and why using all three together works better than using one alone.",
             marks: 5,
             modelAnswer:
-              "Vaccination makes more of the population immune, so the pathogen has fewer hosts and may reach herd immunity, breaking transmission. Isolating infected people keeps the source of the pathogen away from healthy people, so droplets from coughs and sneezes are not passed on. The hygiene campaign encourages behaviours such as covering the mouth when coughing and hand-washing, which reduces the release and transfer of the virus. Together, these measures attack the transmission chain at several points, reducing the spread far more than any single measure alone.",
+              "Vaccination makes more of the population immune, so the pathogen has fewer hosts and may reach herd immunity, breaking transmission. Isolating infected people keeps the source of the pathogen away from healthy people, so droplets from coughs and sneezes are not passed on. The hygiene campaign encourages behaviours such as covering the mouth when coughing and hand-washing, which reduces the release and transfer of the virus. Together, these measures break the chain of transmission at several different points. No single measure is perfect (some people are not vaccinated and some ignore the advice), so where one fails, the others still cut the spread.",
             markScheme: [
               "Vaccination increases immunity / herd immunity, fewer hosts (1)",
               "Isolation keeps infected people / the pathogen source away from others (1)",
               "Hygiene campaign reduces release / transfer of the virus (e.g. covering coughs, hand-washing) (1)",
-              "Each measure breaks the transmission route / chain (1)",
-              "Combining measures is more effective than one alone (1)",
+              "Together they break the chain of transmission at several different points (1)",
+              "Result of combining: where one measure fails or is ignored, the others still cut the spread / far fewer people are infected, so the outbreak ends sooner (1)",
             ],
             commonError: "Explaining only one or two measures, or not linking each to transmission.",
             guideRef: "Controlling the Spread of Disease",
@@ -2004,7 +2004,7 @@ export const bioDiseaseImmunity: Topic = {
             hints: [
               "Take each measure in turn.",
               "For each, say which part of transmission it blocks.",
-              "Comment on the benefit of combining them.",
+              "No single measure works perfectly. Why does it help to have the other two as well?",
             ],
             strategy: "Map each intervention to a different step in the transmission chain.",
             solutions: [

@@ -567,7 +567,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
           "(b) NH₃ has lower Mr (17) than HCl (36.5) / NH₃ molecules are lighter (1)",
           "(b) Lighter molecules move faster at same temperature / NH₃ diffuses faster (1)",
           "(b) NH₃ travels further / ring is closer to HCl end (1)",
-          "(c) Ring in (about) the same place, still nearer the HCl end (1)",
+          "(c) Ring in (about) the same place (so still nearer the HCl end) (1)",
           "(c) Both gases diffuse faster by the same factor / Mr values have not changed, so NH₃ is still the faster gas (1)",
         ],
         commonError: "Students often state 'NH₃ diffuses faster because it is a gas' — this is not the reason. The reason is the difference in relative molecular mass.",

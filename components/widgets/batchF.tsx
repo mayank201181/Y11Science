@@ -12,8 +12,9 @@ function MotionGrapher() {
   const [a, setA] = useState(2); // acceleration (m/s²)
   const [t, setT] = useState(6); // time (s)
 
-  const v = u + a * t; // final velocity
-  const distance = u * t + 0.5 * a * t * t; // area under the line (trapezium)
+  const tMove = a < 0 ? Math.min(t, u / -a) : t; // a braking object stops at v = 0: it does not go backwards
+  const v = Math.max(0, u + a * tMove); // final velocity
+  const distance = u * tMove + 0.5 * a * tMove * tMove; // area under the line (trapezium)
 
   // SVG plot geometry
   const PX0 = 40; // x of axis origin
@@ -21,14 +22,15 @@ function MotionGrapher() {
   const PW = 250; // plot width
   const PH = 110; // plot height (above axis)
   const tMax = 20;
-  const vMax = 40; // y-axis caps at 40 m/s for scaling
+  const vMax = Math.max(40, Math.ceil(v / 20) * 20); // the y-axis stretches, so the line is never cut off
 
   // velocities can go negative; clamp for drawing only
   const xAt = (time: number) => PX0 + (time / tMax) * PW;
   const yAt = (vel: number) => PY0 - (Math.max(0, Math.min(vMax, vel)) / vMax) * PH;
 
   const x0 = xAt(0);
-  const xT = xAt(t);
+  const xT = xAt(tMove);
+  const xEnd = xAt(t);
   const yU = yAt(u);
   const yV = yAt(v);
 
@@ -42,8 +44,18 @@ function MotionGrapher() {
           {/* shaded area = distance */}
           <polygon points={`${x0},${PY0} ${x0},${yU} ${xT},${yV} ${xT},${PY0}`} fill="#38bdf8" fillOpacity="0.25" />
           {/* the v–t line */}
-          <line x1={x0} y1={yU} x2={xT} y2={yV} stroke="#fbbf24" strokeWidth="2.5" />
-          <circle cx={xT} cy={yV} r="3.5" fill="#fbbf24" />
+          <polyline points={`${x0},${yU} ${xT},${yV} ${xEnd},${yV}`} fill="none" stroke="#fbbf24" strokeWidth="2.5" />
+          <circle cx={xEnd} cy={yV} r="3.5" fill="#fbbf24" />
+          {/* axis scale */}
+          <text x={PX0 - 4} y={PY0 - PH + 3} fill="#b7bce0" fontSize="8" textAnchor="end">
+            {vMax}
+          </text>
+          <text x={PX0 - 4} y={PY0 + 3} fill="#b7bce0" fontSize="8" textAnchor="end">
+            0
+          </text>
+          <text x={PX0 + PW} y={PY0 + 10} fill="#b7bce0" fontSize="8" textAnchor="middle">
+            {tMax}
+          </text>
           {/* axis labels */}
           <text x={PX0 + PW / 2} y={PY0 + 22} fill="#b7bce0" fontSize="10" textAnchor="middle">
             time (s) →
@@ -51,14 +63,14 @@ function MotionGrapher() {
           <text x="12" y={PY0 - PH / 2} fill="#b7bce0" fontSize="10" textAnchor="middle" transform={`rotate(-90,12,${PY0 - PH / 2})`}>
             velocity (m/s)
           </text>
-          <text x={(x0 + xT) / 2} y={PY0 - 10} fill="#38bdf8" fontSize="9" textAnchor="middle">
-            area = distance
+          <text x={PX0 + 6} y={PY0 - PH + 2} fill="#38bdf8" fontSize="9">
+            shaded area = distance
           </text>
         </svg>
       </div>
 
       <div className="grid grid-cols-2 gap-2 mb-3">
-        <Readout label="Final velocity v = u + at" value={`${v.toFixed(1)} m/s`} hint={`${u} + ${a}×${t}`} />
+        <Readout label="Final velocity v = u + at" value={`${v.toFixed(1)} m/s`} hint={`${u} ${a < 0 ? "−" : "+"} ${Math.abs(a)}×${Number(tMove.toFixed(2))}`} />
         <Readout label="Distance (area)" value={`${distance.toFixed(1)} m`} hint="u·t + ½·a·t²" />
       </div>
 
@@ -67,10 +79,18 @@ function MotionGrapher() {
       <Slider label="Time t" value={t} set={setT} min={1} max={20} step={1} display={`${t} s`} />
 
       <Caption>
-        On a velocity–time graph the <strong>gradient = acceleration</strong> ({a} m/s²) and the{" "}
+        On a velocity–time graph the <strong>gradient = acceleration</strong> ({tMove > 0 ? a : 0} m/s²) and the{" "}
         <strong>area under the line = distance travelled</strong> ({distance.toFixed(1)} m). After {t} s the
         velocity reaches {v.toFixed(1)} m/s.{" "}
-        {a < 0 ? "A downward slope means it is decelerating." : a === 0 ? "A flat line means constant velocity." : "An upward slope means it is speeding up."}
+        {tMove < t &&
+          (u > 0
+            ? `It stops after ${Number(tMove.toFixed(2))} s and then stays at rest. `
+            : "It is already at rest, so braking cannot slow it any more. ")}
+        {a === 0 || tMove === 0
+          ? "A flat line means constant velocity."
+          : a < 0
+            ? "A downward slope means it is decelerating."
+            : "An upward slope means it is speeding up."}
       </Caption>
     </Wrap>
   );
@@ -102,6 +122,7 @@ function WaveRefraction() {
   const BX = 150;
   const BY = 80;
   const L = 70;
+  const rRad = (rDeg * Math.PI) / 180;
   const incX = BX - L * Math.sin(iRad);
   const incY = BY - L * Math.cos(iRad);
   const refX = BX + L * Math.sin((rDeg * Math.PI) / 180);
@@ -124,9 +145,10 @@ function WaveRefraction() {
           <Slider label="Frequency f" value={f} set={setF} min={1} max={20} step={1} display={`${f} Hz`} />
           <Slider label="Wavelength λ" value={lambda} set={setLambda} min={0.5} max={5} step={0.5} display={`${lambda} m`} />
           <Caption>
-            The wave equation <strong>v = f λ</strong> applies to every wave. Speed is set by the medium;
-            raising the frequency or the wavelength of a wave in that medium gives a faster wave here:{" "}
-            {f} × {lambda} = <strong>{v.toFixed(1)} m/s</strong>.
+            The wave equation <strong>v = f λ</strong> applies to every wave. Here {f} × {lambda} ={" "}
+            <strong>{v.toFixed(1)} m/s</strong>. The sliders change f and λ separately, so each new speed means a wave in
+            a different medium. In one medium the speed is fixed: raising the frequency makes the wavelength shorter, it
+            does not make the wave faster.
           </Caption>
         </>
       ) : (
@@ -140,16 +162,32 @@ function WaveRefraction() {
               <line x1={BX} y1="10" x2={BX} y2="150" stroke="#64748b" strokeWidth="1" strokeDasharray="5 4" />
               <text x="8" y="22" fill="#b7bce0" fontSize="9">air (n=1)</text>
               <text x="8" y={BY + 18} fill="#38bdf8" fontSize="9">medium (n={n.toFixed(2)})</text>
-              {/* incident ray */}
-              <line x1={incX} y1={incY} x2={BX} y2={BY} stroke="#fbbf24" strokeWidth="2" />
+              <defs>
+                <marker id="ray" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+                  <path d="M0,0 L6,3 L0,6 z" fill="#e8e9f5" />
+                </marker>
+              </defs>
+              {/* incident ray, with a direction arrow */}
+              <path d={`M${incX},${incY} L${(5 * incX + 2 * BX) / 7},${(5 * incY + 2 * BY) / 7} L${BX},${BY}`} fill="none" stroke="#fbbf24" strokeWidth="2" markerMid="url(#ray)" />
+              {/* angle arcs, measured from the normal */}
+              {iDeg > 0 && refracts && (
+                <>
+                  <path d={`M${BX},${BY - 24} A24 24 0 0 0 ${BX - 24 * Math.sin(iRad)},${BY - 24 * Math.cos(iRad)}`} fill="none" stroke="#fbbf24" />
+                  <path d={`M${BX},${BY + 24} A24 24 0 0 0 ${BX + 24 * Math.sin(rRad)},${BY + 24 * Math.cos(rRad)}`} fill="none" stroke="#34d399" />
+                </>
+              )}
               {refracts ? (
-                <line x1={BX} y1={BY} x2={refX} y2={refY} stroke="#34d399" strokeWidth="2" />
+                <path d={`M${BX},${BY} L${(2 * BX + 5 * refX) / 7},${(2 * BY + 5 * refY) / 7} L${refX},${refY}`} fill="none" stroke="#34d399" strokeWidth="2" markerMid="url(#ray)" />
               ) : (
                 <line x1={BX} y1={BY} x2={reflX} y2={reflY} stroke="#fb7185" strokeWidth="2" />
               )}
-              <text x={incX - 4} y={incY - 4} fill="#fbbf24" fontSize="9" textAnchor="end">i</text>
+              {iDeg > 0 && (
+                <text x={iDeg < 20 ? BX + 7 : BX - 34 * Math.sin(iRad / 2)} y={BY - 34 * Math.cos(iRad / 2) + 3} fill="#fbbf24" fontSize="10" textAnchor="middle">i</text>
+              )}
               {refracts ? (
-                <text x={refX + 4} y={refY} fill="#34d399" fontSize="9">r</text>
+                iDeg > 0 && (
+                  <text x={rDeg < 20 ? BX - 7 : BX + 34 * Math.sin(rRad / 2)} y={BY + 34 * Math.cos(rRad / 2) + 3} fill="#34d399" fontSize="10" textAnchor="middle">r</text>
+                )
               ) : (
                 <text x={reflX + 4} y={reflY} fill="#fb7185" fontSize="9">TIR</text>
               )}
@@ -166,8 +204,18 @@ function WaveRefraction() {
           <Slider label="Angle of incidence i" value={iDeg} set={setIDeg} min={0} max={89} step={1} display={`${iDeg}°`} />
           <Slider label="Refractive index n" value={n} set={setN} min={1.1} max={2.4} step={0.05} display={n.toFixed(2)} />
           <Caption>
-            Snell&apos;s law: <strong>n = sin i / sin r</strong>. Going into a denser medium the ray bends{" "}
-            <strong>toward the normal</strong> (r &lt; i). Note this widget bends air → medium; the{" "}
+            Snell&apos;s law: <strong>n = sin i / sin r</strong>.{" "}
+            {iDeg === 0 ? (
+              <>
+                At i = 0° the ray is along the normal, so it goes <strong>straight on without bending</strong>, though it
+                still slows down.
+              </>
+            ) : (
+              <>
+                Going into a denser medium the ray bends <strong>towards the normal</strong> (r &lt; i).
+              </>
+            )}{" "}
+            Note this widget bends air → medium; the{" "}
             <strong>critical angle</strong> (c = {critDeg.toFixed(1)}°, from sin c = 1/n) only matters for the
             reverse trip — a ray inside the medium hitting the boundary above c is totally internally reflected.
           </Caption>
@@ -182,8 +230,8 @@ function WaveRefraction() {
 //   v = f λ, plus a clickable EM spectrum strip (radio → gamma).
 // ─────────────────────────────────────────────────────────────────────────────
 const EM_BANDS = [
-  { name: "Radio", color: "#ef4444", use: "TV & radio broadcasting, Wi-Fi" },
-  { name: "Micro", color: "#f97316", use: "Microwave ovens, mobile phones, satellites" },
+  { name: "Radio", color: "#ef4444", use: "TV & radio broadcasting, communications" },
+  { name: "Micro", color: "#f97316", use: "Microwave ovens, mobile phones, Wi-Fi, satellites" },
   { name: "IR", color: "#eab308", use: "TV remotes, thermal imaging, heating" },
   { name: "Visible", color: "#22c55e", use: "Human sight, photography" },
   { name: "UV", color: "#3b82f6", use: "Sterilising, fluorescent lamps, sun-tanning" },
@@ -237,7 +285,9 @@ function WaveSpectrum() {
 
       <Caption>
         <strong>v = f λ</strong> holds for every wave: here {f} × {lambda.toFixed(1)} = {v.toFixed(0)} m/s{" "}
-        {near && <em>({near})</em>}. Compare sound in air (≈ 340 m/s) with light/EM waves (c ≈ 3×10⁸ m/s). The EM
+        {near && <em>({near})</em>}. Sound
+        in air travels at about 340 m/s whatever its frequency, so a higher note has a shorter wavelength. All EM waves
+        travel at c ≈ 3×10⁸ m/s in a vacuum. The EM
         spectrum runs <strong>radio → micro → infrared → visible → UV → X-ray → gamma</strong>: wavelength falls
         and frequency rises left to right.
       </Caption>
@@ -288,11 +338,11 @@ function HeatCalculator() {
             <Readout label="Energy E = m c ΔT" value={`${E.toLocaleString()} J`} hint={`${m} × ${c} × ${dT}`} />
           </div>
           <Slider label="Mass m" value={m} set={setM} min={0.1} max={5} step={0.1} display={`${m.toFixed(1)} kg`} />
-          <Slider label="Specific heat c" value={c} set={setC} min={100} max={4200} step={100} display={`${c} J/(kg·K)`} />
+          <Slider label="Specific heat capacity c" value={c} set={setC} min={100} max={4200} step={100} display={`${c} J/(kg·K)`} />
           <Slider label="Temp change ΔT" value={dT} set={setDT} min={1} max={100} step={1} display={`${dT} °C`} />
           <Caption>
             <strong>E = m c ΔT</strong>: the energy to heat {m.toFixed(1)} kg by {dT} °C is{" "}
-            <strong>{E.toLocaleString()} J</strong>. A high specific heat (water = 4200 J/(kg·K)) means a
+            <strong>{E.toLocaleString()} J</strong>. A high specific heat capacity (water = 4200 J/(kg·K)) means a
             substance needs lots of energy for each degree — so water heats and cools slowly.
           </Caption>
         </>
@@ -306,7 +356,7 @@ function HeatCalculator() {
               <rect x={42 + 176 * fill} y="22" width="8" height="46" fill="#a78bfa" />
               <line x1={42 + 176 * fill + 8} y1="45" x2="270" y2="45" stroke="#a78bfa" strokeWidth="3" />
               <text x="130" y="84" fill="#b7bce0" fontSize="10" textAnchor="middle">
-                gas compressed → pressure rises
+                {v2 < v1 ? "gas compressed → pressure rises" : v2 > v1 ? "gas expands → pressure falls" : "same volume → same pressure"}
               </text>
             </svg>
           </div>
@@ -314,12 +364,12 @@ function HeatCalculator() {
             <Readout label="New pressure p₂ = p₁V₁ / V₂" value={`${p2.toFixed(0)} kPa`} hint={`${p1}×${v1} / ${v2}`} />
           </div>
           <Slider label="Pressure p₁" value={p1} set={setP1} min={50} max={300} step={10} display={`${p1} kPa`} />
-          <Slider label="Volume V₁" value={v1} set={setV1} min={1} max={5} step={0.5} display={`${v1}`} />
-          <Slider label="Volume V₂" value={v2} set={setV2} min={0.5} max={5} step={0.5} display={`${v2}`} />
+          <Slider label="Volume V₁" value={v1} set={setV1} min={1} max={5} step={0.5} display={`${v1} cm³`} />
+          <Slider label="Volume V₂" value={v2} set={setV2} min={0.5} max={5} step={0.5} display={`${v2} cm³`} />
           <Caption>
             <strong>Boyle&apos;s law p₁V₁ = p₂V₂</strong> (constant temperature, fixed mass of gas): pressure and
-            volume are <strong>inversely proportional</strong>. Squeezing the gas from V₁ = {v1} to V₂ = {v2}{" "}
-            raises the pressure to <strong>{p2.toFixed(0)} kPa</strong> — halve the volume and the pressure doubles.
+            volume are <strong>inversely proportional</strong>. Changing the volume from V₁ = {v1} cm³ to V₂ = {v2} cm³{" "}
+            gives a pressure of <strong>{p2.toFixed(0)} kPa</strong> — halve the volume and the pressure doubles.
           </Caption>
         </>
       )}
@@ -348,6 +398,9 @@ function OrbitalSpeed() {
   const v = (2 * Math.PI * body.r) / body.T; // m/s
   const vkm = v / 1000;
   const days = body.T / (24 * 3600);
+  const centre = bi < 3 ? "Earth" : "Sun"; // what the body orbits
+  const [rNum, rPow] = body.r.toExponential(2).split("e+");
+  const rText = `${rNum} × 10${[...rPow].map((d) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(d)]).join("")} m`;
 
   const rad = (angle * Math.PI) / 180;
   const cx = 150;
@@ -363,14 +416,14 @@ function OrbitalSpeed() {
       <div className="diagram mb-3">
         <svg viewBox="0 0 300 150" role="img" aria-label="Orbiting body moving around a central body">
           <circle cx={cx} cy={cy} r={orbitR} fill="none" stroke="#475569" strokeWidth="1" strokeDasharray="4 4" />
-          <circle cx={cx} cy={cy} r="13" fill="#fbbf24" />
-          <text x={cx} y={cy + 4} fill="#0f172a" fontSize="8" textAnchor="middle" fontWeight="bold">
-            ●
+          <circle cx={cx} cy={cy} r="13" fill={centre === "Sun" ? "#fbbf24" : "#34d399"} />
+          <text x={cx} y={cy + 3} fill="#0f172a" fontSize="8" textAnchor="middle" fontWeight="bold">
+            {centre}
           </text>
           {/* orbiting body */}
-          <circle cx={cx + orbitR * Math.cos(rad)} cy={cy + orbitR * Math.sin(rad)} r="6" fill="#38bdf8" />
+          <circle cx={cx + orbitR * Math.cos(rad)} cy={cy - orbitR * Math.sin(rad)} r="6" fill="#38bdf8" />
           {/* velocity readout in middle bottom */}
-          <text x={cx} y="140" fill="#a78bfa" fontSize="10" textAnchor="middle">
+          <text x={cx} y="147" fill="#a78bfa" fontSize="10" textAnchor="middle">
             v = 2πr / T
           </text>
         </svg>
@@ -378,16 +431,16 @@ function OrbitalSpeed() {
 
       <div className="grid grid-cols-2 gap-2 mb-3">
         <Readout label="Orbital speed v = 2πr/T" value={`${vkm.toFixed(2)} km/s`} hint={`${v.toFixed(0)} m/s`} />
-        <Readout label="Period T" value={days < 1 ? `${(days * 24).toFixed(1)} h` : `${days.toFixed(0)} days`} hint={`r = ${body.r.toExponential(2)} m`} />
+        <Readout label="Period T" value={days < 0.5 ? `${(body.T / 60).toFixed(1)} min` : days <= 1 ? `${(days * 24).toFixed(1)} h` : `${days.toFixed(days < 100 ? 1 : 0)} days`} hint={`r = ${rText}`} />
       </div>
 
       <Slider label="Move body around orbit" value={angle} set={setAngle} min={0} max={360} step={5} display={`${angle}°`} />
 
       <Caption>
         <strong>v = 2πr / T</strong>: in one period the body travels the full circumference 2πr. For {body.name}{" "}
-        that gives <strong>{vkm.toFixed(2)} km/s</strong>. Larger orbits take <strong>longer</strong> and move{" "}
-        <strong>slower</strong> — gravity is weaker far out, so less centripetal force is needed (compare Earth ≈ 30 km/s
-        with Mars ≈ 24 km/s).
+        that gives <strong>{vkm.toFixed(2)} km/s</strong>. Around the <strong>same</strong> central body, larger orbits
+        take <strong>longer</strong> and move <strong>slower</strong>: gravity is weaker further out, so less centripetal
+        force is available (compare Earth ≈ 30 km/s with Mars ≈ 24 km/s, both round the Sun).
       </Caption>
     </Wrap>
   );

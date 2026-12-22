@@ -138,7 +138,7 @@ function EnzymeExplorer(): ReactElement {
   const markerY = rToY(rate);
 
   const phase =
-    temp < 40 ? "kinetic (rising)" : temp === 40 ? "optimum" : "denaturing (falling)";
+    temp < 40 ? "kinetic (rising)" : temp === 40 ? "optimum" : rate > 0 ? "denaturing (falling)" : "fully denatured";
 
   return (
     <Wrap title="Enzyme Activity Explorer">
@@ -196,7 +196,7 @@ function EnzymeExplorer(): ReactElement {
         enzyme collide more often and the rate climbs (≈ doubling per 10 °C). Above the optimum the
         enzyme is <strong>denatured</strong> — its active site changes shape permanently — so the rate
         falls steeply to zero. Each enzyme also has an <strong>optimum pH</strong> (here{" "}
-        {PH_OPTIMUM[ph]}); extreme pH denatures it too. Enzymes are not &ldquo;killed&rdquo; — they are not alive.
+        {PH_OPTIMUM[ph]}); a pH too far from this changes the active site and denatures it too. Enzymes are not &ldquo;killed&rdquo; — they are not alive.
       </Caption>
     </Wrap>
   );
@@ -252,7 +252,7 @@ function ImmuneResponse(): ReactElement {
           <line x1={x0} y1={y0} x2={x0 + plotW} y2={y0} stroke="#313870" strokeWidth="1.5" />
           <line x1={x0} y1={y0} x2={x0} y2={y0 - plotH - 6} stroke="#313870" strokeWidth="1.5" />
           {/* exposure arrow */}
-          <line x1={tx(secondary ? 0.05 : 0.0)} y1={y0} x2={tx(secondary ? 0.05 : 0.0)} y2={y0 - plotH} stroke="#a78bfa" strokeWidth="0.8" strokeDasharray="3,2" />
+          <line x1={tx(0)} y1={y0} x2={tx(0)} y2={y0 - plotH} stroke="#a78bfa" strokeWidth="0.8" strokeDasharray="3,2" />
           <text x={tx(0.06)} y={y0 - plotH + 6} fill="#a78bfa" fontSize="8">
             pathogen enters
           </text>
@@ -269,7 +269,7 @@ function ImmuneResponse(): ReactElement {
 
       <div className="grid grid-cols-3 gap-2 mb-3">
         <Readout label="Speed" value={secondary ? "Fast" : "Slow"} hint={secondary ? "short lag" : "days–weeks lag"} />
-        <Readout label="Peak level" value={secondary ? "High" : "Lower"} hint={secondary ? "~×4 higher" : "modest"} />
+        <Readout label="Peak level" value={secondary ? "High" : "Lower"} hint={secondary ? "much higher" : "modest"} />
         <Readout label="Duration" value={secondary ? "Longer" : "Shorter"} hint={secondary ? "memory cells" : "—"} />
       </div>
 
@@ -393,10 +393,10 @@ function Thermostat(): ReactElement {
   const stateColour = hot ? "#fb7185" : cold ? "#38bdf8" : "#34d399";
 
   const responses = hot
-    ? ["Sweating (evaporative cooling)", "Vasodilation — vessels widen, more heat lost", "Hairs lie flat"]
+    ? ["Sweating (evaporative cooling)", "Vasodilation: more heat lost", "Hairs lie flat"]
     : cold
-    ? ["Shivering (muscles release heat)", "Vasoconstriction — vessels narrow, less heat lost", "Hairs stand erect"]
-    : ["No correction needed — at the set point"];
+    ? ["Shivering (muscles release heat)", "Vasoconstriction: less heat lost", "Hairs stand erect"]
+    : ["No correction needed"];
 
   // Thermometer SVG
   const tubeX = 40;
@@ -439,7 +439,7 @@ function Thermostat(): ReactElement {
           {/* feedback arrow back to set point */}
           {!normal && (
             <text x="150" y={50 + responses.length * 16 + 8} fill="#fbbf24" fontSize="9">
-              ⟲ pulls temperature back toward 37 °C
+              ⟲ back towards 37 °C
             </text>
           )}
         </svg>
@@ -462,12 +462,13 @@ function Thermostat(): ReactElement {
 
       <Caption>
         The <strong>hypothalamus</strong> detects blood temperature and keeps it near the set point of{" "}
-        <strong>37 °C</strong>. {hot && "Above it, sweating and vasodilation increase heat loss. "}
-        {cold && "Below it, shivering and vasoconstriction reduce heat loss and generate heat. "}
+        <strong>37 °C</strong>. {hot && "Above it, sweating and vasodilation (blood vessels near the skin surface widen) increase heat loss. "}
+        {cold &&
+          "Below it, vasoconstriction (blood vessels near the skin surface narrow) reduces heat loss, and shivering releases heat. "}
         {normal && "At the set point no correction is needed. "}
         Each response <strong>opposes</strong> the change that triggered it, pulling temperature back —
         this is <strong>negative feedback</strong>, the basis of homeostasis. The bigger the deviation,
-        the stronger the correction, so the system rarely overshoots.
+        the stronger the correction, and it switches off as 37 °C is restored, so temperature stays within a narrow range.
       </Caption>
     </Wrap>
   );

@@ -1299,7 +1299,7 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "95% of 40,000 equals 0.95 x 40,000 = 38,000 immune residents (leaving at most 5%, or 2,000 people, susceptible). A common trap is using the 85% polio threshold (34,000) or subtracting only 500 instead of 5% of 40,000 (giving 39,500).",
+      "95% of 40,000 equals 0.95 × 40,000 = 38,000 immune residents (leaving at most 5%, or 2,000 people, susceptible). A common trap is using the 85% polio threshold (34,000) or subtracting only 500 instead of 5% of 40,000 (giving 39,500).",
     difficulty: "core",
     hints: [
       "Convert 95% to a decimal (0.95) or calculate 5% of 40,000 first.",
@@ -1320,7 +1320,7 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Percentage immunity = (43,000 / 50,000) x 100% = 86%. Since 86% exceeds polio's ~80–85% threshold but falls short of measles's ~95% threshold, herd immunity protects the city against polio outbreaks but not measles outbreaks. A common error is assuming any majority above 80% automatically confers herd immunity for every disease.",
+      "Percentage immunity = (43,000 / 50,000) × 100% = 86%. Since 86% exceeds polio's ~80–85% threshold but falls short of measles's ~95% threshold, herd immunity protects the city against polio outbreaks but not measles outbreaks. A common error is assuming any majority above 80% automatically confers herd immunity for every disease.",
     difficulty: "core",
     hints: [
       "Divide 43,000 by 50,000 and multiply by 100 to get the percentage.",
@@ -1341,13 +1341,13 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "First halve the diameter to get the radius: r = 20 / 2 = 10 mm. Then apply Area = pi x r² = 3.14 x 10² = 3.14 x 100 = 314 mm². The classic exam trap is squaring the diameter directly (3.14 x 20² = 1256 mm²) or calculating circumference (2 x 3.14 x 10 = 62.8 mm) instead of area.",
+      "First halve the diameter to get the radius: r = 20 / 2 = 10 mm. Then apply Area = π × r² = 3.14 × 10² = 3.14 × 100 = 314 mm². The classic exam trap is squaring the diameter directly (3.14 × 20² = 1256 mm²) or calculating circumference (2 × 3.14 × 10 = 62.8 mm) instead of area.",
     difficulty: "challenge",
     hints: [
-      "Check whether the question gives radius or diameter before using Area = pi x r².",
+      "Check whether the question gives radius or diameter before using Area = π × r².",
       "Halve 20 mm to find r = 10 mm, then square 10 before multiplying by 3.14.",
     ],
-    strategy: "Always convert diameter to radius (r = d / 2) before substituting into pi x r².",
+    strategy: "Always convert diameter to radius (r = d / 2) before substituting into π × r².",
     guideRef: "Antibiotics and Antibiotic Resistance",
   },
   {
@@ -1362,10 +1362,10 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Area is proportional to radius squared (pi x r²): Area_P = 36 x pi mm² and Area_Q = 144 x pi mm², so 144 / 36 = 4 times larger. Doubling the radius quadruples the area; the most common student trap is assuming doubling the radius simply doubles the area (2 times larger).",
+      "Area is proportional to radius squared (π × r²): Area_P = 36 × π mm² and Area_Q = 144 × π mm², so 144 / 36 = 4 times larger. Doubling the radius quadruples the area; the most common student trap is assuming doubling the radius simply doubles the area (2 times larger).",
     difficulty: "challenge",
     hints: [
-      "Write down pi x r² for both discs and take their ratio (pi cancels out).",
+      "Write down π × r² for both discs and take their ratio (pi cancels out).",
       "Compare 12² with 6² rather than comparing 12 with 6 linearly.",
     ],
     strategy: "Use area scaling: multiplying radius by k multiplies circular area by k².",
@@ -1635,7 +1635,7 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "In 120 minutes, the number of 20-minute generations is 120 / 20 = 6 divisions. Because the population doubles each generation, 1 x 2^6 = 64 bacteria. Common traps include multiplying 2 x 6 = 12 (treating growth as linear instead of exponential) or miscounting generations as 5 (32) or 7 (128).",
+      "In 120 minutes, the number of 20-minute generations is 120 / 20 = 6 divisions. Because the population doubles each generation, 1 × 2⁶ = 64 bacteria. Common traps include multiplying 2 × 6 = 12 (treating growth as linear instead of exponential) or miscounting generations as 5 (32) or 7 (128).",
     difficulty: "challenge",
     hints: [
       "First calculate how many 20-minute periods fit into 2 hours (120 minutes).",

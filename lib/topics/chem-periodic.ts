@@ -371,7 +371,7 @@ They have several characteristic properties that distinguish them from Groups I 
 - Vanadium(V) oxide (V₂O₅): catalyst in the Contact process (making H₂SO₄)
 - Manganese(IV) oxide (MnO₂): catalyst for decomposition of hydrogen peroxide
 
-Note: **zinc (Zn)** is sometimes debated as a transition metal because it only forms Zn²⁺ and its compounds are white/colourless, but it appears in the d-block. For IGCSE, treat it as part of the transition element block but note it lacks some typical properties.`,
+Note: **zinc (Zn)** is sometimes debated as a transition metal because it only forms Zn²⁺ and its compounds are white/colourless, but it appears in the d-block. At this level, treat it as part of the transition element block but note it lacks some typical properties.`,
       keyPoints: [
         "Transition metals have high melting points, high densities, and are hard and strong.",
         "They exhibit variable oxidation states (e.g. Fe²⁺ and Fe³⁺; Cu⁺ and Cu²⁺).",
@@ -609,14 +609,14 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
         marks: 8,
         modelAnswer: "1. High melting points: Transition metals have much higher melting points than Group I/II metals. Example: iron melts at 1538 °C, far higher than sodium (98 °C).\n\n2. Variable oxidation states: Transition metals can form ions with more than one charge. Example: iron forms Fe²⁺ (iron(II)) in iron(II) sulfate and Fe³⁺ (iron(III)) in iron(III) chloride.\n\n3. Coloured compounds: The ions and compounds of transition metals are often coloured. Example: copper(II) sulfate solution is blue (Cu²⁺ ions); potassium manganate(VII) solution is purple (MnO₄⁻ ions).\n\n4. Catalytic activity: Many transition metals and their compounds act as catalysts. Example: iron is the catalyst in the Haber process (manufacture of ammonia); vanadium(V) oxide (V₂O₅) is the catalyst in the Contact process (manufacture of sulfuric acid).",
         markScheme: [
-          "High melting points / high density / hard and strong (1)",
-          "Named example of high melting point/density (e.g. iron melts at 1538 °C) (1)",
+          "High melting points / high density / hard and strong / any other correct property not already credited (1)",
+          "Correct named example of it (e.g. iron melts at 1538 °C) (1)",
           "Variable oxidation states / form ions with more than one charge / any other correct property not already credited (1)",
-          "Named example of variable oxidation states (e.g. Fe²⁺ and Fe³⁺ / Cu⁺ and Cu²⁺) (1)",
+          "Correct named example of it (e.g. Fe²⁺ and Fe³⁺ / Cu⁺ and Cu²⁺) (1)",
           "Coloured compounds / coloured ions / any other correct property not already credited (1)",
-          "Named example of coloured compound/ion (e.g. Cu²⁺ blue / MnO₄⁻ purple / Fe³⁺ yellow-brown) (1)",
+          "Correct named example of it (e.g. Cu²⁺ blue / MnO₄⁻ purple / Fe³⁺ yellow-brown) (1)",
           "Catalytic activity / act as catalysts / any other correct property not already credited (1)",
-          "Named example of catalyst (e.g. iron in Haber process / V₂O₅ in Contact process / Ni in hydrogenation) (1)"
+          "Correct named example of it (e.g. iron in Haber process / V₂O₅ in Contact process / Ni in hydrogenation) (1)"
         ],
         commonError: "Students often forget to include a specific named example for each property, losing the 'with example' mark in each pair.",
         guideRef: "Transition Elements",
@@ -1320,7 +1320,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
           },
           {
             id: "chem-periodic-bm4-09",
-            question: "Extension (beyond 4CH1): Which statement about zinc as a transition-block element is most accurate for IGCSE?",
+            question: "Extension (beyond 4CH1): Which statement about zinc as a transition-block element is most accurate?",
             options: [
               "Zinc shows all typical transition properties, including many oxidation states and coloured compounds",
               "Zinc is in the d-block but its compounds are white and it forms only Zn²⁺, so it lacks some typical transition properties",
@@ -1444,12 +1444,12 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             id: "chem-periodic-bq1-05",
             question: "The melting points of three Group I metals are: lithium 181 °C, sodium 98 °C, potassium 63 °C.\n\n(a) Describe the trend in melting point down Group I. [1]\n(b) This trend is the OPPOSITE of the trend in reactivity. Explain why a single underlying change (increasing atomic radius down the group) can cause reactivity to increase yet melting point to decrease. [3]",
             marks: 4,
-            modelAnswer: "(a) The melting point decreases going down Group I (181 → 98 → 63 °C).\n\n(b) Down the group the atoms get larger (atomic radius increases). For reactivity, a larger atom means the outer electron is further from the nucleus and more shielded, so it is lost more easily — reactivity increases. For melting point, the metallic bond depends on the attraction between the positive metal ions and the sea of delocalised electrons; as the ions get larger this attraction weakens and the metallic bond becomes weaker, so less energy is needed to melt the metal and the melting point decreases. The same change (larger atoms) affects the two properties in opposite ways.",
+            modelAnswer: "(a) The melting point decreases going down Group I (181 → 98 → 63 °C).\n\n(b) Down the group the atoms get larger (atomic radius increases). For reactivity, a larger atom means the outer electron is further from the nucleus and more shielded, so it is attracted less strongly and lost more easily — reactivity increases. For melting point, the metallic bond depends on the attraction between the positive metal ions and the sea of delocalised electrons; as the ions get larger this attraction weakens and the metallic bond becomes weaker, so less energy is needed to melt the metal and the melting point decreases. The same change (larger atoms) affects the two properties in opposite ways.",
             markScheme: [
               "(a) Melting point decreases down the group (1)",
-              "(b) Reactivity: the outer electron is further from the nucleus / more shielded, so it is less strongly attracted (1)",
-              "(b) so it is lost more easily and the metal is more reactive (1)",
-              "(b) Melting point: larger ions attract the delocalised electrons less strongly, so the metallic bond is weaker and less energy is needed to melt the metal (1)"
+              "(b) Reactivity: the outer electron is further from the nucleus / more shielded / less strongly attracted (1)",
+              "(b) So the outer electron is lost more easily (the metal is more reactive) (1)",
+              "(b) Melting point: the metallic bond is weaker / larger ions attract the delocalised electrons less strongly (1)"
             ],
             commonError: "Students often try to use the same explanation (shielding) for both properties; melting point is best explained through the strength of the metallic bond, not ionisation.",
             guideRef: "Group I — The Alkali Metals",
@@ -1521,7 +1521,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             id: "chem-periodic-bq1-08",
             question: "Francium (Fr) is the element below caesium at the bottom of Group I.\n\n(a) Predict three properties of francium. [3]\n(b) Explain, using electron configuration, why francium would be even more reactive than caesium. [2]",
             marks: 5,
-            modelAnswer: "(a) Any three: francium is a metal with one outer electron; it forms a 1+ ion (Fr⁺); it would react extremely violently (explosively) with water; it has a very low melting point; it would form a hydroxide FrOH which is strongly alkaline; it is soft and has a low density typical of Group I.\n\n(b) Francium has even more electron shells than caesium, so its single outer electron is even further from the nucleus and even more shielded by inner shells. The nuclear attraction on the outer electron is the weakest of all Group I metals, so the electron is lost most easily — making francium the most reactive.",
+            modelAnswer: "(a) Any three: francium is a metal with one outer electron; it forms a 1+ ion (Fr⁺); it would react extremely violently (explosively) with water; it has a very low melting point; it would form a hydroxide FrOH which is strongly alkaline; it is soft, like the other Group I metals.\n\n(b) Francium has even more electron shells than caesium, so its single outer electron is even further from the nucleus and even more shielded by inner shells. The nuclear attraction on the outer electron is the weakest of all Group I metals, so the electron is lost most easily — making francium the most reactive.",
             markScheme: [
               "(a) One correct prediction: metal with 1 outer electron / forms a 1+ ion (Fr⁺) / reacts explosively with water / forms a strongly alkaline hydroxide, FrOH / very low melting point / soft (1)",
               "(a) A different prediction: reacts explosively with water / forms a strongly alkaline hydroxide, FrOH / very low melting point / soft / forms a 1+ ion (Fr⁺) (1)",
@@ -1588,7 +1588,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             marks: 4,
             modelAnswer: "(a) Chlorine: pale yellow-green gas. Bromine: red-brown (orange-brown) liquid. Iodine: grey-black solid (gives off a purple vapour).\n\n(b) Reactivity decreases down Group VII (Cl > Br > I).",
             markScheme: [
-              "(a) Chlorine: pale green / yellow-green / pale yellow gas (1)",
+              "(a) Chlorine: green / pale green / yellow-green / pale yellow gas (1)",
               "(a) Bromine: brown / red-brown / orange-brown liquid (1)",
               "(a) Iodine: dark grey / grey-black / black solid (1)",
               "(b) Reactivity decreases down the group (1)"
@@ -1691,7 +1691,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
               "(b) Iodide ions (I⁻) are oxidised because they lose electrons (1)",
               "(b) Chlorine (Cl₂) is reduced because it gains electrons (1)",
               "(c) Iodine is less reactive than chlorine (1)",
-              "(c) so it cannot displace chlorine / cannot take electrons from chloride ions (1)"
+              "(c) A halogen can only displace a less reactive halogen from its salt / iodine cannot take electrons from chloride ions (1)"
             ],
             commonError: "Students mix up OIL RIG — remember Oxidation Is Loss, Reduction Is Gain of electrons.",
             guideRef: "Group VII — The Halogens",
@@ -1767,8 +1767,8 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             markScheme: [
               "(a) Bromine: orange-brown / red-brown / brown vapour (1)",
               "(a) Iodine: purple / violet vapour (1)",
-              "(b) Stronger intermolecular forces between iodine molecules, because they are larger / have more electrons (1)",
-              "(b) so more energy is needed to separate them; chlorine's weaker forces are already overcome at room temperature (1)",
+              "(b) Stronger intermolecular forces between iodine molecules (than between chlorine molecules) (1)",
+              "(b) So more energy is needed to separate iodine molecules / chlorine's weaker forces are already overcome at room temperature (1)",
               "(c) Charge is 1− (1)",
               "(c) Halogen atom gains one electron to complete its outer shell (1)"
             ],
@@ -1785,7 +1785,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             id: "chem-periodic-bq2-10",
             question: "(Challenge) Bromine water is added to two solutions, P and Q. Solution P turns dark brown; solution Q does not react (it only takes on the orange colour of the bromine water). The solutions are potassium chloride and potassium iodide, in some order.\n\n(a) Identify solutions P and Q, justifying your choice. [3]\n(b) Write the ionic equation, including state symbols, for the reaction that occurs in solution P. [2]\n(c) Explain why bromine water could not be used to confirm the identity of solution Q on its own, and suggest a reagent that would react with it. [2]",
             marks: 7,
-            modelAnswer: "(a) Solution P is potassium iodide (KI). Bromine is more reactive than iodine, so it displaces iodide ions to form iodine, which is dark brown. Solution Q is potassium chloride (KCl): bromine is less reactive than chlorine, so it cannot displace chloride, giving no change.\n\n(b) Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq).\n\n(c) Bromine water gives no reaction with KCl, so a 'no change' result cannot positively prove the solution is chloride — any non-reacting solution would look the same. Chlorine water would react with KI (but not KCl), so it does not help either; a better choice is to add silver nitrate solution (acidified with dilute nitric acid), which gives a white precipitate of silver chloride with chloride ions.",
+            modelAnswer: "(a) Solution P is potassium iodide (KI). Bromine is more reactive than iodine, so it displaces iodide ions to form iodine, which is dark brown. Solution Q is potassium chloride (KCl): bromine is less reactive than chlorine, so it cannot displace chlorine and there is no reaction.\n\n(b) Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq).\n\n(c) Bromine water gives no reaction with KCl, so a 'no change' result cannot positively prove the solution is chloride — any non-reacting solution would look the same. Chlorine water would react with KI (but not KCl), so it does not help either; a better choice is to add silver nitrate solution (acidified with dilute nitric acid), which gives a white precipitate of silver chloride with chloride ions.",
             markScheme: [
               "(a) Solution P is potassium iodide / KI (1)",
               "(a) Bromine is more reactive than iodine so it displaces iodide ions to form dark brown iodine (1)",
@@ -1888,14 +1888,14 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             marks: 9,
             modelAnswer: "(a) 1. High melting point / high density: e.g. iron melts at 1538 °C (far above sodium's 98 °C). 2. Variable oxidation states: e.g. iron forms Fe²⁺ and Fe³⁺; copper forms Cu⁺ and Cu²⁺. 3. Coloured compounds: e.g. copper(II) sulfate solution is blue (Cu²⁺); iron(III) solutions are yellow-brown (Fe³⁺); manganate(VII) is purple (MnO₄⁻). 4. Catalytic activity: e.g. iron catalyses the Haber process; vanadium(V) oxide catalyses the Contact process; nickel catalyses the hydrogenation of oils.\n\n(b) Iron, like Group I metals, conducts electricity (and heat) and is a solid that forms positive ions.",
             markScheme: [
-              "(a) High melting point / high density / hard and strong (1)",
-              "(a) Named example for high melting point/density (e.g. iron melts at 1538 °C) (1)",
+              "(a) High melting point / high density / hard and strong / any other correct property not already credited (1)",
+              "(a) Correct named example of it (e.g. iron melts at 1538 °C) (1)",
               "(a) Variable oxidation states / form ions with different charges / any other correct property not already credited (1)",
-              "(a) Named example for variable oxidation states (e.g. Fe²⁺ and Fe³⁺ / Cu⁺ and Cu²⁺) (1)",
+              "(a) Correct named example of it (e.g. Fe²⁺ and Fe³⁺ / Cu⁺ and Cu²⁺) (1)",
               "(a) Coloured compounds / coloured ions / any other correct property not already credited (1)",
-              "(a) Named example for coloured compounds (e.g. copper(II) sulfate blue / Cu²⁺ blue / Fe³⁺ yellow-brown / MnO₄⁻ purple) (1)",
+              "(a) Correct named example of it (e.g. Cu²⁺ blue / Fe³⁺ yellow-brown / MnO₄⁻ purple) (1)",
               "(a) Catalytic activity / act as catalysts / any other correct property not already credited (1)",
-              "(a) Named example for catalyst (e.g. iron in Haber process / vanadium(V) oxide in Contact process / nickel in hydrogenation) (1)",
+              "(a) Correct named example of it (e.g. iron in Haber process / V₂O₅ in Contact process / nickel in hydrogenation) (1)",
               "(b) Shared property: conducts electricity / conducts heat / forms positive ions / solid metal (1)"
             ],
             commonError: "Students lose the 'example' mark by stating the property only; each of the four properties needs a specific named example.",
@@ -2010,7 +2010,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
           },
           {
             id: "chem-periodic-bq3-10",
-            question: "Extension (beyond 4CH1): Zinc lies in the d-block of the periodic table but does not show all the typical properties of a transition element.\n\n(a) State two typical transition-element properties that zinc does NOT show. [2]\n(b) State one property zinc does share with other d-block metals. [1]\n(c) Explain why, for IGCSE, it is still useful to recognise zinc as a special case rather than a typical transition metal. [2]",
+            question: "Extension (beyond 4CH1): Zinc lies in the d-block of the periodic table but does not show all the typical properties of a transition element.\n\n(a) State two typical transition-element properties that zinc does NOT show. [2]\n(b) State one property zinc does share with other d-block metals. [1]\n(c) Explain why it is still useful to recognise zinc as a special case rather than a typical transition metal. [2]",
             marks: 5,
             modelAnswer: "(a) Zinc does not show variable oxidation states (it forms only Zn²⁺) and does not form coloured compounds (its compounds are white/colourless).\n\n(b) Zinc is a fairly hard, dense metal that conducts heat and electricity, like other d-block metals. (Its melting point, 420 °C, is low for the d-block.)\n\n(c) Recognising zinc as a special case prevents the error of assuming every d-block metal must have variable oxidation states and coloured compounds. It shows that the 'typical' transition properties are general trends with exceptions, so each metal's actual behaviour should be checked rather than assumed.",
             markScheme: [
@@ -2048,7 +2048,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
               "(a) Non-metals: P, S, Cl, Ar, with Si given as a non-metal or as a semi-metal / metalloid (1)",
               "(b) Metallic character decreases across the period from left to right (1)",
               "(c) Metal property: good electrical conductivity / shiny / malleable (1)",
-              "(c) Non-metal property: poor electrical conductor / insulator / dull (1)"
+              "(c) Non-metal property: poor electrical conductor / insulator / dull / brittle when solid (1)"
             ],
             commonError: "Students sometimes class silicon as a metal. Its oxide is acidic and it is only a semiconductor, so count it as a non-metal or a semi-metal (metalloid).",
             guideRef: "Trends Across a Period",
@@ -2235,7 +2235,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
               "(a) Sodium, magnesium and aluminium (Na, Mg, Al) are good conductors (1)",
               "(b) Metals have delocalised / free-moving outer electrons (1)",
               "(b) These mobile electrons move through the structure and carry charge (1)",
-              "(c) Sulfur and chlorine are made of simple (neutral) molecules, with their outer electrons held in the molecules (1)",
+              "(c) Sulfur and chlorine are made of simple (neutral) molecules / all their outer electrons are held in the molecules (1)",
               "(c) so there are no delocalised electrons or ions free to move and carry the current (1)"
             ],
             commonError: "Students sometimes say non-metals 'do not have electrons'; they have electrons, but the electrons are not delocalised/free to move.",
@@ -2253,7 +2253,7 @@ Across Period 3 (Na → Ar) properties change systematically as proton number in
             marks: 6,
             modelAnswer: "(a) Both are metals with metallic bonding. Aluminium provides 3 delocalised electrons per atom while sodium provides only 1, and the Al³⁺ ion is smaller and more highly charged than Na⁺. The metallic bond in aluminium is therefore much stronger, needing more energy to break, so aluminium has the higher melting point.\n\n(b) Silicon has a giant covalent (macromolecular) structure in which every atom is covalently bonded to four others. Melting requires breaking very many strong covalent bonds throughout the structure, which needs a huge amount of energy, so silicon's melting point is by far the highest.\n\n(c) Sulfur exists as S₈ molecules held together by weak intermolecular forces, but these S₈ molecules are quite large (each has eight sulfur atoms and many electrons). The intermolecular forces, although weak compared with covalent bonds, are stronger than for very small molecules, and sodium's metallic bonding is weak for a metal (large 1+ ions and only one delocalised electron per atom), so sulfur's melting point ends up a little above that of sodium. The forces overcome on melting are still only the weak intermolecular forces, not covalent bonds.",
             markScheme: [
-              "(a) Aluminium has more delocalised electrons per atom (3, not 1) / its ions have a higher charge (3+, not 1+) and are smaller (1)",
+              "(a) Aluminium has more delocalised electrons per atom (3, not 1) / ions with a higher charge (3+, not 1+) / smaller ions (1)",
               "(a) Metallic bond in aluminium is stronger and needs more energy to break (1)",
               "(b) Silicon has a giant covalent / macromolecular structure with many strong covalent bonds (1)",
               "(b) Huge amount of energy is needed to break the strong covalent bonds (1)",

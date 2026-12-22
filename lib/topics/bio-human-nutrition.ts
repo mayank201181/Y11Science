@@ -27,6 +27,7 @@ export const bioHumanNutrition: Topic = {
 **Proteins** are needed for growth, repair, and production of enzymes and hormones. They are built from amino acids. Sources: meat, fish, eggs, legumes, dairy.
 
 **Vitamins:**
+- *Vitamin A* (retinol): needed to make the light-sensitive pigment in the retina, so that you can see in dim light, and to keep the skin and the surface of the eye healthy. Deficiency → **night blindness** (poor sight in dim light). Sources: liver, oily fish, eggs, dairy foods, carrots, dark green leaves.
 - *Vitamin C* (ascorbic acid): needed for synthesis of collagen, which strengthens connective tissue. Deficiency → **scurvy** (bleeding gums, slow wound healing). Sources: citrus fruits, peppers, tomatoes.
 - *Vitamin D* (calciferol): needed for absorption of calcium from the gut and for bone mineralisation. Deficiency → **rickets** in children (soft, deformed bones). Sources: oily fish, egg yolk, sunlight (skin synthesis).
 
@@ -766,7 +767,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
         question: "A student designs an experiment to investigate the effect of bile on the digestion of fat by lipase. Describe how the student should set up the experiment, identify the key variables, and explain the expected result. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Set-up: Prepare two test tubes, each containing: fat emulsion (e.g. full-fat milk), lipase solution, and a pH indicator (e.g. phenolphthalein — pink in alkaline, colourless in acid). Add sodium carbonate solution so that the mixture starts alkaline (about pH 9) and the indicator is pink. Test tube A also contains bile solution; test tube B contains an equal volume of water (control). Warm both tubes in a water bath at 37°C (body temperature), add the lipase last, and record the time for the indicator to change from pink to colourless (as fatty acids produced by lipase lower the pH).\n\nVariables: Independent — presence/absence of bile. Dependent — time for colour change (rate of fat digestion). Controlled — temperature, volume and concentration of lipase, fat, starting pH, volume of bile/water added.\n\nExpected result: Test tube A (with bile) will change colour faster than test tube B (without bile). Bile emulsifies fat globules into smaller droplets, greatly increasing the surface area available for lipase to act on, so digestion is faster.",
+          "Set-up: Prepare two test tubes, each containing: fat emulsion (e.g. full-fat milk) and a pH indicator (e.g. phenolphthalein — pink in alkaline, colourless in acid). Add sodium carbonate solution so that the mixture starts alkaline (about pH 9) and the indicator is pink. Test tube A also contains bile solution; test tube B contains an equal volume of water (control). Warm both tubes in a water bath at 37°C (body temperature). Then add the same volume of lipase solution to each tube and record the time for the indicator to change from pink to colourless (as fatty acids produced by lipase lower the pH).\n\nVariables: Independent — presence/absence of bile. Dependent — time for colour change (rate of fat digestion). Controlled — temperature, volume and concentration of lipase, fat, starting pH, volume of bile/water added.\n\nExpected result: Test tube A (with bile) will change colour faster than test tube B (without bile). Bile emulsifies fat globules into smaller droplets, greatly increasing the surface area available for lipase to act on, so digestion is faster.",
         markScheme: [
           "Two test tubes: one with bile, one without (water as control) / fair test",
           "Both contain lipase and fat (e.g. milk) at same concentrations",
@@ -2353,7 +2354,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "(a) A large surface area means many more molecules can be absorbed at the same time, so the rate of absorption of digested nutrients is much higher than across a smooth tube; this lets a whole meal be absorbed quickly. (b) Number of times greater = 30 ÷ 0.5 = 60. So the folded surface is about 60 times greater than a smooth tube of the same length.",
             markScheme: [
               "Higher rate of absorption / faster absorption",
-              "More molecules absorbed at once / meal absorbed quickly",
+              "Because more molecules can be absorbed at the same time (accept: more digested food is in contact with the gut wall)",
               "Working: 30 ÷ 0.5",
               "Answer: 60 (times greater)",
             ],

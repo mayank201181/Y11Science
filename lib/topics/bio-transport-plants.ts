@@ -401,7 +401,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
       ],
       discovery: {
         problem: "A ring of bark (which contains the phloem but not the xylem) is cut away all the way around a tree trunk — a practice called 'ring-barking'. The leaves above the ring stay healthy and green for weeks, but the tissue just above the ring swells while the roots below eventually starve and the tree dies. Which transport system was cut, and why do the leaves survive but the roots die?",
-        idea: "Ring-barking removes the phloem (translocation) but leaves the xylem (transpiration) intact. Water still travels up the xylem to the leaves, so they stay green and keep photosynthesising. But sugars made in the leaves can no longer travel down the phloem to the roots, so sucrose builds up above the cut (causing the swelling) and the roots, starved of sugar, eventually die.",
+        idea: "Ring-barking removes the phloem (translocation) but leaves the xylem (the transpiration stream) intact. Water still travels up the xylem to the leaves, so they stay green and keep photosynthesising. But sugars made in the leaves can no longer travel down the phloem to the roots, so sucrose builds up above the cut (causing the swelling) and the roots, starved of sugar, eventually die.",
       },
       strategies: ["Compare and contrast", "Eliminate by keyword"],
     },
@@ -942,7 +942,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "They have fewer mitochondria than other cells"
             ],
             answerIndex: 0,
-            explanation: "Root hair cells are underground and receive no light. They have no chloroplasts and therefore cannot photosynthesise. They receive sucrose from the phloem, convert it to glucose and respire that to release ATP for active transport of ions.",
+            explanation: "Root hair cells are underground and receive no light. They have no chloroplasts and therefore cannot photosynthesise. They receive sucrose from the phloem, convert it to glucose and respire that to make ATP for active transport of ions.",
             guideRef: "Root Hair Cells and Water and Ion Uptake",
             difficulty: "core",
             hints: [
@@ -1655,7 +1655,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-07",
             question: "Describe an experiment you could carry out to show that most water is lost through the lower surface of a leaf. Include the method, expected result and conclusion.",
             marks: 4,
-            modelAnswer: "Method: Take two similar leaves. Cover the lower surface of leaf A with petroleum jelly. Cover the upper surface of leaf B with petroleum jelly. Hang both detached leaves side by side in the same conditions. Weigh each leaf at the start and again at intervals. (Another valid method: leave a leaf uncoated, use forceps to fix dry blue cobalt chloride paper to both surfaces, and time how long each piece takes to turn pink.) Expected result: Leaf A (lower surface covered) loses much less water than leaf B (upper surface covered). Conclusion: Most water is lost from the lower surface, where stomata are more abundant.",
+            modelAnswer: "Method: Take two similar leaves. Cover the lower surface of leaf A with petroleum jelly. Cover the upper surface of leaf B with petroleum jelly. Hang both detached leaves side by side in the same conditions. Weigh each leaf at the start and again at intervals. (Another valid method: leave a leaf uncoated, use forceps to fix dry blue cobalt chloride paper to both surfaces, and time how long each piece takes to turn pink: the piece on the lower surface turns pink first.) Expected result: Leaf A (lower surface covered) loses much less water than leaf B (upper surface covered). Conclusion: Most water is lost from the lower surface, where stomata are more abundant.",
             markScheme: [
               "Cover one surface with petroleum jelly (accept: fix dry blue cobalt chloride paper to each surface) — 1 mark.",
               "Use a control or compare upper vs lower — 1 mark.",
@@ -1854,12 +1854,12 @@ Note that the same plant carries out both at once: water travels up the xylem in
           },
           {
             id: "bio-transport-plants-bq3-08",
-            question: "In a potometer experiment, the capillary tube has an internal radius of 0.5 mm. The bubble moves 20 mm in 4 minutes. Calculate the volume of water taken up per minute. (Volume = pi × r² × length; use pi = 3.14)",
+            question: "In a potometer experiment, the capillary tube has an internal radius of 0.5 mm. The bubble moves 20 mm in 4 minutes. Calculate the volume of water taken up per minute. (Volume = π × r² × length; use pi = 3.14)",
             marks: 3,
             modelAnswer: "Rate of bubble movement = 20/4 = 5 mm per minute. Volume per minute = 3.14 × (0.5)² × 5 = 3.14 × 0.25 × 5 = 3.925 mm³ per minute.",
             markScheme: [
               "Rate = 5 mm/min — 1 mark.",
-              "Correct substitution into V = pi × r² × l — 1 mark.",
+              "Correct substitution into V = π × r² × l — 1 mark.",
               "Answer: 3.925 mm³/min (accept 3.9) — 1 mark."
             ],
             commonError: "Using diameter instead of radius, or forgetting to square the radius.",
@@ -1867,7 +1867,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             difficulty: "challenge",
             hints: [
               "First find the rate of bubble movement in mm/min.",
-              "Then use V = pi × r² × length. Remember r = 0.5, not 1.0 (radius, not diameter)."
+              "Then use V = π × r² × length. Remember r = 0.5, not 1.0 (radius, not diameter)."
             ]
           },
           {
@@ -2091,7 +2091,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "Open stomata needed for CO2 / photosynthesis, but causes water loss — 1 mark.",
               "When water is short, guard cells become flaccid / stomata close (naming the hormone ABA is not needed for 4BI1) — 1 mark.",
               "Stomata close in dark / when photosynthesis not occurring — 1 mark.",
-              "Balance: structural adaptations (cuticle, etc.) reduce loss without fully closing stomata — 1 mark."
+              "Saves water without fully closing the stomata: waxy cuticle / most stomata on the cooler, shaded lower surface / stomata only partly closed (accept features of desert plants) — 1 mark."
             ],
             commonError: "Giving only the light/dark cycle and leaving out that stomata also close when the plant is short of water.",
             guideRef: "Transpiration — Loss of Water Vapour",

@@ -186,11 +186,11 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-sound-em-bm1-20",
     question:
-      "A medical ultrasound probe sends a pulse into soft tissue where ultrasound travels at 1500 m/s. An echo from the front wall of an organ arrives at 40 × 10^-6 s and an echo from its back wall arrives at 100 × 10^-6 s. What is the thickness of the organ?",
+      "A medical ultrasound probe sends a pulse into soft tissue where ultrasound travels at 1500 m/s. An echo from the front wall of an organ arrives at 40 × 10⁻⁶ s and an echo from its back wall arrives at 100 × 10⁻⁶ s. What is the thickness of the organ?",
     options: ["3.0 cm", "7.5 cm", "9.0 cm", "4.5 cm"],
     answerIndex: 3,
     explanation:
-      "The extra round-trip time spent crossing the organ and returning is Δt = (100 − 40) × 10^-6 = 60 × 10^-6 s. Using thickness = (v × Δt) / 2 gives (1500 × 60 × 10^-6) / 2 = 0.045 m = 4.5 cm (equivalently, 7.5 cm − 3.0 cm = 4.5 cm). A frequent error is forgetting to halve the round-trip distance, which produces 9.0 cm.",
+      "The extra round-trip time spent crossing the organ and returning is Δt = (100 − 40) × 10⁻⁶ = 60 × 10⁻⁶ s. Using thickness = (v × Δt) / 2 gives (1500 × 60 × 10⁻⁶) / 2 = 0.045 m = 4.5 cm (equivalently, 7.5 cm − 3.0 cm = 4.5 cm). A frequent error is forgetting to halve the round-trip distance, which produces 9.0 cm.",
     guideRef: "Ultrasound and Its Uses",
     difficulty: "challenge",
     hints: [
@@ -384,7 +384,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "All EM waves travel at the exact same speed c ≈ 3 × 10^8 m/s in a vacuum. Because c = f × λ is constant, frequency and wavelength are inversely proportional (λ = c / f), so quadrupling frequency reduces wavelength to one quarter. A frequent misconception is assuming higher-frequency EM waves travel faster or have longer wavelengths.",
+      "All EM waves travel at the exact same speed c ≈ 3 × 10⁸ m/s in a vacuum. Because c = f × λ is constant, frequency and wavelength are inversely proportional (λ = c / f), so quadrupling frequency reduces wavelength to one quarter. A frequent misconception is assuming higher-frequency EM waves travel faster or have longer wavelengths.",
     guideRef: "The Electromagnetic Spectrum",
     difficulty: "challenge",
     hints: [
@@ -545,7 +545,7 @@ const p3Extra: MCQ[] = [
     options: [
       "The galaxy is moving towards Earth, so the observed wavelength is shorter and frequency is higher",
       "The galaxy is moving away from Earth, so the observed wavelength is longer and frequency is lower",
-      "The galaxy is moving away from Earth, causing the light waves to travel slower than 3 × 10^8 m/s",
+      "The galaxy is moving away from Earth, causing the light waves to travel slower than 3 × 10⁸ m/s",
       "The galaxy is stationary, and space dust turns blue light into lower-speed red light",
     ],
     answerIndex: 1,
@@ -801,21 +801,21 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-sound-em-bm4-20",
     question:
-      "An ultraviolet sun lamp emits waves of wavelength 300 nm (3.0 × 10^-7 m). Taking the speed of light in a vacuum as 3.0 × 10^8 m/s, what is the frequency of this ultraviolet radiation?",
+      "An ultraviolet sun lamp emits waves of wavelength 300 nm (3.0 × 10⁻⁷ m). Taking the speed of light in a vacuum as 3.0 × 10⁸ m/s, what is the frequency of this ultraviolet radiation?",
     options: [
-      "1.0 × 10^15 Hz",
-      "1.0 × 10^1 Hz",
-      "9.0 × 10^1 Hz",
-      "1.0 × 10^13 Hz",
+      "1.0 × 10¹⁵ Hz",
+      "1.0 × 10¹ Hz",
+      "9.0 × 10¹ Hz",
+      "1.0 × 10¹³ Hz",
     ],
     answerIndex: 0,
     explanation:
-      "Rearrange c = f × λ to f = c / λ = (3.0 × 10^8) / (3.0 × 10^-7) = 1.0 × 10^(8 − (−7)) = 1.0 × 10^15 Hz. A classic standard-form error is adding 8 + (−7) instead of subtracting exponents (giving 1.0 × 10^1 Hz), or multiplying c by λ to get 90 Hz.",
+      "Rearrange c = f × λ to f = c / λ = (3.0 × 10⁸) / (3.0 × 10⁻⁷) = 1.0 × 10^(8 − (−7)) = 1.0 × 10¹⁵ Hz. A classic standard-form error is adding 8 + (−7) instead of subtracting exponents (giving 1.0 × 10¹ Hz), or multiplying c by λ to get 90 Hz.",
     guideRef: "The Electromagnetic Spectrum",
     difficulty: "challenge",
     hints: [
       "Rearrange v = f × λ for frequency: f = c / λ.",
-      "Remember that dividing by 10^-7 is the same as multiplying by 10^+7.",
+      "Remember that dividing by 10⁻⁷ is the same as multiplying by 10^+7.",
       "Check the index: 8 − (−7) = 15.",
     ],
     strategy: "f = c / λ, subtracting negative powers of ten carefully",
@@ -1172,16 +1172,16 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm5-18",
         question:
-          "A spacecraft orbiting the Moon sends a radio message to Earth across a distance of 3.84 × 10^8 m. Taking the speed of radio waves in space as 3.0 × 10^8 m/s, how long does the signal take to reach Earth?",
+          "A spacecraft orbiting the Moon sends a radio message to Earth across a distance of 3.84 × 10⁸ m. Taking the speed of radio waves in space as 3.0 × 10⁸ m/s, how long does the signal take to reach Earth?",
         options: ["1.28 s", "2.56 s", "0.64 s", "0.78 s"],
         answerIndex: 0,
         explanation:
-          "This is a one-way radio transmission, so time = distance / speed = (3.84 × 10^8) / (3.0 × 10^8) = 1.28 s. Students often fall into the trap of doubling the time to 2.56 s as if it were a two-way radar echo, or inverting the fraction (3.0 / 3.84) to obtain 0.78 s.",
+          "This is a one-way radio transmission, so time = distance / speed = (3.84 × 10⁸) / (3.0 × 10⁸) = 1.28 s. Students often fall into the trap of doubling the time to 2.56 s as if it were a two-way radar echo, or inverting the fraction (3.0 / 3.84) to obtain 0.78 s.",
         guideRef: "The Electromagnetic Spectrum",
         difficulty: "challenge",
         hints: [
           "Check whether the radio message makes a one-way trip or a round-trip reflection.",
-          "Use t = d / c; notice that the 10^8 factors cancel cleanly.",
+          "Use t = d / c; notice that the 10⁸ factors cancel cleanly.",
         ],
         strategy: "One-way EM transmission: t = d / c (no factor of 2)",
       },
@@ -1239,7 +1239,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Sound is a longitudinal mechanical wave that requires particles to vibrate and pass energy along, so it cannot cross the vacuum of space between the Sun and Earth. Sunlight is an electromagnetic wave that requires no material medium and travels across space at c ≈ 3 × 10^8 m/s. Thinking sound is merely too slow or filtered by the atmosphere is a classic misconception.",
+          "Sound is a longitudinal mechanical wave that requires particles to vibrate and pass energy along, so it cannot cross the vacuum of space between the Sun and Earth. Sunlight is an electromagnetic wave that requires no material medium and travels across space at c ≈ 3 × 10⁸ m/s. Thinking sound is merely too slow or filtered by the atmosphere is a classic misconception.",
         guideRef: "Sound as a Longitudinal Wave",
         difficulty: "warmup",
         hints: [
@@ -1359,7 +1359,7 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Why can an ultrasonic cleaning bath remove trapped dirt from tiny crevices inside intricate surgical instruments without scrubbing them physically?",
         options: [
-          "Ultrasound waves travel at 3 × 10^8 m/s through the liquid and vaporise dirt instantaneously",
+          "Ultrasound waves travel at 3 × 10⁸ m/s through the liquid and vaporise dirt instantaneously",
           "Ultrasound ionises the dirt molecules so they repel each other and dissolve into the metal",
           "Rapid pressure oscillations create and collapse microscopic bubbles in the liquid inside crevices",
           "Ultrasound reflects only off outer smooth edges, shaking the metal at 10 Hz until dirt drops off",
@@ -1516,16 +1516,16 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm6-15",
         question:
-          "A wireless router transmits signals at a frequency of 2.5 GHz (2.5 × 10^9 Hz). Taking the speed of electromagnetic waves as 3.0 × 10^8 m/s, what is the wavelength of these waves?",
-        options: ["0.12 m", "1.2 m", "8.3 m", "7.5 × 10^17 m"],
+          "A wireless router transmits signals at a frequency of 2.5 GHz (2.5 × 10⁹ Hz). Taking the speed of electromagnetic waves as 3.0 × 10⁸ m/s, what is the wavelength of these waves?",
+        options: ["0.12 m", "1.2 m", "8.3 m", "7.5 × 10¹⁷ m"],
         answerIndex: 0,
         explanation:
-          "Rearrange c = f × λ to λ = c / f = (3.0 × 10^8) / (2.5 × 10^9) = 1.2 × 10^-1 = 0.12 m (12 cm). Frequent mistakes are miscounting the power of ten to get 1.2 m, inverting the fraction (f / c = 8.3 m), or multiplying c × f to get 7.5 × 10^17 m.",
+          "Rearrange c = f × λ to λ = c / f = (3.0 × 10⁸) / (2.5 × 10⁹) = 1.2 × 10⁻¹ = 0.12 m (12 cm). Frequent mistakes are miscounting the power of ten to get 1.2 m, inverting the fraction (f / c = 8.3 m), or multiplying c × f to get 7.5 × 10¹⁷ m.",
         guideRef: "The Electromagnetic Spectrum",
         difficulty: "challenge",
         hints: [
-          "Use λ = c / f with c = 3.0 × 10^8 m/s and f = 2.5 × 10^9 Hz.",
-          "Watch the powers of ten: 10^8 ÷ 10^9 = 10^-1.",
+          "Use λ = c / f with c = 3.0 × 10⁸ m/s and f = 2.5 × 10⁹ Hz.",
+          "Watch the powers of ten: 10⁸ ÷ 10⁹ = 10^-1.",
           "Calculate (3.0 ÷ 2.5) × 10^-1.",
         ],
         strategy: "λ = c / f with careful index subtraction",
@@ -1550,11 +1550,11 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm6-17",
         question:
-          "An ultrasound pulse is sent through a biological tissue sample that is 6.0 cm thick and reflects off the flat back surface. The echo returns to the transducer 7.5 × 10^-5 s after emission. What is the speed of ultrasound in this tissue?",
-        options: ["1600 m/s", "800 m/s", "1.6 × 10^5 m/s", "3200 m/s"],
+          "An ultrasound pulse is sent through a biological tissue sample that is 6.0 cm thick and reflects off the flat back surface. The echo returns to the transducer 7.5 × 10⁻⁵ s after emission. What is the speed of ultrasound in this tissue?",
+        options: ["1600 m/s", "800 m/s", "1.6 × 10⁵ m/s", "3200 m/s"],
         answerIndex: 0,
         explanation:
-          "Convert 6.0 cm to 0.060 m. Because the pulse travels across the sample and back, total distance = 2 × 0.060 = 0.12 m, so speed v = 0.12 / (7.5 × 10^-5) = 1600 m/s. Common traps are forgetting the return journey (giving 800 m/s) or forgetting to convert centimetres to metres (giving 1.6 × 10^5 m/s).",
+          "Convert 6.0 cm to 0.060 m. Because the pulse travels across the sample and back, total distance = 2 × 0.060 = 0.12 m, so speed v = 0.12 / (7.5 × 10⁻⁵) = 1600 m/s. Common traps are forgetting the return journey (giving 800 m/s) or forgetting to convert centimetres to metres (giving 1.6 × 10⁵ m/s).",
         guideRef: "Ultrasound and Its Uses",
         difficulty: "challenge",
         hints: [
@@ -1567,22 +1567,22 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm6-18",
         question:
-          "A coastal radar station emits a short microwave pulse towards a cargo ship located 45 km away. Taking the speed of microwaves in air as 3.0 × 10^8 m/s, how long after emission does the reflected pulse return to the station?",
+          "A coastal radar station emits a short microwave pulse towards a cargo ship located 45 km away. Taking the speed of microwaves in air as 3.0 × 10⁸ m/s, how long after emission does the reflected pulse return to the station?",
         options: [
-          "1.5 × 10^-4 s",
-          "3.0 × 10^-7 s",
-          "6.0 × 10^-4 s",
-          "3.0 × 10^-4 s",
+          "1.5 × 10⁻⁴ s",
+          "3.0 × 10⁻⁷ s",
+          "6.0 × 10⁻⁴ s",
+          "3.0 × 10⁻⁴ s",
         ],
         answerIndex: 3,
         explanation:
-          "Convert 45 km to 45 000 m and double it for the round trip to the ship and back: total distance = 9.0 × 10^4 m. Time t = (9.0 × 10^4) / (3.0 × 10^8) = 3.0 × 10^-4 s. Forgetting the return trip gives 1.5 × 10^-4 s, while forgetting to convert kilometres to metres gives 3.0 × 10^-7 s.",
+          "Convert 45 km to 45 000 m and double it for the round trip to the ship and back: total distance = 9.0 × 10⁴ m. Time t = (9.0 × 10⁴) / (3.0 × 10⁸) = 3.0 × 10⁻⁴ s. Forgetting the return trip gives 1.5 × 10⁻⁴ s, while forgetting to convert kilometres to metres gives 3.0 × 10⁻⁷ s.",
         guideRef: "The Electromagnetic Spectrum",
         difficulty: "challenge",
         hints: [
-          "Convert 45 km into metres (4.5 × 10^4 m).",
+          "Convert 45 km into metres (4.5 × 10⁴ m).",
           "Because the radar pulse reflects back to the station, double the distance.",
-          "Calculate t = total distance ÷ (3.0 × 10^8 m/s).",
+          "Calculate t = total distance ÷ (3.0 × 10⁸ m/s).",
         ],
         strategy: "Radar echo: convert to metres, double distance, then t = 2d / c",
       },
@@ -1610,22 +1610,22 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-sound-em-bm6-20",
         question:
-          "A broadcast radio wave has a wavelength of 600 m and an infrared wave has a wavelength of 6.0 × 10^-6 m. Both travel through a vacuum at 3.0 × 10^8 m/s. How many times greater is the frequency of the infrared wave than the frequency of the radio wave?",
+          "A broadcast radio wave has a wavelength of 600 m and an infrared wave has a wavelength of 6.0 × 10⁻⁶ m. Both travel through a vacuum at 3.0 × 10⁸ m/s. How many times greater is the frequency of the infrared wave than the frequency of the radio wave?",
         options: [
-          "1.0 × 10^4 times greater",
-          "1.0 × 10^-8 times greater",
-          "1.0 × 10^8 times greater",
-          "3.6 × 10^-3 times greater",
+          "1.0 × 10⁴ times greater",
+          "1.0 × 10⁻⁸ times greater",
+          "1.0 × 10⁸ times greater",
+          "3.6 × 10⁻³ times greater",
         ],
         answerIndex: 2,
         explanation:
-          "Because both waves share the same speed c in a vacuum, f is inversely proportional to λ, so f_IR / f_radio = λ_radio / λ_IR = 600 / (6.0 × 10^-6) = 1.0 × 10^8 (check: f_radio = 5.0 × 10^5 Hz and f_IR = 5.0 × 10^13 Hz; ratio = 1.0 × 10^8). Common errors are inverting the ratio (1.0 × 10^-8) or mishandling the negative power of ten.",
+          "Because both waves share the same speed c in a vacuum, f is inversely proportional to λ, so f_IR / f_radio = λ_radio / λ_IR = 600 / (6.0 × 10⁻⁶) = 1.0 × 10⁸ (check: f_radio = 5.0 × 10⁵ Hz and f_IR = 5.0 × 10¹³ Hz; ratio = 1.0 × 10⁸). Common errors are inverting the ratio (1.0 × 10⁻⁸) or mishandling the negative power of ten.",
         guideRef: "The Electromagnetic Spectrum",
         difficulty: "challenge",
         hints: [
           "Since both waves travel at the same speed c, frequency is inversely proportional to wavelength.",
           "Either compute both frequencies with f = c / λ and divide, or directly divide λ_radio by λ_IR.",
-          "Carefully evaluate 600 ÷ (6.0 × 10^-6).",
+          "Carefully evaluate 600 ÷ (6.0 × 10⁻⁶).",
         ],
         strategy: "Same speed c ⇒ frequency ratio = inverse wavelength ratio",
       },

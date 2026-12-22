@@ -12,9 +12,11 @@ const NA = 6.02e23;
 function fmt(n: number): string {
   if (!isFinite(n)) return "—";
   if (n !== 0 && (Math.abs(n) >= 1e4 || Math.abs(n) < 1e-3)) {
-    return n.toExponential(2);
+    const [m, exp] = n.toExponential(2).split("e"); // "6.02e+23" → 6.02×10²³, the form used in exams
+    const sup = [...String(Number(exp))].map((ch) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(ch)] ?? "⁻").join("");
+    return `${m}×10${sup}`;
   }
-  return Number(n.toFixed(3)).toString();
+  return Number(n.toPrecision(4)).toString();
 }
 
 function MoleCalculator() {
@@ -36,10 +38,10 @@ function MoleCalculator() {
           <polygon points="150,18 30,132 270,132" fill="none" stroke="#38bdf8" strokeWidth="2.5" />
           <line x1="90" y1="75" x2="210" y2="75" stroke="#38bdf8" strokeWidth="2" />
           <line x1="150" y1="75" x2="150" y2="132" stroke="#38bdf8" strokeWidth="2" />
-          <text x="150" y="60" textAnchor="middle" fontSize="20" fontWeight="bold" fill="#fbbf24">
+          <text x="150" y="54" textAnchor="middle" fontSize="20" fontWeight="bold" fill="#fbbf24">
             m
           </text>
-          <text x="150" y="74" textAnchor="middle" fontSize="9" fill="#b7bce0">
+          <text x="150" y="68" textAnchor="middle" fontSize="9" fill="#b7bce0">
             {fmt(computedMass)} g
           </text>
           <text x="90" y="118" textAnchor="middle" fontSize="18" fontWeight="bold" fill="#34d399">
@@ -80,7 +82,7 @@ function MoleCalculator() {
       <div className="grid grid-cols-3 gap-2 mt-3">
         <Readout label="Moles (mol)" value={fmt(computedMoles)} />
         <Readout label="Mass (g)" value={fmt(computedMass)} />
-        <Readout label="Particles" value={fmt(particles)} hint="n × 6.02×10²³" />
+        <Readout label="Particles" value={<span className="text-base">{fmt(particles)}</span>} hint="n × 6.02×10²³" />
       </div>
 
       <Caption>
@@ -119,7 +121,7 @@ const GROUP_DATA: Record<GroupKey, { trend: string; members: ElInfo[] }> = {
     members: [
       { sym: "F", name: "Fluorine", config: "2,7", note: "Pale yellow gas — most reactive halogen" },
       { sym: "Cl", name: "Chlorine", config: "2,8,7", note: "Yellow-green gas" },
-      { sym: "Br", name: "Bromine", config: "2,8,8,7", note: "Red-brown liquid" },
+      { sym: "Br", name: "Bromine", config: "2,8,18,7", note: "Red-brown liquid" },
       { sym: "I", name: "Iodine", config: "2,8,18,18,7", note: "Grey-black solid (least reactive shown)" },
     ],
   },
@@ -201,8 +203,8 @@ function GroupExplorer() {
             markerEnd="url(#ga)"
           />
           <defs>
-            <marker id="ga" markerWidth="6" markerHeight="6" refX="3" refY="5" orient="auto">
-              <polygon points="0,0 6,0 3,6" fill="#fbbf24" />
+            <marker id="ga" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <polygon points="0,0 6,3 0,6" fill="#fbbf24" />
             </marker>
           </defs>
           <text x="48" y={26 + data.members.length * 17} textAnchor="middle" fontSize="8" fill="#fbbf24" transform={`rotate(-90,48,${26 + data.members.length * 17})`}>
@@ -280,7 +282,7 @@ function EnergyCalculator() {
                 rx="6"
                 fill="#34d399"
               />
-              <text x="150" y="48" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#0f172a">
+              <text x="150" y="22" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#34d399">
                 {eff.toFixed(0)}% useful
               </text>
               <text x="150" y="76" textAnchor="middle" fontSize="10" fill="#b7bce0">
@@ -316,8 +318,8 @@ function EnergyCalculator() {
       )}
       {mode === "Efficiency" && (
         <>
-          <Slider label="Useful energy out" value={useful} set={setUseful} min={0} max={500} step={1} display={`${useful} J`} />
-          <Slider label="Total energy in" value={total} set={setTotal} min={1} max={500} step={1} display={`${total} J`} />
+          <Slider label="Useful energy out" value={useful} set={(x) => setUseful(Math.min(x, total))} min={0} max={total} step={1} display={`${useful} J`} />
+          <Slider label="Total energy in" value={total} set={(x) => { setTotal(x); setUseful((u) => Math.min(u, x)); }} min={1} max={500} step={1} display={`${total} J`} />
           <Readout label="Efficiency = useful/total ×100%" value={`${eff.toFixed(1)}%`} />
         </>
       )}
@@ -328,7 +330,7 @@ function EnergyCalculator() {
         {mode === "GPE" &&
           `Raising a mass stores gravitational PE = mgh = ${mass} × ${G} × ${h} = ${gpe.toFixed(1)} J. IGCSE uses g = 10 N/kg.`}
         {mode === "Efficiency" &&
-          `Efficiency = useful ÷ total × 100% = ${useful}/${total} × 100% = ${eff.toFixed(1)}%. Energy is conserved — the wasted ${Math.max(0, total - useful)} J is usually dissipated as heat.`}
+          `Efficiency = useful ÷ total × 100% = ${useful}/${total} × 100% = ${eff.toFixed(1)}%. ${useful < total ? `Energy is conserved — the wasted ${total - useful} J is usually dissipated as heat.` : "Here no energy is wasted, which real machines never quite manage."}`}
       </Caption>
     </Wrap>
   );
@@ -350,15 +352,20 @@ function MomentsBalance() {
   const balanced = Math.abs(diff) < 0.05;
 
   // tilt angle (degrees), clamped; positive diff → right side down
-  const tilt = Math.max(-14, Math.min(14, diff / 8));
+  const tilt = balanced ? 0 : Math.sign(diff) * Math.min(14, 4 + Math.abs(diff) / 20); // any resultant moment tips it
   const cx = 150;
   const cy = 95;
   const halfLen = 110;
-  const rad = (tilt * Math.PI) / 180;
+  const rad = (-tilt * Math.PI) / 180; // SVG y runs downwards, so a clockwise tilt needs a minus sign
   const x1 = cx - halfLen * Math.cos(rad);
   const y1 = cy + halfLen * Math.sin(rad);
   const x2 = cx + halfLen * Math.cos(rad);
   const y2 = cy - halfLen * Math.sin(rad);
+  // Draw each weight at its own distance from the pivot (5 m = end of the beam).
+  const lx = cx - (dL / 5) * halfLen * Math.cos(rad);
+  const ly = cy + (dL / 5) * halfLen * Math.sin(rad);
+  const rx = cx + (dR / 5) * halfLen * Math.cos(rad);
+  const ry = cy - (dR / 5) * halfLen * Math.sin(rad);
 
   return (
     <Wrap title="Moments balance (seesaw)">
@@ -369,13 +376,13 @@ function MomentsBalance() {
           {/* beam */}
           <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#38bdf8" strokeWidth="6" strokeLinecap="round" />
           {/* left weight */}
-          <circle cx={x1 + 18 * Math.cos(rad)} cy={y1 - 18 * Math.sin(rad)} r="11" fill="#34d399" />
-          <text x={x1 + 18 * Math.cos(rad)} y={y1 - 18 * Math.sin(rad) + 4} textAnchor="middle" fontSize="9" fill="#0f172a" fontWeight="bold">
+          <circle cx={lx} cy={ly} r="11" fill="#34d399" />
+          <text x={lx} y={ly + 4} textAnchor="middle" fontSize="9" fill="#0f172a" fontWeight="bold">
             {fL}N
           </text>
           {/* right weight */}
-          <circle cx={x2 - 18 * Math.cos(rad)} cy={y2 + 18 * Math.sin(rad)} r="11" fill="#fb7185" />
-          <text x={x2 - 18 * Math.cos(rad)} y={y2 + 18 * Math.sin(rad) + 4} textAnchor="middle" fontSize="9" fill="#0f172a" fontWeight="bold">
+          <circle cx={rx} cy={ry} r="11" fill="#fb7185" />
+          <text x={rx} y={ry + 4} textAnchor="middle" fontSize="9" fill="#0f172a" fontWeight="bold">
             {fR}N
           </text>
           <text x="150" y="146" textAnchor="middle" fontSize="11" fill={balanced ? "#34d399" : "#fbbf24"} fontWeight="bold">
@@ -425,8 +432,11 @@ function TransformerCalc() {
   const type = ns > np ? "Step-up" : ns < np ? "Step-down" : "1:1 (isolating)";
 
   // coil turn counts for the SVG (visual only)
-  const pTurns = Math.max(2, Math.min(8, Math.round(np / 150)));
-  const sTurns = Math.max(2, Math.min(8, Math.round(ns / 150)));
+  // the coil with more turns gets 9 loops and the other keeps the ratio as closely as it can
+  const loops = (turns: number, other: number) =>
+    turns >= other ? 9 : Math.max(1, Math.min(8, Math.round((turns / other) * 9)));
+  const pTurns = loops(np, ns);
+  const sTurns = loops(ns, np);
 
   return (
     <Wrap title="Transformer calculator">
@@ -470,7 +480,7 @@ function TransformerCalc() {
             Vp {vp} V
           </text>
           <text x="220" y="144" textAnchor="middle" fontSize="10" fill="#fb7185">
-            Vs {vs.toFixed(0)} V
+            Vs {Number(vs.toFixed(1))} V
           </text>
         </svg>
       </div>
@@ -481,7 +491,7 @@ function TransformerCalc() {
 
       <div className="grid grid-cols-2 gap-2 mt-3">
         <Readout label="Secondary voltage Vs" value={`${vs.toFixed(1)} V`} hint="Vp × Ns/Np" />
-        <Readout label="Type" value={type} hint={`Ns/Np = ${(ns / np).toFixed(2)}`} />
+        <Readout label="Type" value={type} hint={`Ns/Np = ${Number((ns / np).toPrecision(3))}`} />
       </div>
 
       <Caption>

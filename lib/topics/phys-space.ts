@@ -290,7 +290,7 @@ export const physSpace: Topic = {
             // Light-year box
             '<rect x="10" y="115" width="300" height="30" rx="4" fill="#1e293b" stroke="#a78bfa" stroke-width="1"/>' +
             '<text x="160" y="130" text-anchor="middle" font-size="8" fill="#a78bfa" font-family="sans-serif">1 light-year = distance light travels in 1 year</text>' +
-            '<text x="160" y="141" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">= 9.46 x 10^15 m</text>' +
+            '<text x="160" y="141" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">= 9.46 × 10¹⁵ m</text>' +
             '</svg>',
         },
       ],

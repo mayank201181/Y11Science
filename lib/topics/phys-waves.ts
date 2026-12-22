@@ -1526,8 +1526,8 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               {
                 label: "Frequency then period",
                 steps: [
-                  "f = v/λ = (3.0 × 10^8 m/s) / 1500 m = 2.0 × 10^5 Hz",
-                  "T = 1/f = 1 / (2.0 × 10^5 Hz) = 5.0 × 10^-6 s",
+                  "f = v/λ = (3.0 × 10⁸ m/s) / 1500 m = 2.0 × 10⁵ Hz",
+                  "T = 1/f = 1 / (2.0 × 10⁵ Hz) = 5.0 × 10⁻⁶ s",
                 ],
               },
             ],
@@ -1646,9 +1646,9 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               {
                 label: "Wavelength, speed and wavelength in glass",
                 steps: [
-                  "λ_vacuum = v/f = (3.0 × 10^8) / (5.0 × 10^14) = 6.0 × 10^-7 m",
-                  "v_glass = c/n = (3.0 × 10^8) / 1.5 = 2.0 × 10^8 m/s",
-                  "λ_glass = v/f = (2.0 × 10^8) / (5.0 × 10^14) = 4.0 × 10^-7 m",
+                  "λ_vacuum = v/f = (3.0 × 10⁸) / (5.0 × 10¹⁴) = 6.0 × 10⁻⁷ m",
+                  "v_glass = c/n = (3.0 × 10⁸) / 1.5 = 2.0 × 10⁸ m/s",
+                  "λ_glass = v/f = (2.0 × 10⁸) / (5.0 × 10¹⁴) = 4.0 × 10⁻⁷ m",
                   "Frequency (and hence colour) unchanged; wavelength shortens by the factor n.",
                 ],
               },
@@ -1989,7 +1989,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               {
                 label: "Speed in water and refraction angle",
                 steps: [
-                  "v = c/n = (3.0 × 10^8) / 1.33 = 2.26 × 10^8 m/s",
+                  "v = c/n = (3.0 × 10⁸) / 1.33 = 2.26 × 10⁸ m/s",
                   "sin r = sin 40° / 1.33 = 0.6428 / 1.33 = 0.4833",
                   "r = arcsin(0.4833) = 28.9° ≈ 29°",
                 ],
@@ -2117,7 +2117,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
                 label: "n, speed, and critical angle",
                 steps: [
                   "n = sin 58° / sin 33° = 0.8480 / 0.5446 = 1.56",
-                  "v = c/n = (3.0 × 10^8) / 1.56 = 1.92 × 10^8 m/s",
+                  "v = c/n = (3.0 × 10⁸) / 1.56 = 1.92 × 10⁸ m/s",
                   "sin c = 1/1.56 = 0.641, so c = arcsin(0.641) ≈ 40°",
                 ],
               },
@@ -2218,10 +2218,10 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               {
                 label: "Speed, wavelengths, and TIR",
                 steps: [
-                  "v = c/n = (3.0 × 10^8) / 1.50 = 2.0 × 10^8 m/s",
-                  "λ_air = c/f = (3.0 × 10^8) / (5.0 × 10^14) = 6.0 × 10^-7 m",
-                  "λ_glass = v/f = (2.0 × 10^8) / (5.0 × 10^14) = 4.0 × 10^-7 m",
-                  "50° > 42° critical angle → total internal reflection; if it escaped, λ would rise back to 6.0 × 10^-7 m.",
+                  "v = c/n = (3.0 × 10⁸) / 1.50 = 2.0 × 10⁸ m/s",
+                  "λ_air = c/f = (3.0 × 10⁸) / (5.0 × 10¹⁴) = 6.0 × 10⁻⁷ m",
+                  "λ_glass = v/f = (2.0 × 10⁸) / (5.0 × 10¹⁴) = 4.0 × 10⁻⁷ m",
+                  "50° > 42° critical angle → total internal reflection; if it escaped, λ would rise back to 6.0 × 10⁻⁷ m.",
                 ],
               },
             ],
@@ -2480,8 +2480,8 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
                 label: "Camera magnification and image height",
                 steps: [
                   "Object distance = 30 m = 3000 cm; image distance = 5.0 cm.",
-                  "Magnification = 5.0 / 3000 = 1.67 × 10^-3",
-                  "image height = magnification × object height = 1.67 × 10^-3 × 1200 cm = 2.0 cm",
+                  "Magnification = 5.0 / 3000 = 1.67 × 10⁻³",
+                  "image height = magnification × object height = 1.67 × 10⁻³ × 1200 cm = 2.0 cm",
                   "Image is real, inverted and greatly diminished.",
                 ],
               },

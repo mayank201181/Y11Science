@@ -981,7 +981,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-human-nutrition-bm5-07",
         question:
-          "A woman normally requires 2,000 kcal/day. During the third trimester of pregnancy, her daily energy requirement rises by approximately 300 kcal/day. What is her new approximate daily requirement and the percentage increase?",
+          "A woman normally requires 2,000 kcal/day. Suppose she needs an extra 300 kcal/day late in her pregnancy. What is her new daily requirement, and what is the percentage increase?",
         options: [
           "2,300 kcal/day, representing a 13% increase",
           "2,600 kcal/day, representing a 30% increase",

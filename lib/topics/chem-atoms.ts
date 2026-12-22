@@ -1386,7 +1386,7 @@ where K = element symbol (potassium), 39 = mass number A (top), 19 = proton numb
               "39 = nucleon number / mass number (protons + neutrons)",
               "19 = proton number / atomic number (number of protons)",
               "Neutrons = 39 − 19 = 20",
-              "It has 2 more neutrons / 22 neutrons, not 20",
+              "It has a different number of neutrons (2 more / 22, not 20) / a different mass number (41, not 39)",
               "They are isotopes",
             ],
             commonError: "Saying the two atoms are different elements. Same proton number means same element — potassium — they are simply isotopes.",
@@ -1595,7 +1595,7 @@ where K = element symbol (potassium), 39 = mass number A (top), 19 = proton numb
             question: "Chlorine exists as ³⁵Cl (75%) and ³⁷Cl (25%).\n(a) Calculate the relative atomic mass of chlorine. Show your working. [2]\n(b) Explain why your answer is not a whole number. [2]",
             marks: 4,
             modelAnswer:
-              "(a) Ar = (35 × 75 + 37 × 25) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5.\n(b) Ar is a weighted average of the masses of the two isotopes. Because the sample is a mixture of ³⁵Cl and ³⁷Cl in a 3:1 ratio, the average mass lies between 35 and 37 and need not be a whole number, even though every individual atom has a whole-number mass number.",
+              "(a) Ar = (35 × 75 + 37 × 25) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5.\n(b) Ar is a weighted average of the masses of the two isotopes. Because the sample is a mixture of ³⁵Cl and ³⁷Cl in a 3:1 ratio, the average mass lies between 35 and 37 and need not be a whole number, even though the mass number of every atom is a whole number.",
             markScheme: [
               "Correct substitution (35 × 75 + 37 × 25) ÷ 100",
               "Ar = 35.5",
@@ -1744,7 +1744,7 @@ where K = element symbol (potassium), 39 = mass number A (top), 19 = proton numb
           },
           {
             id: "chem-atoms-bq2-07",
-            question: "Neon has three isotopes: ²⁰Ne (90.5%), ²¹Ne (0.3%) and ²²Ne (9.2%).\n(a) Calculate the relative atomic mass of neon to 1 decimal place. Show your working. [3]\n(b) A student leaves out the ²¹Ne term because 'it is too small to matter'. State whether this changes the answer to 1 decimal place, with justification. [2]",
+            question: "Neon has three isotopes: ²⁰Ne (90.5%), ²¹Ne (0.3%) and ²²Ne (9.2%).\n(a) Calculate the relative atomic mass of neon to 1 decimal place. Show your working. [3]\n(b) A student leaves out the ²¹Ne term because 'it is too small to matter', but still divides by 100. State whether this changes the answer to 1 decimal place, with justification. [2]",
             marks: 5,
             modelAnswer:
               "(a) Ar = (20 × 90.5 + 21 × 0.3 + 22 × 9.2) ÷ 100 = (1810 + 6.3 + 202.4) ÷ 100 = 2018.7 ÷ 100 = 20.187 ≈ 20.2.\n(b) Leaving out the ²¹Ne term gives (1810 + 202.4) ÷ 100 = 2012.4 ÷ 100 = 20.124 ≈ 20.1. This differs from 20.2, so omitting the minor isotope DOES change the answer to 1 decimal place. All isotopes should be included.",

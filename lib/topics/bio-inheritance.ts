@@ -20,7 +20,7 @@ A **gene** is a specific length (sequence) of DNA that codes for the production 
 
 Human body cells contain **46 chromosomes arranged in 23 homologous pairs** — one chromosome of each pair from each parent. Body cells are said to be **diploid (2n = 46)**. Sex cells (gametes) are **haploid (n = 23)** — they contain only one chromosome from each pair.
 
-Different versions of the same gene are called **alleles**. Because chromosomes come in pairs, each body cell carries two alleles for almost every gene (a male has only one allele for the genes on his single X chromosome) — they may be the same (**homozygous**) or different (**heterozygous**).`,
+Different versions of the same gene are called **alleles**. Because chromosomes come in pairs, each body cell carries two alleles for almost every gene. The two alleles may be the same (**homozygous**) or different (**heterozygous**). (The exception, beyond 4BI1: a male has only one X chromosome, so he has just one allele for most of the genes on it.)`,
       diagrams: [
         {
           caption: "From DNA double helix to chromosome to gene",
@@ -170,9 +170,9 @@ Probability of a wrinkled offspring = 1/4 = 25%.
 A **test cross** (cross with a homozygous recessive) reveals whether an individual showing the dominant phenotype is TT or Tt. If any offspring show the recessive phenotype, the parent must be heterozygous. (The name 'test cross' is not in the 4BI1 specification, but you can be asked to work out a cross like this.)`,
       diagrams: [
         {
-          caption: "Punnett square: Rr x Rr (3:1 phenotype ratio)",
+          caption: "Punnett square: Rr × Rr (3:1 phenotype ratio)",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Punnett square for Rr crossed with Rr showing 3 round to 1 wrinkled ratio">
-  <text x="160" y="14" font-size="11" fill="#eef0ff" text-anchor="middle" font-weight="bold">Punnett Square: Rr x Rr</text>
+  <text x="160" y="14" font-size="11" fill="#eef0ff" text-anchor="middle" font-weight="bold">Punnett Square: Rr × Rr</text>
   <!-- Column headers (parent 1 gametes) -->
   <text x="130" y="38" font-size="13" fill="#fbbf24" text-anchor="middle" font-weight="bold">R</text>
   <text x="210" y="38" font-size="13" fill="#fbbf24" text-anchor="middle" font-weight="bold">r</text>
@@ -216,16 +216,16 @@ A **test cross** (cross with a homozygous recessive) reveals whether an individu
     // ── SECTION 4 ──────────────────────────────────────────────────────────────
     {
       heading: "Codominance, Blood Groups and Sex Determination",
-      body: `**Codominance** occurs when both alleles in a heterozygote are expressed, contributing equally to the phenotype. Neither is dominant over the other. Codominant alleles are written as superscripts to a common letter: e.g. C^R (red) and C^W (white) in snapdragons, giving C^R C^W = pink heterozygotes.
+      body: `**Codominance** occurs when both alleles in a heterozygote are expressed, contributing equally to the phenotype. Neither is dominant over the other. Codominant alleles are written as superscripts to a common letter: e.g. Cᴿ (red) and Cᵂ (white) in snapdragons, giving Cᴿ Cᵂ = pink heterozygotes.
 
 **ABO blood group system** — a classic codominance / multiple allele example:
-There are three alleles for the ABO gene: I^A (produces antigen A), I^B (produces antigen B), and i (produces no antigen; Edexcel papers write it as I^O). I^A and I^B are codominant with each other; both are dominant over i.
+There are three alleles for the ABO gene: Iᴬ (produces antigen A), Iᴮ (produces antigen B), and i (produces no antigen; Edexcel papers write it as Iᴼ). Iᴬ and Iᴮ are codominant with each other; both are dominant over i.
 
 | Genotype | Blood group (phenotype) |
 |----------|------------------------|
-| I^A I^A or I^A i | A |
-| I^B I^B or I^B i | B |
-| I^A I^B | AB (both antigens) |
+| Iᴬ Iᴬ or Iᴬ i | A |
+| Iᴮ Iᴮ or Iᴮ i | B |
+| Iᴬ Iᴮ | AB (both antigens) |
 | ii | O |
 
 **Sickle-cell anaemia** is a second codominance example. The normal allele Hb^A and the sickle allele Hb^S are codominant: Hb^A Hb^A = normal red blood cells; Hb^S Hb^S = sickle-cell anaemia (all haemoglobin abnormal); Hb^A Hb^S (heterozygous, "sickle-cell trait") makes *both* normal and abnormal haemoglobin — so both alleles are expressed in the heterozygote. The Hb^S allele arises from a single gene mutation (see the Variation section).
@@ -242,10 +242,10 @@ Punnett square gives XX : XY = 1:1 — 50% female, 50% male.
 - A female has two X chromosomes, so a recessive allele can be masked by a dominant allele on her other X. A heterozygous female is an unaffected **carrier**.
 
 Two important examples (both **X-linked recessive**):
-- **Red-green colour blindness** — alleles X^N (normal vision) and X^n (colour blind). A colour-blind male is X^n Y; a carrier female is X^N X^n.
-- **Haemophilia** — the blood does not clot properly — alleles X^H (normal) and X^h (haemophilia). A carrier mother (X^H X^h) crossed with an unaffected father (X^H Y) gives sons that are X^H Y or X^h Y in a 1:1 ratio — half the sons affected, no daughters affected.
+- **Red-green colour blindness** — alleles Xᴺ (normal vision) and Xⁿ (colour blind). A colour-blind male is Xⁿ Y; a carrier female is Xᴺ Xⁿ.
+- **Haemophilia** — the blood does not clot properly — alleles Xᴴ (normal) and Xʰ (haemophilia). A carrier mother (Xᴴ Xʰ) crossed with an unaffected father (Xᴴ Y) gives sons that are Xᴴ Y or Xʰ Y in a 1:1 ratio — half the sons affected, no daughters affected.
 
-When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^n, X^h Y) — never write the allele on its own, because that loses the information that males have only one copy.
+When writing sex-linked genotypes, **always attach the allele to the X** (Xᴺ Xⁿ, Xʰ Y) — never write the allele on its own, because that loses the information that males have only one copy.
 
 **Pedigree charts** show inheritance patterns in families. Key rules: circles = females, squares = males, shaded = affected; a horizontal line joins a couple, a vertical line drops to their children. To read one: if two *unaffected* parents have an *affected* child, the condition must be **recessive** (the parents are carriers). If the condition appears in every generation, suspect **dominant**. If nearly all affected individuals are male, suspect **X-linked (sex-linked)**.`,
       diagrams: [
@@ -280,17 +280,17 @@ When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^
         }
       ],
       keyPoints: [
-        "Codominance: both alleles expressed in heterozygote (e.g. I^A I^B = blood group AB; Hb^A Hb^S = sickle-cell trait).",
-        "ABO blood group uses three alleles (I^A, I^B, i); I^A and I^B are codominant; both dominant over i.",
+        "Codominance: both alleles expressed in heterozygote (e.g. Iᴬ Iᴮ = blood group AB; Hb^A Hb^S = sickle-cell trait).",
+        "ABO blood group uses three alleles (Iᴬ, Iᴮ, i); Iᴬ and Iᴮ are codominant; both dominant over i.",
         "Females are XX; males are XY — the father determines the sex of each child; the sex ratio is 1:1.",
         "Extension (beyond 4BI1): X-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X and cannot be carriers.",
-        "Extension (beyond 4BI1): a heterozygous female (e.g. X^H X^h) is an unaffected carrier; write sex-linked alleles attached to the X.",
+        "Extension (beyond 4BI1): a heterozygous female (e.g. Xᴴ Xʰ) is an unaffected carrier; write sex-linked alleles attached to the X.",
         "Pedigrees: circles = female, squares = male, shaded = affected; two unaffected parents with an affected child means the allele is recessive."
       ],
-      thinkDeeper: "Two parents both have blood group A. Could they have a child with blood group O? Yes — if both parents are heterozygous I^A i, the cross I^A i × I^A i gives a 1/4 chance of ii (group O). This is why blood groups can never prove paternity on their own, but can rule it out in certain cases.",
+      thinkDeeper: "Two parents both have blood group A. Could they have a child with blood group O? Yes — if both parents are heterozygous Iᴬ i, the cross Iᴬ i × Iᴬ i gives a 1/4 chance of ii (group O). This is why blood groups can never prove paternity on their own, but can rule it out in certain cases.",
       discovery: {
         problem: "Extension (beyond 4BI1): Colour blindness is X-linked recessive. A colour-blind man marries a woman who is not colour blind but whose father was colour blind. What fraction of their SONS would you expect to be colour blind, and could any of their daughters be colour blind?",
-        idea: "The woman's father (X^n Y) must have passed X^n to her, so she is a carrier X^N X^n. The man is X^n Y. Cross X^N X^n × X^n Y. Sons get Y from the father and either X^N or X^n from the mother → half the sons (X^n Y) are colour blind. Daughters get X^n from the father plus X^N or X^n from the mother → X^N X^n (carrier) or X^n X^n (colour blind), so yes — half the daughters are colour blind here, because the father is himself affected and contributes X^n."
+        idea: "The woman's father (Xⁿ Y) must have passed Xⁿ to her, so she is a carrier Xᴺ Xⁿ. The man is Xⁿ Y. Cross Xᴺ Xⁿ × Xⁿ Y. Sons get Y from the father and either Xᴺ or Xⁿ from the mother → half the sons (Xⁿ Y) are colour blind. Daughters get Xⁿ from the father plus Xᴺ or Xⁿ from the mother → Xᴺ Xⁿ (carrier) or Xⁿ Xⁿ (colour blind), so yes — half the daughters are colour blind here, because the father is himself affected and contributes Xⁿ."
       },
       strategies: ["List all possible genotypes before drawing Punnett square", "Always attach sex-linked alleles to the X chromosome", "For pedigrees: unaffected parents + affected child = recessive"],
     },
@@ -298,7 +298,7 @@ When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^
     // ── SECTION 5 ──────────────────────────────────────────────────────────────
     {
       heading: "Variation, Mutation and Sources of Genetic Difference",
-      body: `*(Edexcel 4BI1 Exam Note: the words continuous and discontinuous are not in the specification, and neither are sickle-cell anaemia and Down's syndrome, so treat them as helpful examples. You do need to know that variation can be genetic, environmental or both (3.33), that most features are controlled by many genes (polygenic, 3.22) and what a mutation is (3.34).)*
+      body: `*(Edexcel 4BI1 Exam Note: continuous and discontinuous variation, sickle-cell anaemia and Down's syndrome are extension: the specification does not name them. You do need to know that variation can be genetic, environmental or both (3.33), that most features are controlled by many genes (polygenic, 3.22) and what a mutation is (3.34).)*
 
 **Variation** is the differences between individuals of the same species. It has two types:
 
@@ -521,11 +521,11 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
       "Mitosis produces 2 genetically identical diploid daughter cells (growth and repair).",
       "Meiosis produces 4 genetically different haploid gametes (sex cells) via two sequential divisions.",
       "A Rr × Rr cross gives a 3:1 phenotype ratio; a Rr × rr cross gives a 1:1 ratio.",
-      "Codominance: both alleles expressed in heterozygote — e.g. I^A I^B = blood group AB.",
+      "Codominance: both alleles expressed in heterozygote — e.g. Iᴬ Iᴮ = blood group AB.",
       "Sex determination: females XX, males XY; father determines sex of offspring.",
       "A mutation is a random change in the genetic material; a gene mutation changes one gene (e.g. sickle cell), a chromosomal mutation changes whole chromosomes (e.g. Down's syndrome).",
       "Mutagens — ionising radiation (X-rays, UV) and some chemicals (tobacco tar) — increase the mutation rate; only mutations in gametes are inherited.",
-      "Extension (beyond 4BI1): sex-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X; a heterozygous female (e.g. X^H X^h) is an unaffected carrier.",
+      "Extension (beyond 4BI1): sex-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X; a heterozygous female (e.g. Xᴴ Xʰ) is an unaffected carrier.",
       "In a pedigree, two unaffected parents with an affected child means the condition is recessive; circles = female, squares = male, shaded = affected.",
       "Natural selection (proposed by Darwin): variation → selection pressure → survival of the fittest → increased allele frequency; evolution = change in allele frequency over generations.",
       "Antibiotic resistance in bacteria and the peppered moth are examples of natural selection.",
@@ -540,14 +540,14 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
       { front: "What is the difference between mitosis and meiosis?", back: "Mitosis: 1 division → 2 identical diploid cells (growth/repair). Meiosis: 2 divisions → 4 different haploid gametes." },
       { front: "Dominant vs recessive allele", back: "Dominant: expressed even with one copy (capital letter). Recessive: only expressed when homozygous (lower-case letter)." },
       { front: "What phenotype ratio results from Tt × Tt?", back: "3 dominant : 1 recessive (e.g. 3 tall : 1 short)." },
-      { front: "What is codominance?", back: "Both alleles are fully expressed in the heterozygote — neither dominates the other (e.g. blood group AB = I^A I^B)." },
+      { front: "What is codominance?", back: "Both alleles are fully expressed in the heterozygote — neither dominates the other (e.g. blood group AB = Iᴬ Iᴮ)." },
       { front: "How is sex determined in humans?", back: "By the sex chromosomes: females are XX, males are XY. The father passes either X or Y to determine the child's sex." },
       { front: "What is a mutation?", back: "A rare, random change in the genetic material — either a gene mutation (one gene, e.g. sickle cell) or a chromosomal mutation (whole chromosomes, e.g. Down's syndrome)." },
       { front: "Name three mutagens.", back: "Ionising radiation (X-rays, gamma rays, UV); certain chemicals/carcinogens (e.g. tobacco tar); some viruses. They raise the mutation rate." },
       { front: "Extension (beyond 4BI1): why are X-linked recessive conditions commoner in males?", back: "Males have only one X chromosome, so a single recessive allele on it is expressed — they cannot be carriers. Females have two Xs, so a dominant allele can mask the recessive one (carrier)." },
       { front: "How is human insulin made by genetic engineering?", back: "Cut the insulin gene from human DNA with a restriction enzyme; cut a bacterial plasmid with the same enzyme; join the gene in with DNA ligase (recombinant DNA); insert into bacteria; grow them in fermenters to make insulin." },
       { front: "What is cloning, and one method?", back: "Producing genetically identical copies of an organism. Methods: plant cuttings/tissue culture; animal nuclear transfer (body-cell nucleus into an empty egg — e.g. Dolly the sheep)." },
-      { front: "Continuous vs discontinuous variation", back: "Continuous: smooth range, polygenic + environment (e.g. height), bell-curve graph. Discontinuous: distinct categories, usually one gene (e.g. blood group), bar-chart graph." },
+      { front: "Extension (beyond 4BI1): continuous vs discontinuous variation", back: "Continuous: smooth range, polygenic + environment (e.g. height), bell-curve graph. Discontinuous: distinct categories, usually one gene (e.g. blood group), bar-chart graph." },
       { front: "What is natural selection?", back: "The process by which individuals with favourable heritable traits survive and reproduce more, increasing the frequency of beneficial alleles. Proposed by Darwin." },
       { front: "How does antibiotic resistance arise by natural selection?", back: "Random mutation → resistant variant → antibiotic kills non-resistant bacteria → resistant bacteria survive and reproduce → resistance allele spreads." },
       { front: "Explain the peppered moth example.", back: "Soot from industry blackened tree bark; dark moths were now camouflaged and survived predation by birds while pale moths were eaten, so the dark form became common in polluted areas — natural selection." },
@@ -637,11 +637,11 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           "O only"
         ],
         answerIndex: 0,
-        explanation: "The man's genotype is I^A I^B; the woman's genotype is ii. Gametes from the man: I^A or I^B. Gametes from the woman: i only. Children can be I^A i (blood group A) or I^B i (blood group B). AB and O are not possible here.",
+        explanation: "The man's genotype is Iᴬ Iᴮ; the woman's genotype is ii. Gametes from the man: Iᴬ or Iᴮ. Gametes from the woman: i only. Children can be Iᴬ i (blood group A) or Iᴮ i (blood group B). AB and O are not possible here.",
         guideRef: "Codominance, Blood Groups and Sex Determination",
         difficulty: "core",
         hints: [
-          "Write out the genotypes: AB = I^A I^B; O = ii.",
+          "Write out the genotypes: AB = Iᴬ Iᴮ; O = ii.",
           "List the gametes each parent can produce.",
           "Combine them in a Punnett square.",
           "Determine the phenotype for each resulting genotype."
@@ -650,7 +650,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
       },
       {
         id: "bio-inheritance-mcq-q06",
-        question: "Which of the following is the best example of discontinuous variation?",
+        question: "Extension (beyond 4BI1): Which of the following is the best example of discontinuous variation?",
         options: [
           "Height in a class of students",
           "Mass of apples on a tree",
@@ -706,7 +706,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
         id: "bio-inheritance-qa-q02",
         question: "In guinea pigs, black fur (B) is dominant over white fur (b). A black guinea pig is crossed with a white guinea pig and all offspring are black. Two of these offspring are then crossed.\n(a) State the genotype of the original black parent. [1 mark]\n(b) Draw a Punnett square for the cross between the two offspring and state the expected phenotype ratio. [3 marks]",
         marks: 4,
-        modelAnswer: "(a) The original black parent must be homozygous dominant: BB. (The white parent is bb. All offspring being black means all received a B allele from the black parent — only possible if the black parent is BB, giving all Bb offspring.)\n\n(b) Both offspring are Bb (heterozygous black). Cross: Bb × Bb.\nPunnett square:\n      B    b\n  B | BB | Bb |\n  b | Bb | bb |\n\nGenotype ratio: 1 BB : 2 Bb : 1 bb\nPhenotype ratio: 3 black : 1 white",
+        modelAnswer: "(a) The original black parent must be homozygous dominant: BB. (The white parent is bb. All offspring being black means all received a B allele from the black parent — only possible if the black parent is BB, giving all Bb offspring.)\n\n(b) Both offspring are Bb (heterozygous black). Cross: Bb × Bb.\nPunnett square:\n\n|  | B | b |\n| --- | --- | --- |\n| **B** | BB | Bb |\n| **b** | Bb | bb |\n\nGenotype ratio: 1 BB : 2 Bb : 1 bb\nPhenotype ratio: 3 black : 1 white",
         markScheme: [
           "(a) BB (homozygous dominant)",
           "(b) Correct gametes listed on Punnett square (B and b for each parent)",
@@ -953,7 +953,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "Crossing over always occurs at the same point"
             ],
             answerIndex: 1,
-            explanation: "During metaphase I, each pair of homologous chromosomes lines up on the equator independently of every other pair. Which chromosome of each pair goes to which pole is random, generating 2^n possible combinations of maternal and paternal chromosomes in gametes.",
+            explanation: "During metaphase I, each pair of homologous chromosomes lines up on the equator independently of every other pair. Which chromosome of each pair goes to which pole is random, generating 2ⁿ possible combinations of maternal and paternal chromosomes in gametes.",
             guideRef: "Mitosis and Meiosis",
             difficulty: "core",
             hints: ["Think about what happens at the equatorial plate during meiosis I — which side does each homolog go to?"],
@@ -1027,12 +1027,12 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           {
             id: "bio-inheritance-bm2-10",
             question: "Extension (beyond 4BI1): A species has 2n = 46. Due to independent assortment alone (ignoring crossing over), how many genetically different types of gamete are theoretically possible from one individual?",
-            options: ["46", "23", "2^23", "23^2"],
+            options: ["46", "23", "2²³", "23²"],
             answerIndex: 2,
-            explanation: "Independent assortment means each of the 23 homologous chromosome pairs can align in either of two orientations at metaphase I. The total number of possible gamete combinations = 2^23 ≈ 8.4 million.",
+            explanation: "Independent assortment means each of the 23 homologous chromosome pairs can align in either of two orientations at metaphase I. The total number of possible gamete combinations = 2²³ ≈ 8.4 million.",
             guideRef: "Mitosis and Meiosis",
             difficulty: "challenge",
-            strategy: "Think of each chromosome pair as a binary choice (which homolog goes to which pole). With 23 independent choices, the total is 2^23.",
+            strategy: "Think of each chromosome pair as a binary choice (which homolog goes to which pole). With 23 independent choices, the total is 2²³.",
           },
         ],
       },
@@ -1093,7 +1093,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "Cannot be determined from this information"
             ],
             answerIndex: 1,
-            explanation: "If both parents are unaffected but have an affected child, the condition must be recessive (whether it is autosomal or X-linked cannot be told from this alone) — at least one parent is a carrier: heterozygous, so the recessive allele is hidden but can still be passed on (both parents are carriers unless the gene is on the X chromosome). A dominant condition would require at least one parent to be affected.",
+            explanation: "If two unaffected parents have an affected child, the condition must be recessive: the recessive allele is hidden in a carrier (a heterozygous parent), who can still pass it on. Both parents are carriers, unless the gene is on the X chromosome (beyond 4BI1), when only the mother has to be one; this information alone cannot tell you which of these it is. A dominant condition would need at least one affected parent.",
             guideRef: "Monohybrid Crosses and Punnett Squares",
             difficulty: "core",
             hints: [
@@ -1161,7 +1161,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm3-10",
-            question: "A pea plant heterozygous for seed colour (Yy, yellow dominant over green) is self-fertilised. Out of 400 seeds expected, how many would be expected to show the yellow phenotype?",
+            question: "A pea plant heterozygous for seed colour (Yy, yellow dominant over green) is self-fertilised. Out of 400 seeds, how many would you expect to be yellow?",
             options: ["100", "200", "300", "400"],
             answerIndex: 2,
             explanation: "Yy × Yy gives YY (25%), Yy (50%), yy (25%). Yellow phenotype = YY + Yy = 75% = 3/4. Expected yellow seeds = 3/4 × 400 = 300.",
@@ -1177,7 +1177,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
         questions: [
           {
             id: "bio-inheritance-bm4-01",
-            question: "Which blood group results from the genotype I^A I^B?",
+            question: "Which blood group results from the genotype Iᴬ Iᴮ?",
             options: [
               "Blood group A",
               "Blood group B",
@@ -1185,16 +1185,16 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "Blood group O",
             ],
             answerIndex: 2,
-            explanation: "When both I^A and I^B alleles are present, this is a case of codominance — both alleles are fully expressed. The person produces both A and B antigens on their red blood cells, giving blood group AB.",
+            explanation: "When both Iᴬ and Iᴮ alleles are present, this is a case of codominance — both alleles are fully expressed. The person produces both A and B antigens on their red blood cells, giving blood group AB.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "warmup",
           },
           {
             id: "bio-inheritance-bm4-02",
             question: "A woman has blood group O. What is her genotype?",
-            options: ["I^A I^A", "I^A i", "I^B i", "ii"],
+            options: ["Iᴬ Iᴬ", "Iᴬ i", "Iᴮ i", "ii"],
             answerIndex: 3,
-            explanation: "Blood group O results from genotype ii (homozygous for the recessive i allele). The i allele does not code for any surface antigen. Only when no I^A or I^B allele is present does the person have blood group O.",
+            explanation: "Blood group O results from genotype ii (homozygous for the recessive i allele). The i allele does not code for any surface antigen. Only when no Iᴬ or Iᴮ allele is present does the person have blood group O.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "warmup",
           },
@@ -1209,7 +1209,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm4-04",
-            question: "A man with blood group A (I^A i) and a woman with blood group B (I^B i) have children. Which blood groups are possible in their children?",
+            question: "A man with blood group A (Iᴬ i) and a woman with blood group B (Iᴮ i) have children. Which blood groups are possible in their children?",
             options: [
               "A and B only",
               "A, B, AB and O",
@@ -1217,17 +1217,17 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "O only"
             ],
             answerIndex: 1,
-            explanation: "Cross: I^A i × I^B i. Possible genotypes in offspring: I^A I^B (AB), I^A i (A), I^B i (B), ii (O). All four blood groups are possible.",
+            explanation: "Cross: Iᴬ i × Iᴮ i. Possible genotypes in offspring: Iᴬ Iᴮ (AB), Iᴬ i (A), Iᴮ i (B), ii (O). All four blood groups are possible.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "core",
             hints: [
-              "List all possible gamete combinations: I^A with I^B, I^A with i, i with I^B, i with i.",
+              "List all possible gamete combinations: Iᴬ with Iᴮ, Iᴬ with i, i with Iᴮ, i with i.",
               "What blood group does each genotype produce?"
             ],
           },
           {
             id: "bio-inheritance-bm4-05",
-            question: "In snapdragons, C^R C^R = red, C^W C^W = white, C^R C^W = pink. Two pink snapdragons are crossed. What is the expected ratio of flower colours in the offspring?",
+            question: "In snapdragons, Cᴿ Cᴿ = red, Cᵂ Cᵂ = white, Cᴿ Cᵂ = pink. Two pink snapdragons are crossed. What is the expected ratio of flower colours in the offspring?",
             options: [
               "All pink",
               "1 red : 1 white",
@@ -1235,17 +1235,17 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "3 red : 1 white"
             ],
             answerIndex: 2,
-            explanation: "Cross: C^R C^W × C^R C^W. Punnett square gives: C^R C^R (red), C^R C^W (pink), C^R C^W (pink), C^W C^W (white). Ratio: 1 red : 2 pink : 1 white.",
+            explanation: "Cross: Cᴿ Cᵂ × Cᴿ Cᵂ. Punnett square gives: Cᴿ Cᴿ (red), Cᴿ Cᵂ (pink), Cᴿ Cᵂ (pink), Cᵂ Cᵂ (white). Ratio: 1 red : 2 pink : 1 white.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "core",
-            hints: ["Both parents are C^R C^W. Draw the Punnett square and identify each genotype's phenotype."],
+            hints: ["Both parents are Cᴿ Cᵂ. Draw the Punnett square and identify each genotype's phenotype."],
           },
           {
             id: "bio-inheritance-bm4-06",
             question: "Extension (beyond 4BI1): A woman with normal vision whose father was colour blind (X-linked recessive) marries a man with normal vision. What is the probability that their first son is colour blind?",
             options: ["0%", "25%", "50%", "100%"],
             answerIndex: 2,
-            explanation: "The woman's father was colour blind (X^n Y), so she inherited X^n from him. She has normal vision, so her genotype is X^N X^n (carrier). Her husband is X^N Y. Sons receive Y from their father and either X^N or X^n from their mother — 50% chance of X^n Y (colour blind).",
+            explanation: "The woman's father was colour blind (Xⁿ Y), so she inherited Xⁿ from him. She has normal vision, so her genotype is Xᴺ Xⁿ (carrier). Her husband is Xᴺ Y. Sons receive Y from their father and either Xᴺ or Xⁿ from their mother — 50% chance of Xⁿ Y (colour blind).",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "core",
             hints: [
@@ -1284,16 +1284,16 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm4-09",
-            question: "Extension (beyond 4BI1): A woman who is a carrier for haemophilia (X^H X^h) has children with an unaffected man (X^H Y). What is the probability that a daughter is a carrier?",
+            question: "Extension (beyond 4BI1): A woman who is a carrier for haemophilia (Xᴴ Xʰ) has children with an unaffected man (Xᴴ Y). What is the probability that a daughter is a carrier?",
             options: ["25%", "50%", "75%", "100%"],
             answerIndex: 1,
-            explanation: "Cross: X^H X^h × X^H Y. Daughters receive X^H from their father, plus either X^H or X^h from their mother. Daughters: X^H X^H (normal, not a carrier) or X^H X^h (carrier), in 1:1 ratio. P(daughter is a carrier) = 1/2 = 50%.",
+            explanation: "Cross: Xᴴ Xʰ × Xᴴ Y. Daughters receive Xᴴ from their father, plus either Xᴴ or Xʰ from their mother. Daughters: Xᴴ Xᴴ (normal, not a carrier) or Xᴴ Xʰ (carrier), in 1:1 ratio. P(daughter is a carrier) = 1/2 = 50%.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "challenge",
             hints: [
-              "Draw the Punnett square: X^H X^h × X^H Y.",
+              "Draw the Punnett square: Xᴴ Xʰ × Xᴴ Y.",
               "Identify only the daughter genotypes (those with two X chromosomes).",
-              "Of the daughters, what fraction are carriers (X^H X^h)?"
+              "Of the daughters, what fraction are carriers (Xᴴ Xʰ)?"
             ],
           },
           {
@@ -1414,11 +1414,11 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq1-08",
-            question: "Extension (beyond 4BI1): In cats, the gene for fur colour is located on the X chromosome. The allele for orange fur (X^O) is codominant with the allele for black fur (X^B). Female cats with genotype X^O X^B have tortoiseshell (patchy orange and black) fur. (a) Explain why tortoiseshell cats are almost always female. [3 marks] (b) A tortoiseshell female cat is crossed with an orange male cat. Draw a Punnett square and state the expected ratio of coat colours in female offspring only. [2 marks]",
+            question: "Extension (beyond 4BI1): In cats, the gene for fur colour is located on the X chromosome. The allele for orange fur (Xᴼ) is codominant with the allele for black fur (Xᴮ). Female cats with genotype Xᴼ Xᴮ have tortoiseshell (patchy orange and black) fur. (a) Explain why tortoiseshell cats are almost always female. [3 marks] (b) A tortoiseshell female cat is crossed with an orange male cat. Draw a Punnett square and state the expected ratio of coat colours in female offspring only. [2 marks]",
             marks: 5,
-            modelAnswer: "(a) Tortoiseshell requires both X^O and X^B alleles to be simultaneously expressed. Males have only one X chromosome (XY genotype), so they can only carry either X^O (orange) or X^B (black) — never both alleles at the same time. Therefore normal XY males cannot be tortoiseshell (the rare tortoiseshell males have an extra X chromosome, XXY). Females have two X chromosomes (XX) and can be X^O X^B, making the tortoiseshell phenotype possible only in females. (b) Tortoiseshell female: X^O X^B. Orange male: X^O Y. Punnett square: X^O X^O (orange female), X^O X^B (tortoiseshell female), X^O Y (orange male), X^B Y (black male). Female offspring only: 1 X^O X^O (orange) : 1 X^O X^B (tortoiseshell). Ratio of female coat colours = 1 orange : 1 tortoiseshell.",
+            modelAnswer: "(a) Tortoiseshell requires both Xᴼ and Xᴮ alleles to be simultaneously expressed. Males have only one X chromosome (XY genotype), so they can only carry either Xᴼ (orange) or Xᴮ (black) — never both alleles at the same time. Therefore normal XY males cannot be tortoiseshell (the rare tortoiseshell males have an extra X chromosome, XXY). Females have two X chromosomes (XX) and can be Xᴼ Xᴮ, making the tortoiseshell phenotype possible only in females. (b) Tortoiseshell female: Xᴼ Xᴮ. Orange male: Xᴼ Y. Punnett square: Xᴼ Xᴼ (orange female), Xᴼ Xᴮ (tortoiseshell female), Xᴼ Y (orange male), Xᴮ Y (black male). Female offspring only: 1 Xᴼ Xᴼ (orange) : 1 Xᴼ Xᴮ (tortoiseshell). Ratio of female coat colours = 1 orange : 1 tortoiseshell.",
             markScheme: [
-              "(a) Tortoiseshell requires both X^O and X^B alleles",
+              "(a) Tortoiseshell requires both Xᴼ and Xᴮ alleles",
               "(a) Males are XY and have only one X chromosome / cannot carry both alleles",
               "(a) Females are XX and can carry both alleles simultaneously",
               "(b) Punnett square correct with all four genotypes",
@@ -1431,11 +1431,11 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               {
                 label: "Punnett square for tortoiseshell × orange",
                 steps: [
-                  "Tortoiseshell female gametes: X^O and X^B.",
-                  "Orange male gametes: X^O and Y.",
-                  "Punnett square: X^O X^O, X^O X^B, X^O Y, X^B Y.",
-                  "Daughters (XX): X^O X^O (orange) and X^O X^B (tortoiseshell) — ratio 1:1.",
-                  "Sons (XY): X^O Y (orange) and X^B Y (black).",
+                  "Tortoiseshell female gametes: Xᴼ and Xᴮ.",
+                  "Orange male gametes: Xᴼ and Y.",
+                  "Punnett square: Xᴼ Xᴼ, Xᴼ Xᴮ, Xᴼ Y, Xᴮ Y.",
+                  "Daughters (XX): Xᴼ Xᴼ (orange) and Xᴼ Xᴮ (tortoiseshell) — ratio 1:1.",
+                  "Sons (XY): Xᴼ Y (orange) and Xᴮ Y (black).",
                   "Female-only ratio: 1 orange : 1 tortoiseshell."
                 ]
               }
@@ -1547,8 +1547,8 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq2-05",
-            question: "Explain the difference between continuous and discontinuous variation and give one cause of each type.",
-            marks: 3,
+            question: "Extension (beyond 4BI1): Explain the difference between continuous and discontinuous variation and give one cause of each type.",
+            marks: 4,
             modelAnswer: "Continuous variation describes characteristics that show a smooth, unbroken range of values with no distinct categories (e.g. height, body mass). It is caused by the combined effect of many genes (polygenic inheritance) and environmental factors. Discontinuous variation describes characteristics that fall into distinct, separate categories with no intermediate forms (e.g. ABO blood group, having cystic fibrosis or not). It is caused by the effect of a single gene or a small number of genes, with little or no environmental influence.",
             markScheme: ["Continuous: smooth range of values / no distinct categories","Discontinuous: separate, distinct categories / no intermediate values","Cause of continuous variation: many genes (polygenic) and/or the environment","Cause of discontinuous variation: one or a few genes, with little environmental effect"],
             commonError: "Giving examples that contradict the definition — blood group is always discontinuous and is never affected by environment.",
@@ -1750,12 +1750,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             question: "In Labrador retrievers, black fur (B) is dominant over chocolate (brown) fur (b). A breeder wants to determine whether a black Labrador is homozygous (BB) or heterozygous (Bb). (a) Describe the test cross the breeder could carry out. [2 marks] (b) Explain how the outcomes of the test cross would allow the breeder to determine the Labrador's genotype. [2 marks]",
             marks: 4,
             modelAnswer: "(a) The breeder should cross the black Labrador (unknown genotype) with a chocolate (brown) Labrador, which must have genotype bb (homozygous recessive). This cross is known as a test cross. The breeder then records the coat colours of as many puppies as possible. (b) If the black Labrador is BB: all offspring will be Bb (black) — no chocolate offspring will appear. If the black Labrador is Bb: offspring will be Bb (black) and bb (chocolate) in approximately 1:1 ratio. If ANY chocolate (bb) offspring appear, the black Labrador must be Bb. If a large sample of offspring all show black fur, this provides evidence that the black Labrador is BB.",
-            markScheme: [
-              "(a) Cross with a chocolate (bb) / homozygous recessive individual",
-              "(a) Record the coat colours of the puppies (as many as possible)",
-              "(b) If BB → all offspring black; if Bb → approximately 50% black : 50% chocolate",
-              "(b) Any chocolate offspring → parent is Bb; all black offspring → evidence for BB"
-            ],
+            markScheme: ["(a) Cross the black Labrador with a chocolate (brown) Labrador","(a) The chocolate Labrador is bb / homozygous recessive (accept: record the coat colours of as many puppies as possible)","(b) All offspring black → the Labrador is BB (a large sample makes this more certain)","(b) Any chocolate offspring → the Labrador is Bb (the ratio, about 1 : 1, is not needed for the mark)"],
             commonError: "Crossing with another black dog (which could be BB or Bb) rather than with a known homozygous recessive (bb) individual.",
             guideRef: "Monohybrid Crosses and Punnett Squares",
             difficulty: "core",
@@ -1790,7 +1785,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq3-07",
             question: "Polydactyly (extra fingers) in humans is caused by a dominant allele (P). Two parents, both affected with polydactyly, have an unaffected child. (a) State the genotypes of both parents. [2 marks] (b) Draw a Punnett square and state all possible phenotypes and their expected probabilities. [2 marks] (c) The couple want a child without polydactyly. State the probability and explain whether they should be reassured or concerned. [1 mark]",
             marks: 5,
-            modelAnswer: "(a) Both parents are affected (have at least one P allele). They have an unaffected child (pp), so each parent must have contributed one p allele to that child — each parent is Pp (heterozygous). (b) Pp × Pp: Punnett square gives PP, Pp, Pp, pp. Phenotypes: polydactyly (PP or Pp) = 3/4 = 75%; unaffected (pp) = 1/4 = 25%. (c) Probability of an unaffected child = 25% (1 in 4). Any child is three times as likely to have polydactyly (75%), so they should not expect an unaffected child. (Extra fingers or toes are usually harmless.)",
+            modelAnswer: "(a) Both parents are affected (have at least one P allele). They have an unaffected child (pp), so each parent must have contributed one p allele to that child — each parent is Pp (heterozygous). (b) Pp × Pp: Punnett square gives PP, Pp, Pp, pp. Phenotypes: polydactyly (PP or Pp) = 3/4 = 75%; unaffected (pp) = 1/4 = 25%. (c) Probability of an unaffected child = 25% (1 in 4). They have some reason to be concerned, because any child is three times as likely to have polydactyly (75%). (You could also argue that they can be reassured: 1 in 4 is still a fair chance, and extra fingers or toes are usually harmless.)",
             markScheme: [
               "(a) The first parent is Pp / heterozygous",
               "(a) The second parent is also Pp / heterozygous",
@@ -1860,29 +1855,29 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq3-10",
-            question: "Extension (beyond 4BI1): A woman (II-2) is unaffected but her brother (II-3) has an X-linked recessive condition (allele X^d). Their father (I-1) is unaffected and their mother (I-2) is an unaffected carrier. (a) State the genotype of I-2. [1 mark] (b) Using a Punnett square, show the expected genotypes of children from I-1 × I-2. [2 marks] (c) II-2 is unaffected. State the probability that she is a carrier. [1 mark] (d) II-2 marries an unaffected man. If II-2 is a carrier, what is the probability that their first child is affected? [1 mark]",
+            question: "Extension (beyond 4BI1): A woman (II-2) is unaffected but her brother (II-3) has an X-linked recessive condition (allele Xᵈ). Their father (I-1) is unaffected and their mother (I-2) is an unaffected carrier. (a) State the genotype of I-2. [1 mark] (b) Using a Punnett square, show the expected genotypes of children from I-1 × I-2. [2 marks] (c) II-2 is unaffected. State the probability that she is a carrier. [1 mark] (d) II-2 marries an unaffected man. If II-2 is a carrier, what is the probability that their first child is affected? [1 mark]",
             marks: 5,
-            modelAnswer: "(a) I-2 is a carrier: X^D X^d. (b) I-1: X^D Y; I-2: X^D X^d. Punnett square gives: X^D X^D (unaffected female), X^D X^d (carrier female), X^D Y (unaffected male), X^d Y (affected male). (c) Unaffected daughters from this cross: X^D X^D or X^D X^d in 1:1 ratio. P(carrier | unaffected daughter) = 1/2 = 50%. (d) If II-2 is X^D X^d and her husband is X^D Y: offspring: X^D X^D, X^D X^d, X^D Y, X^d Y. P(affected = X^d Y) = 1/4 = 25%.",
+            modelAnswer: "(a) I-2 is a carrier: Xᴰ Xᵈ. (b) I-1: Xᴰ Y; I-2: Xᴰ Xᵈ. Punnett square gives: Xᴰ Xᴰ (unaffected female), Xᴰ Xᵈ (carrier female), Xᴰ Y (unaffected male), Xᵈ Y (affected male). (c) Unaffected daughters from this cross: Xᴰ Xᴰ or Xᴰ Xᵈ in 1:1 ratio. P(carrier | unaffected daughter) = 1/2 = 50%. (d) If II-2 is Xᴰ Xᵈ and her husband is Xᴰ Y: offspring: Xᴰ Xᴰ, Xᴰ Xᵈ, Xᴰ Y, Xᵈ Y. P(affected = Xᵈ Y) = 1/4 = 25%.",
             markScheme: [
-              "(a) Genotype of I-2: X^D X^d",
-              "(b) I-1: X^D Y and I-2: X^D X^d",
-              "(b) Punnett square gives X^D X^D, X^D X^d, X^D Y, X^d Y",
+              "(a) Genotype of I-2: Xᴰ Xᵈ",
+              "(b) I-1: Xᴰ Y and I-2: Xᴰ Xᵈ",
+              "(b) Punnett square gives Xᴰ Xᴰ, Xᴰ Xᵈ, Xᴰ Y, Xᵈ Y",
               "(c) Probability II-2 is a carrier = 1/2 / 50%",
-              "(d) Probability first child is affected (X^d Y) = 1/4 / 25%",
+              "(d) Probability first child is affected (Xᵈ Y) = 1/4 / 25%",
             ],
-            commonError: "In (c), saying 100% carrier because her brother is affected — ignoring the 50% chance she could be X^D X^D (homozygous dominant, not a carrier).",
+            commonError: "In (c), saying 100% carrier because her brother is affected — ignoring the 50% chance she could be Xᴰ Xᴰ (homozygous dominant, not a carrier).",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "challenge",
             solutions: [
               {
                 label: "Punnett square I-1 × I-2",
                 steps: [
-                  "I-1 gametes: X^D and Y.",
-                  "I-2 gametes: X^D and X^d.",
-                  "Punnett: X^D X^D (normal female), X^D X^d (carrier female), X^D Y (normal male), X^d Y (affected male).",
-                  "Unaffected daughters: X^D X^D and X^D X^d — 50% are carriers.",
-                  "If II-2 is carrier (X^D X^d) × X^D Y husband: X^D X^D, X^D X^d, X^D Y, X^d Y.",
-                  "P(affected = X^d Y) = 1/4 = 25%."
+                  "I-1 gametes: Xᴰ and Y.",
+                  "I-2 gametes: Xᴰ and Xᵈ.",
+                  "Punnett: Xᴰ Xᴰ (normal female), Xᴰ Xᵈ (carrier female), Xᴰ Y (normal male), Xᵈ Y (affected male).",
+                  "Unaffected daughters: Xᴰ Xᴰ and Xᴰ Xᵈ — 50% are carriers.",
+                  "If II-2 is carrier (Xᴰ Xᵈ) × Xᴰ Y husband: Xᴰ Xᴰ, Xᴰ Xᵈ, Xᴰ Y, Xᵈ Y.",
+                  "P(affected = Xᵈ Y) = 1/4 = 25%."
                 ]
               }
             ],
@@ -1898,10 +1893,10 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq4-01",
             question: "State what is meant by codominance and give one example.",
             marks: 2,
-            modelAnswer: "Codominance is a relationship between two alleles in which both are fully expressed in the phenotype of the heterozygote — neither allele is dominant over the other. Example: ABO blood group system — a person with genotype I^A I^B has blood group AB, expressing both A and B antigens on their red blood cells. Alternative example: roan cattle — genotype C^R C^W produces a coat with both red and white hairs.",
+            modelAnswer: "Codominance is a relationship between two alleles in which both are fully expressed in the phenotype of the heterozygote — neither allele is dominant over the other. Example: ABO blood group system — a person with genotype Iᴬ Iᴮ has blood group AB, expressing both A and B antigens on their red blood cells. Alternative example: roan cattle — genotype Cᴿ Cᵂ produces a coat with both red and white hairs.",
             markScheme: [
               "Both alleles fully expressed in the heterozygote / neither allele masks the other",
-              "Correct named example, e.g. I^A I^B = blood group AB / roan cattle / pink snapdragons (C^R C^W)"
+              "Correct named example, e.g. Iᴬ Iᴮ = blood group AB / roan cattle / pink snapdragons (Cᴿ Cᵂ)"
             ],
             commonError: "Saying that one allele hides the other. In codominance both alleles affect the phenotype: either both show (blood group AB) or together they give a third phenotype (pink flowers from red and white). Advanced books call the pink case 'incomplete dominance', but 4BI1 counts it as codominance.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
@@ -1911,35 +1906,35 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq4-02",
             question: "State the possible genotypes for a person with blood group A.",
             marks: 2,
-            modelAnswer: "A person with blood group A could have genotype I^A I^A (homozygous, with two copies of the I^A allele) or I^A i (heterozygous, with one I^A allele and one recessive i allele).",
+            modelAnswer: "A person with blood group A could have genotype Iᴬ Iᴬ (homozygous, with two copies of the Iᴬ allele) or Iᴬ i (heterozygous, with one Iᴬ allele and one recessive i allele).",
             markScheme: [
-              "I^A I^A (homozygous dominant)",
-              "I^A i (heterozygous)"
+              "Iᴬ Iᴬ (homozygous dominant)",
+              "Iᴬ i (heterozygous)"
             ],
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "warmup",
           },
           {
             id: "bio-inheritance-bq4-03",
-            question: "A man with blood group AB and a woman with blood group A (genotype I^A i) have children. (a) Draw a Punnett square and list all possible blood groups of their children. [3 marks] (b) The couple have a child with blood group O. Is this genetically possible? Explain your answer. [1 mark]",
+            question: "A man with blood group AB and a woman with blood group A (genotype Iᴬ i) have children. (a) Draw a Punnett square and list all possible blood groups of their children. [3 marks] (b) The couple have a child with blood group O. Is this genetically possible? Explain your answer. [1 mark]",
             marks: 4,
-            modelAnswer: "(a) Man: I^A I^B; Woman: I^A i. Punnett square: I^A I^A (blood group A), I^A i (blood group A), I^A I^B (blood group AB), I^B i (blood group B). Possible blood groups: A, B, AB. (b) Blood group O requires genotype ii. The man (I^A I^B) can only contribute I^A or I^B — he has no i allele. Therefore no child can receive two i alleles, and blood group O is NOT genetically possible for this couple.",
+            modelAnswer: "(a) Man: Iᴬ Iᴮ; Woman: Iᴬ i. Punnett square: Iᴬ Iᴬ (blood group A), Iᴬ i (blood group A), Iᴬ Iᴮ (blood group AB), Iᴮ i (blood group B). Possible blood groups: A, B, AB. (b) Blood group O requires genotype ii. The man (Iᴬ Iᴮ) can only contribute Iᴬ or Iᴮ — he has no i allele. Therefore no child can receive two i alleles, and blood group O is NOT genetically possible for this couple.",
             markScheme: [
-              "(a) Parental genotypes identified: man I^A I^B and woman I^A i",
-              "(a) Punnett square offspring genotypes: I^A I^A, I^A i, I^A I^B, I^B i",
+              "(a) Parental genotypes identified: man Iᴬ Iᴮ and woman Iᴬ i",
+              "(a) Punnett square offspring genotypes: Iᴬ Iᴬ, Iᴬ i, Iᴬ Iᴮ, Iᴮ i",
               "(a) Possible blood groups: A, B, and AB",
               "(b) Not genetically possible: blood group O requires ii, and the man has no i allele",
             ],
-            commonError: "Forgetting that the AB father can only contribute I^A or I^B — he has no i allele, so blood group O is impossible.",
+            commonError: "Forgetting that the AB father can only contribute Iᴬ or Iᴮ — he has no i allele, so blood group O is impossible.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "core",
             solutions: [
               {
-                label: "Punnett square I^A I^B × I^A i",
+                label: "Punnett square Iᴬ Iᴮ × Iᴬ i",
                 steps: [
-                  "Man's gametes: I^A and I^B.",
-                  "Woman's gametes: I^A and i.",
-                  "Punnett: I^A I^A (A), I^A i (A), I^A I^B (AB), I^B i (B).",
+                  "Man's gametes: Iᴬ and Iᴮ.",
+                  "Woman's gametes: Iᴬ and i.",
+                  "Punnett: Iᴬ Iᴬ (A), Iᴬ i (A), Iᴬ Iᴮ (AB), Iᴮ i (B).",
                   "Blood groups possible: A, AB, B.",
                   "O requires ii — man cannot provide i; therefore O is impossible."
                 ]
@@ -1948,27 +1943,27 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq4-04",
-            question: "Extension (beyond 4BI1): In humans, red-green colour blindness is X-linked recessive (X^N = normal vision; X^n = colour blind). A woman with normal vision whose mother was colour blind marries a man with normal vision. (a) State the woman's genotype. [1 mark] (b) Draw a Punnett square to show the expected genotypes of their children. [2 marks] (c) Calculate the probability of: (i) a son with normal vision; (ii) a daughter who is colour blind. [2 marks]",
+            question: "Extension (beyond 4BI1): In humans, red-green colour blindness is X-linked recessive (Xᴺ = normal vision; Xⁿ = colour blind). A woman with normal vision whose mother was colour blind marries a man with normal vision. (a) State the woman's genotype. [1 mark] (b) Draw a Punnett square to show the expected genotypes of their children. [2 marks] (c) Calculate the probability of: (i) a son with normal vision; (ii) a daughter who is colour blind. [2 marks]",
             marks: 5,
-            modelAnswer: "(a) The woman's mother was colour blind (X^n X^n), so the woman must have inherited one X^n from her mother. She has normal vision, so her genotype is X^N X^n (carrier). (b) Woman: X^N X^n; Man: X^N Y. Punnett square: X^N X^N (normal female), X^N X^n (carrier female), X^N Y (normal male), X^n Y (colour-blind male). (c)(i) Of sons: X^N Y (normal) or X^n Y (colour blind) — P(son has normal vision) = 1/2 = 50% of sons (or 1/4 = 25% of all children). (ii) Daughters are X^N X^N or X^N X^n — neither is colour blind. P(daughter colour blind) = 0%.",
+            modelAnswer: "(a) The woman's mother was colour blind (Xⁿ Xⁿ), so the woman must have inherited one Xⁿ from her mother. She has normal vision, so her genotype is Xᴺ Xⁿ (carrier). (b) Woman: Xᴺ Xⁿ; Man: Xᴺ Y. Punnett square: Xᴺ Xᴺ (normal female), Xᴺ Xⁿ (carrier female), Xᴺ Y (normal male), Xⁿ Y (colour-blind male). (c)(i) Of sons: Xᴺ Y (normal) or Xⁿ Y (colour blind) — P(son has normal vision) = 1/2 = 50% of sons (or 1/4 = 25% of all children). (ii) Daughters are Xᴺ Xᴺ or Xᴺ Xⁿ — neither is colour blind. P(daughter colour blind) = 0%.",
             markScheme: [
-              "(a) Woman's genotype is X^N X^n (carrier)",
-              "(b) Woman: X^N X^n and man: X^N Y",
-              "(b) Punnett square: X^N X^N (normal female), X^N X^n (carrier female), X^N Y (normal male), X^n Y (colour-blind male)",
+              "(a) Woman's genotype is Xᴺ Xⁿ (carrier)",
+              "(b) Woman: Xᴺ Xⁿ and man: Xᴺ Y",
+              "(b) Punnett square: Xᴺ Xᴺ (normal female), Xᴺ Xⁿ (carrier female), Xᴺ Y (normal male), Xⁿ Y (colour-blind male)",
               "(c)(i) Probability son has normal vision = 1/2 / 50% of sons (or 1/4 / 25% of all children)",
-              "(c)(ii) Probability daughter is colour blind = 0% (daughters are X^N X^N or X^N X^n)",
+              "(c)(ii) Probability daughter is colour blind = 0% (daughters are Xᴺ Xᴺ or Xᴺ Xⁿ)",
             ],
-            commonError: "Saying daughters can be colour blind in this cross — impossible because the father is X^N Y and can only give X^N to daughters; daughters will always have at least one X^N allele.",
+            commonError: "Saying daughters can be colour blind in this cross — impossible because the father is Xᴺ Y and can only give Xᴺ to daughters; daughters will always have at least one Xᴺ allele.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "core",
             solutions: [
               {
-                label: "Punnett square X^N X^n × X^N Y",
+                label: "Punnett square Xᴺ Xⁿ × Xᴺ Y",
                 steps: [
-                  "Mother gametes: X^N, X^n. Father gametes: X^N, Y.",
-                  "Punnett: X^N X^N (normal female), X^N X^n (carrier female), X^N Y (normal male), X^n Y (colour-blind male).",
-                  "Sons: X^N Y (normal) and X^n Y (colour blind) — 50% of sons are normal.",
-                  "Daughters: X^N X^N and X^N X^n — 0% are colour blind."
+                  "Mother gametes: Xᴺ, Xⁿ. Father gametes: Xᴺ, Y.",
+                  "Punnett: Xᴺ Xᴺ (normal female), Xᴺ Xⁿ (carrier female), Xᴺ Y (normal male), Xⁿ Y (colour-blind male).",
+                  "Sons: Xᴺ Y (normal) and Xⁿ Y (colour blind) — 50% of sons are normal.",
+                  "Daughters: Xᴺ Xᴺ and Xᴺ Xⁿ — 0% are colour blind."
                 ]
               }
             ],
@@ -2005,7 +2000,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq4-07",
-            question: "A student investigates variation in leaf length by measuring 30 leaves from an oak tree in full sunlight and 30 from an oak tree in deep shade. (a) Predict whether leaf length would show continuous or discontinuous variation. Explain your prediction. [2 marks] (b) Suggest why leaves from the shaded tree might be larger on average. [2 marks] (c) The student concludes that any differences between the two trees' leaf lengths must be due to the environment. Evaluate this conclusion. [1 mark]",
+            question: "Extension (part (a) uses terms beyond 4BI1): A student investigates variation in leaf length by measuring 30 leaves from an oak tree in full sunlight and 30 from an oak tree in deep shade. (a) Predict whether leaf length would show continuous or discontinuous variation. Explain your prediction. [2 marks] (b) Suggest why leaves from the shaded tree might be larger on average. [2 marks] (c) The student concludes that any differences between the two trees' leaf lengths must be due to the environment. Evaluate this conclusion. [1 mark]",
             marks: 5,
             modelAnswer: "(a) Leaf length shows continuous variation — it is a quantitative measurement that can take any value within a range, with no distinct categories. It is influenced by many genes (polygenic) and by environmental factors, producing an approximately normal distribution. (b) Leaves in shade receive less light for photosynthesis. A larger surface area increases the amount of light the leaf can intercept. There may be phenotypic plasticity — the plant adjusts leaf size in response to light availability to maximise photosynthesis. (c) The conclusion is oversimplified. Differences in leaf length could be due to: (1) environmental differences (light, water, temperature) between the two locations; (2) genetic differences between the two trees (they are different individual organisms with different genotypes); or (3) a combination of both. Without using genetically identical plants (clones) in both conditions, it is impossible to attribute differences solely to the environment.",
             markScheme: [
@@ -2021,13 +2016,13 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq4-08",
-            question: "Extension (beyond 4BI1): Haemophilia A is an X-linked recessive condition (alleles: X^H = normal clotting; X^h = haemophilia). A carrier woman has children with an unaffected man. (a) State the genotype of the carrier woman and the unaffected man. [1 mark] (b) Draw a Punnett square. [2 marks] (c) The couple have a son. Calculate the probability that he has haemophilia. [1 mark]",
+            question: "Extension (beyond 4BI1): Haemophilia A is an X-linked recessive condition (alleles: Xᴴ = normal clotting; Xʰ = haemophilia). A carrier woman has children with an unaffected man. (a) State the genotype of the carrier woman and the unaffected man. [1 mark] (b) Draw a Punnett square. [2 marks] (c) The couple have a son. Calculate the probability that he has haemophilia. [1 mark]",
             marks: 4,
-            modelAnswer: "(a) Carrier woman: X^H X^h. Unaffected man: X^H Y. (b) Punnett square (X^H X^h × X^H Y): X^H X^H (unaffected female), X^H X^h (carrier female), X^H Y (unaffected male), X^h Y (haemophilia male). (c) Sons: X^H Y (normal) or X^h Y (haemophilia) in 1:1 ratio. P(son has haemophilia) = 1/2 = 50%.",
+            modelAnswer: "(a) Carrier woman: Xᴴ Xʰ. Unaffected man: Xᴴ Y. (b) Punnett square (Xᴴ Xʰ × Xᴴ Y): Xᴴ Xᴴ (unaffected female), Xᴴ Xʰ (carrier female), Xᴴ Y (unaffected male), Xʰ Y (haemophilia male). (c) Sons: Xᴴ Y (normal) or Xʰ Y (haemophilia) in 1:1 ratio. P(son has haemophilia) = 1/2 = 50%.",
             markScheme: [
-              "(a) Carrier woman: X^H X^h; unaffected man: X^H Y",
-              "(b) Punnett square (X^H X^h × X^H Y)",
-              "(b) X^H X^H (unaffected female), X^H X^h (carrier female), X^H Y (unaffected male), X^h Y (haemophilia male)",
+              "(a) Carrier woman: Xᴴ Xʰ; unaffected man: Xᴴ Y",
+              "(b) Punnett square (Xᴴ Xʰ × Xᴴ Y)",
+              "(b) Xᴴ Xᴴ (unaffected female), Xᴴ Xʰ (carrier female), Xᴴ Y (unaffected male), Xʰ Y (haemophilia male)",
               "(c) Probability son has haemophilia = 1/2 / 50%",
             ],
             commonError: "Giving P = 1/4 — this is the probability for all children, not specifically for sons. The question asks about sons only.",
@@ -2035,11 +2030,11 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             difficulty: "core",
             solutions: [
               {
-                label: "Punnett square X^H X^h × X^H Y",
+                label: "Punnett square Xᴴ Xʰ × Xᴴ Y",
                 steps: [
-                  "Mother gametes: X^H and X^h. Father gametes: X^H and Y.",
-                  "Punnett: X^H X^H (normal female), X^H X^h (carrier female), X^H Y (normal male), X^h Y (haemophilia male).",
-                  "Sons: X^H Y and X^h Y — 50% of sons have haemophilia."
+                  "Mother gametes: Xᴴ and Xʰ. Father gametes: Xᴴ and Y.",
+                  "Punnett: Xᴴ Xᴴ (normal female), Xᴴ Xʰ (carrier female), Xᴴ Y (normal male), Xʰ Y (haemophilia male).",
+                  "Sons: Xᴴ Y and Xʰ Y — 50% of sons have haemophilia."
                 ]
               }
             ],

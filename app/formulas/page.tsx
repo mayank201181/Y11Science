@@ -26,8 +26,8 @@ const FORMULA_DATA: Record<SubjectId, FormulaEntry[]> = {
       spec: "4PH1 · Forces",
       name: "Resultant Force, Weight & Hooke's Law",
       formula: "F = m × a    ·    W = m × g    ·    F = k × e",
-      units: "F, W in N · m in kg · g ≈ 10 N/kg · e in m",
-      examNote: "Always use RESULTANT force in F = ma. Stopping distance = thinking + braking.",
+      units: "F, W in N · m in kg · g ≈ 10 N/kg · e (extension) in m · k in N/m",
+      examNote: "Always use RESULTANT force in F = ma. F = k × e is useful, but it is not on the 4PH1 equation list: the course asks for Hooke's law as the straight-line part of a force–extension graph. Stopping distance = thinking + braking.",
     },
     {
       spec: "4PH1 · Momentum & Moments",
@@ -39,16 +39,16 @@ const FORMULA_DATA: Record<SubjectId, FormulaEntry[]> = {
     {
       spec: "4PH1 · Energy & Power",
       name: "Work, GPE, KE, Power & Efficiency",
-      formula: "W = F × d  ·  GPE = mgh  ·  KE = ½mv²  ·  P = E / t  ·  Eff = Useful / Total",
+      formula: "W = F × d  ·  GPE = mgh  ·  KE = ½mv²  ·  P = E / t  ·  Efficiency = (Useful / Total) × 100%",
       units: "W, E in J · P in W (J/s)",
       examNote: "Equating mgh = ½mv² gives impact speed v = √(2gh) (mass cancels if no drag).",
     },
     {
       spec: "4PH1 · Pressure & Thermal",
-      name: "Pressure, Specific Heat & Gas Laws",
-      formula: "P = F / A  ·  P = hρg  ·  ΔQ = mcΔT  ·  P₁V₁ = P₂V₂  ·  P₁/T₁ = P₂/T₂",
-      units: "P in Pa (N/m²) · ρ in kg/m³ · c in J/(kg °C) · T in Kelvin (K = °C + 273)",
-      examNote: "ALWAYS convert °C to Kelvin (+273) before using P₁/T₁ = P₂/T₂!",
+      name: "Density, Pressure, Specific Heat Capacity & Gas Laws",
+      formula: "ρ = m / V  ·  p = F / A  ·  p = hρg  ·  ΔQ = mcΔT  ·  p₁V₁ = p₂V₂  ·  p₁/T₁ = p₂/T₂",
+      units: "p in Pa (N/m²) · ρ in kg/m³ · c in J/(kg °C) · T in kelvin (K = °C + 273)",
+      examNote: "ALWAYS convert °C to kelvin (+273) before using p₁/T₁ = p₂/T₂!",
     },
     {
       spec: "4PH1 · Waves & Optics",
@@ -66,9 +66,9 @@ const FORMULA_DATA: Record<SubjectId, FormulaEntry[]> = {
     },
     {
       spec: "4PH1 · Magnetism & Space",
-      name: "Transformers & Orbital Speed",
-      formula: "Vp / Vs = Np / Ns    ·    Vp × Ip = Vs × Is (100% eff.)    ·    v = 2πr / T",
-      units: "r = orbital radius in m · T = orbital period in s",
+      name: "Transformers, Orbital Speed & Red-shift",
+      formula: "Vp / Vs = Np / Ns    ·    Vp × Ip = Vs × Is (100% eff.)    ·    v = 2πr / T    ·    Δλ / λ₀ = v / c",
+      units: "r = orbital radius in m · T = orbital period in s · λ₀ = reference wavelength · c = 3 × 10⁸ m/s",
       examNote: "Transformers ONLY work with AC (changing magnetic flux), never steady DC.",
     },
   ],
@@ -106,7 +106,7 @@ const FORMULA_DATA: Record<SubjectId, FormulaEntry[]> = {
       name: "Chromatography Rf, Flame Tests & Ion Tests",
       formula: "Rf = distance moved by spot / distance moved by solvent front",
       units: "0 < Rf < 1 (no units; baseline drawn in PENCIL)",
-      examNote: "Flames: Li⁺ crimson, Na⁺ yellow, K⁺ lilac, Ca²⁺ orange-red, Cu²⁺ blue-green. Halides (HNO₃ + AgNO₃): Cl⁻ white, Br⁻ cream, I⁻ yellow.",
+      examNote: "Flames: Li⁺ red (crimson), Na⁺ yellow, K⁺ lilac, Ca²⁺ orange-red, Cu²⁺ blue-green. Halides (HNO₃ + AgNO₃): Cl⁻ white, Br⁻ cream, I⁻ yellow.",
     },
   ],
   biology: [
@@ -129,7 +129,7 @@ const FORMULA_DATA: Record<SubjectId, FormulaEntry[]> = {
       name: "Photosynthesis & Cellular Respiration Equations",
       formula: "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂  ·  Aerobic: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
       units: "Anaerobic (muscle): Glucose → Lactic acid  ·  Anaerobic (yeast): Glucose → Ethanol + CO₂",
-      examNote: "NEVER write respiration 'produces/creates energy' — write 'RELEASES energy (ATP)'.",
+      examNote: "NEVER write respiration 'produces/creates energy' — write 'RELEASES energy, which is used to make ATP'.",
     },
     {
       spec: "4BI1 · Molecules & Food Tests",
@@ -183,9 +183,9 @@ export default function FormulasSheetPage() {
           📐 Exam Equations, Units &amp; Practical Tests Vault
         </h1>
         <p className="text-sm text-ink-soft max-w-3xl">
-          Every core calculation formula, SI unit conversion, and practical reagent test across
-          Edexcel Physics, Chemistry, and Biology — paired with the #1 unit/method slip examiners
-          penalise.
+          The core calculation formulae and unit conversions, and the main reagent tests, for Edexcel
+          Physics, Chemistry and Biology, each with a common unit or method slip to avoid. (Gas tests and the
+          other ion tests are in the Chemistry topics.)
         </p>
       </header>
 

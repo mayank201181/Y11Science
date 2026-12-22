@@ -433,7 +433,7 @@ export const bioEcology: Topic = {
     {
       heading: "Human Impact on the Environment",
       body:
-        "Human activities increasingly disrupt natural ecosystems.\n\n**Deforestation** (4.18B: separate Biology only)\n\nClearing forests reduces biodiversity, disrupts the water cycle (less transpiration → less rain), and releases large amounts of CO₂ (burning timber, loss of carbon sink).\n\n**Water and Air Pollution**\n\n- Untreated sewage and industrial effluents contaminate rivers and lakes.\n- Sulfur dioxide and nitrogen oxides (from burning fossil fuels) dissolve in rain, forming **acid rain** that damages soils, freshwater life, and building materials.\n\n**Eutrophication** — the key sequence:\n\n1. Farmers apply **fertilisers** (nitrates/phosphates) to fields.\n2. Rain washes excess minerals into rivers/lakes — **leaching/run-off**.\n3. Minerals boost growth of **algae and cyanobacteria — algal bloom** forms on the surface.\n4. Algae block **light** — submerged water plants cannot photosynthesise and **die**.\n5. Bacteria **decompose** the dead plant matter, reproducing rapidly and using up dissolved **oxygen** as they respire aerobically.\n6. Other aerobic organisms (fish, invertebrates) **suffocate** and die — **deoxygenation**.\n\n**Plastic Pollution** (extra: not on the 4BI1 specification)\n\nPlastics persist for hundreds of years. Micro-plastics enter food chains (ingested by fish, birds, marine mammals) and are found even in deep ocean sediments.\n\n**Enhanced Greenhouse Effect and Climate Change**\n\nCO₂, methane, nitrous oxide, water vapour and CFCs are **greenhouse gases** — they absorb outgoing infrared radiation and re-radiate it, warming the Earth's surface (natural greenhouse effect). Human activities (burning fossil fuels, deforestation, rice paddies, cattle farming, nitrogen fertilisers, old fridges and aerosols) have increased most of these gases, **enhancing** the effect and causing average global temperatures to rise. Consequences include more extreme weather, rising sea levels, and shifts in species distributions.",
+        "Human activities increasingly disrupt natural ecosystems.\n\n**Deforestation** (4.18B: separate Biology only)\n\nClearing forests reduces biodiversity, disrupts the water cycle (less transpiration → less rain), and releases large amounts of CO₂ (burning timber, loss of carbon sink).\n\n**Water and Air Pollution**\n\n- Untreated sewage and industrial effluents contaminate rivers and lakes.\n- Sulfur dioxide and nitrogen oxides (from burning fossil fuels) dissolve in rain, forming **acid rain** that damages soils, freshwater life, and building materials.\n\n**Eutrophication** — the key sequence:\n\n1. Farmers apply **fertilisers** (nitrates/phosphates) to fields.\n2. Rain washes excess minerals into rivers/lakes — **leaching/run-off**.\n3. Minerals boost growth of **algae and cyanobacteria — algal bloom** forms on the surface.\n4. Algae block **light** — submerged water plants cannot photosynthesise and **die**.\n5. Bacteria **decompose** the dead plant matter, reproducing rapidly and using up dissolved **oxygen** as they respire aerobically.\n6. Other aerobic organisms (fish, invertebrates) **suffocate** and die — **deoxygenation**.\n\n**Plastic Pollution** (extra: not on the 4BI1 specification)\n\nPlastics persist for hundreds of years. Micro-plastics enter food chains (ingested by fish, birds, marine mammals) and are found even in deep ocean sediments.\n\n**Enhanced Greenhouse Effect and Climate Change**\n\nCO₂, methane, nitrous oxide, water vapour and CFCs are **greenhouse gases** — they absorb outgoing infrared radiation and re-radiate it, warming the Earth's surface. Apart from CFCs, which only people make, these gases occur naturally and give the Earth its natural greenhouse effect. Human activities (burning fossil fuels, deforestation, rice paddies, cattle farming, nitrogen fertilisers, old fridges and aerosols) have increased most of these gases, **enhancing** the effect and causing average global temperatures to rise. Consequences include more extreme weather, rising sea levels, and shifts in species distributions.",
       diagrams: [
         {
           caption: "Eutrophication sequence: fertiliser run-off leads to deoxygenation and fish death",
@@ -510,7 +510,7 @@ export const bioEcology: Topic = {
     {
       heading: "Conservation, Biotechnology & Genetic Modification",
       body:
-        "**Conservation and Sustainable Resource Use** (extra: this part, down to Recycling, is not on the 4BI1 specification)\n\n" +
+        "**Conservation and Sustainable Resource Use** (extra: the part from here to the end of **Recycling** is not on the 4BI1 specification)\n\n" +
         "A **sustainable resource** is one that is produced as rapidly as it is removed, so it does not run out. **Sustainable development** means using resources to meet the needs of people today **without compromising the ability of future generations** to meet their own needs. Conservation also protects biodiversity, gene pools and ecosystem services. General approaches include nature reserves and protected areas, captive breeding and re-introduction of endangered species, seed banks, monitoring/protecting habitats, education, and reducing pollution and carbon emissions.\n\n" +
         "**Sustainable fishing** prevents fish stocks from collapsing (overfishing leaves too few breeding adults). Methods:\n\n" +
         "- **Quotas**: legal limits on the mass of fish that may be caught.\n" +
@@ -847,7 +847,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             label: "Method 2: Single exponent",
             steps: [
               "There are 4 transfer steps from TL1 to TL5.",
-              "Energy at TL5 = 200 000 × (0.1)^4",
+              "Energy at TL5 = 200 000 × (0.1)⁴",
               "= 200 000 × 0.0001",
               "= 20 kJ",
             ],
@@ -2317,8 +2317,8 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Factors that increase a population include: more available food, fewer predators, more breeding sites/space, an absence of disease, or a suitable climate. Factors that decrease a population include: shortage of food, more predators, disease, competition, and unfavourable abiotic conditions (e.g. drought or extreme temperature).",
             markScheme: [
-              "Two correct factors, each in the right list: more food / fewer predators / more space or breeding sites / no disease / shortage of food / more predators / disease / competition / drought or extreme temperature (1)",
-              "Four correct factors, each in the right list: more food / fewer predators / more space or breeding sites / no disease / shortage of food / more predators / disease / competition / drought or extreme temperature (1)",
+              "At least two correct factors, each in the right list. Increase: more food / fewer predators / more space or breeding sites / no disease / suitable climate / births or immigration. Decrease: less food / more predators / disease / competition / drought or extreme temperature / deaths or emigration (1)",
+              "At least four correct factors, each in the right list. Increase: more food / fewer predators / more space or breeding sites / no disease / suitable climate / births or immigration. Decrease: less food / more predators / disease / competition / drought or extreme temperature / deaths or emigration (1)",
               "All six correct: three that increase the population and three that decrease it (1)",
             ],
             commonError:
@@ -2611,12 +2611,12 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Genetically modified (GM) crops can be made resistant to insect pests. Discuss one benefit and one concern of growing such GM crops. [4]",
             marks: 4,
             modelAnswer:
-              "A benefit is that pest-resistant GM crops (e.g. carrying the Bt toxin gene) are damaged less by insect pests, so yields are higher and farmers need to spray fewer chemical pesticides, reducing cost and pesticide pollution. A concern is the possible effect on biodiversity and non-target organisms: the toxin or the spread of the inserted gene to wild plants ('gene escape') could harm helpful insects or create resistant 'superweeds', and its long-term effects on health are not yet known.",
+              "A benefit is that pest-resistant GM crops (e.g. carrying the Bt toxin gene) are damaged less by insect pests, so yields are higher and farmers need to spray fewer chemical pesticides, reducing cost and pesticide pollution. A concern is the possible effect on biodiversity and non-target organisms: the toxin or the spread of the inserted gene to wild plants ('gene escape') could harm helpful insects or create resistant 'superweeds', and some people worry that effects on health might only show up after many years.",
             markScheme: [
               "Benefit: higher yield / less crop damage from pests (1)",
               "Benefit detail: less pesticide use / less pollution / lower cost (1)",
               "Concern: harm to food webs or biodiversity / harm to non-target insects / genes spread to wild plants / the crop competes with wild plants / possible health risk (1)",
-              "Concern explained: pollen carries the inserted gene to wild plants, which may become superweeds / the toxin could also harm helpful insects / long-term effects on health are not yet known (1)",
+              "Concern explained: pollen carries the inserted gene to wild plants, which may become superweeds / the toxin could also harm helpful insects / worry that effects on health might only show up after many years (1)",
             ],
             commonError:
               "Giving only benefits or only concerns. A 'discuss' question needs both sides for full marks.",

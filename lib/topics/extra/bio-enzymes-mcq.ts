@@ -1237,19 +1237,19 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Biological washing powders clean stained clothes effectively at 30 °C rather than 60 °C. What are two direct advantages of washing at this lower temperature?",
         options: [
-          "It saves energy and money, and helps protect delicate fabrics from heat damage.",
+          "It saves energy and money, and it protects fabrics that shrink or fade in hot water.",
           "It increases the rate of enzyme denaturation and kills every bacterium on the cloth.",
           "It makes the wash water harder and prevents soluble products from dissolving.",
           "It converts protein stains into starch so ordinary detergent can bleach them.",
         ],
         answerIndex: 0,
         explanation:
-          "Working at lower temperatures reduces the electricity needed to heat wash water—saving energy and money—while protecting delicate fibres from high heat. Higher temperatures, not lower ones, cause enzyme denaturation.",
+          "Working at lower temperatures reduces the electricity needed to heat wash water—saving energy and money—while protecting fabrics that would shrink or fade in hot water. Higher temperatures, not lower ones, cause enzyme denaturation.",
         guideRef: "Uses of Enzymes",
         difficulty: "warmup",
         hints: [
           "Heating washing-machine water uses a lot of electricity.",
-          "Think about both energy cost and how delicate fabrics react to very hot water.",
+          "Think about both energy cost and what very hot water does to some fabrics.",
         ],
       },
       {

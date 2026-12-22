@@ -82,7 +82,7 @@ Rearranged: m = n × M and M = m / n.`,
           "n = m/M = 2.24/56 = 0.04 mol. For 6.02×10²³ atoms: that is exactly 1 mol, so mass = 1 × 56 = 56 g. The mole is the chemist's 'dozen' — a counting unit chosen to link atom masses to gram-scale measurements.",
       },
       whyItWorks:
-        "Aᵣ is defined relative to ¹²C = 12. So the mass of one ¹²C atom is 12 u (atomic mass units). The Avogadro constant was chosen so that 12 g of ¹²C contains Nₐ atoms, meaning 1 g = Nₐ × 1 u. (Since 2019 the mole has been defined by the number itself: exactly 6.02214076 × 10²³ particles.) This makes the molar mass in g/mol numerically equal to Mᵣ (which has no units), a deliberate design feature of the SI mole.",
+        "Aᵣ is defined relative to ¹²C = 12. So the mass of one ¹²C atom is 12 u (atomic mass units). The Avogadro constant was chosen so that 12 g of ¹²C contains Nₐ atoms, meaning 1 g = Nₐ × 1 u. This makes the molar mass in g/mol numerically equal to Mᵣ (which has no units), a deliberate design feature of the SI mole. (Since 2019 the mole has been defined by the number itself: exactly 6.02214076 × 10²³ particles.)",
       keyPoints: [
         "Aᵣ is dimensionless; read it from the periodic table.",
         "Mᵣ = sum of all Aᵣ values in the formula (count brackets and subscripts carefully).",
@@ -2108,7 +2108,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 3,
             modelAnswer: "n(HCl) = 0.100 × (22.0/1000) = 0.00220 mol. Ratio 1:1 → n(NaOH) = 0.00220 mol. c(NaOH) = 0.00220/(25.0/1000) = 0.00220/0.0250 = 0.0880 mol/dm³.",
             markScheme: [
-              "n(HCl) = 0.100 × 0.0220 = 0.00220 mol (or c₁V₁ = c₂V₂ with the values put in) [1]",
+              "n(HCl) = 0.100 × (22.0/1000) = 0.00220 mol (or c₁V₁ = c₂V₂ with the values put in) [1]",
               "n(NaOH) = 0.00220 mol (1:1) (or the 1:1 ratio used in that formula) [1]",
               "c(NaOH) = 0.00220/0.0250 = 0.0880 mol/dm³ [1]",
             ],
@@ -2225,7 +2225,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 4,
             modelAnswer: "(a) n(H₂SO₄) = 0.200 × (25.0/1000) = 0.00500 mol. Ratio H₂SO₄:KOH = 1:2 → n(KOH) = 0.0100 mol. c(KOH) = 0.0100/(20.0/1000) = 0.0100/0.0200 = 0.500 mol/dm³.\n(b) c = 0.500 × 56 = 28.0 g/dm³.",
             markScheme: [
-              "n(H₂SO₄) = 0.200 × 0.0250 = 0.00500 mol (or c₁V₁ ÷ 1 = c₂V₂ ÷ 2 with the values put in) [1]",
+              "n(H₂SO₄) = 0.200 × (25.0/1000) = 0.00500 mol (or c₁V₁ ÷ 1 = c₂V₂ ÷ 2 with the values put in) [1]",
               "n(KOH) = 2 × 0.00500 = 0.0100 mol (or the 1:2 ratio used in that formula) [1]",
               "c(KOH) = 0.0100/0.0200 = 0.500 mol/dm³ [1]",
               "c(KOH) = 0.500 × 56 = 28.0 g/dm³ [1]",

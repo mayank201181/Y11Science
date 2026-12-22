@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
         "Compare your resting rate with published ranges: typically 60–100 bpm for adults, often lower in regular exercisers."
       ],
       science:
-        "During exercise, muscles demand more oxygen and produce more CO2 and lactic acid. Rising CO2 detected by receptors in the aorta and brain triggers the cardiovascular centre in the medulla oblongata to increase heart rate via the sympathetic nervous system. More blood is pumped per minute (cardiac output = heart rate x stroke volume), delivering oxygen faster. Fit individuals have stronger hearts with larger stroke volumes, so they achieve the same cardiac output at a lower heart rate — explaining why athletes often have resting rates below 60 bpm.",
+        "During exercise, muscles demand more oxygen and produce more CO2 and lactic acid. Rising CO2 detected by receptors in the aorta and brain triggers the cardiovascular centre in the medulla oblongata to increase heart rate via the sympathetic nervous system. More blood is pumped per minute (cardiac output = heart rate × stroke volume), delivering oxygen faster. Fit individuals have stronger hearts with larger stroke volumes, so they achieve the same cardiac output at a lower heart rate — explaining why athletes often have resting rates below 60 bpm.",
       safety:
         "If you have any heart condition or feel dizzy or unwell, do not perform the exercise component. Stop immediately if you feel chest pain or breathlessness beyond normal exertion."
     },

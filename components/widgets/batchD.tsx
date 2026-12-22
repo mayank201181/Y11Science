@@ -52,11 +52,11 @@ function EnergyProfile() {
   const verdict = dH === 0 ? "No net change" : exo ? "Exothermic" : "Endothermic";
 
   // Energy-profile geometry. Reactants level fixed; products shifted by ΔH.
-  const rY = 70; // reactants baseline (px from top)
-  const scale = 0.03; // px per kJ for the products offset
-  const pY = Math.max(20, Math.min(150, rY + dH * scale));
-  const peakY = Math.min(rY, pY) - 30; // activation-energy hump above the higher level
-  const pathD = `M50,${rY} C95,${rY} 105,${peakY} 150,${peakY} C195,${peakY} 205,${pY} 250,${pY}`;
+  const rY = 95; // reactants level in px from the TOP, so a smaller y is a HIGHER energy
+  const step = Math.sign(dH) * Math.min(55, 20 + Math.abs(dH) * 0.04); // not to scale, so a small ΔH still shows
+  const pY = rY - step; // ΔH negative → products drawn LOWER than the reactants
+  const peakY = Math.min(rY, pY) - 26; // top of the activation-energy hump
+  const pathD = `M80,${rY} C105,${rY} 118,${peakY} 150,${peakY} C182,${peakY} 195,${pY} 220,${pY}`;
 
   return (
     <Wrap title="Bond-energy ΔH calculator">
@@ -82,7 +82,7 @@ function EnergyProfile() {
       </div>
 
       <div className="diagram mb-3">
-        <svg viewBox="0 0 300 180" role="img" aria-label="Energy profile diagram for the chosen reaction">
+        <svg viewBox="0 0 300 188" role="img" aria-label="Energy profile diagram for the chosen reaction">
           <line x1="30" y1="10" x2="30" y2="170" stroke="#64748b" strokeWidth="1.5" />
           <line x1="30" y1="170" x2="290" y2="170" stroke="#64748b" strokeWidth="1.5" />
           <text x="14" y="92" fill="#b7bce0" fontSize="9" textAnchor="middle" transform="rotate(-90,14,92)">
@@ -104,20 +104,27 @@ function EnergyProfile() {
             Products
           </text>
           {/* ΔH arrow */}
-          <line x1="255" y1={rY} x2="255" y2={pY} stroke="#a78bfa" strokeWidth="1.5" />
-          <polygon
-            points={
-              pY > rY
-                ? `255,${pY + 6} 251,${pY - 4} 259,${pY - 4}`
-                : `255,${pY - 6} 251,${pY + 4} 259,${pY + 4}`
-            }
-            fill="#a78bfa"
-          />
+          <line x1="80" y1={rY} x2="270" y2={rY} stroke="#64748b" strokeWidth="1" strokeDasharray="3,3" />
+          {dH !== 0 && (
+            <>
+              <line x1="255" y1={rY} x2="255" y2={pY} stroke="#a78bfa" strokeWidth="1.5" />
+              <polygon
+                points={
+                  pY > rY
+                    ? `255,${pY} 251,${pY - 9} 259,${pY - 9}`
+                    : `255,${pY} 251,${pY + 9} 259,${pY + 9}`
+                }
+                fill="#a78bfa"
+              />
+            </>
+          )}
           <text x="262" y={(rY + pY) / 2} fill="#a78bfa" fontSize="9">
             ΔH {exo ? "−" : dH === 0 ? "" : "+"}
           </text>
-          {/* Ea hump label */}
-          <text x="150" y={peakY - 4} fill="#fb7185" fontSize="9" textAnchor="middle">
+          {/* Ea arrow: from the reactants level up to the peak */}
+          <line x1="150" y1={rY} x2="150" y2={peakY + 8} stroke="#fb7185" strokeWidth="1.5" />
+          <polygon points={`150,${peakY + 1} 146,${peakY + 10} 154,${peakY + 10}`} fill="#fb7185" />
+          <text x="156" y={(rY + peakY) / 2 + 4} fill="#fb7185" fontSize="9">
             Ea
           </text>
         </svg>
@@ -213,15 +220,15 @@ const CELLS: Record<string, Cell> = {
     cathodeEq: "Al³⁺ + 3e⁻ → Al",
     anode: "Oxygen (O₂)",
     anodeEq: "2O²⁻ → O₂ + 4e⁻",
-    why: "Molten (in cryolite) — only Al³⁺ and O²⁻ present. Industrial extraction of aluminium.",
+    why: "Molten (in cryolite) — there is no water, so Al³⁺ and O²⁻ are discharged. This is how aluminium is extracted.",
   },
   "dilute NaCl(aq)": {
-    label: "Dilute NaCl(aq)",
+    label: "Very dilute NaCl(aq)",
     cathode: "Hydrogen (H₂)",
     cathodeEq: "2H⁺ + 2e⁻ → H₂",
     anode: "Oxygen (O₂)",
     anodeEq: "4OH⁻ → O₂ + 2H₂O + 4e⁻",
-    why: "Na⁺ is more reactive than H, so H₂ forms. Chloride is dilute, so OH⁻ wins → O₂.",
+    why: "Sodium is more reactive than hydrogen, so H⁺ is discharged, giving H₂. There is very little Cl⁻, so OH⁻ is discharged, giving O₂.",
   },
   "conc NaCl(aq)": {
     label: "Conc. NaCl(aq)",
@@ -229,7 +236,7 @@ const CELLS: Record<string, Cell> = {
     cathodeEq: "2H⁺ + 2e⁻ → H₂",
     anode: "Chlorine (Cl₂)",
     anodeEq: "2Cl⁻ → Cl₂ + 2e⁻",
-    why: "Na⁺ more reactive than H → H₂. High [Cl⁻] outcompetes OH⁻ → Cl₂ (chlor-alkali process).",
+    why: "Sodium is more reactive than hydrogen, so H⁺ is discharged, giving H₂. The Cl⁻ concentration is high, so Cl⁻ is discharged instead of OH⁻, giving Cl₂ (the chlor-alkali process).",
   },
   "CuSO₄(aq) inert": {
     label: "CuSO₄(aq), inert",
@@ -277,7 +284,7 @@ function ElectrolysisPredictor() {
           <rect x="58" y="54" width="184" height="84" rx="3" fill="#1e3a5f" opacity="0.6" />
           {/* cathode (left, −) */}
           <rect x="82" y="48" width="16" height="78" rx="2" fill="#34d399" />
-          <text x="90" y="44" fill="#34d399" fontSize="11" textAnchor="middle">
+          <text x="78" y="41" fill="#34d399" fontSize="14" textAnchor="middle">
             −
           </text>
           <text x="90" y="160" fill="#34d399" fontSize="8" textAnchor="middle">
@@ -285,18 +292,18 @@ function ElectrolysisPredictor() {
           </text>
           {/* anode (right, +) */}
           <rect x="202" y="48" width="16" height="78" rx="2" fill="#fbbf24" />
-          <text x="210" y="44" fill="#fbbf24" fontSize="11" textAnchor="middle">
+          <text x="222" y="41" fill="#fbbf24" fontSize="14" textAnchor="middle">
             +
           </text>
           <text x="210" y="160" fill="#fbbf24" fontSize="8" textAnchor="middle">
             Anode
           </text>
           {/* products */}
-          <text x="120" y="90" fill="#34d399" fontSize="9">
-            → {c.cathode.split(" ")[0]}
+          <text x="103" y="90" fill="#34d399" fontSize="9">
+            ← {c.cathode.split(" ")[0]}
           </text>
-          <text x="150" y="115" fill="#fbbf24" fontSize="9" textAnchor="end">
-            {c.anode.split(" ")[0]} ←
+          <text x="197" y="115" fill="#fbbf24" fontSize="9" textAnchor="end">
+            {c.anode.split(" ")[0]} →
           </text>
         </svg>
       </div>
@@ -316,12 +323,13 @@ function ElectrolysisPredictor() {
 // ───────────────────────────────────────────────────────────────────────────
 
 // Reactivity series (most → least reactive). Carbon sits between Al and Zn.
-const METALS = ["K", "Na", "Ca", "Mg", "Al", "Zn", "Fe", "Cu", "Ag"] as const;
+const METALS = ["K", "Na", "Li", "Ca", "Mg", "Al", "Zn", "Fe", "Cu", "Ag"] as const;
 type Metal = (typeof METALS)[number];
 
 const METAL_NAME: Record<Metal, string> = {
   K: "potassium",
   Na: "sodium",
+  Li: "lithium",
   Ca: "calcium",
   Mg: "magnesium",
   Al: "aluminium",
@@ -331,7 +339,7 @@ const METAL_NAME: Record<Metal, string> = {
   Ag: "silver",
 };
 // Common ionic charge for forming the salt formula.
-const CHARGE: Record<Metal, number> = { K: 1, Na: 1, Ca: 2, Mg: 2, Al: 3, Zn: 2, Fe: 2, Cu: 2, Ag: 1 };
+const CHARGE: Record<Metal, number> = { K: 1, Na: 1, Li: 1, Ca: 2, Mg: 2, Al: 3, Zn: 2, Fe: 2, Cu: 2, Ag: 1 };
 
 // Carbon's rank for extraction (index in METALS where carbon would sit: above Zn).
 const CARBON_RANK = METALS.indexOf("Zn"); // metals before this index are above carbon
@@ -367,11 +375,20 @@ function ReactivityDisplacement() {
   const mi = METALS.indexOf(metal);
   const ii = METALS.indexOf(ionMetal);
   const same = metal === ionMetal;
-  const displaces = mi < ii; // lower index = more reactive
+  const withWater = mi <= METALS.indexOf("Ca"); // K, Na, Li and Ca react with the water instead
+  const displaces = mi < ii && !withWater; // lower index = more reactive
   const ex = extractionMethod(metal);
 
-  const wordEq = `${METAL_NAME[metal]} + ${METAL_NAME[ionMetal]} sulfate → ${METAL_NAME[metal]} sulfate + ${METAL_NAME[ionMetal]}`;
-  const symEq = `${metal} + ${salt(ionMetal)} → ${salt(metal)} + ${ionMetal}`;
+  const saltName = (m: Metal) => `${METAL_NAME[m]}${m === "Fe" || m === "Cu" ? "(II)" : ""} sulfate`;
+  const wordEq = `${METAL_NAME[metal]} + ${saltName(ionMetal)} → ${saltName(metal)} + ${METAL_NAME[ionMetal]}`;
+  // Balance it: metal atoms and sulfate groups in one formula, then scale to the same number of sulfates (1 or 3).
+  const atoms = (m: Metal) => (CHARGE[m] === 2 ? 1 : 2);
+  const groups = (m: Metal) => (CHARGE[m] === 3 ? 3 : 1);
+  const sulfates = Math.max(groups(metal), groups(ionMetal));
+  const before = sulfates / groups(ionMetal);
+  const after = sulfates / groups(metal);
+  const co = (x: number) => (x === 1 ? "" : `${x}`);
+  const symEq = `${co(after * atoms(metal))}${metal} + ${co(before)}${salt(ionMetal)} → ${co(after)}${salt(metal)} + ${co(before * atoms(ionMetal))}${ionMetal}`;
 
   return (
     <Wrap title="Reactivity & displacement">
@@ -379,16 +396,24 @@ function ReactivityDisplacement() {
       <div className="mb-3">
         <Choice options={METALS} value={metal} set={(v) => setMetal(v)} />
       </div>
-      <div className="mb-2 text-sm">…into the sulfate solution of:</div>
+      <div className="mb-2 text-sm">…into the sulfate solution of: (calcium is left out because calcium sulfate is not soluble)</div>
       <div className="mb-3">
-        <Choice options={METALS} value={ionMetal} set={(v) => setIonMetal(v)} />
+        <Choice options={METALS.filter((m) => m !== "Ca")} value={ionMetal} set={(v) => setIonMetal(v)} />
       </div>
 
       <div className="grid grid-cols-2 gap-2 mb-3">
         <Readout
           label="Displacement?"
-          value={same ? "Same metal" : displaces ? "Yes" : "No"}
-          hint={same ? "no reaction" : displaces ? "more reactive wins" : "less reactive — no reaction"}
+          value={withWater ? "No" : same ? "Same metal" : displaces ? "Yes" : "No"}
+          hint={
+            withWater
+              ? "it reacts with the water instead"
+              : same
+                ? "no reaction"
+                : displaces
+                  ? "more reactive wins"
+                  : "less reactive — no reaction"
+          }
         />
         <Readout label={`Extract ${metal}`} value={ex.method.split(" ")[0]} hint={ex.method} />
       </div>
@@ -403,7 +428,12 @@ function ReactivityDisplacement() {
       )}
 
       <Caption>
-        {same ? (
+        {withWater ? (
+          <>
+            <strong>{METAL_NAME[metal]}</strong> is so reactive that it reacts with the water in the solution instead,
+            making {METAL_NAME[metal]} hydroxide and hydrogen. It is not used to displace metals from solution.
+          </>
+        ) : same ? (
           <>A metal cannot displace itself — no reaction.</>
         ) : displaces ? (
           <>
@@ -451,8 +481,9 @@ function HydrocarbonBuilder() {
   // Complete combustion: CxHy + (x + y/4) O2 → x CO2 + (y/2) H2O.
   const o2 = c + hCount / 4;
   const h2o = hCount / 2;
-  const fmtO2 = o2 % 1 === 0 ? `${o2}` : `${o2 * 2}/2`; // show fractional O2 as halves
-  const combustion = `${formula} + ${o2 === 1 ? "" : fmtO2}O₂ → ${c === 1 ? "" : c}CO₂ + ${h2o === 1 ? "" : h2o}H₂O`;
+  const k = o2 % 1 === 0 ? 1 : 2; // double everything if O₂ would be a half, so every number is whole
+  const co = (x: number) => (x * k === 1 ? "" : `${x * k}`);
+  const combustion = `${co(1)}${formula} + ${co(o2)}O₂ → ${co(c)}CO₂ + ${co(h2o)}H₂O`;
 
   return (
     <Wrap title="Hydrocarbon builder">
@@ -501,7 +532,7 @@ function CombustionExplorer() {
     mode === "complete"
       ? "CO₂ + H₂O"
       : mode === "partial"
-        ? "CO + H₂O"
+        ? "CO + some C (soot) + H₂O"
         : "C (soot) + CO + H₂O";
 
   const flame = mode === "complete" ? "#38bdf8" : mode === "partial" ? "#fbbf24" : "#f97316";
@@ -522,10 +553,10 @@ function CombustionExplorer() {
           />
           {mode === "very limited" && (
             <>
-              <circle cx="150" cy="34" r="4" fill="#1e293b" opacity="0.7" />
-              <circle cx="160" cy="26" r="3" fill="#1e293b" opacity="0.6" />
-              <circle cx="142" cy="22" r="3.5" fill="#1e293b" opacity="0.6" />
-              <text x="200" y="30" fill="#94a3b8" fontSize="9">
+              <circle cx="150" cy="34" r="4" fill="#94a3b8" opacity="0.8" />
+              <circle cx="160" cy="26" r="3" fill="#94a3b8" opacity="0.7" />
+              <circle cx="142" cy="22" r="3.5" fill="#94a3b8" opacity="0.7" />
+              <text x="170" y="29" fill="#94a3b8" fontSize="9">
                 soot
               </text>
             </>
@@ -561,8 +592,8 @@ function CombustionExplorer() {
         />
         <Readout
           label="Pollutants"
-          value={mode === "complete" ? (sulfur ? "SO₂" : "None*") : sulfur ? "CO, soot, SO₂" : "CO, soot"}
-          hint={mode === "complete" ? "*plus CO₂ + NOₓ at high T" : "toxic / harmful"}
+          value={mode === "complete" ? (sulfur ? "SO₂, CO₂" : "CO₂") : sulfur ? "CO, soot, SO₂" : "CO, soot"}
+          hint={mode === "complete" ? "CO₂ is a greenhouse gas; hot engines also make NOₓ" : "toxic / harmful"}
         />
       </div>
 
@@ -576,7 +607,7 @@ function CombustionExplorer() {
           <>
             With <strong>limited oxygen</strong>, combustion is <strong>incomplete</strong>, giving{" "}
             <strong>{products}</strong>. <strong>Carbon monoxide (CO)</strong> is a toxic, colourless,
-            odourless gas that binds to haemoglobin and stops oxygen transport; <strong>soot</strong>{" "}
+            odourless gas that binds to haemoglobin, so the blood carries less oxygen; <strong>soot</strong>{" "}
             (carbon particulates) causes respiratory disease and dirties surfaces.
           </>
         )}{" "}

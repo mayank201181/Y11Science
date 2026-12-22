@@ -73,7 +73,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "right": "Prokaryotes have NO nucleus — circular DNA floats free in cytoplasm alongside plasmids."
       },
       {
-        "spec": "Edexcel 4BI1 · 2.1",
+        "spec": "Edexcel 4BI1 · 1.2",
         "wrong": "Starch is stored inside fungal hyphae of Mucor to fuel respiration.",
         "verdict": "🚨 FUNGI STORE GLYCOGEN, NOT STARCH!",
         "why": "Plants own the patent on starch — animals and fungi store GLYCOGEN!",
@@ -1583,7 +1583,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
     ],
     "pitfalls": [
       {
-        "spec": "Edexcel 4CH1 · 1.1",
+        "spec": "Edexcel 4CH1 · 1.2",
         "wrong": "When liquid water boils at 100 °C, covalent O-H bonds inside H2O break into hydrogen and oxygen gases.",
         "verdict": "🚨 INTERMOLECULAR ≠ COVALENT!",
         "why": "Boiling kettle water does NOT fill your kitchen with explosive rocket fuel!",
@@ -2161,7 +2161,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
     "rapidChecks": [
       {
         "q": "Name all three products of electrolysing concentrated NaCl(aq) and write half-equations for both electrodes.",
-        "marks": "4 Marks",
+        "marks": "5 Marks",
         "points": [
           "Cathode (-): <strong>Hydrogen gas</strong>, <strong>2H⁺ + 2e⁻ → H₂</strong> (H less reactive than Na).",
           "Anode (+): <strong>Chlorine gas</strong>, <strong>2Cl⁻ → Cl₂ + 2e⁻</strong> (halide ion present).",
@@ -2180,7 +2180,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "q": "State the anode, cathode, electrolyte, and both half-equations to silver-plate an iron spoon.",
-        "marks": "4 Marks",
+        "marks": "5 Marks",
         "points": [
           "<strong>Cathode (−)</strong>: iron spoon → <strong>Ag⁺ + e⁻ → Ag</strong>.",
           "<strong>Anode (+)</strong>: pure silver rod → <strong>Ag → Ag⁺ + e⁻</strong>.",
@@ -3512,8 +3512,8 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4PH1 · 3.10",
         "wrong": "Gamma rays reach Earth from a distant supernova much earlier than radio waves because gamma rays have higher frequency so travel faster in space.",
         "verdict": "🚨 ALL EM WAVES HAVE IDENTICAL VACUUM SPEED!",
-        "why": "3.0 × 10^8 m/s for every single member of the EM family in a vacuum!",
-        "right": "All electromagnetic waves travel at the same speed (3 × 10^8 m/s) in a vacuum."
+        "why": "3.0 × 10⁸ m/s for every single member of the EM family in a vacuum!",
+        "right": "All electromagnetic waves travel at the same speed (3 × 10⁸ m/s) in a vacuum."
       },
       {
         "spec": "Edexcel 4PH1 · 3.12",
@@ -3533,8 +3533,8 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4PH1 · Structured QA",
         "wrong": "Forgetting to divide by 2 in part (a), giving 0.123 m instead of 0.0616 m.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A doctor uses an ultrasound scanner to find a kidney stone. A pulse is sent into the body and an echo is detected 80 × 10^-6 s later. The speed of ultrasound in the body is 1540 m/s. Calculate the depth of the stone.",
-        "right": "depth = (v × t) / 2 = (1540 × 80 × 10^-6) / 2 = 0.0616 m (about 6.2 cm)"
+        "why": "Question focus: A doctor uses an ultrasound scanner to find a kidney stone. A pulse is sent into the body and an echo is detected 80 × 10⁻⁶ s later. The speed of ultrasound in the body is 1540 m/s. Calculate the depth of the stone.",
+        "right": "depth = (v × t) / 2 = (1540 × 80 × 10⁻⁶) / 2 = 0.0616 m (about 6.2 cm)"
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",

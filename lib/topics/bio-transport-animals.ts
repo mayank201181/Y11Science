@@ -792,7 +792,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           "Why would a trained heart clear CO₂ faster — think about more efficient pumping.",
           "Link stroke volume specifically to cardiac hypertrophy from training.",
         ],
-        strategy: "Apply a formula: cardiac output = heart rate x stroke volume. Use algebra-style reasoning: if output is constant and stroke volume rises, heart rate must fall.",
+        strategy: "Apply a formula: cardiac output = heart rate × stroke volume. Use algebra-style reasoning: if output is constant and stroke volume rises, heart rate must fall.",
       },
     ],
   },

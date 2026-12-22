@@ -68,7 +68,7 @@ function PunnettSquare() {
 
   const genoOrder = ["AA", "Aa", "aa"].filter((g) => gCount[g] > 0);
   const genoRatio = ratio(genoOrder.map((g) => gCount[g]));
-  const phenoRatio = ratio([domN, recN]);
+  const phenoRatio = recN === 0 ? "all dominant" : domN === 0 ? "all recessive" : ratio([domN, recN]);
 
   const cellFill = (g: string) => (isDom(g) ? "#1e3a5f" : "#3a1e2e");
   const cellInk = (g: string) => (isDom(g) ? "#34d399" : "#fb7185");
@@ -123,7 +123,7 @@ function PunnettSquare() {
 
       <div className="grid grid-cols-2 gap-2 mb-1">
         <Readout label="Genotype ratio" value={genoRatio} hint={genoOrder.join(" : ")} />
-        <Readout label="Phenotype ratio" value={phenoRatio} hint="dominant : recessive" />
+        <Readout label="Phenotype ratio" value={phenoRatio} hint={domN % 4 === 0 ? "only one phenotype" : "dominant : recessive"} />
       </div>
 
       <Caption>
@@ -166,7 +166,7 @@ function progesterone(d: number): number {
 function phaseOf(d: number): { name: string; note: string } {
   if (d <= 5) return { name: "Menstruation", note: "uterine lining is shed (days 1–5)" };
   if (d < 14) return { name: "Follicular phase", note: "lining repairs & thickens (oestrogen rising)" };
-  if (d <= 15) return { name: "Ovulation (~day 14)", note: "LH surge releases the egg" };
+  if (d === 14) return { name: "Ovulation (~day 14)", note: "LH surge releases the egg" };
   return { name: "Luteal phase", note: "progesterone maintains the lining (days 15–28)" };
 }
 
@@ -252,7 +252,11 @@ function PolymerBuilder() {
   const water = Math.max(0, n - 1); // condensation: n monomers → n−1 bonds → n−1 water
 
   const polymerName =
-    n === 1 ? "glucose (single monomer)" : n === 2 ? "maltose (disaccharide)" : `a starch chain (${n} glucose units)`;
+    n === 1
+      ? "nothing yet: one glucose is still a single monomer"
+      : n === 2
+        ? "maltose (a disaccharide)"
+        : `a short chain of ${n} glucose units, like a tiny piece of starch (a real starch molecule has hundreds or thousands)`;
 
   // Draw up to N monomer hexagons in a chain, wrapping rows.
   const perRow = 6;
@@ -262,18 +266,18 @@ function PolymerBuilder() {
   const svgW = 300;
   const svgH = 24 + rows * cellH + 10;
 
-  const hexes: { x: number; y: number; i: number }[] = [];
+  const hexes: { x: number; y: number; i: number; r: number }[] = [];
   for (let i = 0; i < n; i++) {
     const r = Math.floor(i / perRow);
-    const c = i % perRow;
-    hexes.push({ x: 12 + c * cellW, y: 20 + r * cellH, i });
+    const c = r % 2 === 0 ? i % perRow : perRow - 1 - (i % perRow); // second row runs back, so it stays one chain
+    hexes.push({ x: 12 + c * cellW, y: 20 + r * cellH, i, r });
   }
 
   return (
     <Wrap title="Condensation Polymer Builder">
       <div className="diagram mb-3">
         <svg viewBox={`0 0 ${svgW} ${svgH}`} role="img" aria-label={`${n} glucose monomers joined into a polymer, releasing ${water} water molecules`}>
-          {hexes.map(({ x, y, i }) => {
+          {hexes.map(({ x, y, i, r }) => {
             const cx = x + 18;
             const cy = y + 16;
             // simple hexagon
@@ -283,10 +287,20 @@ function PolymerBuilder() {
             }).join(" ");
             return (
               <g key={i}>
-                {/* glycosidic bond link to previous in same row */}
-                {i % perRow !== 0 && (
-                  <line x1={x - cellW + 33} y1={cy} x2={x + 3} y2={cy} stroke="#a78bfa" strokeWidth="2" />
-                )}
+                {/* glycosidic bond to the previous glucose: beside it, or above it at the start of a row */}
+                {i > 0 &&
+                  (i % perRow === 0 ? (
+                    <line x1={cx} y1={cy - cellH + 15} x2={cx} y2={cy - 15} stroke="#a78bfa" strokeWidth="2" />
+                  ) : (
+                    <line
+                      x1={r % 2 === 0 ? x - cellW + 33 : x + 33}
+                      y1={cy}
+                      x2={r % 2 === 0 ? x + 3 : x + cellW + 3}
+                      y2={cy}
+                      stroke="#a78bfa"
+                      strokeWidth="2"
+                    />
+                  ))}
                 <polygon points={pts} fill="#1e3a5f" stroke="#38bdf8" strokeWidth="1.5" />
                 <text x={cx} y={cy + 3} fill="#38bdf8" fontSize="8" textAnchor="middle">Glu</text>
               </g>
@@ -304,7 +318,7 @@ function PolymerBuilder() {
       <Stepper label="Glucose monomers (n)" value={n} set={setN} min={1} max={12} />
 
       <Caption>
-        Joining <strong>{n}</strong> monomers needs <strong>{water}</strong> bond
+        Joining <strong>{n}</strong> monomer{n === 1 ? "" : "s"} needs <strong>{water}</strong> bond
         {water === 1 ? "" : "s"}, and each bond formed by <strong>condensation</strong> releases one
         water molecule — so <strong>n monomers → (n − 1) water</strong>. This builds {polymerName}.
         The reverse reaction, <strong>hydrolysis</strong>, adds water back to break each bond and
@@ -434,7 +448,7 @@ function RespirationExplorer() {
     location = "mitochondria";
   } else if (organism === "Human muscle") {
     wordEq = "glucose → lactic acid";
-    products = `${glucose} lactic acid`;
+    products = `${2 * glucose} lactic acid`; // C₆H₁₂O₆ → 2C₃H₆O₃
     location = "cytoplasm";
   } else {
     wordEq = "glucose → ethanol + carbon dioxide";
@@ -467,7 +481,7 @@ function RespirationExplorer() {
 
       <div className="grid grid-cols-2 gap-2 mb-3">
         <Readout label="Products" value={products} hint={`in the ${location}`} />
-        <Readout label="ATP / energy" value={atpTotal} hint={`${aerobic ? "high" : "low"} yield (~${atpPer}/glucose)`} />
+        <Readout label="ATP / energy" value={atpTotal} hint={aerobic ? "high yield (38/glucose at most)" : "low yield (2/glucose)"} />
       </div>
 
       <div className="mb-1">
@@ -488,7 +502,7 @@ function RespirationExplorer() {
         {organism === "Yeast" && !aerobic
           ? "yeast ferments glucose to ethanol + CO₂ (used in brewing and baking)."
           : "human muscle produces lactic acid, which builds up and causes fatigue."}{" "}
-        After hard exercise, extra oxygen is taken in to break down the lactic acid — the{" "}
+        In humans, extra oxygen is taken in after hard exercise to break down the lactic acid — the{" "}
         <strong>oxygen debt</strong>.
       </Caption>
     </Wrap>
