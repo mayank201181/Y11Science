@@ -8,7 +8,7 @@ import { gradeAnswer } from "@/lib/grade";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { optionOrder } from "@/lib/optionOrder";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
-import { Markdown } from "./Markdown";
+import { Inline, Markdown } from "./Markdown";
 import { AskAI } from "./AskAI";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
@@ -265,7 +265,7 @@ function PaperRunnerInner({
         <div className="flex items-center gap-2 mb-2 flex-wrap">
           <span className="chip">Q{idx + 1}</span>
           {diff && <span className={`chip ${diff.cls}`}>{diff.label}</span>}
-          {cur.q.strategy && st.recorded && <span className="chip">🧠 {cur.q.strategy}</span>}
+          {cur.q.strategy && st.recorded && <span className="chip">🧠 <Inline text={cur.q.strategy} /></span>}
           {"marks" in cur.q && cur.q.marks ? <span className="chip">[{cur.q.marks} marks]</span> : null}
         </div>
 
@@ -295,7 +295,7 @@ function PaperRunnerInner({
                     className="text-sm rounded-lg bg-amber-500/10 border border-amber-500/30 px-3 py-2"
                   >
                     <span className="font-bold tone-amber">Hint {i + 1}: </span>
-                    {h}
+                    <Inline text={h} />
                   </div>
                 ))}
               </div>
@@ -392,7 +392,7 @@ function McqBody({
             className={`w-full text-left px-4 py-3 rounded-xl border transition ${cls}`}
           >
             <span className="font-bold mr-2">{String.fromCharCode(65 + dispIdx)}.</span>
-            {opt}
+            <Inline text={opt} />
             {st.checked && isAnswer && <span className="float-right">✓</span>}
             {st.checked && chosen && !isAnswer && <span className="float-right">✗</span>}
           </button>
@@ -403,7 +403,7 @@ function McqBody({
           <span className="font-bold">
             {st.selected === q.answerIndex ? "Correct! " : "Not quite. "}
           </span>
-          {q.explanation}
+          <Inline text={q.explanation} />
         </div>
       )}
     </div>
@@ -571,8 +571,8 @@ function QaBody({
                         {pt.awarded ? "✓" : "✕"}
                       </span>
                       <div className="min-w-0 flex-1">
-                        <div className={pt.awarded ? "font-semibold" : "text-ink-soft"}>{pt.point}</div>
-                        <p className="mt-0.5 text-xs text-ink-soft">{pt.reason}</p>
+                        <div className={pt.awarded ? "font-semibold" : "text-ink-soft"}><Inline text={pt.point} /></div>
+                        <p className="mt-0.5 text-xs text-ink-soft"><Inline text={pt.reason} /></p>
                       </div>
                     </li>
                   ))}
@@ -581,7 +581,7 @@ function QaBody({
 
               <div className="rounded-xl bg-bg-soft border border-line p-3.5 text-sm">
                 <div className="text-xs font-bold text-ink-soft mb-1">Feedback</div>
-                <p>{ai.feedback}</p>
+                <p><Inline text={ai.feedback} /></p>
               </div>
             </>
           ) : (
@@ -610,7 +610,7 @@ function QaBody({
                         >
                           {hit ? "✓" : "✕"}
                         </span>
-                        <span className={hit ? "font-semibold" : "text-ink-soft"}>{m}</span>
+                        <span className={hit ? "font-semibold" : "text-ink-soft"}><Inline text={m} /></span>
                       </li>
                     );
                   })}
@@ -629,14 +629,14 @@ function QaBody({
               <div className="text-xs font-bold text-ink-soft mb-1">{sol.label}</div>
               <ol className="list-decimal ml-5 text-sm space-y-1">
                 {sol.steps.map((s, j) => (
-                  <li key={j}>{s}</li>
+                  <li key={j}><Inline text={s} /></li>
                 ))}
               </ol>
             </div>
           ))}
 
           {q.commonError && (
-            <p className="text-sm tone-rose">⚠️ Common error: {q.commonError}</p>
+            <p className="text-sm tone-rose">⚠️ Common error: <Inline text={q.commonError} /></p>
           )}
         </div>
       )}

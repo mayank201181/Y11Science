@@ -18,7 +18,7 @@ export const extras: TopicExtras = {
       materials: [
         "White vinegar (dilute ethanoic acid)",
         "Small dishes or egg cups (4–5)",
-        "Small pieces of: iron (a nail or steel wool), copper (a coin or wire), zinc (galvanised nail), aluminium foil",
+        "Small pieces of: iron (a nail or steel wool), copper (clean, bare wire: many 'copper' coins are only copper-plated steel or zinc), zinc (galvanised nail), aluminium foil",
         "Optional: magnesium ribbon (from a school science kit)",
         "Magnifying glass",
       ],
@@ -54,7 +54,7 @@ export const extras: TopicExtras = {
       science:
         "This is a displacement reaction: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). Because iron is more reactive than copper, iron atoms lose electrons (oxidise) and go into solution as Fe²⁺ ions, while Cu²⁺ ions in the solution gain those electrons (reduce) and deposit as solid copper metal on the nail's surface. The reddish-brown coating is pure copper metal. The solution turns from blue (Cu²⁺) to pale green (Fe²⁺) as the reaction proceeds.",
       safety:
-        "Only do this with an adult. Copper sulfate can seriously damage your eyes and is harmful if swallowed: wear safety glasses and gloves, keep it away from food, small children and pets, and wash your hands afterwards. It is very poisonous to water life, so never tip it outdoors. Leave steel wool in it until the blue colour has gone, then ask the adult to wash the liquid down an indoor drain with plenty of water.",
+        "Only do this with an adult, and not in the kitchen. Copper sulfate can seriously damage your eyes and is harmful if swallowed: wear safety glasses and gloves, keep it away from food, small children and pets, and wash your hands afterwards. It is very poisonous to water life, so never tip it outdoors. Leave steel wool in it until the blue colour has gone, then ask the adult to wash the liquid down an indoor drain with plenty of water.",
     },
   ],
 };

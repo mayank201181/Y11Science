@@ -34,7 +34,7 @@ export const extras: TopicExtras = {
         "Arrange your substances in order from most acidic to most alkaline and estimate their pH using the colour guide.",
       ],
       science:
-        "Red cabbage contains anthocyanin pigments that change shape — and therefore colour — depending on the concentration of H⁺ ions (pH). In acidic solution, excess protons protonate the molecule, shifting its colour toward red. In alkaline solution, the pigment loses protons and the colour shifts toward green or yellow. This is identical in principle to the behaviour of universal indicator. The experiment shows in a visual, memorable way that acids produce H⁺ ions in water and alkalis produce OH⁻ ions.",
+        "Red cabbage contains anthocyanin pigments that change shape — and therefore colour — depending on the concentration of H⁺ ions (pH). In acidic solution, excess protons protonate the molecule, shifting its colour toward red. In alkaline solution, the pigment loses protons and the colour shifts to blue, then to green or yellow in strong alkali. This is identical in principle to the behaviour of universal indicator. The experiment shows in a visual, memorable way that acids produce H⁺ ions in water and alkalis produce OH⁻ ions.",
       safety:
         "Boiling water must be handled by an adult. The cabbage juice will stain clothing and surfaces — use an apron and work on a washable surface. Use only the substances listed and do not taste the mixtures. Never add bleach or other cleaning products: bleach mixed with an acid such as vinegar gives off toxic chlorine gas.",
     },

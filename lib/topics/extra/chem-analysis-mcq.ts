@@ -1550,7 +1550,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-14",
         question:
-          "Extension (beyond 4CH1): Acidified silver nitrate is added to two halide solutions, P and Q, giving similar pale precipitates. When concentrated aqueous ammonia is added, precipitate P dissolves while precipitate Q does not. Which anions are present in P and Q?",
+          "Extension (beyond 4CH1): Acidified silver nitrate is added to two halide solutions, P and Q, giving similar pale precipitates. Neither precipitate dissolves in dilute aqueous ammonia. In concentrated aqueous ammonia, precipitate P dissolves but precipitate Q does not. Which anions are present in P and Q?",
         options: [
           "P contains Br⁻; Q contains I⁻",
           "P contains I⁻; Q contains Br⁻",

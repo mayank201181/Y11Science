@@ -8,7 +8,7 @@ export const extras: TopicExtras = {
     "The human body contains roughly 37 trillion cells, but also carries around 38 trillion bacterial cells — meaning you are, by cell count, slightly more microbe than human.",
     "The largest known single cell is the ostrich egg yolk, which can measure about 8 cm across and is still technically one cell.",
     "Some nerve cells that run from the base of your spine down to your toes are about a metre long, almost all of it axon — making them among the longest cells in the human body.",
-    "Your cells are replaced at very different rates: the lining of your gut lasts only a few days and a red blood cell about 120 days, but most neurons in your cerebral cortex last your whole life.",
+    "Your cells are replaced at very different rates: the lining of your gut lasts only a few days and a red blood cell about 120 days, but most of the nerve cells in your brain last your whole life.",
     "Plant cells have rigid cell walls made of cellulose — the same material that makes up cotton and paper — giving them structural strength without a skeleton.",
     "Mitochondria have their own separate DNA (circular, like bacterial DNA), strong evidence that they were once free-living bacteria engulfed by a host cell over 1.5 billion years ago.",
   ],

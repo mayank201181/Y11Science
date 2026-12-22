@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
       science:
         "Each lemon acts as an electrochemical cell. The acidic lemon juice acts as the electrolyte — it conducts ions between the two different metals (electrodes). Zinc atoms oxidise more readily than copper, so zinc loses electrons at the negative terminal (anode), the electrons travel through the external circuit (lighting the LED), and hydrogen ions from the acid gain electrons at the copper positive terminal (cathode), forming hydrogen gas. The potential difference arises from the difference in reactivity between zinc and copper — exactly the same principle as a commercial battery. Connecting cells in series adds their voltages, allowing enough combined voltage to drive the LED.",
       safety:
-        "Do not eat or taste the lemons afterwards: zinc and copper dissolve into the juice, so put them in the bin. Nail points are sharp, so push them in with care, and keep lemon juice away from eyes and cuts. Wash your hands at the end. Do not connect more than about six lemons in series; the current is tiny and presents no shock risk.",
+        "Afterwards, do not eat or taste the lemons, the potato or the apple: zinc and copper dissolve into the juice, so put them all in the bin. Nail points are sharp, so push them in with care, and keep lemon juice away from eyes and cuts. Wash your hands at the end. Do not connect more than about six lemons in series; the current is tiny and presents no shock risk.",
     },
     {
       title: "Investigate Resistance with a Pencil Rheostat",

@@ -20,7 +20,7 @@ export const extras: TopicExtras = {
       title: "Electroplating a metal key with copper",
       materials: [
         "A strip of copper or some thick copper wire (the anode)",
-        "An old key or metal washer you no longer need (the object to plate; not a coin, because altering coins can be an offence in Singapore, and not cutlery)",
+        "An old brass or nickel-plated key you no longer need (the object to plate). A magnet should not stick to it: steel and zinc-coated metal get a layer of copper in this solution by displacement, even without the battery. Do not use coins (altering them can be an offence in Singapore) or cutlery",
         "Copper sulfate solution (dissolve 20 g of blue copper sulfate crystals from a school kit in 200 cm³ of water)",
         "9 V battery and two wires with crocodile clips",
         "A glass or plastic container",
@@ -29,7 +29,7 @@ export const extras: TopicExtras = {
       steps: [
         "Pour the copper sulfate solution into the container.",
         "Connect one wire from the positive terminal of the battery to the copper strip or wire — this is the anode (positive electrode).",
-        "Connect the other wire from the negative terminal to the key or washer — this is the cathode (negative electrode, the object to be plated).",
+        "Connect the other wire from the negative terminal to the key — this is the cathode (negative electrode, the object to be plated).",
         "Submerge both electrodes in the copper sulfate solution so they do not touch each other.",
         "Leave for 10–15 minutes, then remove the cathode and rinse it gently.",
         "Observe the reddish-brown copper coating on the cathode surface.",
@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
       science:
         "At the cathode (negative electrode), Cu²⁺ ions from solution gain two electrons and are reduced to copper metal: Cu²⁺ + 2e⁻ → Cu. At the anode (positive electrode), copper atoms lose two electrons and dissolve into solution as Cu²⁺ ions: Cu → Cu²⁺ + 2e⁻. The copper anode gradually dissolves to replenish the solution, while pure copper builds up on the cathode. Industrial electroplating uses the same idea — for example gold on jewellery and silver on cutlery.",
       safety:
-        "Do this in a school lab or with an adult helping, not on your own. Copper sulfate can seriously damage your eyes and is harmful if swallowed — wear safety goggles and gloves, and wash your hands afterwards. Use only a 9 V battery; higher voltages increase the risk of electric shock. Keep the solution, the container and the plated object away from food. Do not pour the solution down the sink: copper ions are toxic to water life. Keep it in a labelled bottle and give it to your teacher to dispose of."
+        "Do this in a school lab or with an adult helping, not on your own. Copper sulfate can seriously damage your eyes and is harmful if swallowed — wear safety goggles and gloves, and wash your hands afterwards. Use only a 9 V battery; higher voltages increase the risk of electric shock. Keep the solution, the container and the plated object out of the kitchen and away from food. Do not pour the solution down the sink: copper ions are toxic to water life. Keep it in a labelled bottle and give it to your teacher to dispose of."
     },
     {
       title: "Electrolysis of water — collecting hydrogen and oxygen",

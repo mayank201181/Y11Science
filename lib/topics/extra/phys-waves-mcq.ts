@@ -407,7 +407,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-waves-bm3-12",
     question:
-      "Why can you hear someone speaking around an open doorway long before you can see them?",
+      "Extension (beyond 4PH1): Why can you hear someone speaking around an open doorway long before you can see them?",
     options: [
       "Sound has a wavelength comparable to the doorway and diffracts strongly, whereas light's tiny wavelength barely diffracts",
       "Sound travels faster than light in air and therefore reaches your ears around the corner first",
@@ -460,7 +460,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-waves-bm3-15",
     question:
-      "Plane water waves in a ripple tank of uniform depth pass through a narrow gap between two barriers and diffract strongly. How do their speed, frequency and wavelength after the gap compare with before the gap?",
+      "Extension (beyond 4PH1): Plane water waves in a ripple tank of uniform depth pass through a narrow gap between two barriers and diffract strongly. How do their speed, frequency and wavelength after the gap compare with before the gap?",
     options: [
       "Wavelength increases as the waves spread out, while speed and frequency stay the same",
       "Speed decreases after passing the barrier, while frequency and wavelength stay the same",
@@ -481,7 +481,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-waves-bm3-16",
     question:
-      "In a ripple tank, straight water waves approach a gap that is MUCH wider than their wavelength. What pattern is observed after the waves pass through the gap?",
+      "Extension (beyond 4PH1): In a ripple tank, straight water waves approach a gap that is MUCH wider than their wavelength. What pattern is observed after the waves pass through the gap?",
     options: [
       "The waves pass almost straight through with only slight curving at the edges",
       "The waves fan out into complete semicircular wavefronts across the entire tank",
@@ -557,7 +557,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-waves-bm3-20",
     question:
-      "Water waves in a ripple tank travel at a constant speed of 0.24 m/s toward a barrier with a gap 6.0 cm wide. Which dipper frequency makes the wavelength equal to the width of the gap, so that the waves diffract strongly?",
+      "Extension (beyond 4PH1): Water waves in a ripple tank travel at a constant speed of 0.24 m/s toward a barrier with a gap 6.0 cm wide. Which dipper frequency makes the wavelength equal to the width of the gap, so that the waves diffract strongly?",
     options: ["0.04 Hz", "0.25 Hz", "1.44 Hz", "4.0 Hz"],
     answerIndex: 3,
     explanation:
@@ -598,7 +598,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-12",
     question:
-      "In a ray diagram for a thin converging lens, what happens to a ray of light that passes directly through the optical centre of the lens?",
+      "Extension (beyond 4PH1): In a ray diagram for a thin converging lens, what happens to a ray of light that passes directly through the optical centre of the lens?",
     options: [
       "It passes straight through the lens undeviated without changing direction",
       "It refracts sharply to pass through the principal focus F on the far side",
@@ -640,7 +640,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-14",
     question:
-      "An object is placed at a distance of exactly 2F from a converging lens. Which description correctly matches the image formed?",
+      "Extension (beyond 4PH1): An object is placed at a distance of exactly 2F from a converging lens. Which description correctly matches the image formed?",
     options: [
       "Virtual, upright, same size as the object, and on the same side of the lens",
       "Real, inverted, same size as the object, and formed at 2F on the opposite side",
@@ -661,7 +661,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-15",
     question:
-      "A converging lens has a focal length of 25 cm. What is the power of this lens in dioptres (D)?",
+      "Extension (beyond 4PH1): A converging lens has a focal length of 25 cm. What is the power of this lens in dioptres (D)?",
     options: ["0.04 D", "0.25 D", "4.0 D", "25 D"],
     answerIndex: 2,
     explanation:
@@ -677,7 +677,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-16",
     question:
-      "In a slide projector, the slide is placed between F and 2F of the converging lens so that a large image forms on a distant screen. Why must the slide be inserted upside down?",
+      "Extension (beyond 4PH1): In a slide projector, the slide is placed between F and 2F of the converging lens so that a large image forms on a distant screen. Why must the slide be inserted upside down?",
     options: [
       "Because a converging lens always forms a virtual image that flips left to right only",
       "Because putting the slide upside down increases the magnification on the screen",
@@ -698,7 +698,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-17",
     question:
-      "A light ray leaves the top of an object and passes through the principal focus F on the object side before striking a converging lens. How does this ray travel after passing through the lens?",
+      "Extension (beyond 4PH1): A light ray leaves the top of an object and passes through the principal focus F on the object side before striking a converging lens. How does this ray travel after passing through the lens?",
     options: [
       "It emerges travelling parallel to the principal axis on the far side of the lens",
       "It passes straight through undeviated along its original diagonal line",
@@ -740,7 +740,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-19",
     question:
-      "A converging lens forms a sharp real image 1.5 cm tall at a distance of 10 cm from the lens. If the object was placed 40 cm from the lens, what is the height of the object?",
+      "Extension (beyond 4PH1): A converging lens forms a sharp real image 1.5 cm tall at a distance of 10 cm from the lens. If the object was placed 40 cm from the lens, what is the height of the object?",
     options: ["0.38 cm", "6.0 cm", "4.0 cm", "2.7 cm"],
     answerIndex: 1,
     explanation:
@@ -757,7 +757,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-waves-bm4-20",
     question:
-      "Two converging lenses are compared: Lens X has a power of 5.0 D, while Lens Y has a focal length of 12.5 cm. Which lens is more powerful, and why?",
+      "Extension (beyond 4PH1): Two converging lenses are compared: Lens X has a power of 5.0 D, while Lens Y has a focal length of 12.5 cm. Which lens is more powerful, and why?",
     options: [
       "Lens X is more powerful because 12.5 cm is numerically larger than 5.0 D",
       "Lens X is more powerful because its focal length of 20 cm bends rays more sharply than 12.5 cm",
@@ -1003,7 +1003,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm5-12",
         question:
-          "Long-wavelength radio signals can often be received in a valley behind a large hill, whereas shorter-wavelength television signals are blocked. Which wave phenomenon explains this?",
+          "Extension (beyond 4PH1): Long-wavelength radio signals can often be received in a valley behind a large hill, whereas shorter-wavelength television signals are blocked. Which wave phenomenon explains this?",
         options: [
           "Total internal reflection of radio waves off the hillside",
           "Refraction of radio waves slowing down as they pass over rock",
@@ -1024,7 +1024,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm5-13",
         question:
-          "In a ripple tank, plane water waves arrive at a barrier with a gap MUCH narrower than their wavelength. Which description best matches what happens?",
+          "Extension (beyond 4PH1): In a ripple tank, plane water waves arrive at a barrier with a gap MUCH narrower than their wavelength. Which description best matches what happens?",
         options: [
           "The waves pass straight through with flat wavefronts and maximum energy transfer",
           "The wavelength shrinks to match the narrow gap so the waves speed up after leaving",
@@ -1045,7 +1045,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm5-14",
         question:
-          "Which everyday device uses a converging lens to bring light rays to a focus further forward onto the retina of the eye?",
+          "Extension (beyond 4PH1): Which everyday device uses a converging lens to bring light rays to a focus further forward onto the retina of the eye?",
         options: [
           "Spectacles prescribed to correct long sight (hyperopia)",
           "A periscope designed to look over a high wall",
@@ -1340,7 +1340,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm6-09",
         question:
-          "A musician plays first a low-pitched bass note and then a high-pitched treble note through an open classroom doorway. Assuming constant sound speed in air, how does the diffraction of the two notes compare?",
+          "Extension (beyond 4PH1): A musician plays first a low-pitched bass note and then a high-pitched treble note through an open classroom doorway. Assuming constant sound speed in air, how does the diffraction of the two notes compare?",
         options: [
           "The high-pitched note diffracts more because higher frequency waves always bend more around corners",
           "Both notes diffract by the exact same amount because both travel through air at the same speed",
@@ -1361,7 +1361,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm6-10",
         question:
-          "When a camera photographs a distant tree positioned well beyond 2F, what type of image does its converging lens form on the light sensor?",
+          "Extension (beyond 4PH1): When a camera photographs a distant tree positioned well beyond 2F, what type of image does its converging lens form on the light sensor?",
         options: [
           "Real, inverted, and diminished",
           "Virtual, upright, and diminished",
@@ -1382,7 +1382,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm6-11",
         question:
-          "To estimate the focal length of a converging lens in a classroom, a student focuses a sharp image of a very distant window onto a white card. Which distance equals the focal length?",
+          "Extension (beyond 4PH1): To estimate the focal length of a converging lens in a classroom, a student focuses a sharp image of a very distant window onto a white card. Which distance equals the focal length?",
         options: [
           "The distance from the distant window to the optical centre of the lens",
           "Half the distance from the lens to the sharp image on the white card",
@@ -1539,7 +1539,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm6-19",
         question:
-          "In a ripple tank, water waves of wavelength 3.0 cm pass through a 3.0 cm gap and diffract strongly. Without moving the barriers or changing the water depth, the dipper's frequency is doubled. How does the diffraction pattern change?",
+          "Extension (beyond 4PH1): In a ripple tank, water waves of wavelength 3.0 cm pass through a 3.0 cm gap and diffract strongly. Without moving the barriers or changing the water depth, the dipper's frequency is doubled. How does the diffraction pattern change?",
         options: [
           "Diffraction increases because doubling the frequency doubles the wavelength",
           "Diffraction decreases because the wavelength halves, making the gap wider relative to the wavelength",
@@ -1561,7 +1561,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm6-20",
         question:
-          "A converging lens has a power of 8.0 D. A small object is placed 10 cm from the optical centre of this lens. Which description correctly matches the image formed?",
+          "Extension (beyond 4PH1): A converging lens has a power of 8.0 D. A small object is placed 10 cm from the optical centre of this lens. Which description correctly matches the image formed?",
         options: [
           "Real, inverted and magnified, formed beyond 2F on the opposite side",
           "Real, inverted and diminished, formed between F and 2F on the opposite side",

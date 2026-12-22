@@ -181,7 +181,7 @@ export const chemElectrochemistry: Topic = {
         "**At the anode (oxidation, loses electrons) with inert electrodes:**\n\n" +
         "1. If the solution contains a **concentrated halide** (Cl⁻, Br⁻, I⁻), that **halogen** is evolved (e.g. 2Cl⁻ → Cl₂ + 2e⁻).\n" +
         "2. In all other cases (including a very dilute halide solution), **oxygen** is evolved from the discharge of hydroxide ions: 4OH⁻ → O₂ + 2H₂O + 4e⁻.\n\n" +
-        "**Cathode reactivity reference:** the discharge order follows the reactivity series. Ions of metals well *above* hydrogen (K, Na, Ca, Mg, Al) stay in solution and **H₂** is given off; ions of metals *below* hydrogen (Cu, Ag, Au) are **discharged as the metal**. (Memory cue: the more reactive the metal, the more it 'prefers' to stay as an ion.) Metals only a little above hydrogen, such as zinc, iron and nickel, can be deposited from reasonably concentrated solutions, which is how nickel plating works; for exam predictions keep to the simple rule.\n\n" +
+        "**Cathode reactivity reference:** the discharge order follows the reactivity series. Ions of metals well *above* hydrogen (K, Na, Li, Ca, Mg, Al) stay in solution and **H₂** is given off; ions of metals *below* hydrogen (Cu, Ag, Au) are **discharged as the metal**. (Memory cue: the more reactive the metal, the more it 'prefers' to stay as an ion.) Metals only a little above hydrogen, such as zinc, iron and nickel, can be deposited from reasonably concentrated solutions, which is how nickel plating works; for exam predictions keep to the simple rule.\n\n" +
         "**Rule of thumb for concentration:** Very dilute NaCl → O₂ at anode. Concentrated NaCl → Cl₂ at anode. The extra chloride ions outcompete hydroxide at high concentration. **Exam note:** the effect of concentration is not required for 4CH1. If a question just says 'sodium chloride solution' or 'dilute hydrochloric acid', the anode product is chlorine.\n\n" +
         "**Active (non-inert) electrodes** *(stretch: 4CH1 only requires inert electrodes)*: If the anode is made of the same metal as the cation in solution (e.g. copper anode in copper sulfate solution), the anode **dissolves** instead of another ion being oxidised: Cu → Cu²⁺ + 2e⁻. This is used in electroplating and copper purification.",
       diagrams: [
@@ -240,7 +240,7 @@ export const chemElectrochemistry: Topic = {
         "Why does concentrated chloride give Cl₂ but very dilute chloride gives O₂? Both Cl⁻ and OH⁻ are anions, but the electrode potential needed to oxidise OH⁻ to O₂ is lower than that for Cl⁻. At low [Cl⁻] too few Cl⁻ ions reach the anode to compete, so the more easily oxidised OH⁻ ions are preferentially discharged. At high [Cl⁻], the sheer number of Cl⁻ ions at the electrode surface overwhelms this preference, and Cl₂ is the main product. This is why the chlor-alkali industry (making Cl₂ and NaOH) uses concentrated brine.",
       discovery: {
         problem:
-          "Two beakers each contain sodium chloride solution with inert carbon electrodes. Beaker A has a very dilute solution; Beaker B has a saturated solution. Both are electrolysed for the same time. Predict the gas at the anode in each beaker and explain why they differ.",
+          "Two beakers each contain sodium chloride solution with inert graphite electrodes. Beaker A has a very dilute solution; Beaker B has a saturated solution. Both are electrolysed for the same time. Predict the gas at the anode in each beaker and explain why they differ.",
         idea:
           "Beaker A (very dilute): O₂ at the anode, because OH⁻ ions from water are easier to oxidise than Cl⁻ and, with few Cl⁻ ions present, are preferentially discharged. Beaker B (saturated): Cl₂ at the anode, because the very high concentration of Cl⁻ means chloride ions dominate the anode surface and are discharged in preference to OH⁻.",
       },
@@ -285,7 +285,7 @@ export const chemElectrochemistry: Topic = {
       keyPoints: [
         "Dilute H₂SO₄: H₂ at cathode, O₂ at anode — net decomposition of water.",
         "Concentrated brine: H₂ at cathode, Cl₂ at anode, NaOH in solution (chlor-alkali process). Uses: Cl₂ (water treatment, bleach, PVC), H₂ (ammonia, margarine, fuel), NaOH (soap, paper).",
-        "CuSO₄ with carbon electrodes: copper deposited at cathode, O₂ at anode.",
+        "CuSO₄ with graphite electrodes: copper deposited at cathode, O₂ at anode.",
         "CuSO₄ with copper electrodes: cathode grows, anode dissolves, [Cu²⁺] stays constant.",
         "The blue colour of CuSO₄ solution fades with inert electrodes but stays constant with copper electrodes.",
         "Gas tests: H₂ pops a lit splint; O₂ relights a glowing splint; Cl₂ bleaches damp litmus paper.",
@@ -421,8 +421,8 @@ export const chemElectrochemistry: Topic = {
     flashcards: [
       { front: "What is an electrolyte?", back: "An ionic compound that is molten or dissolved in water, allowing its ions to move freely and carry a current." },
       { front: "Which electrode is the anode and what charge does it carry?", back: "The anode is the positive electrode, connected to the positive terminal of the d.c. supply." },
-      { front: "What is reduced at the cathode in an aqueous CuSO₄ solution with carbon electrodes?", back: "Copper ions: Cu²⁺ + 2e⁻ → Cu. Copper is less reactive than hydrogen, so Cu²⁺ is preferentially discharged." },
-      { front: "What is produced at the anode when concentrated NaCl(aq) is electrolysed with carbon electrodes?", back: "Chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻. The high [Cl⁻] means chloride is preferentially discharged over OH⁻." },
+      { front: "What is reduced at the cathode in an aqueous CuSO₄ solution with graphite electrodes?", back: "Copper ions: Cu²⁺ + 2e⁻ → Cu. Copper is less reactive than hydrogen, so Cu²⁺ is preferentially discharged." },
+      { front: "What is produced at the anode when concentrated NaCl(aq) is electrolysed with graphite electrodes?", back: "Chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻. The high [Cl⁻] means chloride is preferentially discharged over OH⁻." },
       { front: "What is produced at the anode when very dilute NaCl(aq) is electrolysed?", back: "Oxygen gas: 4OH⁻ → O₂ + 2H₂O + 4e⁻. Low [Cl⁻] means OH⁻ is preferentially discharged." },
       { front: "In electrolysis, what is meant by an inert electrode?", back: "An electrode that does not react with the electrolyte or products during electrolysis — e.g. graphite (write 'graphite', not just 'carbon') or platinum." },
       { front: "Write the half-equation for the oxidation of bromide ions at the anode.", back: "2Br⁻ → Br₂ + 2e⁻ (oxidation — electrons on the right)." },
@@ -440,7 +440,7 @@ export const chemElectrochemistry: Topic = {
       { term: "Electrolyte", definition: "An ionic compound in the molten state or dissolved in water, whose ions are free to move and carry charge." },
       { term: "Anode", definition: "The positive electrode in electrolysis, connected to the positive terminal of the d.c. supply; anions are attracted here and oxidised." },
       { term: "Cathode", definition: "The negative electrode in electrolysis, connected to the negative terminal of the d.c. supply; cations are attracted here and reduced." },
-      { term: "Inert electrode", definition: "An electrode (e.g. carbon/graphite or platinum) that does not react with the electrolyte or electrode products during electrolysis." },
+      { term: "Inert electrode", definition: "An electrode (e.g. graphite or platinum) that does not react with the electrolyte or electrode products during electrolysis." },
       { term: "Active electrode", definition: "An electrode made of the same metal as the cation in solution, which dissolves during electrolysis (anode) or is the target for deposition (cathode)." },
       { term: "Half-equation", definition: "An equation showing the reaction at one electrode only, including the electrons gained or lost, balanced for both atoms and charge." },
       { term: "Discharge (of ions)", definition: "The process by which an ion gains or loses electrons at an electrode and is converted to a neutral atom or molecule." },
@@ -473,7 +473,7 @@ export const chemElectrochemistry: Topic = {
       },
       {
         id: "chem-electrochemistry-mcq-q02",
-        question: "Molten calcium chloride is electrolysed using carbon electrodes. What is produced at the anode?",
+        question: "Molten calcium chloride is electrolysed using graphite electrodes. What is produced at the anode?",
         options: ["Calcium metal", "Hydrogen gas", "Chlorine gas", "Oxygen gas"],
         answerIndex: 2,
         explanation: "In molten CaCl₂ only Ca²⁺ and Cl⁻ ions are present. Anions (Cl⁻) move to the anode and are oxidised: 2Cl⁻ → Cl₂ + 2e⁻. There is no water, so no competition from OH⁻.",
@@ -482,7 +482,7 @@ export const chemElectrochemistry: Topic = {
       },
       {
         id: "chem-electrochemistry-mcq-q03",
-        question: "Aqueous copper(II) sulfate is electrolysed using carbon electrodes. Which observation would you expect at the cathode?",
+        question: "Aqueous copper(II) sulfate is electrolysed using graphite electrodes. Which observation would you expect at the cathode?",
         options: [
           "A colourless gas is evolved.",
           "A brown/pink solid is deposited.",
@@ -520,7 +520,7 @@ export const chemElectrochemistry: Topic = {
       },
       {
         id: "chem-electrochemistry-mcq-q05",
-        question: "A student electrolyses concentrated sodium chloride solution with carbon electrodes. Which row correctly identifies the products at each electrode?",
+        question: "A student electrolyses concentrated sodium chloride solution with graphite electrodes. Which row correctly identifies the products at each electrode?",
         options: [
           "Cathode: Na; Anode: Cl₂",
           "Cathode: H₂; Anode: O₂",
@@ -560,20 +560,13 @@ export const chemElectrochemistry: Topic = {
     qa: [
       {
         id: "chem-electrochemistry-qa-q01",
-        question: "Molten lead(II) bromide is electrolysed using carbon electrodes. (a) State which ions are present and where each moves. (b) Write the half-equation for the reaction at each electrode. (c) Identify the product at each electrode and its physical state at the temperature of the experiment.",
-        marks: 6,
+        question: "Molten lead(II) bromide is electrolysed using graphite electrodes. (a) State which ions are present and where each moves. (b) Write the half-equation for the reaction at each electrode. (c) Identify the product at each electrode and its physical state at the temperature of the experiment.",
+        marks: 7,
         modelAnswer:
           "(a) Pb²⁺ ions (cations) move to the cathode (negative electrode). Br⁻ ions (anions) move to the anode (positive electrode).\n" +
           "(b) Cathode: Pb²⁺ + 2e⁻ → Pb. Anode: 2Br⁻ → Br₂ + 2e⁻.\n" +
           "(c) Cathode product: lead metal (liquid, since the experiment is done above its melting point of 327 °C). Anode product: bromine (a brown gas: the melt is at about 400 °C, far above bromine's boiling point of 59 °C).",
-        markScheme: [
-          "Pb²⁺ to cathode / Br⁻ to anode [1]",
-          "Cathode half-equation: Pb²⁺ + 2e⁻ → Pb, balanced [1]",
-          "Anode half-equation: 2Br⁻ → Br₂ + 2e⁻, balanced [1]",
-          "Cathode product: lead / Pb [1]",
-          "Anode product: bromine / Br₂ [1]",
-          "States: lead is a liquid (molten); bromine is a gas (vapour) [1]",
-        ],
+        markScheme: ["Pb²⁺ to cathode / Br⁻ to anode [1]","Cathode half-equation: Pb²⁺ + 2e⁻ → Pb, balanced [1]","Anode half-equation: 2Br⁻ → Br₂ + 2e⁻, balanced [1]","Cathode product: lead / Pb [1]","Anode product: bromine / Br₂ [1]","Lead is a liquid (molten) [1]","Bromine is a gas (vapour) [1]"],
         commonError: "Students often write the anode as Br⁻ → Br + e⁻ without forming the diatomic Br₂. Always remember halogens are diatomic.",
         guideRef: "Electrolysis of Molten Compounds",
         difficulty: "core",
@@ -587,7 +580,7 @@ export const chemElectrochemistry: Topic = {
       },
       {
         id: "chem-electrochemistry-qa-q02",
-        question: "A student electrolyses concentrated aqueous potassium bromide solution using carbon electrodes. (a) Predict the product at each electrode. (b) Write the half-equation for each electrode reaction. (c) The student then repeats the experiment with a very dilute potassium bromide solution. State how the anode product changes and explain why.",
+        question: "A student electrolyses concentrated aqueous potassium bromide solution using graphite electrodes. (a) Predict the product at each electrode. (b) Write the half-equation for each electrode reaction. (c) The student then repeats the experiment with a very dilute potassium bromide solution. State how the anode product changes and explain why.",
         marks: 7,
         modelAnswer:
           "(a) Cathode: hydrogen gas. Anode: bromine.\n" +
@@ -894,7 +887,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bm2-05",
-            question: "Aqueous copper(II) sulfate is electrolysed with inert carbon electrodes. Which row gives the correct products?",
+            question: "Aqueous copper(II) sulfate is electrolysed with inert graphite electrodes. Which row gives the correct products?",
             options: [
               "Cathode: hydrogen; Anode: oxygen",
               "Cathode: copper; Anode: oxygen",
@@ -947,7 +940,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bm2-08",
-            question: "Concentrated aqueous potassium iodide is electrolysed with carbon electrodes. Which pair of products is correct?",
+            question: "Concentrated aqueous potassium iodide is electrolysed with graphite electrodes. Which pair of products is correct?",
             options: [
               "Potassium at the cathode, iodine at the anode",
               "Hydrogen at the cathode, iodine at the anode",
@@ -1041,7 +1034,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bm3-03",
-            question: "Which is the correctly balanced half-equation for the discharge of oxygen from hydroxide ions?",
+            question: "Which is the correct half-equation for the discharge of hydroxide ions at the anode?",
             options: [
               "4OH⁻ → O₂ + 2H₂O + 4e⁻",
               "2OH⁻ → O₂ + H₂ + 2e⁻",
@@ -1087,7 +1080,7 @@ export const chemElectrochemistry: Topic = {
               "deepens to dark blue because the anode dissolves much faster than Cu²⁺ deposits at the cathode.",
             ],
             answerIndex: 1,
-            explanation: "With copper electrodes, Cu²⁺ removed at the cathode (Cu²⁺ + 2e⁻ → Cu) is replaced by Cu²⁺ from the dissolving anode (Cu → Cu²⁺ + 2e⁻). The concentration of Cu²⁺ stays constant, so the blue colour does not change. (With inert carbon electrodes the colour WOULD fade.)",
+            explanation: "With copper electrodes, Cu²⁺ removed at the cathode (Cu²⁺ + 2e⁻ → Cu) is replaced by Cu²⁺ from the dissolving anode (Cu → Cu²⁺ + 2e⁻). The concentration of Cu²⁺ stays constant, so the blue colour does not change. (With inert graphite electrodes the colour WOULD fade.)",
             guideRef: "Worked Examples — Aqueous Electrolysis",
             difficulty: "core",
             hints: [
@@ -1391,7 +1384,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq1-02",
-            question: "An electrolysis cell uses a direct current supply and two carbon electrodes. (a) Name the electrode connected to the positive terminal and the electrode connected to the negative terminal. (b) State which ions move to each electrode. (c) State, with reasons, whether oxidation or reduction occurs at each electrode.",
+            question: "An electrolysis cell uses a direct current supply and two graphite electrodes. (a) Name the electrode connected to the positive terminal and the electrode connected to the negative terminal. (b) State which ions move to each electrode. (c) State, with reasons, whether oxidation or reduction occurs at each electrode.",
             marks: 6,
             modelAnswer:
               "(a) Positive terminal: anode. Negative terminal: cathode.\n" +
@@ -1728,7 +1721,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq2-03",
-            question: "Two identical cells are electrolysed with carbon electrodes: cell X contains very dilute sodium chloride solution; cell Y contains concentrated sodium chloride solution. (a) State the cathode product in each cell. (b) State the anode product in each cell. (c) Explain the difference in the anode products.",
+            question: "Two identical cells are electrolysed with graphite electrodes: cell X contains very dilute sodium chloride solution; cell Y contains concentrated sodium chloride solution. (a) State the cathode product in each cell. (b) State the anode product in each cell. (c) Explain the difference in the anode products.",
             marks: 6,
             modelAnswer:
               "(a) Cathode: hydrogen in both X and Y (sodium is more reactive than hydrogen in both, so H₂ is evolved).\n" +
@@ -1807,7 +1800,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq2-06",
-            question: "Concentrated copper(II) bromide solution is electrolysed with carbon electrodes. (a) List all the ions present. (b) Predict, with reasons, the product at each electrode. (c) Write the half-equation at each electrode and combine them into an overall equation, showing how the electrons cancel.",
+            question: "Concentrated copper(II) bromide solution is electrolysed with graphite electrodes. (a) List all the ions present. (b) Predict, with reasons, the product at each electrode. (c) Write the half-equation at each electrode and combine them into an overall equation, showing how the electrons cancel.",
             marks: 8,
             modelAnswer:
               "(a) Cu²⁺, Br⁻, H⁺, OH⁻.\n" +
@@ -1847,7 +1840,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq2-07",
-            question: "Explain why the electrolysis of aqueous copper(II) sulfate with carbon electrodes can be described as removing copper from the solution, while with copper electrodes the amount of copper in solution stays the same. Refer to the half-equations at each electrode in both cases.",
+            question: "Explain why the electrolysis of aqueous copper(II) sulfate with graphite electrodes can be described as removing copper from the solution, while with copper electrodes the amount of copper in solution stays the same. Refer to the half-equations at each electrode in both cases.",
             marks: 7,
             modelAnswer:
               "With carbon (inert) electrodes: cathode Cu²⁺ + 2e⁻ → Cu removes Cu²⁺ from solution and deposits copper. At the anode, copper cannot be supplied (carbon is inert), so OH⁻ is discharged: 4OH⁻ → O₂ + 2H₂O + 4e⁻. Because Cu²⁺ is only removed and never replaced, the amount of copper in solution falls and the blue colour fades.\n" +
@@ -2387,7 +2380,7 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq4-04",
-            question: "A factory electroplates spoons with silver using silver anodes and silver nitrate solution. (a) Write the half-equation at the anode and at the cathode. (b) Explain why the concentration of silver ions in the solution remains almost constant. (c) Explain what would happen to the plating if the silver anode were replaced by an inert carbon anode.",
+            question: "A factory electroplates spoons with silver using silver anodes and silver nitrate solution. (a) Write the half-equation at the anode and at the cathode. (b) Explain why the concentration of silver ions in the solution remains almost constant. (c) Explain what would happen to the plating if the silver anode were replaced by an inert graphite anode.",
             marks: 7,
             modelAnswer:
               "(a) Anode: Ag → Ag⁺ + e⁻. Cathode: Ag⁺ + e⁻ → Ag.\n" +
@@ -2408,7 +2401,7 @@ export const chemElectrochemistry: Topic = {
             hints: [
               "Write the active-anode half-equation for silver.",
               "Compare the rate Ag⁺ is removed at the cathode with the rate it is supplied at the anode.",
-              "A carbon anode is inert — what gets discharged there instead?",
+              "A graphite anode is inert — what gets discharged there instead?",
             ],
           },
           {
@@ -2440,11 +2433,11 @@ export const chemElectrochemistry: Topic = {
           },
           {
             id: "chem-electrochemistry-bq4-06",
-            question: "A jeweller wants to gold-plate a copper ring using gold(III) chloride solution. (a) State which electrode the ring should be and write the half-equation that occurs there. (b) Explain why a gold anode is used rather than a carbon anode. (c) The gold layer is thicker at the sharp edges of the ring than on the flat faces. Suggest a reason.",
+            question: "A jeweller wants to gold-plate a copper ring using gold(III) chloride solution. (a) State which electrode the ring should be and write the half-equation that occurs there. (b) Explain why a gold anode is used rather than a graphite anode. (c) The gold layer is thicker at the sharp edges of the ring than on the flat faces. Suggest a reason.",
             marks: 7,
             modelAnswer:
               "(a) The ring is the cathode. Half-equation: Au³⁺ + 3e⁻ → Au (gold is deposited on the ring).\n" +
-              "(b) A gold anode is active and dissolves (Au → Au³⁺ + 3e⁻), replenishing the Au³⁺ ions removed at the cathode, so the [Au³⁺] stays constant and plating continues evenly. A carbon anode is inert: it would not replenish gold, oxygen (or chlorine, because chloride ions are present) would be released instead, and [Au³⁺] would fall.\n" +
+              "(b) A gold anode is active and dissolves (Au → Au³⁺ + 3e⁻), replenishing the Au³⁺ ions removed at the cathode, so the [Au³⁺] stays constant and plating continues evenly. A graphite anode is inert: it would not replenish gold, oxygen (or chlorine, because chloride ions are present) would be released instead, and [Au³⁺] would fall.\n" +
               "(c) Electric field lines (and therefore the current density) concentrate at sharp edges and points. More Au³⁺ ions are attracted and discharged per unit area there, so the deposit grows thicker at the edges.",
             markScheme: [
               "Ring = cathode [1]",

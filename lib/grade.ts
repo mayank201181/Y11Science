@@ -93,6 +93,8 @@ function normalizeSymbols(s: string): string {
     .replace(/10([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (_, d: string) => `10^${[...d].map((c) => SUB_MAP[c]).join("")}`)
     .replace(/10⁻([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (_, d: string) => `10^-${[...d].map((c) => SUB_MAP[c]).join("")}`)
     .replace(/⁻([¹²³⁴⁵⁶⁷⁸⁹])/g, (_, d: string) => `^-${SUB_MAP[d] ?? d}`)
+    .replace(/[ᴬᴮᴼᴰᴴᴺᴿᵂᵈʰⁿ]/g, (c) => `^${"ABODHNRWdhn"["ᴬᴮᴼᴰᴴᴺᴿᵂᵈʰⁿ".indexOf(c)]}`) // Iᴬ is typed I^A
+    .replace(/([A-Za-z)])\s*\^\s*\(?(\d+[+-]?|[+-])\)?/g, "$1$2") // V^2 and Fe^2+ match the printed V² and Fe²⁺
     .replace(/[₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]/g, (ch) => SUB_MAP[ch] ?? ch)
     .replace(/Δ/g, "delta")
     .replace(/Σ/g, "sum")
@@ -157,6 +159,7 @@ function stripCopiedStemRuns(question: string, answer: string): string {
     }
   }
 
+  const copiedShare = copied.reduce((n, c) => n + c, 0) / aWords.length;
   const chars = aClean.split("");
   let i = 0;
   while (i < aWords.length) {
@@ -166,6 +169,13 @@ function stripCopiedStemRuns(question: string, answer: string): string {
     }
     let j = i;
     while (j + 1 < aWords.length && copied[j + 1]) j++;
+    // A few words shared with the question are not a copied question, and neither is a formula.
+    // Blank a run only if copying is most of the answer, or the run is long.
+    const realWords = aWords.slice(i, j + 1).filter((w) => /[a-z]{3}/.test(w.norm)).length;
+    if (realWords === 0 || (copiedShare < 0.5 && j - i + 1 < 12)) {
+      i = j + 1;
+      continue;
+    }
     let from = aWords[i].start;
     let to = aWords[j].end;
     while (from > 0 && /[%°+$£€]/.test(chars[from - 1])) from--;

@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "You are a walking archive of roughly 20,000 genes — a mosaic stitched together from two parents, four grandparents, and thousands of ancestors stretching back millions of years. Understanding inheritance is understanding why you have your grandmother's eyes and your father's blood type.",
 
   didYouKnow: [
-    "Gregor Mendel studied roughly 29,000 pea plants over eight years in a monastery garden — and in the 1930s the statistician Ronald Fisher said Mendel's results looked almost 'too good to be true'. Pea geneticists who re-checked the numbers in 2019 disagreed: they found nothing statistically remarkable about them.",
+    "Gregor Mendel studied roughly 29,000 pea plants over eight years in a monastery garden — and in the 1930s the statistician Ronald Fisher argued that Mendel's results fitted his theory suspiciously well. Pea geneticists who re-checked the numbers in 2019 disagreed: they found nothing statistically remarkable about them.",
     "About 60% of your genes have a recognisable match in a banana plant (that is not the same as sharing 60% of your DNA, because most of your DNA is not genes). All eukaryotes share core genes for cell division, energy production, and protein synthesis because we share a common ancestor over a billion years ago.",
     "Blood type is controlled by three alleles (Iᴬ, Iᴮ, i) at one gene locus — making it one of the clearest real-world examples of codominance (AB blood type) and multiple alleles in humans.",
     "Huntington's disease is caused by a dominant allele, which means a single copy causes the condition. Because symptoms usually start between the ages of 30 and 50, often after people have had their children, the allele has not been eliminated by natural selection — a striking example of how selection pressure weakens after reproductive age.",
@@ -57,7 +57,7 @@ export const extras: TopicExtras = {
       science:
         "Cheek cells shed naturally from the inside of your mouth. The detergent (sodium lauryl sulphate in dish soap) dissolves the lipid bilayer of cell and nuclear membranes, releasing the DNA. Salt (NaCl) provides positive sodium ions that neutralise the negative phosphate backbone of DNA, causing strands to come closer together. Alcohol is added because DNA is insoluble in ethanol/isopropanol but soluble in the water below — the DNA precipitates visibly at the interface. What you see is millions of DNA molecules tangled together, not a single strand.",
       safety:
-        "Do this with an adult. Isopropyl alcohol is highly flammable and poisonous to drink: open a window and keep it well away from flames, hobs and sparks. If you chill it in a freezer, use a small plastic bottle with the lid screwed on tightly, because escaping vapour could explode. Rinse your mouth with plain water only, and never drink from the glass. Dish soap is a mild irritant — wash your hands and the glass afterwards.",
+        "Do this with an adult. Isopropyl alcohol is highly flammable and poisonous to drink: open a window and keep it well away from flames, hobs and sparks. To chill it, stand the closed bottle in a bowl of ice and water for 20 minutes. Do not use a freezer: a spark inside it could set fire to any vapour that escapes. Wear safety glasses. Rinse your mouth with plain water only, and never drink from the glass. Dish soap is a mild irritant — wash your hands and the glass afterwards.",
     },
   ],
 };

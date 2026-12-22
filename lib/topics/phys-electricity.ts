@@ -841,7 +841,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "The charge on one electron is 1.6 × 10⁻¹⁹ C. How many electrons pass a point in 2 s when the current is 3.2 A?",
             options: ["4 × 10¹⁸", "2 × 10¹⁹", "4 × 10¹⁹", "6.4 × 10¹⁹"],
             answerIndex: 2,
-            explanation: "Q = It = 3.2 × 2 = 6.4 C. Number of electrons = Q/e = 6.4 / (1.6 × 10⁻¹⁹) = 4 × 10^19.",
+            explanation: "Q = It = 3.2 × 2 = 6.4 C. Number of electrons = Q/e = 6.4 / (1.6 × 10⁻¹⁹) = 4 × 10¹⁹.",
             difficulty: "challenge",
             hints: [
               "First find total charge: Q = It",
@@ -1024,11 +1024,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "An iron has a resistance of 52 Ω and is connected to a 230 V mains supply. What is its power rating?",
             options: ["4.4 W", "442 W", "1017 W", "2756 W"],
             answerIndex: 2,
-            explanation: "P = V^2/R = 230^2/52 = 52900/52 = 1017.3 W, approximately 1017 W.",
+            explanation: "P = V²/R = 230²/52 = 52900/52 = 1017.3 W, approximately 1017 W.",
             difficulty: "core",
             hints: [
               "Which power formula uses only V and R?",
-              "P = V^2/R — substitute V = 230 V and R = 52 Ω",
+              "P = V²/R — substitute V = 230 V and R = 52 Ω",
               "230² = 52900; divide by 52"
             ],
             guideRef: "Electrical Power and Energy"
@@ -1052,7 +1052,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "Electricity costs $0.32 per kWh. An 800 W microwave is used for 15 minutes every day for 30 days. What is the total cost?",
             options: ["$0.32", "$0.96", "$1.92", "$3.84"],
             answerIndex: 2,
-            explanation: "Total time = (15/60) h × 30 = 7.5 h. E = 0.8 kW × 7.5 h = 6 kWh. Cost = 6 x $0.32 = $1.92.",
+            explanation: "Total time = (15/60) h × 30 = 7.5 h. E = 0.8 kW × 7.5 h = 6 kWh. Cost = 6 × $0.32 = $1.92.",
             difficulty: "core",
             hints: [
               "Find total time in hours: (15 min / 60) × 30 days",
@@ -1066,7 +1066,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "Which formula gives the correct power dissipated in a resistor when only the current and resistance are known?",
             options: ["P = V/I", "P = IV", "P = I² × R", "P = V² × R"],
             answerIndex: 2,
-            explanation: "P = I² × R is used when current and resistance are known (no need to find voltage first). P = V/I is dimensionally incorrect. P = IV requires both I and V. P = V² × R is wrong — it should be P = V^2/R.",
+            explanation: "P = I² × R is used when current and resistance are known (no need to find voltage first). P = V/I is dimensionally incorrect. P = IV requires both I and V. P = V² × R is wrong — it should be P = V²/R.",
             difficulty: "core",
             guideRef: "Electrical Power and Energy"
           },
@@ -1075,7 +1075,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A resistor dissipates 48 W when a potential difference of 12 V is across it. What current flows through it?",
             options: ["0.25 A", "4 A", "576 A", "Cannot be determined without resistance"],
             answerIndex: 1,
-            explanation: "P = IV, so I = P/V = 48/12 = 4 A. Alternatively R = V^2/P = 144/48 = 3 Ω, then I = V/R = 12/3 = 4 A.",
+            explanation: "P = IV, so I = P/V = 48/12 = 4 A. Alternatively R = V²/P = 144/48 = 3 Ω, then I = V/R = 12/3 = 4 A.",
             difficulty: "challenge",
             hints: [
               "P = IV; rearrange for I = P/V",
@@ -1093,14 +1093,14 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "When the 60 W lamp uses AC and the 100 W lamp uses DC"
             ],
             answerIndex: 1,
-            explanation: "When connected in series, the same current flows through both. Power = I² × R. The 60 W lamp has a higher resistance (at rated conditions, R = V^2/P = 230^2/60 = 882 Ω) compared to the 100 W lamp (R = 230^2/100 = 529 Ω). So in series, the 60 W lamp dissipates more power and is brighter.",
+            explanation: "When connected in series, the same current flows through both. Power = I² × R. The 60 W lamp has a higher resistance (at rated conditions, R = V²/P = 230²/60 = 882 Ω) compared to the 100 W lamp (R = 230²/100 = 529 Ω). So in series, the 60 W lamp dissipates more power and is brighter.",
             difficulty: "challenge",
             hints: [
               "In series, current is the same for both",
               "Use P = I² × R — which lamp has higher R?",
-              "R = V^2/P at rated conditions: which has larger R?"
+              "R = V²/P at rated conditions: which has larger R?"
             ],
-            strategy: "Check which power formula (P = IV vs P = I² × R vs P = V^2/R) is most appropriate for the circuit type",
+            strategy: "Check which power formula (P = IV vs P = I² × R vs P = V²/R) is most appropriate for the circuit type",
             guideRef: "Electrical Power and Energy"
           },
           {
@@ -1108,11 +1108,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A 10 Ω and a 40 Ω resistor are connected in parallel across a 20 V supply. What is the total power delivered by the supply?",
             options: ["10 W", "40 W", "50 W", "500 W"],
             answerIndex: 2,
-            explanation: "P(10 Ω) = V^2/R = 400/10 = 40 W. P(40 Ω) = 400/40 = 10 W. Total = 50 W. Or: R_T = (10 × 40)/(10 + 40) = 400/50 = 8 Ω; P = V^2/R_T = 400/8 = 50 W.",
+            explanation: "P(10 Ω) = V²/R = 400/10 = 40 W. P(40 Ω) = 400/40 = 10 W. Total = 50 W. Or: R_T = (10 × 40)/(10 + 40) = 400/50 = 8 Ω; P = V²/R_T = 400/8 = 50 W.",
             difficulty: "challenge",
             hints: [
               "In parallel, each branch has the same voltage (20 V)",
-              "P = V^2/R for each branch",
+              "P = V²/R for each branch",
               "Add the individual powers"
             ],
             guideRef: "Electrical Power and Energy"
@@ -1234,12 +1234,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A toaster rated 1150 W is used for 3 minutes. Electricity costs $0.25 per kWh. What is the cost?",
             options: ["$0.0014", "$0.0144", "$0.0575", "$0.144"],
             answerIndex: 1,
-            explanation: "Time = 3/60 = 0.05 h. E = 1.15 kW × 0.05 h = 0.0575 kWh. Cost = 0.0575 x $0.25 = $0.014375, approximately $0.0144.",
+            explanation: "Time = 3/60 = 0.05 h. E = 1.15 kW × 0.05 h = 0.0575 kWh. Cost = 0.0575 × $0.25 = $0.014375, approximately $0.0144.",
             difficulty: "core",
             hints: [
               "Convert 3 minutes to hours: 3/60 = 0.05 h",
               "E = 1.15 kW × 0.05 h = 0.0575 kWh",
-              "Cost = 0.0575 x $0.25"
+              "Cost = 0.0575 × $0.25"
             ],
             guideRef: "Electrical Power and Energy"
           },
@@ -1333,7 +1333,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             markScheme: [
               "9 joules per coulomb / energy transferred per unit charge (1 mark)",
               "from source to circuit (1 mark)",
-              "Q = W/emf used / 270/9 (1 mark)",
+              "Q = W/emf used, or 270/9 (1 mark)",
               "Q = 30 C (1 mark)"
             ],
             commonError: "Confusing emf and p.d. — emf is energy given to the circuit by the source; p.d. across a component is energy taken from the circuit.",
@@ -1369,11 +1369,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq1-06",
             question: "A lamp is rated 12 V, 3 W. (a) Calculate the normal operating current. [2] (b) Calculate the resistance of the filament at its normal operating temperature. [2]",
             marks: 4,
-            modelAnswer: "(a) I = P/V = 3/12 = 0.25 A. (b) R = V/I = 12/0.25 = 48 Ω (or R = V^2/P = 144/3 = 48 Ω).",
+            modelAnswer: "(a) I = P/V = 3/12 = 0.25 A. (b) R = V/I = 12/0.25 = 48 Ω (or R = V²/P = 144/3 = 48 Ω).",
             markScheme: [
               "I = P/V (1 mark)",
               "I = 0.25 A (1 mark)",
-              "R = V/I or V^2/P (1 mark)",
+              "R = V/I or V²/P (1 mark)",
               "R = 48 Ω (1 mark)"
             ],
             commonError: "Using P = I² × R without first finding I — not wrong, but students often make algebra errors without finding I first.",
@@ -1390,7 +1390,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A charged plastic ball hanging from a thread is brought near to a metal sphere mounted on an insulating stand. The ball swings towards the sphere and initially sticks. After a moment the ball swings away. Explain both observations using ideas about charge. [5]",
             marks: 5,
             modelAnswer: "(Assume the ball is negatively charged; with a positive ball the same argument applies with electrons attracted to the near side.) When the negatively charged ball approaches the metal sphere, electrons in the sphere are repelled to the far side. This leaves the near side of the sphere with an induced positive charge. The ball (negative) is attracted to the positive near side of the sphere — the near force is stronger than the far repulsion — so the ball swings towards and sticks to the sphere. When they touch, electrons transfer from the ball to the sphere until both have the same sign of charge (both become negative). Like charges repel, so the ball then swings away.",
-            markScheme: ["Electrons in the metal sphere move (induced charge separation): repelled to the far side by a negative ball, or attracted to the near side by a positive ball (1 mark)","The side of the sphere nearest the ball now has the opposite charge to the ball (1 mark)","Unlike charges attract, so the ball is pulled onto the sphere (1 mark)","On contact, charge/electrons transfer between the ball and the sphere (1 mark)","Both objects now have same sign of charge, causing repulsion / ball swings away (1 mark)"],
+            markScheme: ["Electrons in the metal sphere move (induced charge separation): repelled to the far side by a negative ball, or attracted to the near side by a positive ball (1 mark)","Near side of the sphere has the opposite charge to the ball / becomes positive when the ball is negative (1 mark)","Unlike charges attract, so the ball is pulled onto the sphere (1 mark)","On contact, charge/electrons transfer between the ball and the sphere (1 mark)","Both objects now have same sign of charge, causing repulsion / ball swings away (1 mark)"],
             commonError: "Not explaining why the ball initially sticks — students often skip the induction step and cannot explain attraction if the sphere started neutral.",
             difficulty: "challenge",
             hints: [
@@ -1631,7 +1631,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A voltmeter reads 0 V when connected across a lamp in a series circuit, even though the battery is good. What is the likely fault, and explain why the voltmeter reads 0 V? [4]",
             marks: 4,
             modelAnswer: "The likely fault is a short circuit across the lamp — a wire or low-resistance connection directly across it. If the lamp is bypassed by a short circuit, effectively R_lamp = 0, so V = IR = I × 0 = 0 V. (A break elsewhere in the series circuit would also give 0 V across the lamp, because no current flows and V = IR = 0; accept this as an alternative fault. Note: if the lamp itself were open-circuit, no current flows and the full supply pd would appear across the lamp, NOT 0 V.)",
-            markScheme: ["Names a fault that gives 0 V: a short circuit across the lamp, OR a break somewhere else in the circuit (1 mark)","Short circuit: the lamp is bypassed, so the resistance across it is almost zero; OR break elsewhere: no current flows in the series circuit (1 mark)","Uses V = IR for the lamp (1 mark)","R = 0 (short circuit) or I = 0 (break) gives V = 0, so the voltmeter reads 0 V (1 mark)"],
+            markScheme: ["Names a fault that gives 0 V: a short circuit across the lamp, OR a break somewhere else in the circuit (1 mark)","Short circuit: the lamp is bypassed, so the resistance across it is almost zero; OR break elsewhere: no current flows in the series circuit (1 mark)","Uses V = IR for the lamp (accept: no energy is transferred in the lamp, so there is no voltage across it) (1 mark)","R = 0 (short circuit) or I = 0 (break) gives V = 0, so the voltmeter reads 0 V (1 mark)"],
             commonError: "Saying the lamp has an open-circuit fault — if the lamp were open-circuit, no current flows anywhere in the series circuit, so the full supply pd appears across the lamp (not 0 V).",
             difficulty: "core",
             hints: [
@@ -1681,7 +1681,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq2-10",
             question: "A battery of emf 18 V (negligible internal resistance) is connected to a circuit with R1 = 2 Ω in series with the battery, and R2 = 6 Ω in parallel with R3 = 3 Ω. (a) Calculate the equivalent resistance of R2 parallel R3. [2] (b) Find R_total. [1] (c) Find the total current. [1] (d) Find the pd across R1. [1] (e) Find the pd across the parallel combination. [1] (f) Find the power dissipated in R2. [1]",
             marks: 7,
-            modelAnswer: "(a) R_p = (6 × 3)/(6 + 3) = 18/9 = 2 Ω. (b) R_T = 2 + 2 = 4 Ω. (c) I = 18/4 = 4.5 A. (d) V_R1 = 4.5 × 2 = 9 V. (e) V_p = 18 - 9 = 9 V. (Or V_p = I × R_p = 4.5 × 2 = 9 V.) (f) P_R2 = V_p^2/R2 = 9^2/6 = 81/6 = 13.5 W.",
+            modelAnswer: "(a) R_p = (6 × 3)/(6 + 3) = 18/9 = 2 Ω. (b) R_T = 2 + 2 = 4 Ω. (c) I = 18/4 = 4.5 A. (d) V_R1 = 4.5 × 2 = 9 V. (e) V_p = 18 - 9 = 9 V. (Or V_p = I × R_p = 4.5 × 2 = 9 V.) (f) P_R2 = V_p²/R2 = 9²/6 = 81/6 = 13.5 W.",
             markScheme: [
               "R_p = (6 × 3)/(6 + 3) (1 mark)",
               "R_p = 2 Ω (1 mark)",
@@ -1696,7 +1696,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             hints: [
               "Find R_p; then R_T; then I",
               "V_R1 = I × R1; V_p = V_total - V_R1",
-              "P_R2 = V_p^2/R2 — use the pd across the parallel combination"
+              "P_R2 = V_p²/R2 — use the pd across the parallel combination"
             ],
             solutions: [
               {
@@ -1707,7 +1707,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                   "I_total = 18/4 = 4.5 A",
                   "V_R1 = 4.5 × 2 = 9 V",
                   "V_p = 18 - 9 = 9 V",
-                  "P_R2 = V_p^2/R2 = 81/6 = 13.5 W"
+                  "P_R2 = V_p²/R2 = 81/6 = 13.5 W"
                 ]
               }
             ],
@@ -1724,10 +1724,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-01",
             question: "State the three forms of the power formula for an electrical component.",
             marks: 2,
-            modelAnswer: "P = IV; P = I² × R; P = V^2/R.",
+            modelAnswer: "P = IV; P = I² × R; P = V²/R.",
             markScheme: [
               "P = IV (1 mark)",
-              "P = I² × R AND P = V^2/R (1 mark)"
+              "P = I² × R AND P = V²/R (1 mark)"
             ],
             commonError: "Writing P = V/I — this is not a power formula; that expression equals resistance.",
             difficulty: "warmup",
@@ -1765,7 +1765,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-04",
             question: "An electric heater has a resistance of 23 Ω and is connected to the 230 V mains supply. (a) Calculate the current through the heater. [2] (b) Calculate the power of the heater. [1] (c) The heater is used for 2.5 hours. Calculate the energy transferred in kWh and joules. [2]",
             marks: 5,
-            modelAnswer: "(a) I = V/R = 230/23 = 10 A. (b) P = IV = 10 × 230 = 2300 W = 2.3 kW. (Or P = V^2/R = 230^2/23 = 52900/23 = 2300 W.) (c) E = 2.3 kW × 2.5 h = 5.75 kWh. In joules: 5.75 × 3.6 × 10⁶ = 2.07 × 10⁷ J.",
+            modelAnswer: "(a) I = V/R = 230/23 = 10 A. (b) P = IV = 10 × 230 = 2300 W = 2.3 kW. (Or P = V²/R = 230²/23 = 52900/23 = 2300 W.) (c) E = 2.3 kW × 2.5 h = 5.75 kWh. In joules: 5.75 × 3.6 × 10⁶ = 2.07 × 10⁷ J.",
             markScheme: [
               "I = V/R (1 mark)",
               "I = 10 A (1 mark)",
@@ -1776,9 +1776,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             commonError: "Computing P = I² × R = 100 × 23 = 2300 W correctly but then stating kWh incorrectly by not dividing by 1000.",
             difficulty: "core",
             hints: [
-              "I = V/R; then P = IV or P = V^2/R",
+              "I = V/R; then P = IV or P = V²/R",
               "E in kWh = P(kW) × t(h)",
-              "E in joules = kWh x 3.6 × 10⁶"
+              "E in joules = kWh × 3.6 × 10⁶"
             ],
             solutions: [
               {
@@ -1797,12 +1797,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-05",
             question: "A student uses a 900 W microwave for 5 minutes and a 1500 W kettle for 3 minutes each day for 20 days. Electricity costs $0.28 per kWh. Calculate (a) the energy used by each appliance in kWh over 20 days [3] and (b) the total cost [2].",
             marks: 5,
-            modelAnswer: "(a) Microwave: E = 0.9 kW × (5/60) h × 20 = 1.5 kWh. Kettle: E = 1.5 kW × (3/60) h × 20 = 1.5 kWh. (b) Total E = 1.5 + 1.5 = 3.0 kWh. Cost = 3.0 x $0.28 = $0.84.",
+            modelAnswer: "(a) Microwave: E = 0.9 kW × (5/60) h × 20 = 1.5 kWh. Kettle: E = 1.5 kW × (3/60) h × 20 = 1.5 kWh. (b) Total E = 1.5 + 1.5 = 3.0 kWh. Cost = 3.0 × $0.28 = $0.84.",
             markScheme: [
               "Time converted from minutes to hours, e.g. 5/60 h per day (or 100 min = 1.67 h over 20 days) (1 mark)",
               "Microwave energy = 1.5 kWh (1 mark)",
               "Kettle energy = 1.5 kWh (1 mark)",
-              "Total = 3.0 kWh (or the cost of each appliance = 1.5 x $0.28 = $0.42) (1 mark)",
+              "Total = 3.0 kWh (or the cost of each appliance = 1.5 × $0.28 = $0.42) (1 mark)",
               "Cost = $0.84 (1 mark)"
             ],
             commonError: "Using minutes instead of hours: getting 0.9 × 5 × 20 = 90 kWh (factor of 60 error).",
@@ -1829,9 +1829,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-06",
             question: "A 12 V battery is connected to a resistor of 8 Ω. (a) Calculate the power dissipated. [2] (b) Calculate the energy transferred in 5 minutes. [2]",
             marks: 4,
-            modelAnswer: "(a) P = V^2/R = 144/8 = 18 W. (Or: I = 12/8 = 1.5 A; P = IV = 1.5 × 12 = 18 W.) (b) E = Pt = 18 × (5 × 60) = 18 × 300 = 5400 J.",
+            modelAnswer: "(a) P = V²/R = 144/8 = 18 W. (Or: I = 12/8 = 1.5 A; P = IV = 1.5 × 12 = 18 W.) (b) E = Pt = 18 × (5 × 60) = 18 × 300 = 5400 J.",
             markScheme: [
-              "P = V^2/R, or P = IV or P = I² × R with I = 12/8 = 1.5 A found first (1 mark)",
+              "P = V²/R, or P = IV or P = I² × R with I = 12/8 = 1.5 A found first (1 mark)",
               "P = 18 W (1 mark)",
               "E = Pt with t in seconds (1 mark)",
               "E = 5400 J (1 mark)"
@@ -1839,14 +1839,14 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             commonError: "Using t = 5 minutes as 5 s instead of 300 s.",
             difficulty: "core",
             hints: [
-              "P = V^2/R (no need to find I first)",
+              "P = V²/R (no need to find I first)",
               "E = Pt — convert 5 minutes to seconds"
             ],
             solutions: [
               {
                 label: "Method",
                 steps: [
-                  "P = V^2/R = 144/8 = 18 W",
+                  "P = V²/R = 144/8 = 18 W",
                   "t = 5 × 60 = 300 s",
                   "E = Pt = 18 × 300 = 5400 J"
                 ]
@@ -1919,13 +1919,13 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-09",
             question: "A household uses the following appliances daily: a 2.5 kW tumble dryer for 45 minutes, a 1.8 kW dishwasher for 1.5 hours, and six 8 W LED lamps for 4 hours. Electricity costs $0.30 per kWh. (a) Calculate the daily energy consumption in kWh. [3] (b) Calculate the monthly cost (30 days). [2] (c) Suggest one way the household could reduce its electricity bill. [1]",
             marks: 6,
-            modelAnswer: "(a) Dryer: 2.5 × (45/60) = 2.5 × 0.75 = 1.875 kWh. Dishwasher: 1.8 × 1.5 = 2.7 kWh. LEDs: (6 × 0.008) × 4 = 0.048 × 4 = 0.192 kWh. Daily total = 1.875 + 2.7 + 0.192 = 4.767 kWh. (b) Monthly energy = 4.767 × 30 = 143.0 kWh. Cost = 143.0 x $0.30 = $42.90. (c) Any one of: use the dryer less / only run the dishwasher when full / switch to lower-wattage lights / reduce dryer time.",
+            modelAnswer: "(a) Dryer: 2.5 × (45/60) = 2.5 × 0.75 = 1.875 kWh. Dishwasher: 1.8 × 1.5 = 2.7 kWh. LEDs: (6 × 0.008) × 4 = 0.048 × 4 = 0.192 kWh. Daily total = 1.875 + 2.7 + 0.192 = 4.767 kWh. (b) Monthly energy = 4.767 × 30 = 143.0 kWh. Cost = 143.0 × $0.30 = $42.90. (c) Any one of: use the dryer less / only run the dishwasher when full / switch to lower-wattage lights / reduce dryer time.",
             markScheme: [
               "Dryer: 2.5 × 0.75 = 1.875 kWh (1 mark)",
               "Dishwasher: 1.8 × 1.5 = 2.7 kWh (1 mark)",
               "LEDs: 6 × 0.008 × 4 = 0.192 kWh and daily total = 4.767 kWh (1 mark)",
-              "Monthly energy = 4.767 × 30 = 143.0 kWh, or daily cost = 4.767 x $0.30 = $1.43 (1 mark)",
-              "Monthly cost = 143.0 x $0.30 = $42.90 (1 mark)",
+              "Monthly energy = 4.767 × 30 = 143.0 kWh, or daily cost = 4.767 × $0.30 = $1.43 (1 mark)",
+              "Monthly cost = 143.0 × $0.30 = $42.90 (1 mark)",
               "One sensible energy-saving suggestion (e.g. use dryer less / full dishwasher loads / lower-wattage lights) (1 mark)"
             ],
             commonError: "Not converting LED power from W to kW before using E = P(kW) × t(h).",
@@ -1944,7 +1944,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                   "LEDs: 6 × 0.008 kW × 4 = 0.192 kWh/day",
                   "Daily = 4.767 kWh",
                   "Monthly = 4.767 × 30 = 143.01 kWh",
-                  "Cost = 143.01 x $0.30 = $42.90"
+                  "Cost = 143.01 × $0.30 = $42.90"
                 ]
               }
             ],
@@ -1954,12 +1954,12 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq3-10",
             question: "A 230 V, 60 W incandescent lamp and a 230 V, 12 W LED lamp give roughly the same light output. Both are used 5 hours per day for a year (365 days). Electricity costs $0.25 per kWh. (a) Calculate the annual energy used by each lamp in kWh. [2] (b) Calculate the annual saving in electricity cost by using the LED. [2] (c) The LED costs $12 to buy; the incandescent lamp costs $1. How long (to the nearest month) will it take for the LED to pay for itself in energy savings? [2]",
             marks: 6,
-            modelAnswer: "(a) Incandescent: 0.06 kW × 5 h × 365 = 109.5 kWh. LED: 0.012 kW × 5 h × 365 = 21.9 kWh. (b) Energy saving = 109.5 - 21.9 = 87.6 kWh/year. Cost saving = 87.6 x $0.25 = $21.90/year. (c) Extra cost of LED = $12 - $1 = $11. Time to pay back = $11 / $21.90 per year = 0.502 years, approximately 6 months.",
+            modelAnswer: "(a) Incandescent: 0.06 kW × 5 h × 365 = 109.5 kWh. LED: 0.012 kW × 5 h × 365 = 21.9 kWh. (b) Energy saving = 109.5 - 21.9 = 87.6 kWh/year. Cost saving = 87.6 × $0.25 = $21.90/year. (c) Extra cost of LED = $12 - $1 = $11. Time to pay back = $11 / $21.90 per year = 0.502 years, approximately 6 months.",
             markScheme: [
               "Incandescent annual energy: 0.06 × 5 × 365 = 109.5 kWh (1 mark)",
               "LED annual energy: 0.012 × 5 × 365 = 21.9 kWh (1 mark)",
               "Annual energy saving = 109.5 - 21.9 = 87.6 kWh, or the two yearly costs $27.38 and $5.48 (1 mark)",
-              "Annual cost saving = 87.6 x $0.25 = $21.90 (1 mark)",
+              "Annual cost saving = 87.6 × $0.25 = $21.90 (1 mark)",
               "Extra purchase cost of LED = $12 - $1 = $11 (1 mark)",
               "Payback time = $11 / $21.90 = 0.502 years / approximately 6 months (1 mark)"
             ],
@@ -2041,7 +2041,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "R proportional to L / resistance proportional to length stated or shown (1 mark)",
               "Evidence: constant R/L ratio = 7 Ω/m / doubling length doubles R (1 mark)",
               "R = 5.6 Ω (1 mark)",
-              "Diameter doubled gives CSA x 4, so R / 4 (1 mark)",
+              "Diameter doubled gives CSA × 4, so R / 4 (1 mark)",
               "R = 0.7 Ω (1 mark)"
             ],
             commonError: "Doubling diameter and saying area doubles — area goes as d², so doubling d quadruples area.",
@@ -2057,7 +2057,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                 steps: [
                   "R/L = 1.4/0.20 = 7 Ω/m (constant, so R is proportional to L)",
                   "R at 0.80 m = 7 × 0.80 = 5.6 Ω",
-                  "Diameter doubled gives area x 4, so R = 2.8/4 = 0.7 Ω"
+                  "Diameter doubled gives area × 4, so R = 2.8/4 = 0.7 Ω"
                 ]
               }
             ],
@@ -2198,9 +2198,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq4-10",
-            question: "A 230 V mains supply powers a circuit: a 10 Ω resistor X in series with the supply, and a 40 Ω resistor Y in parallel with a 60 Ω resistor Z (this parallel pair in series with X). (a) Calculate R_YZ. [2] (b) Calculate total resistance. [1] (c) Calculate total current. [1] (d) Calculate the pd across X. [1] (e) Calculate the pd across Y. [1] (f) Calculate the total power dissipated. [1] (g) A student says 'the power in Y equals V_supply^2/R_Y'. Identify the error and give the correct approach. [1]",
+            question: "A 230 V mains supply powers a circuit: a 10 Ω resistor X in series with the supply, and a 40 Ω resistor Y in parallel with a 60 Ω resistor Z (this parallel pair in series with X). (a) Calculate R_YZ. [2] (b) Calculate total resistance. [1] (c) Calculate total current. [1] (d) Calculate the pd across X. [1] (e) Calculate the pd across Y. [1] (f) Calculate the total power dissipated. [1] (g) A student says 'the power in Y equals V_supply²/R_Y'. Identify the error and give the correct approach. [1]",
             marks: 8,
-            modelAnswer: "(a) R_YZ = (40 × 60)/(40 + 60) = 2400/100 = 24 Ω. (b) R_T = 10 + 24 = 34 Ω. (c) I = 230/34 = 6.76 A. (d) V_X = I × R_X = 6.76 × 10 = 67.6 V. (e) V_YZ = 230 - 67.6 = 162.4 V. (f) P_total = V × I = 230 × 6.76 = 1555 W. (g) Error: the student used the full supply voltage (230 V) rather than the pd across Y (162.4 V). Correct value: P_Y = V_YZ^2/R_Y = (162.4)^2/40 = 26374/40 = 659 W.",
+            modelAnswer: "(a) R_YZ = (40 × 60)/(40 + 60) = 2400/100 = 24 Ω. (b) R_T = 10 + 24 = 34 Ω. (c) I = 230/34 = 6.76 A. (d) V_X = I × R_X = 6.76 × 10 = 67.6 V. (e) V_YZ = 230 - 67.6 = 162.4 V. (f) P_total = V × I = 230 × 6.76 = 1555 W. (g) Error: the student used the full supply voltage (230 V) rather than the pd across Y (162.4 V). Correct value: P_Y = V_YZ²/R_Y = 162.4²/40 = 26374/40 = 659 W.",
             markScheme: [
               "R_YZ = (40 × 60)/100 (1 mark)",
               "R_YZ = 24 Ω (1 mark)",
@@ -2228,7 +2228,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                   "V_X = 6.765 × 10 = 67.65 V",
                   "V_YZ = 230 - 67.65 = 162.35 V",
                   "P_total = 230 × 6.765 = 1556 W",
-                  "P_Y = 162.35^2/40 = 26358/40 = 659 W (not 230^2/40 = 1322.5 W as student's error gives)"
+                  "P_Y = 162.35²/40 = 26358/40 = 659 W (not 230²/40 = 1322.5 W as student's error gives)"
                 ]
               }
             ],

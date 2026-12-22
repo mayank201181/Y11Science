@@ -43,7 +43,7 @@ export const extras: TopicExtras = {
       materials: [
         "1 peanut (or small piece of cracker/crisp)",
         "Metal tin lid or small aluminium dish",
-        "100 ml of water in a small metal or heat-proof container",
+        "100 ml of water in a small metal or heat-proof container, standing on a firm, fireproof support (such as a tripod or a metal rack) with room for the peanut underneath",
         "Thermometer",
         "Long barbecue match or taper",
         "Tongs or a pin pushed through a cork to hold the food",

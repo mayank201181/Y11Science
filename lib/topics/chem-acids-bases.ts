@@ -275,9 +275,9 @@ export const chemAcidsBases: Topic = {
 
       discovery: {
         problem:
-          "A student heats 2.50 g of blue hydrated copper(II) sulfate crystals strongly until the solid turns completely white, and is left with 1.60 g. The white solid weighs less — but no copper or sulfate has been lost. Where did the missing 0.90 g go, and what does this tell you about the original crystals?",
+          "A student heats 2.50 g of blue hydrated copper(II) sulfate crystals gently until the solid is completely white and its mass stops changing, and is left with 1.60 g. The white solid weighs less — but no copper or sulfate has been lost. Where did the missing 0.90 g go, and what does this tell you about the original crystals?",
         idea:
-          "The missing 0.90 g escaped as water vapour — it was the water of crystallisation held inside the crystal lattice. The blue crystals were hydrated (CuSO₄·5H₂O); driving off the water leaves white anhydrous CuSO₄. Working with moles: 0.90 g water ÷ 18 = 0.050 mol H₂O, and 1.60 g CuSO₄ ÷ 160 = 0.010 mol CuSO₄, a ratio of 5:1 — confirming the formula CuSO₄·5H₂O.",
+          "The missing 0.90 g escaped as water vapour — it was the water of crystallisation held inside the crystal lattice. The blue crystals were hydrated (CuSO₄·5H₂O); driving off the water leaves white anhydrous CuSO₄. Working with moles: 0.90 g water ÷ 18 = 0.050 mol H₂O, and 1.60 g CuSO₄ ÷ 159.5 = 0.010 mol CuSO₄ (Mr = 63.5 + 32 + 4 × 16), a ratio of 5:1 — confirming the formula CuSO₄·5H₂O.",
       },
 
       thinkDeeper:
@@ -492,7 +492,7 @@ export const chemAcidsBases: Topic = {
           "Excess CuO ensures all acid reacts / prevents acid contamination of salt [1]",
           "Filter to remove excess CuO / residue [1]",
           "Evaporate/heat filtrate until crystals start to form / allow to cool to crystallise [1]",
-          "Filter off the crystals and dry them between filter papers or in a warm (not hot) oven; washing them is not needed for this mark [1]",
+          "Dry the crystals with filter paper / in a warm oven / at a low temperature (a hot oven loses this mark) [1]",
         ],
         commonError: "Using excess acid instead of excess copper(II) oxide: leftover acid cannot be filtered off, so it contaminates the salt. A common omission is not explaining WHY excess solid is used (to consume all the acid). Heating the filtrate to dryness is another: it leaves white anhydrous powder instead of blue crystals.",
         difficulty: "core",
@@ -1898,18 +1898,12 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bq4-03",
-            question: "A 0.200 mol/dm³ solution of sodium hydroxide is titrated with hydrochloric acid. 25.0 cm³ of the alkali requires 20.0 cm³ of the acid for neutralisation (NaOH + HCl → NaCl + H₂O). (a) Calculate the concentration of the hydrochloric acid. [3] (b) This titrated solution still contains indicator. Describe how you would go on to make pure, dry sodium chloride crystals. [2]",
-            marks: 5,
+            question: "A 0.200 mol/dm³ solution of sodium hydroxide is titrated with hydrochloric acid. 25.0 cm³ of the alkali requires 20.0 cm³ of the acid for neutralisation (NaOH + HCl → NaCl + H₂O). (a) Calculate the concentration of the hydrochloric acid. [3] (b) This titrated solution still contains indicator. Describe how you would go on to make pure, dry sodium chloride crystals. [3]",
+            marks: 6,
             modelAnswer:
-              "(a) Moles of NaOH = 0.200 × (25.0 / 1000) = 0.00500 mol. Ratio NaOH:HCl = 1:1, so moles of HCl = 0.00500 mol. Concentration of HCl = 0.00500 / (20.0 / 1000) = 0.250 mol/dm³.\n\n(b) Repeat the titration using the same exact volumes but without indicator (so the salt is not contaminated), then evaporate the resulting solution gently to the point of crystallisation, allow it to cool and crystallise, and dry the crystals.",
-            markScheme: [
-              "(a) Moles NaOH = 0.200 × 0.0250 = 0.00500 mol (1)",
-              "(a) Moles HCl = 0.00500 mol (1:1 ratio) (1)",
-              "(a) Concentration HCl = 0.00500 / 0.0200 = 0.250 mol/dm³ (1)",
-              "(b) Repeat with the same volumes but no indicator, so that the salt is not contaminated (1)",
-              "(b) Evaporate to the point of crystallisation / heat until crystals form, leave to cool, then dry (1)",
-            ],
-            commonError: "Forgetting to convert cm³ to dm³, or not explaining why the final run omits the indicator.",
+              "(a) Moles of NaOH = 0.200 × (25.0 / 1000) = 0.00500 mol. Ratio NaOH:HCl = 1:1, so moles of HCl = 0.00500 mol. Concentration of HCl = 0.00500 / (20.0 / 1000) = 0.250 mol/dm³.\n\n(b) Repeat with the same volumes of acid and alkali but without indicator, so that the salt is not contaminated. Heat the solution to evaporate some of the water until crystals start to form, leave it to cool and crystallise, then filter off the crystals and dry them between filter papers or in a warm oven.",
+            markScheme: ["(a) Moles NaOH = 0.200 × 0.0250 = 0.00500 mol (1)","(a) Moles HCl = 0.00500 mol (1:1 ratio) (1)","(a) Concentration HCl = 0.00500 / 0.0200 = 0.250 mol/dm³ (1)","(b) Repeat with the same volumes of acid and alkali but no indicator (or remove the indicator with activated charcoal and filter it off) (1)","(b) Heat to evaporate some of the water until crystals start to form (then leave to cool), or leave the water to evaporate slowly (1)","(b) Dry the crystals, e.g. with filter paper or in a warm oven (1)"],
+            commonError: "Forgetting to convert cm³ to dm³, or crystallising the titrated solution itself, which leaves the indicator in the salt.",
             difficulty: "challenge",
             hints: [
               "Find moles of NaOH (concentration × volume in dm³).",

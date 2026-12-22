@@ -229,7 +229,7 @@ Moments are clockwise (CW) or anticlockwise (ACW). For a beam to be **balanced**
         idea: "Person's weight = 60 × 10 = 600 N; ACW moment = 600 × 1.5 = 900 N m. Friend's weight = 45 × 10 = 450 N. For balance: 450 × d = 900 → d = 2.0 m. The lighter person sits further from the pivot.",
       },
       whyItWorks: "The principle of moments follows from Newton's second law applied to rotation. When the net torque (rotational force) about any pivot is zero, the angular acceleration is zero — the beam does not rotate. It is not a separate law; it is N2L for rotation.",
-      thinkDeeper: "A racing car has its left and right wheels set very wide apart and a low centre of mass. Imagine standing it sideways on a steeper and steeper slope: tipping occurs when the centre of mass passes directly over the outermost wheel. This is why formula cars almost never roll, but tall SUVs can.",
+      thinkDeeper: "A racing car has a low centre of mass, and its left and right wheels are set very wide apart. Imagine standing it sideways on a slope that gets steeper and steeper: it starts to tip when its centre of mass is directly above the wheels on the downhill side. This is why formula cars almost never roll, but tall SUVs can.",
       strategies: ["always confirm the pivot point before calculating distances", "convert weights using W = mg before computing moments"],
     },
 
@@ -2505,7 +2505,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
               "Pressure on the base uses p = ρgh with h = 1.2 m.",
               "Force = pressure × base area.",
               "For a floating object, how do upthrust and weight compare?",
-              "State that the barge is in equilibrium.",
+              "State that the barge is in equilibrium. For the second assumption, think about its sides: would the water push up on them too?",
             ],
             strategy: "p = ρgh, then F = pA; floating equilibrium gives weight = upthrust",
             solutions: [

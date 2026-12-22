@@ -215,7 +215,7 @@ export const physEnergy: Topic = {
     {
       heading: "Non-Renewable Energy Resources",
       body:
-        "**Fossil fuels** (coal, oil, natural gas) and **nuclear fuel** (uranium, plutonium) are non-renewable — " +
+        "**Fossil fuels** (coal, oil, natural gas) and **nuclear fuel** (uranium, and plutonium made from it) are non-renewable — " +
         "they cannot be replenished on a human timescale.\n\n" +
         "**How fossil-fuel power stations generate electricity:**\n\n" +
         "1. Fuel is burned → releases thermal energy (chemical store → internal store).\n" +
@@ -246,13 +246,13 @@ export const physEnergy: Topic = {
       body:
         "Renewable resources are naturally replenished, and most produce little or no CO₂ during operation (burning biofuel is the exception).\n\n" +
         "**Solar:** Photovoltaic cells convert light → electricity directly; solar thermal panels heat water. " +
-        "Advantage: no fuel cost, low maintenance. Disadvantage: only works in daylight, needs storage.\n\n" +
-        "**Wind:** Wind drives turbines → generators. Advantage: no fuel cost. Disadvantage: unreliable, noisy, visual impact.\n\n" +
+        "Advantage: no CO₂ released while generating, needs no fuel, low maintenance. Disadvantage: only works in daylight, needs storage.\n\n" +
+        "**Wind:** Wind drives turbines → generators. Advantage: no CO₂ released while generating, needs no fuel. Disadvantage: unreliable, noisy, visual impact.\n\n" +
         "**Hydroelectric:** Water stored in a reservoir falls through turbines. Advantage: very reliable, can respond quickly to demand, no CO₂ from burning fuel. " +
         "Disadvantage: requires suitable geography, large land flooding.\n\n" +
         "**Geothermal:** Hot underground rocks heat water → steam → turbines. Reliable. Limited to geologically active regions.\n\n" +
         "**Tidal:** Tidal barrage or turbines harness tidal flow. Reliable (tides are predictable). Disadvantages: can harm wildlife habitats, output varies with the tide, few suitable sites, high construction cost.\n\n" +
-        "**Wave:** Floating devices convert wave motion → electricity. Variable output.\n\n" +
+        "**Wave:** Floating devices convert wave motion → electricity. Advantage: no CO₂ released while generating. Disadvantage: variable output.\n\n" +
         "**Biofuel:** Burning biological material (wood, plant oils, biogas). Arguably carbon-neutral if replanted. " +
         "Disadvantage: land use, and burning it does release CO₂.\n\n" +
         "**The Sun as ultimate source:** Most renewables (solar, wind, wave, hydroelectric) depend ultimately on " +
@@ -1263,7 +1263,7 @@ export const physEnergy: Topic = {
               "Ek = ½mv² with values substituted (1 mark)",
               "= 108 000 J / 108 kJ (1 mark)",
               "Factor of 4 (1 mark)",
-              "Because Ek ∝ v² and speed doubled, so 2² = 4 / new Ek = 432 000 J, which is 4 × 108 000 J (1 mark)",
+              "Because Ek ∝ v² and speed doubled, so 2² = 4, or new Ek = 432 000 J, which is 4 × 108 000 J (1 mark)",
             ],
             commonError: "Thinking that doubling the speed doubles the KE — KE depends on v², so it quadruples.",
             guideRef: "Conservation of Energy and Key Equations",
@@ -1342,7 +1342,7 @@ export const physEnergy: Topic = {
               "Ek = ½mv² substituted (1 mark)",
               "= 24.3 J (1 mark)",
               "GPE at top = KE at launch / mgh = 24.3 (1 mark)",
-              "6h = 24.3 rearranged / h = v²/(2g) = 81/20 used (1 mark)",
+              "6h = 24.3 rearranged, or h = v²/(2g) = 81/20 used (1 mark)",
               "h = 4.05 m / 4.1 m (1 mark)",
             ],
             commonError: "Using the mass inconsistently — note the m cancels overall, so h = v²/(2g) = 81/20 = 4.05 m also works.",
@@ -1502,8 +1502,8 @@ export const physEnergy: Topic = {
             markScheme: [
               "Ek = ½mv² substituted (1 mark)",
               "= 0.5 J (1 mark)",
-              "Work done by friction = KE = F × d / a = 2.5 m/s² from v² = u² + 2as (1 mark)",
-              "F = 0.5 / 0.80 / F = ma = 0.25 × 2.5 (1 mark)",
+              "Work done by friction = KE = F × d, or a = 2.5 m/s² from v² = u² + 2as (1 mark)",
+              "F = 0.5 / 0.80, or F = ma = 0.25 × 2.5 (1 mark)",
               "F = 0.63 N (allow 0.625 N) (1 mark)",
             ],
             commonError: "Forgetting to convert 250 g to 0.25 kg, giving a KE 1000 times too large.",
@@ -1652,8 +1652,8 @@ export const physEnergy: Topic = {
               "Useful power = Fv = 250 × 0.40 = 100 W. (Or: in 1 s the load rises 0.40 m, so GPE gained = 25 × 10 × 0.40 = 100 J each second = 100 W.)\n\n" +
               "(b) Efficiency = (useful/total) × 100% = (100/150) × 100% = 66.7% (≈ 67%).",
             markScheme: [
-              "Weight = mg = 250 N / GPE gained each second = mgh = 25 × 10 × 0.40 (1 mark)",
-              "P = Fv = 250 × 0.40 / power = energy ÷ time = 100 J ÷ 1 s (1 mark)",
+              "Weight = mg = 250 N, or GPE gained each second = mgh = 25 × 10 × 0.40 (1 mark)",
+              "P = Fv = 250 × 0.40, or power = energy ÷ time = 100 J ÷ 1 s (1 mark)",
               "Useful power = 100 W (1 mark)",
               "Efficiency = (100/150) × 100% (1 mark)",
               "= 67% (allow 66.7%) (1 mark)",
@@ -2136,7 +2136,7 @@ export const physEnergy: Topic = {
               "Efficiency = (1.5/8.0) × 100% (1 mark)",
               "= 18.75% ≈ 19% (1 mark)",
               "Energy = 1.5 × 6.0 = 9.0 kWh (1 mark)",
-              "Uses 1 kWh = 3.6 × 10⁶ J / 1500 W × 21 600 s (1 mark)",
+              "Uses 1 kWh = 3.6 × 10⁶ J, or 1500 W × 21 600 s (1 mark)",
               "= 3.24 × 10⁷ J (1 mark)",
             ],
             commonError: "Forgetting that 1 kWh = 3.6 × 10⁶ J (not 3600 J) when converting to joules.",
@@ -2324,8 +2324,8 @@ export const physEnergy: Topic = {
             markScheme: [
               "Ek = ½ × 0.020 × 400² (1 mark)",
               "= 1600 J (1 mark)",
-              "Work done = KE = F × d / a = 500 000 m/s² from v² = u² + 2as (1 mark)",
-              "F = 1600 / 0.16 / F = ma = 0.020 × 500 000 (1 mark)",
+              "Work done = KE = F × d, or a = 500 000 m/s² from v² = u² + 2as (1 mark)",
+              "F = 1600 / 0.16, or F = ma = 0.020 × 500 000 (1 mark)",
               "F = 10 000 N (1 mark)",
             ],
             commonError: "Errors squaring 400 (400² = 160 000, not 1600) or using the wrong distance.",
@@ -2443,9 +2443,9 @@ export const physEnergy: Topic = {
               "Setting GPE = KE: mgh = 2430 → 60 × 10 × h = 2430 → 600h = 2430 → h = 4.05 m.\n\n" +
               "(b) In practice some energy is dissipated (e.g. to heat/sound), and the vaulter still has some kinetic energy moving over the bar, so the centre of mass rises by less than 4.05 m.",
             markScheme: [
-              "KE = ½ × 60 × 9.0² / ½mv² = mgh with m cancelled (1 mark)",
-              "= 2430 J / v² = 81 (1 mark)",
-              "mgh = 2430 → 600h = 2430 / h = v²/(2g) = 81/20 (1 mark)",
+              "KE = ½ × 60 × 9.0², or ½mv² = mgh with m cancelled (1 mark)",
+              "= 2430 J, or v² = 81 (1 mark)",
+              "mgh = 2430 → 600h = 2430, or h = v²/(2g) = 81/20 (1 mark)",
               "h = 4.05 m (allow 4.1 m) (1 mark)",
               "Energy dissipated / not all KE converted, so lower in practice (1 mark)",
             ],
@@ -2485,7 +2485,7 @@ export const physEnergy: Topic = {
               "Mechanical power = 0.35 × 90 = 31.5 kW (1 mark)",
               "Electrical power = 0.90 × 31.5 (1 mark)",
               "= 28.35 kW / 28.4 kW (1 mark)",
-              "Overall efficiency = 0.35 × 0.90 / 28.35 ÷ 90 (1 mark)",
+              "Overall efficiency = 0.35 × 0.90, or 28.35 ÷ 90 (1 mark)",
               "= 0.315 = 31.5% (1 mark)",
             ],
             commonError: "Adding the efficiencies or averaging them instead of multiplying the decimals.",
@@ -2568,7 +2568,7 @@ export const physEnergy: Topic = {
               "GPE before drop = 6.0 J (1 mark)",
               "Height after first bounce = 0.64 × 2.0 (1 mark)",
               "Height after first bounce = 1.28 m (1 mark)",
-              "GPE after first bounce = 0.30 × 10 × 1.28 = 3.84 J / 36% of 6.0 J is dissipated (1 mark)",
+              "GPE after first bounce = 0.30 × 10 × 1.28 = 3.84 J, or 36% of 6.0 J is dissipated (1 mark)",
               "Energy dissipated = 6.0 − 3.84 = 2.16 J (1 mark)",
             ],
             commonError: "Taking 64% of the energy and 64% of the height as different things — since GPE ∝ h, the GPE after the bounce is also 64% of 6.0 J = 3.84 J.",

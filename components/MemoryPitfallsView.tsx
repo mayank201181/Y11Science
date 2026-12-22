@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import type { Topic } from "@/lib/types";
 import { getMemoryVault } from "@/lib/memoryPitfalls";
+import { Inline } from "./Markdown";
 
 /** Safely render inline <strong> and <em> markup from memoryPitfalls strings as React nodes. */
 export function renderPitfallRichText(raw: string): React.ReactNode {
@@ -12,18 +13,18 @@ export function renderPitfallRichText(raw: string): React.ReactNode {
     if (tok.startsWith("<strong>") && tok.endsWith("</strong>")) {
       return (
         <strong key={i} className="font-extrabold text-ink">
-          {tok.slice(8, -9)}
+          <Inline text={tok.slice(8, -9)} />
         </strong>
       );
     }
     if (tok.startsWith("<em>") && tok.endsWith("</em>")) {
       return (
         <em key={i} className="italic">
-          {tok.slice(4, -5)}
+          <Inline text={tok.slice(4, -5)} />
         </em>
       );
     }
-    return <React.Fragment key={i}>{tok}</React.Fragment>;
+    return <React.Fragment key={i}><Inline text={tok} /></React.Fragment>;
   });
 }
 

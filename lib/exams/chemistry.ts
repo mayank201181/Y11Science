@@ -1988,8 +1988,8 @@ export const chemistryExam: ComprehensiveExam = {
             "(a) balanced equation [1]",
             "(b) add excess MgCO₃ to acid (ensures acid used up) [1]",
             "(b) filter off excess solid [1]",
-            "(b) heat the filtrate to evaporate some of the water (until crystals start to form), then leave it to cool [1]",
-            "(b) filter off the crystals and dry them, e.g. with filter paper or in a warm oven [1]",
+            "(b) heat the filtrate to evaporate some of the water / until crystals start to form [1]",
+            "(b) leave it to cool so that crystals form, filter them off, dry them, e.g. with filter paper or in a warm oven (any two of these three steps) [1]",
           ],
           commonError:
             "Evaporating the solution to complete dryness — this drives off the water of crystallisation, so you get a powder instead of crystals. Heat only until crystals start to form, then leave to cool, filter and dry.",
@@ -2841,7 +2841,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p2-20",
           question:
-            "(a) State two essential conditions for iron to rust. [2]\n(b) Describe two different methods of preventing iron from rusting, and explain how each works. [4]",
+            "(a) State two essential conditions for iron to rust. [2]\n(b) Describe two methods of preventing iron from rusting that work in different ways, and explain how each works. [4]",
           marks: 6,
           difficulty: "warmup",
           modelAnswer:
@@ -2904,7 +2904,7 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) None of P, Q, R are isotopes of each other: isotopes are atoms of the same element (same proton number) with different neutron numbers. P and Q have the same proton number (11) but Q is an ion (different electrons), and they have the same number of neutrons too, so they are not isotopes; R has a different proton number. (P and Q are the atom and ion of the same element, not isotopes.)\n\n(b) Q has 11 protons (so it is sodium) but only 10 electrons, meaning it has lost one electron and has a 1+ charge. Q is Na⁺.\n\n(c) P and R are NOT the same element. P has 11 protons (sodium) and R has 12 protons (magnesium); elements are defined by proton number, which differs.",
           markScheme: [
-            "(a) no, because isotopes have the same number of protons but different numbers of neutrons, and no two of these particles do [1]",
+            "(a) no, because isotopes have the same number of protons but different numbers of neutrons, and no two of these particles do (accept: no, because they all have the same number of neutrons) [1]",
             "(b) it is sodium / Na (11 protons) [1]",
             "(b) charge of 1+ (Na⁺) [1]",
             "(c) not the same element [1]",

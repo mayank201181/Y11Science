@@ -654,7 +654,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
         hints: [
           "Redshift is about wavelength change, not colour change.",
           "Think about what the Doppler effect does to wavelength when a source moves away.",
-          "If all galaxies are moving away, what must the Universe as a whole be doing?",
+          "If all distant galaxies are moving away, what must the Universe as a whole be doing?",
           "The theory with a 'beginning' ~13.8 billion years ago.",
         ],
         strategy: "Evidence → observation → conclusion → theory name.",
@@ -1004,7 +1004,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           },
           {
             id: "phys-space-bm2-09",
-            question: "Planet P orbits the Sun at four times the radius of planet Q. For circular orbits v is proportional to 1/√r. P's orbital speed compared with Q's is:",
+            question: "The orbit of planet P around the Sun has four times the radius of the orbit of planet Q. For circular orbits, orbital speed v is proportional to 1/√r, where r is the radius of the orbit. Compared with Q's orbital speed, P's is:",
             options: [
               "Twice as large",
               "Four times as large",
@@ -1581,7 +1581,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             markScheme: [
               "Satellite Y has the greater orbital radius [1]",
               "At larger radius, gravitational force is weaker (or, using v = 2πr / T: the period is 16 times longer) [1]",
-              "Weaker / smaller centripetal force available (or: but the orbit is only about 6 times longer) [1]",
+              "So less centripetal force is available (or, using v = 2πr / T: the orbit is longer by a smaller factor, about 6 times) [1]",
               "Therefore lower orbital speed [1]",
             ],
             commonError:

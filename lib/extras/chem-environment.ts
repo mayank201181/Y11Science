@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
         "Drop the shell into the acidified glass 2 and observe what happens over 10 minutes.",
       ],
       science:
-        "Red cabbage contains anthocyanin pigments that change colour across the pH scale (red in acid, purple in neutral, green/yellow in alkali). Blowing CO2 into the indicator mimics how CO2 dissolves in rainwater and ocean water to form carbonic acid (H2O + CO2 → H2CO3), lowering the pH — this is how ocean acidification works, and why even unpolluted rain is slightly acidic. (Acid rain itself is caused mainly by sulfur dioxide and nitrogen oxides, which form much stronger acids.) The shell (calcium carbonate) fizzes and slowly dissolves in the acid. This is how acid rain damages limestone buildings, and it shows why corals and shellfish struggle in more acidic sea water.",
+        "Red cabbage contains anthocyanin pigments that change colour across the pH scale (red in acid, purple in neutral, blue in weak alkali such as bicarbonate of soda, green/yellow in strong alkali). Blowing CO2 into the indicator mimics how CO2 dissolves in rainwater and ocean water to form carbonic acid (H2O + CO2 → H2CO3), lowering the pH — this is how ocean acidification works, and why even unpolluted rain is slightly acidic. (Acid rain itself is caused mainly by sulfur dioxide and nitrogen oxides, which form much stronger acids.) The shell (calcium carbonate) fizzes and slowly dissolves in the acid. This is how acid rain damages limestone buildings, and it shows why corals and shellfish struggle in more acidic sea water.",
       safety:
         "Adult supervision required when heating water. Vinegar and bicarbonate of soda are household safe. Avoid getting indicator liquid on clothes — it stains.",
     },

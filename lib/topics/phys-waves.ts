@@ -598,7 +598,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
       },
       {
         id: "phys-waves-mcq-q05",
-        question: "An object is placed 8 cm from a converging lens of focal length 12 cm. What type of image is formed?",
+        question: "Extension (beyond 4PH1): An object is placed 8 cm from a converging lens of focal length 12 cm. What type of image is formed?",
         options: [
           "Real, inverted, diminished",
           "Real, inverted, magnified",
@@ -698,18 +698,10 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
       },
       {
         id: "phys-waves-qa-q03",
-        question: "A student uses a converging lens of focal length 5 cm to examine a postage stamp placed 3 cm from the lens.\n(a) State whether the image is real or virtual, and upright or inverted. Explain why. [2]\n(b) Calculate the magnification if the image is 7.5 cm from the lens. [2]\n(c) Explain how optical fibres use total internal reflection to transmit information over long distances. [3]",
-        marks: 7,
+        question: "A student uses a converging lens of focal length 5 cm to examine a postage stamp placed 3 cm from the lens.\n(a) State whether the image is real or virtual, and upright or inverted. Explain why. [3]\n(b) Calculate the magnification if the image is 7.5 cm from the lens. [2]\n(c) Explain how optical fibres use total internal reflection to transmit information over long distances. [3]",
+        marks: 8,
         modelAnswer: "(a) Virtual and upright. The object (3 cm) is inside the focal length (5 cm), so the lens acts as a magnifying glass. Rays diverge after the lens and only appear to come from a point on the same side as the object.\n(b) Magnification = image distance / object distance = 7.5 / 3 = 2.5 (no unit)\n(c) Light enters the glass fibre and strikes the wall at an angle greater than the critical angle. Total internal reflection occurs — all light reflects back into the glass. This repeats along the entire length of the fibre, so the light (carrying the signal) travels from one end to the other with very little loss. The signal can carry data (e.g. broadband internet) encoded as pulses of light.",
-        markScheme: [
-          "Virtual and upright (1 mark)",
-          "Because the object is inside F / inside the focal length (3 cm < 5 cm) (1 mark)",
-          "Magnification = image distance / object distance = 7.5 / 3 (1 mark)",
-          "Magnification = 2.5 (no unit) (1 mark)",
-          "Light hits wall at angle greater than critical angle (1 mark)",
-          "Total internal reflection keeps light inside the fibre (1 mark)",
-          "Signal travels along fibre from one end to the other / carries data as pulses (1 mark)",
-        ],
+        markScheme: ["Virtual (1 mark)","Upright (1 mark)","Because the object is inside F / inside the focal length (3 cm < 5 cm) (1 mark)","Magnification = image distance / object distance = 7.5 / 3 (1 mark)","Magnification = 2.5 (no unit) (1 mark)","Light hits wall at angle greater than critical angle (1 mark)","Total internal reflection keeps light inside the fibre (1 mark)","Signal travels along fibre from one end to the other / carries data as pulses (1 mark)"],
         commonError: "For part (b): dividing the wrong way round (object distance ÷ image distance = 0.4), or mixing a height with a distance in the same ratio. For part (c): saying light is reflected by mirrors inside the fibre, rather than TIR.",
         guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
         difficulty: "core",
@@ -1078,7 +1070,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm3-03",
-            question: "When light passes through a narrow gap of similar width to its wavelength, it spreads out. This effect is called:",
+            question: "Extension (beyond 4PH1): When light passes through a narrow gap of similar width to its wavelength, it spreads out. This effect is called:",
             options: ["refraction", "dispersion", "diffraction", "reflection"],
             answerIndex: 2,
             explanation: "Diffraction is the spreading of waves as they pass through a gap or around an obstacle. The spreading is greatest when the gap width is comparable to the wavelength.",
@@ -1087,7 +1079,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm3-04",
-            question: "Which change to a ripple-tank experiment would produce the GREATEST amount of diffraction through a gap?",
+            question: "Extension (beyond 4PH1): Which change to a ripple-tank experiment would produce the GREATEST amount of diffraction through a gap?",
             options: [
               "A wider gap and a shorter wavelength",
               "A narrower gap and a longer wavelength",
@@ -1223,7 +1215,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         questions: [
           {
             id: "phys-waves-bm4-01",
-            question: "A converging (convex) lens is one that:",
+            question: "Extension (beyond 4PH1): A converging (convex) lens is one that:",
             options: [
               "is thinner at the centre than at the edges and causes parallel rays to diverge",
               "is thicker at the centre than at the edges and brings parallel rays to a focus",
@@ -1237,7 +1229,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-02",
-            question: "The principal focal length of a lens is the distance from the:",
+            question: "Extension (beyond 4PH1): The principal focal length of a lens is the distance from the:",
             options: [
               "object to the image",
               "optical centre of the lens to the principal focus",
@@ -1251,7 +1243,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-03",
-            question: "An image is 6 cm tall and the object is 2 cm tall. What is the magnification?",
+            question: "Extension (beyond 4PH1): An image is 6 cm tall and the object is 2 cm tall. What is the magnification?",
             options: ["0.33", "3", "4", "12"],
             answerIndex: 1,
             explanation: "Magnification = image height / object height = 6 / 2 = 3. It is a ratio and has no unit.",
@@ -1260,7 +1252,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-04",
-            question: "A converging lens acts as a magnifying glass when the object is placed:",
+            question: "Extension (beyond 4PH1): A converging lens acts as a magnifying glass when the object is placed:",
             options: [
               "further than 2F from the lens (beyond twice the focal length)",
               "at a distance of exactly 2F from the centre of the lens",
@@ -1279,7 +1271,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-05",
-            question: "An object is placed beyond 2F from a converging lens. The image is:",
+            question: "Extension (beyond 4PH1): An object is placed beyond 2F from a converging lens. The image is:",
             options: [
               "real, inverted and diminished",
               "real, upright and magnified",
@@ -1298,7 +1290,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-06",
-            question: "Which standard ray rule is correct for a converging lens?",
+            question: "Extension (beyond 4PH1): Which standard ray rule is correct for a converging lens?",
             options: [
               "A ray through the optical centre is bent toward the focus",
               "A ray parallel to the principal axis passes through F after the lens",
@@ -1326,7 +1318,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-08",
-            question: "An object 2 cm tall is placed in front of a converging lens. The magnification is 3 and the image is real. What is the height of the image?",
+            question: "Extension (beyond 4PH1): An object 2 cm tall is placed in front of a converging lens. The magnification is 3 and the image is real. What is the height of the image?",
             options: ["0.67 cm", "5 cm", "6 cm", "9 cm"],
             answerIndex: 2,
             explanation: "Magnification = image height / object height, so image height = magnification × object height = 3 × 2 = 6 cm. As the image is real it is also inverted.",
@@ -1340,7 +1332,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-09",
-            question: "An object 1.5 cm tall is 12 cm from a converging lens, and the real image forms 36 cm from the lens on the other side. What is the height of the image?",
+            question: "Extension (beyond 4PH1): An object 1.5 cm tall is 12 cm from a converging lens, and the real image forms 36 cm from the lens on the other side. What is the height of the image?",
             options: ["0.50 cm", "1.5 cm", "4.5 cm", "54 cm"],
             answerIndex: 2,
             explanation: "First find the magnification from the distances: m = image distance / object distance = 36 / 12 = 3. Then image height = m × object height = 3 × 1.5 = 4.5 cm. The image is also inverted, since it is real.",
@@ -1356,7 +1348,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bm4-10",
-            question: "A converging lens of focal length 10 cm forms a real image with a magnification of 3. Using magnification = image distance / object distance, and given the object distance is 13.3 cm, which statement is correct?",
+            question: "Extension (beyond 4PH1): A converging lens of focal length 10 cm forms a real image with a magnification of 3. Using magnification = image distance / object distance, and given the object distance is 13.3 cm, which statement is correct?",
             options: [
               "The image distance is about 40 cm and the image is real and inverted",
               "The image distance is about 4.4 cm and the image is virtual",
@@ -1534,7 +1526,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq1-07",
-            question: "(a) Describe what is meant by diffraction. [1]\n(b) Waves in a ripple tank pass through a gap. State and explain two changes that would make the diffraction MORE noticeable. [4]",
+            question: "Extension (beyond 4PH1): (a) Describe what is meant by diffraction. [1]\n(b) Waves in a ripple tank pass through a gap. State and explain two changes that would make the diffraction MORE noticeable. [4]",
             marks: 5,
             modelAnswer: "(a) Diffraction is the spreading out of waves as they pass through a gap or around the edge of an obstacle.\n(b) (1) Make the gap narrower (closer to the wavelength): the closer the gap size is to the wavelength, the more the waves spread. (2) Increase the wavelength (lower the frequency of the bar): longer wavelengths diffract more for a given gap. Either change brings the gap size and wavelength closer together, so the spreading is greater.",
             markScheme: [
@@ -2235,7 +2227,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         questions: [
           {
             id: "phys-waves-bq4-01",
-            question: "(a) Describe what a converging (convex) lens does to rays of light that are parallel to its principal axis. [1]\n(b) Define the focal length of a lens. [1]\n(c) State which has the shorter focal length: a more powerful lens or a less powerful lens. [1]",
+            question: "Extension (beyond 4PH1): (a) Describe what a converging (convex) lens does to rays of light that are parallel to its principal axis. [1]\n(b) Define the focal length of a lens. [1]\n(c) State which has the shorter focal length: a more powerful lens or a less powerful lens. [1]",
             marks: 3,
             modelAnswer: "(a) It refracts them so that they converge (meet) at the principal focus F.\n(b) The focal length is the distance from the optical centre of the lens to the principal focus.\n(c) A more powerful lens has the shorter focal length.",
             markScheme: [
@@ -2249,7 +2241,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-02",
-            question: "(a) State the three standard rays used to construct a ray diagram for a converging lens. [3]\n(b) State what is meant by a real image. [1]",
+            question: "Extension (beyond 4PH1): (a) State the three standard rays used to construct a ray diagram for a converging lens. [3]\n(b) State what is meant by a real image. [1]",
             marks: 4,
             modelAnswer: "(a) (1) A ray parallel to the principal axis, which refracts through the principal focus F on the far side. (2) A ray through the optical centre, which passes straight through undeviated. (3) A ray through the principal focus on the object side, which emerges parallel to the principal axis.\n(b) A real image is one formed where light rays actually meet (converge); it can be projected onto a screen.",
             markScheme: [
@@ -2264,7 +2256,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-03",
-            question: "An object 3.0 cm tall produces an image 9.0 cm tall in a converging lens.\n(a) Calculate the magnification. [2]\n(b) The object is 4.0 cm from the lens. Calculate the image distance, using magnification = image distance / object distance. [2]",
+            question: "Extension (beyond 4PH1): An object 3.0 cm tall produces an image 9.0 cm tall in a converging lens.\n(a) Calculate the magnification. [2]\n(b) The object is 4.0 cm from the lens. Calculate the image distance, using magnification = image distance / object distance. [2]",
             marks: 4,
             modelAnswer: "(a) Magnification = image height / object height = 9.0 / 3.0 = 3.0 (no unit).\n(b) magnification = image distance / object distance, so image distance = magnification × object distance = 3.0 × 4.0 = 12 cm.",
             markScheme: [
@@ -2293,7 +2285,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-04",
-            question: "A converging lens has a focal length of 10 cm. An object is placed 25 cm from the lens.\n(a) State whether the object is inside F, between F and 2F, or beyond 2F. [1]\n(b) Describe the nature of the image (real/virtual, upright/inverted, magnified/diminished). [3]\n(c) State one device that uses a converging lens in this way. [1]",
+            question: "Extension (beyond 4PH1): A converging lens has a focal length of 10 cm. An object is placed 25 cm from the lens.\n(a) State whether the object is inside F, between F and 2F, or beyond 2F. [1]\n(b) Describe the nature of the image (real/virtual, upright/inverted, magnified/diminished). [3]\n(c) State one device that uses a converging lens in this way. [1]",
             marks: 5,
             modelAnswer: "(a) 2F = 20 cm, so the object at 25 cm is beyond 2F.\n(b) The image is real, inverted and diminished (smaller than the object). It forms between F and 2F on the opposite side of the lens.\n(c) A camera (or the eye) forms a real, diminished, inverted image of a distant object in this way.",
             markScheme: [
@@ -2314,7 +2306,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-05",
-            question: "A magnifying glass is a converging lens of focal length 8.0 cm. A stamp is placed 5.0 cm from the lens.\n(a) State whether the image is real or virtual, and upright or inverted. Explain your reasoning. [3]\n(b) The image is found to be 13.3 cm from the lens. Calculate the magnification. [2]",
+            question: "Extension (beyond 4PH1): A magnifying glass is a converging lens of focal length 8.0 cm. A stamp is placed 5.0 cm from the lens.\n(a) State whether the image is real or virtual, and upright or inverted. Explain your reasoning. [3]\n(b) The image is found to be 13.3 cm from the lens. Calculate the magnification. [2]",
             marks: 5,
             modelAnswer: "(a) The object distance (5.0 cm) is less than the focal length (8.0 cm), so the object is inside F. The lens therefore acts as a magnifying glass and produces a virtual, upright image on the same side as the object.\n(b) Magnification = image distance / object distance = 13.3 / 5.0 = 2.66 ≈ 2.7 (no unit).",
             markScheme: [
@@ -2344,7 +2336,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-06",
-            question: "Describe an experiment to determine the focal length of a converging lens using a distant object. Include the apparatus, the method, and how the focal length is obtained. [5]",
+            question: "Extension (beyond 4PH1): Describe an experiment to determine the focal length of a converging lens using a distant object. Include the apparatus, the method, and how the focal length is obtained. [5]",
             marks: 5,
             modelAnswer: "Apparatus: the converging lens in a holder, a white screen, a metre rule, and a distant bright object such as a window or a lamp several metres away. Method: point the lens toward the distant object so that the rays arriving are effectively parallel. Move the screen on the other side of the lens until a sharp, clear image of the distant object appears on it. Measure the distance from the centre of the lens to the screen with the metre rule. Because the object is effectively at infinity, parallel rays converge at the principal focus, so this lens-to-screen distance is the focal length. Repeat and average for reliability.",
             markScheme: [
@@ -2388,7 +2380,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-08",
-            question: "An object 2.0 cm tall is placed 30 cm from a converging lens of focal length 10 cm. The real image forms 15 cm from the lens.\n(a) Calculate the magnification of the image. [2]\n(b) Calculate the height of the image. [2]\n(c) State two properties of this image other than its size. [2]",
+            question: "Extension (beyond 4PH1): An object 2.0 cm tall is placed 30 cm from a converging lens of focal length 10 cm. The real image forms 15 cm from the lens.\n(a) Calculate the magnification of the image. [2]\n(b) Calculate the height of the image. [2]\n(c) State two properties of this image other than its size. [2]",
             marks: 6,
             modelAnswer: "(a) Magnification = image distance / object distance = 15 / 30 = 0.50 (no unit).\n(b) image height = magnification × object height = 0.50 × 2.0 = 1.0 cm.\n(c) The image is real and inverted. (It is also on the opposite side of the lens from the object.)",
             markScheme: [
@@ -2420,7 +2412,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-09",
-            question: "A slide projector uses a converging lens of focal length 12 cm. A slide (the object) 2.0 cm tall is placed 16 cm from the lens, and a sharp image forms on a screen 48 cm from the lens.\n(a) State whether the slide is between F and 2F or beyond 2F, and hence predict the nature of the image. [2]\n(b) Calculate the magnification. [2]\n(c) Calculate the height of the image on the screen. [2]\n(d) Explain why the slide must be put into the projector upside down. [1]",
+            question: "Extension (beyond 4PH1): A slide projector uses a converging lens of focal length 12 cm. A slide (the object) 2.0 cm tall is placed 16 cm from the lens, and a sharp image forms on a screen 48 cm from the lens.\n(a) State whether the slide is between F and 2F or beyond 2F, and hence predict the nature of the image. [2]\n(b) Calculate the magnification. [2]\n(c) Calculate the height of the image on the screen. [2]\n(d) Explain why the slide must be put into the projector upside down. [1]",
             marks: 7,
             modelAnswer: "(a) F = 12 cm and 2F = 24 cm, so the slide at 16 cm is between F and 2F. The image is therefore real, inverted and magnified, formed beyond 2F on the far side.\n(b) Magnification = image distance / object distance = 48 / 16 = 3.0 (no unit).\n(c) image height = magnification × object height = 3.0 × 2.0 = 6.0 cm.\n(d) The lens produces an inverted image, so to make the picture appear upright on the screen the slide must be inserted upside down (and reversed), so that the inversion turns it the right way up.",
             markScheme: [
@@ -2454,7 +2446,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq4-10",
-            question: "A camera uses a converging lens of focal length 5.0 cm to photograph a tree 12 m tall standing 30 m away.\n(a) The image distance is approximately equal to the focal length (5.0 cm) because the object is very far away. Calculate the magnification. [2]\n(b) Calculate the height of the image of the tree on the sensor. [2]\n(c) State and explain the nature of the image formed on the camera sensor. [3]",
+            question: "Extension (beyond 4PH1): A camera uses a converging lens of focal length 5.0 cm to photograph a tree 12 m tall standing 30 m away.\n(a) The image distance is approximately equal to the focal length (5.0 cm) because the object is very far away. Calculate the magnification. [2]\n(b) Calculate the height of the image of the tree on the sensor. [2]\n(c) State and explain the nature of the image formed on the camera sensor. [3]",
             marks: 7,
             modelAnswer: "(a) Convert to consistent units: object distance = 30 m = 3000 cm, image distance = 5.0 cm. Magnification = image distance / object distance = 5.0 / 3000 = 1.67 × 10⁻³ (no unit).\n(b) Object height = 12 m = 1200 cm. image height = magnification × object height = 1.67 × 10⁻³ × 1200 = 2.0 cm. (Equivalently 1.67 × 10⁻³ × 12 m = 0.020 m = 2.0 cm.)\n(c) The image is real (it forms on the sensor, where the rays actually meet), inverted, and greatly diminished (the 12 m tree becomes a 2.0 cm image). A converging lens forms a real, inverted image of a distant object beyond F.",
             markScheme: [

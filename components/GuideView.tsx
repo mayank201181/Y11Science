@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { Topic, GuideSection, SvgDiagram } from "@/lib/types";
-import { Markdown } from "./Markdown";
+import { Inline, Markdown } from "./Markdown";
 import { AskAI } from "./AskAI";
 import { getExtras } from "@/lib/extras";
 import { useStore } from "@/lib/store";
@@ -11,7 +11,7 @@ function Diagram({ d }: { d: SvgDiagram }) {
   return (
     <figure className="my-3">
       <div className="diagram" dangerouslySetInnerHTML={{ __html: d.svg }} />
-      <figcaption className="text-xs text-ink-soft mt-1 text-center">{d.caption}</figcaption>
+      <figcaption className="text-xs text-ink-soft mt-1 text-center"><Inline text={d.caption} /></figcaption>
     </figure>
   );
 }
@@ -43,7 +43,7 @@ function Section({ s, topicTitle }: { s: GuideSection; topicTitle: string }) {
   return (
     <section className="card p-5">
       <div className="flex items-start justify-between gap-3">
-        <h3 className="text-lg font-black">{s.heading}</h3>
+        <h3 className="text-lg font-black"><Inline text={s.heading} /></h3>
         <button onClick={readAloud} className="chip shrink-0" title="Read aloud">
           🔊 Listen
         </button>
@@ -82,7 +82,7 @@ function Section({ s, topicTitle }: { s: GuideSection; topicTitle: string }) {
           <div className="flex flex-wrap gap-1.5">
             {s.strategies.map((st, i) => (
               <span key={i} className="chip">
-                {st}
+                <Inline text={st} />
               </span>
             ))}
           </div>
@@ -94,7 +94,7 @@ function Section({ s, topicTitle }: { s: GuideSection; topicTitle: string }) {
           <div className="text-xs font-bold text-ink-soft mb-1">Key points</div>
           <ul className="list-disc ml-5 text-sm space-y-1">
             {s.keyPoints.map((k, i) => (
-              <li key={i}>{k}</li>
+              <li key={i}><Inline text={k} /></li>
             ))}
           </ul>
         </div>
@@ -132,12 +132,12 @@ export function GuideView({
         <div className="card p-4 border-amber-500/35">
           <div className="text-sm">
             <span className="font-bold tone-amber">Hook: </span>
-            {extras.hook}
+            <Inline text={extras.hook} />
           </div>
         </div>
       )}
 
-      <p className="text-ink-soft">{topic.intro}</p>
+      <p className="text-ink-soft"><Inline text={topic.intro} /></p>
 
       <div className="grid sm:grid-cols-2 gap-3">
         {onOpenWatch && (
@@ -199,7 +199,7 @@ export function GuideView({
           <ul className="space-y-2">
             {extras.didYouKnow.map((d, i) => (
               <li key={i} className="text-sm rounded-lg bg-bg-soft border border-line p-3">
-                {d}
+                <Inline text={d} />
               </li>
             ))}
           </ul>
@@ -220,12 +220,12 @@ export function GuideView({
                   </div>
                   <ol className="list-decimal ml-5 space-y-1">
                     {ex.steps.map((st, j) => (
-                      <li key={j}>{st}</li>
+                      <li key={j}><Inline text={st} /></li>
                     ))}
                   </ol>
                   <p className="text-ink-soft">
                     <span className="font-semibold">The science: </span>
-                    {ex.science}
+                    <Inline text={ex.science} />
                   </p>
                   {ex.safety && <p className="tone-rose text-xs font-semibold">⚠️ {ex.safety}</p>}
                 </div>

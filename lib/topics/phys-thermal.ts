@@ -852,7 +852,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm1-04",
-            question: "A bimetallic strip is made of brass bonded to iron. Brass expands more than iron for the same temperature rise. When the strip is heated, it bends so that:",
+            question: "Extension (beyond 4PH1): A bimetallic strip is made of brass bonded to iron. Brass expands more than iron for the same temperature rise. When the strip is heated, it bends so that:",
             options: [
               "the brass is on the inside of the curve",
               "the brass is on the outside of the curve",
@@ -871,7 +871,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm1-05",
-            question: "Why is a small gap left between sections of a steel railway track?",
+            question: "Extension (beyond 4PH1): Why is a small gap left between sections of a steel railway track?",
             options: [
               "To let rainwater drain away from the rails",
               "To reduce the mass of steel needed",
@@ -942,7 +942,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm1-09",
-            question: "Overhead power cables are deliberately strung with some slack between pylons. The main reason is that on a cold day the cables will:",
+            question: "Extension (beyond 4PH1): Overhead power cables are deliberately strung with some slack between pylons. The main reason is that on a cold day the cables will:",
             options: [
               "expand and sag downwards, so they could touch trees or the ground below",
               "increase sharply in electrical resistance, causing excessive heating in the wires",
@@ -1554,7 +1554,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq1-04",
-            question: "A steel bridge is 200 m long. Engineers fit an expansion joint at one end to allow the bridge to lengthen in summer.\n(a) Explain, in terms of particles, why the steel bridge gets longer when its temperature rises. (3 marks)\n(b) State and explain one problem that could occur if no expansion joint were fitted. (2 marks)\n(c) Solids, liquids and gases all expand on heating. State which expands most for the same temperature rise, and briefly explain why in terms of the forces between particles. (2 marks)",
+            question: "Extension (beyond 4PH1): A steel bridge is 200 m long. Engineers fit an expansion joint at one end to allow the bridge to lengthen in summer.\n(a) Explain, in terms of particles, why the steel bridge gets longer when its temperature rises. (3 marks)\n(b) State and explain one problem that could occur if no expansion joint were fitted. (2 marks)\n(c) Solids, liquids and gases all expand on heating. State which expands most for the same temperature rise, and briefly explain why in terms of the forces between particles. (2 marks)",
             marks: 7,
             modelAnswer: "(a) When the steel is heated, its particles gain kinetic energy and vibrate with a greater amplitude about their fixed lattice positions. Because of the asymmetry of the forces between particles, the greater vibration increases the average separation between neighbouring particles. With every gap slightly larger, the whole bridge becomes longer.\n\n(b) Without an expansion joint the bridge cannot lengthen freely. In hot weather the expanding steel would be under large compressive forces and could buckle (bend or warp out of shape), damaging the structure.\n\n(c) A gas expands most. The forces between gas particles are negligible, so there is almost nothing to resist the particles moving further apart, whereas in solids and liquids strong/moderate forces resist the increase in separation.",
             markScheme: [
@@ -1598,7 +1598,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq1-06",
-            question: "(Challenge) A bimetallic strip is made by bonding a strip of brass to a strip of invar (a metal that expands very little). The strip is used in a fire alarm.\n(a) Explain why the strip bends when heated, and state which way it bends. (3 marks)\n(b) Describe how this strip can be used to complete an electrical circuit and sound an alarm bell when the temperature rises too high. (3 marks)\n(c) Suggest how the temperature at which the alarm triggers could be changed without replacing the strip. (1 mark)",
+            question: "Extension (beyond 4PH1): (Challenge) A bimetallic strip is made by bonding a strip of brass to a strip of invar (a metal that expands very little). The strip is used in a fire alarm.\n(a) Explain why the strip bends when heated, and state which way it bends. (3 marks)\n(b) Describe how this strip can be used to complete an electrical circuit and sound an alarm bell when the temperature rises too high. (3 marks)\n(c) Suggest how the temperature at which the alarm triggers could be changed without replacing the strip. (1 mark)",
             marks: 7,
             modelAnswer: "(a) When heated, both metals expand, but brass expands much more than invar for the same temperature rise. The brass side therefore becomes longer than the invar side. The strip bends towards the invar side (the brass forms the outer, longer side of the curve).\n\n(b) The bimetallic strip is placed near a fixed contact, with a small gap. As the temperature rises, the strip bends until it touches the contact, completing the electrical circuit. Current then flows through the circuit and the alarm bell rings.\n\n(c) Adjust the size of the gap between the strip and the contact (e.g. move the contact closer or further away), so the strip has to bend by more or less before touching — changing the trigger temperature.",
             markScheme: [
@@ -1663,7 +1663,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq1-09",
-            question: "State two everyday situations where the thermal expansion of a material must be allowed for in the design of a structure or device, and in each case briefly explain the consequence if it were ignored. (4 marks)",
+            question: "Extension (beyond 4PH1): State two everyday situations where the thermal expansion of a material must be allowed for in the design of a structure or device, and in each case briefly explain the consequence if it were ignored. (4 marks)",
             marks: 4,
             modelAnswer: "Example 1 — Railway tracks / bridges: small gaps (expansion joints) are left between sections. If ignored, the rails/bridge would expand on a hot day, be unable to lengthen, and buckle out of shape.\n\nExample 2 — Overhead power/telephone cables: they are hung with slack. If ignored (strung tight), they would contract in cold weather, come under great tension and could snap.\n\n(Other acceptable examples: gaps in concrete road sections; rollers under one end of a steel bridge; loose fitting of metal pipework.)",
             markScheme: [

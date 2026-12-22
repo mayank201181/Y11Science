@@ -53,7 +53,7 @@ export const extras: TopicExtras = {
         "Record which glass shows faster spreading of the colour and describe the pattern.",
       ],
       science:
-        "Diffusion is the net movement of particles from a region of high concentration to low concentration down a concentration gradient. The rate of diffusion increases with temperature because molecules have more kinetic energy and move faster. In the hot water, food colouring molecules spread visibly faster than in cold water, demonstrating this relationship. This is the same principle that controls how quickly oxygen diffuses from alveoli into blood, or glucose moves across the gut wall — temperature and concentration gradient are key factors.",
+        "Diffusion is the net movement of particles from a region of high concentration to low concentration down a concentration gradient. The rate of diffusion increases with temperature because molecules have more kinetic energy and move faster. In the hot water, the food colouring spreads visibly faster than in the cold water. (Currents in the warm water also help to carry the colour, so keep both glasses still and do not stir.) This is the same principle that controls how quickly oxygen diffuses from alveoli into blood, or glucose moves across the gut wall — temperature and concentration gradient are key factors.",
       safety: "Use hot tap water only, not boiling water. No other hazards.",
     },
   ],

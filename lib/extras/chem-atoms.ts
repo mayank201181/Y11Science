@@ -49,7 +49,7 @@ export const extras: TopicExtras = {
         "With an adult present, put on the safety glasses. Hold the far end of the skewer with the oven glove, keeping the glove well away from the flame, and heat the tip in the hob flame until it adds no colour of its own (it is 'clean'). Then let it cool: a red-hot skewer makes the salt water spit.",
         "Dip the skewer into the salt solution and hold it at the edge of the blue flame. Observe the colour produced.",
         "Let the skewer cool, then repeat to check that you see the same colour each time. To see other metals, such as copper (blue-green), watch your teacher's demonstration or a video.",
-        "Record the colour produced by each substance and look up which metal ion is responsible."
+        "Record the colour you saw with table salt and look up which metal ion is responsible."
       ],
       science:
         "Heat gives electrons in metal ions energy, exciting them to higher energy levels. When they fall back to lower levels they release that energy as visible light of specific wavelengths — sodium produces a vivid yellow (589 nm) and copper produces blue-green. Each element has a unique set of energy levels, producing a characteristic colour — this is the basis of atomic emission spectroscopy.",

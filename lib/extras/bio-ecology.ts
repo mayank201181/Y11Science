@@ -26,16 +26,16 @@ export const extras: TopicExtras = {
         "Optional: a key for identifying common plants (a free app such as PlantNet works well)",
       ],
       steps: [
-        "Choose a grassy or weedy area (garden lawn, verge, or park). Mark out a 1 m × 1 m square using your sticks and string — this is one quadrat.",
+        "Choose a grassy or weedy area (garden lawn, verge, or park). Pick the first position with random numbers: start at one corner of the area, and let the numbers tell you how many steps to go along and how many to go across. Mark out a 1 m × 1 m square there using your sticks and string — this is one quadrat.",
         "Count and record every individual of each plant species you can see within the quadrat (dandelion, clover and so on). Record grass as percentage cover instead: single grass plants cannot be told apart, and a lawn is usually a mix of grass species.",
-        "Use random numbers to choose every position, including the first: start at one corner of the area, and let the numbers tell you how many steps to go along and how many to go across. Do not throw a stick or the quadrat, because where it lands is not truly random. Repeat the count at the next position.",
+        "Choose the next position with random numbers in the same way. Do not throw a stick or the quadrat, because where it lands is not truly random. Repeat the count there.",
         "Repeat at 5–10 random locations in total.",
         "Calculate mean number of individuals per species per quadrat. Multiply by the total area of the habitat (in m²) to estimate population size.",
         "Record species richness (total number of species found) and compare quadrats. Is the community uniform or patchy?",
         "Write up: what abiotic factors (light, soil moisture, compaction) might explain where each species was most common?",
       ],
       science:
-        "Quadrat sampling is a standard ecological field method for estimating the distribution and abundance of non-motile or slow-moving organisms. Random placement avoids sampling bias — ecologists use random number tables or GPS coordinates in real surveys. Because only about 10% of the energy passes on at each step, the plants in a habitat usually have far more biomass than the herbivores that eat them, which in turn have more than the carnivores. This is about mass, not numbers: one tree can feed thousands of insects. Biodiversity is the variation in an ecosystem: the number of different species (species richness) and their relative abundance (evenness). It is a key measure of ecosystem health.",
+        "Quadrat sampling is a standard ecological field method for estimating the distribution and abundance of non-motile or slow-moving organisms. Random placement avoids sampling bias — ecologists use random number tables or GPS coordinates in real surveys. Because only about 10% of the energy passes on at each step, the plants in a habitat usually have far more biomass than the herbivores that eat them, which in turn have more than the carnivores. This is about mass, not numbers: one tree can feed thousands of insects. Biodiversity is the variety of organisms in an ecosystem: the number of different species (species richness) and their relative abundance (evenness). It is a key measure of ecosystem health.",
       safety:
         "Work in a familiar outdoor area with another person if possible. Wash hands after handling soil. Avoid areas with dog fouling. No chemical hazards.",
     },

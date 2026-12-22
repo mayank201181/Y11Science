@@ -5,7 +5,7 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-nuclear-bm1-11",
     question:
-      "Before 1911, physicists used J. J. Thomson's plum-pudding model of the atom. What did this model predict would happen when alpha particles were fired at a thin gold foil?",
+      "Extension (beyond 4PH1): Before 1911, physicists used J. J. Thomson's plum-pudding model of the atom. What did this model predict would happen when alpha particles were fired at a thin gold foil?",
     options: [
       "Roughly half of the alpha particles would bounce straight back toward the source",
       "All of the alpha particles would be absorbed inside the gold foil without emerging",
@@ -205,7 +205,7 @@ const p2Extra: MCQ[] = [
   {
     id: "phys-nuclear-bm2-11",
     question:
-      "In the Geiger–Marsden alpha-scattering experiment, which force causes positively charged alpha particles to deflect away from gold nuclei?",
+      "Extension (beyond 4PH1): In the Geiger–Marsden alpha-scattering experiment, which force causes positively charged alpha particles to deflect away from gold nuclei?",
     options: [
       "Repulsive electrostatic (Coulomb) force between positive alpha particles and positive nuclei",
       "Attractive gravitational force between the dense gold nuclei and incoming alpha particles",
@@ -826,7 +826,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-nuclear-bm5-01",
         question:
-          "In the Geiger–Marsden scattering experiment, why was the zinc-sulfide detector screen mounted so that it could rotate all the way around the gold foil, including back toward the alpha source?",
+          "Extension (beyond 4PH1): In the Geiger–Marsden scattering experiment, why was the zinc-sulfide detector screen mounted so that it could rotate all the way around the gold foil, including back toward the alpha source?",
         options: [
           "To keep the zinc-sulfide coating cool by moving it away from the alpha beam",
           "To detect alpha particles deflected through large angles (> 90°) and back-scattered",
@@ -1236,7 +1236,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-nuclear-bm6-01",
         question:
-          "In the Rutherford alpha-scattering experiment, why could the gold atoms' orbiting electrons NOT account for the large-angle deflections of incoming alpha particles?",
+          "Extension (beyond 4PH1): In the Rutherford alpha-scattering experiment, why could the gold atoms' orbiting electrons NOT account for the large-angle deflections of incoming alpha particles?",
         options: [
           "Electrons carry no electric charge, so they exert zero electrostatic force on alpha particles",
           "Electrons sit tightly packed inside the gold nucleus where alpha particles cannot reach them",

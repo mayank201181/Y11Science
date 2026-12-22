@@ -1,11 +1,28 @@
 "use client";
 
 import React from "react";
+import { splitScripts, type Piece } from "@/lib/scripts";
 
 // Markdown-lite for every piece of content text. No HTML injection: we build React nodes.
 //   blank line = new paragraph · a single line break is kept (worked examples, equations)
 //   "- " bullets and "1. " numbered lists, also straight after a lead-in line
 //   "| a | b |" tables · "### Heading" · **bold**, *italic*, `code`
+
+function piece(p: Piece, key: string): React.ReactNode {
+  if (typeof p === "string") return p;
+  const body = p.body.map((x, i) => <React.Fragment key={i}>{piece(x, `${key}-${i}`)}</React.Fragment>);
+  return p.kind === "sub" ? <sub key={key}>{body}</sub> : <sup key={key}>{body}</sup>;
+}
+
+/** Ordinary words, with R_T, V_out and Hb^S set as small lowered and raised letters (lib/scripts.ts). */
+function words(text: string, key: string, code = false): React.ReactNode[] {
+  return splitScripts(text, code).map((p, i) => piece(p, `${key}-s${i}`));
+}
+
+/** One line of content text (an option, a hint, a mark point) without a paragraph round it. */
+export function Inline({ text }: { text: string }) {
+  return <>{inline(text ?? "", "t")}</>;
+}
 
 function inline(text: string, keyBase: string): React.ReactNode[] {
   const nodes: React.ReactNode[] = [];
@@ -15,15 +32,15 @@ function inline(text: string, keyBase: string): React.ReactNode[] {
   let m: RegExpExecArray | null;
   let i = 0;
   while ((m = regex.exec(text)) !== null) {
-    if (m.index > last) nodes.push(text.slice(last, m.index));
+    if (m.index > last) nodes.push(...words(text.slice(last, m.index), `${keyBase}-${last}`));
     const tok = m[0];
     const key = `${keyBase}-${i++}`;
     if (tok.startsWith("**")) nodes.push(<strong key={key}>{inline(tok.slice(2, -2), key)}</strong>);
-    else if (tok.startsWith("`")) nodes.push(<code key={key}>{tok.slice(1, -1)}</code>);
-    else nodes.push(<em key={key}>{tok.slice(1, -1)}</em>);
+    else if (tok.startsWith("`")) nodes.push(<code key={key}>{words(tok.slice(1, -1), key, true)}</code>);
+    else nodes.push(<em key={key}>{words(tok.slice(1, -1), key)}</em>);
     last = m.index + tok.length;
   }
-  if (last < text.length) nodes.push(text.slice(last));
+  if (last < text.length) nodes.push(...words(text.slice(last), `${keyBase}-${last}`));
   return nodes;
 }
 

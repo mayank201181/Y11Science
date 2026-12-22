@@ -322,11 +322,11 @@ The spectrum is continuous but divided into named regions by frequency (and wave
 
 - **Radio waves** — uses: radio/TV broadcasting, communications, MRI. Hazard: none at normal levels.
 - **Microwaves** — uses: microwave ovens, satellite comms, mobile phones, Wi-Fi. Hazard: internal heating of tissue (at high intensity).
-- **Infrared (IR)** — uses: remote controls, thermal imaging, optical fibre comms, grills/heaters. Hazard: skin burns.
+- **Infrared (IR)** — uses: heaters and grills, night-vision equipment and thermal imaging, remote controls, optical fibre comms. Hazard: skin burns.
 - **Visible light** — uses: vision, photography, optical fibres. Hazard: bright light can damage the retina.
-- **Ultraviolet (UV)** — uses: sterilisation, fluorescence, detecting forged banknotes, Sun lamps. Hazard: sunburn, skin cancer, eye damage (cataracts).
+- **Ultraviolet (UV)** — uses: fluorescence (fluorescent lamps, detecting forged banknotes), sterilisation, Sun lamps. Hazard: damage to surface cells (sunburn, skin cancer) and to the eyes (cataracts, blindness).
 - **X-rays** — uses: medical imaging (bones), airport security scanning. Hazard: ionising — damages DNA, can cause cancer.
-- **Gamma rays** — uses: killing cancer cells (radiotherapy), sterilising medical equipment, tracing tumours. Hazard: ionising — high doses are lethal.
+- **Gamma rays** — uses: sterilising food and medical equipment, killing cancer cells (radiotherapy), tracing tumours. Hazard: ionising — can cause mutations and cancer; high doses are lethal.
 
 **Visible light colours** (increasing frequency): Red, Orange, Yellow, Green, Blue, Indigo, Violet (ROYGBIV).
 Red has the longest wavelength in visible; violet has the shortest.
@@ -824,7 +824,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             hints: [
               "Convert 100 MHz to hertz: 100 × 10⁶ = 1 × 10⁸ Hz.",
               "Use λ = c / f.",
-              "Divide 3 × 10⁸ by 1 × 10^8.",
+              "Divide 3 × 10⁸ by 1 × 10⁸.",
             ],
             strategy: "λ = c / f, mind the powers of ten",
           },
@@ -1019,7 +1019,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
               "About 1.1 × 10⁻⁶ times",
             ],
             answerIndex: 0,
-            explanation: "At the same frequency, λ = v / f, so the ratio of wavelengths equals the ratio of speeds: (3 × 10⁸) / 340 ≈ 8.8 × 10⁵ ≈ 880 000. (Check: λ_radio = 3 × 10⁸ / 500 = 6 × 10⁵ m; λ_sound = 340 / 500 = 0.68 m; 6 × 10⁵ / 0.68 ≈ 8.8 × 10^5.)",
+            explanation: "At the same frequency, λ = v / f, so the ratio of wavelengths equals the ratio of speeds: (3 × 10⁸) / 340 ≈ 8.8 × 10⁵ ≈ 880 000. (Check: λ_radio = 3 × 10⁸ / 500 = 6 × 10⁵ m; λ_sound = 340 / 500 = 0.68 m; 6 × 10⁵ / 0.68 ≈ 8.8 × 10⁵.)",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "challenge",
             hints: [
@@ -1129,13 +1129,13 @@ An **echo** is a reflected sound that is heard separately from the original soun
             question: "Green light has a wavelength of 5.0 × 10⁻⁷ m. Using c = 3 × 10⁸ m/s, what is its frequency?",
             options: ["1.5 × 10² Hz", "6.0 × 10¹⁴ Hz", "1.5 × 10¹⁵ Hz", "6.0 × 10⁻¹⁵ Hz"],
             answerIndex: 1,
-            explanation: "f = c / λ = (3 × 10⁸) / (5.0 × 10⁻⁷) = 0.6 × 10¹⁵ = 6.0 × 10¹⁴ Hz. Take care with the negative power of ten: dividing by 10⁻⁷ is the same as multiplying by 10^7.",
+            explanation: "f = c / λ = (3 × 10⁸) / (5.0 × 10⁻⁷) = 0.6 × 10¹⁵ = 6.0 × 10¹⁴ Hz. Take care with the negative power of ten: dividing by 10⁻⁷ is the same as multiplying by 10⁷.",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "core",
             hints: [
               "Use f = c / λ.",
-              "Dividing by 10⁻⁷ means multiplying by 10^7.",
-              "3 × 10⁸ ÷ (5.0 × 10⁻⁷) = 0.6 × 10^15.",
+              "Dividing by 10⁻⁷ means multiplying by 10⁷.",
+              "3 × 10⁸ ÷ (5.0 × 10⁻⁷) = 0.6 × 10¹⁵.",
               "Write in standard form: 6.0 × 10¹⁴ Hz.",
             ],
             strategy: "f = c / λ, careful with negative indices",
@@ -1279,8 +1279,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
             difficulty: "core",
             hints: [
               "Use λ = c / f.",
-              "Divide 3 × 10⁸ by 1.2 × 10^10.",
-              "Subtract the powers of ten: 10⁸ / 10¹⁰ = 10^-2.",
+              "Divide 3 × 10⁸ by 1.2 × 10¹⁰.",
+              "Subtract the powers of ten: 10⁸ / 10¹⁰ = 10⁻².",
             ],
             strategy: "λ = c / f, subtract powers of ten",
           },
@@ -1847,7 +1847,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             difficulty: "challenge",
             hints: [
               "Use λ = c / f for the red light.",
-              "Divide 3 × 10⁸ by 4.3 × 10^14.",
+              "Divide 3 × 10⁸ by 4.3 × 10¹⁴.",
               "Higher frequency means shorter or longer wavelength?",
               "Violet has the higher frequency of the two.",
             ],
@@ -1996,7 +1996,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             hints: [
               "Use λ = c / f.",
               "Divide the numbers: 3 / 3.0 = 1.0.",
-              "Subtract the powers: 10⁸ / 10¹⁸ = 10^-10.",
+              "Subtract the powers: 10⁸ / 10¹⁸ = 10⁻¹⁰.",
             ],
             strategy: "λ = c / f, subtract indices",
             solutions: [

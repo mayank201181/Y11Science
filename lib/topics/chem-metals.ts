@@ -111,7 +111,7 @@ Potassium (K) > Sodium (Na) > Lithium (Li) > Calcium (Ca) > Magnesium (Mg) > Alu
   - 2Mg(s) + O₂(g) → 2MgO(s) (brilliant white flame, white ash)
   - 4Na(s) + O₂(g) → 2Na₂O(s)
   - 2Cu(s) + O₂(g) → 2CuO(s) (copper turns black on heating but does not burst into flame)
-  - 4Fe(s) + 3O₂(g) → 2Fe₂O₃(s) (iron wool glows and sparks when heated; rusting is different, because it is slow and also needs water)
+  - 3Fe(s) + 2O₂(g) → Fe₃O₄(s) (hot iron wool glows and sparks, leaving the same black oxide that iron gives with steam; rusting is different, because it is slow and also needs water)
 - Gold and platinum do not tarnish because they do not react with oxygen even when strongly heated.
 
 The more reactive the metal, the more vigorously it reacts and the more stable (harder to break down) its compounds are — which is exactly why the most reactive metals are the hardest to extract from their ores.`,
@@ -243,7 +243,7 @@ Carbon and hydrogen are included in the reactivity series as reference points be
 Metals above carbon (K, Na, Li, Ca, Mg, Al) form very stable oxides or chlorides that carbon cannot reduce at economically viable temperatures. They are extracted by **electrolysis** of their molten compounds.
 
 *Aluminium (from bauxite ore, mainly Al₂O₃):*
-- Aluminium oxide has a very high melting point (~2072 °C) so it is dissolved in molten cryolite (Na₃AlF₆), which lets the cell run at ~970 °C.
+- Aluminium oxide has a very high melting point (~2050 °C) so it is dissolved in molten cryolite (Na₃AlF₆), which lets the cell run at ~950 °C.
 - Molten mixture is electrolysed in a steel tank lined with graphite (the cathode).
 - Cathode (reduction): Al³⁺ + 3e⁻ → Al (liquid aluminium sinks to the bottom)
 - Anode (oxidation): 2O²⁻ → O₂ + 4e⁻
@@ -265,7 +265,7 @@ Copper, silver, and gold are sometimes found as native (uncombined) elements or 
       keyPoints: [
         "Metals above carbon in the reactivity series are extracted by electrolysis of their molten compounds.",
         "Aluminium is extracted from molten aluminium oxide (dissolved in cryolite) by electrolysis.",
-        "Al₂O₃ is dissolved in molten cryolite: the mixture melts at ~970 °C instead of ~2072 °C, saving energy.",
+        "Al₂O₃ is dissolved in molten cryolite: the mixture melts at ~950 °C instead of ~2050 °C, saving energy.",
         "Iron is extracted in the blast furnace: CO reduces Fe₂O₃; limestone removes silica as slag.",
         "The graphite anodes in the aluminium cell are consumed by oxygen and need periodic replacement.",
       ],
@@ -445,7 +445,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
     ],
     flashcards: [
       { front: "What two conditions are required for iron to rust?", back: "Water AND oxygen (both needed simultaneously)." },
-      { front: "Why is cryolite added in aluminium extraction?", back: "Al₂O₃ dissolves in molten cryolite, and the mixture melts at ~970 °C instead of ~2072 °C, so less energy is needed." },
+      { front: "Why is cryolite added in aluminium extraction?", back: "Al₂O₃ dissolves in molten cryolite, and the mixture melts at ~950 °C instead of ~2050 °C, so less energy is needed." },
       { front: "Why are alloys harder than pure metals?", back: "Differently sized atoms disrupt the regular lattice, preventing layers of ions from sliding over each other." },
       { front: "State the main reducing agent in the blast furnace.", back: "Carbon monoxide (CO), produced by C + CO₂ → 2CO." },
       { front: "Which metals react with cold water?", back: "Potassium (K), sodium (Na), lithium (Li) and calcium (Ca). Magnesium reacts only very slowly." },
@@ -466,7 +466,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
       { term: "Electrolysis", definition: "The decomposition of an ionic compound (molten or in solution) by passing a direct electric current through it." },
       { term: "Reduction (in extraction)", definition: "The removal of oxygen from a metal oxide (or gain of electrons by metal ions) to produce the free metal." },
       { term: "Blast furnace", definition: "An industrial furnace in which iron ore is reduced by carbon monoxide at high temperature to extract iron." },
-      { term: "Cryolite", definition: "Sodium aluminium fluoride (Na₃AlF₆). Aluminium oxide is dissolved in molten cryolite, so that the electrolysis can be carried out at a much lower temperature (about 970 °C instead of about 2072 °C)." },
+      { term: "Cryolite", definition: "Sodium aluminium fluoride (Na₃AlF₆). Aluminium oxide is dissolved in molten cryolite, so that the electrolysis can be carried out at a much lower temperature (about 950 °C instead of about 2050 °C)." },
       { term: "Corrosion", definition: "The gradual destruction of a metal by chemical reaction with its environment (e.g. oxygen, water, acids)." },
       { term: "Rusting", definition: "The specific corrosion of iron (or steel) by water and oxygen to form hydrated iron(III) oxide, Fe₂O₃·xH₂O." },
       { term: "Sacrificial protection", definition: "A method of preventing rusting by attaching a more reactive metal (zinc or magnesium) to iron; the more reactive metal corrodes preferentially." },
@@ -532,7 +532,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
           "To act as a reducing agent",
         ],
         answerIndex: 2,
-        explanation: "Aluminium oxide melts at approximately 2072 °C, which is too high to be economically viable. Al₂O₃ dissolves in molten cryolite (Na₃AlF₆), which lowers the melting point to around 970 °C, making the electrolysis process practical and energy-efficient.",
+        explanation: "Aluminium oxide melts at approximately 2050 °C, which is too high to be economically viable. Al₂O₃ dissolves in molten cryolite (Na₃AlF₆), which lowers the melting point to around 950 °C, making the electrolysis process practical and energy-efficient.",
         guideRef: "Extraction of Metals",
         difficulty: "core",
         hints: [
@@ -642,7 +642,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         question: "A student investigates the reactivity of three metals P, Q, and R using the following results:\n- Metal P reacts slowly with dilute HCl to produce bubbles.\n- Metal Q does not react with dilute HCl or steam.\n- Metal R reacts vigorously with cold water, producing a gas that burns with a squeaky pop.\n(a) Identify the gas produced by R reacting with cold water. [1]\n(b) Arrange P, Q, and R in order of decreasing reactivity. Explain your reasoning. [3]\n(c) Which method of extraction would you use for metal Q? Explain why. [2]",
         marks: 6,
         modelAnswer:
-          "(a) Hydrogen gas (H₂). The squeaky pop test confirms hydrogen.\n\n(b) Order: R > P > Q (most to least reactive). R reacts with cold water — it must be at the top of the reactivity series (e.g. K, Na, or Ca). P reacts only slowly with dilute acid — it is above hydrogen but well below R (e.g. Zn or Fe). Q does not react with acid or steam — it must be below hydrogen in the reactivity series (e.g. Cu, Ag, Au).\n\n(c) Q is below hydrogen, so it is also below carbon in the reactivity series. Carbon can therefore reduce its oxide, so Q can be extracted by heating its ore with carbon. (Q may even be found uncombined, as the native metal.) Electrolysis is not needed.",
+          "(a) Hydrogen gas (H₂). The squeaky pop test confirms hydrogen.\n\n(b) Order: R > P > Q (most to least reactive). R reacts with cold water — it must be at the top of the reactivity series (e.g. K, Na, Li or Ca). P reacts only slowly with dilute acid — it is above hydrogen but well below R (e.g. Zn or Fe). Q does not react with acid or steam — it must be below hydrogen in the reactivity series (e.g. Cu, Ag, Au).\n\n(c) Q is below hydrogen, so it is also below carbon in the reactivity series. Carbon can therefore reduce its oxide, so Q can be extracted by heating its ore with carbon. (Q may even be found uncombined, as the native metal.) Electrolysis is not needed.",
         markScheme: [
           "(a) Hydrogen / H₂",
           "(b) R is most reactive — reacts with cold water, so above Mg in the series",
@@ -1087,7 +1087,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "It lowers the melting point of aluminium oxide, saving energy",
             ],
             answerIndex: 3,
-            explanation: "Aluminium oxide melts at about 2072 °C. Dissolving it in molten cryolite (Na₃AlF₆) lowers the operating temperature to about 970 °C, which greatly reduces the energy (and cost) needed. The aluminium still comes from the Al₂O₃.",
+            explanation: "Aluminium oxide melts at about 2050 °C. Dissolving it in molten cryolite (Na₃AlF₆) lowers the operating temperature to about 950 °C, which greatly reduces the energy (and cost) needed. The aluminium still comes from the Al₂O₃.",
             difficulty: "core",
             hints: [
               "Al₂O₃ has a very high melting point — what problem does that cause?",
@@ -1520,7 +1520,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             question: "Use the reactivity series to predict and explain what would happen if sodium, iron and copper were each added to cold water and (separately) to dilute hydrochloric acid. (In a school laboratory, sodium is never actually added to acid.) [6]",
             marks: 6,
             modelAnswer:
-              "Sodium: reacts vigorously with COLD water (2Na + 2H₂O → 2NaOH + H₂), because it is very high in the reactivity series; it would react explosively with dilute acid, so this is never done in school. \nIron: does NOT react noticeably with cold water (only with steam), but DOES react with dilute hydrochloric acid because iron is above hydrogen: Fe + 2HCl → FeCl₂ + H₂, giving bubbles of hydrogen. \nCopper: does NOT react with cold water and does NOT react with dilute acid, because copper is below hydrogen in the reactivity series. \nOverall the reactivity decreases sodium > iron > copper, which matches the strength of the reactions observed.",
+              "Sodium: reacts vigorously with COLD water (2Na + 2H₂O → 2NaOH + H₂), because it is very high in the reactivity series; it would react explosively with dilute acid, so this is never done in school. \nIron: does NOT react noticeably with cold water (only with steam), but DOES react with dilute hydrochloric acid because iron is above hydrogen: Fe + 2HCl → FeCl₂ + H₂, giving bubbles of hydrogen. \nCopper: does NOT react with cold water and does NOT react with dilute acid, because copper is below hydrogen in the reactivity series. \nOverall the reactivity decreases sodium > iron > copper, so the predicted reactions get less vigorous in that order.",
             markScheme: [
               "Sodium reacts vigorously with cold water (very reactive / above Ca)",
               "Sodium would react explosively with dilute acid / is far too dangerous to add to it (OR equation 2Na + 2H₂O → 2NaOH + H₂)",
@@ -1536,7 +1536,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "Place each metal relative to (a) calcium for the water test and (b) hydrogen for the acid test.",
               "Sodium is so reactive it should not be added to acids in school.",
               "A metal reacts with dilute acid only if it is above hydrogen.",
-              "Use the spread of results to confirm the order of reactivity.",
+              "Check that your three predictions fit the order of reactivity.",
             ],
           },
           {
@@ -1634,7 +1634,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
           },
           {
             id: "chem-metals-bq1-10",
-            question: "Define the term 'reactivity series' and explain why it is useful to chemists. [3]",
+            question: "Define the term 'reactivity series' and give two ways in which it is useful to chemists. [3]",
             marks: 3,
             modelAnswer:
               "The reactivity series is a list of metals arranged in order of their reactivity, from the most reactive at the top to the least reactive at the bottom (with carbon and hydrogen included as reference points). It is useful because it allows chemists to predict the behaviour of metals — for example whether a metal will react with water or acid, whether one metal will displace another from solution, and which extraction method (electrolysis or reduction with carbon) is suitable.",
@@ -1643,7 +1643,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "One valid use, e.g. it predicts whether a metal reacts with water or with dilute acid",
               "A second valid use, e.g. it predicts displacement reactions, or which extraction method is needed (reduction with carbon or electrolysis)",
             ],
-            commonError: "Describing it only as a 'list of metals' without mentioning order of reactivity, or not giving a use.",
+            commonError: "Describing it only as a 'list of metals' without mentioning order of reactivity, or giving only one use.",
             guideRef: "The Reactivity Series",
             difficulty: "warmup",
           },
@@ -1922,10 +1922,10 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             question: "Explain fully why cryolite is added during the extraction of aluminium, and one consequence of the high temperature for the carbon anodes. [4]",
             marks: 4,
             modelAnswer:
-              "Aluminium oxide has a very high melting point (about 2072 °C). Dissolving it in molten cryolite (Na₃AlF₆) lowers the melting point of the mixture to around 970 °C. This means less energy is needed to keep the electrolyte molten, lowering the cost of the process. A consequence of the high temperature is that the oxygen produced at the carbon (graphite) anodes reacts with the carbon: C + O₂ → CO₂, so the anodes gradually burn away and must be replaced regularly.",
+              "Aluminium oxide has a very high melting point (about 2050 °C). Dissolving it in molten cryolite (Na₃AlF₆) lowers the melting point of the mixture to around 950 °C. This means less energy is needed to keep the electrolyte molten, lowering the cost of the process. A consequence of the high temperature is that the oxygen produced at the carbon (graphite) anodes reacts with the carbon: C + O₂ → CO₂, so the anodes gradually burn away and must be replaced regularly.",
             markScheme: [
-              "Al₂O₃ has a very high melting point (~2072 °C)",
-              "Cryolite lowers the melting point (to ~970 °C) / saves energy / reduces cost",
+              "Al₂O₃ has a very high melting point (~2050 °C)",
+              "Cryolite lowers the melting point (to ~950 °C) / saves energy / reduces cost",
               "Oxygen at the anode reacts with the carbon anode",
               "C + O₂ → CO₂ so the anodes burn away / need replacing",
             ],
@@ -2295,8 +2295,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "(a) Iron atoms are oxidised by losing electrons: Fe → Fe²⁺ + 2e⁻ (each iron atom loses two electrons to form an iron(II) ion). \n(b) Dissolved salt makes the water a better electrical conductor (a stronger electrolyte). Rusting is an electrochemical process involving the flow of ions and electrons, so improving the conductivity of the water speeds up the electron transfer and therefore the rate of rusting, even though the salt itself is not used up.",
             markScheme: [
-              "(a) Iron loses / atoms lose electrons",
-              "(a) Two electrons each, forming Fe²⁺ ions / Fe → Fe²⁺ + 2e⁻ (a correct half-equation alone scores both marks)",
+              "(a) Iron loses electrons / iron atoms lose electrons / shown by a correct half-equation",
+              "(a) Fe → Fe²⁺ + 2e⁻ / each atom loses two electrons to form an Fe²⁺ ion / Fe → Fe³⁺ + 3e⁻ (rust contains iron(III))",
               "(b) Salt water is a better conductor / stronger electrolyte",
               "(b) Rusting is electrochemical, so faster ion/electron flow speeds it up",
             ],

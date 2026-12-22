@@ -414,7 +414,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "Above the optimum, the rate falls because the molecules have less kinetic energy and collide less often.",
         "verdict": "Common Exam Slip",
         "why": "Kinetic energy keeps rising with temperature, so it cannot explain the fall. Each side of the curve needs its own reason.",
-        "right": "Below the optimum, more kinetic energy gives more frequent collisions. Above it, the active site changes shape (the enzyme is denatured), so the substrate no longer fits."
+        "right": "As the temperature rises to the optimum, molecules gain kinetic energy and collide more often, so the rate rises. Above it, the active site changes shape (the enzyme is denatured), so the substrate no longer fits and the rate falls."
       },
       {
         "spec": "Edexcel 4BI1 · Structured QA",
@@ -612,7 +612,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4BI1 · 2.25",
         "wrong": "Cellulose dietary fibre is digested in the colon to release slow-release glucose energy.",
         "verdict": "🚨 HUMANS CANNOT DIGEST CELLULOSE!",
-        "why": "Your body makes no cellulase, so your own enzymes cannot digest fibre. It stays to give bulk for peristalsis!",
+        "why": "Your body makes no cellulase, so your own enzymes cannot digest fibre. It stays in the gut and gives peristalsis something bulky to push along!",
         "right": "Dietary fibre is indigestible in humans; provides bulk for peristalsis to prevent constipation."
       },
       {
@@ -749,7 +749,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4BI1 · Structured QA",
         "wrong": "Xylem vessels are living tubes with sieve plates; phloem sieve tubes are dead and lignified.",
         "verdict": "Common Exam Slip",
-        "why": "When a question asks for structural differences, describe what each tube is made of. What it carries, or in which direction, earns nothing.",
+        "why": "When a question asks for structural differences, describe how each tube is built. What it carries, or in which direction, earns nothing.",
         "right": "Xylem vessels are dead, lignified and have no end walls; phloem sieve tubes are living, not lignified and have sieve plates."
       }
     ],
@@ -1615,7 +1615,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "A gas expands when it is heated because its particles get bigger.",
         "verdict": "Common Exam Slip",
         "why": "Particles never change size when they are heated or squashed. Only their speed and their spacing change.",
-        "right": "The particles gain kinetic energy and move faster, so they hit the plunger harder and more often. This pushes it out, and the volume increases."
+        "right": "The particles gain kinetic energy and move faster, so they hit the walls of the container harder and more often. In a gas syringe this pushes the plunger out, so the volume increases."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
@@ -1918,28 +1918,28 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "Methane has a low boiling point because its C–H bonds are weak and break easily when it boils.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Draw a dot-and-cross diagram for a molecule of methane (CH₄) and explain why methane has a very low boiling point (−161 °C). [4 marks]",
+        "why": "The C–H bonds do not break when methane boils: the gas is still CH₄. Say that the forces BETWEEN the molecules are weak, never that 'the bonds are weak'.",
         "right": "Methane is simple molecular. Its C–H covalent bonds are strong and are not broken on boiling; only the weak intermolecular forces between CH₄ molecules are overcome, which needs little energy."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "Solid NaCl does not conduct because it has no electrons.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Compare the electrical conductivity of (i) solid NaCl, (ii) molten NaCl, and (iii) graphite. Explain each answer in terms of structure and bonding. [6 marks]",
+        "why": "Solid NaCl is full of electrons, but they are all held in the ions. What matters is whether charged particles can move. For each substance, name those particles and say whether they are free.",
         "right": "Solid NaCl does not conduct because its ions are fixed in the lattice and cannot move. Molten NaCl conducts because its ions are free to move; graphite conducts because its delocalised electrons are free to move."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "SiO₂ has a higher melting point than ice because its covalent bonds are stronger than those in H₂O.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Silicon(IV) oxide (SiO₂) and ice (H₂O) are both oxides that can exist as solids. However, SiO₂ has a melting point of 1710 °C while ice melts at 0 °C. Explain this large difference in melting points in terms of structure and bonding. [5 marks]",
+        "why": "The covalent bonds inside a water molecule are strong too, but they do not break when ice melts. Name both structures, then say what has to be overcome or broken in each.",
         "right": "Ice is simple molecular: melting it overcomes only weak intermolecular forces, which needs little energy. SiO₂ is giant covalent: melting it breaks many strong covalent bonds, which needs a lot of energy."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "An ionic bond is the attraction between a metal atom and a non-metal atom.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: State what is meant by an ionic bond. [2 marks]",
+        "why": "It is ions that attract, not atoms. One mark is for 'electrostatic attraction' and one is for 'oppositely charged ions'.",
         "right": "An ionic bond is the strong electrostatic attraction between oppositely charged ions."
       }
     ],
@@ -2046,8 +2046,8 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "Relative atomic mass is the mass of an atom.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Define the term relative atomic mass (Aᵣ). [2]",
-        "right": "weighted mean / average mass of an atom (of the element) [1]; compared with / relative to 1/12 the mass of a carbon-12 atom [1]"
+        "why": "Most elements have isotopes with different masses, so a weighted mean is used. It is a comparison, so it has no unit.",
+        "right": "Relative atomic mass is the weighted mean mass of an atom of an element [1], compared with 1/12 of the mass of a carbon-12 atom [1]."
       }
     ],
     "rapidChecks": [
@@ -2133,7 +2133,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "spec": "Edexcel 4CH1 · Structured QA",
         "wrong": "Anode: Br⁻ → Br + e⁻",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Molten lead(II) bromide is electrolysed using carbon electrodes. (a) State which ions are present and where each moves. ",
+        "why": "Check two things. Bromine is made of Br₂ molecules, and the total charge must be the same on both sides: 2− on the left, 2− on the right.",
         "right": "Anode: 2Br⁻ → Br₂ + 2e⁻. Bromine is diatomic, so two Br⁻ ions are needed and two electrons are lost."
       },
       {
@@ -2141,7 +2141,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "Very dilute potassium bromide gives oxygen because the bromide ions have run out.",
         "verdict": "Common Exam Slip",
         "why": "Explain it by low concentration and preferential discharge, not by the ions being used up.",
-        "right": "In very dilute solution [Br⁻] is so low that OH⁻ ions are discharged in preference to Br⁻ ions, so oxygen forms."
+        "right": "In very dilute solution the concentration of Br⁻ ions is so low that OH⁻ ions are discharged in preference to Br⁻ ions, so oxygen forms."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
@@ -2179,7 +2179,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "hook": "🫧 Memorise 4OH⁻ → 2H₂O + O₂ + 4e⁻ cold!"
       },
       {
-        "q": "State the anode, cathode, electrolyte, and both half-equations to silver-plate an iron spoon.",
+        "q": "Stretch (not required for 4CH1): state the anode, cathode, electrolyte, and both half-equations to silver-plate an iron spoon.",
         "marks": "5 Marks",
         "points": [
           "<strong>Cathode (−)</strong>: iron spoon → <strong>Ag⁺ + e⁻ → Ag</strong>.",
@@ -2256,7 +2256,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "N₂ + 3H₂ → 2NH₃. Bonds made = 3 × N–H = 3 × 391 = 1173 kJ, so ΔH = 2253 − 1173 = +1080 kJ mol⁻¹.",
         "verdict": "Common Exam Slip",
         "why": "That counts the bonds in only one NH₃. The equation makes 2NH₃, and each has 3 N–H bonds, so 6 N–H bonds are made.",
-        "right": "Bonds made = 6 × N–H = 6 × 391 = 2346 kJ, so ΔH = 2253 − 2346 = −93 kJ mol⁻¹ (exothermic)."
+        "right": "Bonds broken = N≡N + 3 × H–H = 945 + 3 × 436 = 2253 kJ. Bonds made = 6 × N–H = 6 × 391 = 2346 kJ. ΔH = 2253 − 2346 = −93 kJ mol⁻¹ (exothermic)."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
@@ -2412,7 +2412,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
     "mnemonics": [
       {
         "label": "Comparing All 3 Salt Preparation Methods (2.39, 2.40C & 2.41C)",
-        "hook": "🧂 Excess Base · Titration (SNAP: Na⁺, K⁺, NH₄⁺ salts) · Precipitation (Insoluble)!",
+        "hook": "🧂 Excess Base · Titration (sodium, ammonium and potassium salts: the S, A and P of SNAP) · Precipitation (Insoluble)!",
         "detail": "(a) <strong>Excess insoluble base/carbonate</strong>: warm H₂SO₄(aq) + excess MgO or MgCO₃ → filter excess solid → heat to crystallisation point, cool, filter & pat dry. · (b) <strong>Titration</strong> (K⁺ salt, soluble alkali): KOH(aq) + HNO₃(aq) with phenolphthalein to find exact titre → repeat without indicator → crystallise. · (c) <strong>Precipitation</strong> (insoluble salt): mix AgNO₃(aq) + NaCl(aq) → filter white AgCl(s) → <strong>wash with distilled water</strong> → dry in a warm oven."
       },
       {
@@ -2489,7 +2489,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
           "(b) <strong>Titration</strong> (K⁺ salt, soluble alkali): KOH(aq) + HNO₃(aq) with phenolphthalein to find exact titre → repeat without indicator → crystallise.",
           "(c) <strong>Precipitation</strong> (insoluble salt): mix AgNO₃(aq) + NaCl(aq) → filter white AgCl(s) → <strong>wash with distilled water</strong> → dry in a warm oven."
         ],
-        "hook": "🧂 Excess Base · Titration (SNAP: Na⁺, K⁺, NH₄⁺ salts) · Precipitation (Insoluble)!"
+        "hook": "🧂 Excess Base · Titration (sodium, ammonium and potassium salts: the S, A and P of SNAP) · Precipitation (Insoluble)!"
       },
       {
         "q": "Identify the acid and base in NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq).",
@@ -2773,31 +2773,31 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
-        "wrong": "Saying the solution turns brown or black — bromine water goes colourless, not brown. Also, some students forget to specify 'in the dark', which excludes the UV-driven radical substitution that would occur with alkanes in bright light.",
+        "wrong": "Add bromine water to each gas. Ethene turns it brown.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Describe the test you would carry out to distinguish between ethane and ethene, and state the result for each gas. (3 marks)",
-        "right": "Reagent: bromine water / bromine solution (must not say 'bromine gas'); Observation for ethene: decolourises / turns colourless / orange to colourless"
+        "why": "Bromine water is orange to begin with, and ethene takes the colour away, because bromine adds across the C=C bond. Give a result for BOTH gases. Keep the tubes out of sunlight: in ultraviolet light, alkanes react with bromine too.",
+        "right": "Add bromine water to each gas. Ethene turns it from orange to colourless. Ethane causes no change: it stays orange."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
-        "wrong": "Confusing the two routes — e.g., saying fermentation uses a phosphoric acid catalyst, or that hydration uses yeast. Also, omitting 'anaerobic' for fermentation conditions.",
+        "wrong": "Fermentation: glucose with a phosphoric acid catalyst at 300 °C. Hydration: ethene with yeast at 30 °C.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Compare the manufacture of ethanol by fermentation and by hydration of ethene. In your answer, include the raw materials, conditions, and one advantage of each method.",
-        "right": "Fermentation raw material: glucose / sugars / sugar cane / biomass (renewable); Fermentation conditions: yeast / enzyme zymase; about 30 °C; anaerobic/no air"
+        "why": "The two sets of conditions are swapped: yeast works at about 30 °C, and phosphoric acid at about 300 °C is for hydration. 'Compare' means the same points for both routes: raw material, conditions and an advantage.",
+        "right": "Fermentation: glucose with yeast, about 30 °C, no air; the raw material is renewable. Hydration: ethene and steam with a phosphoric acid catalyst, about 300 °C and 60–70 atm; it is faster and the ethanol is purer."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
-        "wrong": "For (b), students often draw ethene (forgetting the Cl atoms) or draw the repeat unit instead of restoring the C=C. Always check: the monomer must contain a double bond.",
+        "wrong": "The monomer of [–CH₂–CCl₂–]ₙ is –CH₂–CCl₂–.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A polymer has the repeat unit shown: [–CH₂–CCl₂–]ₙ. (a) Name the type of polymerisation that produced this polymer. (b) Draw the displayed formula of the monomer.",
-        "right": "(a) Addition polymerisation (1 mark); (b) Monomer: CH₂=CCl₂ / 1,1-dichloroethene — must show C=C double bond (1 mark)"
+        "why": "That is the repeat unit, not the monomer. To get the monomer, take away the two end bonds and put the C=C double bond back. Keep the two Cl atoms: drawing ethene, CH₂=CH₂, loses the mark.",
+        "right": "The monomer is 1,1-dichloroethene, CH₂=CCl₂, which has a C=C double bond. The polymer is made from it by addition polymerisation."
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",
-        "wrong": "Saying crude oil is a 'compound'. It is a mixture, which is why a physical method works.",
+        "wrong": "Crude oil is a compound of many hydrocarbons, so a chemical reaction is needed to separate it.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: State what is meant by a hydrocarbon and explain why crude oil can be separated by fractional distillation rather than by a chemical reaction.",
-        "right": "Hydrocarbon = compound of carbon and hydrogen only (1); Crude oil is a mixture / hydrocarbons not chemically bonded together (1)"
+        "why": "A mixture can be separated by a physical method; a compound cannot. Don't leave out 'only' in the definition: ethanol contains carbon and hydrogen too, but it also contains oxygen, so it is not a hydrocarbon.",
+        "right": "A hydrocarbon is a compound of carbon and hydrogen only. Crude oil is a mixture of hydrocarbons with different boiling points. They are not chemically joined, so fractional distillation can separate them."
       }
     ],
     "rapidChecks": [
@@ -2987,31 +2987,31 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Using base × height (72 m) instead of ½ × base × height for the triangular area, doubling the acceleration-phase distance.",
+        "wrong": "A cyclist speeds up steadily from rest to 12 m/s in 6 s, then rides at 12 m/s for 10 s, so she travels 6 × 12 + 10 × 12 = 192 m.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A cyclist starts from rest and accelerates uniformly to 12 m/s in 6 s. She then travels at constant speed for 10 s. Calculate the total distance travelled.",
+        "why": "6 × 12 is the area of a rectangle, but while she speeds up the graph is a triangle, so that part needs the ½. Sketch the velocity–time graph before you calculate.",
         "right": "Distance while accelerating = area of the triangle = ½ × 6 × 12 = 36 m. Then add 12 × 10 = 120 m at constant speed: total 156 m."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Stating that 'forces balance so the drop stops' — it stops accelerating, not stops moving; it continues at terminal velocity.",
+        "wrong": "The drag becomes equal to the weight, so the forces balance and the raindrop stops.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Describe, in terms of forces, the motion of a raindrop falling from a cloud to the ground.",
+        "why": "Zero resultant force means zero acceleration, not zero speed. Tell the story in order: weight is bigger than drag, so it speeds up; drag grows with speed; drag equals weight; constant speed.",
         "right": "When drag has grown to equal weight, the resultant force is zero, so the acceleration is zero and the raindrop keeps falling at a constant speed: its terminal velocity."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Total distance = 5 × 20 + 4 × 20 = 180 m (forgetting the ½ for each triangle, which doubles the distance).",
+        "wrong": "The speed rises steadily from 0 to 20 m/s in 5 s, then falls steadily to 0 in 4 s, so the total distance is 5 × 20 + 4 × 20 = 180 m.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: The velocity–time graph for an object rises in a straight line from (0, 0) to (5 s, 20 m/s), then falls in a straight line to (9 s, 0 m/s). Calculate the total distance travelled.",
+        "why": "The velocity–time graph has two straight lines: (0, 0) to (5 s, 20 m/s), then down to (9 s, 0 m/s). Each part is a triangle, and leaving out the ½ doubles its area.",
         "right": "Distance = area under the graph = ½ × 5 × 20 + ½ × 4 × 20 = 50 + 40 = 90 m (one triangle, ½ × 9 × 20 = 90 m, is also correct)."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Calling velocity a scalar — it is a vector because it specifies a direction as well as a magnitude.",
+        "wrong": "Velocity is a scalar, because it tells you how fast something moves.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: State the difference between a scalar and a vector, and say which of these are which: speed, velocity, distance, acceleration.",
-        "right": "Scalar = magnitude only (1 mark); Vector = magnitude and direction (1 mark)"
+        "why": "How fast it moves is the speed. Velocity is speed in a given direction. A car can go round a bend at constant speed, but its velocity changes because its direction does.",
+        "right": "A scalar has magnitude (size) only; a vector has magnitude and direction. Speed and distance are scalars. Velocity and acceleration are vectors."
       }
     ],
     "rapidChecks": [
@@ -3103,10 +3103,10 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "10 × d = 18, so the third weight goes 1.8 m from the pivot.",
+        "wrong": "The 30 N weight on the left gives 18 N m, so on the right 10 × d = 18 and the 10 N weight goes 1.8 m from the pivot.",
         "verdict": "Common Exam Slip",
         "why": "30 N at 0.6 m on the left gives 18 N m; 20 N is already at 0.5 m on the right. Count every moment on that side before finding d.",
-        "right": "The 20 N weight already gives 10 N m clockwise, so 10 × d = 18 − 10 = 8 and d = 0.8 m from the pivot."
+        "right": "The 20 N weight already on the right, at 0.5 m, gives 10 N m. So 10 × d = 18 − 10 = 8 and d = 0.8 m from the pivot."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
@@ -3210,24 +3210,24 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Multiplying by efficiency instead of dividing: 30 000 × 0.60 = 18 000 W (incorrect — this would be less than useful output).",
+        "wrong": "The pump is 60% efficient and its useful output is 30 000 W, so its input power is 30 000 × 0.60 = 18 000 W.",
         "verdict": "Common Exam Slip",
         "why": "Pump question (200 kg of water per second, 15 m deep, 60% efficient). The input power must come out bigger than the useful 30 000 W.",
         "right": "Input power = useful power ÷ efficiency = 30 000 ÷ 0.60 = 50 000 W (50 kW)."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Saying wind produces 'no pollution' without qualification — manufacturing turbines and transmitting electricity do have environmental impacts.",
+        "wrong": "Wind power is clean and causes no pollution.",
         "verdict": "Common Exam Slip",
-        "why": "Examiners ignore vague words such as 'no pollution' or 'clean'. Name the gas and say when.",
+        "why": "Examiners ignore vague words such as 'no pollution' or 'clean'. Name the gas and say when: making and installing the turbines does release some carbon dioxide.",
         "right": "Wind turbines release no carbon dioxide (a greenhouse gas) while they are generating."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Calling electricity an energy 'store' — it is a transfer mechanism (electrical working), not a store.",
+        "wrong": "The battery in a torch is a store of electrical energy.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A torch contains a battery, a bulb and a switch. (a) Name the energy store in the battery. (b) Describe the sequence of energy transfers.",
-        "right": "Chemical store (1 mark); Energy transferred electrically / by electrical working from battery to bulb (1 mark)"
+        "why": "Electricity is a way of transferring energy, not a store. Name the store first, then each transfer in order, and say which energy is wasted.",
+        "right": "The battery is a chemical store. Energy is transferred electrically to the bulb. The bulb transfers it by radiation (light), and by heating to the surroundings, which is wasted."
       }
     ],
     "rapidChecks": [
@@ -3310,31 +3310,31 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Many students describe only lattice vibration and forget the crucial role of free electrons in metals — the primary reason metals conduct so much better than non-metals.",
+        "wrong": "Heat travels along a metal rod only because each vibrating particle shakes the next one.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Explain how thermal energy is transferred through a metal rod when one end is heated, using the kinetic particle model. ",
-        "right": "Particles at the hot end gain kinetic energy / vibrate more vigorously; Energy transferred to neighbours by collisions / lattice vibration"
+        "why": "That is only half of the answer. The free electrons are why metals conduct so much better than non-metals.",
+        "right": "Particles at the hot end gain kinetic energy, vibrate more and pass energy to their neighbours. Free (delocalised) electrons also gain kinetic energy, move through the metal and transfer energy to the cooler end."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Using the final temperature (100 °C) instead of the temperature change (ΔT = 80 °C) — always subtract initial from final temperature.",
+        "wrong": "Heating 0.25 kg of water from 20 °C to 100 °C needs 0.25 × 4200 × 100 = 105 000 J.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A student heats 0.25 kg of water in a kettle. The water starts at 20 °C and reaches 100 °C. Calculate the energy transferred to the water.",
-        "right": "ΔT = 80 °C / 80 K (correct temperature change); Correct substitution into E = mcΔT"
+        "why": "ΔT is the CHANGE in temperature, not the final temperature. Subtract first, then put the numbers in. The question gives you c = 4200 J/kg °C for water.",
+        "right": "ΔT = 100 − 20 = 80 °C, so ΔQ = m × c × ΔT = 0.25 × 4200 × 80 = 84 000 J (84 kJ)."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Students often state that the vacuum 'stops radiation' — it does not. The vacuum eliminates conduction and convection; the silvered walls reduce radiation.",
+        "wrong": "The vacuum in a flask stops conduction, convection and radiation.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A vacuum flask keeps hot liquids hot and cold liquids cold. Explain how the design of a vacuum flask reduces heat transfer by conduction, convection, and radiation.",
-        "right": "Conduction: vacuum has no / very few particles, so conduction cannot occur (1 mark); Conduction: glass is a poor conductor (1 mark)"
+        "why": "Infrared radiation needs no particles, so it can cross a vacuum: that is how the Sun's energy reaches us. Match each part of the flask to the kind of transfer it reduces.",
+        "right": "The vacuum has no particles, so it stops conduction and convection. The silvered walls reduce radiation, because shiny surfaces are poor emitters and poor absorbers of infrared. The glass and the stopper are poor conductors."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Confusing liquids and gases by saying liquid particles are 'far apart' — liquid particles are close together (only the arrangement is random), it is gas particles that are widely separated.",
+        "wrong": "In a liquid, the particles are far apart and arranged randomly.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Using the kinetic particle model, describe the arrangement, separation and motion of the particles in (a) a solid, (b) a liquid, and (c) a gas.",
-        "right": "Solid: regularly arranged / lattice and closely packed (1); Solid: vibrate about fixed positions / cannot move past each other (1)"
+        "why": "Only in a gas are the particles far apart. That is why you can squash a gas but not a liquid. For each state, give the arrangement, the spacing and the motion.",
+        "right": "Solid: close together in a regular pattern, vibrating about fixed positions. Liquid: close together but in no pattern, sliding past each other. Gas: far apart, moving quickly in all directions."
       }
     ],
     "rapidChecks": [
@@ -3418,31 +3418,31 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Confusing period and frequency — e.g. writing T = 40/8 = 5 s instead of using T = 1/f. Also forgetting units on the final answer.",
+        "wrong": "40 waves pass in 8 s, so the period is 40 ÷ 8 = 5 s.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A student measures that 40 complete water waves pass a fixed point in 8 seconds, and adjacent crests are 0.25 m apart. Find the frequency, period and speed.",
-        "right": "f = 40/8 = 5 Hz (1 mark); T = 1/5 = 0.2 s (1 mark)"
+        "why": "40 ÷ 8 is how many waves pass each second: that is the frequency. The period is the time for ONE wave, 8 ÷ 40 = 0.2 s. Give the unit with every answer: Hz, s and m/s.",
+        "right": "Frequency = 40 ÷ 8 = 5 Hz. Period T = 1 ÷ f = 1 ÷ 5 = 0.2 s. With a wavelength of 0.25 m, speed = f × λ = 5 × 0.25 = 1.25 m/s."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Inverting Snell's law and writing n = sin r / sin i (giving n less than 1 for glass). Also: forgetting to check whether TIR occurs by comparing angles.",
+        "wrong": "Light passes from air into glass with i = 48° and r = 30°, so n = sin 30° ÷ sin 48° = 0.67.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A ray of light in air strikes a glass block at an angle of incidence of 48°. The angle of refraction inside the glass is 30°. Find the refractive index.",
-        "right": "n = sin 48° / sin 30° (correct substitution) (1 mark); n = 1.49 (accept 1.48–1.50) with no unit (1 mark)"
+        "why": "When light goes from air into glass, the angle in air goes on top. The refractive index of glass is always more than 1, so 0.67 tells you that the fraction is upside down.",
+        "right": "n = sin i ÷ sin r = sin 48° ÷ sin 30° = 1.49 (no unit)."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "For part (b): dividing the wrong way round (object distance ÷ image distance = 0.4), or mixing a height with a distance in the same ratio. For part (c): saying light is reflected by mirrors inside the fibre, rather than TIR.",
+        "wrong": "Light stays inside an optical fibre because mirrors along the walls reflect it.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A student uses a converging lens of focal length 5 cm to examine a postage stamp placed 3 cm from the lens. (a) State whether the image is real or virtual, and upright or inverted, and explain why.",
-        "right": "Virtual and upright (1 mark); Because the object is inside F / inside the focal length (3 cm < 5 cm) (1 mark)"
+        "why": "There are no mirrors in a fibre. Name total internal reflection and give the condition for it: the angle of incidence is greater than the critical angle.",
+        "right": "The light hits the wall of the glass fibre at an angle greater than the critical angle, so it is totally internally reflected. This happens again and again along the fibre, so the signal reaches the far end."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Saying waves transfer 'particles' or matter — they transfer energy (and information), not matter.",
+        "wrong": "A wave carries particles along with it from one place to another.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: (a) State one difference between a transverse wave and a longitudinal wave. [1] (b) Give one example of each type of wave. [2]",
-        "right": "Transverse = oscillation perpendicular to travel; longitudinal = oscillation parallel to travel (1 mark); Correct transverse example, e.g. light / water surface / string (1 mark)"
+        "why": "A floating duck bobs up and down as a wave passes. The wave moves on, but it does not carry the duck, or the water, along with it.",
+        "right": "Waves transfer energy and information without transferring matter. The oscillations are at right angles to the direction of travel in a transverse wave (e.g. light) and parallel to it in a longitudinal wave (e.g. sound)."
       }
     ],
     "rapidChecks": [
@@ -3524,30 +3524,30 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Stating that light travels faster than sound without explaining WHY sound cannot travel through a vacuum at all.",
+        "wrong": "Sound cannot travel through a vacuum because it is slower than light.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Explain why sound cannot travel through a vacuum, but light can.",
+        "why": "Speed does not explain it. Give three steps: sound needs particles to vibrate, a vacuum has none, and light does not need any.",
         "right": "Sound needs a medium: particles that vibrate and pass the energy on. A vacuum has no particles, so nothing carries it. Light is an electromagnetic wave (oscillating electric and magnetic fields), so it needs no medium."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Forgetting to divide by 2 in part (a), giving 0.123 m instead of 0.0616 m.",
+        "wrong": "The echo returns after 80 × 10⁻⁶ s at 1540 m/s, so the stone is 1540 × 80 × 10⁻⁶ = 0.123 m deep.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A doctor uses an ultrasound scanner to find a kidney stone. A pulse is sent into the body and an echo is detected 80 × 10⁻⁶ s later. The speed of ultrasound in the body is 1540 m/s. Calculate the depth of the stone.",
+        "why": "0.123 m is the distance there AND back: the ultrasound pulse goes to the kidney stone and returns as an echo. The depth is half of that.",
         "right": "depth = (v × t) / 2 = (1540 × 80 × 10⁻⁶) / 2 = 0.0616 m (about 6.2 cm)"
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Confusing infrared with ultraviolet, or placing visible light at the wrong position relative to UV and IR.",
+        "wrong": "From lowest to highest frequency: radio waves, microwaves, ultraviolet, visible light, infrared, X-rays, gamma rays.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: State the order of the electromagnetic spectrum from lowest to highest frequency, and for any TWO regions, describe one use and one hazard.",
+        "why": "Infrared and ultraviolet are swapped. 'Infra' means below and 'ultra' means beyond: infrared is below red light in frequency, and ultraviolet is beyond violet.",
         "right": "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Infrared is just below visible light in frequency; ultraviolet is just above it."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Describing the particles as travelling along with the wave, rather than vibrating about a fixed rest position.",
+        "wrong": "The air particles travel from the loudspeaker to your ear.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Describe how a vibrating loudspeaker cone produces a sound wave in the air in front of it. Use the words compression and rarefaction in your answer.",
+        "why": "The wave travels to your ear; each particle only vibrates about its own place. Use the words compression and rarefaction, and say which way the particles vibrate.",
         "right": "Cone moves forward: particles are pushed together, making a compression (high pressure). Cone moves back: particles spread apart, making a rarefaction (low pressure). The particles only vibrate to and fro about fixed positions, parallel to the wave direction; they do not travel along with it."
       }
     ],
@@ -3631,31 +3631,31 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Students often calculate the total p.d. (9 V) divided by one resistor alone, ignoring that p.d. is shared in series.",
+        "wrong": "A 9 V battery is in series with a 6 Ω and a 3 Ω resistor, so the current is 9 ÷ 6 = 1.5 A.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A battery of e.m.f. 9 V is connected to a 6 Ω resistor and a 3 Ω resistor in series. Calculate the total resistance, then the current.",
-        "right": "R_T = 9 Ω (1 mark); I = V / R_T with V = 9 V / correct substitution (1 mark)"
+        "why": "The two resistors share the 9 V, so the 6 Ω resistor does not have 9 V across it. If you use the full 9 V, divide it by the TOTAL resistance.",
+        "right": "Total resistance = 6 + 3 = 9 Ω, so I = V ÷ R = 9 ÷ 9 = 1 A. The 6 Ω resistor then has V = I × R = 1 × 6 = 6 V across it."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Choosing the 5 A fuse without checking if it exceeds the operating current (5.2 A > 5 A means it would blow immediately).",
+        "wrong": "The kettle takes about 5 A, so fit a 5 A fuse.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A 1200 W kettle and a 60 W lamp are both connected to the 230 V mains supply. (a) Calculate the current drawn by the kettle. (c) Choose its fuse from 3 A, 5 A or 13 A.",
+        "why": "Question: a 1200 W kettle runs on the 230 V mains; choose its fuse from 3 A, 5 A or 13 A. Don't round the current down: 5.2 A is more than 5 A.",
         "right": "The kettle takes I = P / V = 1200 / 230 = 5.2 A, so a 3 A or 5 A fuse would blow in normal use. Fit the 13 A fuse, the next size above the normal current."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Saying 'the lamp is non-ohmic because it uses alternating current' — the non-linear behaviour is due to temperature change, not AC/DC.",
+        "wrong": "A filament lamp has a curved I–V graph because it uses alternating current.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Explain, using ideas about electrons, why a filament lamp has a non-linear (curved) I–V characteristic.",
-        "right": "Graph curves / becomes less steep at higher voltage (not a straight line) (1 mark); As current increases, filament temperature increases / the lamp gets hotter (1 mark)"
+        "why": "The graph is the same shape with a battery (d.c.). The cause is the rise in temperature, so say that the resistance increases.",
+        "right": "As the current increases, the filament gets hotter. Its ions vibrate more, so electrons collide with them more often and the resistance increases. The graph curves, getting less steep at higher voltages."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Saying protons were transferred from rod to cloth — protons are fixed in the nucleus.",
+        "wrong": "The polythene rod becomes negative because protons move from the rod to the cloth.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Name the type of charge on a polythene rod after it has been rubbed with a woollen cloth, and state which particles were transferred.",
-        "right": "Negatively charged (1 mark); Electrons transferred from cloth to rod (1 mark)"
+        "why": "Only electrons can be rubbed off. Protons are fixed in the nuclei of the atoms, so they do not move from one object to the other.",
+        "right": "The rod becomes negatively charged because electrons move from the cloth to the rod."
       }
     ],
     "rapidChecks": [
@@ -3739,31 +3739,31 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Doubling the current and then simply stating the force doubles — forgetting that the force becomes zero because the wire is now parallel to the field.",
+        "wrong": "The current is doubled and the wire is turned parallel to the magnetic field, so the force doubles.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Extension (beyond 4PH1): A straight wire carries 4.0 A at right angles to a field of flux density 0.25 T, with 0.30 m of it in the field. The current is then doubled and the wire is turned parallel to the field.",
-        "right": "Extension (beyond 4PH1): F = BIL = 0.25 × 4.0 × 0.30 = 0.30 N when perpendicular; 0 N when parallel to field"
+        "why": "Look at the direction of the wire before the size of the current. (Extension, not in 4PH1: at right angles to a 0.25 T field, 0.30 m of wire carrying 4.0 A feels F = BIL = 0.25 × 4.0 × 0.30 = 0.30 N.)",
+        "right": "The force is zero: there is no force on a wire that is parallel to the magnetic field, whatever the current. At right angles to the field, doubling the current would double the force."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Describing the relay as passing the large current through the electromagnet itself — the key point is that the two circuits are electrically isolated.",
+        "wrong": "The large current flows through the electromagnet in the relay.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: Describe how a relay uses an electromagnet to allow a small control current to switch a large current in a separate circuit.",
+        "why": "The two circuits are separate: that is how a small current can switch on a large one safely. When the small current is switched off, the electromagnet loses its magnetism and a spring opens the contacts.",
         "right": "Only the small control current flows in the electromagnet's coil. The armature it attracts closes the contacts of a separate circuit, and the large current flows only in that circuit."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Using P = VI to calculate cable power loss instead of P = I²R — V here is the voltage drop across the cables (not the transmission voltage).",
+        "wrong": "Power wasted in the cables = V × I = 400 000 × 1250 = 500 MW.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: A power station generates 500 MW at 25 kV. A step-up transformer raises this to 400 kV for transmission along cables of total resistance 4.0 Ω. Calculate the power wasted in the cables.",
-        "right": "Current first: I = P/V = 500×10⁶ / 400×10³ = 1250 A. Then cable loss: P_loss = I²R = 1250² × 4.0 = 6.25×10⁶ W (6.25 MW)."
+        "why": "400 kV × 1250 A is all the power being sent, not the power lost. For the loss use I²R, with R the resistance of the cables. (Question: 500 MW is sent at 400 kV through cables of total resistance 4.0 Ω.)",
+        "right": "Current: I = P ÷ V = 500 × 10⁶ ÷ (400 × 10³) = 1250 A. Power wasted = I²R = 1250² × 4.0 = 6.25 × 10⁶ W (6.25 MW)."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Writing 'opposite poles repel' — it is opposite (unlike) poles that attract.",
+        "wrong": "The north pole and the south pole repel, because opposite poles repel.",
         "verdict": "Common Exam Slip",
-        "why": "Question focus: State the basic law of magnetic poles, and use it to explain what happens when the north pole of one bar magnet is brought close to the south pole of another.",
-        "right": "Like poles repel / unlike poles attract; North and south are unlike poles"
+        "why": "Opposite poles are unlike poles, so they attract. Give three steps: state the law, say which kind of poles these are, say what happens.",
+        "right": "Like poles repel and unlike poles attract. A north pole and a south pole are unlike poles, so the two magnets attract."
       }
     ],
     "rapidChecks": [
@@ -3917,7 +3917,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       {
         "label": "Redshift & CMBR Evidence for the Big Bang (8.13P–8.18P)",
         "hook": "🌌 Redshift proves Expansion; CMBR proves the Hot Beginning!",
-        "detail": "<strong>Redshift</strong>: more distant galaxies show greater shift to longer wavelengths → receding faster → Universe is expanding, so it was once all squeezed into one tiny, hot, dense point. · <strong>CMBR</strong>: uniform microwave radiation from all directions is stretched remnant gamma radiation from the hot, dense early Universe — <strong>predicted ONLY by Big Bang</strong> (Steady State has no hot origin)."
+        "detail": "<strong>Redshift</strong>: more distant galaxies show greater shift to longer wavelengths → receding faster → Universe is expanding, so it was once all squeezed into one tiny, hot, dense point. · <strong>CMBR</strong>: uniform microwave radiation from all directions is stretched remnant gamma radiation from the hot, dense early Universe — <strong>predicted ONLY by Big Bang</strong> (the Steady State theory also has an expanding Universe, so redshift fits both theories, but it has no hot beginning that could leave CMBR behind)."
       },
       {
         "label": "Comet Elliptical Orbit Energy & Speed (8.4–8.6)",
@@ -3952,28 +3952,28 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Forgetting to convert the period from days to seconds — using T = 365.25 gives an answer in m/day rather than m/s.",
+        "wrong": "The Earth's orbit has a radius of 1.50 × 10¹¹ m and takes 365.25 days, so v = 2π × 1.50 × 10¹¹ ÷ 365.25 = 2.6 × 10⁹ m/s.",
         "verdict": "Common Exam Slip",
-        "why": "The radius is in metres and the speed is wanted in m/s, so T must be in seconds: 365.25 × 24 × 3600 = 3.156 × 10⁷ s.",
-        "right": "T converted to seconds correctly (3.156 × 10⁷ s or equivalent) [1]; Correct substitution into v = 2πr / T [1]"
+        "why": "With T in days, that answer is really in metres per DAY. For m/s, T must be in seconds. A quick check: 2.6 × 10⁹ m/s would be faster than light.",
+        "right": "T = 365.25 × 24 × 3600 = 3.156 × 10⁷ s, so v = 2πr ÷ T = 2π × 1.50 × 10¹¹ ÷ (3.156 × 10⁷) = 3.0 × 10⁴ m/s."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Confusing the fate of massive stars with Sun-like stars — a common error is to say the massive star becomes a red giant and then a white dwarf.",
+        "wrong": "A star much more massive than the Sun becomes a red giant and ends as a white dwarf.",
         "verdict": "Common Exam Slip",
         "why": "Red giant then white dwarf is the path of a star of similar mass to the Sun. A much more massive star becomes a red supergiant and explodes.",
         "right": "Nebula → protostar → main-sequence star → red supergiant → supernova → neutron star or black hole."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Stating that redshift means the light itself becomes red, rather than that the wavelength is longer than it would be from a stationary source.",
+        "wrong": "Redshift means that the light from a distant galaxy turns red.",
         "verdict": "Common Exam Slip",
         "why": "Every wavelength in the light is stretched, so the spectral lines move towards the red end. The light does not simply turn red.",
-        "right": "Redshift: observed wavelength longer than expected / shifted toward red end of spectrum [1]; Caused by galaxies moving away from us / Doppler effect for a receding source [1]"
+        "right": "The wavelength we observe is longer than the wavelength the galaxy gave out, so the light is shifted towards the red end of the spectrum. This happens because the galaxy is moving away from us."
       },
       {
         "spec": "Edexcel 4PH1 · Structured QA",
-        "wrong": "Dividing Δλ by the observed wavelength 689 nm instead of the reference laboratory wavelength λ₀ = 656 nm.",
+        "wrong": "A line of wavelength 656 nm is seen at 689 nm, so v / c = 33 / 689 and v = 1.4 × 10⁷ m/s.",
         "verdict": "Common Exam Slip",
         "why": "λ₀ is the wavelength measured in the laboratory. The fractional change is always worked out from that reference value.",
         "right": "Δλ / λ₀ = 33 / 656 = v / c, so v = (33 / 656) × 3.0 × 10⁸ = 1.5 × 10⁷ m/s."
@@ -3994,7 +3994,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "marks": "4 Marks",
         "points": [
           "<strong>Redshift</strong>: more distant galaxies show greater shift to longer wavelengths → receding faster → Universe is expanding, so it was once all squeezed into one tiny, hot, dense point.",
-          "<strong>CMBR</strong>: uniform microwave radiation from all directions is stretched remnant gamma radiation from the hot, dense early Universe — <strong>predicted ONLY by Big Bang</strong> (Steady State has no hot origin)."
+          "<strong>CMBR</strong>: uniform microwave radiation from all directions is stretched remnant gamma radiation from the hot, dense early Universe — <strong>predicted ONLY by Big Bang</strong> (the Steady State theory also has an expanding Universe, so redshift fits both theories, but it has no hot beginning that could leave CMBR behind)."
         ],
         "hook": "🌌 Redshift proves Expansion; CMBR proves the Hot Beginning!"
       },

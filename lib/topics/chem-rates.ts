@@ -593,17 +593,9 @@ The Contact process makes sulfuric acid. Its key reversible step is:
       {
         id: "chem-rates-qa-q03",
         question: "A student uses the 'disappearing cross' method to investigate the rate of the reaction between sodium thiosulfate solution and dilute hydrochloric acid. A sulfur precipitate slowly obscures a cross drawn below the flask.\n\n(a) Explain how the student can calculate the rate of reaction from this experiment.\n(b) The student repeats the experiment five times, each time using a higher concentration of sodium thiosulfate. Describe and explain the trend in results expected.\n(c) Give two disadvantages of this method compared with collecting a gas in a syringe, and state the assumption it makes.",
-        marks: 7,
+        marks: 8,
         modelAnswer: "(a) The student measures the time (t) from mixing to when the cross is no longer visible. Rate is proportional to 1/t (rate ∝ 1/time). A shorter time means a faster rate.\n\n(b) As concentration of sodium thiosulfate increases, the time for the cross to disappear decreases (faster rate). This is because more sodium thiosulfate particles per unit volume means more frequent collisions with HCl particles, so more successful collisions per second, and the sulfur precipitate forms faster.\n\n(c) This method assumes the cross disappears at the same fixed amount of precipitate each time (the endpoint is subjective and depends on the observer's judgement). Collecting gas in a syringe gives a continuous, objective measurement of the volume at any time, allowing a full rate curve to be drawn rather than just one rate value.",
-        markScheme: [
-          "(a) Measure the time taken for the cross to disappear (1)",
-          "(a) Rate = 1/time, or rate ∝ 1/time, so a shorter time means a faster rate (1)",
-          "(b) As concentration increases, the time decreases / rate increases (1)",
-          "(b) More particles per unit volume → more frequent collisions → more successful collisions per second (1)",
-          "(c) Subjective endpoint: the observer judges when the cross disappears (1)",
-          "(c) Gives only one rate value per run, whereas collecting gas gives continuous data / a full curve (1)",
-          "(c) Assumption: the same amount of sulfur has formed each time the cross disappears (1)"
-        ],
+        markScheme: ["(a) Measure the time taken for the cross to disappear (1)","(a) Rate = 1/time, or rate ∝ 1/time (1)","(b) As concentration increases, the time decreases / rate increases (1)","(b) More particles per unit volume / in the same volume (1)","(b) so collisions are more frequent / there are more successful collisions per second (1)","(c) Subjective endpoint: the observer judges when the cross disappears (1)","(c) Gives only one rate value per run, whereas collecting gas gives continuous data / a full curve (1)","(c) Assumption: the same amount of sulfur has formed each time the cross disappears (1)"],
         commonError: "Students sometimes say the cross disappears sooner because 'more sulfur is needed' or 'more sulfur is made'. The cross disappears when the same amount of sulfur has formed each time; what changes is how quickly that amount forms.",
         guideRef: "Measuring Rate & Interpreting Rate Graphs",
         difficulty: "core",
@@ -1252,7 +1244,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             guideRef: "The Haber Process",
             difficulty: "core",
             hints: [
-              "Would a lower temperature really give a higher yield?",
+              "The question tells you that a lower temperature gives a higher yield. So is yield the reason for choosing 450 °C?",
               "If yield improves at low temperature, what gets worse?",
               "Industry must balance yield against rate (and cost)."
             ]
@@ -1371,8 +1363,8 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             markScheme: [
               "One correct method: increase concentration / increase surface area (smaller pieces or powder) / add a catalyst (1)",
               "A second, different correct method (1)",
-              "(b) More particles per unit volume, or more exposed surface → more frequent collisions; for a catalyst: alternative pathway with a lower activation energy (1)",
-              "(b) More successful collisions per second / a greater proportion of collisions are successful → faster rate (1)"
+              "(b) More acid particles in the same volume / more magnesium surface exposed / catalyst: an alternative pathway with a lower activation energy (1)",
+              "(b) so collisions are more frequent / there are more successful collisions per second / catalyst: a greater proportion of collisions are successful (1)"
             ],
             commonError: "Writing 'add more acid'. A bigger volume at the same concentration has the same number of acid particles in each cm³, so collisions are no more frequent. Write 'use more concentrated acid'.",
             guideRef: "Factors Affecting Rate of Reaction",
@@ -1518,17 +1510,10 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           },
           {
             id: "chem-rates-bq1-07",
-            question: "This question is about energy and catalysts.\n\n(a) Define what is meant by a catalyst. [1]\n(b) Sketch (describe) an energy-level (reaction-profile) diagram for an exothermic reaction, showing the activation energy with and without a catalyst. Label the reactants, products, and both activation energies. [3]\n(c) Explain why a catalyst does NOT change the overall energy change (ΔH) of the reaction. [2]",
-            marks: 6,
+            question: "This question is about energy and catalysts.\n\n(a) Define what is meant by a catalyst. [2]\n(b) Sketch (describe) an energy-level (reaction-profile) diagram for an exothermic reaction, showing the activation energy with and without a catalyst. Label the reactants, products, and both activation energies. [3]\n(c) Explain why a catalyst does NOT change the overall energy change (ΔH) of the reaction. [2]",
+            marks: 7,
             modelAnswer: "(a) A catalyst is a substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, and is not used up in the reaction.\n\n(b) The diagram has 'progress of reaction' on the x-axis and 'energy' on the y-axis. The reactants are at a higher energy level than the products (exothermic). From the reactants the curve rises to a peak (the activation energy without a catalyst) and then falls to the products. A second curve with a lower peak represents the catalysed pathway (lower activation energy). Both curves start at the same reactant level and end at the same product level; the vertical drop from reactants to products is ΔH. Show each activation energy with a one-headed arrow pointing up from the reactant level to its peak, and ΔH with a one-headed arrow pointing down from reactants to products.\n\n(c) The catalyst only lowers the activation-energy barrier (the height of the peak). It does not change the energies of the reactants or the products themselves. Because ΔH is the difference between the product and reactant energies, and these are unchanged, ΔH is the same with or without the catalyst.",
-            markScheme: [
-              "(a) Increases the rate of a reaction AND is chemically unchanged / not used up at the end (both ideas) (1)",
-              "Axes and reactants above products (exothermic) (1)",
-              "Activation energy shown as the peak above the reactants; lower peak for catalysed route (1)",
-              "Both routes start and end at the same energy levels (1) (max 3 for part b)",
-              "Catalyst lowers only the peak, not the reactant/product energies (1)",
-              "ΔH is the reactant–product energy difference, which is unchanged (1)"
-            ],
+            markScheme: ["(a) Increases the rate of a reaction (1)","(a) Is not used up / is chemically unchanged at the end (1)","Axes and reactants above products (exothermic) (1)","Activation energy shown as the peak above the reactants; lower peak for catalysed route (1)","Both routes start and end at the same energy levels (1) (max 3 for part b)","Catalyst lowers only the peak, not the reactant/product energies (1)","ΔH is the reactant–product energy difference, which is unchanged (1)"],
             commonError: "Drawing the catalyst lowering the product (or reactant) energy level — a catalyst lowers only the activation-energy peak (the transition state), so ΔH is unchanged.",
             guideRef: "Collision Theory: Why Reactions Happen",
             difficulty: "challenge",

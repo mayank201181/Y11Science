@@ -26,7 +26,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm1-12",
     question:
-      "Four liquids are tested separately in an electrolysis cell fitted with inert carbon electrodes and a lamp. For which liquid will the lamp remain completely unlit?",
+      "Four liquids are tested separately in an electrolysis cell fitted with inert graphite electrodes and a lamp. For which liquid will the lamp remain completely unlit?",
     options: [
       "Molten potassium bromide (ionic compound)",
       "Aqueous sodium sulfate solution",
@@ -56,7 +56,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "In the solid metal wires and carbon electrodes, delocalised electrons carry the current. Inside the molten salt (electrolyte), there are no free electrons; instead, positively and negatively charged ions move towards opposite electrodes to carry charge. A very frequent exam mistake is stating that free electrons swim through the molten or aqueous electrolyte.",
+      "In the solid metal wires and graphite electrodes, delocalised electrons carry the current. Inside the molten salt (electrolyte), there are no free electrons; instead, positively and negatively charged ions move towards opposite electrodes to carry charge. A very frequent exam mistake is stating that free electrons swim through the molten or aqueous electrolyte.",
     difficulty: "core",
     hints: [
       "How does a solid copper wire conduct electricity?",
@@ -173,7 +173,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm1-19",
     question:
-      "A student dips carbon electrode X (connected to the positive terminal) and carbon electrode Y (connected to the negative terminal) of a d.c. battery into molten sodium bromide. In which direction do electrons move in the external circuit?",
+      "A student dips graphite electrode X (connected to the positive terminal) and graphite electrode Y (connected to the negative terminal) of a d.c. battery into molten sodium bromide. In which direction do electrons move in the external circuit?",
     options: [
       "From electrode Y through the molten sodium bromide directly to electrode X.",
       "From electrode X through the external wire and battery to electrode Y.",
@@ -219,7 +219,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm2-11",
     question:
-      "Four aqueous salt solutions are electrolysed separately using inert carbon electrodes. From which solution is a solid metal deposited at the cathode?",
+      "Four aqueous salt solutions are electrolysed separately using inert graphite electrodes. From which solution is a solid metal deposited at the cathode?",
     options: [
       "Aqueous sodium nitrate (NaNO₃)",
       "Aqueous magnesium sulfate (MgSO₄)",
@@ -282,7 +282,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm2-14",
     question:
-      "A student dilutes concentrated copper(II) chloride solution with a large volume of distilled water and electrolyses it with carbon electrodes. How do the products compare with the concentrated solution?",
+      "A student dilutes concentrated copper(II) chloride solution with a large volume of distilled water and electrolyses it with graphite electrodes. How do the products compare with the concentrated solution?",
     options: [
       "The cathode changes from copper to hydrogen, while the anode still releases chlorine.",
       "The cathode still deposits copper, while the anode changes from chlorine to oxygen.",
@@ -328,7 +328,7 @@ const p2Extra: MCQ[] = [
     options: [
       "Sodium metal forms at the cathode and then dissolves quietly into the water.",
       "Chlorine gas dissolves at the anode to produce an alkaline solution of bleach.",
-      "Extra OH⁻ ions are released from the carbon electrodes into the electrolyte.",
+      "Extra OH⁻ ions are released from the graphite electrodes into the electrolyte.",
       "H⁺ and Cl⁻ ions are discharged, leaving an excess of Na⁺ and OH⁻ ions in solution.",
     ],
     answerIndex: 3,
@@ -366,7 +366,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm2-18",
     question:
-      "Three cells with inert carbon electrodes contain: (1) molten NaCl, (2) concentrated NaCl(aq), and (3) very dilute NaCl(aq). Which cells produce chlorine at the anode, and which produce hydrogen at the cathode?",
+      "Three cells with inert graphite electrodes contain: (1) molten NaCl, (2) concentrated NaCl(aq), and (3) very dilute NaCl(aq). Which cells produce chlorine at the anode, and which produce hydrogen at the cathode?",
     options: [
       "Chlorine at anode in (1) only; hydrogen at cathode in (2) and (3).",
       "Chlorine at anode in (1), (2) and (3); hydrogen at cathode in (3) only.",
@@ -387,7 +387,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm2-19",
     question:
-      "Aqueous copper(II) sulfate is electrolysed for a long period using inert carbon electrodes. Besides the blue colour fading, how does the pH of the solution change and why?",
+      "Aqueous copper(II) sulfate is electrolysed for a long period using inert graphite electrodes. Besides the blue colour fading, how does the pH of the solution change and why?",
     options: [
       "The pH increases because Cu²⁺ ions and H⁺ ions are both removed at the cathode.",
       "The pH decreases because Cu²⁺ and OH⁻ are discharged, leaving H⁺ and SO₄²⁻ ions.",
@@ -408,7 +408,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm2-20",
     question:
-      "Aqueous silver nitrate is electrolysed first with carbon electrodes and then with silver electrodes. Which statement correctly compares the anode reaction in the two experiments?",
+      "Aqueous silver nitrate is electrolysed first with graphite electrodes and then with silver electrodes. Which statement correctly compares the anode reaction in the two experiments?",
     options: [
       "Both anodes release oxygen gas because nitrate ions are never discharged from solution.",
       "The carbon anode dissolves to form CO₂, while the silver anode releases oxygen gas.",
@@ -417,7 +417,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Carbon is an inert electrode and nitrate is not a halide, so with carbon electrodes OH⁻ is oxidised to oxygen at the anode (4OH⁻ → O₂ + 2H₂O + 4e⁻). A silver anode matches the Ag⁺ cation in solution, so it is an active electrode and dissolves instead (Ag → Ag⁺ + e⁻). Students often forget to check whether the anode is inert or active before applying the aqueous anion rules.",
+      "Carbon is an inert electrode and nitrate is not a halide, so with graphite electrodes OH⁻ is oxidised to oxygen at the anode (4OH⁻ → O₂ + 2H₂O + 4e⁻). A silver anode matches the Ag⁺ cation in solution, so it is an active electrode and dissolves instead (Ag → Ag⁺ + e⁻). Students often forget to check whether the anode is inert or active before applying the aqueous anion rules.",
     difficulty: "challenge",
     hints: [
       "First decide which anode is inert and which anode is active (same metal as the cation in solution).",
@@ -537,7 +537,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm3-16",
     question:
-      "Aqueous copper(II) sulfate is electrolysed using two pre-weighed inert carbon electrodes. After 15 minutes, how have the masses of the cathode and anode changed?",
+      "Aqueous copper(II) sulfate is electrolysed using two pre-weighed inert graphite electrodes. After 15 minutes, how have the masses of the cathode and anode changed?",
     options: [
       "The cathode loses mass and the anode gains an equal amount of mass.",
       "The cathode gains mass (copper deposited) and the anode mass stays unchanged.",
@@ -546,11 +546,11 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "At the cathode, Cu²⁺ ions are reduced to solid copper metal (Cu²⁺ + 2e⁻ → Cu), increasing the cathode's mass. At the inert carbon anode, oxygen gas is released from OH⁻ ions in solution (4OH⁻ → O₂ + 2H₂O + 4e⁻) without the carbon electrode reacting at room temperature, so the anode's mass stays unchanged. A common trap is thinking the carbon anode loses mass (confusing it with an active copper anode or hot aluminium extraction).",
+      "At the cathode, Cu²⁺ ions are reduced to solid copper metal (Cu²⁺ + 2e⁻ → Cu), increasing the cathode's mass. At the inert graphite anode, oxygen gas is released from OH⁻ ions in solution (4OH⁻ → O₂ + 2H₂O + 4e⁻) without the carbon electrode reacting at room temperature, so the anode's mass stays unchanged. A common trap is thinking the graphite anode loses mass (confusing it with an active copper anode or hot aluminium extraction).",
     difficulty: "core",
     hints: [
       "What solid product coats the cathode in CuSO₄(aq)?",
-      "Does an inert carbon anode at room temperature dissolve, or does O₂ come from OH⁻ ions in solution?",
+      "Does an inert graphite anode at room temperature dissolve, or does O₂ come from OH⁻ ions in solution?",
     ],
     strategy: "Check whether solid is deposited or dissolved at each electrode separately",
     guideRef: "Worked Examples — Aqueous Electrolysis",
@@ -622,7 +622,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-electrochemistry-bm3-20",
     question:
-      "Two beakers of blue copper(II) sulfate solution are electrolysed for 20 minutes: Beaker P uses carbon electrodes and Beaker Q uses copper electrodes. Which statement accurately compares both beakers?",
+      "Two beakers of blue copper(II) sulfate solution are electrolysed for 20 minutes: Beaker P uses graphite electrodes and Beaker Q uses copper electrodes. Which statement accurately compares both beakers?",
     options: [
       "Both beakers release oxygen bubbles at the anode, and both solutions fade to colourless.",
       "Both cathodes gain a pink-brown copper coat, but only Beaker P fades and evolves oxygen.",
@@ -631,11 +631,11 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "In both beakers, Cu²⁺ ions are reduced at the cathode (Cu²⁺ + 2e⁻ → Cu), giving a pink-brown copper deposit. In Beaker P (inert carbon anode), OH⁻ is oxidised to oxygen bubbles and [Cu²⁺] drops so the blue colour fades; in Beaker Q (active copper anode), the anode dissolves (Cu → Cu²⁺ + 2e⁻), so no gas forms and the blue colour stays constant. A common trap is thinking oxygen forms in both cells.",
+      "In both beakers, Cu²⁺ ions are reduced at the cathode (Cu²⁺ + 2e⁻ → Cu), giving a pink-brown copper deposit. In Beaker P (inert graphite anode), OH⁻ is oxidised to oxygen bubbles and [Cu²⁺] drops so the blue colour fades; in Beaker Q (active copper anode), the anode dissolves (Cu → Cu²⁺ + 2e⁻), so no gas forms and the blue colour stays constant. A common trap is thinking oxygen forms in both cells.",
     difficulty: "challenge",
     hints: [
       "Does changing the anode material change the cathode reaction in CuSO₄(aq)?",
-      "Compare what happens at an inert carbon anode versus an active copper anode — both for gas bubbles and [Cu²⁺].",
+      "Compare what happens at an inert graphite anode versus an active copper anode — both for gas bubbles and [Cu²⁺].",
     ],
     strategy: "Keep the cathode reaction identical, then contrast inert vs active anode effects",
     guideRef: "Worked Examples — Aqueous Electrolysis",
@@ -949,7 +949,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm5-05",
         question:
-          "A student electrolyses concentrated hydrochloric acid (HCl) with carbon electrodes and then repeats the test with extremely dilute hydrochloric acid. Which anode products are obtained?",
+          "A student electrolyses concentrated hydrochloric acid (HCl) with graphite electrodes and then repeats the test with extremely dilute hydrochloric acid. Which anode products are obtained?",
         options: [
           "Chlorine from concentrated HCl; oxygen from extremely dilute HCl.",
           "Hydrogen from concentrated HCl; chlorine from extremely dilute HCl.",
@@ -1049,7 +1049,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm5-10",
         question:
-          "Concentrated aqueous sodium iodide is electrolysed with carbon electrodes, forming a brown colour around the anode. Which half-equation accounts for this observation?",
+          "Concentrated aqueous sodium iodide is electrolysed with graphite electrodes, forming a brown colour around the anode. Which half-equation accounts for this observation?",
         options: [
           "2I⁻ → I₂ + 2e⁻",
           "2I⁻ + 2e⁻ → I₂",
@@ -1154,7 +1154,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm5-15",
         question:
-          "An aqueous solution of a magnesium halide is electrolysed with carbon electrodes. The cathode gas gives a squeaky pop with a lit splint, and the anode gas relights a glowing splint. What must be true about the electrolyte?",
+          "An aqueous solution of a magnesium halide is electrolysed with graphite electrodes. The cathode gas gives a squeaky pop with a lit splint, and the anode gas relights a glowing splint. What must be true about the electrolyte?",
         options: [
           "It is a concentrated magnesium halide solution, because magnesium is above hydrogen.",
           "It is a very dilute magnesium halide solution, so OH⁻ is oxidised instead of the halide.",
@@ -1191,7 +1191,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm5-17",
         question:
-          "Aqueous copper(II) nitrate (Cu(NO₃)₂) is electrolysed with inert carbon electrodes. Which ions are discharged at the electrodes, and which ions remain in the solution?",
+          "Aqueous copper(II) nitrate (Cu(NO₃)₂) is electrolysed with inert graphite electrodes. Which ions are discharged at the electrodes, and which ions remain in the solution?",
         options: [
           "H⁺ and NO₃⁻ are discharged; Cu²⁺ and OH⁻ remain in solution.",
           "Cu²⁺ and NO₃⁻ are discharged; H⁺ and OH⁻ remain in solution.",
@@ -1233,7 +1233,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm5-19",
         question:
-          "When concentrated aqueous copper(II) bromide is electrolysed with carbon electrodes, what is the balanced overall ionic equation for the electrolysis?",
+          "When concentrated aqueous copper(II) bromide is electrolysed with graphite electrodes, what is the balanced overall ionic equation for the electrolysis?",
         options: [
           "2H⁺ + 2Br⁻ → H₂ + Br₂",
           "2Cu²⁺ + 4OH⁻ → 2Cu + O₂ + 2H₂O",
@@ -1283,7 +1283,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm6-01",
         question:
-          "A student melts two white solids separately and tests each molten liquid in an electrolysis cell with carbon electrodes. Solid X conducts and produces a shiny metal and a gas; solid Y does not conduct. What can be deduced?",
+          "A student melts two white solids separately and tests each molten liquid in an electrolysis cell with graphite electrodes. Solid X conducts and produces a shiny metal and a gas; solid Y does not conduct. What can be deduced?",
         options: [
           "Solid X is a metal and solid Y is an ionic compound.",
           "Both X and Y are ionic compounds, but Y contains too few electrons.",
@@ -1336,7 +1336,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm6-04",
         question:
-          "Concentrated aqueous magnesium bromide (MgBr₂) and aqueous magnesium sulfate (MgSO₄) are electrolysed in separate cells with carbon electrodes. Which electrode products are identical in both cells, and which differ?",
+          "Concentrated aqueous magnesium bromide (MgBr₂) and aqueous magnesium sulfate (MgSO₄) are electrolysed in separate cells with graphite electrodes. Which electrode products are identical in both cells, and which differ?",
         options: [
           "Both deposit magnesium at the cathode; the anodes give bromine and oxygen respectively.",
           "Both evolve hydrogen at the cathode; the anodes give bromine and oxygen respectively.",
@@ -1457,7 +1457,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm6-10",
         question:
-          "An aqueous solution is electrolysed with carbon electrodes. A pink-brown solid coats the cathode, a pale yellow-green gas that bleaches damp litmus evolves at the anode, and the blue solution fades. What is the electrolyte?",
+          "An aqueous solution is electrolysed with graphite electrodes. A pink-brown solid coats the cathode, a pale yellow-green gas that bleaches damp litmus evolves at the anode, and the blue solution fades. What is the electrolyte?",
         options: [
           "Aqueous copper(II) sulfate",
           "Concentrated aqueous sodium chloride",
@@ -1511,7 +1511,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm6-13",
         question:
-          "Aqueous copper(II) sulfate is electrolysed with inert carbon electrodes until 0.40 mol of copper is deposited on the cathode. How many moles of oxygen gas are evolved at the anode?",
+          "Aqueous copper(II) sulfate is electrolysed with inert graphite electrodes until 0.40 mol of copper is deposited on the cathode. How many moles of oxygen gas are evolved at the anode?",
         options: ["0.80 mol", "0.40 mol", "0.10 mol", "0.20 mol"],
         answerIndex: 3,
         explanation:
@@ -1527,7 +1527,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm6-14",
         question:
-          "Concentrated aqueous sodium chloride is electrolysed with carbon electrodes for a very long time until the chloride ion concentration becomes extremely low. How does the anode product change?",
+          "Concentrated aqueous sodium chloride is electrolysed with graphite electrodes for a very long time until the chloride ion concentration becomes extremely low. How does the anode product change?",
         options: [
           "It switches from chlorine gas to oxygen gas because OH⁻ ions outcompete scarce Cl⁻ ions.",
           "It switches from chlorine gas to hydrogen gas because H⁺ ions move to the anode.",

@@ -7,7 +7,7 @@ import { gradeAnswer } from "@/lib/grade";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
 import { useStore } from "@/lib/store";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
-import { Markdown } from "./Markdown";
+import { Inline, Markdown } from "./Markdown";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
 // A timed challenge over a topic's challenge-difficulty questions. MCQs auto-mark;
@@ -151,13 +151,13 @@ export function ChallengeMode({
                   className={`w-full text-left px-4 py-3 rounded-xl border ${cls}`}
                 >
                   <span className="font-bold mr-2">{String.fromCharCode(65 + dispIdx)}.</span>
-                  {opt}
+                  <Inline text={opt} />
                 </button>
               );
             })}
             {picked !== null && (
               <div className="text-sm rounded-lg bg-bg-soft border border-line p-3">
-                {(q as MCQ).explanation}
+                <Inline text={(q as MCQ).explanation} />
                 <div className="mt-2">
                   <button
                     className="btn btn-primary text-sm"
@@ -355,8 +355,8 @@ function QaChallenge({
                         {pt.awarded ? "✓" : "✕"}
                       </span>
                       <div className="min-w-0 flex-1">
-                        <div className={pt.awarded ? "font-semibold" : "text-ink-soft"}>{pt.point}</div>
-                        <p className="mt-0.5 text-xs text-ink-soft">{pt.reason}</p>
+                        <div className={pt.awarded ? "font-semibold" : "text-ink-soft"}><Inline text={pt.point} /></div>
+                        <p className="mt-0.5 text-xs text-ink-soft"><Inline text={pt.reason} /></p>
                       </div>
                     </li>
                   ))}
@@ -365,7 +365,7 @@ function QaChallenge({
 
               <div className="rounded-xl bg-bg-soft border border-line p-3.5 text-sm">
                 <div className="text-xs font-bold text-ink-soft mb-1">Feedback</div>
-                <p>{aiResult.feedback}</p>
+                <p><Inline text={aiResult.feedback} /></p>
               </div>
             </>
           ) : (
@@ -393,7 +393,7 @@ function QaChallenge({
                         >
                           {hit ? "✓" : "✕"}
                         </span>
-                        <span className={hit ? "font-semibold" : "text-ink-soft"}>{m}</span>
+                        <span className={hit ? "font-semibold" : "text-ink-soft"}><Inline text={m} /></span>
                       </li>
                     );
                   })}
@@ -412,13 +412,13 @@ function QaChallenge({
               <div className="text-xs font-bold text-ink-soft mb-1">{sol.label}</div>
               <ol className="list-decimal ml-5 text-sm space-y-1">
                 {sol.steps.map((s, j) => (
-                  <li key={j}>{s}</li>
+                  <li key={j}><Inline text={s} /></li>
                 ))}
               </ol>
             </div>
           ))}
 
-          {q.commonError && <p className="text-sm tone-rose">⚠️ Common error: {q.commonError}</p>}
+          {q.commonError && <p className="text-sm tone-rose">⚠️ Common error: <Inline text={q.commonError} /></p>}
 
           <div>
             <button className="btn btn-primary text-sm" onClick={() => onResult(verdict === "correct")}>

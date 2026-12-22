@@ -17,7 +17,7 @@ export const physNuclear: Topic = {
     {
       heading: "The Nuclear Model of the Atom",
       body:
-        'Before 1911 most physicists pictured the atom as J. J. Thomson\'s **plum-pudding model** — a diffuse blob of positive charge studded with electrons.\n\n**Geiger–Marsden (Rutherford) scattering experiment:** A thin gold foil was bombarded with alpha particles from a radioactive source. A zinc-sulfide detector screen, able to rotate around the foil, recorded flashes wherever alphas struck.\n\n- Most alpha particles passed **straight through** with little deflection.\n- A small fraction — about 1 in 8 000 — were deflected through **large angles** (> 90°).\n- A tiny fraction of these **bounced almost straight back** (angle ≈ 180°).\n\nThese observations could not be explained by the plum-pudding model. Rutherford concluded:\n\n- The atom is **mostly empty space** (most particles pass through).\n- Almost all the mass and **all the positive charge** is concentrated in a **tiny central nucleus** (large-angle scattering and back-scatter).\n- Electrons **orbit the nucleus** at relatively large distances.\n\nModern nuclear model values: nuclear diameter ≈ 10⁻¹⁴ m; atomic diameter ≈ 10⁻¹⁰ m — the nucleus is about 10 000 times smaller than the atom.',
+        'Before 1911 most physicists pictured the atom as J. J. Thomson\'s **plum-pudding model** — a diffuse blob of positive charge studded with electrons.\n\n*Syllabus note:* the plum-pudding model and the scattering experiment below are extension (beyond 4PH1). The specification (7.2) asks only for the structure of the atom: protons, neutrons and electrons.\n\n**Geiger–Marsden (Rutherford) scattering experiment:** A thin gold foil was bombarded with alpha particles from a radioactive source. A zinc-sulfide detector screen, able to rotate around the foil, recorded flashes wherever alphas struck.\n\n- Most alpha particles passed **straight through** with little deflection.\n- A small fraction — about 1 in 8 000 — were deflected through **large angles** (> 90°).\n- A tiny fraction of these **bounced almost straight back** (angle ≈ 180°).\n\nThese observations could not be explained by the plum-pudding model. Rutherford concluded:\n\n- The atom is **mostly empty space** (most particles pass through).\n- Almost all the mass and **all the positive charge** is concentrated in a **tiny central nucleus** (large-angle scattering and back-scatter).\n- Electrons **orbit the nucleus** at relatively large distances.\n\nModern nuclear model values: nuclear diameter ≈ 10⁻¹⁴ m; atomic diameter ≈ 10⁻¹⁰ m — the nucleus is about 10 000 times smaller than the atom.',
       diagrams: [
         {
           caption: "Rutherford scattering experiment — most particles pass through; a few are deflected",
@@ -146,7 +146,7 @@ export const physNuclear: Topic = {
     {
       heading: "Uses, Dangers and Safety of Radioactivity",
       body:
-        "**Uses of radioactivity:**\n\n- **Medical tracers:** A gamma-emitting isotope (e.g., technetium-99m) is injected. Because it passes through tissue, a gamma camera outside the body can image organ function. The isotope must have a short half-life (hours) so radiation dose is minimised.\n- **Cancer treatment (radiotherapy):** A focused beam of gamma radiation (or beta emitters placed near the tumour) kills cancerous cells. Healthy tissue is protected by rotating the beam or directing it precisely.\n- **Sterilisation of medical equipment:** Gamma radiation kills bacteria and viruses without heating fragile instruments.\n- **Smoke detectors:** A small amount of americium-241 (alpha emitter) ionises air between two electrodes, creating a small current. Smoke particles disrupt the current, triggering the alarm. Alpha is used because it is strongly ionising and is easily absorbed by smoke; it is also stopped by the detector casing, so it does not escape.\n- **Carbon dating:** Living organisms absorb carbon-14 (¹⁴C, t½ ≈ 5 700 yr) through photosynthesis and food. On death, uptake stops and ¹⁴C decays. Measuring the remaining ¹⁴C/¹²C ratio gives the age. Reliable up to ≈50 000 years.\n- **Rock dating (potassium-argon, uranium-lead):** Very long half-life isotopes (e.g., ²³⁸U, t½ = 4.5 × 10⁹ yr) allow the age of rocks to be determined over geological timescales.\n- **Thickness monitoring in industry:** Beta emitters are placed on one side of a thin sheet (such as paper or metal foil); detectors on the other. If count rate drops, the sheet is too thick; if it rises, too thin. The production line adjusts automatically.\n\n**Dangers of ionising radiation:**\n- Radiation can **ionise atoms in living cells**, damaging DNA.\n- At high doses: **radiation sickness**, cell death, organ failure, increased cancer risk.\n- **Alpha** is most dangerous if the source is **inside the body** (inhaled radon or ingested); **gamma** is most penetrating and dangerous externally.\n- Long-term low-dose exposure increases the **risk of cancer** and genetic mutation.\n\n**Safety precautions:**\n- Keep sources in **lead-lined containers** when not in use.\n- Use **long-handled tongs** (never hold sources directly).\n- **Minimise time** of exposure; **maximise distance** from source (intensity ∝ 1/d²).\n- Wear **film badges** or dosimeters to monitor cumulative dose.\n- Radioactive waste must be safely **stored or buried** in approved facilities.\n\n**Nuclear fission:** A heavy nucleus (e.g., ²³⁵U) absorbs a slow neutron, becomes unstable and **splits** into two smaller 'daughter' nuclei, releasing **2 or 3 fast neutrons** and a large amount of energy. A typical equation is:\n\n`²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n`\n\n(Check: A: 235 + 1 = 141 + 92 + 3 ✓; Z: 92 + 0 = 56 + 36 + 0 ✓.) The energy released comes from the loss of mass (E = mc²) and appears as kinetic energy of the fragments, which heats the reactor.\n\n**Chain reaction:** each released neutron can be absorbed by another ²³⁵U nucleus, causing further fissions. If on average more than one neutron from each fission goes on to cause another, the reaction grows rapidly. A **nuclear bomb** uses an uncontrolled chain reaction.\n\n**Nuclear reactor outline (controlled fission):**\n- **Fuel rods** contain uranium enriched in uranium-235 (or plutonium-239), and these nuclei undergo fission.\n- A **moderator** (e.g. water or graphite) **slows** the fast neutrons so they are more readily absorbed and keep the chain reaction going.\n- **Control rods** (e.g. boron or cadmium) **absorb** surplus neutrons; lowering them slows the reaction, raising them speeds it up — keeping the rate steady (about one neutron per fission continuing).\n- A **coolant** carries away the heat, which boils water to steam; the steam turns a **turbine** and **generator** to produce electricity.\n- Thick **concrete shielding** absorbs the escaping radiation to protect workers.\n\n**Nuclear fusion in stars:** In the cores of stars, light nuclei **join** to form a heavier nucleus, releasing enormous energy (E = mc²). In the Sun, hydrogen nuclei fuse in stages to form helium. A simple fusion equation to practise balancing, the one used in experimental fusion reactors on Earth, is:\n\n`²₁H + ³₁H → ⁴₂He + ¹₀n`\n\n(deuterium + tritium → helium-4 + a neutron). Fusion requires **extremely high temperatures (>10⁷ K)** and pressures so the positively charged nuclei move fast enough to overcome their electrostatic repulsion and get close enough to fuse. Fusion (light nuclei joining) and fission (heavy nuclei splitting) both release energy because the products have **less mass** than the starting nuclei; the 'lost' mass becomes energy via E = mc².",
+        "**Uses of radioactivity:**\n\n- **Medical tracers:** A gamma-emitting isotope (e.g., technetium-99m) is injected. Because it passes through tissue, a gamma camera outside the body can image organ function. The isotope must have a short half-life (hours) so radiation dose is minimised.\n- **Cancer treatment (radiotherapy):** A focused beam of gamma radiation (or beta emitters placed near the tumour) kills cancerous cells. Healthy tissue is protected by rotating the beam or directing it precisely.\n- **Sterilisation of medical equipment:** Gamma radiation kills bacteria and viruses without heating fragile instruments.\n- **Smoke detectors:** A small amount of americium-241 (alpha emitter) ionises air between two electrodes, creating a small current. Smoke particles disrupt the current, triggering the alarm. Alpha is used because it is strongly ionising and is easily absorbed by smoke; it is also stopped by the detector casing, so it does not escape.\n- **Carbon dating:** Living organisms absorb carbon-14 (¹⁴C, t½ ≈ 5 700 yr) through photosynthesis and food. On death, uptake stops and ¹⁴C decays. Measuring the remaining ¹⁴C/¹²C ratio gives the age. Reliable up to ≈50 000 years.\n- **Rock dating (potassium-argon, uranium-lead):** Very long half-life isotopes (e.g., ²³⁸U, t½ = 4.5 × 10⁹ yr) allow the age of rocks to be determined over geological timescales.\n- **Thickness monitoring in industry:** Beta emitters are placed on one side of a thin sheet (such as paper or metal foil); detectors on the other. If count rate drops, the sheet is too thick; if it rises, too thin. The production line adjusts automatically.\n\n**Dangers of ionising radiation:**\n- Radiation can **ionise atoms in living cells**, damaging DNA.\n- At high doses: **radiation sickness**, cell death, organ failure, increased cancer risk.\n- **Alpha** is most dangerous if the source is **inside the body** (inhaled radon or ingested); **gamma** is most penetrating and dangerous externally.\n- Long-term low-dose exposure increases the **risk of cancer** and genetic mutation.\n\n**Safety precautions:**\n- Keep sources in **lead-lined containers** when not in use.\n- Use **long-handled tongs** (never hold sources directly).\n- **Minimise time** of exposure; **maximise distance** from source (intensity ∝ 1/d²).\n- Wear **film badges** or dosimeters to monitor cumulative dose.\n- Radioactive waste must be safely **stored or buried** in approved facilities.\n\n**Nuclear fission:** A heavy nucleus (e.g., ²³⁵U) absorbs a slow neutron, becomes unstable and **splits** into two smaller 'daughter' nuclei, releasing **2 or 3 fast neutrons** and a large amount of energy. A typical equation is:\n\n`²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n`\n\n(Check: A: 235 + 1 = 141 + 92 + 3 ✓; Z: 92 + 0 = 56 + 36 + 0 ✓.) The energy released comes from the loss of mass (E = mc²) and appears as kinetic energy of the fragments, which heats the reactor.\n\n**Chain reaction:** each released neutron can be absorbed by another ²³⁵U nucleus, causing further fissions. If on average more than one neutron from each fission goes on to cause another, the reaction grows rapidly. A **nuclear bomb** uses an uncontrolled chain reaction.\n\n**Nuclear reactor outline (controlled fission):**\n- **Fuel rods** contain uranium enriched in uranium-235 (or plutonium-239), and these nuclei undergo fission.\n- A **moderator** (e.g. water or graphite) **slows** the fast neutrons so they are more readily absorbed and keep the chain reaction going.\n- **Control rods** (e.g. boron or cadmium) **absorb** surplus neutrons; lowering them slows the reaction, raising them speeds it up — keeping the rate steady (about one neutron per fission continuing).\n- A **coolant** carries away the heat, which boils water to steam; the steam turns a **turbine** and **generator** to produce electricity.\n- Thick **concrete shielding** absorbs the escaping radiation to protect workers.\n\n**Nuclear fusion in stars:** In the cores of stars, light nuclei **join** to form a heavier nucleus, releasing enormous energy (E = mc²). In the Sun, hydrogen nuclei fuse in stages to form helium. Experimental fusion reactors on Earth use a simpler reaction, and its equation is a good one to practise balancing:\n\n`²₁H + ³₁H → ⁴₂He + ¹₀n`\n\n(deuterium + tritium → helium-4 + a neutron). Fusion requires **extremely high temperatures (>10⁷ K)** and pressures so the positively charged nuclei move fast enough to overcome their electrostatic repulsion and get close enough to fuse. Fusion (light nuclei joining) and fission (heavy nuclei splitting) both release energy because the products have **less mass** than the starting nuclei; the 'lost' mass becomes energy via E = mc².",
       keyPoints: [
         "Gamma emitters (short t½) are used as medical tracers; beta emitters and gamma for radiotherapy.",
         "Alpha emitters in smoke detectors are safe because alpha cannot penetrate the casing.",
@@ -359,7 +359,7 @@ export const physNuclear: Topic = {
     mcq: [
       {
         id: "phys-nuclear-mcq-q01",
-        question: "In the Rutherford scattering experiment, what did the rare back-scattering of alpha particles demonstrate?",
+        question: "Extension (beyond 4PH1): In the Rutherford scattering experiment, what did the rare back-scattering of alpha particles demonstrate?",
         options: [
           "The atom is a uniform sphere of positive charge",
           "The nucleus is tiny, dense and positively charged",
@@ -471,7 +471,7 @@ export const physNuclear: Topic = {
       {
         id: "phys-nuclear-qa-q01",
         question:
-          "Explain why most alpha particles pass straight through the gold foil in the Rutherford experiment, but a small number are deflected through large angles.",
+          "Extension (beyond 4PH1): Explain why most alpha particles pass straight through the gold foil in the Rutherford experiment, but a small number are deflected through large angles.",
         marks: 4,
         modelAnswer:
           "Most alpha particles pass through because the atom is mostly empty space — the electrons occupy a large volume but have negligible mass, so alpha particles are not significantly deflected by them. The tiny fraction that pass close to the nucleus experience a large repulsive Coulomb (electrostatic) force between the positive alpha (+2) and the positive nucleus. The closer the approach, the greater the repulsion. Only alphas aimed almost directly at the nucleus receive sufficient repulsive force to be deflected through large angles or bounce back. Since the nucleus is extremely small compared to the atom, the probability of a near-head-on approach is very low, so large deflections are rare.",
@@ -502,7 +502,7 @@ export const physNuclear: Topic = {
         marks: 5,
         modelAnswer:
           "(a) ⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e\n\nCheck: A: 90 = 90 + 0 ✓; Z: 38 = 39 + (−1) ✓. Daughter nucleus is yttrium-90 (Y, Z = 39).\n\n(b) Number of half-lives n = 86.4 ÷ 28.8 = 3.\nFraction remaining = (1/2)³ = 1/8.\nNumber remaining = 2.0 × 10¹² × (1/8) = 2.5 × 10¹¹ atoms.",
-        markScheme: ["(a) daughter is yttrium-90: symbol Y with A = 90","(a) daughter has Z = 39","(a) beta particle written as ⁰₋₁e (or ⁰₋₁β)","(b) n = 86.4 / 28.8 = 3 half-lives, so halve three times / fraction remaining = (1/2)³ = 1/8","(b) N = 2.0 × 10¹² / 8 = 2.5 × 10¹¹ atoms (this answer alone also earns the mark above)"],
+        markScheme: ["(a) daughter is yttrium-90: symbol Y with A = 90","(a) daughter has Z = 39","(a) beta particle written as ⁰₋₁e (or ⁰₋₁β)","(b) n = 86.4 / 28.8 = 3 half-lives, so halve three times, or fraction remaining = (1/2)³ = 1/8","(b) N = 2.0 × 10¹² / 8 = 2.5 × 10¹¹ atoms (this answer alone also earns the mark above)"],
         commonError:
           "In part (a), students often write the daughter nucleus as ⁹⁰₃₈Sr (no change) — forgetting that Z increases by 1 in beta decay, giving a different element.",
         difficulty: "core",
@@ -546,7 +546,7 @@ export const physNuclear: Topic = {
           "beta: (fast) electron / emitted from nucleus",
           "gamma: electromagnetic radiation / EM wave / photon",
           "charges: alpha +2, beta -1, gamma 0 (all three correct for 1 mark)",
-          "penetration: alpha — paper; beta — aluminium; gamma — thick lead or concrete (all three for 1 mark)",
+          "penetration: alpha — paper; beta — aluminium; gamma — lead or thick concrete (all three for 1 mark)",
           "ionising: alpha highest / most; gamma lowest / least (both correct for 1 mark)",
         ],
         commonError:
@@ -576,7 +576,7 @@ export const physNuclear: Topic = {
           },
           {
             id: "phys-nuclear-bm1-02",
-            question: "In the Geiger-Marsden experiment, what was used to detect the alpha particles after they passed the gold foil?",
+            question: "Extension (beyond 4PH1): In the Geiger-Marsden experiment, what was used to detect the alpha particles after they passed the gold foil?",
             options: [
               "A photographic plate that turned black",
               "A zinc-sulfide screen that produced tiny flashes of light",
@@ -1046,7 +1046,7 @@ export const physNuclear: Topic = {
         questions: [
           {
             id: "phys-nuclear-bm4-01",
-            question: "Which observation from the alpha-scattering experiment showed that the atom is mostly empty space?",
+            question: "Extension (beyond 4PH1): Which observation from the alpha-scattering experiment showed that the atom is mostly empty space?",
             options: [
               "A small fraction of alpha particles were deflected backwards through angles over 90°",
               "Most alpha particles passed straight through the foil with little or no deflection",
@@ -1231,12 +1231,7 @@ export const physNuclear: Topic = {
             marks: 4,
             modelAnswer:
               "An atom has a tiny, dense central nucleus containing protons and neutrons. Protons have a relative charge of +1 and neutrons have a relative charge of 0 (they are neutral). Electrons, which have a relative charge of -1, orbit the nucleus at a relatively large distance. Most of the atom is empty space, and almost all of its mass is concentrated in the nucleus.",
-            markScheme: [
-              "protons: relative charge +1, in the nucleus",
-              "neutrons: relative charge 0 (neutral), in the nucleus",
-              "electrons (-1) orbit / surround the nucleus",
-              "any one feature: nucleus is tiny / dense / central / contains most of the mass / most of the atom is empty space",
-            ],
+            markScheme: ["protons and neutrons are in the nucleus","electrons orbit the nucleus / are in shells around the nucleus","relative charges: proton +1 and electron −1","relative charge of a neutron: 0 / neutral / no charge"],
             commonError:
               "Some students place electrons inside the nucleus or give the neutron a charge. Neutrons are neutral and electrons orbit outside the nucleus.",
             difficulty: "warmup",
@@ -1346,7 +1341,7 @@ export const physNuclear: Topic = {
             markScheme: [
               "(a) number of half-lives n = 12 / 3 = 4",
               "(a) count rate = 1280 / 16 = 80 counts/min",
-              "(b) four halvings / (1/2) to power 4 / 1/16 given without working",
+              "(b) four halvings, or (1/2) to power 4, or 1/16 given without working",
               "(b) fraction = 1/16",
             ],
             commonError:
@@ -1458,7 +1453,7 @@ export const physNuclear: Topic = {
             modelAnswer:
               "(a) The activity has fallen to one quarter, which is (1/2) to the power 2, so 2 half-lives have passed.\n(b) Age = number of half-lives times half-life = 2 times 5730 = 11 460 years.",
             markScheme: [
-              "(a) Recognises one quarter = (1/2) to the power 2 / two halvings / 2 half-lives given without working",
+              "(a) Recognises one quarter = (1/2) to the power 2, or two halvings, or 2 half-lives given without working",
               "(a) Number of half-lives = 2",
               "(b) Age = 2 times 5730",
               "(b) Age = 11 460 years (accept about 11 500 years)",
@@ -1856,10 +1851,10 @@ export const physNuclear: Topic = {
           },
           {
             id: "phys-nuclear-bq3-05",
-            question: "A sample contains 6.0 times 10 to the power 8 undecayed nuclei of an isotope with a half-life of 25 minutes. (a) How many nuclei remain undecayed after 75 minutes? (b) How many nuclei have decayed in this time?",
+            question: "A sample contains 6.0 × 10⁸ undecayed nuclei of an isotope with a half-life of 25 minutes. (a) How many nuclei remain undecayed after 75 minutes? (b) How many nuclei have decayed in this time?",
             marks: 4,
             modelAnswer:
-              "(a) Number of half-lives = 75 divided by 25 = 3. Fraction remaining = (1/2) cubed = 1/8. Nuclei remaining = 6.0 times 10 to power 8, divided by 8 = 7.5 times 10 to power 7.\n(b) Nuclei decayed = initial minus remaining = 6.0 times 10 to power 8, minus 7.5 times 10 to power 7 = 5.25 times 10 to power 8.",
+              "(a) Number of half-lives = 75 divided by 25 = 3. Fraction remaining = (1/2) cubed = 1/8. Nuclei remaining = 6.0 × 10⁸ divided by 8 = 7.5 × 10⁷.\n(b) Nuclei decayed = initial minus remaining = 6.0 × 10⁸ minus 7.5 × 10⁷ = 5.25 × 10⁸.",
             markScheme: [
               "(a) number of half-lives n = 75 / 25 = 3",
               "(a) fraction remaining = (1/2) cubed = 1/8 (or halves 6.0 × 10⁸ three times)",
@@ -1935,7 +1930,7 @@ export const physNuclear: Topic = {
           },
           {
             id: "phys-nuclear-bq3-08",
-            question: "A radioactive source has an activity of 8000 Bq. After 36 days the activity has fallen to 500 Bq. (a) Determine the half-life of the source. (b) Calculate the activity that would remain after a further 12 days beyond the 36 days.",
+            question: "Extension (part (b) is beyond 4PH1): A radioactive source has an activity of 8000 Bq. After 36 days the activity has fallen to 500 Bq. (a) Determine the half-life of the source. (b) Calculate the activity that would remain after a further 12 days beyond the 36 days.",
             marks: 5,
             modelAnswer:
               "(a) 8000 divided by 500 = 16 = 2 to the power 4, so 4 half-lives have passed in 36 days. Half-life = 36 divided by 4 = 9 days.\n(b) A further 12 days is not a whole number of half-lives, so work in half-lives. From the 36-day point (activity 500 Bq), 12 days = 12 divided by 9 = 4/3 half-lives. After 1 half-life (9 days) the activity is 250 Bq; the remaining 3 days is 1/3 of a half-life. Using activity equals 500 times (1/2) to the power (12/9): (1/2) to the power 1.333 = about 0.397, so activity = 500 times 0.397 = about 198 Bq (approximately 200 Bq).",
@@ -2066,7 +2061,7 @@ export const physNuclear: Topic = {
           },
           {
             id: "phys-nuclear-bq4-03",
-            question: "Describe the Geiger-Marsden (Rutherford) alpha-scattering experiment and state the three main observations.",
+            question: "Extension (beyond 4PH1): Describe the Geiger-Marsden (Rutherford) alpha-scattering experiment and state the three main observations.",
             marks: 4,
             modelAnswer:
               "A beam of alpha particles from a radioactive source was directed at a very thin sheet of gold foil in a vacuum. A movable detector (a zinc-sulfide screen) was used to count the alpha particles arriving at different angles around the foil. The three main observations were: most alpha particles passed straight through the foil with little or no deflection; a small fraction (about 1 in 8000) were deflected through large angles (more than 90 degrees); and a very few of these bounced almost straight back towards the source.",

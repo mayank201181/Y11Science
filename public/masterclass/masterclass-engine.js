@@ -2717,20 +2717,52 @@
   };
   window.nextExamItem = function() { answered = false; qIdx++; renderQuiz(); reportHeight(); };
 
+  // Words that carry no science, so finding them in an answer proves nothing.
+  const PLAIN_WORDS = new Set("with from that this these those into onto after before each both either other others their there where when which while than then also only very more most less same such have been being were correct correctly uses used using states state gives give given mark marks accept allow award point points does make makes made because therefore must should could would will about over under between through during".split(" "));
+  function plainText(t) {
+    return String(t || "").toLowerCase()
+      .replace(/[₀-₉]/g, d => String(d.charCodeAt(0) - 0x2080))
+      .replace(/[⁰¹²³⁴-⁹]/g, d => String("⁰¹²³⁴⁵⁶⁷⁸⁹".indexOf(d)))
+      .replace(/⁺/g, "+").replace(/[⁻−–—]/g, "-").replace(/\^/g, "").replace(/[’‘]/g, "'")
+      .replace(/(\d)[ ,](?=\d{3}\b)/g, "$1");
+  }
+  /** Is one mark point answered? Any of its alternatives (split at " / " or " or ") counts, when at least half of its key words, or its number, are there. */
+  function pointMet(point, answer, question) {
+    const clean = plainText(point).replace(/\((?:\d+|\d+ marks?|accept[^)]*|allow[^)]*)\)|\[\d+\]|\b\d+ marks?\b/g, " ");
+    const have = plainText(answer), asked = plainText(question);
+    const parts = clean.split(/\s\/\s|\bor\b|;/).map(x => x.trim()).filter(Boolean);
+    return [clean].concat(parts).some(function(part) {
+      const words = Array.from(new Set((part.match(/[a-z][a-z']{3,}/g) || []).filter(w => !PLAIN_WORDS.has(w))));
+      const fresh = words.filter(w => !asked.includes(w.slice(0, 6)));
+      const use = fresh.length ? fresh : words;
+      const numbers = (part.match(/\d+(?:\.\d+)?/g) || []).filter(n => !asked.includes(n));
+      const hits = use.filter(w => have.includes(w.length > 6 ? w.slice(0, 6) : w)).length;
+      const numberHit = numbers.some(n => new RegExp("(?<![\\d.])" + n.replace(".", "\\.") + "(?![\\d]|\\.\\d)").test(have));
+      if (numbers.length && numberHit && (hits > 0 || use.length === 0)) return true;
+      return use.length > 0 && hits >= Math.max(1, Math.ceil(use.length / 2));
+    });
+  }
+
   window.gradeWrittenQa = function() {
     const list = DATA.qas || [];
     const item = list[qIdx % list.length];
-    const ans = (document.getElementById("qaInput").value || "").toLowerCase();
+    const ans = document.getElementById("qaInput").value || "";
+    const fb = document.getElementById("qaFeedback");
+    fb.style.display = "block";
+    if (ans.trim().length < 3) {
+      fb.innerHTML = "Write your answer first, then press Mark My Answer.";
+      reportHeight();
+      return;
+    }
     let earned = 0;
     const breakdown = item.markScheme.map(function(mp) {
-      const hit = mp.keywords.some(kw => ans.includes(kw.toLowerCase()));
+      const hit = pointMet(mp.point, ans, item.question);
       if (hit) earned++;
       return `<li style="color:${hit ? '#059669' : '#e11d48'};font-weight:700;margin-bottom:4px;">${hit ? '✓' : '✗'} ${escHtml(mp.point)}</li>`;
     }).join("");
-    const fb = document.getElementById("qaFeedback");
-    fb.style.display = "block";
     fb.innerHTML = `
-      <div style="font-weight:900;font-size:1rem;color:var(--accent);margin-bottom:8px;">Auto-Mark Estimate: ${earned} / ${item.marks} marking points matched</div>
+      <div style="font-weight:900;font-size:1rem;color:var(--accent);margin-bottom:8px;">Quick word check: ${Math.min(earned, item.marks)} / ${item.marks} marks</div>
+      <div style="margin-bottom:8px;">This only looks for key words. Read the mark scheme and the model answer, and decide for yourself.</div>
       <ul style="padding-left:18px;margin-bottom:10px;">${breakdown}</ul>
       <div style="margin-top:8px;"><strong>Model Answer:</strong> ${escHtml(item.modelAnswer)}</div>
       ${item.commonError ? `<div style="margin-top:6px;color:#e11d48;font-weight:700;">⚠️ Common Exam Error: ${escHtml(item.commonError)}</div>` : ""}

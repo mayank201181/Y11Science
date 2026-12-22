@@ -810,12 +810,12 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Rearrange c = f × λ to f = c / λ = (3.0 × 10⁸) / (3.0 × 10⁻⁷) = 1.0 × 10^(8 − (−7)) = 1.0 × 10¹⁵ Hz. A classic standard-form error is adding 8 + (−7) instead of subtracting exponents (giving 1.0 × 10¹ Hz), or multiplying c by λ to get 90 Hz.",
+      "Rearrange c = f × λ to f = c / λ = (3.0 × 10⁸) / (3.0 × 10⁻⁷) = 1.0 × 10¹⁵ Hz, because the powers of ten subtract: 8 − (−7) = 15. A classic standard-form error is adding 8 + (−7) instead of subtracting exponents (giving 1.0 × 10¹ Hz), or multiplying c by λ to get 90 Hz.",
     guideRef: "The Electromagnetic Spectrum",
     difficulty: "challenge",
     hints: [
       "Rearrange v = f × λ for frequency: f = c / λ.",
-      "Remember that dividing by 10⁻⁷ is the same as multiplying by 10^+7.",
+      "Remember that dividing by 10⁻⁷ is the same as multiplying by 10⁷.",
       "Check the index: 8 − (−7) = 15.",
     ],
     strategy: "f = c / λ, subtracting negative powers of ten carefully",
@@ -1525,8 +1525,8 @@ const extraPapers: Paper<MCQ>[] = [
         difficulty: "challenge",
         hints: [
           "Use λ = c / f with c = 3.0 × 10⁸ m/s and f = 2.5 × 10⁹ Hz.",
-          "Watch the powers of ten: 10⁸ ÷ 10⁹ = 10^-1.",
-          "Calculate (3.0 ÷ 2.5) × 10^-1.",
+          "Watch the powers of ten: 10⁸ ÷ 10⁹ = 10⁻¹.",
+          "Calculate (3.0 ÷ 2.5) × 10⁻¹.",
         ],
         strategy: "λ = c / f with careful index subtraction",
       },

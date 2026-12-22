@@ -853,7 +853,7 @@ const extraPapers: Paper<MCQ>[] = [
     id: "phys-space-bankmcq-5",
     title: "Question Bank — MCQ Paper 5",
     description:
-      "Star colours, apparent brightness vs absolute magnitude, the Hertzsprung–Russell diagram, and cosmological redshift calculations (Triple 8.7–8.8, 8.11P–8.12P, 8.15P–8.18P).",
+      "Star colours, apparent brightness vs absolute magnitude, the Hertzsprung–Russell diagram, and cosmological redshift calculations (8.7–8.8; Triple 8.11P–8.12P and 8.15P–8.18P).",
     questions: [
       {
         id: "phys-space-bm5-01",

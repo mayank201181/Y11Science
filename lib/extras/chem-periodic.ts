@@ -18,7 +18,7 @@ export const extras: TopicExtras = {
       materials: [
         "Small pieces of zinc from a hardware store, or a galvanised (zinc-coated) nail. Never cut open a battery to get zinc",
         "Clean, bare copper wire (many 'copper' coins are only copper-plated steel or zinc)",
-        "Steel wool or iron filings",
+        "Steel wool and, for a fairer test (see step 4), a plain iron nail about the same size as the zinc",
         "White wine vinegar or dilute lemon juice (a mild acid)",
         "3 small clear cups or glasses",
         "Magnifying glass (optional)"

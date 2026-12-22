@@ -508,7 +508,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-organic-bm3-15",
     question:
-      "Ethanol is warmed with acidified potassium manganate(VII) to make ethanoic acid. What colour change is observed during this oxidation?",
+      "Extension (beyond 4CH1): Ethanol is warmed with acidified potassium manganate(VII) to make ethanoic acid. What colour change is observed during this oxidation?",
     options: [
       "Orange to colourless",
       "Purple to colourless",
@@ -991,12 +991,12 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "They all have the same relative molecular mass and chain length",
           "They all condense at the same temperature in a fractionating column",
-          "They all contain the same types of bond (only C–C and C–H single bonds)",
+          "They all contain only single bonds (C–H, and C–C from ethane upwards)",
           "They all contain the same total number of carbon and hydrogen atoms",
         ],
         answerIndex: 2,
         explanation:
-          "Members of a homologous series react alike because they have the same functional group. Alkanes have no functional group, but they all contain only C–C and C–H single bonds, so they react in the same ways, even though increasing chain length causes physical properties like boiling point to change gradually. Students often conflate physical trends with chemical reactivity.",
+          "Members of a homologous series react alike because they have the same functional group. Alkanes have no functional group, but they all have only single bonds: C–H in methane, and both C–H and C–C in the others. That is why they react in the same ways. A longer chain changes only physical properties such as boiling point, and it changes them gradually. Students often mix up these physical trends with chemical reactivity.",
         difficulty: "core",
         hints: [
           "Recall the key defining traits of a homologous series.",

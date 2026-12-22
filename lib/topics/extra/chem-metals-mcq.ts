@@ -479,15 +479,15 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-metals-bm3-14",
     question:
-      "Pure aluminium oxide melts at about 2072 °C. To roughly what operating temperature is the melting point lowered when aluminium oxide is dissolved in molten cryolite (Na₃AlF₆)?",
-    options: ["About 100 °C", "About 970 °C", "About 1850 °C", "About 2500 °C"],
+      "Pure aluminium oxide melts at about 2050 °C. To roughly what operating temperature is the melting point lowered when aluminium oxide is dissolved in molten cryolite (Na₃AlF₆)?",
+    options: ["About 100 °C", "About 950 °C", "About 1850 °C", "About 2500 °C"],
     answerIndex: 1,
     explanation:
-      "Dissolving aluminium oxide in molten cryolite lowers its melting point from around 2072 °C to around 970 °C, drastically cutting the energy needed to keep the electrolyte molten. Students sometimes guess 100 °C by confusing molten electrolysis with boiling water, or 1850 °C by underestimating how effectively cryolite lowers the melting point.",
+      "Dissolving aluminium oxide in molten cryolite lowers its melting point from around 2050 °C to around 950 °C, drastically cutting the energy needed to keep the electrolyte molten. Students sometimes guess 100 °C by confusing molten electrolysis with boiling water, or 1850 °C by underestimating how effectively cryolite lowers the melting point.",
     difficulty: "core",
     hints: [
       "The cell still operates very hot — hot enough for carbon anodes to burn away in oxygen.",
-      "Cryolite cuts the melting point roughly in half from ~2072 °C.",
+      "Cryolite cuts the melting point roughly in half from ~2050 °C.",
     ],
     strategy: "Recall benchmark industrial temperatures for the aluminium electrolysis cell",
     guideRef: "Extraction of Metals",

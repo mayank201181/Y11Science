@@ -440,7 +440,7 @@ const p3Extra: MCQ[] = [
       "Why is nuclear power classified as a non-renewable energy resource even though it releases very little carbon dioxide during operation?",
     options: [
       "Because nuclear reactors can only operate during windy weather conditions",
-      "Because uranium and plutonium supplies are finite and cannot be replenished on a human timescale",
+      "Because uranium supplies are finite and cannot be replenished on a human timescale",
       "Because splitting heavy nuclei destroys energy faster than generators can replace it",
       "Because nuclear turbines burn natural gas alongside uranium to produce high-pressure steam",
     ],

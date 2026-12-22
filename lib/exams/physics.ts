@@ -2523,7 +2523,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) two natures correct: alpha = helium nucleus, beta = (fast) electron, gamma = electromagnetic wave [1]",
             "(a) all three natures correct: helium nucleus, electron, electromagnetic wave [1]",
             "(a) penetrating power: alpha least, then beta, then gamma most [1]",
-            "(a) absorbed by: alpha – paper or a few cm of air; beta – a few mm of aluminium; gamma – only reduced, by thick lead or concrete [1]",
+            "(a) any two correct: alpha is stopped by paper or a few cm of air / beta is stopped by a few mm of aluminium / gamma is greatly reduced by lead or thick concrete [1]",
             "(b) one precaution: lead-lined container / locked away or away from people / clear warning label / handled with tongs / short exposure time / protective clothing or film badge [1]",
             "(b) a second, different precaution: lead-lined container / locked away or away from people / clear warning label / handled with tongs / short exposure time / protective clothing or film badge [1]",
           ],

@@ -35,7 +35,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Manganese(IV) oxide (MnO₂) is the catalyst usually used for the decomposition of hydrogen peroxide into water and oxygen (4CH1 practical 3.16 compares it with other solids). A frequent trap is mixing up catalysts: iron is for the Haber process, vanadium(V) oxide is for the Contact process, and platinum/rhodium is used in car catalytic converters.",
+      "Manganese(IV) oxide (MnO₂) is the catalyst usually used for the decomposition of hydrogen peroxide into water and oxygen (4CH1 practical 3.16 compares different solids as catalysts for this reaction). A frequent trap is mixing up catalysts: iron is for the Haber process, vanadium(V) oxide is for the Contact process, and platinum/rhodium is used in car catalytic converters.",
     difficulty: "warmup",
     hints: [
       "Recall the four specific catalysts named in the study guide.",

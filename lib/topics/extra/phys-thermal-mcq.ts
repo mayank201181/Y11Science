@@ -88,7 +88,7 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-thermal-bm1-15",
     question:
-      "A straight bimetallic strip is made of copper bonded to steel. Copper expands and contracts more than steel for the same temperature change. When this strip is cooled in a freezer, how does it bend?",
+      "Extension (beyond 4PH1): A straight bimetallic strip is made of copper bonded to steel. Copper expands and contracts more than steel for the same temperature change. When this strip is cooled in a freezer, how does it bend?",
     options: [
       "It curves with the copper on the inside of the bend because copper shortens more than steel",
       "It curves with the copper on the outside of the bend because copper shortens more than steel",
@@ -176,7 +176,7 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-thermal-bm1-19",
     question:
-      "A liquid-in-glass thermometer is redesigned with a larger liquid bulb and a much narrower glass bore, so the liquid column moves further along the scale for every 1 °C rise in temperature. Which thermometer characteristic has been increased?",
+      "Extension (beyond 4PH1): A liquid-in-glass thermometer is redesigned with a larger liquid bulb and a much narrower glass bore, so the liquid column moves further along the scale for every 1 °C rise in temperature. Which thermometer characteristic has been increased?",
     options: ["Sensitivity", "Linearity", "Range", "Responsiveness"],
     answerIndex: 0,
     explanation:
@@ -843,7 +843,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-01",
         question:
-          "What is required for a physical property of a substance to be used as a thermometric property?",
+          "Extension (beyond 4PH1): What is required for a physical property of a substance to be used as a thermometric property?",
         options: [
           "It must vary steadily and reproducibly with temperature",
           "It must stay strictly constant across all temperatures",
@@ -864,7 +864,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-02",
         question:
-          "Which pair of standard conditions defines the lower fixed point (0 °C) and the upper fixed point (100 °C) when calibrating a Celsius thermometer?",
+          "Extension (beyond 4PH1): Which pair of standard conditions defines the lower fixed point (0 °C) and the upper fixed point (100 °C) when calibrating a Celsius thermometer?",
         options: [
           "Frozen salt water at 0 °C, and liquid water heated strongly in a closed pressure cooker at 100 °C",
           "Cold tap water mixed with ice cubes at 0 °C, and hot air above a Bunsen burner flame at 100 °C",
@@ -885,7 +885,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-03",
         question:
-          "An unmarked liquid-in-glass thermometer has a liquid thread length of 4.0 cm in pure melting ice (0 °C) and 24.0 cm in steam above boiling water (100 °C). Assuming a linear scale, what temperature gives a thread length of 11.0 cm?",
+          "Extension (beyond 4PH1): An unmarked liquid-in-glass thermometer has a liquid thread length of 4.0 cm in pure melting ice (0 °C) and 24.0 cm in steam above boiling water (100 °C). Assuming a linear scale, what temperature gives a thread length of 11.0 cm?",
         options: ["29 °C", "35 °C", "46 °C", "55 °C"],
         answerIndex: 1,
         explanation:
@@ -902,7 +902,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-04",
         question:
-          "An engineer needs to measure the temperature inside an industrial furnace operating at roughly 900 °C. Which thermometer is most suitable, and what thermometric property does it rely on?",
+          "Extension (beyond 4PH1): An engineer needs to measure the temperature inside an industrial furnace operating at roughly 900 °C. Which thermometer is most suitable, and what thermometric property does it rely on?",
         options: [
           "An alcohol-in-glass thermometer, relying on the volume expansion of coloured alcohol",
           "A mercury-in-glass thermometer, relying on the linear volume expansion of liquid mercury",
@@ -924,7 +924,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-05",
         question:
-          "A technician needs to measure two very different temperatures using liquid-in-glass thermometers: an Arctic air sample at −70 °C and a heated oil bath at 250 °C. Based on their operating ranges, which choice is suitable?",
+          "Extension (beyond 4PH1): A technician needs to measure two very different temperatures using liquid-in-glass thermometers: an Arctic air sample at −70 °C and a heated oil bath at 250 °C. Based on their operating ranges, which choice is suitable?",
         options: [
           "Mercury-in-glass for both temperatures, because mercury remains liquid from −115 °C to 350 °C",
           "Alcohol-in-glass for both temperatures, because alcohol works from −115 °C up to 350 °C",
@@ -946,7 +946,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-06",
         question:
-          "Why is a thermistor widely used as the temperature sensor inside digital thermometers and electronic data loggers?",
+          "Extension (beyond 4PH1): Why is a thermistor widely used as the temperature sensor inside digital thermometers and electronic data loggers?",
         options: [
           "Its electrical resistance falls sharply as temperature rises, giving high sensitivity and easy circuit connection",
           "Its electrical resistance stays strictly zero below 100 °C, eliminating all measurement uncertainty",
@@ -967,7 +967,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-07",
         question:
-          "A thick-walled thermometer is dipped into a beaker of hot water, and the student has to wait almost a full minute before the reading stops rising and settles at the true temperature. Which thermometer characteristic is poor in this instrument?",
+          "Extension (beyond 4PH1): A thick-walled thermometer is dipped into a beaker of hot water, and the student has to wait almost a full minute before the reading stops rising and settles at the true temperature. Which thermometer characteristic is poor in this instrument?",
         options: ["Linearity", "Range", "Sensitivity", "Responsiveness"],
         answerIndex: 3,
         explanation:
@@ -983,7 +983,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-08",
         question:
-          "Why is good linearity an important property when calibrating a thermometer by marking 0 °C and 100 °C and dividing the gap into 100 equally spaced degree marks?",
+          "Extension (beyond 4PH1): Why is good linearity an important property when calibrating a thermometer by marking 0 °C and 100 °C and dividing the gap into 100 equally spaced degree marks?",
         options: [
           "It ensures the thermometer reaches the temperature of the liquid almost instantaneously",
           "It ensures equal temperature intervals correspond to equal changes in the thermometric property along the whole scale",
@@ -1004,7 +1004,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-09",
         question:
-          "A constant-volume gas thermometer records a gas pressure of 100.0 kPa at 0 °C and 136.6 kPa at 100 °C. Using this linear scale, what temperature corresponds to a pressure reading of 118.3 kPa?",
+          "Extension (beyond 4PH1): A constant-volume gas thermometer records a gas pressure of 100.0 kPa at 0 °C and 136.6 kPa at 100 °C. Using this linear scale, what temperature corresponds to a pressure reading of 118.3 kPa?",
         options: ["50 °C", "18.3 °C", "62.5 °C", "86.6 °C"],
         answerIndex: 0,
         explanation:
@@ -1166,7 +1166,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-18",
         question:
-          "Suppose a hypothetical thermometer were built from a glass bulb and a liquid that both expanded by the exact same percentage volume for every 1 °C rise in temperature. What would happen when this thermometer was placed into hot water?",
+          "Extension (beyond 4PH1): Suppose a hypothetical thermometer were built from a glass bulb and a liquid that both expanded by the exact same percentage volume for every 1 °C rise in temperature. What would happen when this thermometer was placed into hot water?",
         options: [
           "The liquid column would rise twice as high as normal because both materials expand together",
           "The liquid column would fall rapidly downwards as the liquid was squeezed back into the bulb",
@@ -1340,7 +1340,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm6-06",
         question:
-          "A manufacturer replaces the glass capillary tube of a mercury-in-glass thermometer with a narrower bore of the exact same total length, while keeping the same bulb volume. How do the thermometer's sensitivity and range change?",
+          "Extension (beyond 4PH1): A manufacturer replaces the glass capillary tube of a mercury-in-glass thermometer with a narrower bore of the exact same total length, while keeping the same bulb volume. How do the thermometer's sensitivity and range change?",
         options: [
           "Both sensitivity and range increase",
           "Sensitivity decreases and range increases",
@@ -1361,7 +1361,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm6-07",
         question:
-          "Which pairing correctly matches a type of thermometer to the thermometric property it uses?",
+          "Extension (beyond 4PH1): Which pairing correctly matches a type of thermometer to the thermometric property it uses?",
         options: [
           "Liquid-in-glass thermometer — electrical resistance of mercury or alcohol",
           "Thermocouple — e.m.f. (voltage) across a junction of two different metals",

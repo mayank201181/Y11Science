@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import type { SubjectId } from "@/lib/types";
 import { useHeartbeat } from "@/lib/useHeartbeat";
+import { Inline } from "@/components/Markdown";
 
 interface FormulaEntry {
   spec: string;
@@ -233,10 +234,10 @@ export default function FormulasSheetPage() {
                 </div>
                 <div className="font-black text-base">{f.name}</div>
                 <div className="rounded-xl bg-bg-soft border border-line px-3 py-2 font-mono text-xs sm:text-sm font-bold">
-                  {f.formula}
+                  <Inline text={f.formula} />
                 </div>
                 <div className="text-xs text-ink-soft">
-                  <strong className="text-ink">Units / Key:</strong> {f.units}
+                  <strong className="text-ink">Units / Key:</strong> <Inline text={f.units} />
                 </div>
                 <div className="text-xs tone-emerald font-semibold">
                   🛡️ Marks-Saver: {f.examNote}

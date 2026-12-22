@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
   hook:
     "Every time you see your own face in a mirror, use a microwave, or hear music across a room, you are witnessing waves — disturbances that move energy from place to place without moving matter. Almost everything we know about the universe reaches us as waves, from the cosmic microwave background to the light reaching your eyes right now.",
   didYouKnow: [
-    "Light travels at approximately 300,000 km/s in a vacuum — so fast that it circles the Earth about 7.5 times in one second, yet it still takes about 8 minutes to reach us from the Sun.",
+    "Light travels at approximately 300,000 km/s in a vacuum — fast enough to circle the Earth about 7.5 times in one second if it could bend to follow the surface, yet it still takes about 8 minutes to reach us from the Sun.",
     "All waves obey v = fλ (wave speed = frequency × wavelength). Doubling the frequency of a wave halves its wavelength, but its speed in the same medium stays the same.",
     "Seismic P-waves (primary waves) are longitudinal and travel through both solid rock and liquid, while S-waves (secondary waves) are transverse and cannot travel through liquids — geologists used this difference to discover that Earth has a liquid outer core.",
     "The phenomenon of resonance means a bridge, a wine glass, or even a skyscraper can be shaken apart by vibrations at its natural frequency — the Millennium Bridge in London had to be closed days after opening in 2000 because pedestrians caused resonant swaying.",

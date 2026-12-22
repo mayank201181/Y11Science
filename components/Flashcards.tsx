@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { LearnSmart } from "@/lib/types";
-import { Markdown } from "./Markdown";
+import { Inline, Markdown } from "./Markdown";
 
 export function LearnSmartView({ learn }: { learn: LearnSmart }) {
   const [i, setI] = useState(0);
@@ -32,7 +32,7 @@ export function LearnSmartView({ learn }: { learn: LearnSmart }) {
               <div className="text-xs text-ink-soft mb-2">
                 {flipped ? "Answer" : "Question"} · {i + 1}/{cards.length}
               </div>
-              <div className="text-lg font-bold">{flipped ? card.back : card.front}</div>
+              <div className="text-lg font-bold"><Inline text={flipped ? card.back : card.front} /></div>
               <div className="text-xs text-ink-soft mt-3">Tap to flip</div>
             </div>
           </button>
@@ -65,7 +65,7 @@ export function LearnSmartView({ learn }: { learn: LearnSmart }) {
           <dl className="space-y-2">
             {learn.keyTerms.map((t, idx) => (
               <div key={idx} className="rounded-lg bg-bg-soft border border-line p-3">
-                <dt className="font-bold">{t.term}</dt>
+                <dt className="font-bold"><Inline text={t.term} /></dt>
                 <dd className="text-sm text-ink-soft mt-0.5">
                   <Markdown text={t.definition} />
                 </dd>

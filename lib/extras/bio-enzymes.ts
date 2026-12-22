@@ -21,7 +21,7 @@ export const extras: TopicExtras = {
         "Hydrogen peroxide (3% antiseptic solution from a pharmacy — do NOT use hair bleach, which can be up to 12%)",
         "2 small dishes or cups",
         "A knife and chopping board (ask an adult)",
-        "Tweezers",
+        "Tweezers (and, for the optional oxygen test, a long wooden splint and matches for an adult to use)",
       ],
       steps: [
         "Ask an adult to cut two equal-sized pieces of raw potato or liver, and two matching pieces of boiled/cooked potato or liver that have cooled to room temperature.",

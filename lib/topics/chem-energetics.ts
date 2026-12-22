@@ -1764,24 +1764,14 @@ export const chemEnergetics: Topic = {
           {
             id: "chem-energetics-bq2-03",
             question:
-              "A catalyst is added to a reaction.\n\n" +
-              "(a) Define a catalyst. [1]\n" +
-              "(b) State the effect of the catalyst on the activation energy. [1]\n" +
-              "(c) State the effect of the catalyst on ΔH. [1]\n" +
-              "(d) Explain why the effect on ΔH is what you have stated. [2]",
-            marks: 5,
+              "A catalyst is added to a reaction.\n\n(a) Define a catalyst. [2]\n(b) State the effect of the catalyst on the activation energy. [1]\n(c) State the effect of the catalyst on ΔH. [1]\n(d) Explain why the effect on ΔH is what you have stated. [2]",
+            marks: 6,
             modelAnswer:
               "(a) A catalyst is a substance that speeds up a reaction without being used up.\n" +
               "(b) It lowers/decreases the activation energy.\n" +
               "(c) ΔH is unchanged.\n" +
               "(d) ΔH depends only on the energy levels of the reactants and products. A catalyst provides an alternative pathway (lower peak) but does not change the reactants or products, so their energy levels — and so ΔH — stay the same.",
-            markScheme: [
-              "Speeds up a reaction without being used up / increases the rate but is chemically unchanged at the end (1)",
-              "Lowers / decreases activation energy (1)",
-              "ΔH unchanged (1)",
-              "ΔH depends only on reactant and product energy levels (1)",
-              "Catalyst changes the pathway/peak but not the reactants/products (1)",
-            ],
+            markScheme: ["Speeds up / increases the rate of a reaction (1)","Is not used up / is chemically unchanged at the end (1)","Lowers / decreases activation energy (1)","ΔH unchanged (1)","ΔH depends only on reactant and product energy levels (1)","Catalyst changes the pathway/peak but not the reactants/products (1)"],
             commonError:
               "Claiming a catalyst makes a reaction 'more exothermic' or changes ΔH.",
             guideRef: "Energy Level Diagrams",
