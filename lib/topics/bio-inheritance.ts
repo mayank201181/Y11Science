@@ -14,13 +14,13 @@ export const bioInheritance: Topic = {
     // ── SECTION 1 ──────────────────────────────────────────────────────────────
     {
       heading: "DNA, Genes and Chromosomes",
-      body: `DNA (deoxyribonucleic acid) is the chemical that carries genetic information. It is a **double helix** — two strands wound around each other and held together by complementary base pairs (A–T and C–G). The full DNA molecule of an organism is organised into thread-like structures called **chromosomes**, found in the nucleus.
+      body: `DNA (deoxyribonucleic acid) is the chemical that carries genetic information. It is a **double helix** — two strands wound around each other and held together by complementary base pairs (A–T and C–G). The entire DNA of an organism is called its **genome**. It is organised into thread-like structures called **chromosomes**, found in the nucleus. Each chromosome is one very long DNA molecule.
 
 A **gene** is a specific length (sequence) of DNA that codes for the production of a particular **protein**. Because proteins determine structure and function, genes ultimately control all inherited characteristics.
 
 Human body cells contain **46 chromosomes arranged in 23 homologous pairs** — one chromosome of each pair from each parent. Body cells are said to be **diploid (2n = 46)**. Sex cells (gametes) are **haploid (n = 23)** — they contain only one chromosome from each pair.
 
-Different versions of the same gene are called **alleles**. Because chromosomes come in pairs, each body cell carries two alleles for every gene — they may be the same (**homozygous**) or different (**heterozygous**).`,
+Different versions of the same gene are called **alleles**. Because chromosomes come in pairs, each body cell carries two alleles for almost every gene (a male has only one allele for the genes on his single X chromosome) — they may be the same (**homozygous**) or different (**heterozygous**).`,
       diagrams: [
         {
           caption: "From DNA double helix to chromosome to gene",
@@ -37,11 +37,11 @@ Different versions of the same gene are called **alleles**. Because chromosomes 
   <path d="M150,40 C165,55 175,65 150,80 C125,95 135,105 150,120 C165,135 175,145 150,160" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
   <path d="M170,40 C155,55 145,65 170,80 C195,95 185,105 170,120 C155,135 145,145 170,160" fill="none" stroke="#34d399" stroke-width="2.5"/>
   <!-- rungs -->
-  <line x1="150" y1="60" x2="170" y2="60" stroke="#fb7185" stroke-width="1.5"/>
+  <line x1="155" y1="60" x2="165" y2="60" stroke="#fb7185" stroke-width="1.5"/>
   <line x1="150" y1="80" x2="170" y2="80" stroke="#fb7185" stroke-width="1.5"/>
-  <line x1="150" y1="100" x2="170" y2="100" stroke="#fb7185" stroke-width="1.5"/>
+  <line x1="135" y1="100" x2="185" y2="100" stroke="#fb7185" stroke-width="1.5"/>
   <line x1="150" y1="120" x2="170" y2="120" stroke="#fb7185" stroke-width="1.5"/>
-  <line x1="150" y1="140" x2="170" y2="140" stroke="#fb7185" stroke-width="1.5"/>
+  <line x1="155" y1="140" x2="165" y2="140" stroke="#fb7185" stroke-width="1.5"/>
   <text x="160" y="185" font-size="10" fill="#b7bce0" text-anchor="middle">DNA double helix</text>
   <text x="160" y="195" font-size="9" fill="#b7bce0" text-anchor="middle">(bases A-T, C-G)</text>
   <!-- arrow marker -->
@@ -75,9 +75,11 @@ Different versions of the same gene are called **alleles**. Because chromosomes 
     // ── SECTION 2 ──────────────────────────────────────────────────────────────
     {
       heading: "Mitosis and Meiosis",
-      body: `Cells divide by two quite different processes depending on the purpose.
+      body: `*(Edexcel 4BI1 Exam Note: you need to know that meiosis makes four genetically different haploid gametes (3.30). The names crossing over and independent assortment, and what happens in each stage of meiosis, are extension.)*
 
-**Mitosis** produces two daughter cells that are genetically *identical* to the parent cell and to each other (same chromosome number, same alleles). It is used for: growth of an organism, repair of damaged tissue, and asexual reproduction. The cell first duplicates all its DNA, then divides once — both daughter cells are diploid (2n).
+Cells divide by two quite different processes depending on the purpose.
+
+**Mitosis** produces two daughter cells that are genetically *identical* to the parent cell and to each other (same chromosome number, same alleles). It is used for: growth of an organism, repair of damaged tissue, cloning and asexual reproduction. The cell first duplicates all its DNA, then divides once — both daughter cells are diploid (2n).
 
 **Meiosis** is a *reduction division* used exclusively to produce gametes (sex cells). It involves two successive divisions. First the homologous chromosome pairs are separated; then sister chromatids are separated. The result is **four haploid (n) cells**, each genetically *different* from one another due to:
 - **Crossing over** — exchange of segments between homologous chromosomes during prophase I.
@@ -110,14 +112,14 @@ Genetic diversity produced by meiosis is the raw material on which natural selec
   <text x="240" y="56" font-size="9" fill="#a78bfa" text-anchor="middle">2n</text>
   <line x1="240" y1="70" x2="240" y2="88" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#a2)"/>
   <!-- 4 daughter cells (2 rows) -->
-  <circle cx="210" cy="110" r="13" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <text x="210" y="114" font-size="8" fill="#a78bfa" text-anchor="middle">n</text>
-  <circle cx="238" cy="110" r="13" fill="none" stroke="#fb7185" stroke-width="2"/>
-  <text x="238" y="114" font-size="8" fill="#fb7185" text-anchor="middle">n</text>
-  <circle cx="210" cy="140" r="13" fill="none" stroke="#fb7185" stroke-width="2"/>
-  <text x="210" y="144" font-size="8" fill="#fb7185" text-anchor="middle">n</text>
-  <circle cx="238" cy="140" r="13" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <text x="238" y="144" font-size="8" fill="#a78bfa" text-anchor="middle">n</text>
+  <circle cx="225" cy="110" r="13" fill="none" stroke="#a78bfa" stroke-width="2"/>
+  <text x="225" y="114" font-size="8" fill="#a78bfa" text-anchor="middle">n</text>
+  <circle cx="255" cy="110" r="13" fill="none" stroke="#fb7185" stroke-width="2"/>
+  <text x="255" y="114" font-size="8" fill="#fb7185" text-anchor="middle">n</text>
+  <circle cx="225" cy="140" r="13" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="225" y="144" font-size="8" fill="#fbbf24" text-anchor="middle">n</text>
+  <circle cx="255" cy="140" r="13" fill="none" stroke="#34d399" stroke-width="2"/>
+  <text x="255" y="144" font-size="8" fill="#34d399" text-anchor="middle">n</text>
   <text x="240" y="168" font-size="8" fill="#b7bce0" text-anchor="middle">4 genetically different</text>
   <text x="240" y="180" font-size="8" fill="#b7bce0" text-anchor="middle">haploid gametes</text>
   <!-- divider -->
@@ -165,7 +167,7 @@ Cross two heterozygous plants: Rr × Rr.
 Genotype ratio: 1 RR : 2 Rr : 1 rr. Phenotype ratio: **3 round : 1 wrinkled**.
 Probability of a wrinkled offspring = 1/4 = 25%.
 
-A **test cross** (cross with a homozygous recessive) reveals whether an individual showing the dominant phenotype is TT or Tt. If any offspring show the recessive phenotype, the parent must be heterozygous.`,
+A **test cross** (cross with a homozygous recessive) reveals whether an individual showing the dominant phenotype is TT or Tt. If any offspring show the recessive phenotype, the parent must be heterozygous. (The name 'test cross' is not in the 4BI1 specification, but you can be asked to work out a cross like this.)`,
       diagrams: [
         {
           caption: "Punnett square: Rr x Rr (3:1 phenotype ratio)",
@@ -217,7 +219,7 @@ A **test cross** (cross with a homozygous recessive) reveals whether an individu
       body: `**Codominance** occurs when both alleles in a heterozygote are expressed, contributing equally to the phenotype. Neither is dominant over the other. Codominant alleles are written as superscripts to a common letter: e.g. C^R (red) and C^W (white) in snapdragons, giving C^R C^W = pink heterozygotes.
 
 **ABO blood group system** — a classic codominance / multiple allele example:
-There are three alleles for the ABO gene: I^A (produces antigen A), I^B (produces antigen B), and i (produces no antigen). I^A and I^B are codominant with each other; both are dominant over i.
+There are three alleles for the ABO gene: I^A (produces antigen A), I^B (produces antigen B), and i (produces no antigen; Edexcel papers write it as I^O). I^A and I^B are codominant with each other; both are dominant over i.
 
 | Genotype | Blood group (phenotype) |
 |----------|------------------------|
@@ -226,7 +228,7 @@ There are three alleles for the ABO gene: I^A (produces antigen A), I^B (produce
 | I^A I^B | AB (both antigens) |
 | ii | O |
 
-**Sickle-cell anaemia** is a second codominance example. The normal allele Hb^A and the sickle allele Hb^S are codominant: Hb^A Hb^A = normal red blood cells; Hb^S Hb^S = sickle-cell anaemia (all haemoglobin abnormal); Hb^A Hb^S (heterozygous, "sickle-cell trait") makes *both* normal and abnormal haemoglobin — so both alleles are visible in the heterozygote. The Hb^S allele arises from a single gene mutation (see the Variation section).
+**Sickle-cell anaemia** is a second codominance example. The normal allele Hb^A and the sickle allele Hb^S are codominant: Hb^A Hb^A = normal red blood cells; Hb^S Hb^S = sickle-cell anaemia (all haemoglobin abnormal); Hb^A Hb^S (heterozygous, "sickle-cell trait") makes *both* normal and abnormal haemoglobin — so both alleles are expressed in the heterozygote. The Hb^S allele arises from a single gene mutation (see the Variation section).
 
 **Sex determination** in humans:
 Sex is determined by the sex chromosomes — the 23rd pair. Females are **XX**; males are **XY**. The Y chromosome carries a gene that triggers male development. The mother (XX) can only put an X into each egg, but the father (XY) puts an X into half his sperm and a Y into the other half. Therefore **the father determines the sex of the child**.
@@ -234,14 +236,14 @@ Sex is determined by the sex chromosomes — the 23rd pair. Females are **XX**; 
 Cross XX (mother) × XY (father): gametes X and X from mother; X and Y from father.
 Punnett square gives XX : XY = 1:1 — 50% female, 50% male.
 
-**Sex-linked inheritance** — when a gene is carried on a sex chromosome (almost always the X), the pattern of inheritance differs between the sexes. The X chromosome is much larger than the Y, so it carries genes (e.g. for clotting and for colour vision) that have **no matching allele on the Y**.
+**Sex-linked inheritance** *(extension: not in the 4BI1 specification)* — when a gene is carried on a sex chromosome (almost always the X), the pattern of inheritance differs between the sexes. The X chromosome is much larger than the Y, so it carries genes (e.g. for clotting and for colour vision) that have **no matching allele on the Y**.
 
 - A male has only one X, so a single recessive allele on it is expressed — he cannot be a "carrier". This is why X-linked recessive conditions are far more common in males.
 - A female has two X chromosomes, so a recessive allele can be masked by a dominant allele on her other X. A heterozygous female is an unaffected **carrier**.
 
 Two important examples (both **X-linked recessive**):
 - **Red-green colour blindness** — alleles X^N (normal vision) and X^n (colour blind). A colour-blind male is X^n Y; a carrier female is X^N X^n.
-- **Haemophilia** — failure of blood to clot — alleles X^H (normal) and X^h (haemophilia). A carrier mother (X^H X^h) crossed with an unaffected father (X^H Y) gives sons that are X^H Y or X^h Y in a 1:1 ratio — half the sons affected, no daughters affected.
+- **Haemophilia** — the blood does not clot properly — alleles X^H (normal) and X^h (haemophilia). A carrier mother (X^H X^h) crossed with an unaffected father (X^H Y) gives sons that are X^H Y or X^h Y in a 1:1 ratio — half the sons affected, no daughters affected.
 
 When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^n, X^h Y) — never write the allele on its own, because that loses the information that males have only one copy.
 
@@ -281,13 +283,13 @@ When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^
         "Codominance: both alleles expressed in heterozygote (e.g. I^A I^B = blood group AB; Hb^A Hb^S = sickle-cell trait).",
         "ABO blood group uses three alleles (I^A, I^B, i); I^A and I^B are codominant; both dominant over i.",
         "Females are XX; males are XY — the father determines the sex of each child; the sex ratio is 1:1.",
-        "X-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X and cannot be carriers.",
-        "A heterozygous female (e.g. X^H X^h) is an unaffected carrier; write sex-linked alleles attached to the X.",
+        "Extension (beyond 4BI1): X-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X and cannot be carriers.",
+        "Extension (beyond 4BI1): a heterozygous female (e.g. X^H X^h) is an unaffected carrier; write sex-linked alleles attached to the X.",
         "Pedigrees: circles = female, squares = male, shaded = affected; two unaffected parents with an affected child means the allele is recessive."
       ],
       thinkDeeper: "Two parents both have blood group A. Could they have a child with blood group O? Yes — if both parents are heterozygous I^A i, the cross I^A i × I^A i gives a 1/4 chance of ii (group O). This is why blood groups can never prove paternity on their own, but can rule it out in certain cases.",
       discovery: {
-        problem: "Colour blindness is X-linked recessive. A colour-blind man marries a woman who is not colour blind but whose father was colour blind. What fraction of their SONS would you expect to be colour blind, and could any of their daughters be colour blind?",
+        problem: "Extension (beyond 4BI1): Colour blindness is X-linked recessive. A colour-blind man marries a woman who is not colour blind but whose father was colour blind. What fraction of their SONS would you expect to be colour blind, and could any of their daughters be colour blind?",
         idea: "The woman's father (X^n Y) must have passed X^n to her, so she is a carrier X^N X^n. The man is X^n Y. Cross X^N X^n × X^n Y. Sons get Y from the father and either X^N or X^n from the mother → half the sons (X^n Y) are colour blind. Daughters get X^n from the father plus X^N or X^n from the mother → X^N X^n (carrier) or X^n X^n (colour blind), so yes — half the daughters are colour blind here, because the father is himself affected and contributes X^n."
       },
       strategies: ["List all possible genotypes before drawing Punnett square", "Always attach sex-linked alleles to the X chromosome", "For pedigrees: unaffected parents + affected child = recessive"],
@@ -296,22 +298,24 @@ When writing sex-linked genotypes, **always attach the allele to the X** (X^N X^
     // ── SECTION 5 ──────────────────────────────────────────────────────────────
     {
       heading: "Variation, Mutation and Sources of Genetic Difference",
-      body: `**Variation** is the differences between individuals of the same species. It has two types:
+      body: `*(Edexcel 4BI1 Exam Note: the words continuous and discontinuous are not in the specification, and neither are sickle-cell anaemia and Down's syndrome, so treat them as helpful examples. You do need to know that variation can be genetic, environmental or both (3.33), that most features are controlled by many genes (polygenic, 3.22) and what a mutation is (3.34).)*
+
+**Variation** is the differences between individuals of the same species. It has two types:
 
 **Continuous variation**: characteristics that show a smooth range of values with no distinct categories (e.g. height, mass, foot length). Usually controlled by *many* genes (polygenic) AND by the environment. Forms a normal distribution curve.
 
-**Discontinuous variation**: characteristics that fall into discrete categories with no intermediates (e.g. blood group, tongue-rolling ability, sickle-cell disease). Usually controlled by *one or a few* genes; environment has little effect.
+**Discontinuous variation**: characteristics that fall into discrete categories with no intermediates (e.g. blood group, having sickle-cell disease or not). Usually controlled by *one or a few* genes; environment has little effect.
 
 **Causes of variation**:
-1. **Genetic (inherited)**: alleles inherited from parents; new combinations from meiosis (independent assortment, crossing over); mutations.
+1. **Genetic (inherited)**: alleles inherited from parents; new combinations from meiosis (independent assortment, crossing over) and from random fertilisation; mutations.
 2. **Environmental**: nutrition, sunlight, training, disease, temperature (e.g. identical twins have the same genes but may differ in weight if they eat differently).
 3. **Both**: most characteristics (height is genetic in range, but achieved height depends on nutrition).
 
-A **mutation** is a *random, spontaneous change in the genetic material*. Two scales are distinguished:
+A **mutation** is a *rare, random change in the genetic material*. Two scales are distinguished:
 - **Gene (point) mutation** — a change in the base sequence of a single gene (e.g. a base swapped, inserted or deleted). This may alter one amino acid in the protein and so change the phenotype. **Sickle-cell anaemia** is the classic example: a single base change in the haemoglobin gene swaps one amino acid, producing the Hb^S allele and abnormally shaped red blood cells.
 - **Chromosomal mutation** — a change involving whole chromosomes or large sections (e.g. an extra chromosome). Having three copies of chromosome 21 instead of two causes Down's syndrome; this usually arises when chromosomes fail to separate properly during meiosis.
 
-A mutation only matters for evolution and inheritance if it occurs in a **gamete** (or a cell that forms gametes) — only then is it passed to offspring. Mutations in ordinary body (somatic) cells are not inherited. Most mutations are neutral; some are harmful; very rarely one is beneficial, and a beneficial mutation is the ultimate source of the new alleles on which natural selection acts.
+In animals and plants that reproduce sexually, a mutation only matters for evolution and inheritance if it occurs in a **gamete** (or a cell that forms gametes) — only then is it passed to offspring. (Bacteria have no gametes: when one divides, both new cells get the mutation.) Mutations in ordinary body (somatic) cells are not inherited. Most mutations are neutral; some are harmful; very rarely one is beneficial, and mutation is the ultimate source of all the new alleles on which natural selection acts.
 
 Mutations happen naturally at a low rate, but the rate is increased by **mutagens**:
 - **Ionising radiation** — X-rays, gamma rays, ultraviolet (UV) light.
@@ -335,10 +339,11 @@ Mutations in body cells that affect genes controlling cell division can lead to 
   <text x="240" y="30" font-size="9" fill="#fbbf24" text-anchor="middle" font-weight="bold">Discontinuous</text>
   <line x1="182" y1="150" x2="306" y2="150" stroke="#b7bce0" stroke-width="1.5"/>
   <line x1="182" y1="150" x2="182" y2="48" stroke="#b7bce0" stroke-width="1.5"/>
-  <rect x="192" y="80" width="20" height="70" fill="#fbbf24" opacity="0.85"/>
-  <rect x="220" y="60" width="20" height="90" fill="#fbbf24" opacity="0.85"/>
-  <rect x="248" y="100" width="20" height="50" fill="#fbbf24" opacity="0.85"/>
-  <rect x="276" y="120" width="20" height="30" fill="#fbbf24" opacity="0.85"/>
+  <text x="170" y="100" font-size="8" fill="#b7bce0" text-anchor="middle" transform="rotate(-90 170 100)">Frequency</text>
+  <rect x="192" y="101" width="20" height="49" fill="#fbbf24" opacity="0.85"/>
+  <rect x="220" y="100" width="20" height="50" fill="#fbbf24" opacity="0.85"/>
+  <rect x="248" y="138" width="20" height="12" fill="#fbbf24" opacity="0.85"/>
+  <rect x="276" y="61" width="20" height="89" fill="#fbbf24" opacity="0.85"/>
   <text x="202" y="160" font-size="7" fill="#b7bce0" text-anchor="middle">A</text>
   <text x="230" y="160" font-size="7" fill="#b7bce0" text-anchor="middle">B</text>
   <text x="258" y="160" font-size="7" fill="#b7bce0" text-anchor="middle">AB</text>
@@ -380,7 +385,7 @@ Before the Industrial Revolution most peppered moths were pale and speckled, whi
 
 **Selective breeding (artificial selection):** humans act as the selection pressure. They choose individuals with desirable traits to breed together, repeat over many generations, and gradually shift the population towards the desired phenotype (e.g. high-yield crops, dairy cattle producing more milk, dog breeds). The key difference from natural selection: *humans*, not the environment, choose which individuals reproduce.
 
-**Adaptive features** are inherited characteristics that improve an organism's survival and reproduction in its environment (e.g. the polar bear's thick fur and white camouflage; the cactus's water-storing stem and reduced leaves).`,
+**Adaptive features** (usually called **adaptations** in 4BI1) are inherited characteristics that improve an organism's survival and reproduction in its environment (e.g. the polar bear's thick fur and white camouflage; the cactus's water-storing stem and reduced leaves).`,
       keyPoints: [
         "Natural selection: variation → competition → survival of the fittest → reproduction → allele frequency change.",
         "Antibiotic resistance in bacteria is a real-world example of rapid natural selection.",
@@ -401,7 +406,7 @@ Before the Industrial Revolution most peppered moths were pale and speckled, whi
       heading: "Genetic Modification and Cloning",
       body: `Selective breeding moves genes slowly *within* a species. Modern techniques move genes far faster — and even *between* species.
 
-**Genetic modification (genetic engineering)** is changing the genetic material of an organism by inserting a gene from another organism, so the modified organism makes a new, useful protein. The inserted gene is called a **transgene**, and the organism is described as **transgenic** or **genetically modified (GM)**.
+**Genetic modification (genetic engineering)** is changing the genetic material of an organism by inserting a gene from another organism, so the modified organism makes a new, useful protein. The inserted gene is called a **transgene**, and the organism is now **genetically modified (GM)**. It is called **transgenic** if the gene came from a *different species*.
 
 The classic example is making **human insulin** from bacteria:
 1. The human insulin gene is **cut out** of human DNA using a **restriction enzyme** (an enzyme that cuts DNA at a specific sequence, leaving "sticky ends").
@@ -414,8 +419,8 @@ Other examples: crops modified for **herbicide or pest resistance**, or rice mod
 **Benefits** of GM include making medicines (insulin) cheaply and in large amounts, higher crop yields, and crops with added nutrients. **Concerns** include possible effects on wild species and ecosystems, transfer of inserted genes to other organisms, and ethical objections to manipulating DNA.
 
 **Cloning** produces genetically identical copies of an organism (a **clone**). Because the offspring come from one parent's cells, clones are genetically identical to that parent — like natural asexual reproduction.
-- In **plants**, taking **cuttings** or growing many small pieces of tissue on agar (**micropropagation / tissue culture**) rapidly produces large numbers of identical, disease-free plants from one good parent.
-- In **animals**, the nucleus of a body cell from the animal to be copied is placed into an egg cell whose own nucleus has been removed (**nuclear transfer**); the embryo is then implanted into a surrogate mother. Dolly the sheep (1996) was the first mammal cloned this way.
+- In **plants**, taking **cuttings** gives a few identical copies of one good parent. Growing many small pieces of its tissue (**explants**) on sterile nutrient agar (**micropropagation / tissue culture**) rapidly produces large numbers of identical, disease-free plants.
+- In **animals**, the diploid nucleus of a body cell from the animal to be copied is placed into an egg cell whose own nucleus has been removed (an **enucleated** egg). This is **nuclear transfer**. A small electric shock makes the cell divide by mitosis into an embryo, which is implanted into the uterus of a surrogate mother. Dolly the sheep (1996) was the first mammal cloned from an adult body cell.
 
 The trade-off with all cloning is **low genetic variation**: a clone population shares the same alleles, so a single disease or environmental change could wipe out the whole group.`,
       diagrams: [
@@ -436,12 +441,13 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
   <rect x="179" y="22" width="22" height="12" rx="2" fill="#fbbf24"/>
   <text x="190" y="92" font-size="8" fill="#b7bce0" text-anchor="middle">plasmid + gene</text>
   <text x="190" y="104" font-size="7" fill="#b7bce0" text-anchor="middle">(joined by DNA ligase)</text>
-  <text x="250" y="20" font-size="7" fill="#34d399">recombinant DNA</text>
+  <text x="222" y="53" font-size="8" fill="#34d399">recombinant DNA</text>
   <!-- arrow down -->
   <line x1="190" y1="118" x2="190" y2="138" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#ge)"/>
   <!-- bacterium -->
   <ellipse cx="190" cy="160" rx="30" ry="16" fill="none" stroke="#a78bfa" stroke-width="2.5"/>
   <circle cx="190" cy="160" r="7" fill="none" stroke="#34d399" stroke-width="2"/>
+  <rect x="186" y="150" width="8" height="6" rx="1" fill="#fbbf24"/>
   <text x="190" y="190" font-size="8" fill="#b7bce0" text-anchor="middle">bacterium grows + makes insulin</text>
   <defs>
     <marker id="ge" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
@@ -452,11 +458,11 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
         }
       ],
       keyPoints: [
-        "Genetic modification = inserting a gene from one organism into another so it makes a useful protein (a GM / transgenic organism).",
+        "Genetic modification = inserting a gene from one organism into another so it makes a useful protein (a GM organism; it is transgenic if the gene came from a different species).",
         "Human insulin is made by inserting the human insulin gene into a bacterial plasmid using restriction enzymes and DNA ligase.",
         "A plasmid acts as a vector; the gene + plasmid is recombinant DNA; bacteria are grown in fermenters to mass-produce the protein.",
         "Cloning makes genetically identical copies: plant cuttings / tissue culture, and animal nuclear transfer (e.g. Dolly the sheep).",
-        "Clones and GM crops have low genetic variation, so the whole population is vulnerable to the same disease or change.",
+        "Clones have very low genetic variation, so a whole cloned population is vulnerable to the same disease or change.",
         "GM and cloning have benefits (cheap medicines, high yields) and concerns (ecological and ethical risks)."
       ],
       thinkDeeper: "Why use bacteria, rather than another mammal, to manufacture human insulin? Bacteria reproduce extremely fast and cheaply in fermenters, the genetic code is universal (so a human gene works inside a bacterium), and a plasmid is easy to cut, insert a gene into, and put back. One engineered bacterium can become billions of insulin factories in a day.",
@@ -483,13 +489,13 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
 - Cytoplasmic **tRNA (transfer RNA)** molecules each carry a **specific amino acid** at one end and a complementary 3-base **anticodon** at the other.
 - Each tRNA anticodon pairs transiently with its matching mRNA codon on the ribosome; adjacent amino acids join by peptide bonds into a **polypeptide chain** that folds into a functional protein (e.g. enzyme, hormone, haemoglobin).
 
-**4. Gene Mutations & Phenotype Impact (Triple 3.34–3.37B)**
-- A **mutation** is a rare, random change in the DNA base sequence (increased in incidence by **ionising radiation** — gamma, X-rays, UV — and **chemical mutagens** such as tar in tobacco smoke, 3.39).
-- Most mutations in **non-coding DNA** have **no effect** on phenotype, or a silent codon still codes for the same amino acid; occasionally a changed amino acid alters an enzyme's **active site** (harmful, or rarely advantageous in a changing environment, 3.36B–3.37B).`,
+**4. Gene Mutations & Phenotype Impact (3.34, and Triple 3.35B–3.37B)**
+- A **mutation** is a rare, random change in the DNA base sequence (increased in incidence by **ionising radiation** — gamma, X-rays, UV — and **chemical mutagens** such as tar in tobacco smoke, 3.37B).
+- Most mutations have **no effect** on phenotype: they fall in **non-coding DNA**, or the changed codon still codes for the same amino acid. Some have a small effect, and rarely a changed amino acid alters an enzyme's **active site** (harmful, or rarely advantageous in a changing environment, 3.35B–3.36B).`,
       diagrams: [
         {
           caption: "Edexcel 4BI1 Protein Synthesis: Transcription (DNA → mRNA in nucleus) and Translation (mRNA + tRNA → polypeptide on ribosome)",
-          svg: `<svg viewBox="0 0 680 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transcription and Translation diagram"><rect x="4" y="4" width="672" height="207" rx="12" fill="#131735" stroke="#2c3366"/><rect x="18" y="20" width="295" height="175" rx="10" fill="#1b1f47" stroke="#a78bfa"/><text x="165" y="42" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="bold">1. TRANSCRIPTION (Nucleus)</text><text x="34" y="72" fill="#38bdf8" font-size="12" font-family="monospace">DNA template:  T  A  C   G  G  A   C  T  T</text><text x="34" y="102" fill="#fbbf24" font-size="12" font-family="monospace">mRNA strand:   A  U  G   C  C  U   G  A  A</text><text x="34" y="135" fill="#b7bce0" font-size="10">• DNA unzips; RNA bases pair (A-U, T-A, C-G)</text><text x="34" y="153" fill="#b7bce0" font-size="10">• Single-stranded mRNA exits via nuclear pore</text><path d="M 318 105 L 352 105" stroke="#fbbf24" stroke-width="3"/><rect x="358" y="20" width="304" height="175" rx="10" fill="#18273d" stroke="#34d399"/><text x="510" y="42" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">2. TRANSLATION (Ribosome)</text><text x="374" y="72" fill="#fbbf24" font-size="12" font-family="monospace">mRNA codons:  [AUG]  [CCU]  [GAA]</text><text x="374" y="100" fill="#fb7185" font-size="12" font-family="monospace">tRNA anticod: [UAC]  [GGA]  [CUU]</text><text x="374" y="128" fill="#34d399" font-size="12" font-weight="bold">Polypeptide:   Met ── Pro ── Glu</text><text x="374" y="156" fill="#b7bce0" font-size="10">• Each tRNA brings 1 specific amino acid</text><text x="374" y="174" fill="#b7bce0" font-size="10">• Base mutation → altered amino acid → active site</text></svg>`
+          svg: `<svg viewBox="0 0 680 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transcription and Translation diagram"><rect x="4" y="4" width="672" height="207" rx="12" fill="#131735" stroke="#2c3366"/><rect x="18" y="20" width="295" height="175" rx="10" fill="#1b1f47" stroke="#a78bfa"/><text x="165" y="42" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="bold">1. TRANSCRIPTION (Nucleus)</text><text x="34" y="72" fill="#38bdf8" font-size="12" font-family="monospace">DNA template:<tspan x="150">T A C</tspan><tspan x="202">G G A</tspan><tspan x="254">C T T</tspan></text><text x="34" y="102" fill="#fbbf24" font-size="12" font-family="monospace">mRNA strand:<tspan x="150">A U G</tspan><tspan x="202">C C U</tspan><tspan x="254">G A A</tspan></text><text x="34" y="135" fill="#b7bce0" font-size="10">• DNA unzips; RNA bases pair (A-U, T-A, C-G)</text><text x="34" y="153" fill="#b7bce0" font-size="10">• Single-stranded mRNA exits via nuclear pore</text><path d="M 318 105 L 344 105" stroke="#fbbf24" stroke-width="3"/><path d="M 342 98 L 354 105 L 342 112 Z" fill="#fbbf24"/><rect x="358" y="20" width="304" height="175" rx="10" fill="#18273d" stroke="#34d399"/><text x="510" y="42" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">2. TRANSLATION (Ribosome)</text><text x="374" y="72" fill="#fbbf24" font-size="12" font-family="monospace">mRNA codons:<tspan x="498">[AUG]</tspan><tspan x="546">[CCU]</tspan><tspan x="594">[GAA]</tspan></text><text x="374" y="100" fill="#fb7185" font-size="12" font-family="monospace">tRNA anticodons:<tspan x="498">[UAC]</tspan><tspan x="546">[GGA]</tspan><tspan x="594">[CUU]</tspan></text><text x="374" y="128" fill="#34d399" font-size="12" font-weight="bold">Polypeptide:</text><text x="516" y="128" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Met</text><text x="564" y="128" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Pro</text><text x="612" y="128" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Glu</text><path d="M 530 124 L 550 124 M 577 124 L 598 124" stroke="#34d399" stroke-width="2"/><text x="374" y="156" fill="#b7bce0" font-size="10">• Each tRNA brings 1 specific amino acid</text><text x="374" y="174" fill="#b7bce0" font-size="10">• Base mutation → altered amino acid → altered active site</text></svg>`
         }
       ],
       keyPoints: [
@@ -499,7 +505,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
         "Most DNA mutations have zero phenotypic effect; a few alter amino acid sequence and protein/active-site shape; mutagens include ionising radiation and tar."
       ],
       whyItWorks: "With 4 bases read in triplets (codons), there are 4³ = 64 possible codons for just 20 amino acids. Because this genetic code is degenerate (several codons specify the same amino acid), many single-base substitutions leave the protein unchanged.",
-      strategies: ["Keep TranscriptioN (Nucleus, makes mRNA) before TranslatioN (ribosome, tRNA → polypeptide) in alphabetical order: C comes before L!"]
+      strategies: ["TransCription (nucleus, makes mRNA) comes before TransLation (ribosome, tRNA → polypeptide), just as C comes before L in the alphabet!"]
     }
   ],
 
@@ -519,7 +525,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
       "Sex determination: females XX, males XY; father determines sex of offspring.",
       "A mutation is a random change in the genetic material; a gene mutation changes one gene (e.g. sickle cell), a chromosomal mutation changes whole chromosomes (e.g. Down's syndrome).",
       "Mutagens — ionising radiation (X-rays, UV) and some chemicals (tobacco tar) — increase the mutation rate; only mutations in gametes are inherited.",
-      "Sex-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X; a heterozygous female (e.g. X^H X^h) is an unaffected carrier.",
+      "Extension (beyond 4BI1): sex-linked recessive conditions (colour blindness, haemophilia) are commoner in males, who have only one X; a heterozygous female (e.g. X^H X^h) is an unaffected carrier.",
       "In a pedigree, two unaffected parents with an affected child means the condition is recessive; circles = female, squares = male, shaded = affected.",
       "Natural selection (proposed by Darwin): variation → selection pressure → survival of the fittest → increased allele frequency; evolution = change in allele frequency over generations.",
       "Antibiotic resistance in bacteria and the peppered moth are examples of natural selection.",
@@ -536,9 +542,9 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
       { front: "What phenotype ratio results from Tt × Tt?", back: "3 dominant : 1 recessive (e.g. 3 tall : 1 short)." },
       { front: "What is codominance?", back: "Both alleles are fully expressed in the heterozygote — neither dominates the other (e.g. blood group AB = I^A I^B)." },
       { front: "How is sex determined in humans?", back: "By the sex chromosomes: females are XX, males are XY. The father passes either X or Y to determine the child's sex." },
-      { front: "What is a mutation?", back: "A random, spontaneous change in the genetic material — either a gene mutation (one gene, e.g. sickle cell) or a chromosomal mutation (whole chromosomes, e.g. Down's syndrome)." },
+      { front: "What is a mutation?", back: "A rare, random change in the genetic material — either a gene mutation (one gene, e.g. sickle cell) or a chromosomal mutation (whole chromosomes, e.g. Down's syndrome)." },
       { front: "Name three mutagens.", back: "Ionising radiation (X-rays, gamma rays, UV); certain chemicals/carcinogens (e.g. tobacco tar); some viruses. They raise the mutation rate." },
-      { front: "Why are X-linked recessive conditions commoner in males?", back: "Males have only one X chromosome, so a single recessive allele on it is expressed — they cannot be carriers. Females have two Xs, so a dominant allele can mask the recessive one (carrier)." },
+      { front: "Extension (beyond 4BI1): why are X-linked recessive conditions commoner in males?", back: "Males have only one X chromosome, so a single recessive allele on it is expressed — they cannot be carriers. Females have two Xs, so a dominant allele can mask the recessive one (carrier)." },
       { front: "How is human insulin made by genetic engineering?", back: "Cut the insulin gene from human DNA with a restriction enzyme; cut a bacterial plasmid with the same enzyme; join the gene in with DNA ligase (recombinant DNA); insert into bacteria; grow them in fermenters to make insulin." },
       { front: "What is cloning, and one method?", back: "Producing genetically identical copies of an organism. Methods: plant cuttings/tissue culture; animal nuclear transfer (body-cell nucleus into an empty egg — e.g. Dolly the sheep)." },
       { front: "Continuous vs discontinuous variation", back: "Continuous: smooth range, polygenic + environment (e.g. height), bell-curve graph. Discontinuous: distinct categories, usually one gene (e.g. blood group), bar-chart graph." },
@@ -557,14 +563,14 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
       { term: "Dominant", definition: "An allele that is expressed in the phenotype whenever present, even in one copy." },
       { term: "Recessive", definition: "An allele that is only expressed in the phenotype when two copies are present (homozygous recessive)." },
       { term: "Codominance", definition: "A relationship between two alleles in which both are fully expressed in the heterozygote, producing a combined phenotype." },
-      { term: "Mutation", definition: "A random, spontaneous change in the base sequence of DNA." },
+      { term: "Mutation", definition: "A rare, random change in the genetic material: in the base sequence of a gene, or in whole chromosomes." },
       { term: "Meiosis", definition: "A type of nuclear division that produces four genetically different haploid cells; used to form gametes." },
       { term: "Natural selection", definition: "The process by which organisms with heritable advantageous characteristics survive to reproduce, increasing the frequency of favourable alleles in a population." },
       { term: "Selective breeding", definition: "The process by which humans choose parent organisms with desirable characteristics to breed, artificially directing the change in allele frequencies over generations." },
-      { term: "Sex-linked", definition: "A characteristic controlled by a gene carried on a sex chromosome (usually the X); such conditions affect males and females differently." },
+      { term: "Sex-linked", definition: "(Extension, beyond 4BI1) A characteristic controlled by a gene carried on a sex chromosome (usually the X); such conditions affect males and females differently." },
       { term: "Carrier", definition: "An individual who is heterozygous for a recessive allele and does not show the condition but can pass the allele to offspring." },
       { term: "Evolution", definition: "The change in the inherited characteristics of a population over many generations through changes in allele frequency, which may result in new species." },
-      { term: "Genetic engineering", definition: "Changing the genetic material of an organism by inserting a gene from another organism so it makes a useful protein (producing a GM / transgenic organism)." },
+      { term: "Genetic engineering", definition: "Changing the genetic material of an organism by inserting a gene from another organism so it makes a useful protein (producing a GM organism, called transgenic if the gene came from a different species)." },
       { term: "Plasmid", definition: "A small circular loop of DNA in bacteria, used as a vector to carry a gene into a host cell in genetic engineering." },
       { term: "Clone", definition: "A genetically identical copy of an organism, produced asexually (e.g. by cuttings, tissue culture or nuclear transfer)." },
     ],
@@ -592,7 +598,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
         question: "A cell undergoing meiosis starts with 46 chromosomes. How many chromosomes will each resulting cell contain?",
         options: ["46", "23", "92", "12"],
         answerIndex: 1,
-        explanation: "Meiosis is a reduction division that halves the chromosome number. Starting from 46 (diploid, 2n), the four resulting gametes each contain 23 chromosomes (haploid, n). 92 would result from DNA replication without division; 12 is incorrect.",
+        explanation: "Meiosis is a reduction division that halves the chromosome number. Starting from 46 (diploid, 2n), the four resulting gametes each contain 23 chromosomes (haploid, n). 92 is double the body-cell number, not half of it: copying the DNA gives 92 chromatids, but the cell still has 46 chromosomes. 12 is not half of 46.",
         guideRef: "Mitosis and Meiosis",
         difficulty: "warmup",
       },
@@ -746,7 +752,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           "Resistant bacteria reproduce / pass resistance allele to offspring",
           "Frequency of resistance allele increases over generations / population becomes predominantly resistant"
         ],
-        commonError: "Stating that bacteria 'develop' or 'evolve' resistance in response to antibiotics — implying a deliberate or directed change. Natural selection acts on pre-existing random mutations; the antibiotic does not cause the mutation.",
+        commonError: "Saying that bacteria mutate because of the antibiotic, or because they 'need' to, or that they become 'immune'. The mutation is random and comes first; the antibiotic only selects the bacteria that already have it. (It is fine to say that the population evolves resistance.)",
         guideRef: "Natural Selection, Evolution and Selective Breeding",
         difficulty: "core",
         hints: [
@@ -764,8 +770,8 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
         modelAnswer: "In transcription in the nucleus, the DNA double helix unwinds and one strand acts as a template to form a single-stranded complementary mRNA molecule (with U instead of T) (2). The mRNA leaves via a nuclear pore and attaches to a ribosome in the cytoplasm for translation (1). The ribosome reads the mRNA bases in triplets (codons), and tRNA molecules with complementary anticodons bring specific amino acids in the correct order to join into a polypeptide chain (2). A gene mutation changes the DNA base sequence, which can change a codon and substitute a different amino acid, altering the 3D folding/shape of the enzyme's active site so the substrate is no longer complementary (1).",
         markScheme: [
           "transcription in nucleus: DNA unwinds / template strand used",
-          "complementary mRNA synthesised (using U instead of T) and moves to ribosome",
-          "translation at ribosome: mRNA read in base triplets / codons",
+          "complementary mRNA synthesised (using U instead of T)",
+          "translation: mRNA attaches to a ribosome and is read in base triplets / codons",
           "tRNA anticodons pair with mRNA codons",
           "bringing specific amino acids in sequence to form polypeptide",
           "mutation alters base sequence → different amino acid → changes active site shape"
@@ -858,7 +864,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm1-08",
-            question: "A cell in G1 phase has 46 chromosomes. After DNA replication (S phase) but before mitosis, how many DNA molecules does the cell contain?",
+            question: "Extension (beyond 4BI1): A cell in G1 phase has 46 chromosomes. After DNA replication (S phase) but before mitosis, how many DNA molecules does the cell contain?",
             options: ["23", "46", "92", "184"],
             answerIndex: 2,
             explanation: "Each chromosome consists of one DNA molecule. After DNA replication, each chromosome consists of two identical sister chromatids, each of which is one DNA molecule. So 46 chromosomes × 2 chromatids = 92 DNA molecules.",
@@ -930,7 +936,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm2-03",
-            question: "During which stage of meiosis does crossing over occur?",
+            question: "Extension (beyond 4BI1): During which stage of meiosis does crossing over occur?",
             options: ["Metaphase I", "Prophase I", "Anaphase II", "Telophase II"],
             answerIndex: 1,
             explanation: "Crossing over occurs during Prophase I of meiosis, when homologous chromosomes pair up (synapsis) and non-sister chromatids exchange segments at points called chiasmata. This creates new allele combinations.",
@@ -939,7 +945,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm2-04",
-            question: "Independent assortment in meiosis occurs because:",
+            question: "Extension (beyond 4BI1): Independent assortment in meiosis occurs because:",
             options: [
               "Chromosomes mutate randomly",
               "Homologous pairs align randomly at the equator in metaphase I",
@@ -980,7 +986,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             question: "A mutation occurs in a skin cell of an adult organism. This mutation:",
             options: [
               "Will be inherited by the organism's offspring",
-              "Can only be passed on if it occurs in a gamete",
+              "Will not be inherited by the organism's offspring",
               "Cannot affect the organism's phenotype",
               "Will be inherited because it is in a somatic cell"
             ],
@@ -1006,7 +1012,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm2-09",
-            question: "A cell undergoes meiosis. Before meiosis begins, there are 6 pairs of homologous chromosomes. During meiosis I, crossing over occurs at one point on each chromosome pair. How many recombinant chromosomes are produced in total?",
+            question: "Extension (beyond 4BI1): A cell undergoes meiosis. Before meiosis begins, there are 6 pairs of homologous chromosomes. During meiosis I, crossing over occurs at one point on each chromosome pair. How many recombinant chromosomes are produced in total?",
             options: ["6", "12", "24", "48"],
             answerIndex: 1,
             explanation: "Each crossing-over event between a pair of homologous chromosomes produces 2 recombinant chromosomes (one from each homolog that exchanged segments). With 6 pairs, each undergoing one crossover: 6 × 2 = 12 recombinant chromosomes.",
@@ -1020,7 +1026,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm2-10",
-            question: "A species has 2n = 46. Due to independent assortment alone (ignoring crossing over), how many genetically different types of gamete are theoretically possible from one individual?",
+            question: "Extension (beyond 4BI1): A species has 2n = 46. Due to independent assortment alone (ignoring crossing over), how many genetically different types of gamete are theoretically possible from one individual?",
             options: ["46", "23", "2^23", "23^2"],
             answerIndex: 2,
             explanation: "Independent assortment means each of the 23 homologous chromosome pairs can align in either of two orientations at metaphase I. The total number of possible gamete combinations = 2^23 ≈ 8.4 million.",
@@ -1087,7 +1093,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "Cannot be determined from this information"
             ],
             answerIndex: 1,
-            explanation: "If both parents are unaffected but have an affected child, the condition must be recessive (whether it is autosomal or X-linked cannot be told from this alone) — the parents are carriers (heterozygous) who do not show the phenotype but can pass on the recessive allele. A dominant condition would require at least one parent to be affected.",
+            explanation: "If both parents are unaffected but have an affected child, the condition must be recessive (whether it is autosomal or X-linked cannot be told from this alone) — at least one parent is a carrier: heterozygous, so the recessive allele is hidden but can still be passed on (both parents are carriers unless the gene is on the X chromosome). A dominant condition would require at least one parent to be affected.",
             guideRef: "Monohybrid Crosses and Punnett Squares",
             difficulty: "core",
             hints: [
@@ -1145,7 +1151,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm3-09",
-            question: "In a species of mice, black fur (B) is dominant over brown (b), and short tail (S) is dominant over long tail (s). These genes assort independently. Two mice, both BbSs, are crossed. What fraction of offspring are expected to have brown fur and a short tail?",
+            question: "Extension (beyond 4BI1): In a species of mice, black fur (B) is dominant over brown (b), and short tail (S) is dominant over long tail (s). These genes assort independently. Two mice, both BbSs, are crossed. What fraction of offspring are expected to have brown fur and a short tail?",
             options: ["1/16", "3/16", "9/16", "3/4"],
             answerIndex: 1,
             explanation: "Treat each gene independently. From Bb × Bb: P(brown = bb) = 1/4. From Ss × Ss: P(short tail = S_) = 3/4. Combined (independent genes): P(brown AND short) = 1/4 × 3/4 = 3/16.",
@@ -1155,10 +1161,10 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm3-10",
-            question: "A plant heterozygous for seed colour (Gg, green dominant over yellow) is self-fertilised. Out of 400 seeds expected, how many would be expected to show the green phenotype?",
+            question: "A pea plant heterozygous for seed colour (Yy, yellow dominant over green) is self-fertilised. Out of 400 seeds expected, how many would be expected to show the yellow phenotype?",
             options: ["100", "200", "300", "400"],
             answerIndex: 2,
-            explanation: "Gg × Gg gives GG (25%), Gg (50%), gg (25%). Green phenotype = GG + Gg = 75% = 3/4. Expected green seeds = 3/4 × 400 = 300.",
+            explanation: "Yy × Yy gives YY (25%), Yy (50%), yy (25%). Yellow phenotype = YY + Yy = 75% = 3/4. Expected yellow seeds = 3/4 × 400 = 300.",
             guideRef: "Monohybrid Crosses and Punnett Squares",
             difficulty: "challenge",
           },
@@ -1236,7 +1242,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm4-06",
-            question: "A woman with normal vision whose father was colour blind (X-linked recessive) marries a man with normal vision. What is the probability that their first son is colour blind?",
+            question: "Extension (beyond 4BI1): A woman with normal vision whose father was colour blind (X-linked recessive) marries a man with normal vision. What is the probability that their first son is colour blind?",
             options: ["0%", "25%", "50%", "100%"],
             answerIndex: 2,
             explanation: "The woman's father was colour blind (X^n Y), so she inherited X^n from him. She has normal vision, so her genotype is X^N X^n (carrier). Her husband is X^N Y. Sons receive Y from their father and either X^N or X^n from their mother — 50% chance of X^n Y (colour blind).",
@@ -1278,7 +1284,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bm4-09",
-            question: "A woman who is a carrier for haemophilia (X^H X^h) has children with an unaffected man (X^H Y). What is the probability that a daughter is a carrier?",
+            question: "Extension (beyond 4BI1): A woman who is a carrier for haemophilia (X^H X^h) has children with an unaffected man (X^H Y). What is the probability that a daughter is a carrier?",
             options: ["25%", "50%", "75%", "100%"],
             answerIndex: 1,
             explanation: "Cross: X^H X^h × X^H Y. Daughters receive X^H from their father, plus either X^H or X^h from their mother. Daughters: X^H X^H (normal, not a carrier) or X^H X^h (carrier), in 1:1 ratio. P(daughter is a carrier) = 1/2 = 50%.",
@@ -1358,12 +1364,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             question: "A student says 'mitosis and meiosis both produce new cells, so they must have the same outcome.' Evaluate this statement, describing TWO ways in which the outcomes differ.",
             marks: 4,
             modelAnswer: "The statement is incorrect. First, mitosis produces two daughter cells, whereas meiosis produces four daughter cells. Second, the cells produced by mitosis are genetically identical to each other and to the parent cell (same chromosome number, same alleles), whereas cells produced by meiosis are genetically different from one another and haploid (half the chromosome number). Meiosis introduces genetic variation through crossing over and independent assortment; mitosis does not.",
-            markScheme: [
-              "Statement is incorrect: mitosis produces two daughter cells whereas meiosis produces four daughter cells",
-              "Mitosis produces genetically identical cells whereas meiosis produces genetically different cells",
-              "Mitosis preserves the parent chromosome number (diploid) whereas meiosis produces haploid cells (half the chromosome number)",
-              "Meiosis introduces genetic variation through crossing over / independent assortment; mitosis does not",
-            ],
+            markScheme: ["Mitosis makes two daughter cells","Meiosis makes four daughter cells","Mitosis: the cells are genetically identical","Meiosis: the cells are genetically different from each other","Mitosis: the cells have the same chromosome number as the parent cell / diploid","Meiosis: the cells have half the chromosome number / haploid"],
             commonError: "Stating that meiosis cells are genetically identical — they are not; crossing over and independent assortment ensure each is unique.",
             guideRef: "Mitosis and Meiosis",
             difficulty: "core",
@@ -1374,8 +1375,8 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             marks: 3,
             modelAnswer: "A mutation is a random, spontaneous change in the base sequence of DNA. If a mutation occurs within a gene, it may alter the protein that gene codes for, potentially changing the organism's phenotype. The rate of mutation can be increased by exposure to mutagens, for example ionising radiation (such as X-rays or UV light from the sun), or chemical mutagens (such as carcinogens found in tobacco smoke).",
             markScheme: [
-              "Mutation = random/spontaneous change in the DNA base sequence",
-              "May alter protein structure/function and therefore phenotype",
+              "A change in the genetic material / DNA base sequence",
+              "The change is random / rare / spontaneous",
               "Rate increased by a named mutagen: ionising radiation (X-rays/UV/gamma rays) OR chemical mutagen (tobacco smoke/carcinogens)"
             ],
             commonError: "Saying mutations are always harmful — the majority are neutral; occasionally they are beneficial. This misconception should be avoided.",
@@ -1390,7 +1391,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             markScheme: [
               "(a) 8 chromosomes",
               "(b) 4 chromosomes",
-              "(c) Gametes / sex cells / sperm or egg cells"
+              "(c) Gametes / sex cells / sperm or egg cells / haploid cells"
             ],
             commonError: "Answering 4 for part (a) — this confuses mitosis with meiosis. Mitosis does NOT halve the chromosome number.",
             guideRef: "Mitosis and Meiosis",
@@ -1413,7 +1414,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq1-08",
-            question: "In cats, the gene for fur colour is located on the X chromosome. The allele for orange fur (X^O) is codominant with the allele for black fur (X^B). Female cats with genotype X^O X^B have tortoiseshell (patchy orange and black) fur. (a) Explain why tortoiseshell cats are almost always female. [3 marks] (b) A tortoiseshell female cat is crossed with an orange male cat. Draw a Punnett square and state the expected ratio of coat colours in female offspring only. [2 marks]",
+            question: "Extension (beyond 4BI1): In cats, the gene for fur colour is located on the X chromosome. The allele for orange fur (X^O) is codominant with the allele for black fur (X^B). Female cats with genotype X^O X^B have tortoiseshell (patchy orange and black) fur. (a) Explain why tortoiseshell cats are almost always female. [3 marks] (b) A tortoiseshell female cat is crossed with an orange male cat. Draw a Punnett square and state the expected ratio of coat colours in female offspring only. [2 marks]",
             marks: 5,
             modelAnswer: "(a) Tortoiseshell requires both X^O and X^B alleles to be simultaneously expressed. Males have only one X chromosome (XY genotype), so they can only carry either X^O (orange) or X^B (black) — never both alleles at the same time. Therefore normal XY males cannot be tortoiseshell (the rare tortoiseshell males have an extra X chromosome, XXY). Females have two X chromosomes (XX) and can be X^O X^B, making the tortoiseshell phenotype possible only in females. (b) Tortoiseshell female: X^O X^B. Orange male: X^O Y. Punnett square: X^O X^O (orange female), X^O X^B (tortoiseshell female), X^O Y (orange male), X^B Y (black male). Female offspring only: 1 X^O X^O (orange) : 1 X^O X^B (tortoiseshell). Ratio of female coat colours = 1 orange : 1 tortoiseshell.",
             markScheme: [
@@ -1447,9 +1448,9 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             modelAnswer: "(a) Within the moth population, random mutations produced a heritable allele for dark colouration. Variation existed in wing colour. Before industrialisation, on pale bark, dark moths were more visible to predators (birds) and were selectively removed — dark colouration was a disadvantage. After industrialisation, soot-darkened bark meant light moths became more visible and dark moths were better camouflaged. Dark moths survived to reproduce more successfully ('survival of the fittest'), passing the dark allele to offspring. Over many generations, the frequency of the dark allele increased and the frequency of the light allele decreased. (b) When bark lightened again, the selection pressure reversed. Dark moths became more visible on pale bark and were selectively removed by predators. Light moths were now better camouflaged and survived and reproduced more successfully. The frequency of the light allele increased again over successive generations.",
             markScheme: [
               "(a) Variation in wing colour existed in the population",
-              "(a) Dark moths more visible on pale bark before industrialisation / light moths camouflaged",
-              "(a) On dark bark after industrialisation, dark moths better camouflaged; light moths more visible to predators",
-              "(a) Dark moths survive and reproduce / pass dark allele to offspring; frequency of dark allele increases",
+              "(a) On dark bark, dark moths are camouflaged / light moths are easier for birds to see and eat",
+              "(a) Dark moths are more likely to survive and reproduce",
+              "(a) Dark allele passed to offspring, so its frequency increases over many generations",
               "(b) Selection pressure reversed — dark moths now more visible on pale bark",
               "(b) Light moths survive and reproduce more; light allele frequency increases"
             ],
@@ -1460,9 +1461,9 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq1-10",
-            question: "A gene has two alleles: A (dominant) and a (recessive). In a population study, 36% of individuals show the recessive phenotype. Assuming Hardy-Weinberg equilibrium: (a) Calculate the frequency of the recessive allele (a). [1 mark] (b) Calculate the frequency of the dominant allele (A). [1 mark] (c) Calculate the expected frequency of heterozygous individuals (Aa) in the population. [2 marks] (d) State ONE assumption of the Hardy-Weinberg principle that, if violated, would cause natural selection to occur. [1 mark]",
+            question: "Extension (beyond 4BI1): A gene has two alleles: A (dominant) and a (recessive). In a population study, 36% of individuals show the recessive phenotype. Assume Hardy-Weinberg equilibrium: p + q = 1 and p² + 2pq + q² = 1, where p is the frequency of A and q is the frequency of a. (a) Calculate the frequency of the recessive allele (a). [1 mark] (b) Calculate the frequency of the dominant allele (A). [1 mark] (c) Calculate the expected frequency of heterozygous individuals (Aa) in the population. [2 marks] (d) State ONE assumption of the Hardy-Weinberg principle that, if violated, would cause natural selection to occur. [1 mark]",
             marks: 5,
-            modelAnswer: "(a) Frequency of aa = 0.36; frequency of allele a = q = √0.36 = 0.6. (b) Frequency of allele A = p = 1 − q = 1 − 0.6 = 0.4. (c) Frequency of Aa (heterozygotes) = 2pq = 2 × 0.4 × 0.6 = 0.48. So 48% of the population are expected to be heterozygous. (d) Any one of: no natural selection: all genotypes survive and reproduce equally. If some genotypes survive or reproduce better than others, natural selection occurs.",
+            modelAnswer: "(a) Frequency of aa = 0.36; frequency of allele a = q = √0.36 = 0.6. (b) Frequency of allele A = p = 1 − q = 1 − 0.6 = 0.4. (c) Frequency of Aa (heterozygotes) = 2pq = 2 × 0.4 × 0.6 = 0.48. So 48% of the population are expected to be heterozygous. (d) There is no natural selection: all genotypes survive and reproduce equally well. If some genotypes survive or reproduce better than others, natural selection occurs.",
             markScheme: [
               "(a) q = √0.36 = 0.6",
               "(b) p = 1 − 0.6 = 0.4",
@@ -1497,14 +1498,14 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "Mitosis → 2 cells; meiosis → 4 cells",
               "Mitosis → diploid; meiosis → haploid",
               "Mitosis → genetically identical; meiosis → genetically different",
-              "(Any two of the above, one mark each)"
+              "Mitosis → one division; meiosis → two divisions"
             ],
             guideRef: "Mitosis and Meiosis",
             difficulty: "warmup",
           },
           {
             id: "bio-inheritance-bq2-02",
-            question: "State the meaning of the term 'crossing over' and explain when in cell division it occurs.",
+            question: "Extension (beyond 4BI1): State the meaning of the term 'crossing over' and explain when in cell division it occurs.",
             marks: 2,
             modelAnswer: "Crossing over is the exchange of segments between non-sister chromatids of homologous chromosomes. It occurs during prophase I of meiosis, when homologous chromosomes pair up and form bivalents.",
             markScheme: [
@@ -1517,7 +1518,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq2-03",
-            question: "Explain why meiosis is described as a source of genetic variation. Your answer should refer to TWO processes that occur during meiosis.",
+            question: "Extension (beyond 4BI1): Explain why meiosis is described as a source of genetic variation. Your answer should refer to TWO processes that occur during meiosis.",
             marks: 4,
             modelAnswer: "Meiosis produces genetic variation through two main processes. First, crossing over occurs in prophase I, where segments are exchanged between non-sister chromatids of homologous chromosome pairs. This creates new combinations of alleles on individual chromosomes, producing recombinant chromosomes that did not exist before. Second, independent assortment occurs in metaphase I, where each pair of homologous chromosomes aligns randomly on the equatorial plate. The orientation of one pair is independent of all others. This means gametes receive a random combination of maternal and paternal chromosomes. Together, crossing over and independent assortment ensure each gamete produced is genetically unique.",
             markScheme: [
@@ -1539,7 +1540,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "(a) Skin/somatic cells do not produce gametes",
               "(a) Mutation must be in gamete/reproductive cell to be inherited",
               "(b) Mutations are heritable (if in gametes) / passed to offspring",
-              "(b) Mutations alter phenotype (via protein change) — selection can act on the new phenotype"
+              "(b) Mutations alter phenotype (via protein change) / create new alleles that may be an advantage — so selection can act on them"
             ],
             guideRef: "Variation, Mutation and Sources of Genetic Difference",
             difficulty: "core",
@@ -1548,12 +1549,8 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq2-05",
             question: "Explain the difference between continuous and discontinuous variation and give one cause of each type.",
             marks: 3,
-            modelAnswer: "Continuous variation describes characteristics that show a smooth, unbroken range of values with no distinct categories (e.g. height, body mass). It is caused by the combined effect of many genes (polygenic inheritance) and environmental factors. Discontinuous variation describes characteristics that fall into distinct, separate categories with no intermediate forms (e.g. ABO blood group, ability to roll tongue). It is caused by the effect of a single gene or a small number of genes, with little or no environmental influence.",
-            markScheme: [
-              "Continuous: smooth range of values / no distinct categories; caused by many genes (polygenic) and/or environment",
-              "Discontinuous: separate distinct categories / no intermediate values; caused by one or few genes, little environmental effect",
-              "(1 mark for each correct definition, 1 mark for a correct cause of each; max 3)"
-            ],
+            modelAnswer: "Continuous variation describes characteristics that show a smooth, unbroken range of values with no distinct categories (e.g. height, body mass). It is caused by the combined effect of many genes (polygenic inheritance) and environmental factors. Discontinuous variation describes characteristics that fall into distinct, separate categories with no intermediate forms (e.g. ABO blood group, having cystic fibrosis or not). It is caused by the effect of a single gene or a small number of genes, with little or no environmental influence.",
+            markScheme: ["Continuous: smooth range of values / no distinct categories","Discontinuous: separate, distinct categories / no intermediate values","Cause of continuous variation: many genes (polygenic) and/or the environment","Cause of discontinuous variation: one or a few genes, with little environmental effect"],
             commonError: "Giving examples that contradict the definition — blood group is always discontinuous and is never affected by environment.",
             guideRef: "Variation, Mutation and Sources of Genetic Difference",
             difficulty: "core",
@@ -1603,7 +1600,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq2-08",
-            question: "In Labrador retrievers, coat colour is controlled by two genes. Gene E: allele E (dominant) allows pigment deposition; allele e (recessive) prevents pigment (giving yellow coat). Gene B: allele B (dominant) = black pigment; allele b (recessive) = chocolate pigment (only expressed when E is present). Two black dogs, both with genotype EeBb, are crossed. (a) What fraction of offspring are expected to have a yellow coat? [2 marks] (b) Of those offspring with a black coat, what fraction are expected to be homozygous dominant at both loci (EEBB)? [3 marks]",
+            question: "Extension (beyond 4BI1): In Labrador retrievers, coat colour is controlled by two genes. Gene E: allele E (dominant) allows pigment deposition; allele e (recessive) prevents pigment (giving yellow coat). Gene B: allele B (dominant) = black pigment; allele b (recessive) = chocolate pigment (only expressed when E is present). Two black dogs, both with genotype EeBb, are crossed. (a) What fraction of offspring are expected to have a yellow coat? [2 marks] (b) Of those offspring with a black coat, what fraction are expected to be homozygous dominant at both loci (EEBB)? [3 marks]",
             marks: 5,
             modelAnswer: "(a) Yellow coat requires ee (regardless of B locus). From Ee × Ee: P(ee) = 1/4. So 1/4 of all offspring are expected to have yellow coats. (b) Black coat requires E_ B_ (at least one E and at least one B). P(E_) = 3/4; P(B_) = 3/4; P(black) = 9/16. P(EEBB) = P(EE) × P(BB) = 1/4 × 1/4 = 1/16. P(EEBB | black) = (1/16) ÷ (9/16) = 1/9.",
             markScheme: [
@@ -1635,8 +1632,8 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             marks: 5,
             modelAnswer: "(a) Both parents are unaffected but have an affected child (hh). Therefore both must have passed on an h allele to that child: I-1 = Hh and I-2 = Hh. (b) If II-2 is a carrier, her genotype is Hh. (c) II-2 is unaffected and from Hh × Hh cross; unaffected offspring are HH or Hh in ratio 1:2, so P(Hh | unaffected) = 2/3. Her husband is HH (not a carrier). Cross Hh × HH → HH or Hh, both unaffected. Even if II-2 is Hh, her husband can only contribute H alleles. No child can receive two h alleles (hh). P(affected child) = 0%.",
             markScheme: [
-              "(a) Both I-1 and I-2 have genotype Hh",
-              "(a) Affected child is hh, so both unaffected parents must carry and pass on an h allele",
+              "(a) I-1 = Hh",
+              "(a) I-2 = Hh",
               "(b) Carrier genotype of II-2 is Hh",
               "(c) Husband is HH and can only contribute H alleles",
               "(c) No child can be hh, so probability of affected child = 0 / 0%",
@@ -1648,7 +1645,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq2-10",
-            question: "Explain how the following contribute to genetic variation within a population: (a) meiosis [3 marks], (b) mutation [2 marks], (c) sexual reproduction (fertilisation) [1 mark].",
+            question: "Extension (part (a) needs detail beyond 4BI1): Explain how the following contribute to genetic variation within a population: (a) meiosis [3 marks], (b) mutation [2 marks], (c) sexual reproduction (fertilisation) [1 mark].",
             marks: 6,
             modelAnswer: "(a) Meiosis contributes to genetic variation in two ways. Crossing over in prophase I creates new combinations of alleles on chromosomes by exchanging segments between non-sister chromatids of homologous pairs. Independent assortment in metaphase I means each pair of homologous chromosomes aligns randomly, so each gamete receives a different, random combination of maternal and paternal chromosomes. Together, crossing over and independent assortment ensure each gamete is genetically unique. (b) Mutation produces new alleles by randomly changing the base sequence of DNA. Since mutations are heritable if they occur in gametes, they introduce genuinely new genetic variants into the population — variants that did not previously exist. Natural selection can then act on these new alleles. (c) Fertilisation combines gametes from two genetically different individuals, creating new combinations of alleles in the zygote that differ from both parents.",
             markScheme: [
@@ -1752,10 +1749,10 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq3-05",
             question: "In Labrador retrievers, black fur (B) is dominant over chocolate (brown) fur (b). A breeder wants to determine whether a black Labrador is homozygous (BB) or heterozygous (Bb). (a) Describe the test cross the breeder could carry out. [2 marks] (b) Explain how the outcomes of the test cross would allow the breeder to determine the Labrador's genotype. [2 marks]",
             marks: 4,
-            modelAnswer: "(a) The breeder should cross the black Labrador (unknown genotype) with a chocolate (brown) Labrador, which must have genotype bb (homozygous recessive). This cross is known as a test cross. (b) If the black Labrador is BB: all offspring will be Bb (black) — no chocolate offspring will appear. If the black Labrador is Bb: offspring will be Bb (black) and bb (chocolate) in approximately 1:1 ratio. If ANY chocolate (bb) offspring appear, the black Labrador must be Bb. If a large sample of offspring all show black fur, this provides evidence that the black Labrador is BB.",
+            modelAnswer: "(a) The breeder should cross the black Labrador (unknown genotype) with a chocolate (brown) Labrador, which must have genotype bb (homozygous recessive). This cross is known as a test cross. The breeder then records the coat colours of as many puppies as possible. (b) If the black Labrador is BB: all offspring will be Bb (black) — no chocolate offspring will appear. If the black Labrador is Bb: offspring will be Bb (black) and bb (chocolate) in approximately 1:1 ratio. If ANY chocolate (bb) offspring appear, the black Labrador must be Bb. If a large sample of offspring all show black fur, this provides evidence that the black Labrador is BB.",
             markScheme: [
               "(a) Cross with a chocolate (bb) / homozygous recessive individual",
-              "(a) Test cross / back cross",
+              "(a) Record the coat colours of the puppies (as many as possible)",
               "(b) If BB → all offspring black; if Bb → approximately 50% black : 50% chocolate",
               "(b) Any chocolate offspring → parent is Bb; all black offspring → evidence for BB"
             ],
@@ -1793,13 +1790,13 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             id: "bio-inheritance-bq3-07",
             question: "Polydactyly (extra fingers) in humans is caused by a dominant allele (P). Two parents, both affected with polydactyly, have an unaffected child. (a) State the genotypes of both parents. [2 marks] (b) Draw a Punnett square and state all possible phenotypes and their expected probabilities. [2 marks] (c) The couple want a child without polydactyly. State the probability and explain whether they should be reassured or concerned. [1 mark]",
             marks: 5,
-            modelAnswer: "(a) Both parents are affected (have at least one P allele). They have an unaffected child (pp), so each parent must have contributed one p allele to that child — each parent is Pp (heterozygous). (b) Pp × Pp: Punnett square gives PP, Pp, Pp, pp. Phenotypes: polydactyly (PP or Pp) = 3/4 = 75%; unaffected (pp) = 1/4 = 25%. (c) Probability of an unaffected child = 25% (1 in 4). There is a relatively high chance (75%) of any child having polydactyly — this is a significant concern.",
+            modelAnswer: "(a) Both parents are affected (have at least one P allele). They have an unaffected child (pp), so each parent must have contributed one p allele to that child — each parent is Pp (heterozygous). (b) Pp × Pp: Punnett square gives PP, Pp, Pp, pp. Phenotypes: polydactyly (PP or Pp) = 3/4 = 75%; unaffected (pp) = 1/4 = 25%. (c) Probability of an unaffected child = 25% (1 in 4). Any child is three times as likely to have polydactyly (75%), so they should not expect an unaffected child. (Extra fingers or toes are usually harmless.)",
             markScheme: [
-              "(a) Both parents are Pp / heterozygous",
-              "(a) Unaffected child is pp, so each affected parent must contribute a p allele",
+              "(a) The first parent is Pp / heterozygous",
+              "(a) The second parent is also Pp / heterozygous",
               "(b) Punnett square gives PP, Pp, Pp, pp",
               "(b) Phenotype probabilities: polydactyly 3/4 (75%) and unaffected 1/4 (25%)",
-              "(c) 25% (1 in 4) unaffected / 75% high chance of polydactyly — significant concern",
+              "(c) 25% (1 in 4) chance of an unaffected child, so polydactyly is more likely (75%). Accept 'reassured' or 'concerned' if the reason fits these figures",
             ],
             commonError: "Making one parent PP because they are affected — ignoring the unaffected child as evidence that both parents must carry a p allele.",
             guideRef: "Monohybrid Crosses and Punnett Squares",
@@ -1818,7 +1815,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq3-08",
-            question: "Explain what is meant by the term 'test cross' and describe how a test cross can be used to determine the genotype of a plant showing a dominant phenotype. Use a named example in your answer.",
+            question: "Extension (beyond 4BI1): Explain what is meant by the term 'test cross' and describe how a test cross can be used to determine the genotype of a plant showing a dominant phenotype. Use a named example in your answer.",
             marks: 4,
             modelAnswer: "A test cross is a cross between an organism showing the dominant phenotype (which could be homozygous dominant or heterozygous) and an organism that is homozygous recessive for the characteristic being studied. Example using pea plants: round seeds (R) dominant over wrinkled (r). A round-seeded plant could be RR or Rr. To find out, cross it with a wrinkled-seeded plant (rr). If the round plant is RR: all offspring are Rr (all round seeds). If the round plant is Rr: offspring are Rr (round) and rr (wrinkled) in approximately 1:1 ratio. If any wrinkled offspring appear, the original plant must have been Rr. If a large sample all show round seeds, this is evidence for RR.",
             markScheme: [
@@ -1833,7 +1830,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq3-09",
-            question: "In a species of plant, flower colour is controlled by two independent genes. Gene 1: A (produces pigment, dominant) / a (no pigment, recessive). Gene 2: B (blue pigment modifier, dominant) / b (red pigment modifier, recessive). Flowers with genotype A_B_ are purple; A_bb are red; aaB_ and aabb are white (no pigment). A plant with genotype AaBb is crossed with a plant with genotype Aabb. (a) List all possible genotype classes of offspring and their frequencies. [3 marks] (b) State the phenotypes and their expected proportions. [2 marks] (c) A student claims that 1/8 of offspring will be white. Evaluate this claim. [1 mark]",
+            question: "Extension (beyond 4BI1): In a species of plant, flower colour is controlled by two independent genes. Gene 1: A (produces pigment, dominant) / a (no pigment, recessive). Gene 2: B (blue pigment modifier, dominant) / b (red pigment modifier, recessive). Flowers with genotype A_B_ are purple; A_bb are red; aaB_ and aabb are white (no pigment). A plant with genotype AaBb is crossed with a plant with genotype Aabb. (a) List all possible genotype classes of offspring and their frequencies. [3 marks] (b) State the phenotypes and their expected proportions. [2 marks] (c) A student claims that 1/8 of offspring will be white. Evaluate this claim. [1 mark]",
             marks: 6,
             modelAnswer: "(a) For gene 1: Aa × Aa → P(A_) = 3/4; P(aa) = 1/4. For gene 2: Bb × bb → P(B_) = 1/2; P(bb) = 1/2. All combinations: A_B_ = 3/4 × 1/2 = 3/8; A_bb = 3/4 × 1/2 = 3/8; aaB_ = 1/4 × 1/2 = 1/8; aabb = 1/4 × 1/2 = 1/8. (b) Purple (A_B_) = 3/8; Red (A_bb) = 3/8; White (aaB_ + aabb) = 1/8 + 1/8 = 2/8 = 1/4. (c) The student is incorrect. White requires aa genotype, which occurs with probability 1/4 (not 1/8), combined with any B genotype. Total white = 1/4 = 2/8. The student only counted aabb (1/8) as white, but aaB_ (1/8) is also white — both lack pigment.",
             markScheme: [
@@ -1863,7 +1860,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq3-10",
-            question: "A woman (II-2) is unaffected but her brother (II-3) has an X-linked recessive condition (allele X^d). Their father (I-1) is unaffected and their mother (I-2) is an unaffected carrier. (a) State the genotype of I-2. [1 mark] (b) Using a Punnett square, show the expected genotypes of children from I-1 × I-2. [2 marks] (c) II-2 is unaffected. State the probability that she is a carrier. [1 mark] (d) II-2 marries an unaffected man. If II-2 is a carrier, what is the probability that their first child is affected? [1 mark]",
+            question: "Extension (beyond 4BI1): A woman (II-2) is unaffected but her brother (II-3) has an X-linked recessive condition (allele X^d). Their father (I-1) is unaffected and their mother (I-2) is an unaffected carrier. (a) State the genotype of I-2. [1 mark] (b) Using a Punnett square, show the expected genotypes of children from I-1 × I-2. [2 marks] (c) II-2 is unaffected. State the probability that she is a carrier. [1 mark] (d) II-2 marries an unaffected man. If II-2 is a carrier, what is the probability that their first child is affected? [1 mark]",
             marks: 5,
             modelAnswer: "(a) I-2 is a carrier: X^D X^d. (b) I-1: X^D Y; I-2: X^D X^d. Punnett square gives: X^D X^D (unaffected female), X^D X^d (carrier female), X^D Y (unaffected male), X^d Y (affected male). (c) Unaffected daughters from this cross: X^D X^D or X^D X^d in 1:1 ratio. P(carrier | unaffected daughter) = 1/2 = 50%. (d) If II-2 is X^D X^d and her husband is X^D Y: offspring: X^D X^D, X^D X^d, X^D Y, X^d Y. P(affected = X^d Y) = 1/4 = 25%.",
             markScheme: [
@@ -1904,9 +1901,9 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             modelAnswer: "Codominance is a relationship between two alleles in which both are fully expressed in the phenotype of the heterozygote — neither allele is dominant over the other. Example: ABO blood group system — a person with genotype I^A I^B has blood group AB, expressing both A and B antigens on their red blood cells. Alternative example: roan cattle — genotype C^R C^W produces a coat with both red and white hairs.",
             markScheme: [
               "Both alleles fully expressed in the heterozygote / neither allele masks the other",
-              "Correct named example (I^A I^B = blood group AB; or roan cattle)"
+              "Correct named example, e.g. I^A I^B = blood group AB / roan cattle / pink snapdragons (C^R C^W)"
             ],
-            commonError: "Confusing codominance with incomplete dominance — codominance produces a phenotype where BOTH traits are visible simultaneously (e.g. both A and B antigens), whereas incomplete dominance produces a true blend.",
+            commonError: "Saying that one allele hides the other. In codominance both alleles affect the phenotype: either both show (blood group AB) or together they give a third phenotype (pink flowers from red and white). Advanced books call the pink case 'incomplete dominance', but 4BI1 counts it as codominance.",
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "warmup",
           },
@@ -1917,7 +1914,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
             modelAnswer: "A person with blood group A could have genotype I^A I^A (homozygous, with two copies of the I^A allele) or I^A i (heterozygous, with one I^A allele and one recessive i allele).",
             markScheme: [
               "I^A I^A (homozygous dominant)",
-              "I^A i (heterozygous) — both genotypes required for full marks"
+              "I^A i (heterozygous)"
             ],
             guideRef: "Codominance, Blood Groups and Sex Determination",
             difficulty: "warmup",
@@ -1951,7 +1948,7 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq4-04",
-            question: "In humans, red-green colour blindness is X-linked recessive (X^N = normal vision; X^n = colour blind). A woman with normal vision whose mother was colour blind marries a man with normal vision. (a) State the woman's genotype. [1 mark] (b) Draw a Punnett square to show the expected genotypes of their children. [2 marks] (c) Calculate the probability of: (i) a son with normal vision; (ii) a daughter who is colour blind. [2 marks]",
+            question: "Extension (beyond 4BI1): In humans, red-green colour blindness is X-linked recessive (X^N = normal vision; X^n = colour blind). A woman with normal vision whose mother was colour blind marries a man with normal vision. (a) State the woman's genotype. [1 mark] (b) Draw a Punnett square to show the expected genotypes of their children. [2 marks] (c) Calculate the probability of: (i) a son with normal vision; (ii) a daughter who is colour blind. [2 marks]",
             marks: 5,
             modelAnswer: "(a) The woman's mother was colour blind (X^n X^n), so the woman must have inherited one X^n from her mother. She has normal vision, so her genotype is X^N X^n (carrier). (b) Woman: X^N X^n; Man: X^N Y. Punnett square: X^N X^N (normal female), X^N X^n (carrier female), X^N Y (normal male), X^n Y (colour-blind male). (c)(i) Of sons: X^N Y (normal) or X^n Y (colour blind) — P(son has normal vision) = 1/2 = 50% of sons (or 1/4 = 25% of all children). (ii) Daughters are X^N X^N or X^N X^n — neither is colour blind. P(daughter colour blind) = 0%.",
             markScheme: [
@@ -2018,13 +2015,13 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
               "(b) Larger surface area intercepts more light / phenotypic plasticity to maximise photosynthesis",
               "(c) Could be genetic differences between the two trees — would need genetically identical clones to isolate environmental effect",
             ],
-            commonError: "Saying leaf length is discontinuous because measurements give discrete numbers — measurements are always discrete; the underlying variation is still continuous.",
+            commonError: "Saying leaf length is discontinuous because the results are a list of separate numbers. They look separate only because each one is rounded to the nearest mark on the ruler; a leaf can be any length in the range, so the variation is continuous.",
             guideRef: "Variation, Mutation and Sources of Genetic Difference",
             difficulty: "core",
           },
           {
             id: "bio-inheritance-bq4-08",
-            question: "Haemophilia A is an X-linked recessive condition (alleles: X^H = normal clotting; X^h = haemophilia). A carrier woman has children with an unaffected man. (a) State the genotype of the carrier woman and the unaffected man. [1 mark] (b) Draw a Punnett square. [2 marks] (c) The couple have a son. Calculate the probability that he has haemophilia. [1 mark]",
+            question: "Extension (beyond 4BI1): Haemophilia A is an X-linked recessive condition (alleles: X^H = normal clotting; X^h = haemophilia). A carrier woman has children with an unaffected man. (a) State the genotype of the carrier woman and the unaffected man. [1 mark] (b) Draw a Punnett square. [2 marks] (c) The couple have a son. Calculate the probability that he has haemophilia. [1 mark]",
             marks: 4,
             modelAnswer: "(a) Carrier woman: X^H X^h. Unaffected man: X^H Y. (b) Punnett square (X^H X^h × X^H Y): X^H X^H (unaffected female), X^H X^h (carrier female), X^H Y (unaffected male), X^h Y (haemophilia male). (c) Sons: X^H Y (normal) or X^h Y (haemophilia) in 1:1 ratio. P(son has haemophilia) = 1/2 = 50%.",
             markScheme: [
@@ -2067,9 +2064,9 @@ The trade-off with all cloning is **low genetic variation**: a clone population 
           },
           {
             id: "bio-inheritance-bq4-10",
-            question: "English Bulldogs have been selectively bred to have an extremely flat face (brachycephaly). Modern Bulldogs commonly suffer from breathing difficulties, skin infections and cannot give birth naturally (requiring caesarean section). (a) Explain why selective breeding was able to produce such extreme characteristics over many generations. [2 marks] (b) Discuss the ethical issues raised by this example, considering both benefits and concerns. [3 marks]",
+            question: "English Bulldogs have been selectively bred to have an extremely flat face (brachycephaly). Modern Bulldogs commonly suffer from breathing difficulties and skin infections, and often cannot give birth naturally (most litters are born by caesarean section). (a) Explain why selective breeding was able to produce such extreme characteristics over many generations. [2 marks] (b) Discuss the ethical issues raised by this example, considering both benefits and concerns. [3 marks]",
             marks: 5,
-            modelAnswer: "(a) Breeders repeatedly selected individuals with the flattest faces as breeding parents each generation. Only dogs with the most extreme desired phenotype contributed to the next generation's gene pool. Alleles associated with brachycephaly increased in frequency with each generation of selection, while alleles for a more typical nose length decreased. Over many generations, the allele frequencies shifted so dramatically that extreme brachycephaly became the breed norm. (b) Benefits of selective breeding include producing predictable breeds with specific desired characteristics valued by owners, and economic value of pedigree dogs. However, serious concerns arise: the health and welfare of the dogs is severely compromised — breathing difficulties, overheating, chronic pain, and inability to give birth naturally are significant welfare issues. Selective breeding for appearance has reduced genetic diversity, increasing risk of inherited diseases. Breeders have prioritised human aesthetic preferences over animal welfare. This raises the ethical question of whether humans have a responsibility to avoid breeding practices that cause suffering, even if legal and commercially successful.",
+            modelAnswer: "(a) Breeders repeatedly selected individuals with the flattest faces as breeding parents each generation. Only dogs with the most extreme desired phenotype contributed to the next generation's gene pool. Alleles associated with brachycephaly increased in frequency with each generation of selection, while alleles for a more typical nose length decreased. Over many generations, the allele frequencies shifted so dramatically that extreme brachycephaly became the breed norm. (b) Benefits of selective breeding include producing predictable breeds with specific desired characteristics valued by owners, and economic value of pedigree dogs. However, serious concerns arise: the health and welfare of the dogs is severely compromised — breathing difficulties, overheating, chronic pain, and difficulty giving birth naturally are significant welfare issues. Selective breeding for appearance has reduced genetic diversity, increasing risk of inherited diseases. Breeders have prioritised human aesthetic preferences over animal welfare. This raises the ethical question of whether humans have a responsibility to avoid breeding practices that cause suffering, even if legal and commercially successful.",
             markScheme: [
               "(a) Repeated selection of individuals with flattest face as breeding parents each generation",
               "(a) Alleles for brachycephaly increased in frequency over many generations / extreme phenotype became norm",

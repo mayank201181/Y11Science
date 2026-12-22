@@ -5,7 +5,7 @@ const p1Extra: MCQ[] = [
   {
     id: "bio-transport-cell-bm1-11",
     question:
-      "Urea is a waste product made inside body cells. How does urea move out of these cells into the blood plasma?",
+      "Urea is a waste product made inside liver cells. How does urea move out of these cells into the blood plasma?",
     options: [
       "By diffusion from higher urea concentration inside the cell to lower concentration in blood plasma",
       "By osmosis from higher water potential inside the cell to lower water potential in blood plasma",
@@ -196,7 +196,7 @@ const p1Extra: MCQ[] = [
   {
     id: "bio-transport-cell-bm1-20",
     question:
-      "Four experimental membranes separate identical concentrations of a dye at 25 °C. Which membrane design gives the fastest initial rate of diffusion?",
+      "Four experimental membranes each have the same difference in dye concentration across them at 25 °C. Which membrane design gives the fastest initial rate of diffusion?",
     options: [
       "Surface area 20 cm² and thickness 0.1 mm",
       "Surface area 20 cm² and thickness 0.4 mm",
@@ -285,7 +285,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Dissolving excess mineral salts makes the soil solution hypertonic (lower water potential than the root cell sap), so water leaves the root cells by osmosis, causing loss of turgor and wilting. A classic misconception is claiming active transport pumps water — water always moves passively by osmosis.",
+      "Dissolving excess mineral salts makes the soil solution hypertonic (lower water potential than the root cell sap), so water leaves the root cells by osmosis, causing loss of turgor and wilting. A classic misconception is claiming active transport pumps water — water only ever crosses cell membranes passively, by osmosis.",
     guideRef: "Osmosis in Plant and Animal Cells",
     difficulty: "core",
     hints: [
@@ -541,7 +541,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Root hair cells absorb nitrate ions against their concentration gradient by active transport, which requires ATP from aerobic respiration. Waterlogging displaces soil oxygen, reducing ATP supply and halting nitrate uptake. A common trap is assuming mineral deficiency is caused by minerals failing to dissolve.",
+      "Root hair cells absorb nitrate ions against their concentration gradient by active transport, which requires ATP from aerobic respiration. Waterlogging displaces soil oxygen, reducing ATP supply and slowing nitrate uptake. A common trap is assuming mineral deficiency is caused by minerals failing to dissolve.",
     guideRef: "Active Transport",
     difficulty: "core",
     hints: [
@@ -614,7 +614,7 @@ const p3Extra: MCQ[] = [
   {
     id: "bio-transport-cell-bm3-20",
     question:
-      "In an experiment on living cells, uptake of Substance X increases proportionally as external concentration rises and continues normally when cyanide is added. Uptake of Substance Y accumulates to 10 times the external concentration and stops immediately when cyanide is added. Which mechanisms transport X and Y?",
+      "In an experiment on living cells, uptake of Substance X increases proportionally as external concentration rises and continues normally when cyanide is added. Substance Y accumulates to 10 times the external concentration, and its uptake stops immediately when cyanide is added. Which mechanisms transport X and Y?",
     options: [
       "Substance X: active transport; Substance Y: diffusion",
       "Substance X: osmosis; Substance Y: diffusion",
@@ -868,7 +868,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-transport-cell-bm5-02",
         question:
-          "Which symbol and unit are standard for expressing water potential in IGCSE Biology?",
+          "Which symbol and unit are standard for expressing water potential in biology?",
         options: [
           "Symbol Ψ and unit kPa (kilopascals)",
           "Symbol Ω and unit mol/dm³ (molarity)",
@@ -979,7 +979,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Water reabsorption from the gut and kidney filtrate occurs passively by osmosis from higher water potential in the lumen/filtrate to lower water potential in surrounding cells and blood across partially permeable cell membranes. A major IGCSE trap is stating that water is absorbed by active transport — water ALWAYS moves passively by osmosis.",
+          "Water reabsorption from the gut and kidney filtrate occurs passively by osmosis from higher water potential in the lumen/filtrate to lower water potential in surrounding cells and blood across partially permeable cell membranes. A major IGCSE trap is stating that water is absorbed by active transport — water only ever crosses cell membranes passively, by osmosis.",
         guideRef: "Osmosis",
         difficulty: "core",
         hints: [
@@ -1537,7 +1537,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "Cylinder P gained a greater percentage: P = +20%, Q = +14%",
           "Cylinder Q gained a greater percentage: P = +5%, Q = +7%",
-          "Cylinder Q gained a greater percentage: P = +17%, Q = +12%",
+          "Cylinder P gained a greater percentage: P = +17%, Q = +12%",
           "Both cylinders gained the same percentage: P = +15%, Q = +15%",
         ],
         answerIndex: 0,

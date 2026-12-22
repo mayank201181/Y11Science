@@ -3,14 +3,14 @@ import type { TopicExtras } from "../types";
 export const extras: TopicExtras = {
   topicId: "chem-analysis",
   hook:
-    "Every criminal conviction based on forensic chemistry, every food safety test, every drug purity check, and every fake-gold scandal caught at customs relies on the same analytical techniques you learn in GCSE chemistry — the ability to identify exactly what a substance is from the signals it sends.",
+    "Forensic scientists, food-safety labs, drug-purity checks and customs officers hunting fake gold all rely on the idea behind this topic: working out exactly what a substance is from the signals it gives.",
   didYouKnow: [
-    "Flame tests work because electrons in metal ions absorb heat energy and jump to higher energy levels. When they fall back, they release that exact energy as light of a specific wavelength — lithium gives vivid crimson (670 nm), sodium gives intense yellow (589 nm), potassium gives lilac (767 nm), and copper gives blue-green (515 nm).",
-    "The first forensic use of chemistry in a criminal trial was in 1836, when James Marsh developed the Marsh test for arsenic poisoning. Before this, arsenic was called 'inheritance powder' because so many wealthy relatives died suspiciously and there was no way to prove it.",
-    "Chromatography was invented in 1900 by Russian botanist Mikhail Tsvet, who used it to separate plant pigments — the word comes from the Greek for 'colour writing' (chroma + graphe). Modern variants like HPLC and GC-MS can detect individual molecules in a sample at concentrations of parts per trillion.",
+    "Flame tests work because electrons in metal ions absorb heat energy and jump to higher energy levels. When they fall back, they release that exact energy as light of a specific wavelength — lithium gives vivid crimson (670 nm), sodium gives intense yellow (589 nm), potassium gives lilac (a mix of deep red light near 767 nm and violet light near 404 nm), and copper gives blue-green (515 nm).",
+    "In 1836 the chemist James Marsh published a very sensitive test for arsenic. In 1840 it was used at the famous trial of Marie Lafarge in France, who was convicted of poisoning her husband. Arsenic had been nicknamed 'inheritance powder' because it was so hard to detect after a suspicious death.",
+    "Chromatography was invented in 1900 by Russian botanist Mikhail Tsvet, who used it to separate plant pigments — the word comes from the Greek for 'colour writing' (chroma + graphe). Modern variants like HPLC and GC-MS can detect substances present at only a few parts per trillion.",
     "The Rf value in thin-layer chromatography (Rf = distance moved by substance / distance moved by solvent) is a fixed constant for a given compound in a given solvent system — it does not change with the amount of substance, making it a reliable identification tool.",
-    "Sodium hydroxide solution is used in qualitative analysis to identify metal ions in solution by the colour of the precipitate formed: Cu2+ gives blue, Fe2+ gives green, Fe3+ gives red-brown, and Al3+ gives white (but dissolves in excess NaOH, unlike Ca2+).",
-    "Mass spectrometry — used in airports to detect explosives and drugs — works by ionising molecules and measuring the mass-to-charge ratio of the fragments. It can identify a compound from just a few nanograms of sample and is so sensitive it can detect a single drop of perfume in an Olympic-sized swimming pool.",
+    "Sodium hydroxide solution is used in qualitative analysis to identify metal ions in solution by the colour of the precipitate formed: Cu2+ gives blue, Fe2+ gives green, Fe3+ gives red-brown, and, as extension, Al3+ gives white (which dissolves in excess NaOH, unlike the white precipitate from Ca2+).",
+    "Mass spectrometry — used by forensic and anti-doping laboratories to identify drugs — works by ionising molecules and measuring the mass-to-charge ratio of the fragments. It can identify a compound from just a few nanograms of sample and is so sensitive it can detect a single drop of perfume in an Olympic-sized swimming pool.",
   ],
   experiments: [
     {
@@ -30,8 +30,8 @@ export const extras: TopicExtras = {
         "Pour water into the glass to a depth of about 1 cm.",
         "Tape the strip to a pencil laid across the top of the glass so the bottom of the strip just dips into the water, but the ink dot is above the water surface.",
         "Wait 10–15 minutes without disturbing the jar. Watch the water creep up the paper.",
-        "Remove the strip when the water front is near the top and let it dry flat.",
-        "Measure the distance each colour component moved and the distance the solvent moved. Calculate Rf for each component: Rf = distance moved by spot / distance moved by solvent front.",
+        "Remove the strip when the water front is near the top. Mark the water front with a pencil line straight away, because it disappears as the paper dries, then let the strip dry flat.",
+        "Measure both distances from the pencil line: how far each colour moved and how far the water front moved. Calculate Rf for each component: Rf = distance moved by spot / distance moved by solvent front.",
       ],
       science:
         "Paper chromatography separates mixtures based on two competing interactions: each component's attraction to the stationary phase (the paper, which is coated with water) and its attraction to the mobile phase (the solvent moving up the paper). Compounds that are more soluble in the solvent (and less strongly attracted to the paper) travel further. A 'black' ink is rarely pure — it is typically a mixture of cyan, magenta, yellow, and sometimes blue dyes, each with a different Rf value. This is how forensic chemists compare inks on questioned documents.",
@@ -58,7 +58,7 @@ export const extras: TopicExtras = {
       science:
         "Red cabbage contains anthocyanins, which are pH-sensitive pigments that act as a natural indicator across the full pH scale. This is a qualitative chemical analysis technique — you are identifying an unknown property (pH/acidity) of unknown substances from observable chemical signals. Real analytical chemistry uses the same principle: specific reagents produce characteristic, observable responses that allow identification. This experiment also demonstrates why chemists always run a known control (the plain water gives the neutral purple reference colour).",
       safety:
-        "All household substances used are food-safe. Washing soda (sodium carbonate) is mildly alkaline — avoid eye contact and wash hands after. Do not mix any of the test substances together outside the experiment.",
+        "Do not taste anything. Washing soda (sodium carbonate) is not a food: its solution irritates skin and can seriously irritate eyes, so ask an adult to help, wear gloves and eye protection, and wash the glasses and your hands well afterwards. Do not mix any of the test substances together outside the experiment.",
     },
   ],
 };

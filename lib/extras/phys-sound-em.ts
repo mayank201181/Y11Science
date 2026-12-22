@@ -6,9 +6,9 @@ export const extras: TopicExtras = {
     "Sound cannot exist in space — there is no medium for the pressure waves to travel through, which is why the Apollo astronauts could only communicate by radio. Yet radio waves, visible light, X-rays, and gamma rays are all the same thing — electromagnetic radiation — differing only in how fast they oscillate.",
   didYouKnow: [
     "The entire electromagnetic spectrum spans an enormous range of frequencies, yet human eyes can detect only a tiny sliver — wavelengths from about 380 nm (violet) to 700 nm (red). Bees can see ultraviolet patterns on flowers invisible to us; pit vipers detect infrared heat.",
-    "Sound travels at roughly 343 m/s in air at 20 °C, but 1,480 m/s in water and about 5,120 m/s in steel — it travels faster in denser, more elastic solids because the restoring forces between particles are stronger.",
+    "Sound travels at roughly 343 m/s in air at 20 °C, but 1,480 m/s in water and about 5,120 m/s in steel — it travels faster in stiffer materials because the restoring forces between their particles are stronger (being denser would, on its own, slow it down).",
     "The decibel scale is logarithmic: every increase of 10 dB represents a tenfold increase in sound intensity. A rock concert at 110 dB is not twice as loud as a normal conversation at 60 dB — it is 100,000 times more intense.",
-    "The heating effect of the microwaves used in radar was discovered accidentally in 1945 when engineer Percy Spencer noticed a chocolate bar in his pocket had melted while he was standing near an active magnetron (a radar transmitter).",
+    "The microwave oven grew out of wartime radar. The story usually told is that in about 1945 engineer Percy Spencer noticed that a chocolate bar in his pocket had melted while he was standing near an active magnetron (the device that generates the microwaves in a radar set), and he went on to patent cooking food with microwaves.",
     "A gamma-ray burst from a collapsing massive star can release more energy in a few seconds than the Sun will radiate in its entire 10-billion-year lifetime — gamma photons have frequencies above 10¹⁹ Hz.",
     "Ultrasound used in medical imaging typically operates between 2 and 18 MHz — far above the 20 kHz upper limit of human hearing. The same principle (echolocation) is used by bats, dolphins, and some shrews.",
   ],

@@ -557,14 +557,14 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-waves-bm3-20",
     question:
-      "Water waves in a ripple tank travel at a constant speed of 0.24 m/s toward a barrier with a gap 6.0 cm wide. Which dipper frequency produces the strongest diffraction through this gap?",
+      "Water waves in a ripple tank travel at a constant speed of 0.24 m/s toward a barrier with a gap 6.0 cm wide. Which dipper frequency makes the wavelength equal to the width of the gap, so that the waves diffract strongly?",
     options: ["0.04 Hz", "0.25 Hz", "1.44 Hz", "4.0 Hz"],
     answerIndex: 3,
     explanation:
-      "Strongest diffraction occurs when the wavelength approximately equals the gap width: λ = 6.0 cm = 0.060 m. Using f = v / λ = 0.24 / 0.060 = 4.0 Hz. Forgetting to convert 6.0 cm into 0.060 m produces the classic unit-conversion trap 0.24 / 6.0 = 0.04 Hz, while inverting the ratio yields 0.25 Hz.",
+      "The wavelength must equal the gap width: λ = 6.0 cm = 0.060 m. Using f = v / λ = 0.24 / 0.060 = 4.0 Hz. Forgetting to convert 6.0 cm into 0.060 m produces the classic unit-conversion trap 0.24 / 6.0 = 0.04 Hz, while inverting the ratio yields 0.25 Hz.",
     difficulty: "challenge",
     hints: [
-      "Maximum diffraction occurs when the wavelength matches the width of the gap.",
+      "Waves diffract strongly when the wavelength is about the same as the gap width, so set λ = gap width.",
       "Convert the gap width 6.0 cm into metres so units match 0.24 m/s.",
       "Use f = v / λ to calculate the required frequency.",
     ],
@@ -928,7 +928,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Viewing directly over or in line with the pins prevents parallax error, and a sharp pencil marks thin, precise points so the drawn ray and normal yield accurate protractor measurements of i and r. Practical precautions reduce measurement uncertainty; they never alter physical constants like refractive index or speed.",
+          "Sighting along the line of the pins, so that each pin hides the one behind it, prevents parallax error, and a sharp pencil marks thin, precise points so the drawn ray and normal yield accurate protractor measurements of i and r. Practical precautions reduce measurement uncertainty; they never alter physical constants like refractive index or speed.",
         difficulty: "core",
         hints: [
           "Think about the specific measurement errors caused by viewing pins from an angle or drawing thick pencil lines.",
@@ -1424,22 +1424,22 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-waves-bm6-13",
         question:
-          "Two waves travel along identical strings at the same wave speed. Wave P has twice the frequency and half the amplitude of Wave Q. How do the wavelength and energy of Wave P compare with Wave Q?",
+          "Two waves of the same frequency travel along identical strings at the same wave speed. Wave P has half the amplitude of Wave Q. How do the wavelength and energy of Wave P compare with Wave Q?",
         options: [
+          "Wave P has the same wavelength and one quarter of the energy of Wave Q",
+          "Wave P has the same wavelength and half the energy of Wave Q",
           "Wave P has half the wavelength and one quarter of the energy of Wave Q",
-          "Wave P has half the wavelength and half the energy of Wave Q",
-          "Wave P has twice the wavelength and one quarter of the energy of Wave Q",
-          "Wave P has half the wavelength and four times the energy of Wave Q",
+          "Wave P has the same wavelength and four times the energy of Wave Q",
         ],
         answerIndex: 0,
         explanation:
-          "With identical speed v, doubling frequency halves the wavelength (λ = v / f). Because wave energy is proportional to amplitude squared (energy ∝ A²), halving the amplitude reduces energy by (1/2)² = 1/4. Picking 'half the energy' falls into the linear-amplitude trap instead of squaring the amplitude factor.",
+          "With the same speed v and the same frequency f, the wavelength λ = v / f is the same for both waves: amplitude does not affect wavelength. For waves of the same frequency, energy is proportional to amplitude squared (energy ∝ A²), so halving the amplitude reduces the energy to (1/2)² = 1/4. Picking 'half the energy' falls into the linear-amplitude trap instead of squaring the amplitude factor.",
         difficulty: "challenge",
         hints: [
-          "Use λ = v / f at constant v to see how doubling f changes wavelength.",
+          "Use λ = v / f: do v or f differ between the two waves?",
           "Use energy ∝ A² to see how multiplying A by 1/2 changes energy.",
         ],
-        strategy: "Scale wavelength inversely with f and energy with A²",
+        strategy: "Wavelength depends only on v and f; energy scales with A²",
         guideRef: "Wave Quantities and the Wave Equation",
       },
       {

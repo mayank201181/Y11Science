@@ -273,7 +273,7 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-cells-bm2-14",
     question:
-      "What is the function of the pointed acrosome located at the front of a sperm cell's streamlined head?",
+      "What is the function of the acrosome located at the front of a sperm cell's streamlined head?",
     options: [
       "It releases ATP energy to drive the beating of the flagellum",
       "It contains enzymes that help the sperm penetrate the egg cell",
@@ -699,7 +699,7 @@ const p4Extra: MCQ[] = [
       "During differentiation, specific genes are switched on while others are switched off so the cell produces the particular proteins needed for its specialised structure and role. A common misconception is thinking specialised cells throw away the unused DNA from their nucleus.",
     difficulty: "challenge",
     hints: [
-      "Every normal body cell keeps the full genome — what changes is gene activity.",
+      "Nearly every body cell keeps the full genome — what changes is gene activity.",
       "Link switching genes on or off to which proteins the cell makes.",
     ],
     strategy: "Connect gene expression to differentiation",
@@ -1306,11 +1306,11 @@ const extraPapers: Paper<MCQ>[] = [
           "Moving air into and out of the lungs using the ribcage muscles",
           "Absorbing water and dissolved minerals from the soil into root hairs",
           "Manufacturing glucose from carbon dioxide and water using sunlight",
-          "Chemical reactions in cells that break down nutrient molecules to release ATP energy",
+          "Chemical reactions in cells that break down nutrient molecules to release energy as ATP",
         ],
         answerIndex: 3,
         explanation:
-          "Respiration is the set of chemical reactions inside cells that break down nutrient molecules to release energy as ATP. The most frequent GCSE/IGCSE trap is confusing cellular respiration with breathing (ventilation of the lungs), which is only mechanical gas exchange.",
+          "Respiration is the set of chemical reactions inside cells that break down nutrient molecules to release energy as ATP. The most frequent GCSE/IGCSE trap is confusing cellular respiration with breathing (ventilation of the lungs), which is only the movement of air into and out of the lungs.",
         difficulty: "core",
         hints: [
           "Remember that bacteria and plants respire even though they have no lungs.",
@@ -1536,7 +1536,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "Viruses lack a cell wall, ribosomes and cellular machinery for the antibiotic to target",
           "Viruses surround themselves with thick cellulose walls that repel all antibiotics",
-          "Viruses use 80S eukaryotic ribosomes identical to those found in human cells",
+          "Viruses contain their own 80S ribosomes, the same type as those in human cells",
           "Viruses break down antibiotics rapidly inside their own mitochondria",
         ],
         answerIndex: 0,

@@ -13,115 +13,109 @@ export const chemPeriodic: Topic = {
   guide: [
     {
       heading: "Arrangement of the Periodic Table",
-      body: `Elements are arranged in order of **increasing proton number** (atomic number). This arrangement, first proposed by Mendeleev using atomic mass, reveals repeating patterns — a **periodicity** — in physical and chemical properties.
+      body: `Elements are arranged in order of **increasing proton number** (atomic number). Mendeleev's first table (1869) was ordered by atomic mass; ordering by proton number removed its few anomalies. The arrangement reveals repeating patterns — a **periodicity** — in physical and chemical properties.
 
-**Periods** are the horizontal rows. The period number equals the number of **occupied electron shells**. Period 1 has 2 elements (H, He); Period 2 has 8; Period 3 has 8; and so on.
+**Periods** are the horizontal rows. The period number equals the number of **occupied electron shells**. Period 1 has 2 elements (H, He); Period 2 has 8; Period 3 has 8; Period 4 has 18, because it includes the transition metals.
 
-**Groups** are the vertical columns. Elements in the same group have the **same number of electrons in their outermost shell** (valence electrons). This is why they show similar chemical properties. Group I elements all have 1 outer electron; Group VII elements all have 7 outer electrons; Group 0/VIII elements have full outer shells.
+**Groups** are the vertical columns. (This guide numbers them I to VII and 0; Edexcel papers write Group 1 to Group 7 and Group 0.) Elements in the same group have the **same number of electrons in their outermost shell** (valence electrons). This is why they show similar chemical properties. Group I elements all have 1 outer electron; Group VII elements all have 7 outer electrons; Group 0/VIII elements have full outer shells.
 
 A broad diagonal line separates **metals** (left and centre) from **non-metals** (right). Metals are good conductors, malleable, and form positive ions. Non-metals are generally poor conductors and form negative ions or covalent compounds.`,
       diagrams: [
         {
           caption: "Outline periodic table showing groups, periods, metals and non-metals",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Outline periodic table showing groups numbered 1 to 7 and 0, periods 1 to 4, with metals and non-metals regions marked">
-  <!-- Background -->
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Outline periodic table. Groups 1 to 7 and 0 are the vertical columns and periods 1 to 4 are the horizontal rows. Metals are on the left and in the centre, non-metals are towards the top right, and hydrogen is shown on its own.">
   <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Title -->
   <text x="160" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Outline Periodic Table</text>
-  <!-- Group labels -->
-  <text x="22" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">I</text>
-  <text x="38" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">II</text>
-  <text x="138" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">III</text>
-  <text x="154" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">IV</text>
-  <text x="170" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">V</text>
-  <text x="186" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">VI</text>
-  <text x="202" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">VII</text>
-  <text x="218" y="27" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">0</text>
-  <!-- Period labels -->
-  <text x="8" y="42" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">1</text>
-  <text x="8" y="57" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">2</text>
-  <text x="8" y="72" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">3</text>
-  <text x="8" y="87" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">4</text>
-  <!-- Axis labels -->
-  <text x="160" y="196" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">Groups (vertical columns) -- same outer electrons</text>
-  <text x="5" y="110" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,5,110)">Periods</text>
-  <!-- Period 1: H and He -->
-  <rect x="14" y="31" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="20" y="40" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">H</text>
-  <rect x="211" y="31" width="13" height="11" rx="2" fill="#a78bfa" opacity="0.7"/>
-  <text x="217" y="40" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">He</text>
-  <!-- Period 2 Group I: Li -->
-  <rect x="14" y="46" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="20" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Li</text>
-  <!-- Period 2 Group II: Be -->
-  <rect x="30" y="46" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="36" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Be</text>
-  <!-- Period 2 Groups III-VII, 0 -->
-  <rect x="130" y="46" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="136" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">B</text>
-  <rect x="146" y="46" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="152" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">C</text>
-  <rect x="162" y="46" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="168" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">N</text>
-  <rect x="178" y="46" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="184" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">O</text>
-  <rect x="194" y="46" width="13" height="11" rx="2" fill="#fbbf24" opacity="0.8"/>
-  <text x="200" y="55" text-anchor="middle" font-size="6" fill="#0f172a" font-family="sans-serif">F</text>
-  <rect x="210" y="46" width="13" height="11" rx="2" fill="#a78bfa" opacity="0.7"/>
-  <text x="216" y="55" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ne</text>
-  <!-- Period 3 -->
-  <rect x="14" y="61" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="20" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Na</text>
-  <rect x="30" y="61" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="36" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Mg</text>
-  <rect x="130" y="61" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="136" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Al</text>
-  <rect x="146" y="61" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="152" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Si</text>
-  <rect x="162" y="61" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="168" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">P</text>
-  <rect x="178" y="61" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="184" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">S</text>
-  <rect x="194" y="61" width="13" height="11" rx="2" fill="#fbbf24" opacity="0.8"/>
-  <text x="200" y="70" text-anchor="middle" font-size="6" fill="#0f172a" font-family="sans-serif">Cl</text>
-  <rect x="210" y="61" width="13" height="11" rx="2" fill="#a78bfa" opacity="0.7"/>
-  <text x="216" y="70" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ar</text>
-  <!-- Period 4 Group I,II -->
-  <rect x="14" y="76" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="20" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">K</text>
-  <rect x="30" y="76" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="36" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ca</text>
-  <!-- Transition metals block period 4 -->
-  <rect x="46" y="76" width="79" height="11" rx="2" fill="#fb7185" opacity="0.7"/>
-  <text x="85" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Transition metals (Sc - Zn)</text>
-  <!-- Period 4 Groups III-0 -->
-  <rect x="130" y="76" width="13" height="11" rx="2" fill="#38bdf8" opacity="0.7"/>
-  <text x="136" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ga</text>
-  <rect x="146" y="76" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="152" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Ge</text>
-  <rect x="162" y="76" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="168" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">As</text>
-  <rect x="178" y="76" width="13" height="11" rx="2" fill="#34d399" opacity="0.7"/>
-  <text x="184" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Se</text>
-  <rect x="194" y="76" width="13" height="11" rx="2" fill="#fbbf24" opacity="0.8"/>
-  <text x="200" y="85" text-anchor="middle" font-size="6" fill="#0f172a" font-family="sans-serif">Br</text>
-  <rect x="210" y="76" width="13" height="11" rx="2" fill="#a78bfa" opacity="0.7"/>
-  <text x="216" y="85" text-anchor="middle" font-size="6" fill="#eef0ff" font-family="sans-serif">Kr</text>
-  <!-- Legend -->
-  <rect x="14" y="100" width="10" height="8" rx="1" fill="#38bdf8" opacity="0.7"/>
-  <text x="28" y="107" font-size="6" fill="#b7bce0" font-family="sans-serif">Metals</text>
-  <rect x="90" y="100" width="10" height="8" rx="1" fill="#fb7185" opacity="0.7"/>
-  <text x="104" y="107" font-size="6" fill="#b7bce0" font-family="sans-serif">Transition metals</text>
-  <rect x="14" y="112" width="10" height="8" rx="1" fill="#34d399" opacity="0.7"/>
-  <text x="28" y="119" font-size="6" fill="#b7bce0" font-family="sans-serif">Non-/semi-metals</text>
-  <rect x="90" y="112" width="10" height="8" rx="1" fill="#fbbf24" opacity="0.8"/>
-  <text x="104" y="119" font-size="6" fill="#b7bce0" font-family="sans-serif">Group VII halogens</text>
-  <rect x="14" y="124" width="10" height="8" rx="1" fill="#a78bfa" opacity="0.7"/>
-  <text x="28" y="131" font-size="6" fill="#b7bce0" font-family="sans-serif">Group 0 noble gases</text>
-  <!-- Proton number arrow -->
-  <line x1="14" y1="140" x2="225" y2="140" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arr)"/>
-  <defs><marker id="arr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><polygon points="0 0, 5 2.5, 0 5" fill="#38bdf8"/></marker></defs>
-  <text x="120" y="150" text-anchor="middle" font-size="7" fill="#38bdf8" font-family="sans-serif">Increasing proton number (atomic number)</text>
+  <text x="46" y="28" text-anchor="end" font-size="7" fill="#fbbf24" font-family="sans-serif">Group</text>
+  <text x="60.5" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">1</text>
+  <text x="60.5" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(I)</text>
+  <text x="79.0" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">2</text>
+  <text x="79.0" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(II)</text>
+  <text x="191.0" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">3</text>
+  <text x="191.0" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(III)</text>
+  <text x="209.5" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">4</text>
+  <text x="209.5" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(IV)</text>
+  <text x="228.0" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">5</text>
+  <text x="228.0" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(V)</text>
+  <text x="246.5" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">6</text>
+  <text x="246.5" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(VI)</text>
+  <text x="265.0" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">7</text>
+  <text x="265.0" y="36" text-anchor="middle" font-size="6" fill="#b7bce0" font-family="sans-serif">(VII)</text>
+  <text x="283.5" y="28" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">0</text>
+  <text x="26" y="51" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">Period</text>
+  <text x="43" y="51" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">1</text>
+  <text x="43" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">2</text>
+  <text x="43" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">3</text>
+  <text x="43" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">4</text>
+  <rect x="126.5" y="41" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="135.0" y="51" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">H</text>
+  <rect x="275.0" y="41" width="17" height="14" rx="2" fill="#a78bfa" opacity="0.9"/>
+  <text x="283.5" y="51" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">He</text>
+  <rect x="52" y="57" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="60.5" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Li</text>
+  <rect x="70.5" y="57" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="79.0" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Be</text>
+  <rect x="182.5" y="57" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="191.0" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">B</text>
+  <rect x="201.0" y="57" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="209.5" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">C</text>
+  <rect x="219.5" y="57" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="228.0" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">N</text>
+  <rect x="238.0" y="57" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="246.5" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">O</text>
+  <rect x="256.5" y="57" width="17" height="14" rx="2" fill="#fbbf24" opacity="0.9"/>
+  <text x="265.0" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">F</text>
+  <rect x="275.0" y="57" width="17" height="14" rx="2" fill="#a78bfa" opacity="0.9"/>
+  <text x="283.5" y="67" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Ne</text>
+  <rect x="52" y="73" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="60.5" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Na</text>
+  <rect x="70.5" y="73" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="79.0" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Mg</text>
+  <rect x="182.5" y="73" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="191.0" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Al</text>
+  <rect x="201.0" y="73" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="209.5" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Si</text>
+  <rect x="219.5" y="73" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="228.0" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">P</text>
+  <rect x="238.0" y="73" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="246.5" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">S</text>
+  <rect x="256.5" y="73" width="17" height="14" rx="2" fill="#fbbf24" opacity="0.9"/>
+  <text x="265.0" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Cl</text>
+  <rect x="275.0" y="73" width="17" height="14" rx="2" fill="#a78bfa" opacity="0.9"/>
+  <text x="283.5" y="83" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Ar</text>
+  <rect x="52" y="89" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="60.5" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">K</text>
+  <rect x="70.5" y="89" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="79.0" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Ca</text>
+  <rect x="182.5" y="89" width="17" height="14" rx="2" fill="#38bdf8" opacity="0.9"/>
+  <text x="191.0" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Ga</text>
+  <rect x="201.0" y="89" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="209.5" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Ge</text>
+  <rect x="219.5" y="89" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="228.0" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">As</text>
+  <rect x="238.0" y="89" width="17" height="14" rx="2" fill="#34d399" opacity="0.9"/>
+  <text x="246.5" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Se</text>
+  <rect x="256.5" y="89" width="17" height="14" rx="2" fill="#fbbf24" opacity="0.9"/>
+  <text x="265.0" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Br</text>
+  <rect x="275.0" y="89" width="17" height="14" rx="2" fill="#a78bfa" opacity="0.9"/>
+  <text x="283.5" y="99" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Kr</text>
+  <rect x="89.0" y="89" width="91.5" height="14" rx="2" fill="#fb7185" opacity="0.9"/>
+  <text x="135.0" y="99" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Transition metals (Sc to Zn)</text>
+  <defs><marker id="ptarr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><polygon points="0 0, 5 2.5, 0 5" fill="#38bdf8"/></marker></defs>
+  <line x1="52" y1="118" x2="292.0" y2="118" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#ptarr)"/>
+  <text x="172.0" y="128" text-anchor="middle" font-size="7" fill="#38bdf8" font-family="sans-serif">Increasing proton (atomic) number along each period</text>
+  <rect x="52" y="138" width="10" height="8" rx="1" fill="#38bdf8" opacity="0.9"/>
+  <text x="66" y="145" font-size="7" fill="#b7bce0" font-family="sans-serif">Metals</text>
+  <rect x="150" y="138" width="10" height="8" rx="1" fill="#fb7185" opacity="0.9"/>
+  <text x="164" y="145" font-size="7" fill="#b7bce0" font-family="sans-serif">Transition metals (also metals)</text>
+  <rect x="52" y="150" width="10" height="8" rx="1" fill="#34d399" opacity="0.9"/>
+  <text x="66" y="157" font-size="7" fill="#b7bce0" font-family="sans-serif">Non-metals and semi-metals</text>
+  <rect x="170" y="150" width="10" height="8" rx="1" fill="#fbbf24" opacity="0.9"/>
+  <text x="184" y="157" font-size="7" fill="#b7bce0" font-family="sans-serif">Halogens (non-metals)</text>
+  <rect x="52" y="162" width="10" height="8" rx="1" fill="#a78bfa" opacity="0.9"/>
+  <text x="66" y="169" font-size="7" fill="#b7bce0" font-family="sans-serif">Noble gases (non-metals)</text>
+  <text x="160" y="182" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">Group = vertical column: same number of outer electrons</text>
+  <text x="160" y="192" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">Period = horizontal row: same number of occupied shells</text>
 </svg>`
         }
       ],
@@ -164,41 +158,74 @@ The solution formed is alkaline (pH > 7) because MOH is a strong alkali.
       diagrams: [
         {
           caption: "Reactivity trend down Group I: outer electron becomes easier to lose",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing Group I elements Li Na K with increasing atomic radius and decreasing ionisation energy down the group, and a reactivity arrow pointing downward">
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lithium, sodium and potassium atoms drawn with 2, 3 and 4 electron shells. Each has one outer electron, further from the nucleus each time. An arrow from lithium to potassium shows reactivity increasing down the group.">
   <rect width="320" height="200" fill="#0f172a"/>
-  <text x="160" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Group I — Reactivity Trend</text>
-  <!-- Li atom -->
-  <circle cx="60" cy="75" r="18" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="60" cy="57" r="5" fill="#38bdf8" opacity="0.85"/>
-  <text x="60" y="60" text-anchor="middle" font-size="5" fill="#0f172a" font-family="sans-serif">e-</text>
-  <circle cx="60" cy="75" r="4" fill="#fb7185" opacity="0.9"/>
-  <text x="60" y="78" text-anchor="middle" font-size="5" fill="#eef0ff" font-family="sans-serif">3p</text>
-  <text x="60" y="102" text-anchor="middle" font-size="8" font-weight="bold" fill="#38bdf8" font-family="sans-serif">Li</text>
-  <text x="60" y="112" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">2 shells</text>
-  <text x="60" y="122" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">Reacts steadily</text>
-  <!-- Na atom -->
-  <circle cx="160" cy="80" r="24" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="160" cy="56" r="5" fill="#38bdf8" opacity="0.85"/>
-  <text x="160" y="59" text-anchor="middle" font-size="5" fill="#0f172a" font-family="sans-serif">e-</text>
-  <circle cx="160" cy="80" r="4" fill="#fb7185" opacity="0.9"/>
-  <text x="160" y="83" text-anchor="middle" font-size="5" fill="#eef0ff" font-family="sans-serif">11p</text>
-  <text x="160" y="108" text-anchor="middle" font-size="8" font-weight="bold" fill="#38bdf8" font-family="sans-serif">Na</text>
-  <text x="160" y="118" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">3 shells</text>
-  <text x="160" y="128" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">Reacts vigorously</text>
-  <!-- K atom -->
-  <circle cx="268" cy="85" r="30" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="268" cy="55" r="5" fill="#38bdf8" opacity="0.85"/>
-  <text x="268" y="58" text-anchor="middle" font-size="5" fill="#0f172a" font-family="sans-serif">e-</text>
-  <circle cx="268" cy="85" r="4" fill="#fb7185" opacity="0.9"/>
-  <text x="268" y="88" text-anchor="middle" font-size="5" fill="#eef0ff" font-family="sans-serif">19p</text>
-  <text x="268" y="120" text-anchor="middle" font-size="8" font-weight="bold" fill="#38bdf8" font-family="sans-serif">K</text>
-  <text x="268" y="130" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">4 shells</text>
-  <text x="268" y="140" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">Lilac flame!</text>
-  <!-- Reactivity arrow -->
-  <line x1="14" y1="160" x2="306" y2="160" stroke="#fbbf24" stroke-width="2" marker-end="url(#yarr)"/>
-  <defs><marker id="yarr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#fbbf24"/></marker></defs>
-  <text x="160" y="172" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">Reactivity increases (outer electron lost more easily)</text>
-  <text x="160" y="183" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">Atomic radius increases -- outer electron is further from nucleus</text>
+  <text x="160" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Group I (Group 1): reactivity trend</text>
+  <circle cx="54" cy="70" r="13" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="54.0" cy="57.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="54.0" cy="83.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="54" cy="70" r="22" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="54.0" cy="48.0" r="4" fill="#fbbf24"/>
+  <text x="54.0" y="49.9" text-anchor="middle" font-size="5.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">e⁻</text>
+  <circle cx="54" cy="70" r="7.5" fill="#fb7185"/>
+  <text x="54" y="72.3" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">3p</text>
+  <text x="54" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#38bdf8" font-family="sans-serif">Li  2,1</text>
+  <text x="54" y="135" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">2 shells</text>
+  <text x="54" y="145" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Fizzes steadily</text>
+  <circle cx="156" cy="70" r="13" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="156.0" cy="57.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="156.0" cy="83.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="156" cy="70" r="22" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="156.0" cy="48.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="171.6" cy="54.4" r="1.8" fill="#b7bce0"/>
+  <circle cx="178.0" cy="70.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="171.6" cy="85.6" r="1.8" fill="#b7bce0"/>
+  <circle cx="156.0" cy="92.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="140.4" cy="85.6" r="1.8" fill="#b7bce0"/>
+  <circle cx="134.0" cy="70.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="140.4" cy="54.4" r="1.8" fill="#b7bce0"/>
+  <circle cx="156" cy="70" r="31" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="156.0" cy="39.0" r="4" fill="#fbbf24"/>
+  <text x="156.0" y="40.9" text-anchor="middle" font-size="5.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">e⁻</text>
+  <circle cx="156" cy="70" r="7.5" fill="#fb7185"/>
+  <text x="156" y="72.3" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">11p</text>
+  <text x="156" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#38bdf8" font-family="sans-serif">Na  2,8,1</text>
+  <text x="156" y="135" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">3 shells</text>
+  <text x="156" y="145" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Melts to a ball, fizzes fast</text>
+  <circle cx="264" cy="70" r="13" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="264.0" cy="57.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="264.0" cy="83.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="264" cy="70" r="22" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="264.0" cy="48.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="279.6" cy="54.4" r="1.8" fill="#b7bce0"/>
+  <circle cx="286.0" cy="70.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="279.6" cy="85.6" r="1.8" fill="#b7bce0"/>
+  <circle cx="264.0" cy="92.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="248.4" cy="85.6" r="1.8" fill="#b7bce0"/>
+  <circle cx="242.0" cy="70.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="248.4" cy="54.4" r="1.8" fill="#b7bce0"/>
+  <circle cx="264" cy="70" r="31" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="264.0" cy="39.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="285.9" cy="48.1" r="1.8" fill="#b7bce0"/>
+  <circle cx="295.0" cy="70.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="285.9" cy="91.9" r="1.8" fill="#b7bce0"/>
+  <circle cx="264.0" cy="101.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="242.1" cy="91.9" r="1.8" fill="#b7bce0"/>
+  <circle cx="233.0" cy="70.0" r="1.8" fill="#b7bce0"/>
+  <circle cx="242.1" cy="48.1" r="1.8" fill="#b7bce0"/>
+  <circle cx="264" cy="70" r="40" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="264.0" cy="30.0" r="4" fill="#fbbf24"/>
+  <text x="264.0" y="31.9" text-anchor="middle" font-size="5.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">e⁻</text>
+  <circle cx="264" cy="70" r="7.5" fill="#fb7185"/>
+  <text x="264" y="72.3" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">19p</text>
+  <text x="264" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="#38bdf8" font-family="sans-serif">K  2,8,8,1</text>
+  <text x="264" y="135" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">4 shells</text>
+  <text x="264" y="145" text-anchor="middle" font-size="7.5" fill="#fbbf24" font-family="sans-serif">Lilac flame</text>
+  <defs><marker id="g1arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#fbbf24"/></marker></defs>
+  <line x1="20" y1="158" x2="300" y2="158" stroke="#fbbf24" stroke-width="2" marker-end="url(#g1arr)"/>
+  <text x="160" y="171" text-anchor="middle" font-size="8" font-weight="bold" fill="#fbbf24" font-family="sans-serif">Reactivity increases down the group</text>
+  <text x="160" y="182" text-anchor="middle" font-size="7.5" fill="#eef0ff" font-family="sans-serif">Outer electron is further from the nucleus and more shielded,</text>
+  <text x="160" y="192" text-anchor="middle" font-size="7.5" fill="#eef0ff" font-family="sans-serif">so it is attracted less strongly and lost more easily</text>
 </svg>`
         }
       ],
@@ -241,6 +268,8 @@ Cl₂(aq) + 2 Br⁻(aq) → 2 Cl⁻(aq) + Br₂(aq)
 
 This is a **redox** reaction: Cl₂ is reduced (gains electrons); Br⁻ is oxidised (loses electrons). Bromine does NOT displace chloride (Cl⁻), because Br₂ is less reactive than Cl₂.
 
+*(Edexcel 4CH1 Exam Note: how fast each halogen reacts with hydrogen, and hydrogen chloride in methylbenzene, are not in the 4CH1 specification, so treat them as extension. You do need to know that acids are a source of H⁺ ions in water (2.31) and how to draw dot-and-cross diagrams of hydrogen halides (1.46).)*
+
 **Hydrogen halides**: Halogens react with hydrogen to form **hydrogen halides** — covalent gases such as hydrogen chloride (HCl):
 
 H₂(g) + Cl₂(g) → 2 HCl(g)
@@ -249,37 +278,35 @@ The more reactive the halogen, the more readily it reacts with hydrogen: chlorin
       diagrams: [
         {
           caption: "Halogen displacement reactions: colour changes in test tubes",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three test tubes showing halogen displacement reactions: chlorine water added to KBr gives orange-brown bromine, chlorine water added to KI gives brown iodine, bromine water added to KCl stays orange with no reaction, because bromine is less reactive than chlorine">
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three test tubes. Chlorine water added to potassium bromide solution turns orange-brown as bromine is displaced. Chlorine water added to potassium iodide solution turns dark brown as iodine is displaced. Bromine water added to potassium chloride solution stays orange because there is no reaction: bromine is less reactive than chlorine.">
   <rect width="320" height="200" fill="#0f172a"/>
-  <text x="160" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Halogen Displacement — Colour Changes</text>
-  <!-- Test tube 1: Cl2 + KBr -->
-  <rect x="20" y="30" width="60" height="100" rx="5" fill="none" stroke="#b7bce0" stroke-width="1.5"/>
-  <rect x="21" y="31" width="58" height="98" rx="4" fill="#fb7185" opacity="0.55"/>
-  <text x="50" y="80" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">Cl2(aq)</text>
-  <text x="50" y="90" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">+ KBr(aq)</text>
-  <text x="50" y="142" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">Orange-brown</text>
-  <text x="50" y="152" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">Br2 formed</text>
-  <text x="50" y="162" text-anchor="middle" font-size="7" fill="#34d399" font-family="sans-serif">Displacement!</text>
-  <!-- Test tube 2: Cl2 + KI -->
-  <rect x="130" y="30" width="60" height="100" rx="5" fill="none" stroke="#b7bce0" stroke-width="1.5"/>
-  <rect x="131" y="31" width="58" height="98" rx="4" fill="#92400e" opacity="0.7"/>
-  <text x="160" y="80" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">Cl2(aq)</text>
-  <text x="160" y="90" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">+ KI(aq)</text>
-  <text x="160" y="142" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">Dark brown</text>
-  <text x="160" y="152" text-anchor="middle" font-size="7" fill="#fbbf24" font-family="sans-serif">I2 formed</text>
-  <text x="160" y="162" text-anchor="middle" font-size="7" fill="#34d399" font-family="sans-serif">Displacement!</text>
-  <!-- Test tube 3: Br2 + KCl — no reaction -->
-  <rect x="240" y="30" width="60" height="100" rx="5" fill="none" stroke="#b7bce0" stroke-width="1.5"/>
-  <rect x="241" y="31" width="58" height="98" rx="4" fill="#fb7185" opacity="0.3"/>
-  <text x="270" y="80" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">Br2(aq)</text>
-  <text x="270" y="90" text-anchor="middle" font-size="7" fill="#eef0ff" font-family="sans-serif">+ KCl(aq)</text>
-  <text x="270" y="142" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">Stays orange</text>
-  <text x="270" y="152" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">No reaction</text>
-  <text x="270" y="162" text-anchor="middle" font-size="7" fill="#fb7185" font-family="sans-serif">Br2 less reactive</text>
-  <!-- Reactivity arrow -->
-  <line x1="14" y1="185" x2="120" y2="185" stroke="#34d399" stroke-width="1.5" marker-end="url(#garr)"/>
-  <defs><marker id="garr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0 0, 6 3, 0 6" fill="#34d399"/></marker></defs>
-  <text x="65" y="196" text-anchor="middle" font-size="6" fill="#34d399" font-family="sans-serif">Cl more reactive than Br</text>
+  <text x="160" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Halogen displacement: what you see</text>
+  <path d="M 32.5 48 L 32.5 100 A 22.5 22.5 0 0 0 77.5 100 L 77.5 48 Z" fill="#e8831d"/>
+  <path d="M 31 26 L 31 100 A 24 24 0 0 0 79 100 L 79 26" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
+  <line x1="27" y1="26" x2="83" y2="26" stroke="#b7bce0" stroke-width="1.8"/>
+  <text x="55" y="80" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Cl₂(aq)</text>
+  <text x="55" y="92" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">+ KBr(aq)</text>
+  <text x="55" y="138" text-anchor="middle" font-size="8" font-weight="bold" fill="#fbbf24" font-family="sans-serif">Turns orange-brown</text>
+  <text x="55" y="149" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Br₂ is displaced</text>
+  <text x="55" y="160" text-anchor="middle" font-size="8" font-weight="bold" fill="#34d399" font-family="sans-serif">Reaction</text>
+  <path d="M 137.5 48 L 137.5 100 A 22.5 22.5 0 0 0 182.5 100 L 182.5 48 Z" fill="#6b2f0e"/>
+  <path d="M 136 26 L 136 100 A 24 24 0 0 0 184 100 L 184 26" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
+  <line x1="132" y1="26" x2="188" y2="26" stroke="#b7bce0" stroke-width="1.8"/>
+  <text x="160" y="80" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Cl₂(aq)</text>
+  <text x="160" y="92" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">+ KI(aq)</text>
+  <text x="160" y="138" text-anchor="middle" font-size="8" font-weight="bold" fill="#fbbf24" font-family="sans-serif">Turns dark brown</text>
+  <text x="160" y="149" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">I₂ is displaced</text>
+  <text x="160" y="160" text-anchor="middle" font-size="8" font-weight="bold" fill="#34d399" font-family="sans-serif">Reaction</text>
+  <path d="M 242.5 48 L 242.5 100 A 22.5 22.5 0 0 0 287.5 100 L 287.5 48 Z" fill="#f0a040"/>
+  <path d="M 241 26 L 241 100 A 24 24 0 0 0 289 100 L 289 26" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
+  <line x1="237" y1="26" x2="293" y2="26" stroke="#b7bce0" stroke-width="1.8"/>
+  <text x="265" y="80" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">Br₂(aq)</text>
+  <text x="265" y="92" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#0f172a" font-family="sans-serif">+ KCl(aq)</text>
+  <text x="265" y="138" text-anchor="middle" font-size="8" font-weight="bold" fill="#b7bce0" font-family="sans-serif">Stays orange</text>
+  <text x="265" y="149" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">(colour of bromine water)</text>
+  <text x="265" y="160" text-anchor="middle" font-size="8" font-weight="bold" fill="#fb7185" font-family="sans-serif">No reaction</text>
+  <text x="160" y="178" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#eef0ff" font-family="sans-serif">Reactivity: Cl₂ &gt; Br₂ &gt; I₂</text>
+  <text x="160" y="190" text-anchor="middle" font-size="7.5" fill="#b7bce0" font-family="sans-serif">A more reactive halogen displaces a less reactive one from its salt solution</text>
 </svg>`
         }
       ],
@@ -293,8 +320,8 @@ The more reactive the halogen, the more readily it reacts with hydrogen: chlorin
         "The more reactive the halogen, the more readily it combines with hydrogen (Cl₂ fast/explosive, I₂ slow and reversible)."
       ],
       discovery: {
-        problem: "You have three unlabelled test tubes of potassium halide solutions (KCl, KBr, KI) and a bottle of bromine water. Describe how you could use bromine water to identify which tubes contain KBr and KI, and explain the reasoning.",
-        idea: "Add bromine water to each tube. KI turns dark brown/black (I₂ is displaced since Br₂ is more reactive than I₂). KBr shows no reaction (a halogen cannot displace its own halide ion). KCl shows no reaction (Br₂ is less reactive than Cl₂); both simply take on the pale orange of the added bromine water. So the tube that turns dark brown is KI; the others can be distinguished by adding chlorine water — KBr turns orange-brown."
+        problem: "You have three unlabelled test tubes of potassium halide solutions (KCl, KBr, KI) and a bottle of bromine water. Which tube can bromine water identify? Which two can it not tell apart, and what could you add to fresh samples of those two? Explain your reasoning.",
+        idea: "Add a little bromine water to each tube. KI turns dark brown (I₂ is displaced, since Br₂ is more reactive than I₂). KBr shows no reaction (a halogen cannot displace itself). KCl shows no reaction (Br₂ is less reactive than Cl₂); both simply take on the pale orange of the added bromine water. So the tube that turns dark brown is KI. To tell the other two apart, add chlorine water to fresh samples: KBr turns orange-brown, but KCl does not react."
       },
       whyItWorks: "Down Group VII, each element has one more electron shell. The shell into which an incoming electron would be added is further from the nucleus and is more shielded by inner electrons. The electrostatic pull on the incoming electron decreases, so the tendency to gain an electron (and therefore reactivity) decreases.",
       strategies: ["Check reactivity order before predicting displacement", "Identify colour change as evidence of reaction"]
@@ -308,25 +335,27 @@ Noble gases have **full outer electron shells** (He: 2 electrons in shell 1; Ne,
 
 Because they already have a full outer shell, noble gases have **no tendency to gain or lose electrons** — they do not form ions and do not form bonds with other atoms under normal conditions. They are **chemically inert (unreactive)**.
 
-**Uses of noble gases:**
+**Uses of noble gases** *(extension: 4CH1 asks why noble gases do not readily react (1.24), not for their uses)*:
 - **Helium**: filling balloons and airships (low density, non-flammable); cooling superconducting magnets; breathing mixtures for deep-sea divers.
 - **Neon**: electric discharge tubes (neon signs) — the gas glows red-orange when electricity is passed through.
 - **Argon**: filling light bulbs to prevent filament oxidation; welding shield gas; filling double-glazed windows.
 
-All uses exploit their **unreactivity**. Helium's uses also exploit its very low density.`,
+Most of these uses depend on their **unreactivity**. Other properties matter too: helium has a very low density (balloons) and a very low boiling point (cooling magnets), and neon glows when a high voltage drives a current through it.`,
       keyPoints: [
         "Noble gases have full outer electron shells and are therefore unreactive/inert.",
         "They exist as monatomic gases under all normal conditions.",
         "Helium is used in balloons, airships, and cooling; neon in discharge tubes; argon in light bulbs and welding.",
-        "All noble gas uses are based on their chemical inertness (and sometimes low density for He).",
+        "Most noble gas uses depend on their inertness; helium's very low density (balloons) and very low boiling point (cooling magnets) matter too.",
         "Boiling points increase down the group as intermolecular forces (London dispersion forces) increase with more electrons."
       ],
-      thinkDeeper: "Xenon (Xe) can form compounds such as XeF₂ and XeF₄ under extreme conditions. Why does this not contradict the general rule that noble gases are inert? (Hint: consider what 'inert' means at ordinary temperatures and pressures, and what conditions are needed to force Xe to react.)"
+      thinkDeeper: "Xenon (Xe) can be made to form compounds such as XeF₂ and XeF₄, but only with very reactive elements such as fluorine, and with energy supplied as light or heat. Why does this not contradict the general rule that noble gases are inert? (Hint: think about how special the reagent has to be, and what noble gases do with everyday substances.)"
     },
 
     {
       heading: "Transition Elements",
-      body: `The **transition elements** (also called transition metals) occupy the central block of the periodic table, between Groups II and III in periods 4 onwards. Common examples include **iron (Fe)**, **copper (Cu)**, **zinc (Zn)**, **chromium (Cr)**, **manganese (Mn)**, **nickel (Ni)**, and **cobalt (Co)**.
+      body: `*(Edexcel 4CH1 Exam Note: the properties of transition elements and the industrial catalysts below are not in the 4CH1 specification, so this section is extension, and so are the questions marked 'Extension'. You do need to know the ions Cu²⁺, Fe²⁺, Fe³⁺ and Zn²⁺ (1.38), the sodium hydroxide tests for Cu²⁺, Fe²⁺ and Fe³⁺ (2.47), and what a catalyst does (3.12 and 3.13).)*
+
+The **transition elements** (also called transition metals) occupy the central block of the periodic table, between Groups II and III in periods 4 onwards. Common examples include **iron (Fe)**, **copper (Cu)**, **zinc (Zn)**, **chromium (Cr)**, **manganese (Mn)**, **nickel (Ni)**, and **cobalt (Co)**.
 
 They have several characteristic properties that distinguish them from Groups I and II:
 
@@ -355,7 +384,9 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
 
     {
       heading: "Trends Across a Period",
-      body: `Across Period 3 (Na → Ar) properties change systematically as proton number increases and outer electrons are added to the same shell.
+      body: `*(Edexcel 4CH1 Exam Note: 4CH1 asks you to sort elements into metals and non-metals by electrical conductivity, by whether their oxides are basic or acidic (1.20), and by position (1.21). It also examines the structures behind the melting points: simple molecular, giant covalent and metallic (1.47 to 1.54C). Amphoteric oxides, atomic radius and oxidation states are extension. Edexcel calls van der Waals forces 'intermolecular forces'.)*
+
+Across Period 3 (Na → Ar) properties change systematically as proton number increases and outer electrons are added to the same shell.
 
 **Metallic to non-metallic character**: Na, Mg and Al are metals (Al forms an amphoteric oxide); Si is a metalloid (semiconductor); P, S, Cl are non-metals; Ar is a noble gas.
 
@@ -370,7 +401,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
         "Metallic character decreases and non-metallic character increases across a period.",
         "Melting point peaks at the giant covalent element (Si in Period 3) and drops steeply for simple molecular non-metals.",
         "Oxide character changes from basic (left) → amphoteric (Al) → acidic (right).",
-        "Across a period the number of outer electrons increases while the number of shells stays the same, causing atomic radius to decrease.",
+        "Across a period the number of protons increases while the number of shells stays the same, so the outer electrons are pulled in more strongly and atomic radius decreases.",
         "These trends repeat in every period — hence the term 'periodicity'."
       ]
     }
@@ -386,10 +417,10 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       "Halogens react with hydrogen to form hydrogen halides (e.g. HCl), which dissolve in water to form acidic solutions.",
       "Group I metals are soft, low-density, and stored under oil because they react with oxygen and water vapour in air.",
       "Group 0 noble gases have full outer shells, are monatomic, and are chemically inert.",
-      "Transition elements have high melting points, variable oxidation states, coloured compounds, and catalytic activity.",
+      "Extension (not in 4CH1): transition elements have high melting points, variable oxidation states, coloured compounds, and catalytic activity.",
       "Reactivity of Group I increases down the group because the outer electron is further from the nucleus and more shielded.",
       "Reactivity of Group VII decreases down the group because the incoming electron is added to a shell further from the nucleus.",
-      "Iron is the catalyst in the Haber process; V₂O₅ in the Contact process; Ni in hydrogenation."
+      "Extension (not in 4CH1): iron is the catalyst in the Haber process; V₂O₅ in the Contact process; Ni in hydrogenation."
     ],
     flashcards: [
       { front: "What is the basis for ordering elements in the periodic table?", back: "Increasing proton number (atomic number)." },
@@ -400,12 +431,12 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       { front: "State the colours/states of Cl₂, Br₂, and I₂ at room temperature.", back: "Cl₂: pale yellow-green gas; Br₂: red-brown liquid; I₂: grey-black solid." },
       { front: "Why does reactivity decrease down Group VII?", back: "More shells → incoming electron added further from nucleus, more shielded → less easily gained → less reactive." },
       { front: "What is a halogen displacement reaction?", back: "A more reactive halogen displaces a less reactive halogen from a solution of its salt. E.g. Cl₂ + 2KBr → 2KCl + Br₂." },
-      { front: "What forms when a halogen reacts with hydrogen, and what is seen when it dissolves in water?", back: "A hydrogen halide forms (e.g. H₂ + Cl₂ → 2HCl). Dissolved in water it ionises to release H⁺ ions, giving an acidic solution (e.g. hydrochloric acid)." },
+      { front: "What forms when a halogen reacts with hydrogen, and what happens when it dissolves in water?", back: "A hydrogen halide forms (e.g. H₂ + Cl₂ → 2HCl). Dissolved in water it ionises to release H⁺ ions, giving an acidic solution (e.g. hydrochloric acid)." },
       { front: "Why are Group I metals stored under oil?", back: "They are very reactive and would otherwise react with oxygen and water vapour in the air; oil keeps air and moisture away from the metal." },
       { front: "Why are noble gases unreactive?", back: "They have full outer electron shells and therefore no tendency to gain, lose, or share electrons." },
-      { front: "Give three uses of noble gases and state which gas is used for each.", back: "He: balloons, airships, cooling magnets; Ne: electric discharge tubes (neon signs); Ar: filling light bulbs, welding." },
-      { front: "List four characteristic properties of transition elements.", back: "1. High melting points and high density. 2. Variable oxidation states. 3. Coloured compounds. 4. Catalytic activity." },
-      { front: "Which transition metal catalyst is used in the Haber process?", back: "Iron (Fe)." }
+      { front: "Extension (not in 4CH1): give three uses of noble gases and state which gas is used for each.", back: "He: balloons, airships, cooling magnets; Ne: electric discharge tubes (neon signs); Ar: filling light bulbs, welding." },
+      { front: "Extension (not in 4CH1): list four characteristic properties of transition elements.", back: "1. High melting points and high density. 2. Variable oxidation states. 3. Coloured compounds. 4. Catalytic activity." },
+      { front: "Extension (not in 4CH1): which transition metal catalyst is used in the Haber process?", back: "Iron (Fe)." }
     ],
     keyTerms: [
       { term: "Proton number (atomic number)", definition: "The number of protons in the nucleus of an atom; this is the basis of ordering in the periodic table." },
@@ -413,14 +444,14 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       { term: "Group", definition: "A vertical column in the periodic table; elements in the same group have the same number of outer electrons and similar chemical properties." },
       { term: "Alkali metals", definition: "Group I metals (Li, Na, K etc.) that react with water to form strongly alkaline hydroxide solutions and hydrogen gas." },
       { term: "Halogen", definition: "A Group VII non-metal element (F, Cl, Br, I, At) with 7 outer electrons; they gain one electron to form halide ions (X⁻)." },
-      { term: "Displacement reaction (halogens)", definition: "A reaction in which a more reactive halogen displaces a less reactive halide ion from its salt solution." },
+      { term: "Displacement reaction (halogens)", definition: "A reaction in which a more reactive halogen displaces a less reactive halogen from a solution of its salt." },
       { term: "Hydrogen halide", definition: "A covalent compound of hydrogen and a halogen (e.g. HCl, HBr, HI) formed when a halogen reacts with hydrogen; it dissolves in water to give an acidic solution." },
       { term: "Noble gas", definition: "A Group 0/18 element (He, Ne, Ar, Kr, Xe, Rn) with a full outer shell; chemically inert under ordinary conditions." },
-      { term: "Transition element", definition: "An element in the d-block of the periodic table (e.g. Fe, Cu, Cr, Mn) that typically shows variable oxidation states, coloured compounds, and catalytic activity." },
-      { term: "Variable oxidation state", definition: "The ability of an element (especially transition metals) to form ions with more than one charge, e.g. Fe²⁺ and Fe³⁺." },
+      { term: "Transition element", definition: "Extension (not in 4CH1): an element in the d-block of the periodic table (e.g. Fe, Cu, Cr, Mn) that typically shows variable oxidation states, coloured compounds, and catalytic activity." },
+      { term: "Variable oxidation state", definition: "Extension (not in 4CH1): the ability of an element (especially transition metals) to form ions with more than one charge, e.g. Fe²⁺ and Fe³⁺." },
       { term: "Electron shielding", definition: "The reduction in the effective nuclear attraction on outer electrons caused by inner electron shells." },
       { term: "Periodicity", definition: "The repeating pattern of physical and chemical properties observed across each period of the periodic table." },
-      { term: "Amphoteric", definition: "Able to react with both acids and bases; aluminium oxide (Al₂O₃) is the key IGCSE example." }
+      { term: "Amphoteric", definition: "Extension (not in 4CH1): able to react with both acids and bases, e.g. aluminium oxide (Al₂O₃)." }
     ]
   },
 
@@ -475,7 +506,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       },
       {
         id: "chem-periodic-mcq-q04",
-        question: "Which property is NOT a typical characteristic of transition elements?",
+        question: "Extension (beyond 4CH1): Which property is NOT a typical characteristic of transition elements?",
         options: [
           "High melting points",
           "Formation of coloured compounds",
@@ -501,7 +532,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           "Is lighter than air, reducing the load on the bulb"
         ],
         answerIndex: 1,
-        explanation: "Argon is a noble gas with a full outer shell, making it chemically inert. It prevents the hot tungsten filament from oxidising. Argon is actually denser than air (not lighter), and noble gases do not conduct electricity.",
+        explanation: "Argon is a noble gas with a full outer shell, making it chemically inert. It prevents the hot tungsten filament from oxidising. Argon is actually denser than air (not lighter), and it does not conduct electricity under normal conditions.",
         guideRef: "Group 0 — The Noble Gases",
         difficulty: "warmup"
       },
@@ -533,12 +564,12 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
         marks: 4,
         modelAnswer: "As you go from lithium to potassium, each element has one more electron shell. The outer electron is therefore found in a shell that is progressively further from the nucleus. The inner electron shells also provide more shielding, reducing the effective nuclear attraction experienced by the outer electron. As a result, the outer electron requires less energy to be removed (lower first ionisation energy), so the metal reacts more readily — reactivity increases from Li to K.",
         markScheme: [
-          "More electron shells going down the group / outer electron further from the nucleus",
-          "Greater electron shielding from inner shells",
-          "Electrostatic attraction between nucleus and outer electron decreases / outer electron more easily lost",
-          "Lower energy needed to remove the outer electron / lower ionisation energy → higher reactivity"
+          "Each element has one more electron shell / more shells going down the group (1)",
+          "Outer electron is further from the nucleus / more shielded by inner shells (1)",
+          "Weaker (electrostatic) attraction between the nucleus and the outer electron (1)",
+          "So the outer electron is lost more easily / needs less energy to remove → more reactive (1)"
         ],
-        commonError: "Students often say 'the nucleus attracts the electron less because the atom is bigger' without mentioning shielding — the examiner expects shielding to be named explicitly.",
+        commonError: "Students often stop at 'potassium is bigger' or 'it has more shells'. Link it through to the outer electron: further from the nucleus (and more shielded) → weaker attraction → lost more easily.",
         guideRef: "Group I — The Alkali Metals",
         difficulty: "core",
         hints: [
@@ -551,13 +582,13 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       },
       {
         id: "chem-periodic-qa-q02",
-        question: "A student adds a few drops of bromine water to three test tubes containing aqueous solutions of KCl, KBr, and KI respectively. Predict the observation in each test tube and write the ionic equation for any displacement reaction that occurs.",
+        question: "A student adds a few drops of bromine water to three test tubes containing aqueous solutions of KCl, KBr, and KI respectively. Predict the observation in each test tube and write the ionic equation, including state symbols, for any displacement reaction that occurs.",
         marks: 5,
-        modelAnswer: "KCl: No visible colour change. Bromine cannot displace chloride ions because Br₂ is less reactive than Cl₂, so no reaction occurs.\n\nKBr: No visible colour change. Bromine cannot displace bromide ions from a solution of its own salt — a halogen cannot displace itself.\n\nKI: The solution turns orange-brown or dark brown. Bromine displaces iodide because Br₂ is more reactive than I₂, producing iodine.\nIonic equation: Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)",
+        modelAnswer: "KCl: No reaction; the mixture just takes on the orange colour of the bromine water. Bromine cannot displace chloride ions because Br₂ is less reactive than Cl₂, so no reaction occurs.\n\nKBr: No reaction; again only the orange of the bromine water is seen. Bromine cannot displace bromide ions from a solution of its own salt — a halogen cannot displace itself.\n\nKI: The solution turns orange-brown or dark brown. Bromine displaces iodide because Br₂ is more reactive than I₂, producing iodine.\nIonic equation: Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)",
         markScheme: [
-          "KCl: no colour change / no reaction (1)",
-          "KBr: no colour change / no reaction (1)",
-          "KI: orange-brown / dark brown colour appears as iodine forms (1)",
+          "KCl: no reaction / no colour change / just the orange or yellow of the bromine water (1)",
+          "KBr: no reaction / no colour change / just the orange or yellow of the bromine water (1)",
+          "KI: brown / dark brown / orange-brown colour, as iodine forms (1)",
           "Correct reacting species in ionic equation: Br₂, 2I⁻, 2Br⁻ and I₂ (accept unbalanced Br₂ + I⁻ → Br⁻ + I₂) (1)",
           "Correctly balanced ionic equation with state symbols: Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq) (1)"
         ],
@@ -566,7 +597,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
         difficulty: "core",
         hints: [
           "Write out the reactivity order of halogens first: Cl > Br > I.",
-          "A halogen only displaces a LESS reactive halide — check each case.",
+          "A halogen only displaces a LESS reactive halogen from its salt — check each case.",
           "For the ionic equation, the spectator ions (K⁺) cancel out — write only the reacting species.",
           "Balance by making sure electrons are conserved: Br₂ + 2e⁻ → 2Br⁻; 2I⁻ → I₂ + 2e⁻."
         ],
@@ -574,17 +605,17 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
       },
       {
         id: "chem-periodic-qa-q03",
-        question: "Describe four characteristic properties of transition elements. For each property, give a named example.",
+        question: "Extension (beyond 4CH1): Describe four characteristic properties of transition elements. For each property, give a named example.",
         marks: 8,
         modelAnswer: "1. High melting points: Transition metals have much higher melting points than Group I/II metals. Example: iron melts at 1538 °C, far higher than sodium (98 °C).\n\n2. Variable oxidation states: Transition metals can form ions with more than one charge. Example: iron forms Fe²⁺ (iron(II)) in iron(II) sulfate and Fe³⁺ (iron(III)) in iron(III) chloride.\n\n3. Coloured compounds: The ions and compounds of transition metals are often coloured. Example: copper(II) sulfate solution is blue (Cu²⁺ ions); potassium manganate(VII) solution is purple (MnO₄⁻ ions).\n\n4. Catalytic activity: Many transition metals and their compounds act as catalysts. Example: iron is the catalyst in the Haber process (manufacture of ammonia); vanadium(V) oxide (V₂O₅) is the catalyst in the Contact process (manufacture of sulfuric acid).",
         markScheme: [
-          "High melting points / high density (1)",
+          "High melting points / high density / hard and strong (1)",
           "Named example of high melting point/density (e.g. iron melts at 1538 °C) (1)",
-          "Variable oxidation states / form ions with more than one charge (1)",
+          "Variable oxidation states / form ions with more than one charge / any other correct property not already credited (1)",
           "Named example of variable oxidation states (e.g. Fe²⁺ and Fe³⁺ / Cu⁺ and Cu²⁺) (1)",
-          "Coloured compounds / coloured ions (1)",
+          "Coloured compounds / coloured ions / any other correct property not already credited (1)",
           "Named example of coloured compound/ion (e.g. Cu²⁺ blue / MnO₄⁻ purple / Fe³⁺ yellow-brown) (1)",
-          "Catalytic activity / act as catalysts (1)",
+          "Catalytic activity / act as catalysts / any other correct property not already credited (1)",
           "Named example of catalyst (e.g. iron in Haber process / V₂O₅ in Contact process / Ni in hydrogenation) (1)"
         ],
         commonError: "Students often forget to include a specific named example for each property, losing the 'with example' mark in each pair.",
@@ -711,7 +742,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             difficulty: "core",
             hints: [
               "Reactivity order in Group VII: Cl > Br > I.",
-              "A more reactive halogen displaces a less reactive halide.",
+              "A more reactive halogen displaces a less reactive halogen from its salt.",
               "What colour is iodine (I₂) in solution?"
             ]
           },
@@ -760,7 +791,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             options: [
               "It is a gas at room temperature and pale yellow-green",
               "It is more reactive than chlorine",
-              "It is a dark/almost black solid and the least reactive halogen of those listed",
+              "It is a dark (almost black) solid and is less reactive than iodine",
               "It forms 2− ions like oxygen"
             ],
             answerIndex: 2,
@@ -811,7 +842,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm2-03",
-            question: "Which of these is a typical property of a transition element but NOT of a Group I metal?",
+            question: "Extension (beyond 4CH1): Which of these is a typical property of a transition element but NOT of a Group I metal?",
             options: [
               "It is a good conductor of electricity",
               "It forms ions with variable oxidation states",
@@ -852,7 +883,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "Neon in discharge tubes — because it reacts with the electrodes to glow"
             ],
             answerIndex: 2,
-            explanation: "Argon's inertness provides a shield that stops the hot metal being oxidised during welding. Helium is LESS dense than air (that gives lift), noble gases do not conduct, and neon glows because it is excited by the current, not because it reacts.",
+            explanation: "Argon's inertness provides a shield that stops the hot metal being oxidised during welding. Helium is LESS dense than air (that gives lift), argon does not conduct electricity under normal conditions, and neon glows because a high voltage drives a current through it and excites its atoms, not because it reacts.",
             guideRef: "Group 0 — The Noble Gases",
             difficulty: "core",
             hints: [
@@ -863,7 +894,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm2-06",
-            question: "A purple solution of potassium manganate(VII) contains the MnO₄⁻ ion. A separate manganese salt gives a very pale pink solution containing Mn²⁺. These observations best illustrate which TWO transition-metal properties?",
+            question: "Extension (beyond 4CH1): A purple solution of potassium manganate(VII) contains the MnO₄⁻ ion. A separate manganese salt gives a very pale pink solution containing Mn²⁺. These observations best illustrate which TWO transition-metal properties?",
             options: [
               "High density and catalytic activity",
               "Coloured compounds and variable oxidation states",
@@ -871,12 +902,12 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "Variable oxidation states and catalytic activity"
             ],
             answerIndex: 1,
-            explanation: "Different colours (purple vs pale pink) show transition metals form coloured compounds; manganese existing as Mn⁷⁺ (in MnO₄⁻) and Mn²⁺ shows variable oxidation states. Density, melting point and catalysis are not demonstrated by these colour observations.",
+            explanation: "Different colours (purple vs pale pink) show transition metals form coloured compounds; manganese in two oxidation states, +7 in MnO₄⁻ and +2 in Mn²⁺, shows variable oxidation states. Density, melting point and catalysis are not demonstrated by these colour observations.",
             guideRef: "Transition Elements",
             difficulty: "core",
             hints: [
-              "There are two clues: the colours, and the different charges on manganese.",
-              "Different colours point to one property; Mn⁷⁺ vs Mn²⁺ points to another.",
+              "There are two clues: the colours, and the different oxidation states of manganese.",
+              "Different colours point to one property; manganese(VII) vs manganese(II) points to another.",
               "Pick the option naming BOTH of those properties."
             ]
           },
@@ -890,12 +921,12 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "Three"
             ],
             answerIndex: 1,
-            explanation: "Bromine can only displace a halide less reactive than itself — that is iodide. It cannot displace chloride (Cl is more reactive) and cannot displace bromide (it cannot displace itself). So only one tube (KI) reacts.",
+            explanation: "Bromine can only displace a halogen less reactive than itself from its salt, and that is iodine. It cannot displace chlorine (more reactive) or bromine (it cannot displace itself). So only one tube (KI) reacts.",
             guideRef: "Group VII — The Halogens",
             difficulty: "core",
             hints: [
               "List the reactivity order: Cl > Br > I.",
-              "Bromine displaces only halides LESS reactive than bromine.",
+              "Bromine displaces only halogens LESS reactive than bromine.",
               "Check each tube: KCl, KBr, KI — which qualifies?"
             ]
           },
@@ -940,21 +971,21 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm2-10",
-            question: "Which pairing of an industrial process with its transition-metal catalyst is correct?",
+            question: "Extension (beyond 4CH1): Which pairing of an industrial process with its transition-metal catalyst is correct?",
             options: [
               "Haber process — vanadium(V) oxide",
               "Contact process — iron",
               "Hydrogenation of vegetable oils — nickel",
-              "Decomposition of hydrogen peroxide — copper",
+              "Haber process — nickel",
             ],
             answerIndex: 2,
-            explanation: "Nickel catalyses the hydrogenation of vegetable oils (making margarine). Iron is the Haber catalyst, V₂O₅ is the Contact catalyst, and manganese(IV) oxide (MnO₂) catalyses hydrogen peroxide decomposition — so the other options are swapped or wrong.",
+            explanation: "Nickel catalyses the hydrogenation of vegetable oils (making margarine). Iron is the Haber catalyst and V₂O₅ is the Contact catalyst, so the other three pairings are wrong.",
             guideRef: "Transition Elements",
             difficulty: "challenge",
             hints: [
               "Recall: iron → Haber; V₂O₅ → Contact.",
               "Which catalyst is used to make margarine from oils?",
-              "MnO₂, not copper, speeds the decomposition of hydrogen peroxide."
+              "Cross out any pairing that gives the Haber or the Contact process the wrong catalyst."
             ],
             strategy: "Match each catalyst to its specific process"
           }
@@ -1028,7 +1059,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm3-05",
-            question: "The oxides of Period 3 elements change in character across the period. Which sequence is correct from left to right?",
+            question: "Extension (beyond 4CH1): The oxides of Period 3 elements change in character across the period. Which sequence is correct from left to right?",
             options: [
               "Acidic → amphoteric → basic",
               "Basic → amphoteric → acidic",
@@ -1066,7 +1097,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm3-07",
-            question: "Across a period the atomic radius decreases. The best explanation is that:",
+            question: "Extension (beyond 4CH1): Across a period the atomic radius decreases. The best explanation is that:",
             options: [
               "More electron shells are added across the period, increasing shielding and pulling outer electrons inward",
               "Proton number increases while electrons enter the same shell, so stronger nuclear charge pulls the shell in",
@@ -1074,7 +1105,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "The number of neutrons decreases across the period, making the nucleus smaller and shrinking the atom"
             ],
             answerIndex: 1,
-            explanation: "Across a period electrons are added to the same outer shell while the proton number rises. The shell stays the same distance out, but the greater nuclear charge pulls it in more strongly, so the atom gets smaller. No new shells are added across a period.",
+            explanation: "Across a period electrons are added to the same outer shell while the proton number rises. It is still the same shell, with similar shielding, so the greater nuclear charge pulls it in more strongly and the atom gets smaller. No new shells are added across a period.",
             guideRef: "Trends Across a Period",
             difficulty: "challenge",
             hints: [
@@ -1105,7 +1136,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm3-09",
-            question: "Element X forms an oxide that reacts with both hydrochloric acid and sodium hydroxide solution. Element X is most likely to be:",
+            question: "Extension (beyond 4CH1): Element X forms an oxide that reacts with both hydrochloric acid and sodium hydroxide solution. Element X is most likely to be:",
             options: [
               "Sodium",
               "Aluminium",
@@ -1201,7 +1232,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "No electrons are transferred"
             ],
             answerIndex: 1,
-            explanation: "This is a redox displacement. Chlorine gains electrons (Cl₂ → 2Cl⁻), so it is reduced; bromide ions lose electrons (2Br⁻ → Br₂), so they are oxidised. Chlorine is the more reactive halogen, and K⁺ is a spectator ion.",
+            explanation: "This is a redox displacement. Chlorine gains electrons (Cl₂ + 2e⁻ → 2Cl⁻), so it is reduced; bromide ions lose electrons (2Br⁻ → Br₂ + 2e⁻), so they are oxidised. Chlorine is the more reactive halogen, and K⁺ is a spectator ion.",
             guideRef: "Group VII — The Halogens",
             difficulty: "core",
             hints: [
@@ -1231,7 +1262,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm4-06",
-            question: "An element is a hard solid with a high melting point, forms a green compound and acts as a catalyst. In which part of the periodic table is it found?",
+            question: "Extension (beyond 4CH1): An element is a hard solid with a high melting point, forms a green compound and acts as a catalyst. In which part of the periodic table is it found?",
             options: [
               "Group I (the alkali metals)",
               "Group VII (the halogens)",
@@ -1289,7 +1320,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bm4-09",
-            question: "Which statement about zinc as a transition-block element is most accurate for IGCSE?",
+            question: "Extension (beyond 4CH1): Which statement about zinc as a transition-block element is most accurate for IGCSE?",
             options: [
               "Zinc shows all typical transition properties, including many oxidation states and coloured compounds",
               "Zinc is in the d-block but its compounds are white and it forms only Zn²⁺, so it lacks some typical transition properties",
@@ -1358,8 +1389,8 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 4,
             modelAnswer: "(a) Any two: the sodium floats on the surface; it melts into a shiny ball; it moves/fizzes on the surface; effervescence (hydrogen gas) is seen; it gradually disappears.\n\n(b) Potassium reacts more vigorously than sodium, and the hydrogen produced ignites with a lilac flame.\n\n(c) Potassium + water → potassium hydroxide + hydrogen.",
             markScheme: [
-              "(a) First observation: floats on the surface / melts into a shiny ball (1)",
-              "(a) Second observation: fizzes / effervescence / moves on surface / disappears (1)",
+              "(a) One observation: floats / melts into a (shiny) ball / moves around on the surface / fizzes or bubbles / gets smaller and disappears (1)",
+              "(a) A different observation: fizzes or bubbles / moves around on the surface / gets smaller and disappears / floats / melts into a (shiny) ball (1)",
               "(b) More vigorous / lilac flame / hydrogen ignites (1)",
               "(c) Potassium + water → potassium hydroxide + hydrogen (1)"
             ],
@@ -1394,11 +1425,11 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             markScheme: [
               "(a) Li < Na < K (1)",
               "(b) More electron shells down the group / outer electron further from nucleus (1)",
-              "(b) Greater shielding by inner shells (1)",
+              "(b) More shielding by inner shells / inner shells screen the outer electron (1)",
               "(b) Weaker nuclear attraction on the outer electron (1)",
               "(b) Outer electron lost more easily → more reactive (1)"
             ],
-            commonError: "A frequent omission is failing to mention shielding explicitly — distance alone is not enough for full marks.",
+            commonError: "A frequent omission is failing to mention shielding explicitly — this question asks for it by name. Then finish the chain: weaker attraction → electron lost more easily.",
             guideRef: "Group I — The Alkali Metals",
             difficulty: "core",
             hints: [
@@ -1416,9 +1447,9 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             modelAnswer: "(a) The melting point decreases going down Group I (181 → 98 → 63 °C).\n\n(b) Down the group the atoms get larger (atomic radius increases). For reactivity, a larger atom means the outer electron is further from the nucleus and more shielded, so it is lost more easily — reactivity increases. For melting point, the metallic bond depends on the attraction between the positive metal ions and the sea of delocalised electrons; as the ions get larger this attraction weakens and the metallic bond becomes weaker, so less energy is needed to melt the metal and the melting point decreases. The same change (larger atoms) affects the two properties in opposite ways.",
             markScheme: [
               "(a) Melting point decreases down the group (1)",
-              "(b) Atomic radius increases down the group (1)",
-              "(b) Reactivity: outer electron further/more shielded → lost more easily → more reactive (1)",
-              "(b) Melting point: larger ions weaken the metallic bond → less energy to melt → lower melting point (1)"
+              "(b) Reactivity: the outer electron is further from the nucleus / more shielded, so it is less strongly attracted (1)",
+              "(b) so it is lost more easily and the metal is more reactive (1)",
+              "(b) Melting point: larger ions attract the delocalised electrons less strongly, so the metallic bond is weaker and less energy is needed to melt the metal (1)"
             ],
             commonError: "Students often try to use the same explanation (shielding) for both properties; melting point is best explained through the strength of the metallic bond, not ionisation.",
             guideRef: "Group I — The Alkali Metals",
@@ -1468,7 +1499,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq1-07",
-            question: "The first three elements of Group I are lithium, sodium and potassium.\n\n(a) State the general formula for the reaction of a Group I metal M with water. [1]\n(b) State the type of compound formed when this hydroxide solution is added to an acid, and the type of reaction. [2]\n(c) Suggest why Group I metals are stored under oil. [1]",
+            question: "The first three elements of Group I are lithium, sodium and potassium.\n\n(a) Write the general equation for the reaction of a Group I metal M with water. [1]\n(b) State the type of compound formed when this hydroxide solution is added to an acid, and the type of reaction. [2]\n(c) Suggest why Group I metals are stored under oil. [1]",
             marks: 4,
             modelAnswer: "(a) 2M + 2H₂O → 2MOH + H₂.\n\n(b) A salt (and water) is formed; the reaction is a neutralisation (acid + alkali → salt + water).\n\n(c) Group I metals are very reactive and would otherwise react with oxygen and moisture (water vapour) in the air; storing them under oil keeps air and water away from the metal.",
             markScheme: [
@@ -1492,9 +1523,9 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 5,
             modelAnswer: "(a) Any three: francium is a metal with one outer electron; it forms a 1+ ion (Fr⁺); it would react extremely violently (explosively) with water; it has a very low melting point; it would form a hydroxide FrOH which is strongly alkaline; it is soft and has a low density typical of Group I.\n\n(b) Francium has even more electron shells than caesium, so its single outer electron is even further from the nucleus and even more shielded by inner shells. The nuclear attraction on the outer electron is the weakest of all Group I metals, so the electron is lost most easily — making francium the most reactive.",
             markScheme: [
-              "(a) Prediction 1: metal with 1 outer electron / forms a 1+ ion (Fr⁺) (1)",
-              "(a) Prediction 2: reacts extremely violently / explosively with water / forms strongly alkaline hydroxide FrOH (1)",
-              "(a) Prediction 3: very low melting point / soft / low density (1)",
+              "(a) One correct prediction: metal with 1 outer electron / forms a 1+ ion (Fr⁺) / reacts explosively with water / forms a strongly alkaline hydroxide, FrOH / very low melting point / soft (1)",
+              "(a) A different prediction: reacts explosively with water / forms a strongly alkaline hydroxide, FrOH / very low melting point / soft / forms a 1+ ion (Fr⁺) (1)",
+              "(a) A third, different prediction: very low melting point / soft / forms a strongly alkaline hydroxide, FrOH / reacts explosively with water / forms a 1+ ion (Fr⁺) (1)",
               "(b) More electron shells than caesium, so outer electron is further from nucleus and more shielded (1)",
               "(b) Weakest nuclear attraction on outer electron, so electron is lost most easily (1)"
             ],
@@ -1514,7 +1545,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 4,
             modelAnswer: "(a) The proton number is the number of protons in the nucleus of an atom; it is the basis for ordering the elements.\n\n(b) A period is a horizontal row of the periodic table; all elements in it have the same number of occupied electron shells.\n\n(c) A group is a vertical column of the periodic table; all elements in it have the same number of outer-shell electrons.\n\n(d) An element with a full outer shell is found in Group 0 (the noble gases) and is chemically inert.",
             markScheme: [
-              "(a) Number of protons in the nucleus / orders the elements (1)",
+              "(a) Number of protons in the nucleus (of an atom) (1)",
               "(b) Horizontal row / same number of occupied shells (1)",
               "(c) Vertical column / same number of outer electrons (1)",
               "(d) Group 0 / noble gas / inert (1)"
@@ -1527,15 +1558,15 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             id: "chem-periodic-bq1-10",
             question: "Sodium hydroxide solution is formed when sodium reacts with water.\n\n(a) State the pH range you would expect for this solution and the colour of universal indicator in it. [2]\n(b) Write the ionic equation that shows why the solution is alkaline. [1]\n(c) A student adds dilute hydrochloric acid to the sodium hydroxide solution until it is neutral. Name the salt formed and the type of reaction. [2]",
             marks: 5,
-            modelAnswer: "(a) The pH is high, in the range 13–14 (strongly alkaline). Universal indicator turns purple/violet.\n\n(b) NaOH(aq) → Na⁺(aq) + OH⁻(aq); it is the OH⁻(aq) ions that make the solution alkaline.\n\n(c) The salt formed is sodium chloride (NaCl). The reaction is neutralisation (acid + alkali → salt + water).",
+            modelAnswer: "(a) The pH is high, about 13–14 (4CH1 counts 11–14 as strongly alkaline). Universal indicator turns purple/violet.\n\n(b) NaOH(aq) → Na⁺(aq) + OH⁻(aq); it is the OH⁻(aq) ions that make the solution alkaline.\n\n(c) The salt formed is sodium chloride (NaCl). The reaction is neutralisation (acid + alkali → salt + water).",
             markScheme: [
-              "(a) pH 13–14 / strongly alkaline (1)",
-              "(a) Universal indicator turns purple / violet (1)",
-              "(b) Solution contains OH⁻(aq) ions / NaOH(aq) → Na⁺(aq) + OH⁻(aq) (1)",
+              "(a) Strongly alkaline / high pH: any value or range from 10 to 14 (accept 10, 11, 12, 13, 14) (1)",
+              "(a) Universal indicator turns purple / violet / blue (1)",
+              "(b) An equation showing OH⁻(aq) forming, e.g. NaOH(aq) → Na⁺(aq) + OH⁻(aq) or 2Na(s) + 2H₂O(l) → 2Na⁺(aq) + 2OH⁻(aq) + H₂(g) (1)",
               "(c) Sodium chloride / NaCl (1)",
               "(c) Neutralisation reaction (1)"
             ],
-            commonError: "Students sometimes state the indicator turns blue (pH ~9); a strong alkali like NaOH gives a purple/violet colour at pH 13–14.",
+            commonError: "Students sometimes give a low pH or a red indicator colour because hydrogen is given off. The hydrogen gas escapes; it is the OH⁻ ions that make the solution alkaline.",
             guideRef: "Group I — The Alkali Metals",
             difficulty: "core",
             hints: [
@@ -1557,9 +1588,9 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 4,
             modelAnswer: "(a) Chlorine: pale yellow-green gas. Bromine: red-brown (orange-brown) liquid. Iodine: grey-black solid (gives off a purple vapour).\n\n(b) Reactivity decreases down Group VII (Cl > Br > I).",
             markScheme: [
-              "(a) Chlorine: pale yellow-green / green gas (1)",
-              "(a) Bromine: red-brown / orange-brown liquid (1)",
-              "(a) Iodine: grey-black / dark solid (1)",
+              "(a) Chlorine: pale green / yellow-green / pale yellow gas (1)",
+              "(a) Bromine: brown / red-brown / orange-brown liquid (1)",
+              "(a) Iodine: dark grey / grey-black / black solid (1)",
               "(b) Reactivity decreases down the group (1)"
             ],
             commonError: "Students often muddle the states — remember the sequence gas, liquid, solid as you go down Cl, Br, I.",
@@ -1613,17 +1644,17 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 5,
             modelAnswer: "(a) Potassium chloride: no colour change (chlorine cannot displace chloride / cannot displace itself). Potassium bromide: the solution turns orange-brown as bromine is displaced. Potassium iodide: the solution turns dark brown as iodine is displaced.\n\n(b) With chlorine water, potassium chloride shows no reaction at all — it looks exactly the same as any non-reacting solution. Because there is no observable change, chlorine water alone gives no positive evidence to identify the chloride; it can only confirm chloride by elimination (the tube that does not react after the other two are identified).",
             markScheme: [
-              "(a) Potassium chloride (KCl): no colour change / no reaction (1)",
-              "(a) Potassium bromide (KBr): turns orange-brown as bromine is displaced (1)",
-              "(a) Potassium iodide (KI): turns dark brown as iodine is displaced (1)",
+              "(a) Potassium chloride (KCl): no reaction / no colour change / only the very pale green of the chlorine water (1)",
+              "(a) Potassium bromide (KBr): turns orange / yellow-orange / orange-brown (1)",
+              "(a) Potassium iodide (KI): turns brown / dark brown / orange-brown (1)",
               "(b) Potassium chloride gives no reaction and looks the same as any non-reacting solution (1)",
               "(b) No observable change is not positive evidence / can only be confirmed by elimination (1)"
             ],
-            commonError: "Students sometimes claim chlorine turns the chloride solution green; chlorine cannot displace chloride, so there is no colour change at all.",
+            commonError: "Students sometimes think a green tinge means a reaction with the chloride; it is only the pale colour of the chlorine water itself. Chlorine cannot displace itself, so nothing new forms.",
             guideRef: "Group VII — The Halogens",
             difficulty: "core",
             hints: [
-              "Chlorine displaces only halides LESS reactive than chlorine.",
+              "Chlorine displaces only halogens LESS reactive than chlorine.",
               "Which two of the three will react, and what colours appear?",
               "Think about what a 'no change' result can and cannot prove."
             ]
@@ -1653,14 +1684,14 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             id: "chem-periodic-bq2-06",
             question: "The reaction Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq) is a redox reaction.\n\n(a) Define oxidation and reduction in terms of electron transfer. [2]\n(b) State, with a reason, which species is oxidised and which is reduced in this reaction. [2]\n(c) Explain why iodine cannot displace chloride ions from a solution of sodium chloride. [2]",
             marks: 6,
-            modelAnswer: "(a) Oxidation is the loss of electrons; reduction is the gain of electrons.\n\n(b) The iodide ions (I⁻) are oxidised because they lose electrons (2I⁻ → I₂ + 2e⁻). The chlorine (Cl₂) is reduced because it gains electrons (Cl₂ + 2e⁻ → 2Cl⁻).\n\n(c) Iodine is less reactive than chlorine (reactivity decreases down Group VII), so iodine cannot take electrons from chloride ions. A halogen can only displace a halide that is LESS reactive than itself; since chlorine is more reactive than iodine, iodine cannot displace chloride.",
+            modelAnswer: "(a) Oxidation is the loss of electrons; reduction is the gain of electrons.\n\n(b) The iodide ions (I⁻) are oxidised because they lose electrons (2I⁻ → I₂ + 2e⁻). The chlorine (Cl₂) is reduced because it gains electrons (Cl₂ + 2e⁻ → 2Cl⁻).\n\n(c) Iodine is less reactive than chlorine (reactivity decreases down Group VII), so iodine cannot take electrons from chloride ions. A halogen can only displace a halogen that is LESS reactive than itself; since chlorine is more reactive than iodine, iodine cannot displace it.",
             markScheme: [
               "(a) Oxidation is the loss of electrons (1)",
               "(a) Reduction is the gain of electrons (1)",
               "(b) Iodide ions (I⁻) are oxidised because they lose electrons (1)",
               "(b) Chlorine (Cl₂) is reduced because it gains electrons (1)",
               "(c) Iodine is less reactive than chlorine (1)",
-              "(c) A halogen can only displace a less reactive halide / iodine cannot take electrons from chloride ions (1)"
+              "(c) so it cannot displace chlorine / cannot take electrons from chloride ions (1)"
             ],
             commonError: "Students mix up OIL RIG — remember Oxidation Is Loss, Reduction Is Gain of electrons.",
             guideRef: "Group VII — The Halogens",
@@ -1723,7 +1754,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             difficulty: "challenge",
             hints: [
               "Where is fluorine relative to chlorine, and how does reactivity change up the group?",
-              "A more reactive halogen displaces a less reactive halide.",
+              "A more reactive halogen displaces a less reactive halogen from its salt.",
               "Why would the most reactive halogen of all be hazardous?"
             ],
             strategy: "Extend group trends to an unfamiliar element"
@@ -1734,10 +1765,10 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 6,
             modelAnswer: "(a) Bromine gives an orange-brown vapour; iodine gives a purple (violet) vapour.\n\n(b) Both chlorine and iodine exist as simple diatomic molecules held together by weak intermolecular (van der Waals) forces. Iodine molecules have more electrons than chlorine molecules, so the intermolecular forces between iodine molecules are stronger. More energy is needed to separate iodine molecules, so iodine is a solid while chlorine, with weaker forces, is a gas.\n\n(c) A halide ion has a charge of 1−. It forms when a halogen atom gains one electron to complete its outer shell (e.g. Cl + e⁻ → Cl⁻).",
             markScheme: [
-              "(a) Bromine: orange-brown vapour (1)",
+              "(a) Bromine: orange-brown / red-brown / brown vapour (1)",
               "(a) Iodine: purple / violet vapour (1)",
-              "(b) Simple diatomic molecules held together by weak intermolecular forces (1)",
-              "(b) Iodine molecules have more electrons so stronger intermolecular forces / more energy needed to separate (1)",
+              "(b) Stronger intermolecular forces between iodine molecules, because they are larger / have more electrons (1)",
+              "(b) so more energy is needed to separate them; chlorine's weaker forces are already overcome at room temperature (1)",
               "(c) Charge is 1− (1)",
               "(c) Halogen atom gains one electron to complete its outer shell (1)"
             ],
@@ -1752,7 +1783,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq2-10",
-            question: "(Challenge) Bromine water is added to two solutions, P and Q. Solution P turns dark brown; solution Q shows no change. The solutions are potassium chloride and potassium iodide, in some order.\n\n(a) Identify solutions P and Q, justifying your choice. [3]\n(b) Write the ionic equation for the reaction that occurs in solution P. [2]\n(c) Explain why bromine water could not be used to confirm the identity of solution Q on its own, and suggest a reagent that would react with it. [2]",
+            question: "(Challenge) Bromine water is added to two solutions, P and Q. Solution P turns dark brown; solution Q does not react (it only takes on the orange colour of the bromine water). The solutions are potassium chloride and potassium iodide, in some order.\n\n(a) Identify solutions P and Q, justifying your choice. [3]\n(b) Write the ionic equation, including state symbols, for the reaction that occurs in solution P. [2]\n(c) Explain why bromine water could not be used to confirm the identity of solution Q on its own, and suggest a reagent that would react with it. [2]",
             marks: 7,
             modelAnswer: "(a) Solution P is potassium iodide (KI). Bromine is more reactive than iodine, so it displaces iodide ions to form iodine, which is dark brown. Solution Q is potassium chloride (KCl): bromine is less reactive than chlorine, so it cannot displace chloride, giving no change.\n\n(b) Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq).\n\n(c) Bromine water gives no reaction with KCl, so a 'no change' result cannot positively prove the solution is chloride — any non-reacting solution would look the same. Chlorine water would react with KI (but not KCl), so it does not help either; a better choice is to add silver nitrate solution (acidified with dilute nitric acid), which gives a white precipitate of silver chloride with chloride ions.",
             markScheme: [
@@ -1764,11 +1795,11 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "(c) No reaction / 'no change' cannot positively prove chloride is present (1)",
               "(c) Add acidified silver nitrate solution (gives white precipitate of silver chloride) (1)"
             ],
-            commonError: "Students often state that bromine 'turns KCl green'; bromine cannot react with chloride, so there is genuinely no change, which is why a different test is needed.",
+            commonError: "Students often state that bromine 'turns KCl green'; bromine is less reactive than chlorine, so there is no reaction and only the orange of the bromine water is seen. That is why a different test is needed.",
             guideRef: "Group VII — The Halogens",
             difficulty: "challenge",
             hints: [
-              "Which halide can bromine displace — the more reactive or the less reactive one?",
+              "Can bromine displace a more reactive halogen from its salt, or a less reactive one?",
               "Dark brown indicates iodine has been formed.",
               "Cancel the spectator K⁺ ions for the ionic equation.",
               "To test for chloride ions directly, recall the silver nitrate test."
@@ -1784,7 +1815,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
         questions: [
           {
             id: "chem-periodic-bq3-01",
-            question: "Helium, neon and argon are noble gases in Group 0.\n\n(a) State the electronic feature that all noble gases share. [1]\n(b) State, for each gas, one common use. [3]",
+            question: "Extension (part (b) is beyond 4CH1): Helium, neon and argon are noble gases in Group 0.\n\n(a) State the electronic feature that all noble gases share. [1]\n(b) State, for each gas, one common use. [3]",
             marks: 4,
             modelAnswer: "(a) They all have a full outer electron shell (helium has 2 electrons; neon and argon have 8 in their outer shell).\n\n(b) Helium: filling balloons/airships (or cooling superconducting magnets). Neon: electric discharge tubes (neon signs/lighting). Argon: filling (incandescent) light bulbs (or shielding gas in welding).",
             markScheme: [
@@ -1804,7 +1835,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             modelAnswer: "Noble gases have a full outer electron shell, which is a very stable arrangement. Because the outer shell is already complete, there is no energetic advantage in gaining, losing or sharing electrons. As a result they do not form ions and do not form covalent bonds under normal conditions, so they are chemically inert.",
             markScheme: [
               "Full / complete outer electron shell (1)",
-              "Stable arrangement, so no tendency to gain, lose or share electrons (1)",
+              "Very stable arrangement / no tendency or advantage in gaining, losing or sharing electrons (1)",
               "Therefore form no ions / no bonds / are unreactive (1)"
             ],
             commonError: "Students sometimes say noble gases 'have no electrons to give' — they DO have electrons, but a full shell means there is no tendency to transfer or share them.",
@@ -1813,7 +1844,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq3-03",
-            question: "Argon is used inside filament light bulbs instead of air.\n\n(a) Explain why air would be unsuitable. [2]\n(b) Explain why argon is suitable. [1]\n(c) Explain why a vacuum (no gas at all) is not normally used instead. [1]",
+            question: "Extension (part (c) is beyond 4CH1): Argon is used inside filament light bulbs instead of air.\n\n(a) Explain why air would be unsuitable. [2]\n(b) Explain why argon is suitable. [1]\n(c) Explain why a vacuum (no gas at all) is not normally used instead. [1]",
             marks: 4,
             modelAnswer: "(a) Air contains oxygen. The metal filament becomes very hot when the bulb is on; the oxygen in air would react with (oxidise) the hot filament, causing it to burn away quickly and the bulb to fail.\n\n(b) Argon is chemically inert (full outer shell), so it does not react with the hot filament; it provides an unreactive atmosphere that lets the filament glow without burning away.\n\n(c) In a vacuum the hot filament would evaporate (sublime) more quickly; the inert gas pressure reduces evaporation of the filament, prolonging its life.",
             markScheme: [
@@ -1853,17 +1884,17 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq3-05",
-            question: "Iron, copper and chromium are transition elements.\n\n(a) State four typical properties of transition elements, giving a specific named example for each. [8]\n(b) State one property of iron that is also shown by Group I metals. [1]",
+            question: "Extension (beyond 4CH1): Iron, copper and chromium are transition elements.\n\n(a) State four typical properties of transition elements, giving a specific named example for each. [8]\n(b) State one property of iron that is also shown by Group I metals. [1]",
             marks: 9,
             modelAnswer: "(a) 1. High melting point / high density: e.g. iron melts at 1538 °C (far above sodium's 98 °C). 2. Variable oxidation states: e.g. iron forms Fe²⁺ and Fe³⁺; copper forms Cu⁺ and Cu²⁺. 3. Coloured compounds: e.g. copper(II) sulfate solution is blue (Cu²⁺); iron(III) solutions are yellow-brown (Fe³⁺); manganate(VII) is purple (MnO₄⁻). 4. Catalytic activity: e.g. iron catalyses the Haber process; vanadium(V) oxide catalyses the Contact process; nickel catalyses the hydrogenation of oils.\n\n(b) Iron, like Group I metals, conducts electricity (and heat) and is a solid that forms positive ions.",
             markScheme: [
-              "(a) High melting point / high density (1)",
+              "(a) High melting point / high density / hard and strong (1)",
               "(a) Named example for high melting point/density (e.g. iron melts at 1538 °C) (1)",
-              "(a) Variable oxidation states / form ions with different charges (1)",
+              "(a) Variable oxidation states / form ions with different charges / any other correct property not already credited (1)",
               "(a) Named example for variable oxidation states (e.g. Fe²⁺ and Fe³⁺ / Cu⁺ and Cu²⁺) (1)",
-              "(a) Coloured compounds / coloured ions (1)",
+              "(a) Coloured compounds / coloured ions / any other correct property not already credited (1)",
               "(a) Named example for coloured compounds (e.g. copper(II) sulfate blue / Cu²⁺ blue / Fe³⁺ yellow-brown / MnO₄⁻ purple) (1)",
-              "(a) Catalytic activity / act as catalysts (1)",
+              "(a) Catalytic activity / act as catalysts / any other correct property not already credited (1)",
               "(a) Named example for catalyst (e.g. iron in Haber process / vanadium(V) oxide in Contact process / nickel in hydrogenation) (1)",
               "(b) Shared property: conducts electricity / conducts heat / forms positive ions / solid metal (1)"
             ],
@@ -1880,12 +1911,12 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             id: "chem-periodic-bq3-06",
             question: "Compare the transition metal iron with the Group I metal sodium.\n\n(a) Give two differences in physical properties. [2]\n(b) Give two differences in chemical behaviour. [2]\n(c) Explain why iron is far more useful than sodium for making the body of a car. [2]",
             marks: 6,
-            modelAnswer: "(a) Iron has a much higher melting point (1538 °C vs 98 °C) and is much harder/stronger and denser than sodium, which is soft enough to cut with a knife.\n\n(b) Iron forms more than one ion (Fe²⁺ and Fe³⁺) whereas sodium forms only Na⁺; iron is much less reactive than sodium (sodium reacts violently with water, iron only slowly); iron forms coloured compounds whereas sodium compounds are white.\n\n(c) Iron is hard, strong and has a high melting point, so it keeps its shape and strength as a structural material. It is also far less reactive than sodium, so it does not react dangerously with water or air. Sodium is too soft and far too reactive (it would react violently with rain/moisture), so it is unusable for a car body.",
+            modelAnswer: "(a) Iron has a much higher melting point (1538 °C vs 98 °C) and is much harder/stronger and denser than sodium, which is soft enough to cut with a knife.\n\n(b) Iron forms more than one ion (Fe²⁺ and Fe³⁺) whereas sodium forms only Na⁺; iron is much less reactive than sodium (sodium reacts vigorously with cold water; iron only rusts slowly); iron forms coloured compounds whereas sodium compounds are white.\n\n(c) Iron is hard, strong and has a high melting point, so it keeps its shape and strength as a structural material. It is also far less reactive than sodium, so it does not react dangerously with water or air. Sodium is too soft and far too reactive (it would react violently with rain/moisture), so it is unusable for a car body.",
             markScheme: [
-              "(a) Physical difference 1: iron has a much higher melting point than sodium (1)",
-              "(a) Physical difference 2: iron is harder / stronger / denser than soft sodium (1)",
-              "(b) Chemical difference 1: iron forms variable oxidation states (Fe²⁺ and Fe³⁺) vs sodium only Na⁺ / iron forms coloured compounds vs white (1)",
-              "(b) Chemical difference 2: iron is much less reactive than sodium (1)",
+              "(a) One physical difference: iron has a higher melting point / is harder / is stronger / is denser than sodium (1)",
+              "(a) A different physical difference: iron is harder / is stronger / is denser / has a higher melting point than sodium (1)",
+              "(b) One chemical difference: iron forms more than one ion (Fe²⁺ and Fe³⁺), sodium only Na⁺ / iron is much less reactive / iron compounds are coloured, sodium compounds are white (1)",
+              "(b) A different chemical difference: iron is much less reactive / iron forms more than one ion, sodium only Na⁺ / iron compounds are coloured, sodium compounds are white (1)",
               "(c) Iron is hard / strong / high melting point so it keeps its shape as a structural material (1)",
               "(c) Iron is much less reactive than sodium / sodium reacts violently with water and air (1)"
             ],
@@ -1900,9 +1931,9 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq3-07",
-            question: "Manganese(IV) oxide (MnO₂) catalyses the decomposition of hydrogen peroxide: 2H₂O₂(aq) → 2H₂O(l) + O₂(g).\n\n(a) State what is meant by a catalyst. [1]\n(b) A student uses 0.020 mol of hydrogen peroxide. Calculate the maximum volume of oxygen produced at RTP. (Molar gas volume = 24 000 cm³/mol.) [3]\n(c) Explain how you would show that the manganese(IV) oxide is acting as a catalyst and is not used up. [2]",
+            question: "Manganese(IV) oxide (MnO₂) catalyses the decomposition of hydrogen peroxide: 2H₂O₂(aq) → 2H₂O(l) + O₂(g).\n\n(a) State what is meant by a catalyst. [1]\n(b) A student uses 0.020 mol of hydrogen peroxide. Calculate the maximum volume of oxygen produced at RTP. (Molar gas volume = 24 000 cm³/mol.) [3]\n(c) Describe how you would show that the manganese(IV) oxide is not used up. [2]",
             marks: 6,
-            modelAnswer: "(a) A catalyst is a substance that increases the rate of a chemical reaction without being used up (chemically unchanged at the end).\n\n(b) From the equation, 2 mol H₂O₂ produce 1 mol O₂, so moles of O₂ = 0.020 / 2 = 0.010 mol. Volume of O₂ = moles × 24 000 = 0.010 × 24 000 = 240 cm³.\n\n(c) Weigh the manganese(IV) oxide before the reaction. After the reaction, filter it off, dry it and weigh it again. If its mass is unchanged (and it could be reused to speed up another batch), this shows it was not used up and was acting as a catalyst.",
+            modelAnswer: "(a) A catalyst is a substance that increases the rate of a chemical reaction without being used up (chemically unchanged at the end).\n\n(b) From the equation, 2 mol H₂O₂ produce 1 mol O₂, so moles of O₂ = 0.020 / 2 = 0.010 mol. Volume of O₂ = moles × 24 000 = 0.010 × 24 000 = 240 cm³.\n\n(c) Weigh the manganese(IV) oxide before the reaction. After the reaction, filter it off, dry it and weigh it again. If its mass is unchanged, it was not used up. (To show that it is a catalyst, you would also compare how fast oxygen forms with it and without it.)",
             markScheme: [
               "(a) Increases the rate of a reaction without being used up / chemically unchanged at the end (1)",
               "(b) Ratio H₂O₂ : O₂ = 2 : 1, so moles of O₂ = 0.020 / 2 = 0.010 mol (1)",
@@ -1944,7 +1975,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "(b) Copper(II) / Cu²⁺ (1)",
               "(c) Add sodium hydroxide solution (1)",
               "(c) Fe²⁺ forms a green precipitate / Fe(OH)₂ (1)",
-              "(c) Fe³⁺ forms a red-brown precipitate / Fe(OH)₃ (1)"
+              "(c) Fe³⁺ forms a brown / red-brown / orange-brown precipitate / Fe(OH)₃ (1)"
             ],
             commonError: "Students often accept 'blue = iron' because copper(II) blue is famous but they associate the colour with whatever metal is mentioned in the question; check the actual ion colours.",
             guideRef: "Transition Elements",
@@ -1958,7 +1989,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq3-09",
-            question: "Three industrial processes use transition-metal catalysts.\n\n(a) Name the catalyst used in the Haber process and write the equation for the reaction. [2]\n(b) Name the catalyst used in the Contact process. [1]\n(c) Name the catalyst used in the hydrogenation of vegetable oils and state the use of this process. [2]",
+            question: "Extension (beyond 4CH1): Three industrial processes use transition-metal catalysts.\n\n(a) Name the catalyst used in the Haber process and write the equation for the reaction. [2]\n(b) Name the catalyst used in the Contact process. [1]\n(c) Name the catalyst used in the hydrogenation of vegetable oils and state the use of this process. [2]",
             marks: 5,
             modelAnswer: "(a) The catalyst is iron (Fe). The reaction is N₂(g) + 3H₂(g) ⇌ 2NH₃(g).\n\n(b) The catalyst in the Contact process is vanadium(V) oxide (V₂O₅).\n\n(c) The catalyst is nickel (Ni). The process hardens liquid vegetable oils into solid fats, used to make margarine.",
             markScheme: [
@@ -1979,13 +2010,13 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq3-10",
-            question: "Zinc lies in the d-block of the periodic table but does not show all the typical properties of a transition element.\n\n(a) State two typical transition-element properties that zinc does NOT show. [2]\n(b) State one property zinc does share with other d-block metals. [1]\n(c) Explain why, for IGCSE, it is still useful to recognise zinc as a special case rather than a typical transition metal. [2]",
+            question: "Extension (beyond 4CH1): Zinc lies in the d-block of the periodic table but does not show all the typical properties of a transition element.\n\n(a) State two typical transition-element properties that zinc does NOT show. [2]\n(b) State one property zinc does share with other d-block metals. [1]\n(c) Explain why, for IGCSE, it is still useful to recognise zinc as a special case rather than a typical transition metal. [2]",
             marks: 5,
-            modelAnswer: "(a) Zinc does not show variable oxidation states (it forms only Zn²⁺) and does not form coloured compounds (its compounds are white/colourless).\n\n(b) Zinc shares properties such as being a fairly hard, dense metal with a relatively high melting point (or it has some catalytic uses), like other d-block metals.\n\n(c) Recognising zinc as a special case prevents the error of assuming every d-block metal must have variable oxidation states and coloured compounds. It shows that the 'typical' transition properties are general trends with exceptions, so each metal's actual behaviour should be checked rather than assumed.",
+            modelAnswer: "(a) Zinc does not show variable oxidation states (it forms only Zn²⁺) and does not form coloured compounds (its compounds are white/colourless).\n\n(b) Zinc is a fairly hard, dense metal that conducts heat and electricity, like other d-block metals. (Its melting point, 420 °C, is low for the d-block.)\n\n(c) Recognising zinc as a special case prevents the error of assuming every d-block metal must have variable oxidation states and coloured compounds. It shows that the 'typical' transition properties are general trends with exceptions, so each metal's actual behaviour should be checked rather than assumed.",
             markScheme: [
               "(a) Does not show variable oxidation states / forms only Zn²⁺ (1)",
               "(a) Does not form coloured compounds / compounds are white or colourless (1)",
-              "(b) Shared property: hard / dense / relatively high melting point / metallic (1)",
+              "(b) Shared property: hard / dense / conducts electricity or heat / forms a 2+ ion / metallic (1)",
               "(c) Prevents assuming every d-block metal has variable oxidation states and coloured compounds (1)",
               "(c) Typical properties are general trends with exceptions so actual behaviour must be checked (1)"
             ],
@@ -2011,26 +2042,26 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             id: "chem-periodic-bq4-01",
             question: "The elements of Period 3 are: Na, Mg, Al, Si, P, S, Cl, Ar.\n\n(a) Identify which of these are metals and which are non-metals. [2]\n(b) State how the metallic character changes across the period. [1]\n(c) State one physical property that is typical of the metals and one typical of the non-metals in this period. [2]",
             marks: 5,
-            modelAnswer: "(a) Metals: Na, Mg, Al (Si is often classed as a metalloid/semi-metal). Non-metals: (Si,) P, S, Cl, Ar.\n\n(b) Metallic character decreases (and non-metallic character increases) from left to right across the period.\n\n(c) A metal property: good electrical conductivity / shiny / forms positive ions. A non-metal property: poor electrical conductor (insulator) / dull / forms negative ions or covalent bonds.",
+            modelAnswer: "(a) Metals: Na, Mg, Al (Si is often classed as a metalloid/semi-metal). Non-metals: (Si,) P, S, Cl, Ar.\n\n(b) Metallic character decreases (and non-metallic character increases) from left to right across the period.\n\n(c) A metal property: good electrical conductivity / shiny / malleable. A non-metal property: poor electrical conductor (insulator) / dull / brittle when solid.",
             markScheme: [
               "(a) Metals: Na, Mg, Al (1)",
-              "(a) Non-metals: P, S, Cl, Ar (accept Si as metalloid / semi-metal) (1)",
+              "(a) Non-metals: P, S, Cl, Ar, with Si given as a non-metal or as a semi-metal / metalloid (1)",
               "(b) Metallic character decreases across the period from left to right (1)",
               "(c) Metal property: good electrical conductivity / shiny / malleable (1)",
               "(c) Non-metal property: poor electrical conductor / insulator / dull (1)"
             ],
-            commonError: "Students sometimes class silicon as a clear metal or non-metal; at IGCSE it is best described as a metalloid (semi-metal) with intermediate properties.",
+            commonError: "Students sometimes class silicon as a metal. Its oxide is acidic and it is only a semiconductor, so count it as a non-metal or a semi-metal (metalloid).",
             guideRef: "Trends Across a Period",
             difficulty: "warmup"
           },
           {
             id: "chem-periodic-bq4-02",
-            question: "Across Period 3 the character of the oxides changes.\n\n(a) Name the type of oxide formed by sodium, by aluminium and by sulfur. [3]\n(b) Aluminium oxide reacts with both hydrochloric acid and sodium hydroxide. What term describes this behaviour? [1]",
+            question: "Across Period 3 the character of the oxides changes.\n\n(a) Name the type of oxide formed by sodium, by magnesium and by sulfur. [3]\n(b) Extension (beyond 4CH1): aluminium oxide reacts with both hydrochloric acid and sodium hydroxide. What term describes this behaviour? [1]",
             marks: 4,
-            modelAnswer: "(a) Sodium oxide (Na₂O) is a basic oxide; aluminium oxide (Al₂O₃) is an amphoteric oxide; sulfur oxide (SO₃ or SO₂) is an acidic oxide.\n\n(b) Aluminium oxide is described as amphoteric (it reacts with both acids and bases).",
+            modelAnswer: "(a) Sodium oxide (Na₂O) and magnesium oxide (MgO) are basic oxides; sulfur oxide (SO₃ or SO₂) is an acidic oxide.\n\n(b) Aluminium oxide is described as amphoteric (it reacts with both acids and bases).",
             markScheme: [
               "(a) Sodium oxide (Na₂O) is a basic oxide (1)",
-              "(a) Aluminium oxide (Al₂O₃) is an amphoteric oxide (1)",
+              "(a) Magnesium oxide (MgO) is a basic oxide (1)",
               "(a) Sulfur oxide (SO₃ / SO₂) is an acidic oxide (1)",
               "(b) Amphoteric (1)"
             ],
@@ -2049,7 +2080,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
             marks: 6,
             modelAnswer: "(a) Na, Mg and Al are metals with metallic bonding. From Na to Al the number of delocalised (outer) electrons per atom increases (1, 2 then 3) and the ions become smaller with a higher charge, so the metallic bond becomes stronger. Stronger bonding needs more energy to break, so the melting point rises.\n\n(b) Silicon has a giant covalent (macromolecular) structure in which each atom is covalently bonded to four others in a continuous network. A very large amount of energy is needed to break the many strong covalent bonds, so the melting point is very high.\n\n(c) Phosphorus (P₄) and sulfur (S₈) exist as simple molecules. The atoms within each molecule are covalently bonded, but the molecules are held to each other only by weak intermolecular (van der Waals) forces. Only a little energy is needed to overcome these weak forces, so the melting points are much lower than silicon's.",
             markScheme: [
-              "(a) Metallic bonding with more delocalised electrons and smaller, higher-charged ions from Na to Al (1)",
+              "(a) From Na to Al: more delocalised electrons per atom / ions with a higher charge / smaller ions (1)",
               "(a) Stronger metallic bond needs more energy to break, so melting point rises (1)",
               "(b) Giant covalent / macromolecular structure with many strong covalent bonds (1)",
               "(b) Very large amount of energy needed to break the strong covalent bonds (1)",
@@ -2091,7 +2122,7 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq4-05",
-            question: "An unknown element E is in Period 3. The following clues are given: E is a solid that conducts electricity; its oxide reacts with both hydrochloric acid and sodium hydroxide; it forms a 3+ ion.\n\n(a) Identify element E and give its group. [2]\n(b) Explain how each clue points to your answer. [3]",
+            question: "Extension (part (b) uses amphoteric oxides, which are beyond 4CH1): An unknown element E is in Period 3. The following clues are given: E is a solid that conducts electricity; its oxide reacts with both hydrochloric acid and sodium hydroxide; it forms a 3+ ion.\n\n(a) Identify element E and give its group. [2]\n(b) Explain how each clue points to your answer. [3]",
             marks: 5,
             modelAnswer: "(a) Element E is aluminium (Al), in Group III.\n\n(b) 'Solid that conducts electricity' shows E is a metal. 'Oxide reacts with both acid and base' shows the oxide is amphoteric, which is characteristic of aluminium oxide. 'Forms a 3+ ion' shows E has 3 outer electrons, placing it in Group III. Together these clues uniquely identify aluminium.",
             markScheme: [
@@ -2204,8 +2235,8 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
               "(a) Sodium, magnesium and aluminium (Na, Mg, Al) are good conductors (1)",
               "(b) Metals have delocalised / free-moving outer electrons (1)",
               "(b) These mobile electrons move through the structure and carry charge (1)",
-              "(c) Sulfur and chlorine are simple molecular non-metals with no delocalised electrons or free-moving ions (1)",
-              "(c) No charged particles are free to move and carry current (1)"
+              "(c) Sulfur and chlorine are made of simple (neutral) molecules, with their outer electrons held in the molecules (1)",
+              "(c) so there are no delocalised electrons or ions free to move and carry the current (1)"
             ],
             commonError: "Students sometimes say non-metals 'do not have electrons'; they have electrons, but the electrons are not delocalised/free to move.",
             guideRef: "Trends Across a Period",
@@ -2218,16 +2249,16 @@ Note: **zinc (Zn)** is sometimes debated as a transition metal because it only f
           },
           {
             id: "chem-periodic-bq4-10",
-            question: "(Challenge) The table gives the melting points of four Period 3 elements: sodium 98 °C, aluminium 660 °C, silicon 1414 °C, sulfur 115 °C.\n\n(a) Explain why aluminium has a higher melting point than sodium. [2]\n(b) Explain why silicon has by far the highest melting point. [2]\n(c) Sulfur has a higher melting point than sodium even though sulfur is a non-metal. Explain how this is possible given that sulfur exists as simple molecules. [2]",
+            question: "(Challenge) Four Period 3 elements have these melting points: sodium 98 °C, aluminium 660 °C, silicon 1414 °C, sulfur 115 °C.\n\n(a) Explain why aluminium has a higher melting point than sodium. [2]\n(b) Explain why silicon has by far the highest melting point. [2]\n(c) Sulfur has a higher melting point than sodium even though sulfur is a non-metal. Explain how this is possible given that sulfur exists as simple molecules. [2]",
             marks: 6,
-            modelAnswer: "(a) Both are metals with metallic bonding. Aluminium provides 3 delocalised electrons per atom while sodium provides only 1, and the Al³⁺ ion is smaller and more highly charged than Na⁺. The metallic bond in aluminium is therefore much stronger, needing more energy to break, so aluminium has the higher melting point.\n\n(b) Silicon has a giant covalent (macromolecular) structure in which every atom is covalently bonded to four others. Melting requires breaking very many strong covalent bonds throughout the structure, which needs a huge amount of energy, so silicon's melting point is by far the highest.\n\n(c) Sulfur exists as S₈ molecules held together by weak intermolecular forces, but these S₈ molecules are quite large (each has eight sulfur atoms and many electrons). The intermolecular forces, although weak compared with covalent bonds, are stronger than for very small molecules, and are enough to give sulfur a melting point a little above that of sodium. The forces overcome on melting are still only the weak intermolecular forces, not covalent bonds.",
+            modelAnswer: "(a) Both are metals with metallic bonding. Aluminium provides 3 delocalised electrons per atom while sodium provides only 1, and the Al³⁺ ion is smaller and more highly charged than Na⁺. The metallic bond in aluminium is therefore much stronger, needing more energy to break, so aluminium has the higher melting point.\n\n(b) Silicon has a giant covalent (macromolecular) structure in which every atom is covalently bonded to four others. Melting requires breaking very many strong covalent bonds throughout the structure, which needs a huge amount of energy, so silicon's melting point is by far the highest.\n\n(c) Sulfur exists as S₈ molecules held together by weak intermolecular forces, but these S₈ molecules are quite large (each has eight sulfur atoms and many electrons). The intermolecular forces, although weak compared with covalent bonds, are stronger than for very small molecules, and sodium's metallic bonding is weak for a metal (large 1+ ions and only one delocalised electron per atom), so sulfur's melting point ends up a little above that of sodium. The forces overcome on melting are still only the weak intermolecular forces, not covalent bonds.",
             markScheme: [
-              "(a) Aluminium provides 3 delocalised electrons per atom and has smaller, higher-charged Al³⁺ ions than Na⁺ (1)",
+              "(a) Aluminium has more delocalised electrons per atom (3, not 1) / its ions have a higher charge (3+, not 1+) and are smaller (1)",
               "(a) Metallic bond in aluminium is stronger and needs more energy to break (1)",
               "(b) Silicon has a giant covalent / macromolecular structure with many strong covalent bonds (1)",
               "(b) Huge amount of energy is needed to break the strong covalent bonds (1)",
               "(c) Sulfur forms relatively large S₈ molecules with many electrons, giving stronger intermolecular forces than small molecules (1)",
-              "(c) Only weak intermolecular forces (not covalent bonds) are overcome on melting (1)"
+              "(c) Sodium's metallic bonding is weak for a metal (large 1+ ions, one delocalised electron per atom) / only intermolecular forces, not covalent bonds, are overcome when sulfur melts (1)"
             ],
             commonError: "For (c) students may claim sulfur has strong covalent bonds broken on melting; only the weak intermolecular forces between S₈ molecules are overcome, not the covalent S–S bonds within them.",
             guideRef: "Trends Across a Period",

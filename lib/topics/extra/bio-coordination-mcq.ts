@@ -866,7 +866,7 @@ const extraPapers: Paper<MCQ>[] = [
     id: "bio-coordination-bankmcq-5",
     title: "Question Bank — MCQ Paper 5",
     description:
-      "Excretion in plants and humans, kidney nephron function, ADH osmoregulation, and Triple hormones (2.70–2.79B, 2.94–2.95B).",
+      "Excretion in plants and humans, kidney nephron function, ADH osmoregulation, and hormones (2.70–2.79B, 2.94–2.95B; only the B points are Triple).",
     questions: [
       {
         id: "bio-coordination-bm5-01",
@@ -887,7 +887,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Did undigested plant fibre ever cross the gut wall into body cells?",
         ],
         strategy: "Excretion = metabolic waste from cells; Egestion = undigested food from gut",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-02",
@@ -908,7 +908,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Through which microscopic leaf pores do both gases diffuse out?",
         ],
         strategy: "Link plant waste gases directly to photosynthesis (O₂) and respiration (CO₂)",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-03",
@@ -929,7 +929,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Remember that healthy kidneys do not excrete glucose or plasma proteins.",
         ],
         strategy: "Audit each of the three organs: lungs, kidneys, skin",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-04",
@@ -950,7 +950,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Eliminate any pathway containing renal arteries or veins, which carry blood rather than urine.",
         ],
         strategy: "UreTER = To bladder; UreTHRA = THRough and out",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-05",
@@ -960,18 +960,18 @@ const extraPapers: Paper<MCQ>[] = [
           "It has a higher urea concentration and a higher oxygen concentration",
           "It has zero glucose, zero plasma protein, and a higher urea concentration",
           "It has a higher plasma protein concentration because proteins are made in the nephron",
-          "It has a much lower urea concentration and a lower oxygen concentration",
+          "It has a lower urea concentration and a lower oxygen concentration",
         ],
         answerIndex: 3,
         explanation:
-          "The renal artery delivers oxygenated blood high in urea to the kidney. After nephrons remove urea into urine and kidney cells use oxygen for aerobic respiration (especially active transport in the PCT), blood leaving in the renal vein has much less urea and less oxygen, while keeping its glucose and plasma proteins. A frequent trap is thinking the renal vein has zero glucose, forgetting that 100% of filtered glucose is reabsorbed back into the blood.",
+          "The renal artery delivers oxygenated blood high in urea to the kidney. After nephrons remove urea into urine and kidney cells use oxygen for aerobic respiration (especially active transport in the PCT), blood leaving in the renal vein has less urea and less oxygen, while keeping its glucose and plasma proteins. A frequent trap is thinking the renal vein has zero glucose, forgetting that 100% of filtered glucose is reabsorbed back into the blood.",
         difficulty: "core",
         hints: [
           "What waste substance do the kidneys remove from the incoming blood?",
           "Do living kidney cells consume oxygen or produce oxygen during aerobic respiration?",
         ],
-        strategy: "Compare renal artery (in: high O₂, high urea) vs renal vein (out: lower O₂, low urea)",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        strategy: "Compare renal artery (in: more O₂, more urea) vs renal vein (out: less O₂, less urea)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-06",
@@ -992,7 +992,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Remember 'Afferent = Arriving' and 'Efferent = Exiting'.",
         ],
         strategy: "Wide incoming (afferent) + narrow outgoing (efferent) → high hydrostatic pressure",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-07",
@@ -1013,7 +1013,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Does ultrafiltration sort substances by chemical usefulness or by molecular size?",
         ],
         strategy: "Ultrafiltration separates strictly by molecular size under high pressure",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-08",
@@ -1034,7 +1034,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which transport process in the PCT requires cellular energy to reclaim 100% of glucose?",
         ],
         strategy: "Many mitochondria → high ATP demand → active transport in PCT",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-09",
@@ -1055,7 +1055,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Does an untreated Type 1 diabetic have too much insulin or too little?",
         ],
         strategy: "High blood glucose → high filtrate glucose → exceeds PCT active transport capacity → glucose in urine",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-10",
@@ -1076,7 +1076,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which nephron region sets up the salty medulla environment that drives this osmosis?",
         ],
         strategy: "Match nephron regions: Glomerulus = filter; PCT = glucose; Loop of Henle = salty medulla; Collecting duct = ADH water control",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-11",
@@ -1097,7 +1097,7 @@ const extraPapers: Paper<MCQ>[] = [
           "After drinking 1.5 dm³ of excess water, does the body need to save water or get rid of excess water?",
         ],
         strategy: "Over-hydrated → LESS ADH → LESS permeable collecting duct → LESS water reabsorbed → large dilute urine",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-12",
@@ -1118,7 +1118,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Do human red blood cells have a rigid cellulose cell wall to stop them bursting?",
         ],
         strategy: "Osmoregulation protects wall-less animal cells from osmotic lysis or crenation",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-13",
@@ -1139,7 +1139,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which final section of the nephron changes its water permeability in response to ADH?",
         ],
         strategy: "Chain of command: Hypothalamus (detects) → Pituitary (secretes ADH) → Collecting duct (responds)",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-14",
@@ -1160,7 +1160,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Does the body now want to save more water (more ADH) or excrete more water (less ADH)?",
         ],
         strategy: "Salty meal = low blood water potential → MORE ADH → more water reabsorbed → small concentrated urine",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-15",
@@ -1181,7 +1181,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Only waste and excess substances should remain in final urine.",
         ],
         strategy: "Healthy urine = water + urea + excess ions (zero glucose, zero protein)",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-16",
@@ -1202,7 +1202,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which ovarian hormone starts rising as the follicle develops?",
         ],
         strategy: "FSH (pituitary) → matures follicle + stimulates oestrogen",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-17",
@@ -1223,7 +1223,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which pituitary hormone peaks sharply at day 14 to release the egg?",
         ],
         strategy: "Oestrogen: repairs uterus, inhibits FSH, stimulates LH surge",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-18",
@@ -1244,7 +1244,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which temporary ovarian structure forms after ovulation, and which organ takes over during pregnancy?",
         ],
         strategy: "Oestrogen repairs lining; Progesterone (corpus luteum/placenta) maintains lining",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-19",
@@ -1265,7 +1265,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Which nephron structure is normally responsible for keeping blood cells and large proteins out of the filtrate?",
         ],
         strategy: "Diagnose nephron fault by matching leaked substance to the barrier that normally stops it",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm5-20",
@@ -1286,7 +1286,7 @@ const extraPapers: Paper<MCQ>[] = [
           "How can a solution become 60 times more concentrated without adding any extra solute?",
         ],
         strategy: "Water removal shrinks volume → remaining solute concentration rises sharply",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
     ],
   },
@@ -1652,7 +1652,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Identify the waste gas produced in excess during each time of day.",
         ],
         strategy: "Midday (photosynthesis > respiration) → net O₂ out; Midnight (respiration only) → CO₂ out",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm6-18",
@@ -1673,7 +1673,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Remember that HIGH ADH causes MORE water reabsorption, leaving a SMALLER volume of darker urine.",
         ],
         strategy: "Simplify volume ratio first, then match small dark urine → HIGH ADH",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm6-19",
@@ -1694,7 +1694,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Do not confuse ADH deficiency (water reabsorption failure) with insulin deficiency (blood glucose control).",
         ],
         strategy: "Zero ADH → impermeable collecting duct → minimal water reabsorption → huge dilute urine",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
       {
         id: "bio-coordination-bm6-20",
@@ -1715,7 +1715,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Remember that progesterone rises AFTER ovulation (from the corpus luteum), not before.",
         ],
         strategy: "Timeline: FSH → follicle + oestrogen → lining repaired + FSH inhibited + LH surge → ovulation",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       },
     ],
   },

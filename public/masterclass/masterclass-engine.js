@@ -66,6 +66,11 @@
     if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw || 1.5; ctx.stroke(); }
   }
 
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(x, y, w, h, r); else ctx.rect(x, y, w, h);
+  }
+
   function drawCoordinationHoloBoard(ctx, demo, t) {
     const bx = 468, by = 44, bw = 772, bh = 492;
     ctx.save();
@@ -1179,7 +1184,7 @@
       boardHeader(ctx, "NITROGEN CYCLE, EUTROPHICATION & GM BIOTECH (4.1–5.20B)", "10% Trophic Pyramid · 4 Nitrogen Bacteria · Cooled Fermenter · Restriction + Ligase", "#34d399");
       // Left: Biomass Pyramid + 10% Rule
       fillStrokeRR(ctx, 28, 76, 232, 224, 14, "#131d3b", "#4ade80", 2);
-      ctx.fillStyle = "#4ade80"; ctx.font = "900 13px Inter, sans-serif"; ctx.fillText("BIOMASS PYRAMID (10%)", 46, 102);
+      ctx.fillStyle = "#4ade80"; ctx.font = "900 13px Inter, sans-serif"; ctx.fillText("ENERGY PYRAMID (10%)", 46, 102);
       [[180, 242, "Producers (10,000 kJ)", "#16a34a"], [126, 198, "1° Consumers (1,000)", "#22c55e"], [76, 154, "2° (100)", "#84cc16"], [36, 114, "3°(10)", "#facc15"]].forEach(function(b) {
         fillStrokeRR(ctx, 144 - b[0] / 2, b[1], b[0], 36, 6, b[3], "#090d16", 2);
       });
@@ -2547,6 +2552,7 @@
     ctx.fillRect(40, 102, 584, 382);
     ctx.translate(40 - 468 * scaleX, 102 - 44 * scaleY);
     ctx.scale(scaleX, scaleY);
+    ctx.textAlign = "left"; // the cue counter above leaves it on "center", which pushed the board's labels off the left edge
     const phaseMap = ["overview", "mechanism", "graph", "application"];
     const phase = ch.phase || phaseMap[chIdx % phaseMap.length];
     try { drawCustomTopicBoard(ctx, DATA.id, phase, t); } catch (e) {}
@@ -2633,7 +2639,7 @@
         return `<div class="think-card open" style="cursor:default;">
           <span class="badge-tag">💡 Memory Hook · ${escHtml(h.label)}</span>
           <div class="think-q">${escHtml(h.hook)}</div>
-          <div class="think-ans" style="display:block;">${escHtml(h.detail)}</div>
+          <div class="think-ans" style="display:block;">${escHtml(h.detail).replace(/&lt;(\/?)(strong|em)&gt;/g, "<$1$2>")}</div>
         </div>`;
       });
       mg.innerHTML = hooks.concat(myths).join("");

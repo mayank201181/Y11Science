@@ -30,52 +30,80 @@ export const physThermal: Topic = {
   <!-- Solid box -->
   <rect x="8" y="30" width="90" height="90" rx="4" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="53" y="22" text-anchor="middle" fill="#38bdf8" font-size="11" font-family="sans-serif">SOLID</text>
-  <!-- Solid particles in lattice -->
-  <circle cx="24" cy="46" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="48" cy="46" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="72" cy="46" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="24" cy="70" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="48" cy="70" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="72" cy="70" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="24" cy="94" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="48" cy="94" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="72" cy="94" r="8" fill="#38bdf8" opacity="0.85"/>
+  <!-- Solid particles in lattice: touching, regular rows -->
+  <circle cx="21" cy="47" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="47" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="47" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="47" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="47" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="63" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="63" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="63" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="63" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="63" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="79" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="79" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="79" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="79" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="79" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="95" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="95" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="95" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="95" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="95" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="111" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="111" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="111" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="111" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="111" r="8" fill="#38bdf8" opacity="0.85"/>
   <text x="53" y="135" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">Regular lattice</text>
   <text x="53" y="148" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">vibrate only</text>
   <!-- Liquid box -->
   <rect x="113" y="30" width="90" height="90" rx="4" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <text x="158" y="22" text-anchor="middle" fill="#34d399" font-size="11" font-family="sans-serif">LIQUID</text>
-  <!-- Liquid particles random close -->
-  <circle cx="128" cy="44" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="152" cy="50" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="174" cy="42" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="133" cy="68" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="158" cy="72" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="178" cy="65" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="125" cy="92" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="149" cy="96" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="172" cy="90" r="8" fill="#34d399" opacity="0.85"/>
+  <!-- Liquid particles: same size, irregular, mostly touching -->
+  <circle cx="142.9" cy="46.5" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="180.8" cy="50.1" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="129.8" cy="56" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="158.6" cy="56.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="193.4" cy="60.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="143.5" cy="64.8" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="172.4" cy="64.9" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="122" cy="70.2" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="157.9" cy="72.5" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="185.5" cy="74.5" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="135.6" cy="79" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="170.4" cy="82.9" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="149.9" cy="86.7" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="193.7" cy="88.5" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="123.7" cy="90" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="162.4" cy="97" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="180.4" cy="97.8" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="137.6" cy="98.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="127.6" cy="111" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="154.2" cy="111" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="171.1" cy="111" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="190.5" cy="111" r="8" fill="#34d399" opacity="0.85"/>
   <text x="158" y="135" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">Random, close</text>
   <text x="158" y="148" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">slide past each other</text>
   <!-- Gas box -->
   <rect x="218" y="30" width="90" height="90" rx="4" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
   <text x="263" y="22" text-anchor="middle" fill="#a78bfa" font-size="11" font-family="sans-serif">GAS</text>
-  <!-- Gas particles sparse with arrows -->
-  <circle cx="232" cy="42" r="5" fill="#a78bfa" opacity="0.85"/>
-  <line x1="237" y1="38" x2="248" y2="32" stroke="#a78bfa" stroke-width="1" marker-end="url(#arr)"/>
-  <circle cx="268" cy="55" r="5" fill="#a78bfa" opacity="0.85"/>
-  <line x1="263" y1="52" x2="252" y2="44" stroke="#a78bfa" stroke-width="1"/>
-  <circle cx="292" cy="40" r="5" fill="#a78bfa" opacity="0.85"/>
-  <line x1="292" y1="45" x2="290" y2="58" stroke="#a78bfa" stroke-width="1"/>
-  <circle cx="240" cy="85" r="5" fill="#a78bfa" opacity="0.85"/>
-  <line x1="244" y1="81" x2="256" y2="74" stroke="#a78bfa" stroke-width="1"/>
-  <circle cx="280" cy="80" r="5" fill="#a78bfa" opacity="0.85"/>
-  <line x1="285" y1="78" x2="296" y2="70" stroke="#a78bfa" stroke-width="1"/>
-  <circle cx="258" cy="108" r="5" fill="#a78bfa" opacity="0.85"/>
+  <!-- Gas particles: same size, far apart, arrows show random directions -->
+  <circle cx="234" cy="52" r="8" fill="#a78bfa" opacity="0.85"/>
+  <path d="M240.7 46.3 L252.2 36.7 M250.5 40.9 L252.2 36.7 L247.8 37.6" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+  <circle cx="287" cy="45" r="8" fill="#a78bfa" opacity="0.85"/>
+  <path d="M285.8 53.7 L283.7 68.6 M282.1 64.3 L283.7 68.6 L286.3 64.9" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+  <circle cx="261" cy="81" r="8" fill="#a78bfa" opacity="0.85"/>
+  <path d="M252.8 77.7 L238.9 72.1 M243.4 71.6 L238.9 72.1 L241.8 75.5" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+  <circle cx="233" cy="107" r="8" fill="#a78bfa" opacity="0.85"/>
+  <path d="M241.4 104.3 L255.6 99.6 M252.5 102.9 L255.6 99.6 L251.2 98.9" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+  <circle cx="293" cy="105" r="8" fill="#a78bfa" opacity="0.85"/>
+  <path d="M292.2 96.2 L290.9 81.3 M293.4 85.1 L290.9 81.3 L289.2 85.4" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
   <text x="263" y="135" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">Widely spaced</text>
   <text x="263" y="148" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">rapid random motion</text>
   <!-- Legend -->
-  <text x="160" y="190" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">Particle sizes and separations are schematic only</text>
+  <text x="160" y="190" text-anchor="middle" fill="#b7bce0" font-size="9" font-family="sans-serif">Same particles in each state. Real gas particles are even further apart.</text>
 </svg>`
         }
       ],
@@ -100,9 +128,11 @@ export const physThermal: Topic = {
 
 **Internal energy** is the total energy stored by all the particles in a substance. It is the sum of their kinetic energies (random motion) and potential energies (arising from the forces between particles). Heating a substance increases internal energy either by raising temperature (faster particles) or by separating particles against intermolecular forces (as during melting or boiling — temperature stays constant while potential energy increases).
 
+*(Edexcel 4PH1 Exam Note: thermal expansion of solids and its uses, such as bimetallic strips and rail gaps, are not in the 4PH1 specification, so this part is extension. You do need to know that a heated fluid expands and becomes less dense, because that causes convection.)*
+
 **Thermal expansion** occurs because raising the temperature increases the average speed of vibration of particles, which increases the average separation between them. As a result, the substance occupies more volume.
 
-- Gases expand most on heating (particles are already far apart and the increased pressure forces them further apart).
+- Gases expand most on heating (the particles are far apart with negligible forces between them, so almost nothing resists them moving further apart).
 - Liquids expand more than solids (less strong bonding allows greater increase in separation).
 - Solids expand least (strong lattice bonds resist separation).
 
@@ -110,7 +140,7 @@ export const physThermal: Topic = {
 - Gaps in railway tracks and concrete roads allow for thermal expansion.
 - Bimetallic strips (two metals bonded, different expansion rates) bend on heating — used in thermostats and fire alarms.
 - Liquid-in-glass thermometers rely on liquid expansion along a calibrated tube.
-- Overhead electrical cables are strung with slack for summer expansion.`,
+- Overhead electrical cables are hung with some slack, because they contract in cold weather and could snap if they were strung tight.`,
       keyPoints: [
         "Temperature measures average kinetic energy of particles; it is NOT the same as internal energy.",
         "Internal energy = sum of kinetic energies + potential energies of all particles.",
@@ -119,10 +149,10 @@ export const physThermal: Topic = {
         "Bimetallic strips exploit differential expansion of two metals bonded together."
       ],
       discovery: {
-        problem: "Two identical glass bottles are filled with air at room temperature. One is then placed in hot water. After a minute, a balloon is stretched over the neck of the hot bottle. Predict what happens to the balloon, and explain why using the kinetic model.",
+        problem: "A balloon is stretched over the neck of a glass bottle of air at room temperature. The bottle is then stood in hot water for a few minutes. Predict what happens to the balloon, and explain why using the kinetic model.",
         idea: "The balloon inflates slightly. Heating the air inside increases the average speed of the gas molecules. They collide with the bottle walls and balloon with greater force and frequency, increasing pressure. The increased pressure pushes the balloon outward until a new equilibrium is reached at a larger volume."
       },
-      whyItWorks: "At constant pressure, a gas at higher temperature has faster-moving molecules. To maintain the same collision rate per unit area (constant pressure), the molecules must spread out — i.e. the volume increases. This is the molecular basis of Charles's Law (V proportional to T at constant p), itself a consequence of the kinetic theory.",
+      whyItWorks: "At constant pressure, a gas at higher temperature has faster-moving molecules. Each collision with the wall is therefore harder, so for the pressure to stay constant there must be fewer collisions per second on each unit area: the molecules must spread out — i.e. the volume increases. This is the molecular basis of Charles's Law (V proportional to T at constant p), itself a consequence of the kinetic theory.",
       thinkDeeper: "In a solid, particles vibrate asymmetrically in their potential energy wells: it costs more energy to push two particles together than to pull them apart. This asymmetry means the average position shifts outward as energy increases — that is the microscopic origin of thermal expansion in solids.",
       strategies: ["link macroscopic observation to particle-level explanation", "identify what is constant vs what changes"]
     },
@@ -170,13 +200,13 @@ p₂ = p₁ × T₂ / T₁ = (1.0 × 10⁵) × 600 / 300 = **2.0 × 10⁵ Pa**`,
   <line x1="50" y1="170" x2="300" y2="170" stroke="#b7bce0" stroke-width="1.5"/>
   <!-- Axis labels -->
   <text x="26" y="100" fill="#b7bce0" font-size="11" font-family="sans-serif" transform="rotate(-90 26 100)">Pressure p / Pa</text>
-  <text x="175" y="193" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif">Volume V / m3</text>
+  <text x="175" y="193" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif">Volume V / m³</text>
   <!-- Hyperbola pV = constant: points (V, p) proportional to (1/V) -->
   <!-- Using scaled coords: x = 50 + V*220, y = 170 - p*130, with V in [0.1,1.0] p=1/V -->
-  <polyline points="72,22 80,30 90,40 103,54 120,70 140,88 165,108 192,128 220,144 250,156 280,163" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <polyline points="87.5,26 90,35 93,44.4 97,55.1 102,66.2 108,76.9 115,86.9 123,96 132,104.1 143,111.9 156,119.1 172,125.7 190,131.4 210,136.2 232,140.3 256,143.8 275,146 290,147.5" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
   <!-- Labels on curve -->
-  <text x="78" y="18" fill="#fbbf24" font-size="9" font-family="sans-serif">High p, low V</text>
-  <text x="220" y="158" fill="#fbbf24" font-size="9" font-family="sans-serif">Low p, high V</text>
+  <text x="96" y="33" fill="#fbbf24" font-size="9" font-family="sans-serif">High p, low V</text>
+  <text x="236" y="133" fill="#fbbf24" font-size="9" font-family="sans-serif">Low p, high V</text>
   <!-- pV label -->
   <text x="160" y="50" fill="#fbbf24" font-size="10" font-family="sans-serif">pV = constant</text>
   <!-- tick marks -->
@@ -197,13 +227,15 @@ p₂ = p₁ × T₂ / T₁ = (1.0 × 10⁵) × 600 / 300 = **2.0 × 10⁵ Pa**`,
         "Always convert temperatures to kelvin (K = °C + 273) for pressure–temperature calculations.",
         "Absolute zero = −273 °C = 0 K: minimum particle kinetic energy, zero gas pressure."
       ],
-      whyItWorks: "For an ideal gas at constant temperature, the average kinetic energy of each molecule is fixed. Halving the volume halves the mean free path between wall collisions, so each molecule hits the walls twice as often. With twice the collision rate, pressure doubles — hence p is inversely proportional to V.",
+      whyItWorks: "For an ideal gas at constant temperature, the average kinetic energy of each molecule is fixed. Halving the volume packs twice as many molecules into each cubic metre (each has less far to travel between walls), so every part of the wall is hit twice as often. With twice the collision rate, pressure doubles — hence p is inversely proportional to V.",
       strategies: ["identify what is constant", "set up ratio equation", "unit check before substituting"]
     },
 
     {
       heading: "Temperature, Thermometers and Thermometric Properties",
-      body: `To measure temperature we need a physical property that changes **steadily and reproducibly** with temperature. Such a property is called a **thermometric property**. Common examples are:
+      body: `*(Edexcel 4PH1 Exam Note: types of thermometer, fixed points and thermometric properties are not in the 4PH1 specification, so this section and its questions are non-examined extension.)*
+
+To measure temperature we need a physical property that changes **steadily and reproducibly** with temperature. Such a property is called a **thermometric property**. Common examples are:
 
 - the **volume of a liquid** (mercury or coloured alcohol in a glass thermometer);
 - the **resistance of a wire** or a **thermistor** (used in digital and electronic thermometers);
@@ -237,11 +269,11 @@ A **thermistor** has a resistance that falls sharply as temperature rises, makin
   <rect x="156" y="90" width="8" height="78" fill="#fb7185"/>
   <!-- steam point mark -->
   <line x1="130" y1="40" x2="150" y2="40" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="124" y="44" text-anchor="end" fill="#38bdf8" font-size="10" font-family="sans-serif">100 C</text>
+  <text x="124" y="44" text-anchor="end" fill="#38bdf8" font-size="10" font-family="sans-serif">100 °C</text>
   <text x="175" y="44" fill="#b7bce0" font-size="8" font-family="sans-serif">steam point (upper)</text>
   <!-- ice point mark -->
   <line x1="130" y1="146" x2="150" y2="146" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="124" y="150" text-anchor="end" fill="#38bdf8" font-size="10" font-family="sans-serif">0 C</text>
+  <text x="124" y="150" text-anchor="end" fill="#38bdf8" font-size="10" font-family="sans-serif">0 °C</text>
   <text x="175" y="150" fill="#b7bce0" font-size="8" font-family="sans-serif">ice point (lower)</text>
   <!-- equal divisions -->
   <line x1="138" y1="67" x2="150" y2="67" stroke="#b7bce0" stroke-width="0.8"/>
@@ -261,7 +293,7 @@ A **thermistor** has a resistance that falls sharply as temperature rises, makin
         "Thermocouples suit very high temperatures; thermistors suit sensitive electronic measurement."
       ],
       discovery: {
-        problem: "You are given an unmarked capillary tube of alcohol that rises with temperature, but no scale. Using only melting ice and boiling water, how could you turn it into a working Celsius thermometer?",
+        problem: "You are given an unmarked capillary tube of mercury that rises with temperature, but no scale. Using only melting ice and boiling water, how could you turn it into a working Celsius thermometer?",
         idea: "Mark the liquid level in pure melting ice as 0 °C (lower fixed point) and the level in steam above boiling water as 100 °C (upper fixed point). Divide the distance between the two marks into 100 equal parts. Any other temperature is then read off by comparing the liquid level against this calibrated scale."
       },
       whyItWorks: "A property is only useful for a thermometer if it changes in a single-valued, repeatable way with temperature. If the change were not reproducible, the same reading could correspond to different temperatures; if it were not reasonably linear, the scale divisions would be uneven and harder to read accurately.",
@@ -280,7 +312,7 @@ where E = energy transferred (J), m = mass (kg), c = specific heat capacity (J k
 
 Water has a very high specific heat capacity (4200 J kg⁻¹ K⁻¹), which is why it is used as a coolant in car engines and why coastal climates are mild.
 
-**Measuring the specific heat capacity of a metal block (experiment).** Take a metal block of known mass m with two holes drilled in it — one for an electric **immersion heater**, one for a thermometer. Insulate the block (e.g. wrap in cloth) to reduce energy loss. Record the start temperature, switch on the heater for a measured time t, and read the highest temperature reached (ΔT). The electrical energy supplied is E = power × time = P × t (or E = VIt from the voltmeter and ammeter readings). Then:
+**Measuring the specific heat capacity of a metal block (experiment).** Take a metal block of known mass m with two holes drilled in it — one for an electric **immersion heater**, one for a thermometer. Insulate the block (e.g. wrap in cloth) to reduce energy loss. Record the start temperature, switch on the heater for a measured time t, and read the highest temperature reached. ΔT is the highest temperature minus the start temperature. The electrical energy supplied is E = power × time = P × t (or E = VIt from the voltmeter and ammeter readings). Then:
 
 > **c = E / (mΔT) = Pt / (mΔT)**
 
@@ -333,21 +365,21 @@ Total E = E₁ + E₂ = **8.36 × 10⁴ J**
   <text x="20" y="100" fill="#b7bce0" font-size="10" font-family="sans-serif" transform="rotate(-90 20 100)">Temperature</text>
   <text x="174" y="192" text-anchor="middle" fill="#b7bce0" font-size="10" font-family="sans-serif">Time (energy supplied at constant rate)</text>
   <!-- Curve: solid warming, melt plateau, liquid warming, boil plateau, gas warming -->
-  <polyline points="42,150 80,120 140,120 190,72 250,72 300,40" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <polyline points="42,150 62,120 92,120 126,72 266,72 300,44" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
   <!-- plateau dashed guide lines -->
-  <line x1="42" y1="120" x2="80" y2="120" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>
-  <line x1="42" y1="72" x2="190" y2="72" stroke="#fb7185" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="42" y1="120" x2="62" y2="120" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="42" y1="72" x2="126" y2="72" stroke="#fb7185" stroke-width="1" stroke-dasharray="3,2"/>
   <text x="38" y="123" text-anchor="end" fill="#34d399" font-size="8" font-family="sans-serif">m.p.</text>
   <text x="38" y="75" text-anchor="end" fill="#fb7185" font-size="8" font-family="sans-serif">b.p.</text>
   <!-- region labels -->
-  <text x="60" y="165" text-anchor="middle" fill="#b7bce0" font-size="7" font-family="sans-serif">solid</text>
-  <text x="110" y="113" text-anchor="middle" fill="#34d399" font-size="7" font-family="sans-serif">melting</text>
-  <text x="165" y="100" text-anchor="middle" fill="#b7bce0" font-size="7" font-family="sans-serif">liquid</text>
-  <text x="220" y="65" text-anchor="middle" fill="#fb7185" font-size="7" font-family="sans-serif">boiling</text>
-  <text x="285" y="33" text-anchor="middle" fill="#b7bce0" font-size="7" font-family="sans-serif">gas</text>
+  <text x="66" y="148" text-anchor="middle" fill="#b7bce0" font-size="7" font-family="sans-serif">solid</text>
+  <text x="77" y="113" text-anchor="middle" fill="#34d399" font-size="7" font-family="sans-serif">melting</text>
+  <text x="124" y="101" text-anchor="middle" fill="#b7bce0" font-size="7" font-family="sans-serif">liquid</text>
+  <text x="196" y="65" text-anchor="middle" fill="#fb7185" font-size="7" font-family="sans-serif">boiling</text>
+  <text x="288" y="37" text-anchor="middle" fill="#b7bce0" font-size="7" font-family="sans-serif">gas</text>
   <!-- plateau annotation -->
-  <text x="110" y="135" text-anchor="middle" fill="#34d399" font-size="7" font-family="sans-serif">E = mL (latent heat)</text>
-  <text x="160" y="62" text-anchor="middle" fill="#fb7185" font-size="7" font-family="sans-serif">flat: E = mL</text>
+  <text x="100" y="133" text-anchor="middle" fill="#34d399" font-size="7" font-family="sans-serif">E = mL (latent heat)</text>
+  <text x="196" y="84" text-anchor="middle" fill="#fb7185" font-size="7" font-family="sans-serif">flat: E = mL</text>
 </svg>`
         }
       ],
@@ -401,14 +433,14 @@ Convection cannot occur in solids because the particles cannot move from place t
   <!-- Liquid fill -->
   <rect x="61" y="31" width="198" height="138" rx="3" fill="#1e3a5f" opacity="0.6"/>
   <!-- Heat source below -->
-  <rect x="60" y="172" width="200" height="16" rx="3" fill="#fb7185" opacity="0.7"/>
-  <text x="160" y="183" text-anchor="middle" fill="#eef0ff" font-size="10" font-family="sans-serif">HEAT SOURCE</text>
+  <rect x="60" y="172" width="110" height="16" rx="3" fill="#fb7185" opacity="0.7"/>
+  <text x="115" y="183" text-anchor="middle" fill="#eef0ff" font-size="10" font-family="sans-serif">HEAT SOURCE</text>
   <!-- Hot region at bottom -->
-  <rect x="61" y="140" width="198" height="29" rx="0" fill="#fb7185" opacity="0.2"/>
-  <text x="160" y="157" text-anchor="middle" fill="#fb7185" font-size="9" font-family="sans-serif">Hot, less dense</text>
+  <rect x="61" y="140" width="109" height="29" rx="0" fill="#fb7185" opacity="0.2"/>
+  <text x="139" y="147" text-anchor="middle" fill="#fb7185" font-size="9" font-family="sans-serif">Hot, less dense</text>
   <!-- Cool region at top -->
   <rect x="61" y="31" width="198" height="30" rx="0" fill="#38bdf8" opacity="0.15"/>
-  <text x="160" y="48" text-anchor="middle" fill="#38bdf8" font-size="9" font-family="sans-serif">Cool, more dense</text>
+  <text x="160" y="48" text-anchor="middle" fill="#38bdf8" font-size="9" font-family="sans-serif">Cools and becomes denser</text>
   <!-- Convection arrows: left side going UP (hot rises) -->
   <polyline points="100,160 100,70" fill="none" stroke="#fb7185" stroke-width="2" marker-end="url(#up)"/>
   <!-- Arrow head up left -->
@@ -427,8 +459,8 @@ Convection cannot occur in solids because the particles cannot move from place t
   <!-- Label -->
   <text x="160" y="15" text-anchor="middle" fill="#eef0ff" font-size="12" font-family="sans-serif" font-weight="bold">Convection Current</text>
   <!-- Density labels -->
-  <text x="252" y="155" fill="#fb7185" font-size="8" font-family="sans-serif">low density</text>
-  <text x="252" y="68" fill="#38bdf8" font-size="8" font-family="sans-serif">high density</text>
+  <text x="54" y="113" text-anchor="end" fill="#fb7185" font-size="8" font-family="sans-serif">low density</text>
+  <text x="266" y="113" fill="#38bdf8" font-size="8" font-family="sans-serif">high density</text>
 </svg>`
         }
       ],
@@ -480,7 +512,7 @@ All objects emit thermal radiation. The rate of emission depends on:
   <circle cx="63" cy="32" r="3" fill="#fbbf24" opacity="0.9"/>
   <text x="52" y="56" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">Free electrons</text>
   <text x="52" y="67" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">carry energy</text>
-  <text x="52" y="78" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">No medium needed: No</text>
+  <text x="52" y="78" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">Fastest in metals</text>
   <text x="52" y="89" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="sans-serif">Needs medium: Yes</text>
 
   <!-- CONVECTION panel -->
@@ -550,7 +582,7 @@ All objects emit thermal radiation. The rate of emission depends on:
       "Specific heat capacity c is energy per kg per degree: E = mcΔT; measure it with c = Pt / (mΔT).",
       "Water has a high specific heat capacity: c = 4200 J kg⁻¹ K⁻¹.",
       "During melting and boiling, temperature stays constant — energy goes to increasing potential energy (flat plateaus on a heating curve).",
-      "Specific latent heat: E = mL; L_f of water is 3.34 × 10⁵ J/kg and L_v is 2.26 × 10⁶ J/kg.",
+      "Specific latent heat (extension, beyond 4PH1): E = mL; L_f of water is 3.34 × 10⁵ J/kg and L_v is 2.26 × 10⁶ J/kg.",
       "Evaporation occurs at any temperature at the liquid surface and causes cooling; it is faster with higher temperature, larger surface area, draught and low humidity.",
       "Metals conduct heat well because free electrons carry energy rapidly through the lattice.",
       "Convection only occurs in fluids (liquids and gases), driven by density differences.",
@@ -568,7 +600,7 @@ All objects emit thermal radiation. The rate of emission depends on:
       { front: "List factors that increase the rate of evaporation.", back: "Higher temperature, larger surface area, a draught (moving air), lower humidity, and a more volatile liquid." },
       { front: "What is specific heat capacity?", back: "The energy required to raise the temperature of 1 kg of a substance by 1 K (or 1 °C). Units: J kg⁻¹ K⁻¹. Formula: E = mcΔT." },
       { front: "Why does a liquid cool when it evaporates?", back: "The highest-energy molecules escape from the surface. This lowers the average kinetic energy of the remaining molecules, so the temperature of the liquid falls." },
-      { front: "What is specific latent heat?", back: "The energy required to change the state of 1 kg of a substance without changing its temperature. E = mL." },
+      { front: "What is specific latent heat? (Extension, beyond 4PH1)", back: "The energy required to change the state of 1 kg of a substance without changing its temperature. E = mL." },
       { front: "Why are metals better thermal conductors than non-metals?", back: "Metals have free (delocalised) electrons that carry kinetic energy rapidly from hot to cool regions. Non-metals can only conduct by slower particle-to-particle lattice vibration." },
       { front: "How does a convection current form?", back: "Heating a fluid decreases its density. The less dense fluid rises; cooler, denser fluid sinks to replace it, creating a circulating current that transfers thermal energy." },
       { front: "Which surfaces are best at absorbing thermal radiation?", back: "Dull (matt) black surfaces absorb the most. Shiny white/silver surfaces absorb the least (they reflect most radiation)." },
@@ -750,11 +782,11 @@ All objects emit thermal radiation. The rate of emission depends on:
         modelAnswer: "Conduction: The vacuum between the double glass walls contains virtually no particles, so energy cannot be conducted across it (conduction requires particle-to-particle contact). The glass walls themselves are poor conductors, limiting conduction through them. Convection: With no particles in the vacuum, there is no fluid to form convection currents — convection is eliminated entirely. Radiation: The inner surfaces of the walls are silvered (mirrored). Silvered surfaces are poor emitters of radiation, so less infrared radiation is emitted from the hot liquid's side into the vacuum. Silvered surfaces are also poor absorbers (good reflectors), so less radiation is absorbed from outside. This minimises heat transfer by radiation in both directions.",
         markScheme: [
           "Conduction: vacuum has no / very few particles, so conduction cannot occur (1 mark)",
-          "Conduction: glass is a poor conductor (1 mark, credit either point)",
+          "Conduction: the glass walls / the stopper are poor conductors (1 mark)",
           "Convection: no particles / no fluid in vacuum, so no convection current can form (1 mark)",
           "Radiation: silvered walls are poor emitters of radiation (1 mark)",
           "Radiation: silvered walls are poor absorbers / reflect radiation (1 mark)",
-          "Both directions of radiation transfer reduced (1 mark)"
+          "Radiation is minimised in both directions (out of a hot drink, into a cold one); OR the stopper reduces convection / evaporation from the top (1 mark)"
         ],
         commonError: "Students often state that the vacuum 'stops radiation' — it does not. The vacuum eliminates conduction and convection; the silvered walls reduce radiation.",
         guideRef: "Thermal Radiation and Applications",
@@ -1030,7 +1062,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm2-06",
-            question: "A sealed syringe of gas is squashed quickly so its volume halves. Immediately afterwards the temperature is the same as before. Using particle ideas, the pressure has roughly doubled because:",
+            question: "A sealed syringe of gas is squashed slowly until its volume halves, so its temperature stays the same as before. Using particle ideas, the pressure has roughly doubled because:",
             options: [
               "the gas molecules now move twice as fast and hit the walls with twice the momentum",
               "the gas molecules become twice as massive, doubling the force of every collision",
@@ -1068,7 +1100,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm2-08",
-            question: "A gas at 100 kPa fills a container of 600 cm³. Part of it is pushed into a connected rigid cylinder so the gas now fills a total of 200 cm³ at the same temperature. The new pressure is:",
+            question: "A gas at 100 kPa fills a container of 600 cm³. All of the gas is then pumped into a smaller rigid cylinder of volume 200 cm³, at the same temperature. The new pressure is:",
             options: ["33 kPa", "200 kPa", "300 kPa", "600 kPa"],
             answerIndex: 2,
             explanation: "Boyle's law: p₁V₁ = p₂V₂, so (100)(600) = p₂(200), giving p₂ = 60 000/200 = 300 kPa. The volume was reduced to one third, so the pressure tripled.",
@@ -1164,7 +1196,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm3-04",
-            question: "The specific latent heat of fusion of ice is 3.34 × 10⁵ J/kg. How much energy is needed to melt 2.0 kg of ice at 0 °C into water at 0 °C?",
+            question: "Extension (beyond 4PH1): The specific latent heat of fusion of ice is 3.34 × 10⁵ J/kg. How much energy is needed to melt 2.0 kg of ice at 0 °C into water at 0 °C?",
             options: ["1.67 × 10⁵ J", "3.34 × 10⁵ J", "6.68 × 10⁵ J", "8.40 × 10⁵ J"],
             answerIndex: 2,
             explanation: "E = mL = 2.0 × 3.34 × 10⁵ = 6.68 × 10⁵ J. No temperature change occurs (both start and end at 0 °C), so only latent heat is involved, not E = mcΔT.",
@@ -1216,7 +1248,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm3-07",
-            question: "Compared with the energy needed to raise water from 20 °C to 100 °C, the energy needed to then boil all of it away is:",
+            question: "Extension (beyond 4PH1): Compared with the energy needed to raise water from 20 °C to 100 °C, the energy needed to then boil all of it away is:",
             options: [
               "much smaller",
               "about the same",
@@ -1263,7 +1295,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm3-10",
-            question: "0.10 kg of water at 100 °C is completely turned to steam at 100 °C. (specific latent heat of vaporisation of water = 2.26 × 10⁶ J/kg) The energy required is closest to:",
+            question: "Extension (beyond 4PH1): 0.10 kg of water at 100 °C is completely turned to steam at 100 °C. (specific latent heat of vaporisation of water = 2.26 × 10⁶ J/kg) The energy required is closest to:",
             options: ["2.26 × 10⁴ J", "2.26 × 10⁵ J", "2.26 × 10⁶ J", "4.2 × 10⁴ J"],
             answerIndex: 1,
             explanation: "There is no temperature change, so E = mL = 0.10 × 2.26 × 10⁶ = 2.26 × 10⁵ J.",
@@ -1435,7 +1467,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bm4-10",
-            question: "A teacher holds a piece of paper wrapped tightly around a wooden rod and a copper rod (half wood, half copper) in a flame. The paper over the copper does not scorch, but the paper over the wood scorches. The best explanation is that:",
+            question: "A rod is made of two halves joined end to end, one half wood and one half copper. A teacher wraps a piece of paper tightly around the join and holds it in a flame. The paper over the copper does not scorch, but the paper over the wood scorches. The best explanation is that:",
             options: [
               "copper reflects the heat radiation from the flame straight back out through the paper so the paper stays cold",
               "wood conducts thermal energy from the flame into the paper much faster than copper can absorb it",
@@ -1449,7 +1481,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             hints: [
               "Compare how well copper and wood conduct heat.",
               "If heat is carried away quickly, can the paper get hot enough to scorch?",
-              "Which rod lets heat build up in the paper?"
+              "Which half of the rod lets heat build up in the paper?"
             ]
           }
         ]
@@ -1578,7 +1610,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(b) Current flows and the bell rings (1)",
               "(c) Change the gap between strip and contact / adjust the contact position (1)"
             ],
-            commonError: "Getting the bending direction wrong: the strip always bends towards the metal that expands less, because the metal that expands more forms the longer, outer edge of the curve.",
+            commonError: "Getting the bending direction wrong: when heated, the strip bends towards the metal that expands less, because the metal that expands more forms the longer, outer edge of the curve. (When cooled, it bends the other way.)",
             guideRef: "Temperature, Internal Energy and Thermal Expansion",
             difficulty: "challenge",
             hints: [
@@ -1727,7 +1759,7 @@ All objects emit thermal radiation. The rate of emission depends on:
               "(a) Correct substitution: 250 × 2.0 = 100 × V₂ (1)",
               "(a) V₂ = 5.0 cm³ (1)",
               "(b) Pressure on the bubble decreases as it rises (1)",
-              "(b) Temperature constant, so molecular speed unchanged (1)",
+              "(b) Temperature constant, so molecular speed unchanged; OR molecules spread out, so they hit each area of the bubble surface less often (1)",
               "(b) Gas expands until its pressure balances the lower surrounding pressure (1)"
             ],
             commonError: "Thinking the bubble shrinks as it rises — lower surrounding pressure lets the gas expand, so the bubble gets bigger near the surface.",
@@ -2026,7 +2058,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq3-03",
-            question: "A sketch graph shows the temperature of a pure substance against time as it is heated steadily from a cold solid to a hot gas.\n(a) Describe the shape of the graph, naming what happens during each section. (3 marks)\n(b) Explain, in terms of particle energy, why the temperature stays constant during the two flat sections. (3 marks)",
+            question: "A student plots a graph of temperature against time for a pure substance as it is heated steadily from a cold solid to a hot gas.\n(a) Describe the shape of the graph, naming what happens during each section. (3 marks)\n(b) Explain, in terms of particle energy, why the temperature stays constant during the two flat sections. (3 marks)",
             marks: 6,
             modelAnswer: "(a) The graph starts rising as the solid is heated (temperature increases). It then has a flat section while the solid melts into a liquid (melting point). It rises again as the liquid is heated. There is a second, longer flat section while the liquid boils into a gas (boiling point). Finally it rises again as the gas is heated.\n\n(b) During melting and boiling, the energy supplied is used to overcome the forces between particles (separating them / breaking bonds). This increases the potential energy of the particles, not their kinetic energy. Because temperature depends only on the average kinetic energy of the particles, the temperature stays constant while the state changes.",
             markScheme: [
@@ -2048,7 +2080,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq3-04",
-            question: "An ice cube of mass 0.040 kg at 0 °C is added to a drink and melts completely, the resulting water remaining at 0 °C. The specific latent heat of fusion of ice is 3.34 × 10⁵ J/kg.\n(a) Calculate the energy absorbed by the ice as it melts. (3 marks)\n(b) State why the temperature of the ice does not change while it melts, even though it is absorbing energy. (2 marks)",
+            question: "Extension (part (a) is beyond 4PH1): An ice cube of mass 0.040 kg at 0 °C is added to a drink and melts completely, the resulting water remaining at 0 °C. The specific latent heat of fusion of ice is 3.34 × 10⁵ J/kg.\n(a) Calculate the energy absorbed by the ice as it melts. (3 marks)\n(b) State why the temperature of the ice does not change while it melts, even though it is absorbing energy. (2 marks)",
             marks: 5,
             modelAnswer: "(a) E = mL = 0.040 × 3.34 × 10⁵\nE = 1.336 × 10⁴ J ≈ 1.3 × 10⁴ J (13 360 J)\n\n(b) The absorbed energy is used to break the bonds of the solid lattice, separating the particles into the liquid arrangement. This increases the particles' potential energy, not their kinetic energy. Since temperature depends on average kinetic energy, the temperature stays at 0 °C until all the ice has melted.",
             markScheme: [
@@ -2080,7 +2112,7 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq3-05",
-            question: "(Challenge) An immersion heater supplies energy at 80 W to 0.50 kg of ice at 0 °C in an insulated container. The ice melts to water at 0 °C, then the water is heated to 40 °C.\n(specific latent heat of fusion of ice = 3.34 × 10⁵ J/kg; specific heat capacity of water = 4200 J/(kg·°C))\n(a) Calculate the energy needed to melt all the ice. (2 marks)\n(b) Calculate the energy needed to then heat the water from 0 °C to 40 °C. (2 marks)\n(c) Calculate the total time taken, assuming no heat is lost. (3 marks)",
+            question: "Extension (beyond 4PH1): An immersion heater supplies energy at 80 W to 0.50 kg of ice at 0 °C in an insulated container. The ice melts to water at 0 °C, then the water is heated to 40 °C.\n(specific latent heat of fusion of ice = 3.34 × 10⁵ J/kg; specific heat capacity of water = 4200 J/(kg·°C))\n(a) Calculate the energy needed to melt all the ice. (2 marks)\n(b) Calculate the energy needed to then heat the water from 0 °C to 40 °C. (2 marks)\n(c) Calculate the total time taken, assuming no heat is lost. (3 marks)",
             marks: 7,
             modelAnswer: "(a) Melting: E₁ = mL = 0.50 × 3.34 × 10⁵ = 1.67 × 10⁵ J\n\n(b) Heating water: E₂ = mcΔT = 0.50 × 4200 × 40 = 84 000 J = 8.4 × 10⁴ J\n\n(c) Total energy = E₁ + E₂ = 1.67 × 10⁵ + 0.84 × 10⁵ = 2.51 × 10⁵ J\ntime = E / P = 2.51 × 10⁵ / 80 = 3137.5 s ≈ 3140 s (about 52 minutes)",
             markScheme: [
@@ -2134,9 +2166,9 @@ All objects emit thermal radiation. The rate of emission depends on:
             marks: 5,
             modelAnswer: "(a) Any three of: higher temperature; larger surface area exposed (spreading the washing out); a draught / wind moving across the surface; lower humidity (drier surrounding air).\n\n(b) Evaporation releases water molecules into the air just above the surface. Without a draught, this layer becomes saturated and many molecules return to the liquid, slowing the net evaporation. A draught carries the escaped water vapour away, keeping the air above the surface dry. This reduces the number of molecules returning to the liquid, so the net rate of evaporation increases.",
             markScheme: [
-              "(a) Higher temperature (1)",
-              "(a) Larger surface area (1)",
-              "(a) Draught / wind OR lower humidity / drier air (1)",
+              "(a) Higher temperature, or any other correct factor not credited below (1)",
+              "(a) Larger surface area, or lower humidity / drier air (1)",
+              "(a) Draught / wind, or any other correct factor not credited above (1)",
               "(b) Draught removes water vapour from just above the surface (1)",
               "(b) Fewer molecules return to the liquid, so net evaporation rate increases (1)"
             ],
@@ -2172,14 +2204,14 @@ All objects emit thermal radiation. The rate of emission depends on:
           },
           {
             id: "phys-thermal-bq3-09",
-            question: "(Challenge) A 0.20 kg sample of water at 90 °C is left to cool. It is found that 0.010 kg of the water evaporates while the rest cools down. Estimate the final temperature of the remaining water, assuming all the energy for evaporation comes from the cooling water and no heat is lost to the surroundings.\n(specific heat capacity of water = 4200 J/(kg·°C); specific latent heat of vaporisation of water = 2.26 × 10⁶ J/kg) (5 marks)",
+            question: "Extension (beyond 4PH1): A 0.20 kg sample of water at 90 °C is left to cool. It is found that 0.010 kg of the water evaporates while the rest cools down. Estimate the final temperature of the remaining water, assuming all the energy for evaporation comes from the cooling water and no heat is lost to the surroundings.\n(specific heat capacity of water = 4200 J/(kg·°C); specific latent heat of vaporisation of water = 2.26 × 10⁶ J/kg) (5 marks)",
             marks: 5,
             modelAnswer: "Energy needed to evaporate 0.010 kg of water:\nE_evap = mL = 0.010 × 2.26 × 10⁶ = 22 600 J\n\nThis energy comes from cooling the remaining water. After evaporation, the remaining mass of water = 0.20 − 0.010 = 0.19 kg.\nE_cool = m_remaining × c × ΔT\n22 600 = 0.19 × 4200 × ΔT\n22 600 = 798 × ΔT\nΔT = 22 600 / 798 = 28.3 °C\n\nFinal temperature = 90 − 28.3 = 61.7 °C ≈ 62 °C",
             markScheme: [
               "Energy to evaporate: E = mL = 0.010 × 2.26 × 10⁶ = 22 600 J (1)",
               "Recognises this energy is supplied by the cooling water (1)",
               "Uses remaining mass 0.19 kg (accept 0.20 kg) with E = mcΔT (1)",
-              "ΔT = 22 600 / (0.19 × 4200) ≈ 28 °C (1)",
+              "ΔT = 22 600 / (0.19 × 4200) ≈ 28 °C (≈ 27 °C if 0.20 kg used) (1)",
               "Final temperature ≈ 62 °C (accept ~61–62 °C; ~63 °C if 0.20 kg used) (1)"
             ],
             commonError: "Using L (latent heat) where c (specific heat) is needed, or vice versa: evaporation uses E = mL; the cooling of the bulk water uses E = mcΔT.",
@@ -2210,8 +2242,8 @@ All objects emit thermal radiation. The rate of emission depends on:
             marks: 4,
             modelAnswer: "(a) It means that 4200 J of energy is needed to raise the temperature of 1 kg of water by 1 °C. Water therefore needs a lot of energy to change its temperature and also releases a lot of energy when it cools.\n\n(b) Water is used as a coolant (e.g. in car engines or central heating). Because of its high specific heat capacity, it can absorb a large amount of thermal energy with only a small rise in temperature, carrying heat away efficiently. (Accept: hot-water bottles store and release a lot of energy; coastal climates are milder because the sea warms and cools slowly.)",
             markScheme: [
-              "(a) 4200 J needed to raise 1 kg of water by 1 °C (1)",
-              "(a) Water needs much energy to change temperature / releases much on cooling (1)",
+              "(a) 4200 J of energy is needed for each 1 kg of water (1)",
+              "(a) To raise its temperature by 1 °C / by 1 K (1)",
               "(b) Valid use stated (coolant / hot-water bottle / coastal climate) (1)",
               "(b) Explanation linking high c to absorbing/releasing much energy per degree (1)"
             ],
@@ -2318,7 +2350,7 @@ All objects emit thermal radiation. The rate of emission depends on:
             markScheme: [
               "(a) Dull black can cools faster (1)",
               "(a) Dull black is a better emitter of radiation (1)",
-              "(a) Black radiates energy away more quickly than shiny silver (1)",
+              "(a) So the black can loses energy at a greater rate; OR the cans differ only in their surface, so radiation causes the difference (1)",
               "(b) Both curves fall from the same start towards room temperature (1)",
               "(b) Black curve falls faster / lies below the silver curve (1)"
             ],
@@ -2355,14 +2387,14 @@ All objects emit thermal radiation. The rate of emission depends on:
             id: "phys-thermal-bq4-07",
             question: "Describe and explain three different ways the design of a house can reduce heat loss in winter, naming the mode(s) of heat transfer each one reduces. (6 marks)",
             marks: 6,
-            modelAnswer: "Loft insulation (glass fibre/mineral wool): traps air in the fibres in the loft. The trapped air is a poor conductor and cannot form convection currents, so it reduces heat loss by conduction and convection through the roof.\n\nCavity wall insulation (foam in the gap between two walls): traps air in the foam, again reducing conduction and convection through the walls.\n\nDouble glazing (two panes of glass with a gap, often containing low-pressure gas): the trapped gas/air is a poor conductor and limits convection, reducing conduction and convection through the windows.\n\n(Other acceptable: reflective foil behind radiators or in the loft to reduce radiation loss; draught excluders to reduce convection through gaps; thick curtains to trap air at the windows.)",
+            modelAnswer: "Loft insulation (glass fibre/mineral wool): traps air in the fibres in the loft. The trapped air is a poor conductor and cannot form convection currents, so it reduces heat loss by conduction and convection through the roof.\n\nCavity wall insulation (foam in the gap between two walls): traps air in the foam, again reducing conduction and convection through the walls.\n\nDouble glazing (two panes of glass with a narrow gap, often filled with argon gas): the trapped gas/air is a poor conductor and limits convection, reducing conduction and convection through the windows.\n\n(Other acceptable: reflective foil behind radiators or in the loft to reduce radiation loss; draught excluders to reduce convection through gaps; thick curtains to trap air at the windows.)",
             markScheme: [
               "First method named: loft insulation / glass fibre / mineral wool (accept reflective foil / draught excluders / thick curtains) (1 mark)",
               "Explanation and heat transfer mode for first method: traps air, reducing conduction and convection (or reflects radiation / stops draughts) (1 mark)",
               "Second method named: cavity wall insulation / foam in wall gap (accept any second distinct valid method) (1 mark)",
-              "Explanation and heat transfer mode for second method: traps air in the gap, reducing conduction and convection (1 mark)",
+              "Explanation and heat transfer mode for second method: traps air in the gap, reducing conduction and convection (or the correct reason and mode for the method named) (1 mark)",
               "Third method named: double glazing / two panes with trapped air or gas (accept any third distinct valid method) (1 mark)",
-              "Explanation and heat transfer mode for third method: trapped gas/air is a poor conductor and limits convection, reducing conduction and convection (1 mark)"
+              "Explanation and heat transfer mode for third method: trapped gas/air is a poor conductor and limits convection, reducing conduction and convection (or the correct reason and mode for the method named) (1 mark)"
             ],
             commonError: "Listing three methods that all work by the same trapped-air idea without naming the modes of transfer, or claiming insulation reduces radiation when it mainly reduces conduction and convection.",
             guideRef: "Conduction and Convection",

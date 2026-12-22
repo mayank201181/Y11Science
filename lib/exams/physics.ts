@@ -279,7 +279,7 @@ export const physicsExam: ComprehensiveExam = {
           options: ["12 Ω", "6.0 Ω", "3.0 Ω", "0.33 Ω"],
           answerIndex: 2,
           explanation:
-            "For two equal resistors in parallel, R = R/2 = 6.0/2 = 3.0 Ω. (1/R = 1/6 + 1/6 = 2/6, so R = 3.0 Ω.)",
+            "Both resistors have the same voltage across them, so together they carry twice the current of one. Twice the current for the same voltage means half the resistance: 6.0/2 = 3.0 Ω. (The formula agrees: 1/R = 1/6.0 + 1/6.0 = 2/6.0, so R = 3.0 Ω. It is not on the 4PH1 equation list.)",
           difficulty: "core",
           hints: [
             "For parallel resistors, 1/R = 1/R₁ + 1/R₂.",
@@ -344,7 +344,7 @@ export const physicsExam: ComprehensiveExam = {
           ],
           answerIndex: 2,
           explanation:
-            "Gamma radiation is the most penetrating (stopped only by thick lead/concrete). Alpha is the least penetrating (stopped by paper); beta is intermediate (stopped by a few mm of aluminium).",
+            "Gamma radiation is the most penetrating (thick lead or concrete greatly reduces it but never stops it completely). Alpha is the least penetrating (stopped by paper); beta is intermediate (stopped by a few mm of aluminium).",
           difficulty: "warmup",
         },
         {
@@ -384,10 +384,10 @@ export const physicsExam: ComprehensiveExam = {
           id: "exam-physics-mcq-p2-02",
           question:
             "An object travels at a constant velocity. What is the resultant force on it?",
-          options: ["Equal to its weight", "Zero", "Equal to ma", "Increasing"],
+          options: ["Equal to its weight", "Zero", "A constant force in the direction it is moving", "Increasing"],
           answerIndex: 1,
           explanation:
-            "Constant velocity means no acceleration, so by Newton's first law the resultant (net) force is zero; the forces are balanced.",
+            "Constant velocity means no acceleration, so by Newton's first law the resultant (net) force is zero: the forces are balanced. No resultant force is needed to keep an object moving at a steady velocity.",
           difficulty: "warmup",
         },
         {
@@ -781,7 +781,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p3-05",
           question:
-            "Two forces of 8.0 N and 6.0 N act at right angles on a point. The magnitude of the resultant is:",
+            "Extension (beyond 4PH1): Two forces of 8.0 N and 6.0 N act at right angles on a point. The magnitude of the resultant is:",
           options: ["14 N", "2.0 N", "10 N", "48 N"],
           answerIndex: 2,
           explanation:
@@ -826,7 +826,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p3-08",
           question:
-            "A roller-coaster car of mass 500 kg is at the top of a 20 m drop. Ignoring friction, its speed at the bottom is: (g = 10 m/s²)",
+            "A roller-coaster car of mass 500 kg is at rest at the top of a 20 m drop. Ignoring friction, its speed at the bottom is: (g = 10 m/s²)",
           options: ["20 m/s", "14 m/s", "200 m/s", "10 m/s"],
           answerIndex: 0,
           explanation:
@@ -1199,7 +1199,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p4-05",
           question:
-            "An object floats in water. This tells you that the object's density is:",
+            "An object floats on water, with part of it above the surface. This tells you that the object's density is:",
           options: [
             "Greater than that of water",
             "Equal to that of water",
@@ -1349,7 +1349,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-mcq-p4-15",
           question:
-            "Light travels at 3.0 × 10⁸ m/s in air and at 2.0 × 10⁸ m/s in a glass. The refractive index of the glass is:",
+            "Extension (beyond 4PH1): Light travels at 3.0 × 10⁸ m/s in air and at 2.0 × 10⁸ m/s in a glass. The refractive index of the glass is:",
           options: ["1.5", "0.67", "6.0", "2.0"],
           answerIndex: 0,
           explanation:
@@ -1633,7 +1633,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) Q = mcΔT used [1]",
             "(a) 336 000 J / 336 kJ [1]",
             "(b) t = Q/P used [1]",
-            "(b) 224 s (ecf) [1]",
+            "(b) 224 s (allow error carried forward) [1]",
             "(c) energy lost to surroundings/container [1]",
           ],
           commonError:
@@ -1665,7 +1665,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) λ = v/f used [1]",
             "(a) 2.0 m with unit [1]",
             "(b) longitudinal [1]",
-            "(c) particle vibration parallel to energy travel / compressions and rarefactions [1]",
+            "(c) particles vibrate (oscillate) parallel to the direction of energy travel [1]",
           ],
           commonError:
             "Calling sound a transverse wave, or multiplying v × f instead of dividing.",
@@ -1724,7 +1724,7 @@ export const physicsExam: ComprehensiveExam = {
             "(b) P = VI or I²R used [1]",
             "(b) 18 W [1]",
             "(c) t = 120 s and E = Pt used [1]",
-            "(c) 2160 J (ecf) [1]",
+            "(c) 2160 J (allow error carried forward) [1]",
           ],
           commonError:
             "Forgetting to convert minutes to seconds before using E = Pt.",
@@ -1751,12 +1751,12 @@ export const physicsExam: ComprehensiveExam = {
             "Two resistors, 3.0 Ω and 6.0 Ω, are connected in parallel across a 9.0 V supply.\n\n(a) Calculate the combined resistance. [2]\n(b) Calculate the total current drawn from the supply. [2]\n(c) State which resistor carries the larger current and explain why. [2]",
           marks: 6,
           modelAnswer:
-            "(a) 1/R = 1/3.0 + 1/6.0 = 2/6 + 1/6 = 3/6 → R = 2.0 Ω\n\n(b) I = V/R = 9.0/2.0 = 4.5 A\n\n(c) The 3.0 Ω resistor carries the larger current. In parallel both resistors have the same voltage (9.0 V) across them, and I = V/R, so the smaller resistance carries the larger current.",
+            "(a) 1/R = 1/3.0 + 1/6.0 = 2/6 + 1/6 = 3/6 → R = 2.0 Ω. (This formula is not on the 4PH1 equation list. Without it: the currents are 9.0/3.0 = 3.0 A and 9.0/6.0 = 1.5 A, a total of 4.5 A, so R = V/I = 9.0/4.5 = 2.0 Ω.)\n\n(b) I = V/R = 9.0/2.0 = 4.5 A\n\n(c) The 3.0 Ω resistor carries the larger current. In parallel both resistors have the same voltage (9.0 V) across them, and I = V/R, so the smaller resistance carries the larger current.",
           markScheme: [
-            "(a) 1/R = 1/R₁ + 1/R₂ used [1]",
+            "(a) 1/R = 1/R₁ + 1/R₂ used, or voltage ÷ total current (9.0/4.5) used [1]",
             "(a) R = 2.0 Ω [1]",
             "(b) I = V/R used [1]",
-            "(b) 4.5 A (ecf) [1]",
+            "(b) 4.5 A (allow error carried forward) [1]",
             "(c) 3.0 Ω resistor [1]",
             "(c) same voltage, smaller R ⇒ larger I [1]",
           ],
@@ -1851,7 +1851,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) State Newton's first law of motion. [1]\n(b) A book rests on a table. Name the two forces acting on the book and state how they compare. [2]\n(c) Explain why a passenger lurches forward when a moving bus brakes suddenly. [2]",
           marks: 5,
           modelAnswer:
-            "(a) An object remains at rest, or continues to move at constant velocity (constant speed in a straight line), unless acted on by a resultant (unbalanced) force.\n\n(b) The weight of the book acting downward and the normal contact force from the table acting upward. They are equal in size and opposite in direction (the book is in equilibrium).\n\n(c) The passenger's body tends to continue moving forward at the original speed (inertia). When the bus decelerates, there is no large forward force to stop the upper body immediately, so it lurches forward relative to the bus.",
+            "(a) An object remains at rest, or continues to move at constant velocity (constant speed in a straight line), unless acted on by a resultant (unbalanced) force.\n\n(b) The weight of the book acting downward and the normal contact force from the table acting upward. They are equal in size and opposite in direction (the book is in equilibrium).\n\n(c) The passenger's body tends to continue moving forward at the original speed (inertia). When the bus decelerates, there is no large backward force on the upper body to slow it down at the same rate, so it carries on moving forward relative to the bus.",
           markScheme: [
             "(a) stays at rest or constant velocity unless resultant force acts [1]",
             "(b) weight (down) and normal/contact force (up) [1]",
@@ -1881,7 +1881,7 @@ export const physicsExam: ComprehensiveExam = {
             "(b) B × 4.0 = 700 [1]",
             "(b) B = 175 N [1]",
             "(c) A + B = 500 N used [1]",
-            "(c) A = 325 N (ecf) [1]",
+            "(c) A = 325 N (allow error carried forward) [1]",
           ],
           commonError:
             "Forgetting the beam's own weight acts at its centre (2.0 m from A), or using the wrong distances.",
@@ -1916,7 +1916,7 @@ export const physicsExam: ComprehensiveExam = {
             "(b) t = E/P used [1]",
             "(b) 126 s [1]",
             "(c) energy breaks/weakens bonds between particles [1]",
-            "(c) increases potential energy not kinetic ⇒ temperature constant [1]",
+            "(c) average kinetic energy of the particles does not increase, so the temperature stays constant (accept: their potential energy increases instead) [1]",
           ],
           commonError:
             "Using 30 °C + 273 as the temperature change - ΔT is a temperature difference (30 °C), which is the same in °C and in kelvin.",
@@ -1965,13 +1965,13 @@ export const physicsExam: ComprehensiveExam = {
             "(a) State two properties common to all electromagnetic waves. [2]\n(b) Give one use and one danger of ultraviolet radiation. [2]\n(c) Microwaves and radio waves are both used for communication. State one advantage of using microwaves to communicate with satellites rather than radio waves. [1]",
           marks: 5,
           modelAnswer:
-            "(a) Any two of: they are transverse waves; they travel at the same speed (3.0 × 10⁸ m/s) in a vacuum; they transfer energy; they can travel through a vacuum; they can be reflected/refracted.\n\n(b) Use: sterilising/security marking/detecting forged banknotes/sun-tanning beds. Danger: can damage skin cells/cause skin cancer or damage the eyes.\n\n(c) Microwaves can pass through the atmosphere (and ionosphere) with little absorption/refraction and can be sent in a narrow beam to the satellite, whereas some radio waves are reflected by the ionosphere.",
+            "(a) Any two of: they are transverse waves; they travel at the same speed (3.0 × 10⁸ m/s) in a vacuum; they transfer energy; they can travel through a vacuum; they can be reflected/refracted.\n\n(b) Use: fluorescent lamps/sterilising/security marking/detecting forged banknotes/sun-tanning beds. Danger: can damage skin cells/cause skin cancer or damage the eyes.\n\n(c) Microwaves can pass through the atmosphere (and ionosphere) with little absorption/refraction and can be sent in a narrow beam to the satellite, whereas some radio waves are reflected by the ionosphere.",
           markScheme: [
             "(a) First common property: transverse waves (accept travel at same speed 3.0 × 10⁸ m/s in vacuum / transfer energy / travel through vacuum / reflect and refract) [1]",
             "(a) Second common property: travel at the same speed (3.0 × 10⁸ m/s) in a vacuum (accept any second distinct valid property) [1]",
-            "(b) One valid use of UV: sterilising / security marking / detecting forged banknotes / sun-tanning beds [1]",
-            "(b) One valid danger of UV: damage skin cells / skin cancer / eye damage [1]",
-            "(c) Microwaves pass through the atmosphere / ionosphere (whereas radio waves are reflected) [1]",
+            "(b) One valid use of UV: fluorescent lamps / sterilising / security marking / detecting forged banknotes / sun-tanning beds [1]",
+            "(b) One valid danger of UV: damage to surface (skin) cells / sunburn / skin cancer / eye damage or blindness [1]",
+            "(c) Microwaves pass through the atmosphere / ionosphere (whereas some radio waves are reflected by it) / can be sent in a narrow beam to the satellite [1]",
           ],
           commonError:
             "Stating that all EM waves travel at the same speed in any medium — they only share the same speed in a vacuum.",
@@ -2037,7 +2037,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p1-18",
           question:
-            "Complete and explain the following nuclear decay. A nucleus of thorium ²³⁴₉₀Th decays by beta-minus emission to form an element X.\n\n(a) State the change that occurs to a neutron during beta-minus decay. [1]\n(b) Determine the nucleon number and proton number of X. [2]\n(c) State why the mass (nucleon) number is unchanged in beta decay. [1]",
+            "A nucleus of thorium ²³⁴₉₀Th decays by beta-minus emission to form an element X.\n\n(a) State the change that occurs to a neutron during beta-minus decay. [1]\n(b) Determine the nucleon number and proton number of X. [2]\n(c) State why the mass (nucleon) number is unchanged in beta decay. [1]",
           marks: 4,
           modelAnswer:
             "(a) A neutron changes into a proton (and an electron, the beta particle, is emitted).\n\n(b) Beta-minus emission: nucleon number unchanged at 234; proton number increases by 1, from 90 to 91. So X has nucleon number 234 and proton number 91.\n\n(c) A neutron is converted into a proton, so the total number of nucleons (protons + neutrons) stays the same; only the proton/neutron split changes.",
@@ -2109,12 +2109,12 @@ export const physicsExam: ComprehensiveExam = {
           markScheme: [
             "(a) increase in wavelength / shift to red as source recedes [1]",
             "(b) galaxies moving away (redshift) [1]",
-            "(b) more distant galaxies recede faster ⇒ Universe expanding [1]",
-            "(b) reversing expansion ⇒ single origin / Big Bang [1]",
+            "(b) so the Universe is expanding / more distant galaxies recede faster [1]",
+            "(b) so everything was once at a single point / tracing the expansion back leads to one hot, dense beginning [1]",
             "(c) cosmic microwave background radiation [1]",
           ],
           commonError:
-            "Saying redshift means galaxies are moving towards us, or confusing redshift with the Doppler effect for sound only.",
+            "Saying redshift means galaxies are moving towards us, or thinking the Doppler effect happens only with sound (redshift is the Doppler effect for light).",
           difficulty: "core",
           hints: [
             "Redshift stretches wavelengths longer.",
@@ -2143,7 +2143,7 @@ export const physicsExam: ComprehensiveExam = {
             "(b) ½(u+v)t or area used [1]",
             "(b) 40 m [1]",
             "(c) average speed = total distance/total time [1]",
-            "(c) 6.9 m/s (ecf) [1]",
+            "(c) 6.9 m/s (allow error carried forward) [1]",
           ],
           commonError:
             "Averaging the two speeds instead of using total distance ÷ total time.",
@@ -2167,7 +2167,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p2-02",
           question:
-            "A 0.15 kg ball is dropped and hits the ground at 12 m/s. It rebounds vertically at 8.0 m/s. The contact with the ground lasts 0.050 s.\n\n(a) Calculate the change in momentum of the ball. [3]\n(b) Calculate the average force exerted by the ground on the ball. [2]",
+            "A 0.15 kg ball is dropped and hits the ground at 12 m/s. It rebounds vertically at 8.0 m/s. The contact with the ground lasts 0.050 s.\n\n(a) Calculate the change in momentum of the ball. [3]\n(b) Calculate the average resultant force on the ball while it is in contact with the ground. [2]",
           marks: 5,
           modelAnswer:
             "(a) Take upward as positive. Initial momentum (downward) = 0.15 × (−12) = −1.8 kg m/s. Final momentum (upward) = 0.15 × (+8.0) = +1.2 kg m/s.\nChange = final − initial = 1.2 − (−1.8) = 3.0 kg m/s (upward)\n\n(b) F = Δp/Δt = 3.0/0.050 = 60 N (upward)",
@@ -2266,7 +2266,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) Describe how thermal energy is transferred through a metal bar by conduction, in terms of particles. [3]\n(b) Explain why metals are much better thermal conductors than non-metals such as wood. [2]",
           marks: 5,
           modelAnswer:
-            "(a) At the hot end the particles (atoms/ions) vibrate more vigorously and gain kinetic energy. They collide with neighbouring particles, passing on some of this energy. In this way kinetic energy is transferred along the bar from the hot end to the cold end, while the particles themselves stay roughly in place.\n\n(b) Metals contain free (delocalised) electrons that can move through the structure. These electrons gain kinetic energy at the hot end and quickly transfer it throughout the metal by colliding with particles, giving fast conduction. Non-metals have no free electrons, so they rely only on slower particle vibrations.",
+            "(a) At the hot end the particles (atoms/ions) vibrate more vigorously and gain kinetic energy. They collide with neighbouring particles, passing on some of this energy. In this way kinetic energy is transferred along the bar from the hot end to the cold end, while the particles themselves stay roughly in place.\n\n(b) Metals contain free (delocalised) electrons that can move through the structure. These electrons gain kinetic energy at the hot end and quickly transfer it throughout the metal by colliding with particles, giving fast conduction. Non-metals such as wood have no free electrons, so they rely only on slower particle vibrations.",
           markScheme: [
             "(a) particles at hot end vibrate more / gain kinetic energy [1]",
             "(a) collide with neighbours passing on energy [1]",
@@ -2320,7 +2320,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p2-07",
           question:
-            "A student investigates refraction using a semicircular glass block of refractive index 1.5.\n\n(a) Calculate the critical angle for the glass–air boundary. (sin⁻¹(0.667) = 41.8°) [3]\n(b) State what happens to a ray that strikes the boundary from inside the glass at 30°. [1]\n(c) State what happens to a ray that strikes the boundary from inside the glass at 60°. [1]",
+            "A student investigates refraction using a semicircular glass block of refractive index 1.5.\n\n(a) Calculate the critical angle for the glass–air boundary. [3]\n(b) State what happens to a ray that strikes the boundary from inside the glass at an angle of incidence of 30°. [1]\n(c) State what happens to a ray that strikes the boundary from inside the glass at an angle of incidence of 60°. [1]",
           marks: 5,
           modelAnswer:
             "(a) sin c = 1/n = 1/1.5 = 0.667 → c = sin⁻¹(0.667) = 41.8°\n\n(b) 30° is less than the critical angle (41.8°), so the ray is mostly refracted out of the glass (bending away from the normal), with some weak reflection.\n\n(c) 60° is greater than the critical angle (41.8°), so total internal reflection occurs and the ray is reflected back into the glass.",
@@ -2360,8 +2360,8 @@ export const physicsExam: ComprehensiveExam = {
             "(a) total distance = v × t = 450 m [1]",
             "(a) halving for there-and-back [1]",
             "(a) depth = 225 m [1]",
-            "(b) vibrations parallel to direction of travel [1]",
-            "(b) compressions and rarefactions [1]",
+            "(b) particles of the medium vibrate (oscillate) back and forth / form compressions and rarefactions [1]",
+            "(b) parallel to the direction in which the wave (energy) travels [1]",
           ],
           commonError:
             "Forgetting that the pulse travels twice the depth (down and back), giving double the correct depth.",
@@ -2443,8 +2443,8 @@ export const physicsExam: ComprehensiveExam = {
             "(a) Fleming's left-hand rule.\n\n(b) The two sides of the coil carry current in opposite directions across the magnetic field. By the motor effect, the forces on the two sides act in opposite directions (one up, one down), producing a turning effect (a couple) that rotates the coil.\n\n(c) The split-ring commutator reverses the direction of the current in the coil every half-turn. This keeps the force on each side acting in the right direction so the coil continues to rotate the same way (continuous rotation).",
           markScheme: [
             "(a) Fleming's left-hand rule [1]",
-            "(b) opposite forces on the two sides of the coil [1]",
-            "(b) producing a turning effect/couple [1]",
+            "(b) the two sides of the coil carry current across the magnetic field, so there is a force on each side (motor effect) [1]",
+            "(b) the forces on the two sides act in opposite directions (one up, one down) [1]",
             "(c) reverses current every half-turn [1]",
             "(c) so the coil keeps rotating in the same direction [1]",
           ],
@@ -2491,8 +2491,8 @@ export const physicsExam: ComprehensiveExam = {
             "(a) Ns/Np = Vs/Vp [1]",
             "(a) 16 [1]",
             "(b) higher V ⇒ lower current (P = VI) [1]",
-            "(b) power loss in cables = I²R [1]",
-            "(b) lower current ⇒ much less energy wasted as heat [1]",
+            "(b) a smaller current heats the cables less (accept: power loss = I²R) [1]",
+            "(b) so less energy is wasted / transmission is more efficient [1]",
           ],
           commonError:
             "Saying high voltage 'pushes the current faster'; the key point is that high voltage allows a low current, reducing I²R losses.",
@@ -2520,12 +2520,12 @@ export const physicsExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Alpha (α) is a helium nucleus (2 protons + 2 neutrons), positively charged, and the least penetrating — stopped by paper or a few cm of air. Beta (β) is a fast electron, negatively charged, more penetrating — stopped by a few mm of aluminium. Gamma (γ) is high-frequency electromagnetic radiation, uncharged, and the most penetrating — only reduced by thick lead or concrete.\n\n(b) Any two of: store in a lead-lined container; keep at a distance / use tongs to handle (do not touch with bare hands); limit the time of exposure; keep away from people / label clearly; wear protective clothing/monitoring badge.",
           markScheme: [
-            "(a) alpha = helium nucleus, stopped by paper [1]",
-            "(a) beta = electron, stopped by a few mm aluminium [1]",
-            "(a) gamma = EM wave, stopped by thick lead/concrete [1]",
-            "(a) correct order of penetration α < β < γ [1]",
-            "(b) one valid safety precaution [1]",
-            "(b) a second valid safety precaution [1]",
+            "(a) two natures correct: alpha = helium nucleus, beta = (fast) electron, gamma = electromagnetic wave [1]",
+            "(a) all three natures correct: helium nucleus, electron, electromagnetic wave [1]",
+            "(a) penetrating power: alpha least, then beta, then gamma most [1]",
+            "(a) absorbed by: alpha – paper or a few cm of air; beta – a few mm of aluminium; gamma – only reduced, by thick lead or concrete [1]",
+            "(b) one precaution: lead-lined container / locked away or away from people / clear warning label / handled with tongs / short exposure time / protective clothing or film badge [1]",
+            "(b) a second, different precaution: lead-lined container / locked away or away from people / clear warning label / handled with tongs / short exposure time / protective clothing or film badge [1]",
           ],
           commonError:
             "Saying gamma is a particle, or that alpha is the most penetrating (it is the most ionising but least penetrating).",
@@ -2542,13 +2542,13 @@ export const physicsExam: ComprehensiveExam = {
             "A sample of a radioactive isotope contains 8.0 × 10⁶ undecayed nuclei. Its half-life is 5.0 years.\n\n(a) Calculate the number of undecayed nuclei remaining after 15 years. [3]\n(b) Explain why it is impossible to predict exactly when a particular nucleus will decay. [2]",
           marks: 5,
           modelAnswer:
-            "(a) 15 years = 15/5.0 = 3 half-lives. After each half-life the number halves: 8.0 × 10⁶ → 4.0 × 10⁶ → 2.0 × 10⁶ → 1.0 × 10⁶ undecayed nuclei.\n\n(b) Radioactive decay is a random (spontaneous) process. Each nucleus has the same fixed chance of decaying in a given time, but we cannot say which nucleus will decay or exactly when — only the average behaviour of a large number can be predicted.",
+            "(a) 15 years = 15/5.0 = 3 half-lives. After each half-life the number halves: 8.0 × 10⁶ → 4.0 × 10⁶ → 2.0 × 10⁶ → 1.0 × 10⁶ undecayed nuclei.\n\n(b) Radioactive decay is a random process. Each nucleus has the same fixed chance of decaying in a given time, but we cannot say which nucleus will decay or exactly when — only the average behaviour of a large number can be predicted.",
           markScheme: [
             "(a) 15 years = 3 half-lives [1]",
             "(a) halving applied three times [1]",
             "(a) 1.0 × 10⁶ nuclei [1]",
-            "(b) decay is random/spontaneous [1]",
-            "(b) only the average/statistical behaviour is predictable [1]",
+            "(b) decay is random [1]",
+            "(b) every nucleus has the same chance of decaying in a given time, so we cannot tell which will decay next or when / only the average behaviour of many nuclei can be predicted [1]",
           ],
           commonError:
             "Dividing by 3 instead of halving three times, or thinking decay can be timed precisely.",
@@ -2576,8 +2576,8 @@ export const physicsExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.\n\n(b) The Sun's gravitational pull is weaker at greater distances. A weaker gravitational (centripetal) force at a larger orbit corresponds to a lower orbital speed needed to maintain a stable orbit, so more distant planets move more slowly.\n\n(c) A planet has a nearly circular orbit, whereas a comet has a highly elliptical (elongated) orbit; the comet's speed varies a lot, moving fastest when closest to the Sun.",
           markScheme: [
-            "(a) correct order of inner planets [1]",
-            "(a) correct order of outer planets [1]",
+            "(a) inner planets in order: Mercury, Venus, Earth, Mars [1]",
+            "(a) outer planets in order: Jupiter, Saturn, Uranus, Neptune [1]",
             "(b) gravity weaker further from the Sun [1]",
             "(b) weaker force ⇒ lower orbital speed [1]",
             "(c) planet near-circular, comet highly elliptical [1]",
@@ -2597,14 +2597,14 @@ export const physicsExam: ComprehensiveExam = {
             "A 2.0 kW kettle is used to heat 1.2 kg of water from 18 °C to its boiling point of 100 °C. (c of water = 4200 J/(kg °C))\n\n(a) Calculate the energy needed to heat the water to boiling. [2]\n(b) Calculate the minimum time taken, assuming all the electrical energy heats the water. [2]\n(c) The actual time is longer than calculated. Give two reasons. [2]",
           marks: 6,
           modelAnswer:
-            "(a) Q = mcΔT = 1.2 × 4200 × (100 − 18) = 1.2 × 4200 × 82 = 413 280 J ≈ 4.13 × 10⁵ J\n\n(b) t = Q/P = 413 280/2000 = 206.6 s ≈ 207 s\n\n(c) Any two of: some thermal energy is lost to the surroundings (and the kettle body/element heats up too); the kettle is not 100% efficient; some water may evaporate before boiling.",
+            "(a) Q = mcΔT = 1.2 × 4200 × (100 − 18) = 1.2 × 4200 × 82 = 413 280 J ≈ 4.13 × 10⁵ J\n\n(b) t = Q/P = 413 280/2000 = 206.6 s ≈ 207 s\n\n(c) Any two of: some thermal energy is transferred to the surroundings (the air); the kettle's body and element are heated as well as the water; some energy is used to evaporate water before it boils.",
           markScheme: [
             "(a) Q = mcΔT with ΔT = 82 [1]",
             "(a) 4.13 × 10⁵ J [1]",
             "(b) t = Q/P used [1]",
-            "(b) ≈ 207 s (ecf) [1]",
-            "(c) energy lost to surroundings/kettle [1]",
-            "(c) a second valid reason [1]",
+            "(b) 207 s (allow 206 s / 210 s / error carried forward) [1]",
+            "(c) one reason: energy is transferred to the surroundings / the kettle itself is heated too / some energy evaporates water before it boils [1]",
+            "(c) a second, different reason: the kettle itself is heated too / energy is transferred to the surroundings / some energy evaporates water before it boils [1]",
           ],
           commonError:
             "Using ΔT = 100 °C instead of 82 °C (forgetting to subtract the starting temperature).",
@@ -2637,7 +2637,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) v = 2.0 m/s [1]",
             "(b) KE before = 9.0 J [1]",
             "(b) KE after = 6.0 J [1]",
-            "(b) KE not conserved (3.0 J lost) ⇒ inelastic [1]",
+            "(b) conclusion: kinetic energy is not conserved, because 6.0 J is less than 9.0 J [1]",
           ],
           commonError:
             "Assuming kinetic energy is always conserved; momentum is conserved but KE is not in an inelastic collision.",
@@ -2689,7 +2689,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p2-20",
           question:
-            "A 60 W filament lamp and a 11 W LED lamp give out the same amount of light. Both are used for 3.0 hours.\n\n(a) Calculate the electrical energy used by the filament lamp in 3.0 hours, in joules. [3]\n(b) Calculate the energy saved by using the LED instead, in joules. [2]\n(c) Suggest why the filament lamp uses more energy for the same light output. [1]",
+            "A 60 W filament lamp and an 11 W LED lamp give out the same amount of light. Both are used for 3.0 hours.\n\n(a) Calculate the electrical energy used by the filament lamp in 3.0 hours, in joules. [3]\n(b) Calculate the energy saved by using the LED instead, in joules. [2]\n(c) Suggest why the filament lamp uses more energy for the same light output. [1]",
           marks: 6,
           modelAnswer:
             "(a) t = 3.0 × 3600 = 10 800 s; E = Pt = 60 × 10 800 = 648 000 J = 6.48 × 10⁵ J\n\n(b) Energy used by LED = 11 × 10 800 = 118 800 J. Energy saved = 648 000 − 118 800 = 529 200 J ≈ 5.3 × 10⁵ J\n\n(c) The filament lamp is much less efficient — a large fraction of the electrical energy is transferred to thermal energy (heat) rather than light, so it needs more power for the same light output.",
@@ -2900,8 +2900,8 @@ export const physicsExam: ComprehensiveExam = {
             "(a) heated water expands / becomes less dense [1]",
             "(a) less dense water rises [1]",
             "(a) cooler denser water sinks to replace it (circulation) [1]",
-            "(b) bottom heating drives convection so all water heats [1]",
-            "(b) top heating ⇒ no convection / heats slowly [1]",
+            "(b) heated water rises from the element and cooler water sinks to it (convection current) [1]",
+            "(b) so all the water is heated (accept: with the element at the top, only the water near the top would heat up quickly) [1]",
           ],
           commonError:
             "Saying hot water sinks (it rises because it is less dense), or describing conduction instead of convection.",
@@ -2947,16 +2947,16 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p3-08",
           question:
-            "(a) Draw/describe the path of a ray of light through a rectangular glass block, entering at an angle to the normal, and explain why the emerging ray is parallel to the incoming ray. [3]\n(b) State one way the speed and direction of the light change as it enters the glass. [2]",
+            "(a) Draw/describe the path of a ray of light through a rectangular glass block, entering at an angle to the normal, and explain why the emerging ray is parallel to the incoming ray. [3]\n(b) State what happens to the speed, and to the wavelength, of the light as it enters the glass. [2]",
           marks: 5,
           modelAnswer:
-            "(a) On entering the glass the ray bends towards the normal (it refracts). It travels in a straight line through the block, then on leaving it bends away from the normal by an equal amount. Because the two surfaces are parallel, the angle of incidence on entry equals the angle of refraction on exit, so the emerging ray is parallel to the original incident ray (but laterally displaced/shifted sideways).\n\n(b) On entering the glass the light slows down (its speed decreases), and it changes direction by bending towards the normal.",
+            "(a) On entering the glass the ray bends towards the normal (it refracts). It travels in a straight line through the block, then on leaving it bends away from the normal by an equal amount. Because the two surfaces are parallel, the angle of incidence on entry equals the angle of refraction on exit, so the emerging ray is parallel to the original incident ray (but laterally displaced/shifted sideways).\n\n(b) On entering the glass the light slows down (its speed decreases). Its frequency does not change, so its wavelength decreases as well.",
           markScheme: [
             "(a) bends towards normal on entry [1]",
             "(a) bends away from normal on exit [1]",
             "(a) parallel surfaces ⇒ emergent ray parallel (laterally displaced) [1]",
             "(b) speed decreases [1]",
-            "(b) bends towards the normal [1]",
+            "(b) wavelength decreases [1]",
           ],
           commonError:
             "Saying the ray exits along the same line as it entered (it is shifted sideways), or that it speeds up in glass.",
@@ -3053,15 +3053,15 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p3-12",
           question:
-            "A coil is rotated in a magnetic field to act as an a.c. generator.\n\n(a) State two ways to increase the peak e.m.f. produced by the generator. [2]\n(b) Sketch and describe the shape of the output voltage against time. [2]\n(c) State the function of the slip rings. [1]",
+            "A coil is rotated in a magnetic field to act as an a.c. generator.\n\n(a) State two ways to increase the peak e.m.f. produced by the generator. [2]\n(b) Describe the shape of a graph of the output voltage against time. [2]\n(c) State the function of the slip rings. [1]",
           marks: 5,
           modelAnswer:
-            "(a) Any two of: rotate the coil faster (higher frequency); use more turns on the coil; use a stronger magnet (greater flux density); use a coil of larger area.\n\n(b) The output is alternating: a sine curve that goes positive then negative, repeating. The voltage is zero when the plane of the coil is perpendicular to the field (sides moving along the field lines, cutting none) and maximum when the plane of the coil is parallel to the field (sides cutting field lines fastest).\n\n(c) Slip rings (with brushes) make a continuous sliding electrical contact between the rotating coil and the external circuit, allowing the alternating current to be carried out without the wires twisting.",
+            "(a) Any two of: rotate the coil faster (higher frequency); use more turns on the coil; use a stronger magnet (greater flux density); use a coil of larger area.\n\n(b) The output is alternating: a smooth sine wave that goes positive, then negative, and keeps repeating, with equal peaks above and below zero. The voltage is zero when the plane of the coil is perpendicular to the field (sides moving along the field lines, cutting none) and maximum when the plane of the coil is parallel to the field (sides cutting field lines fastest).\n\n(c) Slip rings (with brushes) make a continuous sliding electrical contact between the rotating coil and the external circuit, allowing the alternating current to be carried out without the wires twisting.",
           markScheme: [
             "(a) First way to increase peak e.m.f.: rotate the coil faster / use more turns / stronger magnet / larger coil area [1]",
             "(a) Second way to increase peak e.m.f.: use more turns on the coil / stronger magnet / larger area / rotate faster (distinct from first) [1]",
-            "(b) Alternating sine curve going positive and negative repeatedly [1]",
-            "(b) Zero voltage when coil plane is perpendicular to field (cutting no lines) and maximum when parallel (cutting fastest) [1]",
+            "(b) alternates: the voltage goes positive, then negative, and keeps repeating [1]",
+            "(b) smooth curve (sine wave) with equal peaks above and below zero [1]",
             "(c) Slip rings give continuous sliding electrical contact between rotating coil and external circuit [1]",
           ],
           commonError:
@@ -3076,7 +3076,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p3-13",
           question:
-            "(a) Describe the plum-pudding model of the atom. [2]\n(b) Describe the result of the alpha-particle scattering experiment and explain how it led to the nuclear model of the atom. [3]",
+            "Extension (beyond 4PH1)\n\n(a) Describe the plum-pudding model of the atom. [2]\n(b) Describe the result of the alpha-particle scattering experiment and explain how it led to the nuclear model of the atom. [3]",
           marks: 5,
           modelAnswer:
             "(a) In the plum-pudding model the atom was thought to be a sphere of positive charge (the 'pudding') with negatively charged electrons (the 'plums') embedded throughout it. The positive charge and mass were spread evenly through the whole atom.\n\n(b) Alpha particles were fired at a thin gold foil. Most passed straight through with little or no deflection, but a few were deflected through large angles and a very small number bounced almost straight back. The fact that most passed through showed the atom is mostly empty space; the large-angle deflections showed there is a small, dense, positively charged region — the nucleus — that repels the positive alpha particles. This led to the nuclear model of the atom.",
@@ -3099,7 +3099,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p3-14",
           question:
-            "A nuclear reaction is written: ²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + x ¹₀n.\n\n(a) Using conservation of nucleon number and proton number, determine the value of x. [3]\n(b) State what type of nuclear reaction this is. [1]",
+            "A nuclear reaction is written: ²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + x ¹₀n.\n\n(a) Use conservation of nucleon number to find the value of x, and check that proton number is also conserved. [3]\n(b) State what type of nuclear reaction this is. [1]",
           marks: 4,
           modelAnswer:
             "(a) Nucleon numbers: left = 235 + 1 = 236. Right = 141 + 92 + x(1) = 233 + x. So 236 = 233 + x → x = 3.\nCheck proton numbers: left = 92 + 0 = 92; right = 56 + 36 + 0 = 92. ✓ (neutrons have proton number 0)\nSo x = 3 neutrons.\n\n(b) Nuclear fission.",
@@ -3187,14 +3187,14 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p3-17",
           question:
-            "A spring has an unstretched length of 8.0 cm. When a 4.0 N weight is hung from it, its length becomes 12 cm. It obeys Hooke's law.\n\n(a) Calculate the spring constant in N/cm. [2]\n(b) Calculate the length of the spring when a 6.0 N weight is hung from it. [3]",
+            "(Part (a) is beyond 4PH1.) A spring has an unstretched length of 8.0 cm. When a 4.0 N weight is hung from it, its length becomes 12 cm. It obeys Hooke's law.\n\n(a) Calculate the spring constant in N/cm. [2]\n(b) Calculate the length of the spring when a 6.0 N weight is hung from it. [3]",
           marks: 5,
           modelAnswer:
-            "(a) Extension = 12 − 8.0 = 4.0 cm. k = F/x = 4.0/4.0 = 1.0 N/cm\n\n(b) Extension for 6.0 N: x = F/k = 6.0/1.0 = 6.0 cm. New length = 8.0 + 6.0 = 14 cm",
+            "(a) Extension = 12 − 8.0 = 4.0 cm. k = F/x = 4.0/4.0 = 1.0 N/cm\n\n(b) Extension for 6.0 N: x = F/k = 6.0/1.0 = 6.0 cm (or by proportion: 4.0 × 6.0/4.0 = 6.0 cm). New length = 8.0 + 6.0 = 14 cm",
           markScheme: [
             "(a) extension = 4.0 cm [1]",
             "(a) k = 1.0 N/cm [1]",
-            "(b) extension = F/k = 6.0 cm [1]",
+            "(b) extension = F/k, or by proportion 4.0 × 6.0/4.0, = 6.0 cm [1]",
             "(b) add to natural length [1]",
             "(b) 14 cm [1]",
           ],
@@ -3396,16 +3396,16 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-03",
           question:
-            "(a) State the principle of conservation of energy. [1]\n(b) A 0.040 kg arrow leaves a bow at 50 m/s. The bowstring was pulled back doing 60 J of work on the arrow. Calculate the kinetic energy of the arrow as it leaves and comment on the efficiency of the energy transfer. [4]",
+            "(a) State the principle of conservation of energy. [1]\n(b) A 0.040 kg arrow leaves a bow at 50 m/s. Pulling back the bowstring took 60 J of work. Calculate the kinetic energy of the arrow as it leaves, calculate the efficiency of the energy transfer, and state what happens to the rest of the energy. [4]",
           marks: 5,
           modelAnswer:
-            "(a) Energy cannot be created or destroyed, only transferred (transformed) from one form (or store) to another; the total energy is constant.\n\n(b) KE = ½mv² = ½ × 0.040 × 50² = ½ × 0.040 × 2500 = 50 J. The bow did 60 J of work but the arrow gains only 50 J of kinetic energy, so the transfer is not 100% efficient. Efficiency = 50/60 × 100 = 83%. The 'missing' 10 J is transferred to other forms such as heat and sound in the bow and string.",
+            "(a) Energy cannot be created or destroyed, only transferred (transformed) from one form (or store) to another; the total energy is constant.\n\n(b) KE = ½mv² = ½ × 0.040 × 50² = ½ × 0.040 × 2500 = 50 J. 60 J of work was done on the bow but the arrow gains only 50 J of kinetic energy, so the transfer is not 100% efficient. Efficiency = 50/60 × 100 = 83%. The 'missing' 10 J is transferred to other forms such as heat and sound in the bow and string.",
           markScheme: [
             "(a) energy cannot be created or destroyed, only transferred [1]",
             "(b) KE = ½mv² used [1]",
             "(b) KE = 50 J [1]",
             "(b) efficiency = 50/60 × 100 = 83% [1]",
-            "(b) remaining energy transferred to heat/sound [1]",
+            "(b) the other 10 J is transferred to heat / sound in the bow, string and air (accept: stays in the moving bow and string) [1]",
           ],
           commonError:
             "Forgetting to square the speed, or assuming all 60 J becomes kinetic energy.",
@@ -3512,13 +3512,13 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-07",
           question:
-            "A ray of light travels from water (refractive index 1.33) into air.\n\n(a) Explain why the ray bends away from the normal as it enters the air. [2]\n(b) Calculate the critical angle for the water–air boundary. (sin⁻¹(0.752) = 48.8°) [3]",
+            "A ray of light travels from water (refractive index 1.33) into air.\n\n(a) Explain why the ray bends away from the normal as it enters the air. [2]\n(b) Calculate the critical angle for the water–air boundary. [3]",
           marks: 5,
           modelAnswer:
             "(a) Light travels faster in air (the less dense/optically less dense medium) than in water. When it speeds up on entering the air it bends away from the normal.\n\n(b) sin c = 1/n = 1/1.33 = 0.752 → c = sin⁻¹(0.752) = 48.8°",
           markScheme: [
             "(a) light speeds up entering air [1]",
-            "(a) so it bends away from the normal [1]",
+            "(a) air is (optically) less dense than water / has a lower refractive index (accept: a ray that speeds up bends away from the normal) [1]",
             "(b) sin c = 1/n used [1]",
             "(b) sin c = 0.752 [1]",
             "(b) c = 48.8° [1]",
@@ -3633,8 +3633,8 @@ export const physicsExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Any two of: increase the current; increase the number of turns on the coil; add a soft iron core (place an iron core inside the coil).\n\n(b) An electromagnet can be switched on and off (and its strength can be varied), whereas a permanent magnet is always magnetic.\n\n(c) Any one of: a crane in a scrapyard for lifting iron/steel; an electric bell; a relay; a loudspeaker; magnetic door locks.",
           markScheme: [
-            "(a) increase current [1]",
-            "(a) more turns / add iron core [1]",
+            "(a) increase the current / more turns on the coil / add a soft iron core [1]",
+            "(a) a second, different one of these: more turns on the coil / add a soft iron core / increase the current [1]",
             "(b) can be switched on/off (or strength varied) [1]",
             "(c) valid practical use [1]",
           ],
@@ -3645,7 +3645,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-12",
           question:
-            "An ideal transformer has 800 turns on the primary coil and 200 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.\n\n(a) Calculate the secondary voltage. [2]\n(b) The secondary delivers a power of 36 W. Calculate the secondary current. [2]\n(c) State the primary current, assuming the transformer is 100% efficient. [2]",
+            "An ideal transformer has 800 turns on the primary coil and 200 turns on the secondary coil. The primary is connected to a 240 V a.c. supply.\n\n(a) Calculate the secondary voltage. [2]\n(b) The secondary delivers a power of 36 W. Calculate the secondary current. [2]\n(c) Calculate the primary current, assuming the transformer is 100% efficient. [2]",
           marks: 6,
           modelAnswer:
             "(a) Vs = Vp × Ns/Np = 240 × 200/800 = 240 × 0.25 = 60 V\n\n(b) P = Vs Is → Is = P/Vs = 36/60 = 0.60 A\n\n(c) Power in = power out = 36 W. Ip = P/Vp = 36/240 = 0.15 A",
@@ -3686,8 +3686,8 @@ export const physicsExam: ComprehensiveExam = {
           markScheme: [
             "(a) same number of protons / same element [1]",
             "(a) different number of neutrons [1]",
-            "(b) both have 6 protons [1]",
-            "(b) C-12 has 6 neutrons, C-14 has 8 neutrons [1]",
+            "(b) different numbers of neutrons: carbon-14 has more [1]",
+            "(b) carbon-12 has 6 neutrons and carbon-14 has 8 / carbon-14 has two more neutrons [1]",
             "(c) beta [1]",
           ],
           commonError:
@@ -3741,7 +3741,7 @@ export const physicsExam: ComprehensiveExam = {
           modelAnswer:
             "(a) A massive star spends most of its life on the main sequence, fusing hydrogen into helium. When the core hydrogen runs out it expands to become a red supergiant. It then explodes in a supernova. The remaining core collapses to form either a neutron star or, if massive enough, a black hole.\n\n(b) A nebula is a cloud of gas and dust (in space) from which stars form (and which can also be ejected when stars die).",
           markScheme: [
-            "(a) main sequence: fuses hydrogen to helium [1]",
+            "(a) main sequence: fuses hydrogen to helium (accept: it changes when the hydrogen in its core runs out) [1]",
             "(a) expands to a red supergiant [1]",
             "(a) explodes as a supernova [1]",
             "(a) leaves a neutron star or black hole [1]",
@@ -3759,7 +3759,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-16",
           question:
-            "A 1500 kg car travelling at 25 m/s skids to a stop. The maximum frictional braking force from the road is 9000 N.\n\n(a) Calculate the deceleration of the car. [2]\n(b) Calculate the time taken to stop. [2]\n(c) Calculate the stopping (braking) distance using the work–energy idea. [3]",
+            "A 1500 kg car travelling at 25 m/s skids to a stop. The maximum frictional braking force from the road is 9000 N.\n\n(a) Calculate the deceleration of the car. [2]\n(b) Calculate the time taken to stop. [2]\n(c) Calculate the braking distance using the work–energy idea. [3]",
           marks: 7,
           modelAnswer:
             "(a) a = F/m = 9000/1500 = 6.0 m/s² (deceleration)\n\n(b) Using v = u + at: 0 = 25 + (−6.0)t → t = 25/6.0 = 4.17 s ≈ 4.2 s\n\n(c) KE = ½mv² = ½ × 1500 × 25² = ½ × 1500 × 625 = 468 750 J. Work done by friction = F × d = KE → d = KE/F = 468 750/9000 = 52.1 m ≈ 52 m",
@@ -3767,7 +3767,7 @@ export const physicsExam: ComprehensiveExam = {
             "(a) a = F/m used [1]",
             "(a) 6.0 m/s² [1]",
             "(b) v = u + at used [1]",
-            "(b) 4.2 s (ecf) [1]",
+            "(b) 4.2 s (allow error carried forward) [1]",
             "(c) KE = ½mv² = 468 750 J [1]",
             "(c) d = KE/F used [1]",
             "(c) 52 m [1]",
@@ -3795,7 +3795,7 @@ export const physicsExam: ComprehensiveExam = {
         {
           id: "exam-physics-qa-p4-17",
           question:
-            "(a) Explain how an electric kettle's heating element is used safely with an earth wire and a fuse. [3]\n(b) The kettle is double-insulated (Class II) version with a plastic casing. Explain why such an appliance does not need an earth wire. [2]",
+            "(a) An electric kettle has a metal casing. Explain how its earth wire and fuse protect the user if a fault makes the live wire touch the casing. [3]\n(b) A hair dryer is double-insulated (Class II) and has a plastic casing. Explain why it does not need an earth wire. [2]",
           marks: 5,
           modelAnswer:
             "(a) The metal casing is connected to the earth wire. If a fault makes the live wire touch the casing, a large current flows to earth through the low-resistance earth wire. This large current melts/blows the fuse, breaking the circuit and disconnecting the live supply, so the casing cannot give a user an electric shock.\n\n(b) A double-insulated appliance has a casing made of an insulating material (plastic), and the wiring has two layers of insulation. There is no exposed metal that could become live, so it is impossible for the user to touch a live metal part — therefore no earth wire is needed.",

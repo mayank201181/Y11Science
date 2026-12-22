@@ -9,10 +9,10 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "Breaking chemical bonds always requires energy input; forming bonds always releases energy. Whether a reaction feels 'hot' or 'cold' depends on which process wins overall.",
     "The reaction of thermite (iron oxide + aluminium) reaches over 2500 °C — hot enough to melt through steel — because the Al–O bonds formed are far stronger than the Fe–O bonds broken.",
-    "Citric acid and sodium bicarbonate react endothermically in water: the cold-pack you'd put on a sports injury exploits exactly this principle, pulling heat from your skin as the reaction proceeds.",
+    "Citric acid and sodium bicarbonate react endothermically in water, so the mixture gets colder. An instant sports cold pack cools in a similar way, but it uses ammonium nitrate or urea dissolving in water, which takes heat from your skin.",
     "Bond enthalpy values are averages across many different molecules, so enthalpy calculations using them give estimates, not exact figures — a nuance that matters in industrial process design.",
     "Combustion of just 1 gram of hydrogen gas releases about 142 kJ of energy — roughly three times the energy per gram of petrol — which is why hydrogen is being explored as a clean fuel.",
-    "Hess's Law (that enthalpy change is path-independent) was experimentally verified in 1840 by Germain Hess, decades before chemists fully understood why it works — it follows directly from conservation of energy.",
+    "Hess's Law (that enthalpy change is path-independent) was experimentally verified in 1840 by Germain Hess, two years before Julius Robert von Mayer stated the general law that explains it: conservation of energy.",
   ],
 
   experiments: [
@@ -29,12 +29,12 @@ export const extras: TopicExtras = {
         "Place the citric acid in one bag and the bicarbonate of soda in a second bag.",
         "Measure and record the starting temperature of the water.",
         "Add the water to the citric acid bag and seal it. Note the temperature — it should drop (endothermic).",
-        "Now empty both bags into the same bag or a cup, stir gently and monitor the temperature again.",
+        "Now tip both into a cup or an OPEN bag, stir gently and monitor the temperature again. Never seal the mixture: it gives off carbon dioxide, which would burst the bag.",
         "Record the maximum or minimum temperature reached and compare with your starting value.",
         "Calculate the approximate temperature change (ΔT) and discuss whether the reaction is exothermic or endothermic overall.",
       ],
       science:
-        "Dissolving citric acid in water is slightly endothermic, absorbing heat from the surroundings. When citric acid reacts with bicarbonate of soda, carbon dioxide gas is released and an overall endothermic neutralisation occurs, so the mixture cools. This is the same principle used in reusable cold packs. Comparing measured temperature changes illustrates the concept of enthalpy change and energy transfer to or from the surroundings.",
+        "Dissolving citric acid in water is slightly endothermic, absorbing heat from the surroundings. When citric acid reacts with bicarbonate of soda, carbon dioxide gas is released and the reaction is endothermic overall, so the mixture cools. Single-use instant cold packs cool in a similar way, using ammonium nitrate or urea dissolving in water; reusable gel packs are just chilled in a freezer. Comparing measured temperature changes illustrates the concept of enthalpy change and energy transfer to or from the surroundings.",
       safety:
         "Both chemicals are food-grade and safe to handle. Avoid eye contact. Adult supervision recommended for younger students. Do not taste or ingest.",
     },
@@ -58,9 +58,9 @@ export const extras: TopicExtras = {
         "Compare your value with the food-label 'energy per gram' for the peanut and discuss sources of error.",
       ],
       science:
-        "Combustion of fats and carbohydrates in food is highly exothermic — bond energy released when C–H and C–C bonds react with O₂ to form CO₂ and H₂O greatly exceeds the energy needed to break the initial bonds. This simple calorimetry experiment demonstrates enthalpy of combustion and shows why foods are energy-dense. Heat losses to the air mean the measured value will be much lower than the true value, illustrating why industrial bomb calorimeters are used for accurate measurements.",
+        "Combustion of fats and carbohydrates in food is highly exothermic — the energy released when C=O and O–H bonds form in CO₂ and H₂O is much greater than the energy needed to break the C–H, C–C and O=O bonds. This simple calorimetry experiment demonstrates enthalpy of combustion and shows why foods are energy-dense. Heat losses to the air mean the measured value will be much lower than the true value, illustrating why industrial bomb calorimeters are used for accurate measurements.",
       safety:
-        "Perform near an open window or outdoors. Keep a glass of water nearby. An adult should supervise the lighting step. Never leave burning material unattended. Keep hair tied back and loose clothing away from the flame. Do not use foods that have been treated with chemicals or oils beyond normal cooking.",
+        "An adult must be with you throughout. Do not burn peanuts if anyone at home has a nut allergy: use a crisp, popcorn or dry pasta instead. Wear eye protection, work near an open window or outdoors, and stand the water container on a firm, fireproof support (do not hold it). Keep a glass of water nearby, tie hair back, keep loose clothing away from the flame, never leave anything burning, and do not eat any of the food.",
     },
   ],
 };

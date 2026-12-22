@@ -563,7 +563,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "The UK and Singapore domestic mains supply is approximately 230 V alternating current (a.c.) at a frequency of 50 Hz, meaning the current changes direction 50 complete cycles per second. Common traps include labelling mains electricity as d.c. (direct current has 0 Hz frequency) or confusing the voltage value with the frequency.",
+      "The UK and Singapore domestic mains supply is approximately 230 V alternating current (a.c.) at a frequency of 50 Hz, meaning the current goes through 50 complete cycles every second (so it reverses direction 100 times a second). Common traps include labelling mains electricity as d.c. (direct current has 0 Hz frequency) or confusing the voltage value with the frequency.",
     difficulty: "warmup",
     hints: [
       "Does domestic mains electricity use direct current or alternating current?",
@@ -1303,7 +1303,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "phys-electricity-bm6-09",
     question:
-      "Why are light-dependent resistors (LDRs) and NTC thermistors classified as non-ohmic components in circuit design?",
+      "Why can light-dependent resistors (LDRs) and NTC thermistors be used as sensors in a circuit, when an ordinary fixed resistor cannot?",
     options: [
       "Their resistance depends on external conditions like light or temperature rather than remaining constant",
       "They allow electric current to flow in only one direction around a circuit",
@@ -1312,10 +1312,10 @@ const paper6Questions: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "An ohmic conductor maintains a constant resistance so that current is directly proportional to potential difference. LDRs and thermistors are non-ohmic sensors because their resistance changes in response to environmental conditions (light intensity or temperature) rather than staying constant. A common trap is confusing sensors with diodes (one-way conduction) or solar cells (which generate an e.m.f.).",
+      "A fixed resistor keeps the same resistance. An LDR's resistance changes with light intensity and an NTC thermistor's resistance changes with temperature, so the current and p.d.s in the circuit change when the surroundings change. That is what a sensor has to do. A common trap is confusing sensors with diodes (one-way conduction) or solar cells (which generate an e.m.f.).",
     difficulty: "core",
     hints: [
-      "What condition must a component's resistance satisfy to be classed as ohmic?",
+      "What stays the same in a fixed resistor but changes in an LDR or a thermistor?",
       "Do LDRs and thermistors generate voltage themselves, or do they change their resistance?",
     ],
     strategy: "Remember sensors vary resistance with surroundings — they are neither batteries nor diodes",

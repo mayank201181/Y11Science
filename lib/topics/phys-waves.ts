@@ -13,7 +13,7 @@ export const physWaves: Topic = {
   guide: [
     {
       heading: "Describing Waves",
-      body: `A **wave** is a periodic disturbance that transfers energy from one place to another **without transferring matter** — the medium oscillates but does not travel with the wave.
+      body: `A **wave** is a periodic disturbance that transfers energy and information from one place to another **without transferring matter** — the medium oscillates but does not travel with the wave.
 
 **Transverse waves** — the oscillation is *perpendicular* to the direction of energy transfer.
 - Examples: light and all electromagnetic waves, water surface waves, waves on a string.
@@ -23,7 +23,7 @@ export const physWaves: Topic = {
 - Example: sound in air, P-waves (seismic).
 - Key features: **compressions** (regions of high pressure / close-together particles) and **rarefactions** (regions of low pressure / spread-out particles).
 
-**Wavefronts** are imaginary lines connecting all points that are at the same stage (phase) of oscillation — e.g. all the crests in a water tank.`,
+**Wavefronts** are imaginary lines connecting all points that are at the same stage (phase) of oscillation — e.g. the line along each crest in a ripple tank.`,
       diagrams: [
         {
           caption: "Transverse wave: labelled anatomy (wavelength, amplitude, crest, trough)",
@@ -33,7 +33,7 @@ export const physWaves: Topic = {
   <!-- equilibrium line -->
   <line x1="10" y1="100" x2="310" y2="100" stroke="#475569" stroke-width="1" stroke-dasharray="4 4"/>
   <!-- wave path: one full cycle then partial -->
-  <path d="M10,100 C40,100 50,30 80,30 C110,30 120,100 150,100 C180,100 190,170 220,170 C250,170 260,100 290,100" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+  <path d="M10,100 C32.8,64.1 54.7,30 80,30 C105.3,30 127.2,64.1 150,100 C172.8,135.9 194.7,170 220,170 C245.3,170 267.2,135.9 290,100" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
   <!-- crest arrow -->
   <line x1="80" y1="30" x2="80" y2="100" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="3 3"/>
   <text x="85" y="28" font-size="11" fill="#fbbf24" font-family="sans-serif">Crest</text>
@@ -44,26 +44,26 @@ export const physWaves: Topic = {
   <line x1="8" y1="30" x2="8" y2="100" stroke="#34d399" stroke-width="1.5"/>
   <line x1="4" y1="30" x2="12" y2="30" stroke="#34d399" stroke-width="1.5"/>
   <line x1="4" y1="100" x2="12" y2="100" stroke="#34d399" stroke-width="1.5"/>
-  <text x="14" y="70" font-size="10" fill="#34d399" font-family="sans-serif">Amplitude (A)</text>
+  <text x="4" y="114" font-size="10" fill="#34d399" font-family="sans-serif">Amplitude (A)</text>
   <!-- wavelength brace -->
   <line x1="10" y1="15" x2="10" y2="22" stroke="#a78bfa" stroke-width="1.5"/>
   <line x1="290" y1="15" x2="290" y2="22" stroke="#a78bfa" stroke-width="1.5"/>
   <line x1="10" y1="18" x2="290" y2="18" stroke="#a78bfa" stroke-width="1.5"/>
   <text x="125" y="14" font-size="10" fill="#a78bfa" font-family="sans-serif">Wavelength (lambda): one full cycle</text>
   <!-- direction arrow -->
-  <line x1="260" y1="120" x2="305" y2="120" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="20" y1="140" x2="85" y2="140" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#arr)"/>
   <defs>
     <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
       <path d="M0,0 L6,3 L0,6 Z" fill="#b7bce0"/>
     </marker>
   </defs>
-  <text x="258" y="135" font-size="10" fill="#b7bce0" font-family="sans-serif">Direction of travel</text>
+  <text x="20" y="156" font-size="10" fill="#b7bce0" font-family="sans-serif">Direction of travel</text>
   <text x="10" y="195" font-size="9" fill="#475569" font-family="sans-serif">Oscillation perpendicular to travel = TRANSVERSE</text>
 </svg>`,
         },
       ],
       keyPoints: [
-        "Waves transfer energy without transferring matter — the medium oscillates in place.",
+        "Waves transfer energy and information without transferring matter — the medium oscillates in place.",
         "Transverse: oscillation perpendicular to travel (e.g. light, waves on a string).",
         "Longitudinal: oscillation parallel to travel (e.g. sound); has compressions and rarefactions.",
         "Wavefronts connect all points at the same phase of oscillation.",
@@ -153,12 +153,12 @@ To find the image in a plane mirror by ray construction:
   <!-- object arrow (in front, left) at x=90 -->
   <line x1="90" y1="130" x2="90" y2="80" stroke="#34d399" stroke-width="2"/>
   <polygon points="90,80 85,92 95,92" fill="#34d399"/>
-  <text x="64" y="78" font-size="10" fill="#34d399" font-family="sans-serif">Object</text>
+  <text x="50" y="92" font-size="10" fill="#34d399" font-family="sans-serif">Object</text>
   <!-- image arrow (behind, right) at x=250, dashed -->
   <line x1="250" y1="130" x2="250" y2="80" stroke="#fb7185" stroke-width="2" stroke-dasharray="4 3"/>
   <polygon points="250,80 245,92 255,92" fill="#fb7185"/>
-  <text x="224" y="78" font-size="10" fill="#fb7185" font-family="sans-serif">Image</text>
-  <text x="206" y="170" font-size="9" fill="#fb7185" font-family="sans-serif">(virtual, same size)</text>
+  <text x="258" y="92" font-size="10" fill="#fb7185" font-family="sans-serif">Image</text>
+  <text x="212" y="146" font-size="9" fill="#fb7185" font-family="sans-serif">(virtual, same size)</text>
   <!-- equal-distance markers -->
   <line x1="90" y1="160" x2="170" y2="160" stroke="#64748b" stroke-width="1" stroke-dasharray="2 2"/>
   <line x1="170" y1="160" x2="250" y2="160" stroke="#64748b" stroke-width="1" stroke-dasharray="2 2"/>
@@ -206,15 +206,15 @@ where i is the angle of incidence (in the less dense medium, e.g. air), r is the
 **Worked example:** A ray in air strikes glass at i = 40°. The refracted angle is 25°. Find n.
 n = sin 40° / sin 25° = 0.6428 / 0.4226 = **1.52** (typical glass)
 
-**Refractive index and speed:**
+**Refractive index and speed (extension: this equation is not on the 4PH1 specification):**
 
 n = c / v   (where c = speed of light in vacuum = 3.0 × 10⁸ m/s, v = speed in medium)
 
 So a medium with n = 1.5 has light speed = 3.0 × 10⁸ / 1.5 = 2.0 × 10⁸ m/s.
 
-**Wavelength inside a medium:** since frequency is unchanged and v = fλ, the wavelength shrinks by the same factor as the speed: λ_medium = λ_vacuum / n. (Red light of 600 nm in air becomes 400 nm inside glass of n = 1.5.)
+**Wavelength inside a medium:** since frequency is unchanged and v = fλ, the wavelength shrinks by the same factor as the speed: λ_medium = λ_vacuum / n. (Orange light of 600 nm in air becomes 400 nm inside glass of n = 1.5.)
 
-**Apparent depth (a refraction effect):** because light from the bottom of a pool or a glass block bends *away* from the normal as it leaves the water/glass, an object viewed from above appears **shallower** than it really is. For viewing straight down, real depth / apparent depth ≈ n. This is why a swimming pool always looks less deep than it is, and why a coin under a glass block seems to rise. (Edexcel treats this qualitatively; you are not required to use the formula.)
+**Apparent depth (a refraction effect):** because light from the bottom of a pool or a glass block bends *away* from the normal as it leaves the water/glass, an object viewed from above appears **shallower** than it really is. For viewing straight down, real depth / apparent depth ≈ n. This is why a swimming pool always looks less deep than it is, and why a coin under a glass block seems to rise. (Apparent depth is not named in the 4PH1 specification: use it as an example of refraction. You are not required to use the formula.)
 
 **Required practical — investigating refraction through a rectangular glass block (Edexcel):**
 1. Place the glass block on a sheet of paper and draw round it to record its **outline**.
@@ -223,7 +223,7 @@ So a medium with n = 1.5 has light speed = 3.0 × 10⁸ / 1.5 = 2.0 × 10⁸ m/s
 4. At the entry point, draw the **normal** (perpendicular to the surface). Measure the angle of incidence i and the angle of refraction r **from the normal** with a protractor.
 5. Repeat for several values of i (e.g. 20°, 30°, 40°, 50°).
 6. Calculate n = sin i / sin r for each, then average — or plot sin i (y-axis) against sin r (x-axis): a straight line through the origin confirms Snell's law and its **gradient = n**.
-- *Precautions:* use a sharp pencil and a thin ray, mark points precisely, and keep your eye directly over the pins to avoid parallax.`,
+- *Precautions:* use a sharp pencil and a thin ray, mark points precisely, line up the pins by looking along them at the level of their bases, and read the protractor from directly above to avoid parallax.`,
       diagrams: [
         {
           caption: "Refraction at an air-glass boundary: incident, normal, refracted ray, and angles labelled",
@@ -251,13 +251,13 @@ So a medium with n = 1.5 has light speed = 3.0 × 10⁸ / 1.5 = 2.0 × 10⁸ m/s
     </marker>
   </defs>
   <!-- refracted ray (bends toward normal) -->
-  <line x1="160" y1="100" x2="200" y2="190" stroke="#34d399" stroke-width="2" marker-end="url(#rarr)"/>
+  <line x1="160" y1="100" x2="204.5" y2="190" stroke="#34d399" stroke-width="2" marker-end="url(#rarr)"/>
   <!-- angle i arc -->
-  <path d="M160,100 m0,-30 a30,30 0 0,0 -22,-22" stroke="#fbbf24" stroke-width="1.2" fill="none"/>
-  <text x="118" y="77" font-size="11" fill="#fbbf24" font-family="sans-serif">i</text>
+  <path d="M160,70 A30,30 0 0,0 140.1,77.6" stroke="#fbbf24" stroke-width="1.2" fill="none"/>
+  <text x="146" y="63" font-size="11" fill="#fbbf24" font-family="sans-serif">i</text>
   <!-- angle r arc -->
-  <path d="M160,100 m0,25 a25,25 0 0,1 10,22" stroke="#34d399" stroke-width="1.2" fill="none"/>
-  <text x="175" y="140" font-size="11" fill="#34d399" font-family="sans-serif">r</text>
+  <path d="M160,125 A25,25 0 0,0 171.1,122.4" stroke="#34d399" stroke-width="1.2" fill="none"/>
+  <text x="166" y="142" font-size="11" fill="#34d399" font-family="sans-serif">r</text>
   <!-- labels -->
   <text x="58" y="65" font-size="10" fill="#fbbf24" font-family="sans-serif">Incident ray</text>
   <text x="202" y="155" font-size="10" fill="#34d399" font-family="sans-serif">Refracted ray</text>
@@ -280,7 +280,7 @@ So a medium with n = 1.5 has light speed = 3.0 × 10⁸ / 1.5 = 2.0 × 10⁸ m/s
       },
       whyItWorks: "Wavefronts must remain continuous across the boundary. If part of a wavefront enters the denser medium and slows while the rest is still in the fast medium, the wavefront tilts — this tilt IS the change in direction. Snell's law follows from the geometric requirement that the wavefront tilt matches the speed ratio: sin i / sin r = v₁ / v₂ = n₂ / n₁.",
       strategies: ["draw a diagram", "identify which medium is denser", "measure angles from the normal"],
-      thinkDeeper: "Snell's law can be derived from Fermat's Principle: light takes the path that minimises travel time. This is the same mathematics that determines the most efficient swimming-then-running route a lifeguard should take to reach a drowning swimmer.",
+      thinkDeeper: "Snell's law can be derived from Fermat's Principle: light takes the path that minimises travel time. This is the same mathematics that determines the most efficient running-then-swimming route a lifeguard should take to reach a drowning swimmer.",
     },
 
     {
@@ -292,14 +292,14 @@ So a medium with n = 1.5 has light speed = 3.0 × 10⁸ / 1.5 = 2.0 × 10⁸ m/s
 **Total internal reflection (TIR):** if the angle of incidence **exceeds** the critical angle, ALL the light is reflected back into the denser medium — no refraction occurs. This is TIR.
 
 **Calculating the critical angle:**
-At the critical angle, r = 90° and sin 90° = 1, so Snell's law gives:
-n = sin i / sin r   →   n = sin c / 1   →   sin c = 1/n   →   **n = 1/sin c**
+At the critical angle the angle in the air is 90°, and sin 90° = 1. The light is now leaving the glass, so the angle in the air goes on top:
+n = sin (angle in air) / sin (angle in glass)   →   n = sin 90° / sin c = 1 / sin c   →   **sin c = 1/n**
 
 For glass (n = 1.5): sin c = 1/1.5 = 0.667, so c = 41.8° ≈ 42°.
 
 **Uses of TIR:**
 - **Optical fibres:** light travels along a thin glass fibre, repeatedly TIR-ing off the walls. Used in broadband internet, endoscopes (medical cameras), and decorative lighting.
-- **Prisms as reflectors:** a 45–45–90° glass prism can turn a light beam by 90° or 180° with TIR. Used in binoculars, periscopes, and SLR cameras.`,
+- **Prisms as reflectors:** a 45–45–90° glass prism can turn a light beam by 90° or 180° with TIR. Used in binoculars and periscopes.`,
       keyPoints: [
         "TIR occurs only when light travels from a denser into a less dense medium.",
         "Critical angle c: angle of incidence at which refracted ray is at 90° (along boundary).",
@@ -307,12 +307,14 @@ For glass (n = 1.5): sin c = 1/1.5 = 0.667, so c = 41.8° ≈ 42°.
         "For i > c: total internal reflection — no light escapes, angle of reflection = angle of incidence.",
         "Applications: optical fibres (communications, medicine) and reflecting prisms (binoculars, periscopes).",
       ],
-      strategies: ["identify the denser medium", "set r = 90° to derive the critical angle formula"],
+      strategies: ["identify the denser medium", "set the angle in air to 90° to derive the critical angle formula"],
     },
 
     {
       heading: "Diffraction",
-      body: `**Diffraction** is the spreading out of waves as they pass **through a gap** or **around the edge of an obstacle**. It is a property of all waves — water, sound, light — and is the key evidence that something behaves as a wave.
+      body: `*(Edexcel 4PH1 Exam Note: diffraction is not on the 4PH1 specification, so this whole section is extension only.)*
+
+**Diffraction** is the spreading out of waves as they pass **through a gap** or **around the edge of an obstacle**. It is a property of all waves — water, sound, light — and is the key evidence that something behaves as a wave.
 
 After passing a gap, the straight wavefronts become **curved at the edges**; with a very narrow gap they become almost semicircular, as if the gap were a new point source.
 
@@ -430,7 +432,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
   <!-- focal points -->
   <!-- F on right side: x=220 -->
   <circle cx="220" cy="100" r="3" fill="#fbbf24"/>
-  <text x="224" y="113" font-size="10" fill="#fbbf24" font-family="sans-serif">F</text>
+  <text x="224" y="94" font-size="10" fill="#fbbf24" font-family="sans-serif">F</text>
   <!-- 2F on right: x=270 -->
   <circle cx="270" cy="100" r="3" fill="#fbbf24"/>
   <text x="274" y="113" font-size="10" fill="#fbbf24" font-family="sans-serif">2F</text>
@@ -478,7 +480,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
 
   learn: {
     keyFacts: [
-      "Waves transfer energy without transferring matter.",
+      "Waves transfer energy and information without transferring matter.",
       "Transverse waves oscillate perpendicular to the direction of travel (e.g. light, water surface).",
       "Longitudinal waves oscillate parallel to the direction of travel (e.g. sound).",
       "Wave equation: v = fλ (speed = frequency × wavelength).",
@@ -487,14 +489,14 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
       "Plane mirror image is virtual, upright, same size, and laterally inverted.",
       "Snell's law / refractive index: n = sin i / sin r.",
       "Critical angle formula: n = 1/sin c; total internal reflection occurs when i > c.",
-      "Converging lens: object beyond F gives real, inverted image; object inside F gives virtual, upright, magnified image.",
-      "Magnification = image height / object height = image distance / object distance.",
-      "Lens uses: magnifying glass, camera/eye, projector, long-sight spectacles; power P = 1/f (dioptres).",
+      "Extension (not in 4PH1): converging lens: object beyond F gives real, inverted image; object inside F gives virtual, upright, magnified image.",
+      "Extension (not in 4PH1): magnification = image height / object height = image distance / object distance.",
+      "Extension (not in 4PH1): lens uses: magnifying glass, camera/eye, projector, long-sight spectacles; power P = 1/f (dioptres).",
       "Dispersion: violet refracted most, red least; n is higher for shorter wavelengths in glass.",
-      "Diffraction: waves spread through a gap or round an obstacle; greatest when the gap ≈ the wavelength.",
-      "More diffraction comes from a narrower gap and/or a longer wavelength.",
+      "Extension (not in 4PH1): diffraction: waves spread through a gap or round an obstacle; greatest when the gap ≈ the wavelength.",
+      "Extension (not in 4PH1): more diffraction comes from a narrower gap and/or a longer wavelength.",
       "Refraction practical: trace a ray through a glass block, measure i and r from the normal, find n = sin i / sin r.",
-      "Wavelength in a medium shrinks: λ_medium = λ_vacuum / n (frequency unchanged).",
+      "Extension (not in 4PH1): wavelength in a medium shrinks: λ_medium = λ_vacuum / n (frequency unchanged).",
     ],
     flashcards: [
       { front: "What is a transverse wave? Give two examples.", back: "Oscillation perpendicular to direction of energy transfer. Examples: light (and all EM waves), waves on a string, water surface waves." },
@@ -506,7 +508,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
       { front: "What is refractive index n? Give the formula.", back: "A measure of how much a medium slows light compared to a vacuum. n = sin i / sin r (Snell's law). Also n = c / v." },
       { front: "Define critical angle and state its formula.", back: "The angle of incidence (in the denser medium) at which the refracted ray grazes along the boundary (r = 90°). Formula: n = 1/sin c, so sin c = 1/n." },
       { front: "What conditions are required for total internal reflection?", back: "1. Light must be travelling from a denser to a less dense medium. 2. Angle of incidence must be greater than the critical angle." },
-      { front: "State two uses of total internal reflection.", back: "Optical fibres (internet/endoscopes) and totally reflecting prisms (binoculars, periscopes, cameras)." },
+      { front: "State two uses of total internal reflection.", back: "Optical fibres (internet/endoscopes) and totally reflecting prisms (binoculars, periscopes)." },
       { front: "A converging lens forms a real image. What does real mean?", back: "Rays of light actually converge at that point — the image can be projected onto a screen. It forms on the opposite side of the lens from the object." },
       { front: "When does a converging lens act as a magnifying glass?", back: "When the object is placed between the lens and the principal focus (inside F). The image is virtual, upright, and magnified." },
       { front: "Why does a prism disperse white light into a spectrum?", back: "Different colours (wavelengths) travel at slightly different speeds in glass, so each is refracted by a different amount. Violet is refracted most, red least." },
@@ -519,7 +521,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
     ],
     keyTerms: [
       { term: "Transverse wave", definition: "A wave in which the oscillation of particles is perpendicular to the direction of energy transfer." },
-      { term: "Longitudinal wave", definition: "A wave in which the oscillation of particles is parallel (along) the direction of energy transfer, producing compressions and rarefactions." },
+      { term: "Longitudinal wave", definition: "A wave in which the oscillation of particles is parallel to (along) the direction of energy transfer, producing compressions and rarefactions." },
       { term: "Wavelength (λ)", definition: "The distance between two adjacent points that are in phase (e.g. crest to crest). Measured in metres." },
       { term: "Frequency (f)", definition: "The number of complete wave cycles passing a point per second. Unit: hertz (Hz)." },
       { term: "Period (T)", definition: "The time for one complete wave cycle. T = 1/f. Unit: second (s)." },
@@ -669,7 +671,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         markScheme: [
           "n = sin 48° / sin 30° (correct substitution) (1 mark)",
           "n = 1.49 (accept 1.48–1.50) with no unit (1 mark)",
-          "sin c = 1/1.49 correctly used (1 mark)",
+          "sin c = 1/n used with the value of n from part (a), e.g. sin c = 1/1.49 (1 mark)",
           "c = 42° (accept 41°–43°) (1 mark)",
           "States total internal reflection (1 mark)",
           "Justifies: 45° > critical angle / i > c (1 mark)",
@@ -679,7 +681,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         difficulty: "core",
         hints: [
           "Snell's law: n = sin(angle in air) / sin(angle in glass). Which angle is which here?",
-          "For the critical angle, set r = 90° in Snell's law so sin r = 1.",
+          "For the critical angle, the angle in air is 90°, so n = sin 90° / sin c = 1 / sin c.",
           "Compare 45° with the critical angle you calculated to decide about TIR.",
         ],
         solutions: [
@@ -700,15 +702,15 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
         marks: 7,
         modelAnswer: "(a) Virtual and upright. The object (3 cm) is inside the focal length (5 cm), so the lens acts as a magnifying glass. Rays diverge after the lens and only appear to come from a point on the same side as the object.\n(b) Magnification = image distance / object distance = 7.5 / 3 = 2.5 (no unit)\n(c) Light enters the glass fibre and strikes the wall at an angle greater than the critical angle. Total internal reflection occurs — all light reflects back into the glass. This repeats along the entire length of the fibre, so the light (carrying the signal) travels from one end to the other with very little loss. The signal can carry data (e.g. broadband internet) encoded as pulses of light.",
         markScheme: [
-          "Virtual (1 mark)",
-          "Upright / same side as object; object inside F / inside focal length (1 mark)",
+          "Virtual and upright (1 mark)",
+          "Because the object is inside F / inside the focal length (3 cm < 5 cm) (1 mark)",
           "Magnification = image distance / object distance = 7.5 / 3 (1 mark)",
           "Magnification = 2.5 (no unit) (1 mark)",
           "Light hits wall at angle greater than critical angle (1 mark)",
           "Total internal reflection keeps light inside the fibre (1 mark)",
           "Signal travels along fibre from one end to the other / carries data as pulses (1 mark)",
         ],
-        commonError: "For part (b): using image height and object height instead of image and object distances (both methods are valid, but students sometimes mix them). For part (c): saying light is reflected by mirrors inside the fibre, rather than TIR.",
+        commonError: "For part (b): dividing the wrong way round (object distance ÷ image distance = 0.4), or mixing a height with a distance in the same ratio. For part (c): saying light is reflected by mirrors inside the fibre, rather than TIR.",
         guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
         difficulty: "core",
         hints: [
@@ -1080,7 +1082,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             options: ["refraction", "dispersion", "diffraction", "reflection"],
             answerIndex: 2,
             explanation: "Diffraction is the spreading of waves as they pass through a gap or around an obstacle. The spreading is greatest when the gap width is comparable to the wavelength.",
-            guideRef: "Describing Waves",
+            guideRef: "Diffraction",
             difficulty: "warmup",
           },
           {
@@ -1094,7 +1096,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             ],
             answerIndex: 1,
             explanation: "Diffraction is greatest when the gap is narrow (close to the wavelength) and the wavelength is long. A narrow gap and a long wavelength together give the most pronounced spreading.",
-            guideRef: "Describing Waves",
+            guideRef: "Diffraction",
             difficulty: "core",
             hints: [
               "Diffraction increases as the gap gets closer in size to the wavelength.",
@@ -1393,7 +1395,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Correct longitudinal example, e.g. sound (1 mark)",
               "Transfer energy but not matter / not the medium (1 mark)",
             ],
-            commonError: "Saying waves transfer 'particles' or matter — only energy is transferred.",
+            commonError: "Saying waves transfer 'particles' or matter — they transfer energy (and information), not matter.",
             guideRef: "Describing Waves",
             difficulty: "warmup",
           },
@@ -1543,7 +1545,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Explanation 2: longer wavelength diffracts more for a given gap (1 mark)",
             ],
             commonError: "Saying a wider gap increases diffraction — it is the opposite; a narrow gap (comparable to the wavelength) maximises diffraction.",
-            guideRef: "Describing Waves",
+            guideRef: "Diffraction",
             difficulty: "core",
             hints: [
               "Diffraction depends on how the gap width compares with the wavelength.",
@@ -1627,9 +1629,9 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "λ = 6.0 × 10⁻⁷ m / 600 nm (1 mark)",
               "v = c/n = 3.0 × 10⁸ / 1.5 (1 mark)",
               "v = 2.0 × 10⁸ m/s (1 mark)",
-              "λ in glass = 2.0 × 10⁸ / 5.0 × 10¹⁴ = 4.0 × 10⁻⁷ m (1 mark)",
+              "λ in glass = v/f = 2.0 × 10⁸ / 5.0 × 10¹⁴, or 6.0 × 10⁻⁷ / 1.5 (1 mark)",
+              "λ in glass = 4.0 × 10⁻⁷ m / 400 nm (1 mark)",
               "Frequency unchanged → colour unchanged (1 mark)",
-              "Wavelength shortens in glass (1 mark)",
             ],
             commonError: "Using the vacuum speed (3.0 × 10⁸) to find the wavelength inside the glass — you must use the slower speed in the glass (2.0 × 10⁸ m/s).",
             guideRef: "Refraction and Refractive Index",
@@ -1768,7 +1770,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Overall the line of sight is raised so the observer sees over the wall (1 mark)",
               "Prisms: brighter/sharper image / no light loss / no double images via TIR (1 mark)",
             ],
-            commonError: "Saying the mirrors are at 90° to each other but forgetting they are at 45° to the incoming light path.",
+            commonError: "Saying the mirrors are at 90° to each other: in a simple periscope they are parallel and face each other, each at 45° to the incoming light.",
             guideRef: "Reflection of Light",
             difficulty: "core",
             hints: [
@@ -1836,10 +1838,10 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             markScheme: [
               "Angle of reflection at first mirror = 30° (1 mark)",
               "Angle of incidence at second mirror = 60° (from perpendicular mirrors) (1 mark)",
-              "Total deviation = (180° − 2 × 30°) + (180° − 2 × 60°) = 180° (1 mark)",
-              "180° deviation → emerges antiparallel / back parallel to original direction (1 mark)",
+              "Total deviation = (180° − 2 × 30°) + (180° − 2 × 60°) = 180°, or an equivalent proof, e.g. the angles between the rays, 60° + 120° = 180°, are co-interior angles (1 mark)",
+              "180° deviation (or co-interior angles) → emerges antiparallel / back parallel to original direction (1 mark)",
             ],
-            commonError: "Not realising the deviation at each mirror is twice the angle of incidence, or forgetting that perpendicular mirrors make the two incidence angles add to 90°.",
+            commonError: "Taking the deviation at each mirror as 2i: that is the angle between the incident and reflected rays, and the ray is turned through 180° − 2i. Also forgetting that perpendicular mirrors make the two incidence angles add to 90°.",
             guideRef: "Reflection of Light",
             difficulty: "challenge",
             hints: [
@@ -1852,9 +1854,9 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               {
                 label: "Corner-reflector geometry",
                 steps: [
-                  "First mirror: reflects at 30°; deviation = 2 × 30° = 60°.",
-                  "Second mirror (perpendicular): angle of incidence = 90° − 30° = 60°; deviation = 2 × 60° = 120°.",
-                  "Total deviation = 60° + 120° = 180°.",
+                  "First mirror: reflects at 30°; deviation = 180° − 2 × 30° = 120°.",
+                  "Second mirror (perpendicular): angle of incidence = 90° − 30° = 60°; deviation = 180° − 2 × 60° = 60°.",
+                  "Total deviation = 120° + 60° = 180°.",
                   "A 180° deviation means the ray returns parallel to its original direction.",
                 ],
               },
@@ -1927,7 +1929,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Slows down on entering glass (1 mark)",
               "Bends toward the normal (1 mark)",
               "n = sin i / sin r (1 mark)",
-              "Symbols defined: i = angle of incidence, r = angle of refraction, both from the normal (1 mark)",
+              "Symbols defined: n = refractive index, i = angle of incidence, r = angle of refraction (1 mark)",
             ],
             commonError: "Saying the light speeds up entering glass — it slows down in the denser medium.",
             guideRef: "Refraction and Refractive Index",
@@ -2092,12 +2094,12 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             id: "phys-waves-bq3-07",
             question: "A ray of light passes from air into a transparent plastic block. The angle of incidence is 58° and the angle of refraction is 33°.\n(a) Calculate the refractive index of the plastic. [2]\n(b) Calculate the speed of light in the plastic. (c = 3.0 × 10⁸ m/s) [2]\n(c) Calculate the critical angle for this plastic. [2]",
             marks: 6,
-            modelAnswer: "(a) n = sin i / sin r = sin 58° / sin 33° = 0.8480 / 0.5446 = 1.56\n(b) v = c/n = (3.0 × 10⁸) / 1.56 = 1.92 × 10⁸ m/s\n(c) sin c = 1/n = 1/1.56 = 0.6410. c = arcsin(0.6410) = 39.9° ≈ 40°.",
+            modelAnswer: "(a) n = sin i / sin r = sin 58° / sin 33° = 0.8480 / 0.5446 = 1.56\n(b) v = c/n = (3.0 × 10⁸) / 1.56 = 1.92 × 10⁸ m/s (1.93 × 10⁸ m/s if n is kept unrounded)\n(c) sin c = 1/n = 1/1.56 = 0.6410. c = arcsin(0.6410) = 39.9° ≈ 40°.",
             markScheme: [
               "n = sin 58° / sin 33° (1 mark)",
               "n = 1.56 (accept 1.55–1.57) (1 mark)",
               "v = c/n = 3.0 × 10⁸ / 1.56 (1 mark)",
-              "v = 1.92 × 10⁸ m/s (accept 1.9 × 10⁸) (1 mark)",
+              "v = 1.92 × 10⁸ or 1.93 × 10⁸ m/s (accept 1.9 × 10⁸) (1 mark)",
               "sin c = 1/1.56 = 0.641 (1 mark)",
               "c = 40° (accept 39°–40°) (1 mark)",
             ],
@@ -2123,7 +2125,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
           },
           {
             id: "phys-waves-bq3-08",
-            question: "A 45-45-90° prism made of glass (n = 1.50) is used to turn a beam of light through 90° in a pair of binoculars.\n(a) Calculate the critical angle of the glass. [2]\n(b) Explain why the prism turns the beam by total internal reflection rather than letting it pass straight through the sloping face. [3]\n(c) State one advantage of using a prism rather than a silvered mirror for this purpose. [1]",
+            question: "A 45-45-90° prism made of glass (n = 1.50) is used to turn a beam of light through 90° in a periscope.\n(a) Calculate the critical angle of the glass. [2]\n(b) Explain why the prism turns the beam by total internal reflection rather than letting it pass straight through the sloping face. [3]\n(c) State one advantage of using a prism rather than a silvered mirror for this purpose. [1]",
             marks: 6,
             modelAnswer: "(a) sin c = 1/n = 1/1.50 = 0.6667. c = arcsin(0.6667) = 41.8° ≈ 42°.\n(b) Light entering the prism strikes the long sloping face at an angle of incidence of 45° (inside the glass). Since 45° is greater than the critical angle of 42°, total internal reflection occurs, so all the light is reflected and turned through 90° instead of passing out through that face.\n(c) Total internal reflection reflects (almost) all the light, so the image is brighter; a mirror absorbs some light and its silvering can tarnish. (Accept: no ghost/double images.)",
             markScheme: [
@@ -2201,7 +2203,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "In air: λ = 6.0 × 10⁻⁷ m (1 mark)",
               "In glass: λ = 4.0 × 10⁻⁷ m (1 mark)",
               "50° > 42° → total internal reflection (1 mark)",
-              "If escaping, wavelength increases (back to 6.0 × 10⁻⁷ m) as speed rises and frequency stays constant (1 mark)",
+              "If it escaped, the wavelength would increase / go back to 6.0 × 10⁻⁷ m (1 mark)",
             ],
             commonError: "Saying the frequency changes between media — frequency is constant; it is the speed and wavelength that change.",
             guideRef: "Total Internal Reflection and Critical Angle",
@@ -2299,7 +2301,7 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
               "Real (1 mark)",
               "Inverted (1 mark)",
               "Diminished (1 mark)",
-              "Device: camera / eye / projector-with-distant-object (1 mark)",
+              "Device: camera / eye (1 mark)",
             ],
             commonError: "Forgetting to compare the object distance with 2F (= twice the focal length), not just with F.",
             guideRef: "Dispersion in Prisms (with Converging Lens Extension)",
@@ -2424,8 +2426,8 @@ White light is a mixture of all visible wavelengths (colours). When it enters a 
             markScheme: [
               "Slide between F (12 cm) and 2F (24 cm) (1 mark)",
               "Image real, inverted, magnified (1 mark)",
-              "Magnification = 48/16 = 3.0 (1 mark)",
-              "States no unit / correct value (1 mark)",
+              "Magnification = 48/16 (1 mark)",
+              "= 3.0 (1 mark)",
               "image height = 3.0 × 2.0 (1 mark)",
               "= 6.0 cm (1 mark)",
               "Slide inverted because the lens inverts the image / to get an upright picture (1 mark)",

@@ -23,7 +23,7 @@ When two insulators are rubbed together, **electrons** (not protons — protons 
 
 **Electric fields** exist in the space around any charged object. A small positive test charge placed in the field experiences a force. Field lines point from positive to negative; closer lines indicate a stronger field.
 
-**Induction (attracting neutral objects):** a charged object can attract a small *neutral* object (e.g. tiny pieces of paper). The charge on the rod pushes like charges in the paper to the far side and pulls unlike charges to the near side. Because the attracting (near) charges are slightly closer than the repelling (far) charges, the net force is attraction.
+**Induction (attracting neutral objects):** a charged object can attract a small *neutral* object (e.g. tiny pieces of paper). Only the electrons in the paper move: a negative rod repels them to the far side, which leaves the near side positive; a positive rod attracts them to the near side. Either way, the side nearest the rod has the opposite charge. Because the attracting (near) charges are slightly closer than the repelling (far) charges, the net force is attraction.
 
 **USES of static electricity:**
 - **Inkjet printer:** tiny ink droplets are given a charge, then deflected by charged plates so each droplet lands at the correct spot on the paper.
@@ -61,9 +61,9 @@ Other everyday examples:
     </marker>
   </defs>
   <line x1="38" y1="55"  x2="282" y2="55"  stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
-  <line x1="38" y1="80"  x2="282" y2="80"  stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="38" y1="77.5" x2="282" y2="77.5" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
   <line x1="38" y1="100" x2="282" y2="100" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
-  <line x1="38" y1="120" x2="282" y2="120" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="38" y1="122.5" x2="282" y2="122.5" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
   <line x1="38" y1="145" x2="282" y2="145" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
   <text x="160" y="170" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif">Uniform field — equal spacing, parallel lines</text>
 </svg>`
@@ -157,7 +157,7 @@ V ∝ I, or equivalently V = IR (constant R)
   <text x="256" y="25" fill="#38bdf8" font-size="10" font-family="sans-serif">Resistor</text>
   <!-- Filament lamp: curve (flattening) approximated by quadratic path -->
   <path d="M50,170 Q130,120 200,85 Q240,65 280,60" fill="none" stroke="#fbbf24" stroke-width="2.2"/>
-  <text x="208" y="55" fill="#fbbf24" font-size="10" font-family="sans-serif">Lamp</text>
+  <text x="262" y="78" fill="#fbbf24" font-size="10" font-family="sans-serif">Lamp</text>
   <!-- Diode: near-zero until threshold then steep -->
   <polyline points="50,170 180,169 195,155 210,100 225,30" fill="none" stroke="#34d399" stroke-width="2.2"/>
   <!-- Reverse bias: flat -->
@@ -201,6 +201,7 @@ For two resistors R₁ and R₂ in series across a supply V_s, the p.d. across R
 V_out = V_s × R₂ / (R₁ + R₂)
 
 **Worked example:** A thermistor (R = 2000 Ω when cold) is in series with a 1000 Ω fixed resistor across a 6 V supply, with V_out taken across the fixed resistor.
+
 - V_out = 6 × 1000 / (2000 + 1000) = 6 × 1000/3000 = 2 V (cold)
 - When warm, the thermistor falls to, say, 500 Ω: V_out = 6 × 1000 / (500 + 1000) = 4 V.
 - So as it heats up, V_out rises — this rising voltage can trigger a cooling fan.
@@ -213,17 +214,18 @@ V_out = V_s × R₂ / (R₁ + R₂)
   <line x1="50" y1="170" x2="300" y2="170" stroke="#b7bce0" stroke-width="1.5"/>
   <line x1="50" y1="20"  x2="50"  y2="170" stroke="#b7bce0" stroke-width="1.5"/>
   <text x="38"  y="18"  fill="#b7bce0" font-size="11" font-family="sans-serif">R</text>
-  <text x="250" y="186" fill="#b7bce0" font-size="10" font-family="sans-serif">light / temperature</text>
+  <text x="300" y="186" text-anchor="end" fill="#b7bce0" font-size="10" font-family="sans-serif">light intensity or temperature</text>
   <path d="M60,35 Q110,150 290,165" fill="none" stroke="#fbbf24" stroke-width="2.4"/>
-  <text x="120" y="60" fill="#fbbf24" font-size="10" font-family="sans-serif">LDR: R falls as light increases</text>
-  <text x="120" y="78" fill="#34d399" font-size="10" font-family="sans-serif">Thermistor: R falls as temperature rises</text>
+  <path d="M75,30 Q140,125 290,145" fill="none" stroke="#34d399" stroke-width="2.4"/>
+  <text x="314" y="60" text-anchor="end" fill="#fbbf24" font-size="10" font-family="sans-serif">LDR: R falls as light increases</text>
+  <text x="314" y="78" text-anchor="end" fill="#34d399" font-size="10" font-family="sans-serif">Thermistor: R falls as temperature rises</text>
 </svg>`
         }
       ],
       keyPoints: [
         "LDR: resistance is LOW in bright light and HIGH in the dark.",
         "Thermistor (ntc): resistance is LOW when hot and HIGH when cold.",
-        "Both are non-ohmic — resistance depends on conditions, not just V and I.",
+        "Neither has a fixed resistance: it depends on the conditions (light level for an LDR, temperature for a thermistor).",
         "In a potential divider, V_out = V_s × R₂ / (R₁ + R₂); a changing sensor resistance changes V_out.",
         "Uses: LDRs in light-activated switches (street lights); thermistors in thermostats and fire alarms."
       ],
@@ -240,24 +242,27 @@ V_out = V_s × R₂ / (R₁ + R₂)
       body: `Understanding how components combine is central to circuit analysis.
 
 **Series circuits** (components connected end-to-end in one loop):
+
 - The same current I flows through every component: I = I₁ = I₂ = I₃
 - Total p.d. equals the sum of individual p.d.s: V_total = V₁ + V₂ + V₃
 - Total resistance equals the sum: R_total = R₁ + R₂ + R₃
 
 **Parallel circuits** (components connected across the same two nodes):
+
 - The p.d. is the same across each branch: V = V₁ = V₂ = V₃
 - Total current equals the sum of branch currents: I_total = I₁ + I₂ + I₃
-- Combined resistance is less than the smallest branch resistance:
-  1/R_total = 1/R₁ + 1/R₂ + ... (for two resistors: R_total = R₁R₂ / (R₁ + R₂))
+- Combined resistance is less than the smallest branch resistance: 1/R_total = 1/R₁ + 1/R₂ + ... (for two resistors: R_total = R₁R₂ / (R₁ + R₂))
 
 **Worked example — Series:**
 Two resistors, 6 Ω and 4 Ω, are connected in series to a 20 V supply. Find the current and the p.d. across each.
+
 - R_total = 6 + 4 = 10 Ω
 - I = V / R = 20 / 10 = 2 A
 - V₁ = 2 × 6 = 12 V; V₂ = 2 × 4 = 8 V ✓ (12 + 8 = 20 V)
 
 **Worked example — Parallel:**
 Two resistors, 6 Ω and 3 Ω, are connected in parallel to a 12 V supply. Find the total current.
+
 - I₁ = 12/6 = 2 A; I₂ = 12/3 = 4 A
 - I_total = 2 + 4 = 6 A
 - (Check: R_total = (6×3)/(6+3) = 18/9 = 2 Ω; I = 12/2 = 6 A ✓)`,
@@ -265,63 +270,56 @@ Two resistors, 6 Ω and 3 Ω, are connected in parallel to a 12 V supply. Find t
         {
           caption: "Series circuit (two resistors and a lamp in series with a battery)",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Series circuit diagram showing battery, two resistors and a lamp connected in series">
-  <!-- Wires forming rectangle -->
-  <rect x="30" y="40" width="260" height="120" rx="8" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
-  <!-- Battery symbol left side -->
-  <line x1="30" y1="80"  x2="30"  y2="100" stroke="#38bdf8" stroke-width="3"/>
-  <line x1="22" y1="80"  x2="38"  y2="80"  stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="25" y1="90"  x2="35"  y2="90"  stroke="#38bdf8" stroke-width="1.5"/>
-  <line x1="22" y1="100" x2="38"  y2="100" stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="25" y1="110" x2="35"  y2="110" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="10" y="75" fill="#38bdf8" font-size="9" font-family="sans-serif">+</text>
-  <text x="10" y="115" fill="#38bdf8" font-size="9" font-family="sans-serif">−</text>
-  <text x="3" y="130" fill="#38bdf8" font-size="9" font-family="sans-serif">Battery</text>
-  <!-- Resistor 1 top-left: zig-zag symbol -->
-  <polyline points="80,40 90,30 100,50 110,30 120,50 130,30 140,40" fill="none" stroke="#fbbf24" stroke-width="2"/>
-  <text x="100" y="24" fill="#fbbf24" font-size="9" font-family="sans-serif" text-anchor="middle">R1=6Ω</text>
-  <!-- Resistor 2 top-right -->
-  <polyline points="175,40 185,30 195,50 205,30 215,50 225,30 235,40" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <!-- Wires, with a gap where each component sits -->
+  <path d="M30,80 V40 H80 M140,40 H175 M235,40 H290 V160 H174 M146,160 H30 V110" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
+  <!-- Battery on left (long thin plate is positive) -->
+  <line x1="20" y1="80" x2="40" y2="80" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="25" y1="88" x2="35" y2="88" stroke="#38bdf8" stroke-width="3.5"/>
+  <line x1="30" y1="90" x2="30" y2="102" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <line x1="20" y1="102" x2="40" y2="102" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="25" y1="110" x2="35" y2="110" stroke="#38bdf8" stroke-width="3.5"/>
+  <text x="8" y="80" fill="#38bdf8" font-size="11" font-family="sans-serif">+</text>
+  <text x="8" y="114" fill="#38bdf8" font-size="11" font-family="sans-serif">−</text>
+  <text x="46" y="98" fill="#38bdf8" font-size="9" font-family="sans-serif">Battery</text>
+  <!-- Resistors: rectangle symbol -->
+  <rect x="80" y="33" width="60" height="14" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="110" y="24" fill="#fbbf24" font-size="9" font-family="sans-serif" text-anchor="middle">R1=6Ω</text>
+  <rect x="175" y="33" width="60" height="14" fill="none" stroke="#fbbf24" stroke-width="2"/>
   <text x="205" y="24" fill="#fbbf24" font-size="9" font-family="sans-serif" text-anchor="middle">R2=4Ω</text>
   <!-- Lamp bottom: circle with cross -->
   <circle cx="160" cy="160" r="14" fill="none" stroke="#34d399" stroke-width="2"/>
   <line x1="150" y1="150" x2="170" y2="170" stroke="#34d399" stroke-width="1.8"/>
   <line x1="170" y1="150" x2="150" y2="170" stroke="#34d399" stroke-width="1.8"/>
   <text x="160" y="188" fill="#34d399" font-size="9" font-family="sans-serif" text-anchor="middle">Lamp</text>
-  <!-- Current arrow -->
-  <text x="160" y="55" fill="#b7bce0" font-size="9" font-family="sans-serif" text-anchor="middle">Same I throughout</text>
+  <text x="160" y="72" fill="#b7bce0" font-size="9" font-family="sans-serif" text-anchor="middle">Same I throughout</text>
 </svg>`
         },
         {
           caption: "Parallel circuit (two resistors connected in parallel with a battery)",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Parallel circuit diagram showing battery and two resistors in parallel branches">
-  <!-- Outer loop wires -->
-  <line x1="30"  y1="40"  x2="290" y2="40"  stroke="#b7bce0" stroke-width="1.8"/>
-  <line x1="30"  y1="160" x2="290" y2="160" stroke="#b7bce0" stroke-width="1.8"/>
-  <line x1="30"  y1="40"  x2="30"  y2="160" stroke="#b7bce0" stroke-width="1.8"/>
-  <line x1="290" y1="40"  x2="290" y2="160" stroke="#b7bce0" stroke-width="1.8"/>
-  <!-- Battery on left -->
-  <line x1="30" y1="85"  x2="30"  y2="115" stroke="#38bdf8" stroke-width="3"/>
-  <line x1="22" y1="85"  x2="38"  y2="85"  stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="25" y1="95"  x2="35"  y2="95"  stroke="#38bdf8" stroke-width="1.5"/>
-  <line x1="22" y1="105" x2="38"  y2="105" stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="25" y1="115" x2="35"  y2="115" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="8"  y="82"  fill="#38bdf8" font-size="9" font-family="sans-serif">+</text>
-  <text x="8"  y="120" fill="#38bdf8" font-size="9" font-family="sans-serif">−</text>
-  <text x="3"  y="135" fill="#38bdf8" font-size="9" font-family="sans-serif">12 V</text>
-  <!-- Branch 1 vertical wire left -->
-  <line x1="130" y1="40" x2="130" y2="160" stroke="#b7bce0" stroke-width="1.8"/>
-  <!-- Branch 2 vertical wire right -->
-  <line x1="210" y1="40" x2="210" y2="160" stroke="#b7bce0" stroke-width="1.8"/>
-  <!-- Resistor on branch 1 -->
-  <polyline points="130,75 120,83 140,91 120,99 140,107 120,115 130,123" fill="none" stroke="#fbbf24" stroke-width="2"/>
-  <text x="105" y="100" fill="#fbbf24" font-size="9" font-family="sans-serif">6 Ω</text>
-  <!-- Resistor on branch 2 -->
-  <polyline points="210,75 200,83 220,91 200,99 220,107 200,115 210,123" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <text x="223" y="100" fill="#a78bfa" font-size="9" font-family="sans-serif">3 Ω</text>
+  <!-- Wires, with a gap where each component sits; the two resistors are the only paths between the top and bottom wires -->
+  <path d="M30,85 V40 H250 V75 M250,123 V160 H30 V115 M140,40 V75 M140,123 V160" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
+  <circle cx="140" cy="40" r="2.8" fill="#b7bce0"/>
+  <circle cx="140" cy="160" r="2.8" fill="#b7bce0"/>
+  <!-- Battery on left (long thin plate is positive) -->
+  <line x1="20" y1="85" x2="40" y2="85" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="25" y1="93" x2="35" y2="93" stroke="#38bdf8" stroke-width="3.5"/>
+  <line x1="30" y1="95" x2="30" y2="107" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <line x1="20" y1="107" x2="40" y2="107" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="25" y1="115" x2="35" y2="115" stroke="#38bdf8" stroke-width="3.5"/>
+  <text x="8" y="85" fill="#38bdf8" font-size="11" font-family="sans-serif">+</text>
+  <text x="8" y="119" fill="#38bdf8" font-size="11" font-family="sans-serif">−</text>
+  <text x="46" y="103" fill="#38bdf8" font-size="9" font-family="sans-serif">12 V</text>
+  <!-- Resistor on branch 1: rectangle symbol -->
+  <rect x="133" y="75" width="14" height="48" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="127" y="102" fill="#fbbf24" font-size="9" font-family="sans-serif" text-anchor="end">6 Ω</text>
+  <!-- Resistor on branch 2: rectangle symbol -->
+  <rect x="243" y="75" width="14" height="48" fill="none" stroke="#a78bfa" stroke-width="2"/>
+  <text x="263" y="102" fill="#a78bfa" font-size="9" font-family="sans-serif">3 Ω</text>
   <!-- Labels -->
   <text x="160" y="20" fill="#b7bce0" font-size="10" font-family="sans-serif" text-anchor="middle">Same V (12 V) across each branch</text>
-  <text x="130" y="175" fill="#fbbf24" font-size="9" font-family="sans-serif" text-anchor="middle">I=2A</text>
-  <text x="210" y="175" fill="#a78bfa" font-size="9" font-family="sans-serif" text-anchor="middle">I=4A</text>
+  <text x="140" y="175" fill="#fbbf24" font-size="9" font-family="sans-serif" text-anchor="middle">I=2A</text>
+  <text x="250" y="175" fill="#a78bfa" font-size="9" font-family="sans-serif" text-anchor="middle">I=4A</text>
 </svg>`
         }
       ],
@@ -347,6 +345,7 @@ Two resistors, 6 Ω and 3 Ω, are connected in parallel to a 12 V supply. Find t
 P = IV (unit: watt, W)
 
 Since V = IR, we can substitute to get:
+
 - P = I²R (useful when V is unknown)
 - P = V²/R (useful when I is unknown)
 
@@ -362,6 +361,7 @@ Cost = Power (kW) × Time (h) × Price per kWh
 
 **Worked example:**
 A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
+
 - Energy = 2 kW × (5/60) h = 1/6 kWh ≈ 0.167 kWh
 - Cost = 0.167 × $0.28 ≈ $0.047 (about 5 cents)`,
       keyPoints: [
@@ -405,7 +405,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           caption: "Direct current (steady, one direction) compared with alternating current (a wave that reverses direction)",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph comparing direct current as a flat horizontal line and alternating current as a sine wave crossing the time axis">
   <line x1="40" y1="60" x2="300" y2="60" stroke="#b7bce0" stroke-width="1.2"/>
-  <text x="6" y="40" fill="#b7bce0" font-size="10" font-family="sans-serif">I / V</text>
+  <text x="6" y="40" fill="#b7bce0" font-size="10" font-family="sans-serif">I or V</text>
   <line x1="40" y1="40" x2="300" y2="40" stroke="#38bdf8" stroke-width="2.4"/>
   <text x="250" y="34" fill="#38bdf8" font-size="10" font-family="sans-serif">d.c. (steady)</text>
   <line x1="40" y1="150" x2="300" y2="150" stroke="#b7bce0" stroke-width="1.2"/>
@@ -420,24 +420,24 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
   <rect x="60" y="20" width="200" height="180" rx="14" fill="none" stroke="#b7bce0" stroke-width="2"/>
   <!-- Earth pin (top) -->
   <rect x="150" y="2" width="20" height="30" rx="3" fill="#34d399"/>
-  <text x="200" y="22" fill="#34d399" font-size="10" font-family="sans-serif">Earth (green/yellow)</text>
-  <line x1="160" y1="32" x2="160" y2="90" stroke="#34d399" stroke-width="2.5"/>
+  <text x="176" y="13" fill="#34d399" font-size="10" font-family="sans-serif">Earth (green/yellow)</text>
+  <line x1="160" y1="32" x2="160" y2="170" stroke="#34d399" stroke-width="2.5"/>
   <!-- Live pin (bottom right) with fuse -->
   <rect x="210" y="190" width="20" height="28" rx="3" fill="#a16207"/>
-  <text x="232" y="208" fill="#a16207" font-size="10" font-family="sans-serif">Live (brown)</text>
+  <text x="234" y="214" fill="#a16207" font-size="10" font-family="sans-serif">Live (brown)</text>
   <line x1="220" y1="190" x2="220" y2="150" stroke="#a16207" stroke-width="2.5"/>
   <rect x="208" y="120" width="24" height="30" rx="3" fill="none" stroke="#fbbf24" stroke-width="2"/>
   <text x="236" y="138" fill="#fbbf24" font-size="9" font-family="sans-serif">Fuse</text>
-  <line x1="220" y1="120" x2="220" y2="95" stroke="#a16207" stroke-width="2.5"/>
-  <line x1="220" y1="95" x2="160" y2="95" stroke="#a16207" stroke-width="2.5"/>
+  <polyline points="220,120 220,95 176,95 176,170" fill="none" stroke="#a16207" stroke-width="2.5"/>
   <!-- Neutral pin (bottom left) -->
   <rect x="90" y="190" width="20" height="28" rx="3" fill="#38bdf8"/>
-  <text x="40" y="208" fill="#38bdf8" font-size="10" font-family="sans-serif">Neutral (blue)</text>
-  <line x1="100" y1="190" x2="100" y2="105" stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="100" y1="105" x2="160" y2="105" stroke="#38bdf8" stroke-width="2.5"/>
-  <!-- Cable grip -->
-  <rect x="135" y="100" width="50" height="14" rx="4" fill="#475569"/>
-  <text x="160" y="135" fill="#b7bce0" font-size="9" font-family="sans-serif" text-anchor="middle">cable grip</text>
+  <text x="86" y="214" text-anchor="end" fill="#38bdf8" font-size="10" font-family="sans-serif">Neutral (blue)</text>
+  <polyline points="100,190 100,105 144,105 144,170" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- Cable grip at the bottom, where the cable enters -->
+  <rect x="149" y="182" width="22" height="36" fill="#64748b"/>
+  <rect x="135" y="170" width="50" height="14" rx="4" fill="#475569"/>
+  <text x="131" y="176" fill="#b7bce0" font-size="9" font-family="sans-serif" text-anchor="end">cable</text>
+  <text x="131" y="186" fill="#b7bce0" font-size="9" font-family="sans-serif" text-anchor="end">grip</text>
 </svg>`
         }
       ],
@@ -459,11 +459,13 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
         idea: "**1 volt = 1 joule per coulomb (1 V = 1 J/C)**. A 12 V battery transfers **12 J of electrical energy** to every **1 C of charge** passing through it — giving the fundamental Edexcel equation **E = Q × V**."
       },
       body: `**1. Defining Voltage Properly (Edexcel 2.20)**
+
 - **Voltage** (potential difference / e.m.f.) is the **energy transferred per unit charge passed**.
 - **1 volt is equal to 1 joule per coulomb** (\`1 V = 1 J/C\`).
 
 **2. The Energy–Charge–Voltage Equation (Edexcel 2.21)**
-- **\`E = Q × V\`** — where **E** is energy transferred in joules (**J**), **Q** is charge in coulombs (**C**), and **V** is voltage in volts (**V**).
+
+- **E = Q × V** — where **E** is energy transferred in joules (**J**), **Q** is charge in coulombs (**C**), and **V** is voltage in volts (**V**).
 - Combining \`Q = I × t\` with \`E = Q × V\` immediately derives \`E = I × V × t\` (and \`P = E / t = I × V\`), linking every circuit energy formula into one family!`,
       keyPoints: [
         "Voltage is the energy transferred per unit charge passed; 1 volt = 1 joule per coulomb (1 V = 1 J/C).",
@@ -640,7 +642,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           "R_T = 9 Ω (1 mark)",
           "I = V / R_T with V = 9 V / correct substitution (1 mark)",
           "I = 1 A (1 mark)",
-          "V = IR for the 6 Ω resistor / V = 1 × 6 (1 mark)",
+          "V = IR for the 6 Ω resistor / V = 1 × 6, or shares the 9 V in proportion to resistance: 9 × 6/9 (1 mark)",
           "V₆ = 6 V (1 mark)"
         ],
         commonError: "Students often calculate the total p.d. (9 V) divided by one resistor alone, ignoring that p.d. is shared in series.",
@@ -1087,7 +1089,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             options: [
               "When both lamps are connected in parallel to the mains",
               "When both lamps are connected in series to the mains",
-              "When the 100 W lamp is at a lower temperature",
+              "When each lamp is running at its normal working voltage",
               "When the 60 W lamp uses AC and the 100 W lamp uses DC"
             ],
             answerIndex: 1,
@@ -1266,11 +1268,11 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "The resistance first increases then decreases"
             ],
             answerIndex: 2,
-            explanation: "Gradient of I-V graph = delta-I/delta-V = 1/R. If the gradient decreases, 1/R decreases, meaning R increases. This is the behaviour of a filament lamp: as temperature rises with increasing current, resistance increases.",
+            explanation: "Resistance at any point is R = V/I. (It equals 1/gradient only when the graph is a straight line through the origin.) Because this curve gets less steep, I rises by a smaller fraction than V each time, so V/I gets bigger: the resistance is increasing. This is the behaviour of a filament lamp: as temperature rises with increasing current, resistance increases.",
             difficulty: "challenge",
             hints: [
-              "What does the gradient delta-I/delta-V represent?",
-              "If gradient = 1/R, and gradient decreases, what happens to R?"
+              "Resistance at any point on the graph is R = V/I.",
+              "The curve gets less steep, so I does not go up as fast as V. What happens to V/I?"
             ],
             guideRef: "Resistance and Ohm's Law"
           }
@@ -1388,13 +1390,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A charged plastic ball hanging from a thread is brought near to a metal sphere mounted on an insulating stand. The ball swings towards the sphere and initially sticks. After a moment the ball swings away. Explain both observations using ideas about charge. [5]",
             marks: 5,
             modelAnswer: "(Assume the ball is negatively charged; with a positive ball the same argument applies with electrons attracted to the near side.) When the negatively charged ball approaches the metal sphere, electrons in the sphere are repelled to the far side. This leaves the near side of the sphere with an induced positive charge. The ball (negative) is attracted to the positive near side of the sphere — the near force is stronger than the far repulsion — so the ball swings towards and sticks to the sphere. When they touch, electrons transfer from the ball to the sphere until both have the same sign of charge (both become negative). Like charges repel, so the ball then swings away.",
-            markScheme: [
-              "Electrons repelled to far side of metal sphere (induced charge separation) (1 mark)",
-              "Near side of sphere becomes positively charged (1 mark)",
-              "Attraction: unlike charges / positive sphere near-side attracts negative ball (1 mark)",
-              "On contact: charge/electrons transfer from ball to sphere (1 mark)",
-              "Both objects now have same sign of charge, causing repulsion / ball swings away (1 mark)"
-            ],
+            markScheme: ["Electrons in the metal sphere move (induced charge separation): repelled to the far side by a negative ball, or attracted to the near side by a positive ball (1 mark)","The side of the sphere nearest the ball now has the opposite charge to the ball (1 mark)","Unlike charges attract, so the ball is pulled onto the sphere (1 mark)","On contact, charge/electrons transfer between the ball and the sphere (1 mark)","Both objects now have same sign of charge, causing repulsion / ball swings away (1 mark)"],
             commonError: "Not explaining why the ball initially sticks — students often skip the induction step and cannot explain attraction if the sphere started neutral.",
             difficulty: "challenge",
             hints: [
@@ -1470,9 +1466,9 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "I = 0.15 A (unit conversion) (1 mark)",
               "R = 20 Ohm (1 mark)",
               "Resistance is increasing (1 mark)",
-              "Filament lamp / temperature-dependent resistor suggested (1 mark)"
+              "Filament lamp suggested (accept a metal wire that heats up; NOT an ntc thermistor, whose resistance falls as it warms) (1 mark)"
             ],
-            commonError: "Connecting the ammeter in parallel — this would give a near-zero reading and could damage the meter.",
+            commonError: "Connecting the ammeter in parallel — its very low resistance short-circuits X, so a very large current can flow through the meter and damage it.",
             difficulty: "challenge",
             hints: [
               "Ammeter measures current — in which configuration does the same current pass through the meter AND the component?",
@@ -1494,7 +1490,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             marks: 2,
             modelAnswer: "Series circuit: the current is the same through every component. Parallel circuit: the total current equals the sum of the individual branch currents.",
             markScheme: [
-              "Series: same current throughout / current does not split (1 mark)",
+              "Series: same current throughout / same current through every component / current does not split (1 mark)",
               "Parallel: currents in branches add to give total current (1 mark)"
             ],
             commonError: "Mixing up the rules — students often state the voltage rule for current and vice versa.",
@@ -1539,7 +1535,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "R_parallel = 6 Ohm (1 mark)",
               "R_T = 12 Ohm (1 mark)",
               "I = 2 A (1 mark)",
-              "V = IR for R1 (1 mark)",
+              "V = IR for R1, or shares the 24 V in proportion to resistance: 24 x 6/12 (1 mark)",
               "V_R1 = 12 V (1 mark)"
             ],
             commonError: "Adding all three resistances in series instead of recognising the parallel combination.",
@@ -1618,16 +1614,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
           },
           {
             id: "phys-electricity-bq2-07",
-            question: "Explain the difference between adding a component in series versus in parallel to an existing circuit containing one resistor connected to a fixed voltage supply. In each case state what happens to: (i) total resistance, (ii) total current from the supply, (iii) the pd across the original resistor. [5]",
-            marks: 5,
+            question: "Explain the difference between adding a component in series versus in parallel to an existing circuit containing one resistor connected to a fixed voltage supply. In each case state what happens to: (i) total resistance, (ii) total current from the supply, (iii) the pd across the original resistor. [6]",
+            marks: 6,
             modelAnswer: "Series: (i) total resistance increases; (ii) total current from supply decreases; (iii) pd across original resistor decreases (it must share the supply pd with the new component). Parallel: (i) total resistance decreases; (ii) total current from supply increases; (iii) pd across original resistor is unchanged (both are connected directly across the supply, so both have the full supply pd).",
-            markScheme: [
-              "Series: R increases (1 mark)",
-              "Series: current decreases (1 mark)",
-              "Series: pd across original resistor decreases / it now shares the pd (1 mark)",
-              "Parallel: R decreases (1 mark)",
-              "Parallel: pd across original resistor unchanged / full supply pd (1 mark)"
-            ],
+            markScheme: ["Series: R increases (1 mark)","Series: current decreases (1 mark)","Series: pd across original resistor decreases / it now shares the pd (1 mark)","Parallel: R decreases (1 mark)","Parallel: total current from the supply increases (1 mark)","Parallel: pd across original resistor unchanged / full supply pd (1 mark)"],
             commonError: "Thinking that adding a component in parallel 'takes some voltage away' from the original resistor — in parallel, both components always have the full supply pd.",
             difficulty: "core",
             hints: [
@@ -1641,12 +1631,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             question: "A voltmeter reads 0 V when connected across a lamp in a series circuit, even though the battery is good. What is the likely fault, and explain why the voltmeter reads 0 V? [4]",
             marks: 4,
             modelAnswer: "The likely fault is a short circuit across the lamp — a wire or low-resistance connection directly across it. If the lamp is bypassed by a short circuit, effectively R_lamp = 0, so V = IR = I x 0 = 0 V. (A break elsewhere in the series circuit would also give 0 V across the lamp, because no current flows and V = IR = 0; accept this as an alternative fault. Note: if the lamp itself were open-circuit, no current flows and the full supply pd would appear across the lamp, NOT 0 V.)",
-            markScheme: [
-              "Fault: short circuit across the lamp / lamp shorted (1 mark)",
-              "V = IR — if R across that section is 0, then V = 0 (1 mark)",
-              "Explanation links short circuit to zero resistance to zero pd (1 mark)",
-              "Correctly rejects lamp open-circuit (gives full supply pd, not 0 V); accept break elsewhere in the circuit as an alternative fault (1 mark)"
-            ],
+            markScheme: ["Names a fault that gives 0 V: a short circuit across the lamp, OR a break somewhere else in the circuit (1 mark)","Short circuit: the lamp is bypassed, so the resistance across it is almost zero; OR break elsewhere: no current flows in the series circuit (1 mark)","Uses V = IR for the lamp (1 mark)","R = 0 (short circuit) or I = 0 (break) gives V = 0, so the voltmeter reads 0 V (1 mark)"],
             commonError: "Saying the lamp has an open-circuit fault — if the lamp were open-circuit, no current flows anywhere in the series circuit, so the full supply pd appears across the lamp (not 0 V).",
             difficulty: "core",
             hints: [
@@ -1769,10 +1754,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             modelAnswer: "P = IV = 5 x 230 = 1150 W. Unit: watt (W).",
             markScheme: [
               "P = IV used (1 mark)",
-              "P = 1150 W (1 mark)",
-              "Watt / W stated (1 mark)"
+              "P = 1150 W (or 1.15 kW) (1 mark)",
+              "Unit stated: watt / W (or kW with 1.15) (1 mark)"
             ],
-            commonError: "Giving the answer in kW without converting: 1.15 kW (accept if unit is also correct and consistent).",
+            commonError: "Mixing up W and kW, for example writing 1150 kW or 1.15 W. (1.15 kW is the same as 1150 W, so it is also correct.)",
             difficulty: "warmup",
             guideRef: "Electrical Power and Energy"
           },
@@ -1814,10 +1799,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             marks: 5,
             modelAnswer: "(a) Microwave: E = 0.9 kW x (5/60) h x 20 = 1.5 kWh. Kettle: E = 1.5 kW x (3/60) h x 20 = 1.5 kWh. (b) Total E = 1.5 + 1.5 = 3.0 kWh. Cost = 3.0 x $0.28 = $0.84.",
             markScheme: [
-              "Microwave: time in hours = 5/60 h per day (1 mark)",
+              "Time converted from minutes to hours, e.g. 5/60 h per day (or 100 min = 1.67 h over 20 days) (1 mark)",
               "Microwave energy = 1.5 kWh (1 mark)",
               "Kettle energy = 1.5 kWh (1 mark)",
-              "Total = 3.0 kWh (1 mark)",
+              "Total = 3.0 kWh (or the cost of each appliance = 1.5 x $0.28 = $0.42) (1 mark)",
               "Cost = $0.84 (1 mark)"
             ],
             commonError: "Using minutes instead of hours: getting 0.9 x 5 x 20 = 90 kWh (factor of 60 error).",
@@ -1846,7 +1831,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             marks: 4,
             modelAnswer: "(a) P = V^2/R = 144/8 = 18 W. (Or: I = 12/8 = 1.5 A; P = IV = 1.5 x 12 = 18 W.) (b) E = Pt = 18 x (5 x 60) = 18 x 300 = 5400 J.",
             markScheme: [
-              "P = V^2/R or P = I^2 x R (with I calculated first) (1 mark)",
+              "P = V^2/R, or P = IV or P = I^2 x R with I = 12/8 = 1.5 A found first (1 mark)",
               "P = 18 W (1 mark)",
               "E = Pt with t in seconds (1 mark)",
               "E = 5400 J (1 mark)"
@@ -1875,7 +1860,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             marks: 4,
             modelAnswer: "(a) P = I^2 x R, so R = P/I^2 = 75/25 = 3 Ohm. (b) V = IR = 5 x 3 = 15 V. (Or V = P/I = 75/5 = 15 V.)",
             markScheme: [
-              "R = P/I^2 (1 mark)",
+              "R = P/I^2, or V = P/I = 15 V then R = V/I (1 mark)",
               "R = 3 Ohm (1 mark)",
               "V = IR or P/I (1 mark)",
               "V = 15 V (1 mark)"
@@ -1939,7 +1924,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "Dryer: 2.5 x 0.75 = 1.875 kWh (1 mark)",
               "Dishwasher: 1.8 x 1.5 = 2.7 kWh (1 mark)",
               "LEDs: 6 x 0.008 x 4 = 0.192 kWh and daily total = 4.767 kWh (1 mark)",
-              "Monthly energy = 4.767 x 30 = 143.0 kWh (1 mark)",
+              "Monthly energy = 4.767 x 30 = 143.0 kWh, or daily cost = 4.767 x $0.30 = $1.43 (1 mark)",
               "Monthly cost = 143.0 x $0.30 = $42.90 (1 mark)",
               "One sensible energy-saving suggestion (e.g. use dryer less / full dishwasher loads / lower-wattage lights) (1 mark)"
             ],
@@ -1973,7 +1958,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             markScheme: [
               "Incandescent annual energy: 0.06 x 5 x 365 = 109.5 kWh (1 mark)",
               "LED annual energy: 0.012 x 5 x 365 = 21.9 kWh (1 mark)",
-              "Annual energy saving = 109.5 - 21.9 = 87.6 kWh (1 mark)",
+              "Annual energy saving = 109.5 - 21.9 = 87.6 kWh, or the two yearly costs $27.38 and $5.48 (1 mark)",
               "Annual cost saving = 87.6 x $0.25 = $21.90 (1 mark)",
               "Extra purchase cost of LED = $12 - $1 = $11 (1 mark)",
               "Payback time = $11 / $21.90 = 0.502 years / approximately 6 months (1 mark)"
@@ -2104,7 +2089,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             id: "phys-electricity-bq4-06",
             question: "A photocopier uses static electricity to print. Explain how a charged drum attracts toner (ink) to form an image. [4] Then state one other application of static electricity. [1]",
             marks: 5,
-            modelAnswer: "The drum is given a uniform positive charge. When light (from the document being copied) hits areas of the drum corresponding to white parts of the document, those areas lose their charge (become neutral). Dark areas (black text/images) are not illuminated and retain their positive charge. Negatively charged toner particles are attracted to the positively charged (dark image) areas of the drum and repelled from or not attracted to the neutral areas. The toner is then transferred to paper and fused to make it permanent. Other application: spray painting / crop spraying / air filters / inkjet printing.",
+            modelAnswer: "The drum is given a uniform positive charge. When light (from the document being copied) hits areas of the drum corresponding to white parts of the document, those areas lose their charge (become neutral). Dark areas (black text/images) are not illuminated and retain their positive charge. Negatively charged toner particles are attracted to the positively charged (dark image) areas of the drum, but not to the neutral areas. The toner is then transferred to paper and fused to make it permanent. Other application: spray painting / crop spraying / air filters / inkjet printing.",
             markScheme: [
               "Drum given charge (positive) (1 mark)",
               "Light removes charge from bright/white areas (1 mark)",
@@ -2157,8 +2142,8 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
             marks: 5,
             modelAnswer: "(a) R_parallel = (3 x 3)/(3 + 3) = 9/6 = 1.5 Ohm. I = V/R = 6/1.5 = 4 A. (b) New R = 3 Ohm (only one lamp). I = 6/3 = 2 A. The remaining lamp now has the full 6 V across it (same as before, since it is in parallel across the battery), so its brightness is unchanged.",
             markScheme: [
-              "R_parallel = 1.5 Ohm (1 mark)",
-              "I = V/R = 6/1.5 (1 mark)",
+              "R_parallel = 1.5 Ohm, or I = 6/3 = 2 A in each lamp (1 mark)",
+              "I = V/R = 6/1.5, or I_total = 2 + 2 (1 mark)",
               "I = 4 A (1 mark)",
               "New I = 2 A (1 mark)",
               "Brightness unchanged — full 6 V still across working lamp (1 mark)"
@@ -2220,10 +2205,10 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
               "R_YZ = (40 x 60)/100 (1 mark)",
               "R_YZ = 24 Ohm (1 mark)",
               "R_T = 34 Ohm (1 mark)",
-              "I = 6.76 A (1 mark)",
-              "V_X = 67.6 V (1 mark)",
-              "V_YZ = 162.4 V (1 mark)",
-              "P_total = 1555 W (1 mark)",
+              "I = 6.76 A (accept 6.8 A) (1 mark)",
+              "V_X = 67.6 V (accept 67–68 V) (1 mark)",
+              "V_YZ = 162.4 V (accept 162–163 V) (1 mark)",
+              "P_total = 1555 W (accept 1550–1570 W) (1 mark)",
               "Error: used 230 V instead of 162 V / must use pd across Y, not supply pd (1 mark)"
             ],
             commonError: "Using the supply voltage when the parallel combination does not span the full supply — this is exactly the error in part (g).",
@@ -2243,7 +2228,7 @@ A 2 kW electric kettle runs for 5 minutes. Electricity costs $0.28 per kWh.
                   "V_X = 6.765 x 10 = 67.65 V",
                   "V_YZ = 230 - 67.65 = 162.35 V",
                   "P_total = 230 x 6.765 = 1556 W",
-                  "P_Y = 162.35^2/40 = 26337/40 = 658 W (not 230^2/40 = 1322.5 W as student's error gives)"
+                  "P_Y = 162.35^2/40 = 26358/40 = 659 W (not 230^2/40 = 1322.5 W as student's error gives)"
                 ]
               }
             ],

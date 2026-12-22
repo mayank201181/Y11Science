@@ -4,14 +4,14 @@ export const extras: TopicExtras = {
   topicId: "bio-disease-immunity",
 
   hook:
-    "Your blood is a battlefield: right now, billions of antibodies patrol your vessels, each shaped like a tiny Y with a lock that fits exactly one pathogen. When a new microbe invades, your immune system can churn out 10 million different antibody variants in days — and then remember the attacker for decades.",
+    "Your blood is a battlefield: right now, countless antibodies patrol your vessels, each shaped like a tiny Y that fits just one antigen. When a new microbe invades, the few lymphocytes that match it multiply and pour out antibodies of that one shape — and then memory cells remember the attacker for decades.",
 
   didYouKnow: [
     "A single B-lymphocyte can produce up to 2,000 antibody molecules every second once it has been activated by an antigen.",
-    "The influenza virus mutates its surface proteins so rapidly that last year's antibodies often cannot recognise this year's strain — which is why the flu vaccine must be reformulated annually.",
+    "The influenza virus mutates its surface proteins so rapidly that last year's antibodies often cannot recognise this year's strain — which is why the flu vaccine is reviewed, and usually updated, every year.",
     "Vaccination wiped out smallpox globally by 1980; the virus now exists only in two secure laboratories, making it the first human disease ever deliberately eradicated.",
     "Phagocytes are much larger than bacteria and can engulf many of them, one after another. After 'eating' a pathogen, they display fragments of it on their surface — effectively becoming a wanted poster for the rest of the immune system.",
-    "Memory B and T cells can survive for 70+ years in your bone marrow and lymph nodes, meaning some elderly people today still carry immunity to the 1918 influenza pandemic strain from childhood exposure.",
+    "Memory cells can last for decades. In 2008, scientists found that people who had lived through the 1918 influenza pandemic as children still had B-cells that could make antibodies against that strain, about 90 years later.",
     "Monoclonal antibodies — identical antibodies grown from a single B-cell clone — are used in pregnancy tests, COVID lateral-flow tests, and targeted cancer therapies, all based on the same lock-and-key principle."
   ],
 
@@ -37,27 +37,27 @@ export const extras: TopicExtras = {
         "GloGerm is non-toxic and skin-safe. Keep the UV torch away from eyes. If using petroleum jelly, wash hands thoroughly afterwards."
     },
     {
-      title: "Antiseptic vs. Antibiotics — Agar Plate Inhibition Zones",
+      title: "School lab only, with your teacher (never at home): Comparing Antiseptics on Agar Plates",
       materials: [
-        "2–3 pre-poured nutrient agar plates (available from biology suppliers or school science department)",
+        "2–3 nutrient agar plates and a safe bacterial culture, both supplied by your school's science technician",
         "Cotton swabs",
         "Paper discs cut from filter paper (about 6 mm diameter)",
         "Common household antiseptics: diluted TCP, diluted Dettol, diluted lemon juice (natural acid)",
         "Sticky tape and marker pen",
-        "A warm place at room temperature (20–25 °C) — NOT above 25 °C, to avoid culturing human pathogens"
+        "A school incubator set at no more than 25 °C, to avoid culturing human pathogens (a room in Singapore is often warmer than this)"
       ],
       steps: [
         "Label the base of each agar plate with your name, date, and the substances you will test.",
-        "Using a sterile cotton swab, gently inoculate the agar surface with a sweep of garden soil or leaf litter (a safe environmental source of bacteria — avoid human body sources).",
+        "Using a sterile cotton swab, gently spread the bacterial culture from your teacher over the agar. Never use soil, skin or saliva: they can carry pathogens. Soil in Singapore can contain the bacterium that causes melioidosis, a serious disease.",
         "Soak three paper discs in three different test liquids (e.g. diluted TCP, diluted Dettol, water as a control). Use tweezers to place them evenly spaced on the inoculated agar.",
-        "Seal the plates with tape but do NOT seal completely (allow gas exchange). Store upside-down at room temperature (20–25 °C) for 48–72 hours.",
-        "Measure the diameter of any clear zone (zone of inhibition) around each disc in mm. A larger zone indicates stronger antimicrobial action.",
+        "Hold each lid on with two or three short strips of tape, but do NOT tape all the way round (oxygen must get in). Incubate upside-down at no more than 25 °C for 48–72 hours.",
+        "Without opening the plate, measure the diameter of any clear zone (zone of inhibition) around each disc in mm. A larger zone indicates stronger antimicrobial action.",
         "Record results, calculate mean zone diameters, and rank the antiseptics by effectiveness."
       ],
       science:
         "Antiseptics are chemicals that kill or inhibit micro-organism growth on living tissue. They disrupt cell membranes and denature bacterial proteins. The clear zone of inhibition forms because the chemical diffuses outward through the agar and prevents bacterial colonies from growing. This is the same method (the Kirby-Bauer disc diffusion test) used in hospitals to choose which antibiotic to prescribe for a given infection. Comparing zone sizes lets you quantify relative effectiveness.",
       safety:
-        "Keep all cultures at or below 25 °C to prevent incubating potential pathogens. Do not open sealed plates. Autoclave or submerge plates in diluted bleach (1 part bleach : 9 parts water) for 30 minutes before disposal. Wash hands thoroughly after handling. Adult supervision recommended."
+        "Never grow microbes at home. Do this only in a school laboratory with your teacher. Keep all cultures at or below 25 °C. Do not open the plates after incubation. School staff must sterilise them (autoclave) before disposal. Wash your hands thoroughly afterwards."
     }
   ]
 };

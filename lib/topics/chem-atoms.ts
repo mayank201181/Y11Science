@@ -29,9 +29,9 @@ Surrounding the nucleus, moving at high speed, are **electrons**:
 
 Because atoms are electrically neutral, the number of electrons always equals the number of protons in an uncharged atom.
 
-The **proton number** (also called **atomic number**, symbol **Z**) equals the number of protons and uniquely identifies an element.
+The **atomic number** (also called **proton number**, symbol **Z**) equals the number of protons and uniquely identifies an element. (4CH1 exam papers say *atomic number* and *mass number*.)
 
-The **nucleon number** (also called **mass number**, symbol **A**) equals the total number of protons plus neutrons:
+The **mass number** (also called **nucleon number**, symbol **A**) equals the total number of protons plus neutrons:
 
 A = Z + number of neutrons → number of neutrons = A − Z`,
 
@@ -65,16 +65,16 @@ A = Z + number of neutrons → number of neutrons = A − Z`,
   <circle cx="78" cy="100" r="5" fill="#34d399"/>
   <!-- labels -->
   <text x="160" y="13" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Electron shells</text>
-  <text x="238" y="94" font-size="10" fill="#34d399" font-family="sans-serif">e-</text>
+  <text x="218" y="97" font-size="10" fill="#34d399" font-family="sans-serif">e-</text>
   <text x="162" y="40" font-size="10" fill="#34d399" font-family="sans-serif">e-</text>
   <text x="160" y="136" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Nucleus</text>
   <!-- legend -->
-  <circle cx="20" cy="175" r="5" fill="#fb7185"/>
-  <text x="30" y="179" font-size="10" fill="#b7bce0" font-family="sans-serif">proton (p+)</text>
-  <circle cx="100" cy="175" r="5" fill="#a78bfa"/>
-  <text x="110" y="179" font-size="10" fill="#b7bce0" font-family="sans-serif">neutron (n)</text>
-  <circle cx="185" cy="175" r="5" fill="#34d399"/>
-  <text x="195" y="179" font-size="10" fill="#b7bce0" font-family="sans-serif">electron (e-)</text>
+  <circle cx="12" cy="16" r="5" fill="#fb7185"/>
+  <text x="21" y="20" font-size="10" fill="#b7bce0" font-family="sans-serif">proton (p+)</text>
+  <circle cx="12" cy="32" r="5" fill="#a78bfa"/>
+  <text x="21" y="36" font-size="10" fill="#b7bce0" font-family="sans-serif">neutron (n)</text>
+  <circle cx="12" cy="48" r="5" fill="#34d399"/>
+  <text x="21" y="52" font-size="10" fill="#b7bce0" font-family="sans-serif">electron (e-)</text>
 </svg>`,
         },
         {
@@ -118,7 +118,7 @@ A = Z + number of neutrons → number of neutrons = A − Z`,
         "Protons: relative charge +1, relative mass 1 (in the nucleus).",
         "Neutrons: relative charge 0, relative mass 1 (in the nucleus).",
         "Electrons: relative charge −1, relative mass ≈ 0 (in shells around the nucleus).",
-        "Proton number Z = number of protons; nucleon number A = protons + neutrons.",
+        "Atomic (proton) number Z = number of protons; mass (nucleon) number A = protons + neutrons.",
         "Number of neutrons = A − Z.",
       ],
 
@@ -130,9 +130,9 @@ A = Z + number of neutrons → number of neutrons = A − Z`,
       },
 
       whyItWorks:
-        "The mass number counts every particle that contributes meaningfully to the atom's mass. Because electron mass is about 1/1836 that of a proton, it is negligible — so A rounds to an integer equal to the nucleon count. Proton number alone identifies the element because the number of protons determines the nuclear charge and hence the number and arrangement of electrons, which govern all chemistry.",
+        "The mass number counts every particle that contributes meaningfully to the atom's mass. Because electron mass is about 1/1836 that of a proton, it is negligible — so an atom's relative mass is very close to A. (A itself is a count of particles, so it is always exactly a whole number.) Proton number alone identifies the element because the number of protons determines the nuclear charge and hence the number and arrangement of electrons, which govern all chemistry.",
 
-      strategies: ["Memorise the triangle: A at the top, Z and (A−Z) below.", "Always identify Z first from the element symbol, then deduce neutron count."],
+      strategies: ["Memorise the sum: A = Z + neutrons, so neutrons = A − Z. (Don't use a formula triangle: these numbers add, they don't multiply.)", "Always identify Z first from the element symbol, then deduce neutron count."],
     },
 
     // ── SECTION 2 ─────────────────────────────────────────────────────────────
@@ -155,7 +155,7 @@ Isotopes can be **stable** or **unstable (radioactive)**. Radioactive isotopes (
         "Isotopes have identical chemical properties (same electronic configuration).",
         "Isotopes have slightly different physical properties (different mass).",
         "A stable nucleus needs a suitable neutron-to-proton ratio; excess neutrons → radioactive decay.",
-        "The notation ᴬ_Z X shows mass number A (top) and proton number Z (bottom).",
+        "In a nuclear symbol such as ³⁷₁₇Cl, the top number is the mass number A (37) and the bottom number is the proton number Z (17).",
       ],
 
       thinkDeeper:
@@ -220,7 +220,7 @@ This matches the value on the Periodic Table.
       strategies: [
         "Always check abundances sum to 100% before calculating.",
         "Predict which isotope 'wins' before calculating — a sanity check for your answer.",
-        "Unit analysis: (mass × %) has units of 'mass-%', dividing by % gives just mass.",
+        "Unit check: the % signs cancel, leaving a relative mass, which is just a number with no units.",
       ],
     },
 
@@ -245,7 +245,7 @@ The **electronic configuration** is written as the number of electrons in each s
 **Linking to the Periodic Table:**
 - The **period number** tells you how many shells are occupied.
 - The **group number** (for Groups 1–7 / VII) equals the number of **outer-shell electrons** (valence electrons).
-- Elements in the same group have the same number of valence electrons → same chemical behaviour.`,
+- Elements in the same group have the same number of valence electrons (helium, with 2, is the one exception in Group 0) → similar chemical properties.`,
 
       diagrams: [
         {
@@ -278,11 +278,16 @@ The **electronic configuration** is written as the number of electrons in each s
   <!-- shell 3 electron: 1 -->
   <circle cx="160" cy="12" r="5" fill="#fbbf24"/>
   <!-- shell labels -->
-  <text x="183" y="104" font-size="10" fill="#b7bce0" font-family="sans-serif">n=1 (2e)</text>
-  <text x="221" y="72" font-size="10" fill="#b7bce0" font-family="sans-serif">n=2 (8e)</text>
-  <text x="165" y="18" font-size="10" fill="#fbbf24" font-family="sans-serif">n=3 (1e) valence</text>
+  <line x1="222" y1="37" x2="252" y2="37" stroke="#fbbf24" stroke-width="1"/>
+  <text x="255" y="40" font-size="10" fill="#fbbf24" font-family="sans-serif">shell 3: 1 e⁻</text>
+  <text x="255" y="52" font-size="10" fill="#fbbf24" font-family="sans-serif">(valence)</text>
+  <line x1="213" y1="76" x2="252" y2="76" stroke="#b7bce0" stroke-width="1"/>
+  <text x="255" y="79" font-size="10" fill="#b7bce0" font-family="sans-serif">shell 2: 8 e⁻</text>
+  <line x1="182" y1="118" x2="252" y2="118" stroke="#b7bce0" stroke-width="1"/>
+  <text x="255" y="121" font-size="10" fill="#b7bce0" font-family="sans-serif">shell 1: 2 e⁻</text>
   <!-- title -->
-  <text x="160" y="196" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">Na (sodium): electronic configuration 2,8,1</text>
+  <text x="8" y="18" font-size="11" fill="#38bdf8" font-family="sans-serif">Sodium, Na</text>
+  <text x="8" y="33" font-size="11" fill="#38bdf8" font-family="sans-serif">2,8,1</text>
 </svg>`,
         },
       ],
@@ -335,7 +340,7 @@ The **electronic configuration** is written as the number of electrons in each s
         "A sulphide ion S²⁻ and an argon atom Ar both have 18 electrons. What is their electronic configuration? Why does Ar not form ions naturally, while sulphur readily forms S²⁻?",
 
       whyItWorks:
-        "A full outer shell (noble gas configuration) is particularly stable because all the available sub-levels within that shell are occupied. Atoms 'strive' (energetically favoured) to reach this configuration through electron transfer, which is the driving force behind ionic bonding. The number of electrons gained or lost is predicted directly from the group number — it is the smallest number of moves to reach a full shell.",
+        "A full outer shell (noble gas configuration) is particularly stable: the noble gases already have one, and they hardly react. When a Group 1, 2 or 3 metal reacts with a non-metal, electrons are transferred so that both ions end up with a full outer shell. The strong attraction between the oppositely charged ions is the ionic bond. The number of electrons gained or lost is predicted directly from the group number — it is the smallest number of moves to reach a full shell.",
 
       strategies: [
         "From the group, predict the ion charge: Group 1 → 1+, Group 7 → 1−.",
@@ -348,9 +353,9 @@ The **electronic configuration** is written as the number of electrons in each s
       heading: "The Nuclear Symbol and Calculations: Pulling It All Together",
       body: `The **nuclear symbol** conveys all the key information about a specific nuclide:
 
-ᴬ_Z X
+**³⁹₁₉K**
 
-where X = element symbol, A = mass number (top), Z = proton number (bottom).
+where K = element symbol (potassium), 39 = mass number A (top), 19 = proton number Z (bottom).
 
 **Reading the symbol:**
 - Number of protons = Z
@@ -375,7 +380,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
 - Electrons = 15 + 3 = 18 (gained 3 due to 3− charge)`,
 
       keyPoints: [
-        "Nuclear symbol ᴬ_Z X: A = mass number (top), Z = proton number (bottom).",
+        "Nuclear symbol, e.g. ³⁹₁₉K: the top number is the mass number A, the bottom number is the proton number Z.",
         "Neutrons = A − Z (always the same for neutral atom or ion).",
         "For an ion, protons and neutrons are unchanged — only electrons change.",
         "For a positive ion (n+): electrons = Z − n.",
@@ -397,7 +402,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
 
 **Compound** — a substance made of **two or more different elements chemically combined** (bonded) in a **fixed ratio**. A compound has completely different properties from the elements it is made from. For example, water (H₂O) is a compound of hydrogen and oxygen — two gases — yet water is a liquid. Sodium chloride (NaCl) is made from sodium (a reactive metal) and chlorine (a poisonous green gas), but the compound is a harmless white salt. Because the elements are chemically bonded, a compound can only be separated into its elements by a **chemical reaction** (e.g. electrolysis or thermal decomposition), not by physical methods.
 
-**Mixture** — **two or more substances** (elements and/or compounds) that are simply **mixed together but NOT chemically combined**. The components keep their own properties and can be present in **any proportion**. Because there are no chemical bonds between the different substances, a mixture can be separated by **physical methods** such as filtration, distillation, crystallisation or chromatography. Examples: air (a mixture of N₂, O₂, CO₂ and noble gases), sea water (salt dissolved in water), and steel or brass (mixtures of metals called *alloys*).
+**Mixture** — **two or more substances** (elements and/or compounds) that are simply **mixed together but NOT chemically combined**. The components keep their own properties and can be present in **any proportion**. Because there are no chemical bonds between the different substances, a mixture can be separated by **physical methods** such as filtration, distillation, crystallisation or chromatography. Examples: air (a mixture of N₂, O₂, CO₂ and noble gases), sea water (salt dissolved in water), and steel or brass (*alloys*: a metal mixed with one or more other elements, usually other metals or carbon).
 
 **Element vs compound vs mixture — the key contrasts:**
 - A *compound* has a **fixed** composition; a *mixture* has a **variable** composition.
@@ -455,7 +460,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
         "Compound: two or more elements chemically bonded in a fixed ratio, with new properties (e.g. H₂O, NaCl).",
         "Mixture: two or more substances mixed but NOT chemically bonded, in any proportion (e.g. air, sea water, alloys).",
         "A compound needs a chemical reaction to separate; a mixture can be separated by physical methods.",
-        "An element or compound made of joined atoms forms a molecule; a molecule of an element contains only one type of atom (e.g. O₂).",
+        "A molecule is two or more atoms joined by chemical bonds; a molecule of an element contains only one type of atom (e.g. O₂). Not every compound is made of molecules: NaCl is a giant lattice of ions.",
       ],
 
       discovery: {
@@ -496,7 +501,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
     ],
 
     flashcards: [
-      { front: "What is the proton number (Z)?", back: "The number of protons in the nucleus; it identifies the element and equals the number of electrons in a neutral atom." },
+      { front: "What is the atomic number (proton number), Z?", back: "The number of protons in the nucleus; it identifies the element and equals the number of electrons in a neutral atom." },
       { front: "What is the mass number (A)?", back: "The total number of protons plus neutrons in the nucleus (nucleon number)." },
       { front: "How do you find the number of neutrons?", back: "Neutrons = A − Z (mass number minus proton number)." },
       { front: "Define isotopes.", back: "Atoms of the same element with the same proton number but different numbers of neutrons (and therefore different mass numbers)." },
@@ -519,7 +524,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
       { term: "Proton", definition: "A sub-atomic particle in the nucleus with relative charge +1 and relative mass 1." },
       { term: "Neutron", definition: "A sub-atomic particle in the nucleus with relative charge 0 and relative mass 1." },
       { term: "Electron", definition: "A sub-atomic particle in shells around the nucleus with relative charge −1 and negligible mass." },
-      { term: "Proton number (Z)", definition: "The number of protons in the nucleus of an atom; it uniquely identifies the element." },
+      { term: "Proton number (Z)", definition: "Also called the atomic number (the term used in 4CH1 papers). The number of protons in the nucleus of an atom; it uniquely identifies the element." },
       { term: "Mass number (A)", definition: "The total number of protons plus neutrons in the nucleus of an atom." },
       { term: "Isotopes", definition: "Atoms of the same element with the same proton number but different mass numbers (different numbers of neutrons)." },
       { term: "Relative atomic mass (Ar)", definition: "The weighted mean mass of an atom of an element relative to 1/12 of the mass of a carbon-12 atom." },
@@ -532,7 +537,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
       { term: "Compound", definition: "A substance made of two or more different elements chemically bonded together in a fixed ratio; it has different properties from the elements it contains." },
       { term: "Mixture", definition: "Two or more substances (elements and/or compounds) mixed together but not chemically bonded; they can be present in any proportion and separated by physical methods." },
       { term: "Molecule", definition: "A group of two or more atoms chemically bonded together. A molecule of an element (e.g. O₂) contains only one type of atom; a molecule of a compound (e.g. H₂O) contains different types." },
-      { term: "Alloy", definition: "A mixture of a metal with one or more other elements (usually metals), e.g. steel or brass." },
+      { term: "Alloy", definition: "A mixture of a metal with one or more other elements (usually other metals or carbon), e.g. steel or brass." },
     ],
   },
 
@@ -705,7 +710,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
       {
         id: "chem-atoms-qa-q03",
         question: "Explain why ¹²C and ¹⁴C (carbon-12 and carbon-14) are isotopes of carbon. Explain why they have identical chemical properties but different physical properties.",
-        marks: 4,
+        marks: 5,
         modelAnswer:
           "¹²C and ¹⁴C are isotopes because they both have the same proton number (Z = 6), so they are both carbon atoms, but they have different mass numbers (12 and 14), meaning they have different numbers of neutrons (6 and 8 respectively). They have identical chemical properties because they have the same number of electrons (6) arranged in the same electronic configuration (2,4), and it is the electrons — especially the outer-shell electrons — that determine chemical behaviour. Their physical properties differ because ¹⁴C atoms are heavier (mass number 14 vs 12); this affects properties such as rate of diffusion and density.",
         markScheme: [
@@ -775,7 +780,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             guideRef: "The Nuclear Symbol and Calculations: Pulling It All Together",
             difficulty: "core",
             hints: [
-              "In the symbol ᴬ_Z X, the bottom number Z is the proton number.",
+              "In a nuclear symbol, the bottom number is the proton number, Z.",
               "The top number A is the nucleon number (protons + neutrons).",
               "Neutrons = A − Z.",
             ],
@@ -1345,9 +1350,9 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             modelAnswer:
               "(a) Proton: relative charge +1, relative mass 1. Neutron: relative charge 0, relative mass 1. Electron: relative charge −1, relative mass ≈0 (negligible, about 1/1836).\n(b) Protons and neutrons are found in the nucleus. Electrons are found in shells (energy levels) around the nucleus.",
             markScheme: [
-              "Proton +1 charge / mass 1",
-              "Neutron 0 charge / mass 1",
-              "Electron −1 charge / mass ≈0 / negligible",
+              "Proton: relative charge +1 and relative mass 1",
+              "Neutron: relative charge 0 and relative mass 1",
+              "Electron: relative charge −1 and relative mass about 0 (negligible, 1/1836)",
               "Protons and neutrons in the nucleus",
               "Electrons in shells / energy levels around the nucleus",
             ],
@@ -1381,7 +1386,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
               "39 = nucleon number / mass number (protons + neutrons)",
               "19 = proton number / atomic number (number of protons)",
               "Neutrons = 39 − 19 = 20",
-              "⁴¹K has 22 neutrons / 2 more neutrons; same proton number 19",
+              "It has 2 more neutrons / 22 neutrons, not 20",
               "They are isotopes",
             ],
             commonError: "Saying the two atoms are different elements. Same proton number means same element — potassium — they are simply isotopes.",
@@ -1506,7 +1511,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
           },
           {
             id: "chem-atoms-bq1-09",
-            question: "An unknown neutral atom Z has 2 more neutrons than protons, and a nucleon number of 40.\n(a) Calculate the number of protons and the number of neutrons in Z. Show your working. [3]\n(b) Identify element Z. [1]\n(c) Write the electronic configuration of a neutral atom of Z. [1]",
+            question: "An unknown neutral atom E has 2 more neutrons than protons, and a nucleon number of 40.\n(a) Calculate the number of protons and the number of neutrons in E. Show your working. [3]\n(b) Identify element E. [1]\n(c) Write the electronic configuration of a neutral atom of E. [1]",
             marks: 5,
             modelAnswer:
               "(a) Let protons = p, so neutrons = p + 2. Nucleon number: p + (p + 2) = 40 → 2p + 2 = 40 → 2p = 38 → p = 19. Protons = 19; neutrons = 19 + 2 = 21.\n(b) Proton number 19 is potassium (K).\n(c) 19 electrons fill as 2,8,8,1.",
@@ -1549,8 +1554,8 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
               "Protons = 26",
               "Neutrons = 30 (accept 56 − 26)",
               "Electrons = 23 (26 − 3)",
-              "Ion formation transfers electrons only / nucleus unchanged",
-              "Protons and neutrons stay in the nucleus; electrons removed/added",
+              "Protons and neutrons are in the nucleus / the nucleus is unchanged when an ion forms",
+              "Electrons are in shells outside the nucleus and can be lost / 3 electrons are lost / only electrons are transferred",
             ],
             commonError: "Adding electrons for a positive ion. A 3+ charge means 3 electrons were lost, so electrons = Z − 3.",
             guideRef: "The Nuclear Symbol and Calculations: Pulling It All Together",
@@ -1590,12 +1595,12 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             question: "Chlorine exists as ³⁵Cl (75%) and ³⁷Cl (25%).\n(a) Calculate the relative atomic mass of chlorine. Show your working. [2]\n(b) Explain why your answer is not a whole number. [2]",
             marks: 4,
             modelAnswer:
-              "(a) Ar = (35 × 75 + 37 × 25) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5.\n(b) Ar is a weighted average of the masses of the two isotopes. Because the sample is a mixture of ³⁵Cl and ³⁷Cl in a 3:1 ratio, the average mass lies between 35 and 37 and need not be a whole number, even though every individual atom has a whole-number mass.",
+              "(a) Ar = (35 × 75 + 37 × 25) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5.\n(b) Ar is a weighted average of the masses of the two isotopes. Because the sample is a mixture of ³⁵Cl and ³⁷Cl in a 3:1 ratio, the average mass lies between 35 and 37 and need not be a whole number, even though every individual atom has a whole-number mass number.",
             markScheme: [
               "Correct substitution (35 × 75 + 37 × 25) ÷ 100",
               "Ar = 35.5",
               "Ar is a weighted average / mean of the isotopes",
-              "Average of different whole-number masses need not itself be whole",
+              "The isotopes have different masses and abundances / an average of 35 and 37 need not be a whole number",
             ],
             commonError: "Taking a simple average (35 + 37) ÷ 2 = 36 and ignoring the unequal abundances.",
             guideRef: "Relative Atomic Mass from Isotopic Abundances",
@@ -1703,16 +1708,16 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
           },
           {
             id: "chem-atoms-bq2-06",
-            question: "A sample of element R contains only two isotopes, ⁶³R and ⁶⁵R. The relative atomic mass of R is 63.5.\n(a) Calculate the percentage abundance of each isotope. Show your working. [3]\n(b) R has proton number 29. Write the electronic configuration of a neutral atom of R and identify it. [2]",
+            question: "A sample of element R contains only two isotopes, ⁶³R and ⁶⁵R. The relative atomic mass of R is 63.5.\n(a) Calculate the percentage abundance of each isotope. Show your working. [3]\n(b) R has proton number 29. Identify R, and calculate the number of neutrons in an atom of ⁶⁵R. [2]",
             marks: 5,
             modelAnswer:
-              "(a) Let ⁶³R = x%, so ⁶⁵R = (100 − x)%. (63x + 65(100 − x)) ÷ 100 = 63.5 → 63x + 6500 − 65x = 6350 → −2x = −150 → x = 75. So ⁶³R = 75% and ⁶⁵R = 25%.\n(b) Z = 29, so the configuration is 2,8,18,1. The element is copper (Cu).",
+              "(a) Let ⁶³R = x%, so ⁶⁵R = (100 − x)%. (63x + 65(100 − x)) ÷ 100 = 63.5 → 63x + 6500 − 65x = 6350 → −2x = −150 → x = 75. So ⁶³R = 75% and ⁶⁵R = 25%.\n(b) The element with proton number 29 is copper (Cu). Neutrons in ⁶⁵R = 65 − 29 = 36.",
             markScheme: [
               "Let ⁶³R = x%, ⁶⁵R = (100 − x)% (or equivalent)",
               "Equation (63x + 65(100 − x)) ÷ 100 = 63.5",
               "⁶³R = 75%, ⁶⁵R = 25%",
-              "Configuration 2,8,18,1",
               "Element is copper / Cu",
+              "36 neutrons / 65 − 29 = 36",
             ],
             commonError: "Assuming the two isotopes must be 50:50. The Ar of 63.5 is closer to 63, showing ⁶³R is the more abundant.",
             guideRef: "Relative Atomic Mass from Isotopic Abundances",
@@ -1721,9 +1726,9 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
               "Let ⁶³R = x%, ⁶⁵R = (100 − x)%.",
               "Set up (63x + 65(100 − x)) ÷ 100 = 63.5.",
               "Solve to find x = 75.",
-              "For the configuration, fill 2, 8, 18 then place the last electron.",
+              "Find element 29 on the Periodic Table. Neutrons = mass number − proton number.",
             ],
-            strategy: "Combine a reverse Ar calculation with a configuration to identify the element.",
+            strategy: "Reverse the Ar calculation first, then use the proton number to identify the element and count its neutrons.",
             solutions: [
               {
                 label: "Algebraic method",
@@ -1747,8 +1752,8 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
               "Correct substitution of all three isotopes",
               "2018.7 ÷ 100 (or equivalent working)",
               "Ar = 20.2 (1 d.p.)",
-              "Without ²¹Ne the abundances no longer total 100% / value becomes 20.1",
-              "Conclusion: it does change the 1 d.p. answer, so include all isotopes",
+              "Without ²¹Ne the value is 20.1 / the abundances no longer total 100%",
+              "Yes, the answer changes / 20.1 instead of 20.2",
             ],
             commonError: "Assuming small abundances never matter. Here, dropping the 0.3% isotope shifts the answer from 20.2 to 20.1 at 1 d.p.",
             guideRef: "Relative Atomic Mass from Isotopic Abundances",
@@ -1787,8 +1792,8 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             modelAnswer:
               "(a) The midpoint of 79 and 81 is 80. Since ⁷⁹Br is slightly more abundant (50.5% vs 49.5%), the weighted average is pulled slightly toward 79, so Ar should be just below 80.\n(b) Ar = (79 × 50.5 + 81 × 49.5) ÷ 100 = (3989.5 + 4009.5) ÷ 100 = 7999 ÷ 100 = 79.99 ≈ 80.0.",
             markScheme: [
-              "Midpoint of 79 and 81 is 80",
-              "⁷⁹Br slightly more abundant → Ar just below 80",
+              "Below 80 / closer to 79 than to 81",
+              "⁷⁹Br is more abundant / there is slightly more ⁷⁹Br than ⁸¹Br",
               "Correct substitution (79 × 50.5 + 81 × 49.5) ÷ 100",
               "Ar = 80.0 (accept 79.99)",
             ],
@@ -1882,10 +1887,10 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             modelAnswer:
               "(a) First shell: 2; second shell: 8; third shell: 8 (for the first 20 elements).\n(b) Sodium (Z = 11): 2,8,1. Chlorine (Z = 17): 2,8,7.",
             markScheme: [
-              "Shell maxima 2, 8, 8",
+              "First shell 2 and second shell 8",
+              "Third shell 8 (for the first 20 elements)",
               "Sodium 2,8,1",
               "Chlorine 2,8,7",
-              "Configurations sum to the correct Z",
             ],
             commonError: "Putting too many electrons in the second or third shell (more than 8) instead of opening a new shell.",
             guideRef: "Electronic Configuration and Electron Shells",
@@ -1957,8 +1962,8 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             modelAnswer:
               "Magnesium has 12 electrons arranged as 2,8,2: 2 electrons in the first shell, 8 in the second shell, and 2 in the third (outer) shell, drawn as concentric circles around a nucleus labelled 12 protons (and 12 neutrons for ²⁴Mg). The diagram shows three occupied shells, which means it is in Period 3. It shows 2 electrons in the outer shell, which means it is in Group 2.",
             markScheme: [
-              "Configuration 2,8,2 (2 inner, 8 middle, 2 outer)",
-              "Nucleus with 12 protons indicated",
+              "2 electrons in the first shell and 8 in the second / 2,8,2",
+              "2 electrons in the third (outer) shell",
               "Three shells → Period 3",
               "Two outer-shell electrons → Group 2",
             ],
@@ -2041,16 +2046,16 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
           },
           {
             id: "chem-atoms-bq3-09",
-            question: "The first 20 elements fill shells with maxima 2, 8, 8.\n(a) Explain why the electronic configuration of argon is 2,8,8 and not 2,8,8,0. [1]\n(b) Explain why potassium (Z = 19) has the configuration 2,8,8,1 rather than 2,8,9. [2]\n(c) Calcium is the 20th element. State its configuration and explain why it begins a new shell. [2]",
+            question: "The first 20 elements fill shells with maxima 2, 8, 8.\n(a) Explain why the electronic configuration of argon is 2,8,8 and not 2,8,8,0. [1]\n(b) Explain why potassium (Z = 19) has the configuration 2,8,8,1 rather than 2,8,9. [2]\n(c) Calcium is the 20th element. State its configuration and explain why its last two electrons are in the fourth shell. [2]",
             marks: 5,
             modelAnswer:
-              "(a) Argon has 18 electrons, which exactly fill the first three shells (2 + 8 + 8). There is no fourth shell occupied, so it is written 2,8,8; an empty shell is not shown.\n(b) The third shell holds a maximum of 8 electrons for these elements. After 2,8,8 (18 electrons), the third shell is full, so the 19th electron must start the fourth shell, giving 2,8,8,1 — not 2,8,9.\n(c) Calcium (Z = 20) is 2,8,8,2. After the third shell is full at 18 electrons, the remaining 2 electrons go into the fourth shell, so a new shell begins.",
+              "(a) Argon has 18 electrons, which exactly fill the first three shells (2 + 8 + 8). There is no fourth shell occupied, so it is written 2,8,8; an empty shell is not shown.\n(b) The third shell holds a maximum of 8 electrons for these elements. After 2,8,8 (18 electrons), the third shell is full, so the 19th electron must start the fourth shell, giving 2,8,8,1 — not 2,8,9.\n(c) Calcium (Z = 20) is 2,8,8,2. The third shell is full once 18 electrons are in place, so the remaining 2 electrons go into the fourth shell.",
             markScheme: [
-              "Argon: 18 electrons fill three shells exactly; empty shells not written",
-              "Third shell maximum is 8 / fills at 18 electrons",
+              "18 electrons fill the first three shells / no electrons are in a fourth shell, so it is not written",
+              "The third shell is full at 8 / can hold only 8 (for the first 20 elements)",
               "19th electron starts the fourth shell → 2,8,8,1",
               "Calcium configuration 2,8,8,2",
-              "Extra electrons go into a new (fourth) shell once the third is full",
+              "The third shell is full, so the last 2 electrons go into the fourth",
             ],
             commonError: "Putting 9 or more electrons into the third shell. For the first 20 elements the third shell is treated as full at 8.",
             guideRef: "Electronic Configuration and Electron Shells",
@@ -2103,7 +2108,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             markScheme: [
               "Ion: charged particle / atom that has lost or gained electrons",
               "Metals form positive ions",
-              "Metals lose (outer) electrons → more protons than electrons → positive",
+              "Metals lose electrons / lose their outer-shell electrons",
               "Oxide ion formula O²⁻",
               "Oxygen gains 2 electrons to fill outer shell",
             ],
@@ -2122,7 +2127,7 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
               "Configuration 2,8",
               "Neon / Ne",
               "Not isotopes",
-              "Different proton numbers (12 vs 10); same electrons = isoelectronic, not isotopes",
+              "Different proton numbers (12 and 10), so they are different elements",
             ],
             commonError: "Confusing isoelectronic (same electrons) with isotopes (same protons). Mg²⁺ and Ne are isoelectronic, not isotopes.",
             guideRef: "Ion Formation: Electron Loss and Gain",
@@ -2303,9 +2308,9 @@ where X = element symbol, A = mass number (top), Z = proton number (bottom).
             modelAnswer:
               "(a) D (2,8,7) gains 1 electron to form D⁻ (2,8,8), matching argon. G (2,8,1) loses 1 electron to form G⁺ (2,8), matching neon.\n(b) G⁺ and D⁻ combine in a 1:1 ratio, so the compound is GD.\n(c) Both atoms have outer shells that are not full. By transferring one electron from G to D, each achieves a full outer shell (a stable noble-gas configuration), which is energetically favourable. This is why both form ions when they react.",
             markScheme: [
-              "D forms D⁻ (2,8,8) / matches argon",
-              "G forms G⁺ (2,8) / matches neon",
-              "Ion charges 1− and 1+ identified",
+              "D forms D⁻",
+              "G forms G⁺",
+              "D⁻ matches argon (2,8,8) and G⁺ matches neon (2,8)",
               "Compound formula GD",
               "Each reaches a full outer shell / noble-gas configuration",
               "Full outer shell is more stable / favourable",

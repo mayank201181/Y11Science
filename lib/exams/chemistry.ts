@@ -32,14 +32,14 @@ export const chemistryExam: ComprehensiveExam = {
           question:
             "Why do gases diffuse faster than liquids?",
           options: [
-            "Gas particles move faster and are much further apart",
+            "Gas particles are much further apart and collide less often",
             "Gas particles are larger",
             "Gases have stronger forces between particles",
             "Gas particles have no kinetic energy",
           ],
           answerIndex: 0,
           explanation:
-            "In a gas the particles move quickly in random directions and are far apart with negligible forces between them, so they spread (diffuse) rapidly. In a liquid particles are close together with stronger forces, so diffusion is much slower.",
+            "In a gas the particles are far apart and move quickly in random directions, so each one travels a long way before it hits another and the gas spreads (diffuses) rapidly. In a liquid the particles are close together and keep colliding with their neighbours, so diffusion is much slower. (At the same temperature the particles of a gas and a liquid have the same average kinetic energy, so it is the spacing that makes the difference.)",
           difficulty: "warmup",
         },
         {
@@ -137,7 +137,7 @@ export const chemistryExam: ComprehensiveExam = {
           options: [
             "Ionic bonding: electrostatic attraction between oppositely charged ions",
             "Simple molecular bonding: small molecules held by weak intermolecular forces",
-            "Metallic bonding: a lattice of positive ions in a sea of delocalised electrons",
+            "Metallic bonding: strong attraction between positive ions and delocalised electrons",
             "Giant covalent bonding: a rigid network of atoms linked by covalent bonds",
           ],
           answerIndex: 2,
@@ -150,17 +150,17 @@ export const chemistryExam: ComprehensiveExam = {
           question:
             "Diamond and graphite are both forms of carbon. Why can graphite conduct electricity but diamond cannot?",
           options: [
-            "Each carbon in graphite forms three bonds, leaving one delocalised electron free to move",
+            "Each carbon atom in graphite is bonded to three others, leaving one delocalised electron free to move",
             "Graphite contains mobile carbon ions formed by ionic bonding between adjacent layers",
             "Diamond has no strong carbon-carbon bonds and holds all its electrons in separate molecules",
             "Graphite is a metallic allotrope of carbon with positive metal ions in a sea of electrons",
           ],
           answerIndex: 0,
           explanation:
-            "In graphite each carbon atom is covalently bonded to three others in layers, leaving one delocalised electron per atom free to move between layers and carry charge. In diamond every carbon forms four covalent bonds, so there are no free electrons and it cannot conduct.",
+            "In graphite each carbon atom is covalently bonded to three others in layers, leaving one delocalised electron per atom free to move along the layers and carry charge. In diamond every carbon atom is bonded to four others, so all its outer electrons are used in bonds, none are free, and it cannot conduct.",
           difficulty: "core",
           hints: [
-            "Count how many covalent bonds each carbon forms in each structure.",
+            "Count how many other carbon atoms each carbon atom is bonded to in each structure.",
             "Conduction needs charged particles free to move.",
             "Graphite leaves one electron per carbon delocalised.",
           ],
@@ -516,7 +516,7 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 0,
           explanation:
-            "Down Group 7 reactivity DECREASES (atoms are larger, so the outer shell is further from the nucleus and gains an electron less easily) and the elements get DARKER and denser (pale green Cl₂ → red-brown Br₂ → dark grey/purple I₂).",
+            "Down Group 7 reactivity DECREASES (atoms are larger, so the outer shell is further from the nucleus and gains an electron less easily) and the elements get DARKER and denser (pale green gas Cl₂ → red-brown liquid Br₂ → dark grey solid I₂).",
           difficulty: "core",
           hints: [
             "Halogens react by GAINING an electron — what makes that harder down the group?",
@@ -621,14 +621,14 @@ export const chemistryExam: ComprehensiveExam = {
           hints: [
             "Concentrated chloride solutions favour discharge of Cl⁻.",
             "The anode is where oxidation of negative ions occurs.",
-            "Compare with dilute solution (which would give oxygen).",
+            "Compare with a very dilute solution (which would give oxygen).",
           ],
           strategy: "concentrated halide → halogen at anode (concentration effect)",
         },
         {
           id: "exam-chemistry-mcq-p2-13",
           question:
-            "On a reaction profile (energy level) diagram for an exothermic reaction, which is true?",
+            "On a reaction profile for an exothermic reaction, which is true?",
           options: [
             "The products are at a higher energy than the reactants",
             "The products are at a lower energy than the reactants",
@@ -694,7 +694,7 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 1,
           explanation:
-            "CuO + H₂SO₄ → CuSO₄ + H₂O. Adding excess insoluble CuO ensures all the acid reacts; the excess solid is filtered off, then the filtrate is evaporated and crystallised to obtain pure CuSO₄ crystals.",
+            "CuO + H₂SO₄ → CuSO₄ + H₂O. Adding excess insoluble CuO ensures all the acid reacts; the excess solid is filtered off. The filtrate is then heated to evaporate some of the water and left to cool, so that pure blue crystals of hydrated copper(II) sulfate form (CuSO₄·5H₂O). These are filtered off and dried.",
           difficulty: "core",
           hints: [
             "Use excess of the insoluble reactant to remove all the acid.",
@@ -809,7 +809,7 @@ export const chemistryExam: ComprehensiveExam = {
           options: ["Oxygen and nitrogen", "Water and oxygen", "Water and carbon dioxide", "Oxygen only"],
           answerIndex: 1,
           explanation:
-            "Rusting of iron requires BOTH water and oxygen. The product is hydrated iron(III) oxide. Removing either water or oxygen (e.g. by a barrier or sacrificial protection) prevents rusting.",
+            "Rusting of iron requires BOTH water and oxygen. The product is hydrated iron(III) oxide. Keeping out either water or oxygen (e.g. with a barrier such as paint or oil) prevents rusting. Sacrificial protection works differently: a more reactive metal such as zinc corrodes instead of the iron.",
           difficulty: "warmup",
         },
         {
@@ -1078,7 +1078,7 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 3,
           explanation:
-            "At the anode oxidation occurs (loss of electrons): 2Cl⁻ → Cl₂ + 2e⁻. Electrons are released (shown on the right). The other options show reduction or are unbalanced.",
+            "At the anode oxidation occurs (loss of electrons): 2Cl⁻ → Cl₂ + 2e⁻. Electrons are released (shown on the right). Of the other equations, one shows chlorine gaining electrons (reduction), one does not balance for charge, and one makes single chlorine atoms (Cl) instead of chlorine molecules (Cl₂).",
           difficulty: "warmup",
           hints: [
             "Oxidation at the anode = loss of electrons.",
@@ -1131,7 +1131,7 @@ export const chemistryExam: ComprehensiveExam = {
           options: ["Sodium nitrate", "Potassium sulfate", "Barium sulfate", "Ammonium chloride"],
           answerIndex: 2,
           explanation:
-            "Barium sulfate is insoluble (this is the basis of the sulfate test). All sodium, potassium and ammonium salts are soluble, and most nitrates are soluble.",
+            "Barium sulfate is insoluble (this is the basis of the sulfate test). All sodium, potassium and ammonium salts are soluble, and all nitrates are soluble.",
           difficulty: "warmup",
           hints: [
             "All sodium, potassium and ammonium salts are soluble.",
@@ -1268,7 +1268,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p3-23",
           question:
-            "Which statement about the catalytic converter in a car exhaust is correct?",
+            "Extension (beyond 4CH1): Which statement about the catalytic converter in a car exhaust is correct?",
           options: [
             "It converts carbon dioxide and water vapour back into pure oxygen and unburned fuel",
             "It converts carbon monoxide and oxides of nitrogen into less harmful carbon dioxide and nitrogen",
@@ -1394,7 +1394,7 @@ export const chemistryExam: ComprehensiveExam = {
           ],
           answerIndex: 1,
           explanation:
-            "A covalent bond is a shared pair of electrons between two (usually non-metal) atoms. Electron transfer producing ions is ionic bonding.",
+            "A covalent bond forms when two atoms (usually of non-metals) share a pair of electrons. The bond itself is the strong electrostatic attraction between that shared pair and the two nuclei. If electrons are transferred instead, ions form, and ionic bonding is the attraction between the oppositely charged ions.",
           difficulty: "warmup",
         },
         {
@@ -1740,7 +1740,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-23",
           question:
-            "Nitrogen and hydrogen are reacted in the Haber process. What is the mole ratio in which they combine? (N₂ + 3H₂ ⇌ 2NH₃)",
+            "Nitrogen and hydrogen are reacted in the Haber process. What is the mole ratio, nitrogen : hydrogen, in which they combine? (N₂ + 3H₂ ⇌ 2NH₃)",
           options: ["1 : 1", "1 : 2", "1 : 3", "3 : 1"],
           answerIndex: 2,
           explanation:
@@ -1750,7 +1750,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-mcq-p4-24",
           question:
-            "A 4.00 g sample of impure calcium carbonate is reacted with excess acid and produces 0.0350 mol of CO₂. Assuming all the carbonate reacted (CaCO₃ → CO₂, 1:1), what is the percentage purity of the calcium carbonate? (Mr CaCO₃ = 100)",
+            "A 4.00 g sample of impure calcium carbonate is reacted with excess acid and produces 0.0350 mol of CO₂. Assuming all the carbonate reacted (1 mol of CaCO₃ gives 1 mol of CO₂), what is the percentage purity of the calcium carbonate? (Mr CaCO₃ = 100)",
           options: ["35.0%", "70.0%", "87.5%", "100%"],
           answerIndex: 2,
           explanation:
@@ -1821,9 +1821,9 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Protons = 11; electrons = 11 (neutral atom); neutrons = mass number − proton number = 23 − 11 = 12.\n\n(b) Electron configuration: 2,8,1.\n\n(c) Sodium is in Group 1 (it has 1 electron in its outer shell) and Period 3 (it has 3 occupied electron shells).",
           markScheme: [
-            "(a) protons = 11 and electrons = 11 [1]",
-            "(a) neutrons = 12 [1]",
-            "(a) link: neutrons = mass number − proton number [1]",
+            "(a) protons = 11 [1]",
+            "(a) neutrons = 12 (23 − 11) [1]",
+            "(a) electrons = 11 [1]",
             "(b) 2,8,1 [1]",
             "(c) Group 1 because 1 outer-shell electron [1]",
             "(c) Period 3 because 3 electron shells [1]",
@@ -1865,7 +1865,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-04",
           question:
-            "Draw on the structure of the elements to answer the following.\n\n(a) Explain why metals are good conductors of electricity. [2]\n(b) Explain why metals are malleable (can be hammered into shape). [2]",
+            "Use what you know about the structure of metals to answer the following.\n\n(a) Explain why metals are good conductors of electricity. [2]\n(b) Explain why metals are malleable (can be hammered into shape). [2]",
           marks: 4,
           difficulty: "core",
           modelAnswer:
@@ -1873,11 +1873,11 @@ export const chemistryExam: ComprehensiveExam = {
           markScheme: [
             "(a) delocalised / free electrons present [1]",
             "(a) electrons move and carry charge [1]",
-            "(b) layers of ions can slide over one another [1]",
-            "(b) metallic bonding / electron sea is maintained, so it does not shatter [1]",
+            "(b) layers / rows of ions (or atoms) [1]",
+            "(b) the layers can slide over one another [1]",
           ],
           commonError:
-            "For malleability, forgetting that the bonding is maintained as layers slide — the structure does not simply 'break'.",
+            "For malleability, writing only that 'the ions move' or that the structure 'breaks'. The two marks are for LAYERS (or rows) of ions, and for saying that the layers can SLIDE over one another. The delocalised electrons keep holding the ions together as they slide.",
           hints: [
             "Conduction needs mobile charged particles.",
             "In metals the outer electrons are delocalised.",
@@ -1955,7 +1955,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-07",
           question:
-            "Define the following terms used in rates of reaction:\n(a) activation energy [1]\n(b) Using collision theory, explain why increasing the temperature increases the rate of a reaction. [3]",
+            "(a) Define the term activation energy. [1]\n(b) Using collision theory, explain why increasing the temperature increases the rate of a reaction. [3]",
           marks: 4,
           difficulty: "core",
           modelAnswer:
@@ -1988,11 +1988,11 @@ export const chemistryExam: ComprehensiveExam = {
             "(a) balanced equation [1]",
             "(b) add excess MgCO₃ to acid (ensures acid used up) [1]",
             "(b) filter off excess solid [1]",
-            "(b) evaporate filtrate to point of crystallisation [1]",
-            "(b) cool to crystallise, then filter and dry crystals [1]",
+            "(b) heat the filtrate to evaporate some of the water (until crystals start to form), then leave it to cool [1]",
+            "(b) filter off the crystals and dry them, e.g. with filter paper or in a warm oven [1]",
           ],
           commonError:
-            "Evaporating the solution to complete dryness — this would not give good crystals and could decompose the salt. Heat only until crystallisation point, then cool.",
+            "Evaporating the solution to complete dryness — this drives off the water of crystallisation, so you get a powder instead of crystals. Heat only until crystals start to form, then leave to cool, filter and dry.",
           hints: [
             "Carbonate + acid → salt + water + carbon dioxide.",
             "Use excess solid so no acid remains, then filter.",
@@ -2003,7 +2003,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-09",
           question:
-            "Iron is extracted from haematite (iron(III) oxide) in the blast furnace.\n\n(a) Coke (carbon) burns in the hot air blast. Write the equation for the complete combustion of carbon. [1]\n(b) The carbon dioxide formed reacts with more coke to form carbon monoxide. Write this equation. [1]\n(c) Write the equation for the reduction of iron(III) oxide by carbon monoxide, and identify which substance is reduced. [3]",
+            "Iron is extracted from haematite (iron(III) oxide) in the blast furnace.\n\n(a) Coke (carbon) burns in the hot air blast. Write the equation for the complete combustion of carbon. [1]\n(b) The carbon dioxide formed reacts with more coke to form carbon monoxide. Write this equation. [1]\n(c) Write the equation for the reduction of iron(III) oxide by carbon monoxide, and state, with a reason, which substance is reduced. [3]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
@@ -2013,7 +2013,7 @@ export const chemistryExam: ComprehensiveExam = {
             "(b) CO₂ + C → 2CO [1]",
             "(c) Fe₂O₃ + 3CO → 2Fe + 3CO₂ (balanced) [1]",
             "(c) iron(III) oxide is reduced [1]",
-            "(c) reduction = loss of oxygen / gain of electrons [1]",
+            "(c) reason: it loses oxygen / the iron gains electrons [1]",
           ],
           commonError:
             "Stating that carbon (not carbon monoxide) is the main reducing agent — in the blast furnace the main reduction of Fe₂O₃ is by CO.",
@@ -2059,7 +2059,7 @@ export const chemistryExam: ComprehensiveExam = {
           markScheme: [
             "(a) contains a C=C double bond [1]",
             "(b) add bromine water; ethene decolourises it (orange → colourless) [1]",
-            "(b) ethane does not decolourise bromine water [1]",
+            "(b) ethane does not decolourise bromine water / it stays orange [1]",
             "(c) C₂H₄ + Br₂ → C₂H₄Br₂ [1]",
             "(c) product named 1,2-dibromoethane / dibromoethane [1]",
           ],
@@ -2108,9 +2108,9 @@ export const chemistryExam: ComprehensiveExam = {
             "(a) Iron(II) ions, Fe²⁺.\n\n(b) Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s).\n\n(c) Iron(III) ions give a red-brown (rust-coloured) precipitate of iron(III) hydroxide.",
           markScheme: [
             "(a) Fe²⁺ / iron(II) [1]",
-            "(b) Fe²⁺ + 2OH⁻ → Fe(OH)₂ — correct species [1]",
-            "(b) balanced (2 OH⁻) and state symbols / correct formula [1]",
-            "(c) red-brown [1]",
+            "(b) correct formulae: Fe²⁺ and OH⁻ give Fe(OH)₂ [1]",
+            "(b) correctly balanced: Fe²⁺ + 2OH⁻ → Fe(OH)₂ (state symbols not needed) [1]",
+            "(c) brown / red-brown [1]",
           ],
           commonError:
             "Confusing the green Fe²⁺ precipitate with the red-brown Fe³⁺ precipitate.",
@@ -2156,7 +2156,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p1-15",
           question:
-            "(a) State two products formed at the electrodes during the electrolysis of molten aluminium oxide in the extraction of aluminium, and name the electrode at which each forms. [2]\n(b) The carbon (graphite) anodes need to be replaced regularly. Explain why. [2]",
+            "(a) State two products formed at the electrodes during the electrolysis of molten aluminium oxide in the extraction of aluminium, and name the electrode at which each forms. [2]\n(b) Extension (beyond 4CH1): the carbon (graphite) anodes need to be replaced regularly. Explain why. [2]",
           marks: 4,
           difficulty: "core",
           modelAnswer:
@@ -2411,19 +2411,19 @@ export const chemistryExam: ComprehensiveExam = {
           marks: 6,
           difficulty: "core",
           modelAnswer:
-            "(a) In diamond each carbon atom is covalently bonded to four other carbon atoms in a rigid three-dimensional giant covalent (macromolecular) lattice. All bonds are strong covalent bonds, and to break or distort the structure many strong bonds must be broken, so diamond is extremely hard.\n\n(b) In graphite each carbon atom is covalently bonded to three others, forming flat layers of hexagonal rings. The layers are held together only by weak forces (weak intermolecular/van der Waals forces) between them, so the layers can slide over one another easily. This makes graphite soft and slippery, allowing it to act as a lubricant.",
+            "(a) In diamond each carbon atom is covalently bonded to four other carbon atoms in a rigid three-dimensional giant covalent (macromolecular) lattice. All bonds are strong covalent bonds, and to break or distort the structure many strong bonds must be broken, so diamond is extremely hard.\n\n(b) In graphite each carbon atom is covalently bonded to three others, forming flat layers of hexagonal rings. Only weak forces of attraction act between the layers, so the layers can slide over one another easily. This makes graphite soft and slippery, allowing it to act as a lubricant.",
           markScheme: [
             "(a) each carbon bonded to 4 others / giant covalent 3D lattice [1]",
             "(a) all strong covalent bonds [1]",
             "(a) many strong bonds must be broken → very hard [1]",
             "(b) layers of carbon atoms (each bonded to 3 others) [1]",
-            "(b) weak forces between layers [1]",
+            "(b) only weak forces of attraction between the layers (reject 'intermolecular') [1]",
             "(b) layers slide over one another → soft/slippery [1]",
           ],
           commonError:
-            "Saying the weak forces in graphite are between atoms — they are between the LAYERS; within a layer the bonding is strong covalent.",
+            "Saying the weak forces in graphite are between atoms — they are between the LAYERS; within a layer the bonding is strong covalent. Don't call the weak forces 'intermolecular' either: graphite has no molecules, and that word loses the mark in 4CH1.",
           hints: [
-            "Count the bonds per carbon in each structure.",
+            "Count how many other carbon atoms each carbon atom is bonded to in each structure.",
             "Hardness comes from a rigid 3D network.",
             "In graphite, focus on the forces between layers.",
           ],
@@ -2523,7 +2523,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p2-08",
           question:
-            "In an experiment, 50.0 cm³ of dilute hydrochloric acid is added to 2.00 g of an excess of magnesium carbonate. The temperature of the mixture rises by 6.0 °C. (Assume the solution has a mass of 50.0 g and specific heat capacity 4.2 J/g°C.)\n\n(a) Calculate the energy released, in joules, using energy = mass × specific heat capacity × temperature change. [2]\n(b) State whether the reaction is exothermic or endothermic and give a reason. [2]",
+            "In an experiment, 50.0 cm³ of dilute hydrochloric acid is added to an excess of magnesium carbonate (2.00 g). The temperature of the mixture rises by 6.0 °C. (Assume the solution has a mass of 50.0 g and specific heat capacity 4.2 J/g°C.)\n\n(a) Calculate the energy released, in joules, using energy = mass × specific heat capacity × temperature change. [2]\n(b) State whether the reaction is exothermic or endothermic and give a reason. [2]",
           marks: 4,
           difficulty: "core",
           modelAnswer:
@@ -2614,8 +2614,8 @@ export const chemistryExam: ComprehensiveExam = {
           markScheme: [
             "(a) correct products: Cu(NO₃)₂, H₂O, CO₂ [1]",
             "(a) balanced (2HNO₃) [1]",
-            "(b) effervescence / green solid dissolves [1]",
-            "(b) solution turns blue [1]",
+            "(b) one correct observation: fizzing / bubbles / the green solid disappears / a blue solution forms [1]",
+            "(b) a second, different observation: bubbles / the green solid disappears / a blue solution forms [1]",
             "(c) limewater test [1]",
             "(c) turns milky/cloudy with CO₂ [1]",
           ],
@@ -2631,17 +2631,17 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p2-12",
           question:
-            "The reactivity series places potassium, calcium, zinc and copper in order.\n\n(a) Write the four metals in order from MOST to LEAST reactive. [1]\n(b) Describe what you would observe when each of calcium and copper is added to cold water. [2]\n(c) Explain, using the reactivity series, why zinc can be extracted from its oxide by heating with carbon, but potassium cannot. [2]",
+            "Zinc, potassium, copper and calcium are all in the reactivity series.\n\n(a) Write the four metals in order from MOST to LEAST reactive. [1]\n(b) Describe what you would observe when each of calcium and copper is added to cold water. [2]\n(c) Explain, using the reactivity series, why zinc can be extracted from its oxide by heating with carbon, but potassium cannot. [2]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
             "(a) Potassium > calcium > zinc > copper.\n\n(b) Calcium reacts with cold water: effervescence (hydrogen released), the metal sinks/moves and a white suspension (calcium hydroxide) forms; the reaction is moderately vigorous. Copper does NOT react with cold water — no observable change.\n\n(c) Carbon can only reduce (extract) metals that are LESS reactive than carbon. Zinc is below carbon in reactivity, so carbon can remove the oxygen from zinc oxide. Potassium is more reactive than carbon, so carbon cannot reduce potassium oxide; potassium must be extracted by electrolysis.",
           markScheme: [
             "(a) K > Ca > Zn > Cu [1]",
-            "(b) calcium: effervescence / reacts with cold water [1]",
+            "(b) calcium: effervescence / bubbles / fizzing / the metal gets smaller / the water goes cloudy / a white solid forms [1]",
             "(b) copper: no reaction with cold water [1]",
-            "(c) carbon reduces metals less reactive than itself (zinc) [1]",
-            "(c) potassium more reactive than carbon → electrolysis needed [1]",
+            "(c) zinc is less reactive than carbon, so carbon can reduce zinc oxide / remove its oxygen [1]",
+            "(c) potassium is more reactive than carbon, so carbon cannot reduce potassium oxide [1]",
           ],
           commonError:
             "Forgetting that the metal must be BELOW carbon for carbon reduction to work.",
@@ -2685,11 +2685,11 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Any three of: members have the same general formula (here CₙH₂ₙ₊₂); they differ from the next member by a CH₂ unit; they have similar chemical properties; they show a gradual trend/change in physical properties (e.g. boiling point increases with chain length); they have the same functional group.\n\n(b) 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.",
           markScheme: [
-            "(a) same general formula [1]",
-            "(a) differ by CH₂ / similar chemical properties [1]",
-            "(a) gradual trend in physical properties [1]",
-            "(b) correct products 4CO₂ and 6H₂O [1]",
-            "(b) balanced with 7O₂ (and 2 ethane) [1]",
+            "(a) one correct characteristic: same general formula / each member differs from the next by CH₂ / similar chemical properties / same functional group / gradual trend in physical properties [1]",
+            "(a) a second, different characteristic [1]",
+            "(a) a third, different characteristic [1]",
+            "(b) correct products: CO₂ and H₂O / 4CO₂ + 6H₂O / 2CO₂ + 3H₂O [1]",
+            "(b) correctly balanced: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O, or C₂H₆ + 3½O₂ → 2CO₂ + 3H₂O [1]",
           ],
           commonError:
             "Mis-balancing combustion equations — count H and C first, then balance O last (here using a coefficient of 2 for ethane avoids fractions).",
@@ -2709,10 +2709,10 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) The repeat unit of poly(ethene) is –(CH₂–CH₂)– (a –CH₂CH₂– unit with bonds extending out on each side to show it repeats). It is formed by the C=C double bonds of many ethene monomers opening and joining.\n\n(b) Poly(ethene) is non-biodegradable: micro-organisms cannot break it down because it is chemically unreactive and the bonds are difficult to break, so waste persists in the environment / landfill for a very long time, causing pollution. (Accept: burning it can release toxic gases / carbon dioxide.)",
           markScheme: [
-            "(a) repeat unit –CH₂–CH₂– with continuation bonds [1]",
-            "(a) shown as a repeating unit (brackets / n) [1]",
-            "(b) non-biodegradable / not broken down / persists [1]",
-            "(b) reason: micro-organisms cannot break it down / unreactive bonds [1]",
+            "(a) –CH₂–CH₂– / two carbon atoms joined by a single bond, each with two hydrogen atoms [1]",
+            "(a) continuation bonds: bonds extending out / a bond at each end (allow without brackets or n) [1]",
+            "(b) one problem: not biodegradable / stays in landfill or the environment for a very long time / burning it gives off carbon dioxide or toxic gases [1]",
+            "(b) a matching reason: micro-organisms cannot break it down / it is unreactive / it is inert / carbon dioxide is a greenhouse gas / poisonous carbon monoxide forms if there is too little oxygen [1]",
           ],
           commonError:
             "Drawing the repeat unit still showing a C=C double bond — in the polymer the double bond has become a single bond.",
@@ -2789,10 +2789,10 @@ export const chemistryExam: ComprehensiveExam = {
             "(a) Cation: sodium ion, Na⁺ (yellow flame). Anion: carbonate ion, CO₃²⁻ (gives CO₂ with acid, turning limewater milky).\n\n(b) Sodium carbonate, Na₂CO₃.\n\n(c) Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂.",
           markScheme: [
             "(a) sodium / Na⁺ [1]",
-            "(a) carbonate / CO₃²⁻ [1]",
-            "(b) sodium carbonate / Na₂CO₃ [1]",
+            "(a) carbonate / CO₃²⁻ (accept hydrogencarbonate / HCO₃⁻) [1]",
+            "(b) sodium carbonate / Na₂CO₃ (accept sodium hydrogencarbonate / NaHCO₃) [1]",
             "(c) correct products (NaCl, H₂O, CO₂) [1]",
-            "(c) balanced (2HCl, 2NaCl) [1]",
+            "(c) correctly balanced: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ (or NaHCO₃ + HCl → NaCl + H₂O + CO₂) [1]",
           ],
           commonError:
             "Forgetting to balance the equation (2HCl and 2NaCl needed).",
@@ -2898,15 +2898,15 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-02",
           question:
-            "The table shows information about three particles, P, Q and R.\nP: 11 protons, 12 neutrons, 11 electrons.\nQ: 11 protons, 12 neutrons, 10 electrons.\nR: 12 protons, 12 neutrons, 12 electrons.\n\n(a) Are any of these particles isotopes of each other? Explain. [1]\n(b) Identify particle Q (give its formula including charge). [2]\n(c) State whether P and R are atoms of the same element. Explain. [2]",
+            "The list shows information about three particles, P, Q and R.\nP: 11 protons, 12 neutrons, 11 electrons.\nQ: 11 protons, 12 neutrons, 10 electrons.\nR: 12 protons, 12 neutrons, 12 electrons.\n\n(a) Are any of these particles isotopes of each other? Explain. [1]\n(b) Identify particle Q (give its formula including charge). [2]\n(c) State whether P and R are atoms of the same element. Explain. [2]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
             "(a) None of P, Q, R are isotopes of each other: isotopes are atoms of the same element (same proton number) with different neutron numbers. P and Q have the same proton number (11) but Q is an ion (different electrons), and they have the same number of neutrons too, so they are not isotopes; R has a different proton number. (P and Q are the atom and ion of the same element, not isotopes.)\n\n(b) Q has 11 protons (so it is sodium) but only 10 electrons, meaning it has lost one electron and has a 1+ charge. Q is Na⁺.\n\n(c) P and R are NOT the same element. P has 11 protons (sodium) and R has 12 protons (magnesium); elements are defined by proton number, which differs.",
           markScheme: [
-            "(a) none are isotopes / explanation that isotopes need same protons but different neutrons [1]",
-            "(b) sodium ion / 11 protons but 10 electrons → 1+ [1]",
-            "(b) Na⁺ [1]",
+            "(a) no, because isotopes have the same number of protons but different numbers of neutrons, and no two of these particles do [1]",
+            "(b) it is sodium / Na (11 protons) [1]",
+            "(b) charge of 1+ (Na⁺) [1]",
             "(c) not the same element [1]",
             "(c) because they have different proton numbers (11 vs 12) [1]",
           ],
@@ -2979,7 +2979,7 @@ export const chemistryExam: ComprehensiveExam = {
             "(a) molten: ions free to move and carry charge [1]",
             "(b) cathode: Pb²⁺ + 2e⁻ → Pb [1]",
             "(b) anode: 2Br⁻ → Br₂ + 2e⁻ [1]",
-            "(c) ions must be mobile to conduct/be discharged [1]",
+            "(c) so that the ions can move to the electrodes / be discharged (accept 'the ions are free to move', even if already written in (a)) [1]",
           ],
           commonError:
             "Forgetting the balancing electrons or the factor of 2 for bromide in the anode equation.",
@@ -3081,8 +3081,8 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l).\n\n(b) H⁺(aq) + OH⁻(aq) → H₂O(l).\n\n(c) It is a neutralisation reaction. In terms of ions, neutralisation is the reaction of hydrogen ions (H⁺) from the acid with hydroxide ions (OH⁻) from the alkali to form water.",
           markScheme: [
-            "(a) correct products K₂SO₄ and H₂O [1]",
-            "(a) balanced with state symbols (2KOH, 2H₂O) [1]",
+            "(a) correctly balanced: H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O [1]",
+            "(a) correct state symbols: (aq) + (aq) → (aq) + (l) [1]",
             "(b) H⁺ + OH⁻ → H₂O [1]",
             "(c) neutralisation [1]",
             "(c) H⁺ reacts with OH⁻ to form water [1]",
@@ -3105,8 +3105,8 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) The blue colour of the copper(II) sulfate solution fades (becomes paler/colourless); a reddish-brown solid (copper) is deposited on the zinc; the zinc gradually dissolves; the temperature of the mixture rises (the reaction is exothermic).\n\n(b) Symbol equation: Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s).\nIonic equation: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).\n\n(c) It is a redox reaction because both oxidation and reduction occur: zinc loses electrons (Zn → Zn²⁺ + 2e⁻), so it is oxidised; copper(II) ions gain electrons (Cu²⁺ + 2e⁻ → Cu), so they are reduced.",
           markScheme: [
-            "(a) blue colour fades [1]",
-            "(a) reddish-brown copper deposited / zinc dissolves / temperature rises [1]",
+            "(a) one correct observation: the blue colour fades / a red-brown solid (copper) forms / the zinc gets smaller / the temperature rises [1]",
+            "(a) a second, different observation: the blue colour fades / a red-brown solid forms / the zinc gets smaller / the temperature rises [1]",
             "(b) symbol equation correct [1]",
             "(b) ionic equation: Zn + Cu²⁺ → Zn²⁺ + Cu [1]",
             "(b) balanced (charges/atoms) [1]",
@@ -3131,8 +3131,8 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Crude oil is a mixture of hydrocarbons with different chain lengths and therefore different boiling points. Because the components have different boiling points, they can be separated by fractional distillation: each fraction condenses at a different height/temperature in the column.\n\n(b) Going up the column (cooler, shorter molecules): boiling point decreases; ease of ignition (flammability) increases (lighter fractions ignite more easily); viscosity decreases (lighter fractions are less viscous / flow more easily).",
           markScheme: [
-            "(a) crude oil is a mixture of hydrocarbons with different boiling points [1]",
-            "(a) separation possible because boiling points differ [1]",
+            "(a) the hydrocarbons in it have different boiling points [1]",
+            "(a) so each fraction condenses at a different temperature / height in the column [1]",
             "(b) boiling point decreases up the column [1]",
             "(b) flammability/ease of ignition increases [1]",
             "(b) viscosity decreases [1]",
@@ -3232,7 +3232,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-15",
           question:
-            "Aluminium is extracted by electrolysis of molten aluminium oxide dissolved in cryolite.\n\n(a) State why cryolite is added to the aluminium oxide. [1]\n(b) Write the half-equations at the cathode and anode. [2]\n(c) Explain why the extraction of aluminium by electrolysis is expensive. [2]",
+            "Extension (parts (a) and (c) are beyond 4CH1): Aluminium is extracted by electrolysis of aluminium oxide dissolved in molten cryolite.\n\n(a) State why cryolite is added to the aluminium oxide. [1]\n(b) Write the half-equations at the cathode and anode. [2]\n(c) Explain why the extraction of aluminium by electrolysis is expensive. [2]",
           marks: 5,
           difficulty: "core",
           modelAnswer:
@@ -3241,8 +3241,8 @@ export const chemistryExam: ComprehensiveExam = {
             "(a) lowers the melting point (saves energy) [1]",
             "(b) cathode: Al³⁺ + 3e⁻ → Al [1]",
             "(b) anode: 2O²⁻ → O₂ + 4e⁻ [1]",
-            "(c) large amount of (electrical) energy needed / electricity expensive [1]",
-            "(c) anodes burn away and must be replaced [1]",
+            "(c) a very large amount of electrical energy is needed [1]",
+            "(c) electricity is expensive / the carbon anodes burn away and must be replaced / another correct extra cost [1]",
           ],
           commonError:
             "Saying cryolite is a catalyst — it is a solvent/melting-point lowerer, not a catalyst.",
@@ -3309,8 +3309,8 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Any two of: corrodes/damages buildings and statues (especially those made of limestone/marble); kills trees / damages forests / damages leaves; lowers the pH of lakes and rivers, killing fish and aquatic life; corrodes metals.\n\n(b) Sulfur dioxide is produced when fossil fuels (such as coal and some oils) that contain sulfur impurities are burned (S + O₂ → SO₂). The sulfur dioxide rises into the atmosphere and dissolves in rainwater (and is oxidised) to form sulfurous/sulfuric acid, which falls as acid rain.",
           markScheme: [
-            "(a) damages buildings/limestone (corrosion) [1]",
-            "(a) harms trees/plants or acidifies lakes/kills aquatic life [1]",
+            "(a) one correct effect: damages limestone buildings or statues / corrodes metals / damages trees or plants / makes lakes acidic / kills fish [1]",
+            "(a) a second, different effect: buildings / metals / trees or plants / lakes or fish [1]",
             "(b) sulfur impurities in fossil fuels burn to form SO₂ [1]",
             "(b) SO₂ dissolves in rainwater [1]",
             "(b) forms sulfurous/sulfuric acid → acid rain [1]",
@@ -3351,16 +3351,16 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p3-20",
           question:
-            "5.00 g of hydrated copper(II) sulfate (CuSO₄·xH₂O) is heated until all the water of crystallisation is driven off, leaving 3.20 g of anhydrous copper(II) sulfate (CuSO₄).\n\nDetermine the value of x in the formula. (Mr: CuSO₄ = 160; H₂O = 18) [5]",
+            "5.00 g of hydrated copper(II) sulfate (CuSO₄·xH₂O) is heated until all the water of crystallisation is driven off, leaving 3.20 g of anhydrous copper(II) sulfate (CuSO₄).\n\nDetermine the value of x in the formula. (Mr: CuSO₄ = 159.5; H₂O = 18) [5]",
           marks: 5,
           difficulty: "challenge",
           modelAnswer:
-            "Mass of water lost = 5.00 − 3.20 = 1.80 g.\nMoles CuSO₄ = 3.20 ÷ 160 = 0.0200 mol.\nMoles H₂O = 1.80 ÷ 18 = 0.100 mol.\nRatio CuSO₄ : H₂O = 0.0200 : 0.100 = 1 : 5.\nTherefore x = 5, and the formula is CuSO₄·5H₂O.",
+            "Mass of water lost = 5.00 − 3.20 = 1.80 g.\nMoles CuSO₄ = 3.20 ÷ 159.5 = 0.0201 mol.\nMoles H₂O = 1.80 ÷ 18 = 0.100 mol.\nRatio CuSO₄ : H₂O = 0.0201 : 0.100 = 1 : 4.98, which rounds to 1 : 5.\nTherefore x = 5, and the formula is CuSO₄·5H₂O.",
           markScheme: [
             "mass of water = 5.00 − 3.20 = 1.80 g [1]",
-            "moles CuSO₄ = 3.20 ÷ 160 = 0.0200 mol [1]",
+            "moles CuSO₄ = 3.20 ÷ 159.5 = 0.0201 mol [1]",
             "moles H₂O = 1.80 ÷ 18 = 0.100 mol [1]",
-            "ratio CuSO₄ : H₂O = 1 : 5 [1]",
+            "ratio CuSO₄ : H₂O = 1 : 4.98, so 1 : 5 [1]",
             "x = 5 [1]",
           ],
           commonError:
@@ -3376,9 +3376,9 @@ export const chemistryExam: ComprehensiveExam = {
               label: "Water of crystallisation method",
               steps: [
                 "mass H₂O = 5.00 − 3.20 = 1.80 g",
-                "n(CuSO₄) = 3.20 / 160 = 0.0200 mol",
+                "n(CuSO₄) = 3.20 / 159.5 = 0.0201 mol",
                 "n(H₂O) = 1.80 / 18 = 0.100 mol",
-                "ratio = 0.100 / 0.0200 = 5 → x = 5",
+                "ratio = 0.100 / 0.0201 = 4.98 → x = 5",
               ],
             },
           ],
@@ -3532,7 +3532,7 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-06",
           question:
-            "The reaction between hydrogen and chlorine is exothermic:\nH₂(g) + Cl₂(g) → 2HCl(g)\n\nBond energies (kJ/mol): H–H = 436; Cl–Cl = 242; H–Cl = 431\n\n(a) Calculate ΔH for the reaction, showing all working. [3]\n(b) Draw (describe) the reaction profile (energy level diagram) for this reaction, labelling the activation energy and ΔH. [3]",
+            "The reaction between hydrogen and chlorine is exothermic:\nH₂(g) + Cl₂(g) → 2HCl(g)\n\nBond energies (kJ/mol): H–H = 436; Cl–Cl = 242; H–Cl = 431\n\n(a) Calculate ΔH for the reaction, showing all working. [3]\n(b) Draw (describe) the reaction profile for this reaction, labelling the activation energy and ΔH. [3]",
           marks: 6,
           difficulty: "challenge",
           modelAnswer:
@@ -3575,8 +3575,8 @@ export const chemistryExam: ComprehensiveExam = {
           markScheme: [
             "(a) higher concentration → more particles per volume [1]",
             "(a) more frequent collisions → more successful collisions → faster rate [1]",
-            "(b) Same temperature / same volume of acid [1]",
-            "(b) Same surface area / size of chips / mass or amount of calcium carbonate [1]",
+            "(b) one suitable variable: temperature / volume of acid / size or surface area of the chips / mass of calcium carbonate [1]",
+            "(b) a second, different variable: temperature / volume of acid / size or surface area of the chips / mass of calcium carbonate [1]",
             "(c) CaCO₃ is the limiting reactant (acid in excess) [1]",
             "(c) same moles CaCO₃ → same moles/mass CO₂ produced [1]",
           ],
@@ -3616,14 +3616,14 @@ export const chemistryExam: ComprehensiveExam = {
         {
           id: "exam-chemistry-qa-p4-09",
           question:
-            "Dilute hydrochloric acid reacts with magnesium.\n\n(a) Write the balanced equation, including state symbols. [2]\n(b) Describe a test for the gas produced and the positive result. [2]\n(c) Classify the reaction (acid + metal) and name the type of salt produced. [2]",
+            "Dilute hydrochloric acid reacts with magnesium.\n\n(a) Write the balanced equation, including state symbols. [2]\n(b) Describe a test for the gas produced and the positive result. [2]\n(c) Complete the general word equation for this type of reaction (acid + metal → ...) and name the salt produced here. [2]",
           marks: 6,
           difficulty: "core",
           modelAnswer:
-            "(a) Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).\n\n(b) Collect the gas in a test tube and hold a lighted splint at the mouth: hydrogen burns with a squeaky 'pop' sound, confirming hydrogen.\n\n(c) It is an acid + metal reaction (which produces a salt + hydrogen, a type of redox/displacement reaction). The salt produced is a chloride (magnesium chloride).",
+            "(a) Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).\n\n(b) Collect the gas in a test tube and hold a lighted splint at the mouth: hydrogen burns with a squeaky 'pop' sound, confirming hydrogen.\n\n(c) acid + metal → salt + hydrogen (this is also a redox reaction). The salt here is magnesium chloride, because hydrochloric acid makes chlorides.",
           markScheme: [
-            "(a) correct products MgCl₂ and H₂ [1]",
-            "(a) balanced with state symbols (2HCl) [1]",
+            "(a) correctly balanced: Mg + 2HCl → MgCl₂ + H₂ [1]",
+            "(a) correct state symbols: (s) + (aq) → (aq) + (g) [1]",
             "(b) lighted splint test [1]",
             "(b) squeaky pop indicates hydrogen [1]",
             "(c) acid + metal → salt + hydrogen [1]",
@@ -3669,9 +3669,9 @@ export const chemistryExam: ComprehensiveExam = {
           marks: 4,
           difficulty: "challenge",
           modelAnswer:
-            "(a) A displacement reaction is one in which a more reactive metal takes the place of (displaces) a less reactive metal from a solution of its compound (salt).\n\n(b) Order (most to least reactive): X > Y > Z. X can displace both Y and Z, so X is more reactive than both. Y can displace Z but not X, so Y is more reactive than Z but less reactive than X. Z displaces neither, so it is the least reactive. A metal can only displace one that is LESS reactive than itself.",
+            "(a) A displacement reaction is one in which a more reactive element (here, a metal) takes the place of (displaces) a less reactive one in its compound, for example in a solution of its salt.\n\n(b) Order (most to least reactive): X > Y > Z. X can displace both Y and Z, so X is more reactive than both. Y can displace Z but not X, so Y is more reactive than Z but less reactive than X. Z displaces neither, so it is the least reactive. A metal can only displace one that is LESS reactive than itself.",
           markScheme: [
-            "(a) more reactive metal displaces a less reactive metal from its compound/solution [1]",
+            "(a) a more reactive element / metal takes the place of a less reactive one in its compound [1]",
             "(b) order X > Y > Z [1]",
             "(b) X displaces both → most reactive [1]",
             "(b) Z displaces neither → least reactive (a metal only displaces a less reactive one) [1]",
@@ -3693,9 +3693,9 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Compound A is ethanol, an alcohol (functional group –OH). It is oxidised to compound B, ethanoic acid, a carboxylic acid (functional group –COOH); B is acidic, so it turns blue litmus red.\n\n(b) The organic product is ethyl ethanoate, which is an ester (water is the other product).",
           markScheme: [
-            "(a) A is ethanol; functional group –OH (alcohol) [1]",
-            "(a) B is ethanoic acid; functional group –COOH (carboxylic acid) [1]",
-            "(a) link: A oxidised to B / B acidic turns litmus red [1]",
+            "(a) A is ethanol [1]",
+            "(a) B is ethanoic acid [1]",
+            "(a) functional groups: –OH in A and –COOH in B / alcohol group and carboxylic acid group [1]",
             "(b) ethyl ethanoate [1]",
             "(b) ester [1]",
           ],
@@ -3718,8 +3718,8 @@ export const chemistryExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Any two of: addition polymerisation uses ONE type of monomer (an unsaturated monomer with a C=C double bond), whereas condensation uses TWO different monomers (each with two functional groups); addition produces only the polymer with NO other product, whereas condensation releases a small molecule (e.g. water) at each link; the monomers join across a double bond (addition) versus joining through functional groups (condensation).\n\n(b) Condensation polymers have polar linking groups (e.g. ester or amide bonds) along the backbone that can be attacked and split (hydrolysed) by water, so the chain can be broken back into smaller molecules. Poly(ethene) has only strong, unreactive C–C and C–H bonds with no such linkages, so it is very resistant to hydrolysis (and non-biodegradable).",
           markScheme: [
-            "(a) one correct difference (one vs two monomers / unsaturated monomer) [1]",
-            "(a) second correct difference (small molecule lost vs no by-product) [1]",
+            "(a) one correct difference: addition uses one type of monomer, condensation usually two / addition monomers have C=C, condensation monomers have two functional groups / addition makes only the polymer, condensation also makes a small molecule such as water [1]",
+            "(a) a second, different correct difference [1]",
             "(b) condensation polymers have ester/amide linkages that can be hydrolysed [1]",
             "(b) poly(ethene) has only unreactive C–C/C–H bonds → resistant [1]",
           ],
@@ -3786,7 +3786,7 @@ export const chemistryExam: ComprehensiveExam = {
               steps: [
                 "q = 100 × 4.2 × 6.8 = 2856 J = 2.856 kJ",
                 "n(HCl) = 1.00 × (50.0/1000) = 0.0500 mol",
-                "ΔH = 2.856 / 0.0500 = 57.1 kJ/mol",
+                "energy per mole = 2.856 / 0.0500 = 57.1 kJ/mol",
                 "Exothermic → ΔH = −57.1 kJ/mol",
               ],
             },

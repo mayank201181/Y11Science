@@ -213,7 +213,7 @@ const p1Extra: MCQ[] = [
 const p2Extra: MCQ[] = [
   {
     id: "bio-transport-animals-bm2-11",
-    question: "Where in the mammalian heart is the sino-atrial node (SAN) located?",
+    question: "Extension (beyond 4BI1): Where in the mammalian heart is the sino-atrial node (SAN) located?",
     options: [
       "In the thick muscular wall of the left ventricle",
       "At the base of the septum between both ventricles",
@@ -273,7 +273,7 @@ const p2Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm2-14",
-    question: "Which sequence correctly shows the pathway of electrical impulses through the heart during one heartbeat?",
+    question: "Extension (beyond 4BI1): Which sequence correctly shows the pathway of electrical impulses through the heart during one heartbeat?",
     options: [
       "AVN → atrial walls → SAN → Purkinje fibres → ventricular walls",
       "SAN → atrial walls → AVN → bundle of His and Purkinje fibres → ventricular walls",
@@ -464,10 +464,10 @@ const p3Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm3-13",
-    question: "How does the composition of tissue fluid differ from that of blood plasma?",
+    question: "Extension (beyond 4BI1): How does the composition of tissue fluid differ from that of blood plasma?",
     options: [
       "Tissue fluid contains red blood cells and platelets, whereas plasma contains only dissolved gases",
-      "Tissue fluid contains water and small solutes, but lacks large plasma proteins and blood cells",
+      "Tissue fluid contains water and small solutes, but lacks the large plasma proteins",
       "Tissue fluid contains high levels of large plasma proteins, whereas plasma contains only water",
       "Tissue fluid contains no glucose or oxygen because cells absorb those directly from arterioles",
     ],
@@ -480,7 +480,7 @@ const p3Extra: MCQ[] = [
       "Think about which components of blood are too large to pass through tiny capillary pores.",
       "Tissue fluid must still carry nutrients like glucose and oxygen to bathe body cells.",
     ],
-    strategy: "Tissue fluid = plasma minus blood cells and large plasma proteins.",
+    strategy: "Tissue fluid = plasma minus the large plasma proteins.",
   },
   {
     id: "bio-transport-animals-bm3-14",
@@ -524,7 +524,7 @@ const p3Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm3-16",
-    question: "Not all tissue fluid returns directly to the bloodstream at the venous end of a capillary. What happens to the excess tissue fluid?",
+    question: "Extension (beyond 4BI1): Not all tissue fluid returns directly to the bloodstream at the venous end of a capillary. What happens to the excess tissue fluid?",
     options: [
       "It evaporates through the epidermis so blood volume stays constant at rest",
       "It is actively pumped back into arteries through thick muscular arteriole walls",
@@ -564,7 +564,7 @@ const p3Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm3-18",
-    question: "Severe protein deficiency in a person's diet can cause the concentration of large plasma proteins in their blood to fall sharply. What effect will this have on tissue fluid?",
+    question: "Extension (beyond 4BI1): Severe protein deficiency in a person's diet can cause the concentration of large plasma proteins in their blood to fall sharply. What effect will this have on tissue fluid?",
     options: [
       "Less water returns to the venous end of capillaries by osmosis, causing tissue fluid to build up and tissues to swell",
       "More red blood cells leak out through capillary pores, turning tissue fluid bright red across the body",
@@ -710,7 +710,7 @@ const p4Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm4-15",
-    question: "During blood clotting, platelets and damaged tissue release clotting factors that catalyse the conversion of soluble fibrinogen into insoluble fibrin. Which two additional substances are required for this conversion?",
+    question: "Extension (beyond 4BI1): During blood clotting, platelets and damaged tissue release clotting factors that catalyse the conversion of soluble fibrinogen into insoluble fibrin. Which two other substances does the body need for clotting to work normally?",
     options: [
       "Iron ions and vitamin C",
       "Sodium ions and haemoglobin",
@@ -723,7 +723,7 @@ const p4Extra: MCQ[] = [
     guideRef: "Blood Components and Functions",
     difficulty: "core",
     hints: [
-      "Iron is essential for haemoglobin, not for catalysing the fibrinogen-to-fibrin step.",
+      "Iron is essential for haemoglobin, not for blood clotting.",
       "Recall the mineral ion and vitamin specifically linked to the blood clotting cascade.",
     ],
     strategy: "Clotting cofactors: calcium ions + vitamin K.",
@@ -735,11 +735,11 @@ const p4Extra: MCQ[] = [
       "A tear in the septum that lets venous blood bypass the lungs entirely",
       "A weakness in a vein valve that slows blood return from the legs during rest",
       "A bacterial infection of red blood cells that destroys their haemoglobin",
-      "A blood clot inside an intact vessel that can cut off oxygen supply to heart muscle",
+      "A blood clot formed inside a vessel, which can cut off the oxygen supply to heart muscle",
     ],
     answerIndex: 3,
     explanation:
-      "While clotting at an external wound is protective, a thrombosis is an unwanted blood clot forming inside an undamaged blood vessel; inside a coronary artery it can completely block blood flow to a region of heart muscle, triggering a heart attack. Students sometimes confuse thrombosis with atherosclerosis itself, whereas atherosclerosis is the gradual plaque build-up that can rupture and trigger a thrombosis.",
+      "While clotting at an external wound is protective, a thrombosis is an unwanted blood clot forming inside a blood vessel that has not been cut; inside a coronary artery it can completely block blood flow to a region of heart muscle, triggering a heart attack. Students sometimes confuse thrombosis with atherosclerosis itself, whereas atherosclerosis is the gradual plaque build-up that can rupture and trigger a thrombosis.",
     guideRef: "Blood Components and Functions",
     difficulty: "core",
     hints: [
@@ -770,7 +770,7 @@ const p4Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm4-18",
-    question: "Doctors often prescribe statins to patients at high risk of coronary heart disease. How do statins help reduce this risk?",
+    question: "Extension (beyond 4BI1): Doctors often prescribe statins to patients at high risk of coronary heart disease. How do statins help reduce this risk?",
     options: [
       "They physically widen narrowed arteries like an expanding wire-mesh tube",
       "They lower blood cholesterol levels, slowing the build-up of fatty plaques in arterial walls",
@@ -790,7 +790,7 @@ const p4Extra: MCQ[] = [
   },
   {
     id: "bio-transport-animals-bm4-19",
-    question: "A patient has severe blockages in several coronary arteries and undergoes coronary bypass surgery. How does this procedure restore oxygen supply to the heart muscle?",
+    question: "Extension (beyond 4BI1): A patient has severe blockages in several coronary arteries and undergoes coronary bypass surgery. How does this procedure restore oxygen supply to the heart muscle?",
     options: [
       "A tiny balloon inflates a wire-mesh tube inside each blockage to push the plaque flat",
       "High-dose antibiotics dissolve the fatty plaques inside the damaged arterial walls",
@@ -920,7 +920,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm5-05",
-        question: "A cyclist's left ventricle ejects a stroke volume of 95 cm³ per beat while maintaining a cardiac output of 11.4 dm³ per minute. What is the cyclist's heart rate during this ride?",
+        question: "Extension (beyond 4BI1): A cyclist's left ventricle ejects a stroke volume of 95 cm³ per beat while maintaining a cardiac output of 11.4 dm³ per minute. What is the cyclist's heart rate during this ride?",
         options: [
           "120 beats per minute",
           "108 beats per minute",
@@ -929,7 +929,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "First convert cardiac output to cm³: 11.4 dm³ = 11 400 cm³ per minute. Rearranging cardiac output = heart rate × stroke volume gives heart rate = 11 400 ÷ 95 = 120 beats per minute. Classic mistakes include dividing by 100 instead of 1000 (or failing to convert dm³ to cm³ properly, giving 12 bpm) or inverting the division (95 ÷ 1.14 ≈ 83 bpm).",
+          "First convert cardiac output to cm³: 11.4 dm³ = 11 400 cm³ per minute. Rearranging cardiac output = heart rate × stroke volume gives heart rate = 11 400 ÷ 95 = 120 beats per minute. Classic mistakes include multiplying by 100 instead of 1000 when converting dm³ to cm³ (giving 12 bpm) or inverting the division (95 ÷ 1.14 ≈ 83 bpm).",
         guideRef: "Coronary Heart Disease and Exercise",
         difficulty: "core",
         hints: [
@@ -941,7 +941,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm5-06",
-        question: "During a fast sprint, an athlete's cardiac output reaches 18.0 dm³ per minute at a heart rate of 150 beats per minute. What is the athlete's stroke volume during the sprint?",
+        question: "Extension (beyond 4BI1): During a fast sprint, an athlete's cardiac output reaches 18.0 dm³ per minute at a heart rate of 150 beats per minute. What is the athlete's stroke volume during the sprint?",
         options: [
           "83 cm³",
           "100 cm³",
@@ -1082,7 +1082,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm5-13",
-        question: "What is the name of the process by which high blood pressure at the arterial end of a capillary forces water and small solutes out through gaps in the wall?",
+        question: "Extension (beyond 4BI1): What is the name of the process by which high blood pressure at the arterial end of a capillary forces water and small solutes out through gaps in the wall?",
         options: [
           "Pressure filtration",
           "Active transport",
@@ -1163,7 +1163,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm5-17",
-        question: "A patient has a blockage in the lymph vessels draining their left arm. What symptom is most likely to develop in that arm, and why?",
+        question: "Extension (beyond 4BI1): A patient has a blockage in the lymph vessels draining their left arm. What symptom is most likely to develop in that arm, and why?",
         options: [
           "Immediate cessation of pulse in the arm, because lymph vessels pump arterial blood into muscles",
           "Rapid clotting inside the arm's arteries, because lymph vessels normally remove fibrinogen from blood",
@@ -1203,7 +1203,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm5-19",
-        question: "A doctor prescribes daily low-dose aspirin for a patient who already has fatty plaques in their coronary arteries. How does aspirin lower the patient's chance of having a heart attack?",
+        question: "Extension (beyond 4BI1): A doctor prescribes daily low-dose aspirin for a patient who already has fatty plaques in their coronary arteries. How does aspirin lower the patient's chance of having a heart attack?",
         options: [
           "It reduces blood clotting, making a clot less likely to block a coronary artery if a plaque ruptures",
           "It dissolves cholesterol plaques completely out of the arterial walls within a few hours",
@@ -1223,7 +1223,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm5-20",
-        question: "A trained runner and an untrained adult both have a resting cardiac output of 5.25 dm³ per minute. The runner's resting heart rate is 50 bpm, while the untrained adult's resting heart rate is 75 bpm. How much larger is the runner's resting stroke volume?",
+        question: "Extension (beyond 4BI1): A trained runner and an untrained adult both have a resting cardiac output of 5.25 dm³ per minute. The runner's resting heart rate is 50 bpm, while the untrained adult's resting heart rate is 75 bpm. How much larger is the runner's resting stroke volume?",
         options: [
           "25 cm³",
           "50 cm³",
@@ -1513,7 +1513,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm6-14",
-        question: "A patient with angina is offered a coronary stent rather than bypass surgery. Which pair correctly states one advantage AND one limitation of a stent compared with bypass surgery?",
+        question: "Extension (beyond 4BI1): A patient with angina is offered a coronary stent rather than bypass surgery. Which pair correctly states one advantage AND one limitation of a stent compared with bypass surgery?",
         options: [
           "Advantage: less invasive with faster recovery | Limitation: fatty plaques may re-form and narrow the artery again",
           "Advantage: permanently eliminates blood cholesterol | Limitation: requires grafting a vein taken from the leg",
@@ -1573,7 +1573,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm6-17",
-        question: "Across a capillary bed, hydrostatic blood pressure pushes fluid out while the osmotic pull of retained plasma proteins draws water in. Why is there net outflow at the arterial end but net return of water at the venous end?",
+        question: "Extension (beyond 4BI1): Across a capillary bed, hydrostatic blood pressure pushes fluid out while the osmotic pull of retained plasma proteins draws water in. Why is there net outflow at the arterial end but net return of water at the venous end?",
         options: [
           "Hydrostatic pressure drops along the capillary, exceeding osmotic pull at the arterial end but falling below it at the venous end",
           "Hydrostatic pressure increases along the capillary as blood moves further away from the heart",
@@ -1613,7 +1613,7 @@ const extraPapers: Paper<MCQ>[] = [
       },
       {
         id: "bio-transport-animals-bm6-19",
-        question: "During light jogging, a student's cardiac cycle lasts 0.60 s and their left ventricle ejects a stroke volume of 80 cm³ on every beat. What is the student's cardiac output in dm³ per minute?",
+        question: "Extension (beyond 4BI1): During light jogging, a student's cardiac cycle lasts 0.60 s and their left ventricle ejects a stroke volume of 80 cm³ on every beat. What is the student's cardiac output in dm³ per minute?",
         options: [
           "4.8 dm³ per minute",
           "0.8 dm³ per minute",

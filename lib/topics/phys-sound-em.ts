@@ -29,13 +29,13 @@ Sound cannot travel through a vacuum because there are no particles to vibrate a
   <!-- title -->
   <text x="160" y="22" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Longitudinal Sound Wave</text>
   <!-- source (speaker cone) -->
-  <polygon points="18,70 18,130 34,120 34,80" fill="#38bdf8" stroke="#38bdf8" stroke-width="1"/>
+  <polygon points="18,90 18,110 34,130 34,70" fill="#38bdf8" stroke="#38bdf8" stroke-width="1"/>
   <line x1="10" y1="100" x2="18" y2="100" stroke="#38bdf8" stroke-width="2"/>
   <text x="16" y="148" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">Source</text>
   <!-- direction arrow -->
   <line x1="40" y1="100" x2="295" y2="100" stroke="#4b5563" stroke-width="1" stroke-dasharray="3,3"/>
   <polygon points="295,96 303,100 295,104" fill="#4b5563"/>
-  <text x="290" y="118" text-anchor="middle" font-size="9" fill="#4b5563" font-family="sans-serif">direction</text>
+  <text x="284" y="118" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">wave travels</text>
   <!-- compressions: dense vertical lines -->
   <!-- C1 -->
   <line x1="55" y1="72" x2="55" y2="128" stroke="#34d399" stroke-width="2.5"/>
@@ -43,27 +43,27 @@ Sound cannot travel through a vacuum because there are no particles to vibrate a
   <line x1="65" y1="72" x2="65" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <text x="60" y="65" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">C</text>
   <!-- R1: sparse lines -->
-  <line x1="88" y1="78" x2="88" y2="122" stroke="#fb7185" stroke-width="1.2"/>
-  <line x1="100" y1="78" x2="100" y2="122" stroke="#fb7185" stroke-width="1.2"/>
-  <text x="94" y="65" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">R</text>
+  <line x1="77" y1="78" x2="77" y2="122" stroke="#fb7185" stroke-width="1.2"/>
+  <line x1="106" y1="78" x2="106" y2="122" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="92" y="65" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">R</text>
   <!-- C2 -->
   <line x1="118" y1="72" x2="118" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <line x1="123" y1="72" x2="123" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <line x1="128" y1="72" x2="128" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <text x="123" y="65" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">C</text>
   <!-- R2 -->
-  <line x1="150" y1="78" x2="150" y2="122" stroke="#fb7185" stroke-width="1.2"/>
-  <line x1="162" y1="78" x2="162" y2="122" stroke="#fb7185" stroke-width="1.2"/>
-  <text x="156" y="65" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">R</text>
+  <line x1="140" y1="78" x2="140" y2="122" stroke="#fb7185" stroke-width="1.2"/>
+  <line x1="168" y1="78" x2="168" y2="122" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="154" y="65" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">R</text>
   <!-- C3 -->
   <line x1="180" y1="72" x2="180" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <line x1="185" y1="72" x2="185" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <line x1="190" y1="72" x2="190" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <text x="185" y="65" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">C</text>
   <!-- R3 -->
-  <line x1="212" y1="78" x2="212" y2="122" stroke="#fb7185" stroke-width="1.2"/>
-  <line x1="224" y1="78" x2="224" y2="122" stroke="#fb7185" stroke-width="1.2"/>
-  <text x="218" y="65" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">R</text>
+  <line x1="202" y1="78" x2="202" y2="122" stroke="#fb7185" stroke-width="1.2"/>
+  <line x1="230" y1="78" x2="230" y2="122" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="216" y="65" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">R</text>
   <!-- C4 -->
   <line x1="242" y1="72" x2="242" y2="128" stroke="#34d399" stroke-width="2.5"/>
   <line x1="247" y1="72" x2="247" y2="128" stroke="#34d399" stroke-width="2.5"/>
@@ -99,7 +99,7 @@ Sound cannot travel through a vacuum because there are no particles to vibrate a
 
     {
       heading: "Speed of Sound and Measuring It",
-      body: `The speed of sound in air at room temperature is approximately **330–340 m/s** (use 340 m/s unless told otherwise). Speed is much higher in liquids and solids because the particles are closer together and the restoring forces are stronger.
+      body: `The speed of sound in air is approximately **330–340 m/s** (use 340 m/s unless told otherwise). Speed is much higher in liquids and solids because the particles are closer together and the restoring forces are stronger.
 
 **Wave equation** (applies to all waves):
 
@@ -244,8 +244,7 @@ Frequency and amplitude are independent, so any combination is possible: a sound
 
 - **Pre-natal scanning:** A probe sends pulses of ultrasound into the body. At each boundary between tissues of different density (e.g. fluid/foetal tissue), some of the wave is **reflected** and some is transmitted. The reflected pulses (echoes) are detected and their time delay used to calculate depth; a 2-D or 3-D image is built up. It is preferred over X-rays because ultrasound is non-ionising and therefore safe for the developing foetus.
 
-- **Sonar / depth finding (echo-sounding):** A ship sends a pulse of ultrasound downward. The pulse reflects off the seabed and returns to a receiver. The depth is calculated from the time taken for the pulse to travel down and back:
-  **depth = (v × t) / 2**, where v is the speed of sound in seawater and t is the round-trip time.
+- **Sonar / depth finding (echo-sounding):** A ship sends a pulse of ultrasound downward. The pulse reflects off the seabed and returns to a receiver. The depth is calculated from the time taken for the pulse to travel down and back: **depth = (v × t) / 2**, where v is the speed of sound in seawater and t is the round-trip time.
 
 - **Industrial cleaning:** Objects (e.g. jewellery, surgical instruments) are placed in a liquid bath through which high-frequency ultrasound is passed. The rapid pressure oscillations cause microscopic bubbles to form and collapse (cavitation), which dislodges dirt from complex surfaces.
 
@@ -295,7 +294,7 @@ depth = (1500 × 0.40) / 2 = **300 m**`,
   <line x1="200" y1="125" x2="220" y2="125" stroke="#34d399" stroke-width="2" stroke-dasharray="4,4"/>
   <text x="225" y="128" font-size="9" fill="#34d399" font-family="sans-serif">echo back</text>
   <!-- formula -->
-  <text x="160" y="20" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">d = (v x t) / 2</text>
+  <text x="62" y="30" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">d = (v × t) / 2</text>
 </svg>`,
         },
       ],
@@ -321,15 +320,13 @@ depth = (1500 × 0.40) / 2 = **300 m**`,
 
 The spectrum is continuous but divided into named regions by frequency (and wavelength). Listed from **lowest to highest frequency** (longest to shortest wavelength):
 
-| Region | Typical uses | Hazards |
-|---|---|---|
-| **Radio waves** | Radio/TV broadcasting, Wi-Fi, MRI | None at normal levels |
-| **Microwaves** | Microwave ovens, satellite comms, mobile phones | Internal heating of tissue (at high intensity) |
-| **Infrared (IR)** | Remote controls, thermal imaging, optical fibre comms, grills/heaters | Skin burns |
-| **Visible light** | Vision, photography, optical fibres | Bright light can damage the retina |
-| **Ultraviolet (UV)** | Sterilisation, fluorescence, detecting forged banknotes, Sun lamps | Sunburn, skin cancer, eye damage (cataracts) |
-| **X-rays** | Medical imaging (bones), airport security scanning | Ionising — damages DNA, can cause cancer |
-| **Gamma rays** | Killing cancer cells (radiotherapy), sterilising medical equipment, tracing tumours | Ionising — high doses are lethal |
+- **Radio waves** — uses: radio/TV broadcasting, communications, MRI. Hazard: none at normal levels.
+- **Microwaves** — uses: microwave ovens, satellite comms, mobile phones, Wi-Fi. Hazard: internal heating of tissue (at high intensity).
+- **Infrared (IR)** — uses: remote controls, thermal imaging, optical fibre comms, grills/heaters. Hazard: skin burns.
+- **Visible light** — uses: vision, photography, optical fibres. Hazard: bright light can damage the retina.
+- **Ultraviolet (UV)** — uses: sterilisation, fluorescence, detecting forged banknotes, Sun lamps. Hazard: sunburn, skin cancer, eye damage (cataracts).
+- **X-rays** — uses: medical imaging (bones), airport security scanning. Hazard: ionising — damages DNA, can cause cancer.
+- **Gamma rays** — uses: killing cancer cells (radiotherapy), sterilising medical equipment, tracing tumours. Hazard: ionising — high doses are lethal.
 
 **Visible light colours** (increasing frequency): Red, Orange, Yellow, Green, Blue, Indigo, Violet (ROYGBIV).
 Red has the longest wavelength in visible; violet has the shortest.
@@ -389,7 +386,7 @@ All EM waves travel at the same speed c in a vacuum, so f and λ are inversely r
   <text x="281" y="81" text-anchor="middle" font-size="8" fill="#eef0ff" font-family="sans-serif">rays</text>
   <!-- uses labels -->
   <text x="34" y="106" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">Radio/TV</text>
-  <text x="34" y="115" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">Wi-Fi</text>
+  <text x="34" y="115" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">comms</text>
   <text x="80" y="106" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">Ovens</text>
   <text x="80" y="115" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">Satellite</text>
   <text x="120" y="106" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">Remote</text>
@@ -404,7 +401,14 @@ All EM waves travel at the same speed c in a vacuum, so f and λ are inversely r
   <text x="281" y="115" text-anchor="middle" font-size="7.5" fill="#9ca3af" font-family="sans-serif">therapy</text>
   <!-- danger row -->
   <text x="10" y="135" font-size="8" fill="#fb7185" font-family="sans-serif">Hazards:</text>
-  <text x="170" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Sunburn/cancer</text>
+  <text x="80" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Internal</text>
+  <text x="80" y="144" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">heating</text>
+  <text x="120" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Skin</text>
+  <text x="120" y="144" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">burns</text>
+  <text x="155" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Retina</text>
+  <text x="155" y="144" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">damage</text>
+  <text x="188" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Sunburn</text>
+  <text x="188" y="144" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">&amp; cancer</text>
   <text x="228" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Ionising/DNA</text>
   <text x="281" y="135" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">Ionising/lethal</text>
   <!-- speed note -->
@@ -450,20 +454,25 @@ An **echo** is a reflected sound that is heard separately from the original soun
         idea: "**No!** Wave speed **v** in air depends only on the air itself (~340 m/s), NOT on the moving siren. Instead, as the source chases its own forward waves, successive **wavefronts bunch closer together** ahead of it (shorter wavelength **λ** → higher observed frequency **f = v / λ**), while behind it the wavefronts are **stretched further apart** (longer **λ** → lower observed **f**)."
       },
       body: `**1. What Is the Doppler Effect? (Edexcel 3.8)**
+
 - The **Doppler effect** is the apparent **change in observed frequency and wavelength** of a wave when the **wave source is moving relative to an observer**.
 
 **2. Explaining Doppler with Wavefronts (4-Mark Exam Template)**
-- **Source moving TOWARDS observer:**
-  1. Between emitting one wave crest and the next, the source moves forward in the same direction as the waves.
-  2. Wavefronts in front of the source become **bunched / compressed closer together**, so the observed **wavelength (λ) decreases**.
-  3. Wave speed **v** in the medium (air) stays **constant**.
-  4. Since \`f = v / λ\`, a smaller observed wavelength produces a **higher observed frequency** (higher pitch for sound; blue-shift for light).
-- **Source moving AWAY from observer:**
-  - The source moves away between successive emissions, **stretching wavefronts further apart** → **larger observed wavelength (λ)** → with constant **v**, **lower observed frequency (f)** (lower pitch for sound; **red-shift** for distant galaxies!).`,
+
+**Source moving TOWARDS observer:**
+
+- Step 1: between emitting one wave crest and the next, the source moves forward in the same direction as the waves.
+- Step 2: wavefronts in front of the source become **bunched / compressed closer together**, so the observed **wavelength (λ) decreases**.
+- Step 3: wave speed **v** in the medium (air) stays **constant**.
+- Step 4: since \`f = v / λ\`, a smaller observed wavelength produces a **higher observed frequency** (higher pitch for sound; blue-shift for light).
+
+**Source moving AWAY from observer:**
+
+- The source moves away between successive emissions, **stretching wavefronts further apart** → **larger observed wavelength (λ)** → with constant **v**, **lower observed frequency (f)** (lower pitch for sound; **red-shift** for distant galaxies!).`,
       diagrams: [
         {
           caption: "Edexcel 3.8 Wavefront Doppler diagram: compressed λ (higher pitch) ahead of a moving source, stretched λ (lower pitch) behind",
-          svg: `<svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doppler effect wavefronts"><rect x="4" y="4" width="672" height="182" rx="12" fill="#131735" stroke="#2c3366"/><circle cx="290" cy="95" r="78" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="302" cy="95" r="58" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="314" cy="95" r="38" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="326" cy="95" r="18" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="338" cy="95" r="5" fill="#fb7185"/><text x="112" y="82" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="bold">Observer BEHIND</text><text x="112" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Stretched wavefronts (λ ↑)</text><text x="112" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Lower observed f (lower pitch)</text><text x="545" y="82" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Observer AHEAD</text><text x="545" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Bunched wavefronts (λ ↓)</text><text x="545" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Higher observed f (v constant!)</text><text x="340" y="175" text-anchor="middle" fill="#e2e8f0" font-size="11">Source moving right →   (Wave speed v in air stays constant; f = v / λ)</text></svg>`
+          svg: `<svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doppler effect wavefronts"><rect x="4" y="4" width="672" height="182" rx="12" fill="#131735" stroke="#2c3366"/><circle cx="290" cy="95" r="78" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="302" cy="95" r="58" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="314" cy="95" r="38" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="326" cy="95" r="18" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="338" cy="95" r="5" fill="#fb7185"/><text x="112" y="82" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="bold">Observer BEHIND</text><text x="112" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Stretched wavefronts (λ ↑)</text><text x="112" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Lower observed f (lower pitch)</text><text x="545" y="82" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">Observer AHEAD</text><text x="545" y="102" text-anchor="middle" fill="#b7bce0" font-size="10.5">Bunched wavefronts (λ ↓)</text><text x="545" y="118" text-anchor="middle" fill="#b7bce0" font-size="10.5">Higher observed f (v constant!)</text><text x="545" y="148" text-anchor="middle" fill="#e2e8f0" font-size="11">Source moving right →</text><text x="545" y="165" text-anchor="middle" fill="#e2e8f0" font-size="10.5">(Wave speed v in air stays constant; f = v / λ)</text></svg>`
         }
       ],
       keyPoints: [
@@ -543,7 +552,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           "The wave is made up of oscillating electric and magnetic fields.",
         ],
         answerIndex: 1,
-        explanation: "In a longitudinal wave, particles oscillate back and forth along the same line as the wave travels. This is in contrast to transverse waves (transverse and EM wave statements describe transverse waves or EM waves). Sound cannot travel through a vacuum, so ‘The wave can travel through a vacuum’ is wrong.",
+        explanation: "In a longitudinal wave, particles oscillate back and forth along the same line as the wave travels. Perpendicular vibrations describe a transverse wave, and oscillating electric and magnetic fields describe an electromagnetic wave. Sound cannot travel through a vacuum, so ‘The wave can travel through a vacuum’ is wrong.",
         guideRef: "Sound as a Longitudinal Wave",
         difficulty: "warmup",
       },
@@ -857,7 +866,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm1-10",
-            question: "A submarine's sonar sends a pulse straight down. The seabed echo returns after 0.80 s; a second, fainter echo from a deeper rock layer returns after 1.20 s. Taking the speed of sound in seawater as 1500 m/s, how much deeper is the rock layer than the seabed?",
+            question: "A submarine's sonar sends a pulse straight down. The seabed echo returns after 0.80 s; a second, fainter echo from a deeper rock layer returns after 1.20 s. Assume sound travels at 1500 m/s in both the seawater and the sediment. How much deeper is the rock layer than the seabed?",
             options: ["150 m", "300 m", "600 m", "900 m"],
             answerIndex: 1,
             explanation: "Seabed depth = (1500 × 0.80) / 2 = 600 m. Rock-layer depth = (1500 × 1.20) / 2 = 900 m. The difference is 900 − 600 = 300 m. You can also use the extra round-trip time (1.20 − 0.80 = 0.40 s): extra depth = (1500 × 0.40) / 2 = 300 m.",
@@ -1002,7 +1011,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bm2-10",
-            question: "A sound wave and a light wave both have a frequency of 500 Hz. Sound travels at 340 m/s and light at 3 × 10^8 m/s. How many times longer is the wavelength of the light wave than the sound wave?",
+            question: "A sound wave and a radio wave both have a frequency of 500 Hz. Sound travels at 340 m/s and the radio wave at 3 × 10^8 m/s. How many times longer is the wavelength of the radio wave than that of the sound wave?",
             options: [
               "About 880 000 times",
               "About 1700 times",
@@ -1010,7 +1019,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
               "About 1.1 × 10^-6 times",
             ],
             answerIndex: 0,
-            explanation: "At the same frequency, λ = v / f, so the ratio of wavelengths equals the ratio of speeds: (3 × 10^8) / 340 ≈ 8.8 × 10^5 ≈ 880 000. (Check: λ_light = 3 × 10^8 / 500 = 6 × 10^5 m; λ_sound = 340 / 500 = 0.68 m; 6 × 10^5 / 0.68 ≈ 8.8 × 10^5.)",
+            explanation: "At the same frequency, λ = v / f, so the ratio of wavelengths equals the ratio of speeds: (3 × 10^8) / 340 ≈ 8.8 × 10^5 ≈ 880 000. (Check: λ_radio = 3 × 10^8 / 500 = 6 × 10^5 m; λ_sound = 340 / 500 = 0.68 m; 6 × 10^5 / 0.68 ≈ 8.8 × 10^5.)",
             guideRef: "The Electromagnetic Spectrum",
             difficulty: "challenge",
             hints: [
@@ -1353,7 +1362,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
         questions: [
           {
             id: "phys-sound-em-bq1-01",
-            question: "Describe how a vibrating loudspeaker cone produces a sound wave in the air in front of it. Use the words compression and rarefaction in your answer.",
+            question: "Describe how a vibrating loudspeaker cone produces a sound wave in the air in front of it. Use the words compression and rarefaction in your answer, and state which way the air particles vibrate.",
             marks: 4,
             modelAnswer: "As the cone moves forwards it pushes the air particles together, creating a region of higher pressure called a compression. As the cone moves backwards the particles spread apart, creating a region of lower pressure called a rarefaction. The cone vibrates back and forth repeatedly, so a series of compressions and rarefactions travels outward through the air. The particles vibrate parallel to the direction the wave travels, making sound a longitudinal wave.",
             markScheme: [
@@ -1461,8 +1470,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
             marks: 2,
             modelAnswer: "They are all transverse waves, and they all travel at the same speed (c ≈ 3 × 10^8 m/s) in a vacuum. (Other acceptable points: they all transfer energy; they all need no medium; they all obey v = f × λ.)",
             markScheme: [
-              "All transverse / all travel at c ≈ 3 × 10^8 m/s in a vacuum",
-              "Any second valid shared property: need no medium / transfer energy / obey v = f × λ",
+              "One shared property: all transverse / all travel at the same speed (c ≈ 3 × 10^8 m/s) in a vacuum / need no medium / transfer energy / obey v = f × λ",
+              "A second, different shared property: transverse / same speed (c) in a vacuum / need no medium / transfer energy / obey v = f × λ",
             ],
             commonError: "Giving a property that differs between regions (e.g. 'same frequency' or 'same wavelength'), which is wrong.",
             guideRef: "The Electromagnetic Spectrum",
@@ -1521,7 +1530,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             markScheme: [
               "(a) Microwaves used for mobile-phone / satellite communication",
               "(b) A correct UV use: sterilisation / security marking / fluorescence / tanning",
-              "(b) A correct UV danger: sunburn / skin cancer / eye (cataract) damage",
+              "(b) A correct UV danger: damage to surface (skin) cells / sunburn / skin cancer / eye damage (cataracts, blindness)",
             ],
             commonError: "Confusing microwave communication (satellites/phones) with microwave cooking, or giving an infrared use for UV.",
             guideRef: "The Electromagnetic Spectrum",
@@ -1727,14 +1736,14 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq2-06",
-            question: "A student measures the speed of sound in air. She stands 50 m from a wall, claps once, and uses a stopwatch to time the echo at 0.29 s. (a) Calculate the speed of sound she obtains. (b) Suggest one improvement that would reduce the uncertainty in her result.",
+            question: "A student measures the speed of sound in air. She stands 50 m from a wall, claps once, and uses a stopwatch to time the echo at 0.29 s. (a) Calculate the speed of sound she obtains. (b) Suggest one improvement that would reduce the uncertainty in her result, and explain why it helps.",
             marks: 4,
             modelAnswer: "(a) Total distance = 2 × 50 = 100 m. speed = distance / time = 100 / 0.29 = 345 m/s (≈ 340 m/s). (b) Reaction-time error in starting/stopping the stopwatch is large for a single clap; she could clap rhythmically in time with the echoes and time many claps (e.g. 20), then divide the total time by the number of intervals — this makes the timed interval much longer than her reaction time and reduces the percentage uncertainty.",
             markScheme: [
               "(a) Total distance = 2 × 50 = 100 m",
               "(a) speed = 100 / 0.29 ≈ 345 m/s (accept 340–345 m/s)",
-              "(b) Time many claps/echoes and average / clap in rhythm with the echo",
-              "(b) This reduces the percentage uncertainty from reaction time",
+              "(b) A valid improvement: clap in rhythm with the echo, time many claps and divide / stand further from the wall / time electronically with microphones and a timer / repeat and find a mean",
+              "(b) Why it helps: this reduces the percentage uncertainty from reaction time / removes reaction time altogether / averages out random errors",
             ],
             commonError: "Forgetting to double the distance in (a); or suggesting 'measure more carefully' without a concrete method in (b).",
             guideRef: "Reflection of Sound and Echoes",
@@ -1763,7 +1772,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             marks: 2,
             modelAnswer: "Use: producing images of bones (or other dense tissue) in medicine, or scanning luggage at airport security. Danger: X-rays are ionising, so they can damage cells and DNA, increasing the risk of cancer with high or repeated doses.",
             markScheme: [
-              "Use: medical imaging of bones / airport security scanning",
+              "Use: seeing the internal structure of the body or of objects, e.g. imaging bones or teeth / CT scans / airport security scanning / finding cracks in metal",
               "Danger: ionising / damages cells / DNA / can cause cancer",
             ],
             commonError: "Giving 'heating' as the danger — X-ray harm is from ionisation, not heating.",
@@ -1777,7 +1786,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             modelAnswer: "(a) Infrared has the longer wavelength (it sits just beyond the red end of visible light). (b) Infrared is used in remote controls, thermal imaging, optical-fibre communication, or grills/heaters. (c) Ultraviolet has a higher frequency than infrared, so each UV photon carries more energy — enough to remove electrons from atoms (ionisation) and damage DNA. Infrared photons have too little energy to ionise; they only cause heating.",
             markScheme: [
               "(a) Infrared has the longer wavelength",
-              "(b) A correct IR use: remote control / thermal imaging / optical fibre / heater",
+              "(b) A correct IR use: remote control / thermal imaging or night-vision equipment / optical fibre / heater or grill",
               "(c) UV has higher frequency / more energy per photon",
               "(c) Enough energy to remove electrons / ionise / damage DNA, unlike IR",
             ],
@@ -1869,7 +1878,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             modelAnswer: "A longitudinal wave is one in which the particle vibrations are parallel to the direction in which the wave (energy) travels. Example: a sound wave (also a slinky pushed and pulled along its length).",
             markScheme: [
               "Particle vibrations are parallel to the direction of energy transfer / wave travel",
-              "Correct example: sound / compression wave on a slinky",
+              "Correct example: sound / ultrasound / seismic P-wave / push-pull (compression) wave on a slinky",
             ],
             commonError: "Describing vibrations as perpendicular (that is transverse) or giving light as the example.",
             guideRef: "Sound as a Longitudinal Wave",
@@ -1926,7 +1935,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
             marks: 4,
             modelAnswer: "(a) For the nearer cliff: distance to cliff = (v × t) / 2 = (340 × 1.2) / 2 = 408 / 2 = 204 m. (b) For the farther cliff: distance = (340 × 2.0) / 2 = 680 / 2 = 340 m.",
             markScheme: [
-              "(a) Use distance = (v × t) / 2",
+              "(a) Use distance = v × t (340 × 1.2)",
               "(a) Nearer cliff = (340 × 1.2) / 2 = 204 m",
               "(b) Farther cliff = (340 × 2.0) / 2 = 340 m",
               "Both answers halved correctly (round trip)",
@@ -2023,7 +2032,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq3-08",
-            question: "A loudspeaker plays a pure note. Sketch in words how the displacement of an air particle near the speaker changes with time, and explain how the graph would change if (a) the note were made louder and (b) the note were made higher in pitch.",
+            question: "A loudspeaker plays a pure note. Sketch in words how the displacement of an air particle near the speaker changes with time, and explain how the graph would change, and what would stay the same, if (a) the note were made louder and (b) the note were made higher in pitch.",
             marks: 4,
             modelAnswer: "The displacement of the air particle oscillates back and forth about its rest position, repeating regularly with time (a wave-like, oscillating pattern). (a) Making the note louder increases the amplitude, so the oscillation reaches a greater maximum displacement, but the time for each cycle is unchanged. (b) Making the note higher in pitch increases the frequency, so the oscillations are closer together in time (shorter period / more cycles per second), while the amplitude can stay the same.",
             markScheme: [
@@ -2075,14 +2084,14 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq3-10",
-            question: "A radio wave has a wavelength of 0.030 m. (a) Calculate its frequency using c = 3 × 10^8 m/s. (b) State which region of the EM spectrum this short wavelength actually corresponds to, and give one use of that region.",
+            question: "An electromagnetic wave has a wavelength of 0.030 m. (a) Calculate its frequency using c = 3 × 10^8 m/s. (b) State which region of the EM spectrum this wavelength corresponds to, and give one use of that region.",
             marks: 4,
-            modelAnswer: "(a) f = c / λ = (3 × 10^8) / 0.030 = 1.0 × 10^10 Hz (10 GHz). (b) A wavelength of a few centimetres and a frequency of about 10 GHz lies in the microwave region, which is used for satellite/mobile-phone communication (or radar). (Note: a 3 cm wave is at the boundary of radio/microwave; at this short wavelength it behaves as a microwave.)",
+            modelAnswer: "(a) f = c / λ = (3 × 10^8) / 0.030 = 1.0 × 10^10 Hz (10 GHz). (b) A wavelength of a few centimetres and a frequency of about 10 GHz lies in the microwave region, which is used for satellite/mobile-phone communication (or radar). (Note: microwave wavelengths run from about 1 mm to tens of centimetres, so 3 cm is well inside the microwave region.)",
             markScheme: [
               "(a) Use f = c / λ",
               "(a) f = (3 × 10^8) / 0.030 = 1.0 × 10^10 Hz",
               "(b) This is the microwave region",
-              "(b) A correct microwave use: satellite / mobile communication / radar",
+              "(b) A correct microwave use: cooking (microwave ovens) / satellite / mobile phone or Wi-Fi communication / radar",
             ],
             commonError: "Treating a 3 cm wave as a long-wavelength radio broadcast wave — at 10 GHz it is a microwave.",
             guideRef: "The Electromagnetic Spectrum",
@@ -2199,7 +2208,7 @@ An **echo** is a reflected sound that is heard separately from the original soun
           },
           {
             id: "phys-sound-em-bq4-05",
-            question: "A wave has a speed of 340 m/s in air. (a) If its frequency is 1700 Hz, calculate its wavelength. (b) The same source is used underwater, where the speed of sound is 1500 m/s and the frequency stays the same. Calculate the new wavelength, and state whether it is longer or shorter than in air.",
+            question: "A wave has a speed of 340 m/s in air. (a) If its frequency is 1700 Hz, calculate its wavelength. (b) The same source is used underwater, where the speed of sound is 1500 m/s and the frequency stays the same. Calculate the new wavelength, and state, with a reason, whether it is longer or shorter than in air.",
             marks: 4,
             modelAnswer: "(a) λ = v / f = 340 / 1700 = 0.20 m. (b) In water: λ = v / f = 1500 / 1700 = 0.88 m. The frequency is unchanged but the speed is greater, so by λ = v / f the wavelength is longer in water than in air.",
             markScheme: [
@@ -2238,8 +2247,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
             markScheme: [
               "(a) Gamma rays have higher frequency than radio waves",
               "(b) Gamma rays have shorter wavelength than radio waves",
-              "(c) A correct gamma-ray use: radiotherapy / sterilising equipment",
-              "(c) A correct radio-wave use: broadcasting / Wi-Fi / communication",
+              "(c) A correct gamma-ray use: radiotherapy / sterilising food or medical equipment / medical tracer",
+              "(c) A correct radio-wave use: radio or TV broadcasting / communication / MRI",
             ],
             commonError: "Reversing frequency and wavelength (they are inversely related, so the highest frequency has the shortest wavelength).",
             guideRef: "The Electromagnetic Spectrum",
@@ -2257,8 +2266,8 @@ An **echo** is a reflected sound that is heard separately from the original soun
             marks: 2,
             modelAnswer: "Sound is a longitudinal mechanical wave, whereas light is a transverse electromagnetic wave. Sound needs a medium and cannot travel through a vacuum, whereas light needs no medium and travels through a vacuum. (Also acceptable: they travel at very different speeds — light ≈ 3 × 10^8 m/s, sound ≈ 340 m/s in air.)",
             markScheme: [
-              "Sound longitudinal vs light transverse",
-              "Sound needs a medium / light does not (or vastly different speeds)",
+              "One difference: sound is longitudinal, light is transverse / sound needs a medium, light does not / light travels much faster / sound is a mechanical wave, light is electromagnetic",
+              "A second, different difference: longitudinal vs transverse / needs a medium vs does not / much slower vs much faster / mechanical vs electromagnetic",
             ],
             commonError: "Listing only similarities, or repeating that both reflect (which is the point being challenged).",
             guideRef: "Sound as a Longitudinal Wave",
@@ -2302,9 +2311,9 @@ An **echo** is a reflected sound that is heard separately from the original soun
             marks: 4,
             modelAnswer: "(a) Infrared — Use: remote controls / thermal imaging / optical-fibre communication / grills and heaters. Danger: it causes heating that can burn skin. (b) Gamma rays — Use: radiotherapy to kill cancer cells / sterilising medical equipment. Danger: they are strongly ionising and can damage cells and DNA, causing cancer or, at high doses, radiation sickness/death.",
             markScheme: [
-              "(a) Correct IR use: remote / thermal imaging / optical fibre / heater",
+              "(a) Correct IR use: remote / thermal imaging or night vision / optical fibre / heater or grill",
               "(a) IR danger: burns / skin heating",
-              "(b) Correct gamma use: radiotherapy / sterilisation",
+              "(b) Correct gamma use: radiotherapy / sterilising food or medical equipment / medical tracer",
               "(b) Gamma danger: ionising / damages DNA / cancer / radiation sickness",
             ],
             commonError: "Giving an ionising danger for infrared (it only heats) or a mere 'heating' danger for gamma (it is ionising).",

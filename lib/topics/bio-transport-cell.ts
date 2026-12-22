@@ -9,7 +9,7 @@ export const bioTransportCell: Topic = {
   icon: "💧",
   blurb: "Diffusion, osmosis and active transport across membranes.",
   intro:
-    "Every cell must constantly exchange materials with its surroundings — taking in oxygen and nutrients, expelling waste, and managing water balance. Three processes govern this traffic: diffusion (the passive spread of particles down a concentration gradient), osmosis (the net movement of water across a partially permeable membrane), and active transport (energy-driven movement against the gradient). Understanding these mechanisms — and how surface area, distance, and temperature influence them — is central to the whole of biology, from leaf gas exchange to kidney filtration.",
+    "Every cell must constantly exchange materials with its surroundings — taking in oxygen and nutrients, expelling waste, and managing water balance. Three processes govern this traffic: diffusion (the passive spread of particles down a concentration gradient), osmosis (the net movement of water across a partially permeable membrane), and active transport (energy-driven movement against the gradient). Understanding these mechanisms — and how surface area, distance, and temperature influence them — is central to the whole of biology, from gas exchange in leaves to reabsorption in the kidney.",
 
   guide: [
     {
@@ -18,10 +18,10 @@ export const bioTransportCell: Topic = {
         "**Diffusion** is the net movement of particles from a region of higher concentration to a region of lower concentration, as a result of their random motion. This movement continues until the concentration is equal on both sides — a state called equilibrium. No energy is required; diffusion is a **passive** process driven entirely by the kinetic energy of particles.\n\n" +
         "The *concentration gradient* is the difference in concentration between two regions. The steeper the gradient, the faster diffusion occurs. Four key factors govern the rate:\n\n" +
         "- **Concentration gradient** — steeper gradient → faster diffusion\n" +
-        "- **Temperature** — higher temperature gives particles more kinetic energy → faster, more random movement → faster diffusion\n" +
+        "- **Temperature** — higher temperature gives particles more kinetic energy → they move faster → faster diffusion\n" +
         "- **Surface area** — larger surface area provides more space for simultaneous diffusion events\n" +
         "- **Diffusion distance (thickness)** — shorter distance → faster net movement\n\n" +
-        "In biology, diffusion is responsible for oxygen moving from air spaces in leaves into mesophyll cells, carbon dioxide leaving cells, and urea moving out of cells into blood plasma.",
+        "In biology, diffusion is responsible for oxygen moving from air spaces in leaves into mesophyll cells in the dark, carbon dioxide leaving respiring cells, and urea moving out of liver cells into blood plasma.",
       diagrams: [
         {
           caption: "Diffusion: particles spread from high to low concentration",
@@ -76,7 +76,7 @@ export const bioTransportCell: Topic = {
         problem:
           "A drop of blue food dye is placed in a beaker of still water at 20 °C. A second drop is placed in a beaker at 60 °C. Predict which beaker will become uniformly coloured first, and explain why in terms of particle movement.",
         idea:
-          "The hotter beaker equalises faster. At 60 °C water molecules (and dye particles) have greater kinetic energy, so they move faster and in more random directions. This increases the rate at which dye particles spread from their initial high-concentration region to regions of lower concentration — i.e., diffusion is faster. Temperature is a direct factor affecting diffusion rate.",
+          "The hotter beaker equalises faster. At 60 °C water molecules (and dye particles) have greater kinetic energy, so they move faster. This increases the rate at which dye particles spread from their initial high-concentration region to regions of lower concentration — i.e., diffusion is faster. Temperature is a direct factor affecting diffusion rate.",
       },
       whyItWorks:
         "Particles in a fluid are in constant random motion (Brownian motion). At any instant, more particles cross from the high-concentration side to the low-concentration side simply because there are more of them there — probability drives the net flow. At equilibrium the crossings balance, but random movement never stops. Raising temperature increases mean kinetic energy (E_k = 3/2 kT), so particles collide and travel further per unit time, accelerating the rate of equalisation.",
@@ -97,20 +97,20 @@ export const bioTransportCell: Topic = {
       diagrams: [
         {
           caption: "Osmosis through a partially permeable membrane",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing osmosis: water molecules (small circles) and solute molecules (large hexagons) on each side of a partially permeable membrane. Net arrow shows water moving from dilute left side to concentrated right side.">
-  <rect width="320" height="200" fill="#0f172a"/>
+          svg: `<svg viewBox="0 0 320 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing osmosis: water molecules (small circles) and solute molecules (large hexagons) on each side of a partially permeable membrane. The left side is dilute, the right side is concentrated. An arrow through a pore shows the net movement of water from the dilute left side to the concentrated right side. The solute molecules are too big for the pores.">
+  <rect width="320" height="230" fill="#0f172a"/>
   <!-- Left (dilute, high water potential) -->
   <rect x="10" y="20" width="130" height="165" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
   <!-- Right (concentrated, low water potential) -->
   <rect x="180" y="20" width="130" height="165" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
   <!-- Membrane -->
-  <rect x="148" y="20" width="24" height="165" rx="3" fill="#334155" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="160" y="14" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">PPM</text>
-  <!-- Membrane pores -->
-  <rect x="154" y="50" width="12" height="5" rx="2" fill="#0f172a"/>
-  <rect x="154" y="80" width="12" height="5" rx="2" fill="#0f172a"/>
-  <rect x="154" y="110" width="12" height="5" rx="2" fill="#0f172a"/>
-  <rect x="154" y="140" width="12" height="5" rx="2" fill="#0f172a"/>
+  <rect x="148" y="20" width="24" height="165" rx="3" fill="#475569" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="160" y="14" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif">partially permeable membrane</text>
+  <!-- Membrane pores (wide enough for water, too narrow for solute) -->
+  <rect x="146" y="46" width="28" height="13" fill="#0f172a"/>
+  <rect x="146" y="76" width="28" height="13" fill="#0f172a"/>
+  <rect x="146" y="106" width="28" height="13" fill="#0f172a"/>
+  <rect x="146" y="136" width="28" height="13" fill="#0f172a"/>
   <!-- Water molecules left (many) -->
   <circle cx="40" cy="50" r="5" fill="#38bdf8"/>
   <circle cx="70" cy="40" r="5" fill="#38bdf8"/>
@@ -118,34 +118,41 @@ export const bioTransportCell: Topic = {
   <circle cx="55" cy="80" r="5" fill="#38bdf8"/>
   <circle cx="90" cy="90" r="5" fill="#38bdf8"/>
   <circle cx="35" cy="110" r="5" fill="#38bdf8"/>
-  <circle cx="115" cy="75" r="5" fill="#38bdf8"/>
+  <circle cx="122" cy="45" r="5" fill="#38bdf8"/>
   <circle cx="75" cy="125" r="5" fill="#38bdf8"/>
-  <circle cx="110" cy="145" r="5" fill="#38bdf8"/>
+  <circle cx="110" cy="150" r="5" fill="#38bdf8"/>
   <circle cx="45" cy="155" r="5" fill="#38bdf8"/>
   <circle cx="80" cy="165" r="5" fill="#38bdf8"/>
   <!-- Water molecules right (few) -->
   <circle cx="210" cy="45" r="5" fill="#38bdf8"/>
   <circle cx="280" cy="155" r="5" fill="#38bdf8"/>
   <circle cx="245" cy="170" r="5" fill="#38bdf8"/>
-  <!-- Solute molecules left (none) -->
-  <!-- Solute molecules right (many) -->
-  <polygon points="215,90 225,75 240,75 248,90 240,105 225,105" fill="#a78bfa" opacity="0.85"/>
-  <polygon points="250,55 260,40 275,40 283,55 275,70 260,70" fill="#a78bfa" opacity="0.85"/>
-  <polygon points="200,120 210,105 225,105 233,120 225,135 210,135" fill="#a78bfa" opacity="0.85"/>
-  <polygon points="265,120 275,105 290,105 298,120 290,135 275,135" fill="#a78bfa" opacity="0.85"/>
-  <!-- Net movement arrow -->
-  <line x1="148" y1="100" x2="178" y2="100" stroke="#34d399" stroke-width="3" marker-end="url(#arr2)"/>
+  <!-- Solute molecules left (one: dilute) -->
+  <polygon points="94,118 104,103 119,103 127,118 119,133 104,133" fill="#a78bfa" opacity="0.85"/>
+  <!-- Solute molecules right (many: concentrated) -->
+  <polygon points="222,90 232,75 247,75 255,90 247,105 232,105" fill="#a78bfa" opacity="0.85"/>
+  <polygon points="250,50 260,35 275,35 283,50 275,65 260,65" fill="#a78bfa" opacity="0.85"/>
+  <polygon points="196,127 206,112 221,112 229,127 221,142 206,142" fill="#a78bfa" opacity="0.85"/>
+  <polygon points="262,118 272,103 287,103 295,118 287,133 272,133" fill="#a78bfa" opacity="0.85"/>
+  <!-- Net movement arrow, through a pore -->
   <defs>
-    <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+    <marker id="arr2" viewBox="0 0 8 6" markerWidth="4.5" markerHeight="3.6" refX="6" refY="3" orient="auto">
       <path d="M0,0 L0,6 L8,3 z" fill="#34d399"/>
     </marker>
   </defs>
+  <line x1="112" y1="82.5" x2="210" y2="82.5" stroke="#34d399" stroke-width="3" marker-end="url(#arr2)"/>
   <!-- Labels -->
-  <text x="75" y="192" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">Dilute (high WP)</text>
-  <text x="245" y="192" text-anchor="middle" font-size="10" fill="#a78bfa" font-family="sans-serif">Concentrated (low WP)</text>
-  <text x="30" y="34" font-size="8" fill="#b7bce0" font-family="sans-serif">= water</text>
-  <text x="182" y="34" font-size="8" fill="#b7bce0" font-family="sans-serif">= solute</text>
-  <text x="145" y="98" font-size="8" fill="#34d399" font-family="sans-serif">osmosis</text>
+  <text x="75" y="197" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">Dilute</text>
+  <text x="75" y="208" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">higher water potential</text>
+  <text x="245" y="197" text-anchor="middle" font-size="10" fill="#a78bfa" font-family="sans-serif">Concentrated</text>
+  <text x="245" y="208" text-anchor="middle" font-size="9" fill="#a78bfa" font-family="sans-serif">lower water potential</text>
+  <!-- Key -->
+  <circle cx="18" cy="221" r="4.5" fill="#38bdf8"/>
+  <text x="27" y="224" font-size="9" fill="#e2e8f0" font-family="sans-serif">water molecule</text>
+  <polygon points="100,221 104,215 112,215 116,221 112,227 104,227" fill="#a78bfa" opacity="0.85"/>
+  <text x="121" y="224" font-size="9" fill="#e2e8f0" font-family="sans-serif">solute molecule</text>
+  <line x1="197" y1="221" x2="216" y2="221" stroke="#34d399" stroke-width="2.5" marker-end="url(#arr2)"/>
+  <text x="222" y="224" font-size="9" fill="#e2e8f0" font-family="sans-serif">net water movement</text>
 </svg>`,
         },
       ],
@@ -158,9 +165,9 @@ export const bioTransportCell: Topic = {
       ],
       discovery: {
         problem:
-          "You have two beakers: A contains distilled water, B contains concentrated salt solution. You place a visking tubing bag filled with concentrated sucrose in each. In which beaker does water enter the bag, and in which does water leave the bag? Try to work it out before reading on.",
+          "You have two beakers: A contains distilled water, B contains a very concentrated sucrose solution (2.0 mol/dm³). You place a visking tubing bag filled with 0.5 mol/dm³ sucrose in each. In which beaker does water enter the bag, and in which does water leave the bag? Try to work it out before reading on.",
         idea:
-          "In beaker A (distilled water), the water potential outside is 0 kPa; inside the bag it is negative (sucrose lowers it). Water moves from outside (higher WP) into the bag (lower WP). In beaker B, the salt solution also has a low WP — if the salt concentration is equal to the sucrose, there is no net movement; if the salt is MORE concentrated, water could actually leave the bag. The direction always follows: from higher WP to lower WP.",
+          "In beaker A (distilled water), the water potential outside is 0 kPa; inside the bag it is negative (sucrose lowers it). Water moves from outside (higher WP) into the bag (lower WP). In beaker B, the solution outside is more concentrated than the solution in the bag, so the outside has the lower WP and water leaves the bag. (If the two solutions had equal water potentials, there would be no net movement.) The direction always follows: from higher WP to lower WP.",
       },
       whyItWorks:
         "Water molecules are small enough to pass through the membrane pores; solute molecules are too large. On the dilute side, more water molecules are 'free' (not clustered around solute ions), so the probability of a water molecule hitting a pore and crossing is higher. On the concentrated side, solute-water interactions reduce the effective concentration of free water molecules. The net statistical effect is a flow of water toward the more concentrated solution — until water potential equilibrates on both sides.",
@@ -184,27 +191,27 @@ export const bioTransportCell: Topic = {
       diagrams: [
         {
           caption: "Plant cell osmosis: turgid (left) vs. plasmolysed (right)",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two plant cells side by side. Left cell is turgid with large central vacuole and cell membrane pressed against wall. Right cell is plasmolysed with cell membrane pulled away from wall and shrunken vacuole.">
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two plant cells side by side. Left cell is turgid with a large central vacuole and the cell membrane pressed against the wall. Arrows inside it show turgor pressure pushing outwards on the wall. Right cell is plasmolysed with the cell membrane pulled away from the wall, leaving a gap, and a shrunken vacuole.">
   <rect width="320" height="200" fill="#0f172a"/>
+  <defs>
+    <marker id="arr3" viewBox="0 0 8 6" markerWidth="5" markerHeight="4" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#f8fafc"/></marker>
+  </defs>
   <!-- TURGID CELL (left) -->
   <!-- Cell wall -->
   <rect x="18" y="25" width="120" height="150" rx="10" fill="none" stroke="#fbbf24" stroke-width="4"/>
   <!-- Cell membrane (pressed against wall) -->
   <rect x="22" y="29" width="112" height="142" rx="8" fill="none" stroke="#34d399" stroke-width="2"/>
   <!-- Vacuole (large) -->
-  <ellipse cx="78" cy="100" rx="45" ry="57" fill="#1d4ed8" opacity="0.55" stroke="#38bdf8" stroke-width="1.5"/>
-  <!-- Cytoplasm label -->
-  <text x="78" y="180" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">cell membrane</text>
+  <rect x="30" y="37" width="96" height="126" rx="22" fill="#1d4ed8" fill-opacity="0.55" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="78" y="20" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">cell wall</text>
-  <text x="78" y="104" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">vacuole</text>
+  <text x="78" y="97" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">vacuole</text>
   <text x="78" y="192" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">TURGID</text>
-  <!-- Turgor pressure arrows -->
-  <line x1="78" y1="29" x2="78" y2="16" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr3)"/>
-  <line x1="22" y1="100" x2="9" y2="100" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr4)"/>
-  <defs>
-    <marker id="arr3" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#fbbf24"/></marker>
-    <marker id="arr4" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#fbbf24"/></marker>
-  </defs>
+  <!-- Turgor pressure: contents push outwards on the wall -->
+  <text x="78" y="110" text-anchor="middle" font-size="8" fill="#f8fafc" font-family="sans-serif">turgor pressure</text>
+  <line x1="78" y1="64" x2="78" y2="30" stroke="#f8fafc" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="78" y1="136" x2="78" y2="170" stroke="#f8fafc" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="46" y1="85" x2="23" y2="85" stroke="#f8fafc" stroke-width="2" marker-end="url(#arr3)"/>
+  <line x1="110" y1="85" x2="133" y2="85" stroke="#f8fafc" stroke-width="2" marker-end="url(#arr3)"/>
   <!-- PLASMOLYSED CELL (right) -->
   <!-- Cell wall -->
   <rect x="180" y="25" width="120" height="150" rx="10" fill="none" stroke="#fbbf24" stroke-width="4"/>
@@ -213,11 +220,14 @@ export const bioTransportCell: Topic = {
   <!-- Shrunken vacuole -->
   <ellipse cx="240" cy="100" rx="28" ry="37" fill="#1d4ed8" opacity="0.45" stroke="#38bdf8" stroke-width="1.5"/>
   <!-- Gap label -->
-  <text x="297" y="55" text-anchor="end" font-size="8" fill="#fb7185" font-family="sans-serif">gap</text>
-  <line x1="267" y1="52" x2="277" y2="50" stroke="#fb7185" stroke-width="1"/>
+  <text x="280" y="50" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">gap</text>
   <text x="240" y="20" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">cell wall</text>
   <text x="240" y="104" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">vacuole</text>
   <text x="240" y="192" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">PLASMOLYSED</text>
+  <!-- Cell membrane label, with a line to each membrane -->
+  <text x="159" y="190" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">cell membrane</text>
+  <line x1="150" y1="181" x2="131" y2="169" stroke="#34d399" stroke-width="1"/>
+  <line x1="168" y1="181" x2="209" y2="133" stroke="#34d399" stroke-width="1"/>
 </svg>`,
         },
       ],
@@ -228,7 +238,7 @@ export const bioTransportCell: Topic = {
         "Normal (isotonic) saline for human cells is approximately 0.9% NaCl, matching the osmolarity of blood plasma.",
         "Turgor pressure is the outward pressure exerted by the swollen vacuole on the cell wall; it is key to non-woody plant support.",
       ],
-      strategies: ["Label the solution concentration and cell contents, then apply the rule: water moves from high WP to low WP.", "Remember: plant cells have a wall — they can resist swelling, but animals cannot."],
+      strategies: ["Label the solution concentration and cell contents, then apply the rule: water moves from high WP to low WP.", "Remember: plant cells have a wall — they can resist swelling. Animal cells have no wall, so they can burst."],
       thinkDeeper: "Students often say water moves from 'low concentration to high concentration' — be precise: it is water potential (not solute concentration) that determines direction. Water moves from higher water potential to lower water potential.",
     },
 
@@ -238,7 +248,7 @@ export const bioTransportCell: Topic = {
         "**Active transport** is the movement of molecules or ions across a cell membrane *against* their concentration gradient (from low to high concentration). Unlike diffusion, active transport:\n\n" +
         "- Requires **energy from respiration** (in the form of ATP).\n" +
         "- Uses **carrier proteins** embedded in the membrane that act as 'pumps'.\n" +
-        "- Can be stopped by respiratory inhibitors (e.g. cyanide, lack of oxygen).\n\n" +
+        "- Slows or stops if respiration is reduced (e.g. by a respiratory inhibitor such as cyanide, or by a lack of oxygen).\n\n" +
         "**Examples:**\n\n" +
         "- **Root hair cells absorbing mineral ions:** Soil water often has a lower concentration of ions (e.g. nitrate, potassium) than the cytoplasm. Ions must be absorbed against the gradient using active transport, so the plant can accumulate the minerals it needs for protein synthesis and other functions.\n" +
         "- **Glucose absorption in the small intestine:** After digestion, glucose concentration in the gut lumen may fall below the concentration in epithelial cells lining the villi. Active transport allows continued absorption against the gradient, ensuring efficient recovery of all available glucose into the blood.\n" +
@@ -253,11 +263,11 @@ export const bioTransportCell: Topic = {
         "Root hair cells use active transport to absorb mineral ions (e.g. nitrate, potassium) from the soil.",
         "Gut epithelial cells use active transport to absorb glucose from the intestinal lumen into the blood.",
         "Kidney tubule cells use active transport to reabsorb glucose from the filtrate back into the blood, so healthy urine contains no glucose.",
-        "Active transport is stopped when respiration is inhibited (e.g. by cyanide or anaerobic conditions).",
+        "Active transport slows or stops when respiration is reduced (e.g. by cyanide, or by a lack of oxygen, because anaerobic respiration releases much less energy).",
       ],
       discovery: {
         problem:
-          "A student places root tips in a solution containing a respiratory inhibitor and measures ion uptake into the root cells. She finds that ion uptake nearly stops, even though the ion concentration in the soil is much lower than in the cells. Why does inhibiting respiration stop ion uptake? (Clue: which transport mechanism moves ions into roots?)",
+          "A student places root tips in a solution containing a respiratory inhibitor and measures ion uptake into the root cells. She finds that ion uptake nearly stops. The ion concentration in the solution is much lower than in the cells. Why does inhibiting respiration stop ion uptake? (Clue: which transport mechanism moves ions into roots?)",
         idea:
           "Root hair cells absorb mineral ions by active transport — against their concentration gradient. Active transport requires ATP, which is produced by cellular respiration. Blocking respiration cuts off the ATP supply, so the carrier proteins cannot function and ion uptake halts. This is key evidence that ion uptake is *not* by diffusion (which would continue regardless of ATP).",
       },
@@ -308,13 +318,13 @@ export const bioTransportCell: Topic = {
       body:
         "Two classic IGCSE practical investigations demonstrate osmosis directly.\n\n" +
         "**Potato experiment (investigating water potential of tissue):**\n\n" +
-        "Cut potato cylinders of equal size. Place each in a different sucrose solution (e.g. 0.0 M, 0.2 M, 0.4 M, 0.6 M, 0.8 M, 1.0 M). Leave for 30 minutes. Measure change in mass (or length) of each cylinder.\n\n" +
+        "Cut potato cylinders of equal size from the same potato. Blot each one dry and measure its mass (or length). Place each in a different sucrose solution (e.g. 0.0, 0.2, 0.4, 0.6, 0.8 and 1.0 mol/dm³). Leave for 30 minutes. Blot each cylinder dry again, because surface liquid would add mass, then measure it again.\n\n" +
         "- Cylinders in dilute solutions *gain* mass (water enters by osmosis — solution has higher WP than cells).\n" +
         "- Cylinders in concentrated solutions *lose* mass (water leaves — solution has lower WP).\n" +
-        "- The concentration at which there is *no change in mass* = isotonic point → this equals the water potential of the potato cells.\n\n" +
+        "- The concentration at which there is *no change in mass* is the isotonic point → a solution of this concentration has the same water potential as the potato cells.\n\n" +
         "Plot % change in mass (y-axis) against sucrose concentration (x-axis). The x-intercept gives the isotonic concentration.\n\n" +
         "**Visking tubing experiment:**\n\n" +
-        "Visking (dialysis) tubing is a partially permeable membrane. Fill a length with concentrated sucrose solution, seal one end, attach a capillary tube to the other, and place in a beaker of distilled water. Observe the fluid level in the capillary tube rise over time as water enters by osmosis. This directly models osmosis across a membrane. If the tubing is placed in an equally concentrated solution, no change is observed — confirming that the gradient drives movement.",
+        "Visking (dialysis) tubing is a partially permeable membrane. Seal one end of a length of tubing, fill it with concentrated sucrose solution, attach a capillary tube to the open end, and place it in a beaker of distilled water. Observe the fluid level in the capillary tube rise over time as water enters by osmosis. This directly models osmosis across a membrane. If the tubing is placed in an equally concentrated solution, no change is observed — confirming that the gradient drives movement.",
       keyPoints: [
         "The potato cylinder experiment measures mass change to determine osmotic movement of water.",
         "At the isotonic concentration there is no change in mass — the cell WP equals the solution WP.",
@@ -322,7 +332,7 @@ export const bioTransportCell: Topic = {
         "Visking tubing acts as a model partially permeable membrane; the capillary tube shows water entry directly.",
         "A controlled experiment changes one variable (solution concentration) and keeps all others constant (temperature, time, size of potato).",
       ],
-      strategies: ["Calculate % change in mass rather than absolute change, to control for slightly different initial sizes.", "Draw a graph: % change vs. concentration; extrapolate to find the x-intercept (isotonic point)."],
+      strategies: ["Calculate % change in mass rather than absolute change, to control for slightly different initial sizes.", "Draw a graph: % change vs. concentration; read off where the line crosses the x-axis (isotonic point)."],
     },
   ],
 
@@ -402,7 +412,7 @@ export const bioTransportCell: Topic = {
       },
       {
         id: "bio-transport-cell-mcq-q03",
-        question: "Which factor does NOT directly affect the rate of diffusion?",
+        question: "Which factor does NOT directly affect the rate of simple diffusion, such as oxygen crossing a membrane?",
         options: [
           "Temperature of the solution",
           "Concentration gradient of the substance",
@@ -484,11 +494,11 @@ export const bioTransportCell: Topic = {
           "When celery is placed in water, water moves into the cells by osmosis, because the water potential of the pure water (0 kPa) is higher than the water potential of the cell contents. Water enters the vacuoles, making the cells turgid — the vacuoles push against the rigid cell walls, creating turgor pressure that makes the celery firm and crisp.\n\nWhen placed in concentrated salt solution, the water potential of the solution is lower than that of the cell contents, so water leaves the cells by osmosis. The vacuoles shrink and the cell membrane may pull away from the cell wall (plasmolysis). Loss of turgor makes the celery limp.",
         markScheme: [
           "In water: water moves into cells by osmosis (1 mark)",
-          "Because water potential of water is higher than water potential of cell contents / water moves from higher to lower WP (1 mark)",
+          "Because water potential of water is higher than water potential of cell contents / water moves from higher to lower WP / from the more dilute to the more concentrated solution (1 mark)",
           "Cells become turgid / turgor pressure acts against cell wall (1 mark)",
           "In salt solution: water leaves cells by osmosis / cells lose water / cells become plasmolysed / flaccid → celery limp (1 mark)",
         ],
-        commonError: "Students often say 'water is attracted to salt' rather than explaining water potential gradients — examiners want the term 'water potential' and the direction (high to low WP).",
+        commonError: "Students often say 'water is attracted to salt' instead of explaining the gradient. State the direction: water moves by osmosis from a higher to a lower water potential (from the more dilute to the more concentrated solution).",
         guideRef: "Osmosis in Plant and Animal Cells",
         difficulty: "core",
         hints: [
@@ -510,8 +520,8 @@ export const bioTransportCell: Topic = {
           "(a) Final answer +12.5%",
           "(b) 0.4 mol/dm³",
           "(b) No change in mass / no net movement of water / isotonic",
-          "(c) Temperature / time / surface area / cylinder size / potato species",
-          "(c) Affects kinetic energy of water molecules / rate or extent of osmosis",
+          "(c) Temperature / time / volume of solution / cylinder size / surface area / same potato (any one)",
+          "(c) Reason that fits it: affects kinetic energy of water molecules / rate or extent of osmosis / how much water can move / water potential of the cells",
         ],
         commonError: "Forgetting to express mass change as a percentage (so cylinders of different sizes can be compared), or giving % change as a positive number for mass loss.",
         guideRef: "Osmosis Experiments: Potato and Visking Tubing",
@@ -545,8 +555,8 @@ export const bioTransportCell: Topic = {
           "Diffusion: passive / no energy / no ATP required (1 mark)",
           "Correct biological example of diffusion with context (e.g. O2 into cells, CO2 out of cells) (1 mark)",
           "Active transport: against concentration gradient / low to high concentration (1 mark)",
-          "Active transport: requires energy / ATP from respiration; uses carrier proteins (1 mark)",
-          "Correct biological example of active transport with context (root hair ion uptake or gut glucose absorption) (1 mark)",
+          "Active transport: requires energy / ATP from respiration (1 mark)",
+          "Correct biological example of active transport with context: root hair ion uptake / gut glucose absorption / glucose reabsorption in the kidney / any other valid example (1 mark)",
         ],
         commonError: "Students often confuse the direction — active transport goes from LOW to HIGH concentration (against the gradient). Diffusion always goes from HIGH to LOW.",
         guideRef: "Active Transport",
@@ -585,7 +595,7 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bm1-02",
-            question: "Particles move during diffusion until equilibrium is reached. What is meant by equilibrium?",
+            question: "Net movement of particles by diffusion continues until equilibrium is reached. What is meant by equilibrium?",
             options: [
               "All the particles have stopped moving",
               "The concentration is equal on both sides and there is no net movement",
@@ -620,24 +630,24 @@ export const bioTransportCell: Topic = {
             id: "bio-transport-cell-bm1-04",
             question: "Why does raising the temperature increase the rate of diffusion?",
             options: [
-              "Particles gain kinetic energy and move faster and more randomly",
+              "Particles gain kinetic energy and move faster",
               "The concentration gradient becomes steeper at higher temperatures",
               "Carrier proteins work faster when warmed",
               "The membrane develops more pores at higher temperatures",
             ],
             answerIndex: 0,
-            explanation: "Higher temperature gives particles more kinetic energy, so they move faster and collide more — increasing the rate at which they spread down the gradient. Diffusion does not use carrier proteins, and temperature does not change the gradient itself or create pores.",
+            explanation: "Higher temperature gives particles more kinetic energy, so they move faster and collide more — increasing the rate at which they spread down the gradient. Simple diffusion does not use carrier proteins, and temperature does not change the gradient itself or create pores.",
             guideRef: "Diffusion",
             difficulty: "core",
             hints: [
               "Think about what temperature does to the energy of individual particles.",
-              "Faster, more random particle movement means faster spreading.",
-              "Diffusion is passive — it does not involve proteins.",
+              "Faster particle movement means faster spreading.",
+              "Simple diffusion is passive and does not need carrier proteins.",
             ],
           },
           {
             id: "bio-transport-cell-bm1-05",
-            question: "Which biological example is an instance of diffusion?",
+            question: "Which of these is an example of diffusion, rather than osmosis or active transport?",
             options: [
               "Mineral ions absorbed from dilute soil water into root hair cells",
               "Glucose absorbed from the gut against its concentration gradient",
@@ -651,7 +661,7 @@ export const bioTransportCell: Topic = {
             hints: [
               "Diffusion moves particles (not water) down a concentration gradient with no energy.",
               "Rule out anything that moves against the gradient — that is active transport.",
-              "Movement of water across a membrane is osmosis, not diffusion.",
+              "Movement of water across a partially permeable membrane has its own name: osmosis.",
             ],
           },
           {
@@ -729,7 +739,7 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bm1-10",
-            question: "Two flasks of bromine vapour are opened, one at 10 °C and one at 40 °C. The brown vapour spreads to fill each flask. Which prediction is correct and why?",
+            question: "The same amount of bromine vapour is released into two identical flasks of air, one at 10 °C and one at 40 °C. The brown vapour spreads to fill each flask. Which prediction is correct and why?",
             options: [
               "It spreads faster at 10 °C because cold particles are denser",
               "It spreads faster at 40 °C because particles have more kinetic energy",
@@ -737,7 +747,7 @@ export const bioTransportCell: Topic = {
               "It spreads faster at 40 °C because the concentration gradient is steeper",
             ],
             answerIndex: 1,
-            explanation: "At 40 °C the bromine particles have greater kinetic energy, moving faster and more randomly, so diffusion is faster. Temperature does affect diffusion (so ‘same rate’ is wrong), and the starting gradient is the same in both flasks (so ‘the concentration gradient is steeper’ is wrong).",
+            explanation: "At 40 °C the bromine particles have greater kinetic energy and move faster, so diffusion is faster. Temperature does affect diffusion (so ‘same rate’ is wrong), and the starting gradient is the same in both flasks (so ‘the concentration gradient is steeper’ is wrong).",
             guideRef: "Diffusion",
             difficulty: "challenge",
             hints: [
@@ -1208,7 +1218,7 @@ export const bioTransportCell: Topic = {
               "Independent: mass change; controlled: temperature and concentration",
             ],
             answerIndex: 0,
-            explanation: "To investigate the effect of temperature, temperature is the independent variable (the one deliberately changed). Sucrose concentration, time, and cylinder size must be kept constant so any change in mass is due only to temperature.",
+            explanation: "To investigate the effect of temperature, temperature is the independent variable (the one deliberately changed). Sucrose concentration, time, and cylinder size must be kept constant so any difference between the results is due only to temperature.",
             guideRef: "Osmosis Experiments: Potato and Visking Tubing",
             difficulty: "core",
             hints: [
@@ -1259,20 +1269,20 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bm4-09",
-            question: "A bag of visking tubing containing sugar and starch solution is placed in distilled water. After an hour, the water around the bag tests positive for sugar but negative for starch. What does this show about the membrane?",
+            question: "A bag of visking tubing containing glucose and starch solution is placed in distilled water. After an hour, the water around the bag tests positive for glucose but negative for starch. What does this show about the membrane?",
             options: [
-              "It is fully permeable, allowing both large starch and small sugar molecules through equally",
-              "It is partially permeable: small sugar molecules pass through but large starch molecules do not",
-              "It uses ATP energy to actively transport sugar out of the bag while keeping starch inside",
+              "It is fully permeable, allowing both large starch and small glucose molecules through equally",
+              "It is partially permeable: small glucose molecules pass through but large starch molecules do not",
+              "It uses ATP energy to actively transport glucose out of the bag while keeping starch inside",
               "It is completely impermeable to all solute molecules and allows only water to cross",
             ],
             answerIndex: 1,
-            explanation: "Sugar appearing in the surrounding water but not starch shows the membrane is partially permeable — small sugar molecules diffuse through the pores while large starch molecules are too big to pass. This models the selective nature of the cell membrane. No energy/ATP is involved, so it is not active transport.",
+            explanation: "Glucose appearing in the surrounding water but not starch shows the membrane is partially permeable — small glucose molecules diffuse through the pores while large starch molecules are too big to pass. This models the selective nature of the cell membrane. No energy/ATP is involved, so it is not active transport.",
             guideRef: "Osmosis Experiments: Potato and Visking Tubing",
             difficulty: "challenge",
             hints: [
               "Which molecule got through and which did not?",
-              "Sugar molecules are small; starch molecules are large.",
+              "Glucose molecules are small; starch molecules are large.",
               "A membrane that lets small but not large molecules through is partially permeable.",
               "This is diffusion through pores, not active transport.",
             ],
@@ -1315,10 +1325,10 @@ export const bioTransportCell: Topic = {
             modelAnswer:
               "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration (down the concentration gradient), as a result of their random motion. It is a passive process — it requires no energy from the cell.",
             markScheme: [
-              "Net movement of particles from higher to lower concentration / down the concentration gradient (1 mark)",
+              "(Net) movement of particles from higher to lower concentration / down the concentration gradient (1 mark)",
               "Passive / requires no energy (1 mark)",
             ],
-            commonError: "Omitting the word 'net' or saying particles move 'from low to high' (which is the reverse).",
+            commonError: "Saying particles move 'from low to high' (which is the reverse). It is also good practice to include the word 'net'.",
             guideRef: "Diffusion",
             difficulty: "warmup",
           },
@@ -1367,7 +1377,7 @@ export const bioTransportCell: Topic = {
             modelAnswer:
               "Osmosis is the net movement of water molecules from a region of higher water potential to a region of lower water potential, through a partially permeable membrane. It is a passive process requiring no energy. Pure water has the highest water potential; dissolving solutes lowers (makes more negative) the water potential of a solution.",
             markScheme: [
-              "Net movement of water molecules (1 mark)",
+              "(Net) movement of water molecules (1 mark)",
               "From higher water potential to lower water potential / down the water potential gradient (1 mark)",
               "Through a partially permeable membrane (1 mark)",
             ],
@@ -1408,7 +1418,7 @@ export const bioTransportCell: Topic = {
               "The level of liquid in the capillary tube rises. The distilled water has a higher water potential (0 kPa) than the concentrated sucrose solution inside the bag, which has a lower (more negative) water potential. The visking tubing is a partially permeable membrane, so water moves into the bag by osmosis, from the higher water potential outside to the lower water potential inside. This increases the volume of liquid in the bag, which is forced up the narrow capillary tube, so the level rises.",
             markScheme: [
               "Level rises (1 mark)",
-              "Distilled water has higher water potential than the sucrose solution inside (1 mark)",
+              "Distilled water has higher water potential than the sucrose solution inside / is more dilute than the solution inside (1 mark)",
               "Water enters the bag by osmosis through the partially permeable membrane (1 mark)",
               "Volume in the bag increases, pushing liquid up the capillary (1 mark)",
             ],
@@ -1445,10 +1455,10 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bq1-08",
-            question: "Compare diffusion and osmosis. Give one similarity and two differences. (4 marks)",
+            question: "Compare diffusion and osmosis. Give one similarity and three differences. (4 marks)",
             marks: 4,
             modelAnswer:
-              "Similarity: both are passive processes that require no energy from the cell and both involve net movement down a gradient.\n\nDifferences: (1) Diffusion is the movement of any particles (e.g. gases, ions, solutes), whereas osmosis is specifically the movement of water molecules. (2) Diffusion can occur with or without a membrane and moves particles down a concentration gradient, whereas osmosis requires a partially permeable membrane and moves water down a water potential gradient.",
+              "Similarity: both are passive processes that require no energy from the cell and both involve net movement down a gradient.\n\nDifferences: (1) Diffusion is the movement of any particles (e.g. gases, ions, solutes), whereas osmosis is specifically the movement of water molecules. (2) Diffusion can occur with or without a membrane, whereas osmosis requires a partially permeable membrane. (3) Diffusion moves particles down a concentration gradient, whereas osmosis moves water down a water potential gradient.",
             markScheme: [
               "Similarity: both passive / no energy required / both move down a gradient (1 mark)",
               "Difference: diffusion = any particle; osmosis = water only (1 mark)",
@@ -1467,7 +1477,7 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bq1-09",
-            question: "Explain, in terms of the random movement of particles, why diffusion results in a net movement from high to low concentration even though individual particles move in all directions. (4 marks)",
+            question: "Explain, in terms of the random movement of particles, why diffusion results in a net movement from high to low concentration even though individual particles move in all directions, and why the net movement stops once the concentrations are equal. (4 marks)",
             marks: 4,
             modelAnswer:
               "All the particles are moving randomly in all directions because of their kinetic energy. On the side with the higher concentration there are more particles, so at any moment more particles happen to be moving across toward the lower-concentration side than the other way. This means the number crossing from high to low is greater than the number crossing from low to high, giving a net movement from high to low concentration. As the concentrations become equal, the numbers crossing each way become equal too, so at equilibrium there is no further net movement, although random movement continues.",
@@ -1493,12 +1503,12 @@ export const bioTransportCell: Topic = {
             question: "A student claims that 'water always moves from a dilute solution to a concentrated solution.' Explain why this statement is broadly correct but should be expressed more precisely using the idea of water potential. (4 marks)",
             marks: 4,
             modelAnswer:
-              "The statement is broadly correct because a dilute solution has fewer solute molecules, so it has a higher water potential, while a concentrated solution has more solute and a lower water potential. Water moves by osmosis from the dilute solution (higher water potential) to the concentrated solution (lower water potential). However, the precise driving factor is the difference in water potential, not the concentration of solute itself. Stating it as 'from higher water potential to lower water potential' is more accurate, because in living cells pressure (such as turgor pressure in plant cells) can also affect water potential, so a more dilute solution does not always have to gain water.",
+              "The statement is broadly correct because a dilute solution has fewer solute molecules, so it has a higher water potential, while a concentrated solution has more solute and a lower water potential. Water moves by osmosis from the dilute solution (higher water potential) to the concentrated solution (lower water potential). However, the precise driving factor is the difference in water potential, not the concentration of solute itself. Stating it as 'from higher water potential to lower water potential' is more accurate, because in living cells pressure (such as turgor pressure in plant cells) can also affect water potential. For example, a fully turgid cell in pure water takes in no more water, even though its contents are more concentrated than the water outside.",
             markScheme: [
               "Dilute solution has higher water potential; concentrated solution has lower water potential (1 mark)",
               "Water moves from dilute (high WP) to concentrated (low WP) by osmosis (1 mark)",
               "The precise driving factor is the water potential gradient, not solute concentration alone (1 mark)",
-              "Other factors (e.g. pressure / turgor) can also affect water potential, so 'water potential' is the accurate term (1 mark)",
+              "Pressure (turgor) can also affect water potential / only the NET movement of water goes this way, as molecules cross in both directions / a partially permeable membrane is needed (1 mark)",
             ],
             commonError: "Insisting concentration alone determines water movement and ignoring that pressure also contributes to water potential.",
             guideRef: "Osmosis",
@@ -1639,7 +1649,7 @@ export const bioTransportCell: Topic = {
               "In the most dilute solutions, the water potential outside is higher than inside the cells, so water enters by osmosis and the cells become turgid. As the salt concentration increases, the water potential of the solution falls. At one particular concentration the water potential of the solution equals that of the cells (isotonic), so there is no net movement of water and the cells stay roughly the same. In solutions more concentrated than this, the water potential outside is lower than inside, so water leaves the cells by osmosis. The cells lose turgor and become flaccid, and in the most concentrated solutions the membrane pulls away from the cell wall — the cells become plasmolysed.",
             markScheme: [
               "Dilute solutions: water enters by osmosis → cells turgid (1 mark)",
-              "Reason: water potential of solution higher than cells (1 mark)",
+              "Reason: water potential of solution higher than cells / solution more dilute than the cell contents (1 mark)",
               "At one concentration: no net movement (isotonic / WP equal) (1 mark)",
               "Concentrated solutions: water leaves by osmosis → cells flaccid (1 mark)",
               "Most concentrated: membrane pulls from wall = plasmolysis (1 mark)",
@@ -1662,10 +1672,10 @@ export const bioTransportCell: Topic = {
             modelAnswer:
               "Isotonic fluid has the same water potential as the cytoplasm of blood cells, so there is no net movement of water into or out of the cells by osmosis, and the cells keep their normal shape and function. If pure water were used, it would have a higher water potential than the cells, so water would enter the red blood cells by osmosis and they could swell and burst (haemolysis). If a very concentrated salt solution were used, it would have a lower water potential than the cells, so water would leave the cells by osmosis and they would shrink and become crenated. Both extremes damage the cells, so an isotonic solution is used.",
             markScheme: [
-              "Isotonic = same water potential as cells → no net osmosis / cells unchanged (1 mark)",
-              "Pure water: higher WP → water enters → cells swell/burst (haemolysis) (1 mark)",
+              "Isotonic = same water potential as the blood cells (1 mark)",
+              "So there is no net movement of water by osmosis / the cells keep their normal shape (1 mark)",
+              "Pure water: higher WP / more dilute than the cells → water enters → cells swell/burst (haemolysis) (1 mark)",
               "Concentrated solution: lower WP → water leaves → cells shrink (crenation) (1 mark)",
-              "Both extremes damage cells, so isotonic is safest (1 mark)",
             ],
             commonError: "Only explaining one of the two harmful extremes; the question asks why neither pure water nor concentrated salt is suitable.",
             guideRef: "Osmosis in Plant and Animal Cells",
@@ -1750,7 +1760,7 @@ export const bioTransportCell: Topic = {
               "Carrier proteins in the cell membrane bind specific molecules or ions and move them across the membrane against the gradient. Mitochondria carry out aerobic respiration to produce the ATP that provides the energy for the carrier proteins to work.",
             markScheme: [
               "Carrier proteins — move/pump the molecules across the membrane (1 mark)",
-              "Mitochondria — produce ATP/energy by respiration (1 mark)",
+              "Mitochondria — make ATP / release energy by respiration (1 mark)",
             ],
             commonError: "Naming the components but not stating their roles.",
             guideRef: "Active Transport",
@@ -1936,12 +1946,12 @@ export const bioTransportCell: Topic = {
             question: "An organism has a body that is long and flattened rather than a compact ball. Suggest and explain how this body shape could help the exchange of substances by diffusion. (4 marks)",
             marks: 4,
             modelAnswer:
-              "A long, flattened shape gives the organism a larger surface area compared with its volume than a compact, ball-shaped body of the same volume would have — that is, a higher surface-area-to-volume ratio. A flattened body also means that no inner cell is very far from the surface, so the diffusion distance to the centre is short. Together, the larger surface area and shorter diffusion distance mean that oxygen and nutrients can diffuse in, and waste can diffuse out, fast enough to supply all the cells. This is why some small flat organisms (for example flatworms) can rely on diffusion without specialised exchange or transport systems.",
+              "A long, flattened shape gives the organism a larger surface area compared with its volume than a compact, ball-shaped body of the same volume would have — that is, a higher surface-area-to-volume ratio, so more particles can cross the surface at the same time. A flattened body also means that no inner cell is very far from the surface, so the diffusion distance to the centre is short. Together, the larger surface area and shorter diffusion distance mean that oxygen and nutrients can diffuse in, and waste can diffuse out, fast enough to supply all the cells. This is why some small flat organisms (for example flatworms) can rely on diffusion without specialised exchange or transport systems.",
             markScheme: [
               "Flattened/long shape gives larger surface area relative to volume / higher SA:V (1 mark)",
+              "So more particles can cross the surface at the same time / faster diffusion (1 mark)",
               "Shorter diffusion distance to inner cells (1 mark)",
-              "So substances diffuse in/out fast enough to supply all cells (1 mark)",
-              "Example/conclusion: such organisms can rely on diffusion without transport systems (1 mark)",
+              "So diffusion alone can supply all the cells / remove their waste fast enough, without a transport system (1 mark)",
             ],
             commonError: "Mentioning surface area but not the equally important short diffusion distance.",
             guideRef: "Surface Area to Volume Ratio",
@@ -2034,14 +2044,14 @@ export const bioTransportCell: Topic = {
             question: "Describe how you would carry out an experiment using potato cylinders to find the concentration of sucrose solution that is isotonic with potato tissue. Include the key variables you would control. (6 marks)",
             marks: 6,
             modelAnswer:
-              "Cut several potato cylinders of equal size using a cork borer, and trim them to the same length. Blot them dry and measure the initial mass of each. Prepare a range of sucrose solutions of different known concentrations (for example 0.0, 0.2, 0.4, 0.6, 0.8 and 1.0 mol/dm³) and place one cylinder in each. Leave them for the same fixed time (for example 30 minutes) at the same temperature. Remove the cylinders, blot them dry in the same way, and measure the final mass of each. Calculate the percentage change in mass for each cylinder using (final − initial) ÷ initial × 100. Plot percentage change in mass against sucrose concentration and read off the concentration where the line crosses zero change — this is the isotonic concentration. Controlled variables include: temperature, time in solution, volume of solution, and the size/surface area of the cylinders, so that the only variable changing is the sucrose concentration.",
+              "Cut several potato cylinders of equal size from the same potato using a cork borer, and trim them to the same length. Blot them dry and measure the initial mass of each. Prepare a range of sucrose solutions of different known concentrations (for example 0.0, 0.2, 0.4, 0.6, 0.8 and 1.0 mol/dm³) and place several cylinders in each, so that you can calculate a mean. Leave them for the same fixed time (for example 30 minutes) at the same temperature. Remove the cylinders, blot them dry in the same way, and measure the final mass of each. Calculate the percentage change in mass for each cylinder using (final − initial) ÷ initial × 100. Plot the mean percentage change in mass against sucrose concentration and read off the concentration where the line crosses zero change — this is the isotonic concentration. Controlled variables include: temperature, time in solution, volume of solution, and the size/surface area of the cylinders, so that the only variable changing is the sucrose concentration.",
             markScheme: [
               "Cut equal-sized potato cylinders / measure initial mass (1 mark)",
               "Place in a range of sucrose concentrations (1 mark)",
               "Leave for a set time, then blot and measure final mass (1 mark)",
               "Calculate percentage change in mass for each (1 mark)",
               "Plot graph and find concentration at zero change / isotonic point (1 mark)",
-              "Control variables: temperature, time, volume, cylinder size (any two) (1 mark)",
+              "Control variables, e.g. temperature, time, volume of solution, cylinder size, same potato (any two) (1 mark)",
             ],
             commonError: "Forgetting to blot the cylinders dry before weighing (surface water adds mass) or not measuring an initial mass.",
             guideRef: "Osmosis Experiments: Potato and Visking Tubing",
@@ -2086,7 +2096,7 @@ export const bioTransportCell: Topic = {
               "1 cm cube is fastest (1 mark)",
               "It has the highest SA:V ratio (e.g. 6 vs 3 vs 2) (1 mark)",
               "Shortest diffusion distance from surface to centre (1 mark)",
-              "So acid penetrates the whole cube fastest → changes colour throughout first (1 mark)",
+              "So there is a large surface area for the acid to enter relative to the cube's volume / faster diffusion into the cube (1 mark)",
             ],
             commonError: "Citing surface area alone and ignoring the shorter diffusion distance for the small cube.",
             guideRef: "Surface Area to Volume Ratio",
@@ -2138,7 +2148,7 @@ export const bioTransportCell: Topic = {
             question: "A drop of ink is added to a beaker of hot water and a beaker of cold water at the same time. Describe and explain the difference you would expect to see, and identify the variable being investigated. (4 marks)",
             marks: 4,
             modelAnswer:
-              "The ink would spread out and colour the hot water evenly more quickly than the cold water. This is because at the higher temperature the water particles and ink particles have more kinetic energy, so they move faster and more randomly. Faster particle movement means the ink diffuses from its high concentration to the lower-concentration regions of water more quickly, so the colour becomes uniform sooner. The variable being investigated is temperature, and its effect on the rate of diffusion.",
+              "The ink would spread out and colour the hot water evenly more quickly than the cold water. This is because at the higher temperature the water particles and ink particles have more kinetic energy, so they move faster. Faster particle movement means the ink diffuses from its high concentration to the lower-concentration regions of water more quickly, so the colour becomes uniform sooner. The variable being investigated is temperature, and its effect on the rate of diffusion.",
             markScheme: [
               "Ink spreads/colours the hot water faster than the cold water (1 mark)",
               "At higher temperature particles have more kinetic energy / move faster (1 mark)",
@@ -2181,7 +2191,7 @@ export const bioTransportCell: Topic = {
           },
           {
             id: "bio-transport-cell-bq4-10",
-            question: "A student says: 'Both osmosis and active transport move things across membranes, so they are basically the same.' Evaluate this statement, giving at least three points of difference. (5 marks)",
+            question: "A student says: 'Both osmosis and active transport move things across membranes, so they are basically the same.' Evaluate this statement, giving at least four points of difference. (5 marks)",
             marks: 5,
             modelAnswer:
               "The statement is incorrect: although osmosis and active transport both move substances across a cell membrane, they differ in several important ways. First, osmosis moves only water molecules, whereas active transport moves dissolved molecules or ions such as glucose and mineral ions. Second, osmosis is passive and needs no energy from the cell, moving water down a water potential gradient, whereas active transport requires energy in the form of ATP from respiration. Third, osmosis moves water from a higher to a lower water potential (down the gradient), whereas active transport moves substances against their concentration gradient, from a lower to a higher concentration. In addition, active transport requires carrier proteins, while osmosis does not. So the two processes are clearly different despite both involving membranes.",

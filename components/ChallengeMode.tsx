@@ -213,7 +213,7 @@ function QaChallenge({
   const totalMarks = q.marks && q.marks >= 1 ? q.marks : q.markScheme.length;
   const fallbackGrade =
     revealed && !aiResult && answerText.trim()
-      ? gradeAnswer(answerText.trim(), q.markScheme, q.question, q.modelAnswer)
+      ? gradeAnswer(answerText.trim(), q.markScheme, q.question, q.modelAnswer, q.marks)
       : null;
 
   const overLimit = answerText.length > MAX_STUDENT_ANSWER_CHARS;
@@ -249,7 +249,7 @@ function QaChallenge({
       return;
     }
 
-    const grade = gradeAnswer(trimmed, q.markScheme, q.question, q.modelAnswer);
+    const grade = gradeAnswer(trimmed, q.markScheme, q.question, q.modelAnswer, q.marks);
     const note =
       res.code === "rate_limited"
         ? "Marked automatically by keywords (daily AI marking limit reached)."

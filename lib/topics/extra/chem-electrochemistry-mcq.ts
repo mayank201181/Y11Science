@@ -98,7 +98,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "At the high operating temperature (~950 °C), oxygen gas released at the anodes (2O2- → O₂ + 4e-) reacts with the hot carbon (graphite) blocks, burning them away as carbon dioxide: C + O₂ → CO₂. This steadily shrinks the anodes and is a major running cost. Students often mistakenly think the high temperature melts graphite or that cryolite dissolves the carbon.",
+      "At the high operating temperature (~950 °C), oxygen gas released at the anodes (2O²⁻ → O₂ + 4e⁻) reacts with the hot carbon (graphite) blocks, burning them away as carbon dioxide: C + O₂ → CO₂. This steadily shrinks the anodes and is a major running cost. Students often mistakenly think the high temperature melts graphite or that cryolite dissolves the carbon.",
     difficulty: "core",
     hints: [
       "Which gas is produced at the positive carbon anodes during aluminium extraction?",
@@ -119,13 +119,13 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "In the industrial cell, the carbon lining of the tank acts as the negative cathode, while carbon blocks dipped in from above are the positive anodes. Al3+ ions are reduced at the cathode lining (Al3+ + 3e- → Al), and molten aluminium sinks to the bottom of the cell where it is periodically tapped off. A frequent trap is swapping the cell lining and the suspended blocks.",
+      "In the industrial cell, the carbon lining of the tank acts as the negative cathode, while carbon blocks dipped in from above are the positive anodes. Al³⁺ ions are reduced at the cathode lining (Al³⁺ + 3e⁻ → Al), and molten aluminium sinks to the bottom of the cell where it is periodically tapped off. A frequent trap is swapping the cell lining and the suspended blocks.",
     difficulty: "core",
     hints: [
-      "Aluminium ions are positive (Al3+), so they are discharged at which electrode?",
+      "Aluminium ions are positive (Al³⁺), so they are discharged at which electrode?",
       "Recall which part of the aluminium cell is the cathode and whether molten Al sinks or floats.",
     ],
-    strategy: "Match Al3+ reduction to the cathode lining and collection at the base of the cell",
+    strategy: "Match Al³⁺ reduction to the cathode lining and collection at the base of the cell",
     guideRef: "Electrolysis of Molten Compounds",
   },
   {
@@ -140,7 +140,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Because potassium iodide is molten, only K+ and I- ions are present (no water, so neither hydrogen nor oxygen can form). Positive K+ ions are reduced at the cathode to potassium metal (K+ + e- → K), and negative I- ions are oxidised at the anode to iodine (2I- → I₂ + 2e-). A classic trap is applying the aqueous reactivity rule and wrongly predicting hydrogen for a molten salt.",
+      "Because potassium iodide is molten, only K⁺ and I⁻ ions are present (no water, so neither hydrogen nor oxygen can form). Positive K⁺ ions are reduced at the cathode to potassium metal (K⁺ + e⁻ → K), and negative I⁻ ions are oxidised at the anode to iodine (2I⁻ → I₂ + 2e⁻). A classic trap is applying the aqueous reactivity rule and wrongly predicting hydrogen for a molten salt.",
     difficulty: "core",
     hints: [
       "Check the state of the compound carefully: is any water present in molten KI?",
@@ -182,7 +182,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Electrode X is the positive anode, where bromide ions lose electrons (2Br- → Br₂ + 2e-). Those released electrons travel out of electrode X, through the external wire and d.c. battery, and into negative cathode Y, where Na+ ions gain them (Na+ + e- → Na). Common traps are reversing the direction by confusing electrons with conventional current, or stating that electrons flow through the molten salt.",
+      "Electrode X is the positive anode, where bromide ions lose electrons (2Br⁻ → Br₂ + 2e⁻). Those released electrons travel out of electrode X, through the external wire and d.c. battery, and into negative cathode Y, where Na⁺ ions gain them (Na⁺ + e⁻ → Na). Common traps are reversing the direction by confusing electrons with conventional current, or stating that electrons flow through the molten salt.",
     difficulty: "challenge",
     hints: [
       "Which electrode is the site where ions LOSE electrons (anode), and which is where ions GAIN electrons (cathode)?",
@@ -196,19 +196,19 @@ const p1Extra: MCQ[] = [
     question:
       "Molten lithium oxide (Li₂O) is electrolysed using inert electrodes. Which pair of half-equations correctly represents the reactions at the cathode and the anode?",
     options: [
-      "Cathode: 2O2- → O₂ + 4e-; Anode: Li+ + e- → Li",
-      "Cathode: Li → Li+ + e-; Anode: O₂ + 4e- → 2O2-",
-      "Cathode: Li2+ + 2e- → Li; Anode: 2O- → O₂ + 2e-",
-      "Cathode: Li+ + e- → Li; Anode: 2O2- → O₂ + 4e-",
+      "Cathode: 2O²⁻ → O₂ + 4e⁻; Anode: Li⁺ + e⁻ → Li",
+      "Cathode: Li → Li⁺ + e⁻; Anode: O₂ + 4e⁻ → 2O²⁻",
+      "Cathode: Li²⁺ + 2e⁻ → Li; Anode: 2O⁻ → O₂ + 2e⁻",
+      "Cathode: Li⁺ + e⁻ → Li; Anode: 2O²⁻ → O₂ + 4e⁻",
     ],
     answerIndex: 3,
     explanation:
-      "From the formula Li₂O, two lithium ions balance one oxide ion, so the ions are Li+ and O2-. At the cathode, Li+ is reduced (Li+ + e- → Li); at the anode, O2- is oxidised to diatomic oxygen (2O2- → O₂ + 4e-). A frequent trap is misreading the subscript '2' in Li₂O as the charge on lithium (writing Li2+ and O-), or swapping the cathode and anode reactions.",
+      "From the formula Li₂O, two lithium ions balance one oxide ion, so the ions are Li⁺ and O²⁻. At the cathode, Li⁺ is reduced (Li⁺ + e⁻ → Li); at the anode, O²⁻ is oxidised to diatomic oxygen (2O²⁻ → O₂ + 4e⁻). A frequent trap is misreading the subscript '2' in Li₂O as the charge on lithium (writing Li²⁺ and O⁻), or swapping the cathode and anode reactions.",
     difficulty: "challenge",
     hints: [
       "Deduce the charges on lithium (Group 1) and oxygen (Group 6) ions from Li₂O.",
       "Cathode = reduction (electrons on the left); anode = oxidation (electrons on the right).",
-      "Remember that oxygen gas is diatomic (O₂), so two O2- ions must lose 4 electrons in total.",
+      "Remember that oxygen gas is diatomic (O₂), so two O²⁻ ions must lose 4 electrons in total.",
     ],
     strategy: "Deduce ion charges first, then assign reduction to cathode and oxidation to anode",
     guideRef: "Electrolysis of Molten Compounds",
@@ -228,7 +228,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "At the cathode in aqueous electrolysis, a metal is deposited only if it is less reactive than hydrogen. Silver is below hydrogen in the reactivity series, so Ag+ is reduced to silver metal (Ag+ + e- → Ag). Sodium, magnesium, and potassium are all more reactive than hydrogen, so H₂ gas is evolved instead. Students often forget that a metal is deposited from solution only if it is below hydrogen.",
+      "At the cathode in aqueous electrolysis, a metal is deposited only if it is less reactive than hydrogen. Silver is below hydrogen in the reactivity series, so Ag⁺ is reduced to silver metal (Ag⁺ + e⁻ → Ag). Sodium, magnesium, and potassium are all more reactive than hydrogen, so H₂ gas is evolved instead. Students often forget that a metal is deposited from solution only if it is below hydrogen.",
     difficulty: "warmup",
     hints: [
       "Recall the cathode rule for aqueous solutions: compare each metal's reactivity with hydrogen.",
@@ -249,7 +249,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "When the anode is made of the same metal as the cation in solution (such as a copper anode in copper(II) sulfate solution), it acts as an active electrode and dissolves (e.g. Cu → Cu2+ + 2e-) instead of hydroxide or halide ions being oxidised. Graphite and platinum are inert electrodes, and connecting to the negative terminal makes an electrode a cathode, not an anode.",
+      "When the anode is made of the same metal as the cation in solution (such as a copper anode in copper(II) sulfate solution), it acts as an active electrode and dissolves (e.g. Cu → Cu²⁺ + 2e⁻) instead of hydroxide or halide ions being oxidised. Graphite and platinum are inert electrodes, and connecting to the negative terminal makes an electrode a cathode, not an anode.",
     difficulty: "warmup",
     hints: [
       "Compare inert electrodes (graphite, platinum) with active metal electrodes.",
@@ -270,11 +270,11 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "The ions present are Cu2+, Cl-, H+, and OH-. At the cathode, copper is less reactive than hydrogen, so copper metal is deposited (Cu2+ + 2e- → Cu). At the anode, chloride is a concentrated halide, so chlorine gas is evolved (2Cl- → Cl₂ + 2e-). Common traps are forgetting that Cu lies below hydrogen or forgetting that concentrated Cl- outcompetes OH-.",
+      "The ions present are Cu²⁺, Cl⁻, H⁺, and OH⁻. At the cathode, copper is less reactive than hydrogen, so copper metal is deposited (Cu²⁺ + 2e⁻ → Cu). At the anode, chloride is a concentrated halide, so chlorine gas is evolved (2Cl⁻ → Cl₂ + 2e⁻). Common traps are forgetting that Cu lies below hydrogen or forgetting that concentrated Cl⁻ outcompetes OH⁻.",
     difficulty: "core",
     hints: [
-      "List all four ions present: Cu2+, Cl-, H+, and OH-.",
-      "Apply the cathode reactivity rule to Cu2+ vs H+, and the anode halide concentration rule to Cl- vs OH-.",
+      "List all four ions present: Cu²⁺, Cl⁻, H⁺, and OH⁻.",
+      "Apply the cathode reactivity rule to Cu²⁺ vs H⁺, and the anode halide concentration rule to Cl⁻ vs OH⁻.",
     ],
     strategy: "Apply cathode reactivity rule and anode halide rule independently",
     guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
@@ -291,7 +291,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "At the cathode, discharge depends on reactivity relative to hydrogen, so Cu2+ still wins over H+ and copper metal is deposited. At the anode, concentration is the key variable: in very dilute chloride solution, OH- ions outcompete Cl- ions so oxygen (4OH- → O₂ + 2H₂O + 4e-) replaces chlorine. A common error is assuming dilution switches the cathode product as well.",
+      "At the cathode, discharge depends on reactivity relative to hydrogen, so Cu²⁺ still wins over H⁺ and copper metal is deposited. At the anode, concentration is the key variable: in very dilute chloride solution, OH⁻ ions outcompete Cl⁻ ions so oxygen (4OH⁻ → O₂ + 2H₂O + 4e⁻) replaces chlorine. A common error is assuming dilution switches the cathode product as well.",
     difficulty: "core",
     hints: [
       "Which electrode's product is affected by halide concentration — the cathode or the anode?",
@@ -307,12 +307,12 @@ const p2Extra: MCQ[] = [
     options: [
       "Aluminium sulfate is completely insoluble in water and forms no mobile ions.",
       "Sulfate ions react with aluminium ions before they can reach the cathode.",
-      "Aluminium is more reactive than hydrogen, so H+ ions are reduced to H₂ instead.",
+      "Aluminium is more reactive than hydrogen, so H⁺ ions are reduced to H₂ instead.",
       "Aluminium ions are negatively charged and move toward the positive anode instead.",
     ],
     answerIndex: 2,
     explanation:
-      "In aqueous solution, H+ ions from water compete with Al3+ ions at the cathode. Because aluminium is much more reactive than hydrogen, Al3+ ions strongly 'prefer' to remain in solution and H+ is reduced to hydrogen gas (2H+ + 2e- → H₂) instead — which is why aluminium must be extracted from molten Al₂O₃. A common trap is blaming insolubility or ion attraction rather than cathode selectivity.",
+      "In aqueous solution, H⁺ ions from water compete with Al³⁺ ions at the cathode. Because aluminium is much more reactive than hydrogen, Al³⁺ ions strongly 'prefer' to remain in solution and H⁺ is reduced to hydrogen gas (2H⁺ + 2e⁻ → H₂) instead — which is why aluminium must be extracted from molten Al₂O₃. A common trap is blaming insolubility or ion attraction rather than cathode selectivity.",
     difficulty: "core",
     hints: [
       "Which two positive ions compete at the cathode in aqueous Al₂(SO₄)₃?",
@@ -328,15 +328,15 @@ const p2Extra: MCQ[] = [
     options: [
       "Sodium metal forms at the cathode and then dissolves quietly into the water.",
       "Chlorine gas dissolves at the anode to produce an alkaline solution of bleach.",
-      "Extra OH- ions are released from the carbon electrodes into the electrolyte.",
-      "H+ and Cl- ions are discharged, leaving an excess of Na+ and OH- ions in solution.",
+      "Extra OH⁻ ions are released from the carbon electrodes into the electrolyte.",
+      "H⁺ and Cl⁻ ions are discharged, leaving an excess of Na⁺ and OH⁻ ions in solution.",
     ],
     answerIndex: 3,
     explanation:
-      "In concentrated brine, H+ ions are removed at the cathode as H₂ and Cl- ions are removed at the anode as Cl₂. The ions left behind in solution are Na+ and OH-, which form alkaline sodium hydroxide (NaOH) solution. A frequent misconception is claiming that sodium metal forms at the cathode first and reacts with water.",
+      "In concentrated brine, H⁺ ions are removed at the cathode as H₂ and Cl⁻ ions are removed at the anode as Cl₂. The ions left behind in solution are Na⁺ and OH⁻, which form alkaline sodium hydroxide (NaOH) solution. A frequent misconception is claiming that sodium metal forms at the cathode first and reacts with water.",
     difficulty: "core",
     hints: [
-      "List the four ions initially in brine: Na+, Cl-, H+, and OH-.",
+      "List the four ions initially in brine: Na⁺, Cl⁻, H⁺, and OH⁻.",
       "Cross out the two ions discharged as gases at the electrodes — which two ions remain in solution?",
     ],
     strategy: "Cross off discharged ions from the initial ion list to identify the remaining solution",
@@ -354,11 +354,11 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Calcium is more reactive than hydrogen, so H₂ forms at the cathode; nitrate is not a halide, so OH- is discharged to give O₂ at the anode. Because only water is decomposed while Ca2+ and NO₃- remain behind, the volume of water decreases and the calcium nitrate solution becomes more concentrated. Students often wrongly predict NO₂ from nitrate ions or think gas loss dilutes the salt.",
+      "Calcium is more reactive than hydrogen, so H₂ forms at the cathode; nitrate is not a halide, so OH⁻ is discharged to give O₂ at the anode. Because only water is decomposed while Ca²⁺ and NO₃⁻ remain behind, the volume of water decreases and the calcium nitrate solution becomes more concentrated. Students often wrongly predict NO₂ from nitrate ions or think gas loss dilutes the salt.",
     difficulty: "core",
     hints: [
-      "Check Ca vs H at the cathode, and check whether NO₃- is a halide at the anode.",
-      "If water is gradually turned into H₂ and O₂ while Ca2+ and NO₃- stay in the beaker, what happens to the concentration?",
+      "Check Ca vs H at the cathode, and check whether NO₃⁻ is a halide at the anode.",
+      "If water is gradually turned into H₂ and O₂ while Ca²⁺ and NO₃⁻ stay in the beaker, what happens to the concentration?",
     ],
     strategy: "Identify net electrolysis of water → water is removed → remaining salt becomes more concentrated",
     guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
@@ -375,7 +375,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "In (1) molten NaCl, only Na+ and Cl- are present, giving Na at the cathode and Cl₂ at the anode. In (2) concentrated NaCl(aq), H₂ forms at the cathode and concentrated Cl- gives Cl₂ at the anode. In (3) very dilute NaCl(aq), H₂ forms at the cathode and OH- gives O₂ at the anode. Thus Cl₂ forms in (1) and (2), while H₂ forms in (2) and (3). A common trap is missing Cl₂ in molten NaCl or predicting Cl₂ in very dilute NaCl.",
+      "In (1) molten NaCl, only Na⁺ and Cl⁻ are present, giving Na at the cathode and Cl₂ at the anode. In (2) concentrated NaCl(aq), H₂ forms at the cathode and concentrated Cl⁻ gives Cl₂ at the anode. In (3) very dilute NaCl(aq), H₂ forms at the cathode and OH⁻ gives O₂ at the anode. Thus Cl₂ forms in (1) and (2), while H₂ forms in (2) and (3). A common trap is missing Cl₂ in molten NaCl or predicting Cl₂ in very dilute NaCl.",
     difficulty: "challenge",
     hints: [
       "Work out the cathode and anode products for each of the three cells separately.",
@@ -389,20 +389,20 @@ const p2Extra: MCQ[] = [
     question:
       "Aqueous copper(II) sulfate is electrolysed for a long period using inert carbon electrodes. Besides the blue colour fading, how does the pH of the solution change and why?",
     options: [
-      "The pH increases because Cu2+ ions and H+ ions are both removed at the cathode.",
-      "The pH decreases because Cu2+ and OH- are discharged, leaving H+ and SO₄2- ions.",
-      "The pH stays at 7 because water is decomposed into equal amounts of H+ and OH-.",
+      "The pH increases because Cu²⁺ ions and H⁺ ions are both removed at the cathode.",
+      "The pH decreases because Cu²⁺ and OH⁻ are discharged, leaving H⁺ and SO₄²⁻ ions.",
+      "The pH stays at 7 because water is decomposed into equal amounts of H⁺ and OH⁻.",
       "The pH increases because sulfate ions are oxidised at the anode to form alkali.",
     ],
     answerIndex: 1,
     explanation:
-      "With inert electrodes, Cu2+ is removed at the cathode (Cu2+ + 2e- → Cu) and OH- is removed at the anode (4OH- → O₂ + 2H₂O + 4e-). The remaining ions in solution are H+ and SO₄2- (effectively sulfuric acid), so the solution becomes more acidic and its pH decreases. A common trap is confusing this with brine electrolysis, where the solution turns alkaline instead.",
+      "With inert electrodes, Cu²⁺ is removed at the cathode (Cu²⁺ + 2e⁻ → Cu) and OH⁻ is removed at the anode (4OH⁻ → O₂ + 2H₂O + 4e⁻). The remaining ions in solution are H⁺ and SO₄²⁻ (effectively sulfuric acid), so the solution becomes more acidic and its pH decreases. A common trap is confusing this with brine electrolysis, where the solution turns alkaline instead.",
     difficulty: "challenge",
     hints: [
-      "Start with all four ions in CuSO₄(aq): Cu2+, SO₄2-, H+, and OH-.",
+      "Start with all four ions in CuSO₄(aq): Cu²⁺, SO₄²⁻, H⁺, and OH⁻.",
       "Identify which two ions are discharged at the inert electrodes, and inspect the acidity of the two ions left behind.",
     ],
-    strategy: "Remove the discharged ions (Cu2+ and OH-) to see the remaining acid (H+ and SO₄2-)",
+    strategy: "Remove the discharged ions (Cu²⁺ and OH⁻) to see the remaining acid (H⁺ and SO₄²⁻)",
     guideRef: "Worked Examples — Aqueous Electrolysis",
   },
   {
@@ -413,11 +413,11 @@ const p2Extra: MCQ[] = [
       "Both anodes release oxygen gas because nitrate ions are never discharged from solution.",
       "The carbon anode dissolves to form CO₂, while the silver anode releases oxygen gas.",
       "Both anodes deposit shiny silver metal because silver is less reactive than hydrogen.",
-      "The carbon anode releases oxygen gas, while the silver anode dissolves to form Ag+ ions.",
+      "The carbon anode releases oxygen gas, while the silver anode dissolves to form Ag⁺ ions.",
     ],
     answerIndex: 3,
     explanation:
-      "Carbon is an inert electrode and nitrate is not a halide, so with carbon electrodes OH- is oxidised to oxygen at the anode (4OH- → O₂ + 2H₂O + 4e-). A silver anode matches the Ag+ cation in solution, so it is an active electrode and dissolves instead (Ag → Ag+ + e-). Students often forget to check whether the anode is inert or active before applying the aqueous anion rules.",
+      "Carbon is an inert electrode and nitrate is not a halide, so with carbon electrodes OH⁻ is oxidised to oxygen at the anode (4OH⁻ → O₂ + 2H₂O + 4e⁻). A silver anode matches the Ag⁺ cation in solution, so it is an active electrode and dissolves instead (Ag → Ag⁺ + e⁻). Students often forget to check whether the anode is inert or active before applying the aqueous anion rules.",
     difficulty: "challenge",
     hints: [
       "First decide which anode is inert and which anode is active (same metal as the cation in solution).",
@@ -462,10 +462,10 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "In dilute sulfuric acid, hydrogen (X) forms at the cathode (2H+ + 2e- → H₂) and gives a squeaky pop with a lit splint; oxygen (Y) forms at the anode (4OH- → O₂ + 2H₂O + 4e-) and relights a glowing splint. Two classic student traps are swapping the cathode and anode gases or confusing 'lit splint' (H₂) with 'glowing splint' (O₂).",
+      "In dilute sulfuric acid, hydrogen (X) forms at the cathode (2H⁺ + 2e⁻ → H₂) and gives a squeaky pop with a lit splint; oxygen (Y) forms at the anode (4OH⁻ → O₂ + 2H₂O + 4e⁻) and relights a glowing splint. Two classic student traps are swapping the cathode and anode gases or confusing 'lit splint' (H₂) with 'glowing splint' (O₂).",
     difficulty: "warmup",
     hints: [
-      "Name the gas formed at the cathode (from H+) and the gas formed at the anode (from OH-).",
+      "Name the gas formed at the cathode (from H⁺) and the gas formed at the anode (from OH⁻).",
       "Match hydrogen to the lit-splint test and oxygen to the glowing-splint test.",
     ],
     strategy: "Identify cathode/anode gases first, then pair each with its splint test",
@@ -476,20 +476,20 @@ const p3Extra: MCQ[] = [
     question:
       "Which ionic half-equation is balanced for both atoms and charge for the discharge of oxide ions at the anode in molten aluminium oxide?",
     options: [
-      "2O2- → O₂ + 2e-",
-      "2O2- → O₂ + 4e-",
-      "O2- → O₂ + 2e-",
-      "2O2- + 4e- → O₂",
+      "2O²⁻ → O₂ + 2e⁻",
+      "2O²⁻ → O₂ + 4e⁻",
+      "O²⁻ → O₂ + 2e⁻",
+      "2O²⁻ + 4e⁻ → O₂",
     ],
     answerIndex: 1,
     explanation:
-      "Oxygen gas is diatomic (O₂), so two O2- ions are needed. Each O2- ion loses 2 electrons to become neutral, giving 4 electrons released on the right: 2O2- → O₂ + 4e- (atoms: 2 O each side; charge: 4- each side). The most frequent trap is writing '2O2- → O₂ + 2e-', forgetting to double the electron count when doubling the oxide ion.",
+      "Oxygen gas is diatomic (O₂), so two O²⁻ ions are needed. Each O²⁻ ion loses 2 electrons to become neutral, giving 4 electrons released on the right: 2O²⁻ → O₂ + 4e⁻ (atoms: 2 O each side; charge: 4- each side). The most frequent trap is writing '2O²⁻ → O₂ + 2e⁻', forgetting to double the electron count when doubling the oxide ion.",
     difficulty: "core",
     hints: [
-      "Oxygen is diatomic (O₂), so start with 2O2- on the left.",
-      "Calculate the total charge on 2O2- and place electrons on the right to balance that charge.",
+      "Oxygen is diatomic (O₂), so start with 2O²⁻ on the left.",
+      "Calculate the total charge on 2O²⁻ and place electrons on the right to balance that charge.",
     ],
-    strategy: "Balance atoms first (2O2- → O₂), then match total charge with electrons (4e-)",
+    strategy: "Balance atoms first (2O²⁻ → O₂), then match total charge with electrons (4e⁻)",
     guideRef: "Writing Ionic Half-Equations",
   },
   {
@@ -497,18 +497,18 @@ const p3Extra: MCQ[] = [
     question:
       "A student writes four electrode half-equations. Which half-equation is balanced for atoms, yet INCORRECT because the total electrical charge does not balance?",
     options: [
-      "Al3+ + 3e- → Al",
-      "2I- → I₂ + 2e-",
-      "Fe3+ + 2e- → Fe",
-      "Cu → Cu2+ + 2e-",
+      "Al³⁺ + 3e⁻ → Al",
+      "2I⁻ → I₂ + 2e⁻",
+      "Fe³⁺ + 2e⁻ → Fe",
+      "Cu → Cu²⁺ + 2e⁻",
     ],
     answerIndex: 2,
     explanation:
-      "In 'Fe3+ + 2e- → Fe', there is 1 Fe atom on each side, but the total charge on the left is (+3) + 2(-1) = +1 whereas the right side is 0 — it needs 3e- (Fe3+ + 3e- → Fe). All three other half-equations have identical total charge on both sides (0 = 0 for Al, 2- = 2- for I₂, and 0 = 0 for Cu). A common trap is glancing only at atom counts and skipping the charge check.",
+      "In 'Fe³⁺ + 2e⁻ → Fe', there is 1 Fe atom on each side, but the total charge on the left is (+3) + 2(-1) = +1 whereas the right side is 0 — it needs 3e⁻ (Fe³⁺ + 3e⁻ → Fe). All three other half-equations have identical total charge on both sides (0 = 0 for Al, 2- = 2- for I₂, and 0 = 0 for Cu). A common trap is glancing only at atom counts and skipping the charge check.",
     difficulty: "core",
     hints: [
       "Add up the total electrical charge on the left side and compare it with the right side for every equation.",
-      "Check how many electrons are required to neutralise an Fe3+ ion.",
+      "Check how many electrons are required to neutralise an Fe³⁺ ion.",
     ],
     strategy: "Sum total charge on LHS and RHS independently for every half-equation",
     guideRef: "Writing Ionic Half-Equations",
@@ -518,14 +518,14 @@ const p3Extra: MCQ[] = [
     question:
       "Which half-equation and process correctly describe what happens to aluminium ions at the cathode during the extraction of aluminium?",
     options: [
-      "Al3+ + 3e- → Al, which is reduction because aluminium ions gain electrons.",
-      "Al3+ + 3e- → Al, which is oxidation because aluminium ions gain electrons.",
-      "Al3+ → Al + 3e-, which is reduction because aluminium ions lose electrons.",
-      "Al → Al3+ + 3e-, which is oxidation because aluminium atoms lose electrons.",
+      "Al³⁺ + 3e⁻ → Al, which is reduction because aluminium ions gain electrons.",
+      "Al³⁺ + 3e⁻ → Al, which is oxidation because aluminium ions gain electrons.",
+      "Al³⁺ → Al + 3e⁻, which is reduction because aluminium ions lose electrons.",
+      "Al → Al³⁺ + 3e⁻, which is oxidation because aluminium atoms lose electrons.",
     ],
     answerIndex: 0,
     explanation:
-      "At the negative cathode, Al3+ cations gain 3 electrons to form liquid aluminium metal: Al3+ + 3e- → Al. By OIL RIG (Reduction Is Gain), gaining electrons is reduction, and electrons are written on the left-hand side. Common traps include calling electron gain 'oxidation' or placing electrons on the product side during reduction.",
+      "At the negative cathode, Al³⁺ cations gain 3 electrons to form liquid aluminium metal: Al³⁺ + 3e⁻ → Al. By OIL RIG (Reduction Is Gain), gaining electrons is reduction, and electrons are written on the left-hand side. Common traps include calling electron gain 'oxidation' or placing electrons on the product side during reduction.",
     difficulty: "core",
     hints: [
       "Apply OIL RIG: is gaining electrons oxidation or reduction?",
@@ -546,11 +546,11 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "At the cathode, Cu2+ ions are reduced to solid copper metal (Cu2+ + 2e- → Cu), increasing the cathode's mass. At the inert carbon anode, oxygen gas is released from OH- ions in solution (4OH- → O₂ + 2H₂O + 4e-) without the carbon electrode reacting at room temperature, so the anode's mass stays unchanged. A common trap is thinking the carbon anode loses mass (confusing it with an active copper anode or hot aluminium extraction).",
+      "At the cathode, Cu²⁺ ions are reduced to solid copper metal (Cu²⁺ + 2e⁻ → Cu), increasing the cathode's mass. At the inert carbon anode, oxygen gas is released from OH⁻ ions in solution (4OH⁻ → O₂ + 2H₂O + 4e⁻) without the carbon electrode reacting at room temperature, so the anode's mass stays unchanged. A common trap is thinking the carbon anode loses mass (confusing it with an active copper anode or hot aluminium extraction).",
     difficulty: "core",
     hints: [
       "What solid product coats the cathode in CuSO₄(aq)?",
-      "Does an inert carbon anode at room temperature dissolve, or does O₂ come from OH- ions in solution?",
+      "Does an inert carbon anode at room temperature dissolve, or does O₂ come from OH⁻ ions in solution?",
     ],
     strategy: "Check whether solid is deposited or dissolved at each electrode separately",
     guideRef: "Worked Examples — Aqueous Electrolysis",
@@ -560,63 +560,63 @@ const p3Extra: MCQ[] = [
     question:
       "During electroplating with a silver anode and silver nitrate solution, which pair of half-equations correctly represents the anode and cathode reactions?",
     options: [
-      "Anode: Ag+ + e- → Ag; Cathode: Ag → Ag+ + e-",
-      "Anode: 4OH- → O₂ + 2H₂O + 4e-; Cathode: Ag+ + e- → Ag",
-      "Anode: Ag → Ag2+ + 2e-; Cathode: Ag2+ + 2e- → Ag",
-      "Anode: Ag → Ag+ + e-; Cathode: Ag+ + e- → Ag",
+      "Anode: Ag⁺ + e⁻ → Ag; Cathode: Ag → Ag⁺ + e⁻",
+      "Anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻; Cathode: Ag⁺ + e⁻ → Ag",
+      "Anode: Ag → Ag²⁺ + 2e⁻; Cathode: Ag²⁺ + 2e⁻ → Ag",
+      "Anode: Ag → Ag⁺ + e⁻; Cathode: Ag⁺ + e⁻ → Ag",
     ],
     answerIndex: 3,
     explanation:
-      "Because the silver anode is an active electrode, silver atoms are oxidised and dissolve into solution (Ag → Ag+ + e-), replacing the Ag+ ions that are reduced and deposited on the cathode object (Ag+ + e- → Ag). Common traps are swapping anode and cathode equations, using the inert-anode OH- equation, or assuming silver forms a 2+ ion like copper.",
+      "Because the silver anode is an active electrode, silver atoms are oxidised and dissolve into solution (Ag → Ag⁺ + e⁻), replacing the Ag⁺ ions that are reduced and deposited on the cathode object (Ag⁺ + e⁻ → Ag). Common traps are swapping anode and cathode equations, using the inert-anode OH⁻ equation, or assuming silver forms a 2+ ion like copper.",
     difficulty: "core",
     hints: [
-      "Silver forms a singly charged ion, Ag+.",
+      "Silver forms a singly charged ion, Ag⁺.",
       "Anode = oxidation (electrons on the right, silver dissolves); cathode = reduction (electrons on the left, silver deposits).",
     ],
-    strategy: "Check ion charge (Ag+) and assign oxidation to active anode, reduction to cathode",
+    strategy: "Check ion charge (Ag⁺) and assign oxidation to active anode, reduction to cathode",
     guideRef: "Writing Ionic Half-Equations",
   },
   {
     id: "chem-electrochemistry-bm3-18",
     question:
-      "In the electrolysis of molten aluminium oxide, the half-equations are Al3+ + 3e- → Al and 2O2- → O₂ + 4e-. How many electrons are cancelled when combining them, and what is the balanced overall ionic equation?",
+      "In the electrolysis of molten aluminium oxide, the half-equations are Al³⁺ + 3e⁻ → Al and 2O²⁻ → O₂ + 4e⁻. How many electrons are cancelled when combining them, and what is the balanced overall ionic equation?",
     options: [
-      "4 electrons; Al3+ + 2O2- → Al + O₂",
-      "6 electrons; 2Al3+ + 3O2- → 2Al + O₂",
-      "12 electrons; 4Al3+ + 6O2- → 4Al + 3O₂",
-      "12 electrons; 3Al3+ + 4O2- → 3Al + 2O₂",
+      "4 electrons; Al³⁺ + 2O²⁻ → Al + O₂",
+      "6 electrons; 2Al³⁺ + 3O²⁻ → 2Al + O₂",
+      "12 electrons; 4Al³⁺ + 6O²⁻ → 4Al + 3O₂",
+      "12 electrons; 3Al³⁺ + 4O²⁻ → 3Al + 2O₂",
     ],
     answerIndex: 2,
     explanation:
-      "The lowest common multiple of 3e- and 4e- is 12e-. Multiplying the cathode equation by 4 gives 4Al3+ + 12e- → 4Al, and multiplying the anode equation by 3 gives 6O2- → 3O₂ + 12e-. Adding and cancelling 12e- produces 4Al3+ + 6O2- → 4Al + 3O₂ (4 Al, 6 O, total charge 0 on both sides). Students often swap the multipliers (3 and 4) onto the wrong equations, giving unbalanced atoms and charge.",
+      "The lowest common multiple of 3e⁻ and 4e⁻ is 12e⁻. Multiplying the cathode equation by 4 gives 4Al³⁺ + 12e⁻ → 4Al, and multiplying the anode equation by 3 gives 6O²⁻ → 3O₂ + 12e⁻. Adding and cancelling 12e⁻ produces 4Al³⁺ + 6O²⁻ → 4Al + 3O₂ (4 Al, 6 O, total charge 0 on both sides). Students often swap the multipliers (3 and 4) onto the wrong equations, giving an equation in which the atoms balance but the charge does not.",
     difficulty: "challenge",
     hints: [
       "Find the lowest common multiple (LCM) of 3 electrons and 4 electrons.",
       "Multiply the aluminium half-equation by 4 and the oxide half-equation by 3, then add.",
       "Double-check that both atom counts and total charge balance on both sides.",
     ],
-    strategy: "Match electron counts using LCM(3, 4) = 12, add, cancel e-, then verify atoms and charge",
+    strategy: "Match electron counts using LCM(3, 4) = 12, add, cancel e⁻, then verify atoms and charge",
     guideRef: "Writing Ionic Half-Equations",
   },
   {
     id: "chem-electrochemistry-bm3-19",
     question:
-      "Aqueous silver nitrate is electrolysed with inert platinum electrodes (cathode: Ag+ + e- → Ag; anode: 4OH- → O₂ + 2H₂O + 4e-). What is the balanced overall ionic equation?",
+      "Aqueous silver nitrate is electrolysed with inert platinum electrodes (cathode: Ag⁺ + e⁻ → Ag; anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻). What is the balanced overall ionic equation?",
     options: [
-      "4Ag+ + 4OH- → 4Ag + O₂ + 2H₂O",
-      "2Ag+ + 4OH- → 2Ag + O₂ + 2H₂O",
-      "Ag+ + 4OH- → Ag + O₂ + 2H₂O",
-      "4Ag+ + 2OH- → 4Ag + O₂ + H₂O",
+      "4Ag⁺ + 4OH⁻ → 4Ag + O₂ + 2H₂O",
+      "2Ag⁺ + 4OH⁻ → 2Ag + O₂ + 2H₂O",
+      "Ag⁺ + 4OH⁻ → Ag + O₂ + 2H₂O",
+      "4Ag⁺ + 2OH⁻ → 4Ag + O₂ + H₂O",
     ],
     answerIndex: 0,
     explanation:
-      "The anode equation releases 4e- whereas the cathode equation uses 1e-, so multiply the cathode equation by 4 (4Ag+ + 4e- → 4Ag) before adding and cancelling 4e-: 4Ag+ + 4OH- → 4Ag + O₂ + 2H₂O (charge: 4+ and 4- give 0 on left, 0 on right). A common trap is multiplying the cathode by 2 out of habit from copper(II) sulfate, which leaves an unbalanced net charge of 2- on the left.",
+      "The anode equation releases 4e⁻ whereas the cathode equation uses 1e⁻, so multiply the cathode equation by 4 (4Ag⁺ + 4e⁻ → 4Ag) before adding and cancelling 4e⁻: 4Ag⁺ + 4OH⁻ → 4Ag + O₂ + 2H₂O (charge: 4+ and 4- give 0 on left, 0 on right). A common trap is multiplying the cathode by 2 out of habit from copper(II) sulfate, which leaves an unbalanced net charge of 2- on the left.",
     difficulty: "challenge",
     hints: [
-      "How many electrons are in the cathode equation (1e-) versus the anode equation (4e-)?",
-      "Scale the Ag+ half-equation so it also uses 4 electrons, then add and cancel 4e-.",
+      "How many electrons are in the cathode equation (1e⁻) versus the anode equation (4e⁻)?",
+      "Scale the Ag⁺ half-equation so it also uses 4 electrons, then add and cancel 4e⁻.",
     ],
-    strategy: "Equalise electrons (×4 on Ag+ equation), add, cancel 4e-, and check charge neutrality",
+    strategy: "Equalise electrons (×4 on Ag⁺ equation), add, cancel 4e⁻, and check charge neutrality",
     guideRef: "Writing Ionic Half-Equations",
   },
   {
@@ -631,11 +631,11 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "In both beakers, Cu2+ ions are reduced at the cathode (Cu2+ + 2e- → Cu), giving a pink-brown copper deposit. In Beaker P (inert carbon anode), OH- is oxidised to oxygen bubbles and [Cu2+] drops so the blue colour fades; in Beaker Q (active copper anode), the anode dissolves (Cu → Cu2+ + 2e-), so no gas forms and the blue colour stays constant. A common trap is thinking oxygen forms in both cells.",
+      "In both beakers, Cu²⁺ ions are reduced at the cathode (Cu²⁺ + 2e⁻ → Cu), giving a pink-brown copper deposit. In Beaker P (inert carbon anode), OH⁻ is oxidised to oxygen bubbles and [Cu²⁺] drops so the blue colour fades; in Beaker Q (active copper anode), the anode dissolves (Cu → Cu²⁺ + 2e⁻), so no gas forms and the blue colour stays constant. A common trap is thinking oxygen forms in both cells.",
     difficulty: "challenge",
     hints: [
       "Does changing the anode material change the cathode reaction in CuSO₄(aq)?",
-      "Compare what happens at an inert carbon anode versus an active copper anode — both for gas bubbles and [Cu2+].",
+      "Compare what happens at an inert carbon anode versus an active copper anode — both for gas bubbles and [Cu²⁺].",
     ],
     strategy: "Keep the cathode reaction identical, then contrast inert vs active anode effects",
     guideRef: "Worked Examples — Aqueous Electrolysis",
@@ -711,14 +711,14 @@ const p4Extra: MCQ[] = [
     question:
       "While trying to copper-plate an iron nail using a copper strip and copper(II) sulfate solution, a student accidentally connects the iron nail to the positive terminal. What is the immediate result?",
     options: [
-      "Copper deposits twice as rapidly onto the iron nail because positive charge attracts Cu2+.",
+      "Copper deposits twice as rapidly onto the iron nail because positive charge attracts Cu²⁺.",
       "No current can flow through the circuit because the terminals are connected backwards.",
       "The copper strip dissolves as usual while the iron nail stays completely unchanged.",
       "The iron nail acts as the anode and oxidises instead of gaining a copper coating.",
     ],
     answerIndex: 3,
     explanation:
-      "Connecting the iron nail to the positive terminal makes it the anode, where oxidation occurs (atoms lose electrons and dissolve/corrode) instead of reduction. Meanwhile, Cu2+ ions migrate to the negative copper strip and deposit there rather than on the nail. A common misconception is thinking a positive charge attracts Cu2+ ions — like charges repel, so cations only deposit at the negative cathode.",
+      "Connecting the iron nail to the positive terminal makes it the anode, where oxidation occurs (atoms lose electrons and dissolve/corrode) instead of reduction. Meanwhile, Cu²⁺ ions migrate to the negative copper strip and deposit there rather than on the nail. A common misconception is thinking a positive charge attracts Cu²⁺ ions — like charges repel, so cations only deposit at the negative cathode.",
     difficulty: "core",
     hints: [
       "Which electrode is connected to the positive terminal — anode or cathode?",
@@ -774,20 +774,20 @@ const p4Extra: MCQ[] = [
     question:
       "In a hydrogen–oxygen fuel cell using an acidic electrolyte, which half-equation occurs at the negative electrode (anode)?",
     options: [
-      "H₂ → 2H+ + 2e-",
-      "2H+ + 2e- → H₂",
-      "O₂ + 4H+ + 4e- → 2H₂O",
-      "2H₂O → O₂ + 4H+ + 4e-",
+      "H₂ → 2H⁺ + 2e⁻",
+      "2H⁺ + 2e⁻ → H₂",
+      "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+      "2H₂O → O₂ + 4H⁺ + 4e⁻",
     ],
     answerIndex: 0,
     explanation:
-      "In an acidic hydrogen–oxygen fuel cell, hydrogen gas is oxidised at the negative electrode (anode), losing electrons to form hydrogen ions: H₂ → 2H+ + 2e-. The reduction of oxygen (O₂ + 4H+ + 4e- → 2H₂O) occurs at the positive cathode. A common trap is picking '2H+ + 2e- → H₂', which is the cathode reaction during electrolysis of acids rather than the oxidation of fuel in a fuel cell.",
+      "In an acidic hydrogen–oxygen fuel cell, hydrogen gas is oxidised at the negative electrode (anode), losing electrons to form hydrogen ions: H₂ → 2H⁺ + 2e⁻. The reduction of oxygen (O₂ + 4H⁺ + 4e⁻ → 2H₂O) occurs at the positive cathode. A common trap is picking '2H⁺ + 2e⁻ → H₂', which is the cathode reaction during electrolysis of acids rather than the oxidation of fuel in a fuel cell.",
     difficulty: "core",
     hints: [
       "At the anode of a fuel cell, hydrogen fuel is oxidised (loses electrons).",
       "Because it is oxidation, electrons must appear on the right-hand side of the equation.",
     ],
-    strategy: "Fuel cell anode oxidises H₂ (electrons on right); acidic electrolyte uses H+ ions",
+    strategy: "Fuel cell anode oxidises H₂ (electrons on right); acidic electrolyte uses H⁺ ions",
     guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
   },
   {
@@ -795,20 +795,20 @@ const p4Extra: MCQ[] = [
     question:
       "In a hydrogen–oxygen fuel cell with an alkaline electrolyte, oxygen is reduced at the positive electrode (cathode). Which balanced half-equation represents this reaction?",
     options: [
-      "4OH- → O₂ + 2H₂O + 4e-",
-      "H₂ + 2OH- → 2H₂O + 2e-",
-      "O₂ + 2H₂O → 4OH- + 4e-",
-      "O₂ + 2H₂O + 4e- → 4OH-",
+      "4OH⁻ → O₂ + 2H₂O + 4e⁻",
+      "H₂ + 2OH⁻ → 2H₂O + 2e⁻",
+      "O₂ + 2H₂O → 4OH⁻ + 4e⁻",
+      "O₂ + 2H₂O + 4e⁻ → 4OH⁻",
     ],
     answerIndex: 3,
     explanation:
-      "At the positive cathode in an alkaline fuel cell, O₂ gains electrons (reduction, electrons on the left) with water to form hydroxide ions: O₂ + 2H₂O + 4e- → 4OH- (atoms: 4 O and 4 H each side; charge: 4- each side). A very common trap is selecting '4OH- → O₂ + 2H₂O + 4e-', which is the exact reverse (the electrolysis anode reaction), or putting 4e- on the right so charge fails to balance.",
+      "At the positive cathode in an alkaline fuel cell, O₂ gains electrons (reduction, electrons on the left) with water to form hydroxide ions: O₂ + 2H₂O + 4e⁻ → 4OH⁻ (atoms: 4 O and 4 H each side; charge: 4- each side). A very common trap is selecting '4OH⁻ → O₂ + 2H₂O + 4e⁻', which is the exact reverse (the electrolysis anode reaction), or putting 4e⁻ on the right so charge fails to balance.",
     difficulty: "challenge",
     hints: [
       "Oxygen is REDUCED at the cathode — which side must the electrons appear on?",
       "Check both atom balance (4 O, 4 H) and charge balance (4- on both sides).",
     ],
-    strategy: "Reduction puts e- on the left; verify O, H, and charge balance in alkaline medium",
+    strategy: "Reduction puts e⁻ on the left; verify O, H, and charge balance in alkaline medium",
     guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
   },
   {
@@ -823,7 +823,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Only copper atoms from the impure anode are oxidised to Cu2+ and transferred onto the pure copper cathode. Less reactive impurities such as silver, gold, and platinum do not dissolve; as the surrounding copper dissolves away, they fall to the bottom as 'anode sludge', making the anode lose more total mass than the cathode gains. Students often wrongly assume the anode mass loss must always equal the cathode mass gain even when the anode is impure.",
+      "Only copper atoms from the impure anode are oxidised to Cu²⁺ and transferred onto the pure copper cathode. Less reactive impurities such as silver, gold, and platinum do not dissolve; as the surrounding copper dissolves away, they fall to the bottom as 'anode sludge', making the anode lose more total mass than the cathode gains. Students often wrongly assume the anode mass loss must always equal the cathode mass gain even when the anode is impure.",
     difficulty: "challenge",
     hints: [
       "Remember that the anode is IMPURE copper, while the deposit on the cathode is PURE copper.",
@@ -838,19 +838,19 @@ const p4Extra: MCQ[] = [
       "A workshop attempts to copper-plate a brass badge in CuSO₄(aq), but uses a graphite rod as the anode instead of a copper bar. What happens as electrolysis continues?",
     options: [
       "The graphite dissolves to form carbon ions, keeping the blue colour constant.",
-      "Oxygen bubbles form at the anode, the blue colour fades, and plating slows as [Cu2+] falls.",
-      "Hydrogen bubbles form at the anode, while the Cu2+ concentration steadily rises.",
+      "Oxygen bubbles form at the anode, the blue colour fades, and plating slows as [Cu²⁺] falls.",
+      "Hydrogen bubbles form at the anode, while the Cu²⁺ concentration steadily rises.",
       "No copper deposits on the brass badge at all because graphite cannot conduct d.c.",
     ],
     answerIndex: 1,
     explanation:
-      "Copper initially plates onto the cathode badge (Cu2+ + 2e- → Cu), but because graphite is an inert anode, OH- ions are oxidised to oxygen gas (4OH- → O₂ + 2H₂O + 4e-) rather than copper dissolving to replace Cu2+. As a result, [Cu2+] falls, the blue colour fades, and plating slows down. A common trap is thinking plating cannot start at all with a graphite anode, or thinking graphite dissolves into the electrolyte.",
+      "Copper initially plates onto the cathode badge (Cu²⁺ + 2e⁻ → Cu), but because graphite is an inert anode, OH⁻ ions are oxidised to oxygen gas (4OH⁻ → O₂ + 2H₂O + 4e⁻) rather than copper dissolving to replace Cu²⁺. As a result, [Cu²⁺] falls, the blue colour fades, and plating slows down. A common trap is thinking plating cannot start at all with a graphite anode, or thinking graphite dissolves into the electrolyte.",
     difficulty: "challenge",
     hints: [
-      "At the start of the experiment, are Cu2+ ions already present in the CuSO₄(aq) bath?",
-      "With an inert graphite anode instead of copper, what forms at the anode and what happens to [Cu2+] over time?",
+      "At the start of the experiment, are Cu²⁺ ions already present in the CuSO₄(aq) bath?",
+      "With an inert graphite anode instead of copper, what forms at the anode and what happens to [Cu²⁺] over time?",
     ],
-    strategy: "Track both electrodes over time: Cu2+ deposits at cathode, O₂ evolves at inert anode, [Cu2+] depletes",
+    strategy: "Track both electrodes over time: Cu²⁺ deposits at cathode, O₂ evolves at inert anode, [Cu²⁺] depletes",
     guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
   },
 ];
@@ -874,7 +874,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Metallic conduction in solid copper relies on delocalised electrons and causes no chemical change. Electrolytic conduction in molten lead(II) bromide relies on mobile Pb2+ and Br- ions and chemically decomposes the compound into lead and bromine at the electrodes. A common trap is assuming both forms of conduction involve the same charge carriers or leave the substance unchanged.",
+          "Metallic conduction in solid copper relies on delocalised electrons and causes no chemical change. Electrolytic conduction in molten lead(II) bromide relies on mobile Pb²⁺ and Br⁻ ions and chemically decomposes the compound into lead and bromine at the electrodes. A common trap is assuming both forms of conduction involve the same charge carriers or leave the substance unchanged.",
         difficulty: "warmup",
         hints: [
           "Does a copper wire turn into new substances when electricity flows through it?",
@@ -930,18 +930,18 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Molten calcium bromide (CaBr₂) is electrolysed using inert graphite electrodes. Which row correctly states the product and electrode reaction at each electrode?",
         options: [
-          "Cathode: Ca2+ oxidised to calcium; Anode: Br- reduced to bromine",
-          "Cathode: H+ reduced to hydrogen; Anode: Br- oxidised to bromine",
-          "Cathode: Ca2+ reduced to calcium; Anode: Br- oxidised to bromine",
-          "Cathode: Br- reduced to bromine; Anode: Ca2+ oxidised to calcium",
+          "Cathode: Ca²⁺ oxidised to calcium; Anode: Br⁻ reduced to bromine",
+          "Cathode: H⁺ reduced to hydrogen; Anode: Br⁻ oxidised to bromine",
+          "Cathode: Ca²⁺ reduced to calcium; Anode: Br⁻ oxidised to bromine",
+          "Cathode: Br⁻ reduced to bromine; Anode: Ca²⁺ oxidised to calcium",
         ],
         answerIndex: 2,
         explanation:
-          "Molten CaBr₂ contains only Ca2+ and Br- ions (no water, so no H+ is present). At the negative cathode, Ca2+ ions gain electrons (reduction: Ca2+ + 2e- → Ca) to form calcium metal; at the positive anode, Br- ions lose electrons (oxidation: 2Br- → Br₂ + 2e-) to form bromine. Common traps are predicting hydrogen by forgetting the salt is molten, or swapping oxidation and reduction.",
+          "Molten CaBr₂ contains only Ca²⁺ and Br⁻ ions (no water, so no H⁺ is present). At the negative cathode, Ca²⁺ ions gain electrons (reduction: Ca²⁺ + 2e⁻ → Ca) to form calcium metal; at the positive anode, Br⁻ ions lose electrons (oxidation: 2Br⁻ → Br₂ + 2e⁻) to form bromine. Common traps are predicting hydrogen by forgetting the salt is molten, or swapping oxidation and reduction.",
         difficulty: "core",
         hints: [
-          "Because the compound is molten, only Ca2+ and Br- ions exist.",
-          "Cathode always reduces cations (gain e-); anode always oxidises anions (lose e-).",
+          "Because the compound is molten, only Ca²⁺ and Br⁻ ions exist.",
+          "Cathode always reduces cations (gain e⁻); anode always oxidises anions (lose e⁻).",
         ],
         strategy: "Cross-check ion, electrode, and OIL RIG for a molten binary salt",
         guideRef: "Electrolysis of Molten Compounds",
@@ -958,13 +958,13 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In aqueous HCl, Cl- and OH- compete at the inert anode. In concentrated HCl, abundant Cl- ions are preferentially discharged to give chlorine (2Cl- → Cl₂ + 2e-). In extremely dilute HCl, Cl- concentration is too low, so OH- ions are discharged instead to give oxygen (4OH- → O₂ + 2H₂O + 4e-). A common trap is assuming any chloride solution always gives chlorine regardless of dilution.",
+          "In aqueous HCl, Cl⁻ and OH⁻ compete at the inert anode. In concentrated HCl, abundant Cl⁻ ions are preferentially discharged to give chlorine (2Cl⁻ → Cl₂ + 2e⁻). In extremely dilute HCl, Cl⁻ concentration is too low, so OH⁻ ions are discharged instead to give oxygen (4OH⁻ → O₂ + 2H₂O + 4e⁻). A common trap is assuming any chloride solution always gives chlorine regardless of dilution.",
         difficulty: "core",
         hints: [
           "Which two anions compete at the positive anode in aqueous hydrochloric acid?",
           "Apply the halide concentration rule for concentrated versus very dilute chloride solutions.",
         ],
-        strategy: "Concentrated halide → halogen; very dilute halide → oxygen from OH-",
+        strategy: "Concentrated halide → halogen; very dilute halide → oxygen from OH⁻",
         guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
       },
       {
@@ -995,7 +995,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Pure water only partially ionises (H₂O ⇌ H+ + OH-), so it has very few ions and conducts electricity poorly. Adding dilute sulfuric acid supplies mobile ions so current flows easily, while the overall net change is still the decomposition of water into H₂ and O₂ and the H₂SO₄ is not consumed. A common misconception is thinking the sulfuric acid itself breaks down into the gases.",
+          "Pure water only partially ionises (H₂O ⇌ H⁺ + OH⁻), so it has very few ions and conducts electricity poorly. Adding dilute sulfuric acid supplies mobile ions so current flows easily, while the overall net change is still the decomposition of water into H₂ and O₂ and the H₂SO₄ is not consumed. A common misconception is thinking the sulfuric acid itself breaks down into the gases.",
         difficulty: "core",
         hints: [
           "Why is pure distilled water a very poor conductor of electricity?",
@@ -1016,11 +1016,11 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "The ions present are Na+, H+ (from water), and OH-. Because sodium is more reactive than hydrogen, H+ is preferentially discharged at the cathode to give hydrogen gas (2H+ + 2e- → H₂). At the anode, OH- is the only anion present and is oxidised to oxygen gas (4OH- → O₂ + 2H₂O + 4e-). A common trap is predicting sodium metal because Na+ is the main cation in the formula NaOH.",
+          "The ions present are Na⁺, H⁺ (from water), and OH⁻. Because sodium is more reactive than hydrogen, H⁺ is preferentially discharged at the cathode to give hydrogen gas (2H⁺ + 2e⁻ → H₂). At the anode, OH⁻ is the only anion present and is oxidised to oxygen gas (4OH⁻ → O₂ + 2H₂O + 4e⁻). A common trap is predicting sodium metal because Na⁺ is the main cation in the formula NaOH.",
         difficulty: "core",
         hints: [
-          "Remember that water is present, providing H+ ions alongside Na+ ions.",
-          "Compare sodium with hydrogen in the reactivity series, and note that OH- is the only anion.",
+          "Remember that water is present, providing H⁺ ions alongside Na⁺ ions.",
+          "Compare sodium with hydrogen in the reactivity series, and note that OH⁻ is the only anion.",
         ],
         strategy: "Apply aqueous cathode reactivity rule even in alkaline solutions: Na > H → H₂",
         guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
@@ -1037,13 +1037,13 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "At the cathode, H+ ions are removed as H₂ (2H+ + 2e- → H₂), leaving a local excess of OH- ions so the solution turns alkaline (blue/purple). At the anode, OH- ions are removed as O₂ (4OH- → O₂ + 2H₂O + 4e-), leaving a local excess of H+ ions so the solution turns acidic (red/orange). A very common student trap is reversing the colours by assuming H+ discharge makes the cathode acidic.",
+          "At the cathode, H⁺ ions are removed as H₂ (2H⁺ + 2e⁻ → H₂), leaving a local excess of OH⁻ ions so the solution turns alkaline (blue/purple). At the anode, OH⁻ ions are removed as O₂ (4OH⁻ → O₂ + 2H₂O + 4e⁻), leaving a local excess of H⁺ ions so the solution turns acidic (red/orange). A very common student trap is reversing the colours by assuming H⁺ discharge makes the cathode acidic.",
         difficulty: "core",
         hints: [
-          "Water ionises as H₂O ⇌ H+ + OH-. When H+ is removed at the cathode, which water ion is left in excess?",
-          "When OH- is removed at the anode, which water ion is left in excess?",
+          "Water ionises as H₂O ⇌ H⁺ + OH⁻. When H⁺ is removed at the cathode, which water ion is left in excess?",
+          "When OH⁻ is removed at the anode, which water ion is left in excess?",
         ],
-        strategy: "Track which water ion is LEFT BEHIND at each electrode: excess OH- = alkaline, excess H+ = acidic",
+        strategy: "Track which water ion is LEFT BEHIND at each electrode: excess OH⁻ = alkaline, excess H⁺ = acidic",
         guideRef: "Worked Examples — Aqueous Electrolysis",
       },
       {
@@ -1051,20 +1051,20 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Concentrated aqueous sodium iodide is electrolysed with carbon electrodes, forming a brown colour around the anode. Which half-equation accounts for this observation?",
         options: [
-          "2I- → I₂ + 2e-",
-          "2I- + 2e- → I₂",
-          "I- → I + e-",
-          "I₂ + 2e- → 2I-",
+          "2I⁻ → I₂ + 2e⁻",
+          "2I⁻ + 2e⁻ → I₂",
+          "I⁻ → I + e⁻",
+          "I₂ + 2e⁻ → 2I⁻",
         ],
         answerIndex: 0,
         explanation:
-          "In concentrated sodium iodide solution, iodide anions are oxidised at the anode, losing electrons to form diatomic iodine molecules (which give a brown solution): 2I- → I₂ + 2e-. Common traps are writing electrons on the left ('2I- + 2e- → I₂'), writing the reverse reduction ('I₂ + 2e- → 2I-'), or forgetting that iodine is diatomic ('I- → I + e-').",
+          "In concentrated sodium iodide solution, iodide anions are oxidised at the anode, losing electrons to form diatomic iodine molecules (which give a brown solution): 2I⁻ → I₂ + 2e⁻. Common traps are writing electrons on the left ('2I⁻ + 2e⁻ → I₂'), writing the reverse reduction ('I₂ + 2e⁻ → 2I⁻'), or forgetting that iodine is diatomic ('I⁻ → I + e⁻').",
         difficulty: "core",
         hints: [
           "Anode reactions are oxidations — on which side do the electrons appear?",
           "Halogens such as iodine form diatomic molecules (I₂).",
         ],
-        strategy: "Anode oxidation of a halide always follows the pattern 2X- → X₂ + 2e-",
+        strategy: "Anode oxidation of a halide always follows the pattern 2X⁻ → X₂ + 2e⁻",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1079,7 +1079,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "The carbon comes from the graphite anodes, not from the ore or cryolite. At ~950 °C, oxygen gas discharged at the anodes (2O2- → O₂ + 4e-) burns the hot carbon anodes directly to form carbon dioxide (C + O₂ → CO₂), creating an environmental drawback as well as a replacement cost. Students often wrongly assume cryolite (Na₃AlF₆) contains carbon.",
+          "The carbon comes from the graphite anodes, not from the ore or cryolite. At ~950 °C, oxygen gas discharged at the anodes (2O²⁻ → O₂ + 4e⁻) burns the hot carbon anodes directly to form carbon dioxide (C + O₂ → CO₂), creating an environmental drawback as well as a replacement cost. Students often wrongly assume cryolite (Na₃AlF₆) contains carbon.",
         difficulty: "core",
         hints: [
           "Check the formula of cryolite (Na₃AlF₆) and aluminium oxide (Al₂O₃) — neither contains carbon.",
@@ -1091,7 +1091,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-electrochemistry-bm5-12",
         question:
-          "In the electrolysis of concentrated sodium chloride solution, the electrode half-equations are 2H+ + 2e- → H₂ and 2Cl- → Cl₂ + 2e-. Assuming neither gas dissolves, what is the theoretical volume ratio of hydrogen to chlorine produced?",
+          "In the electrolysis of concentrated sodium chloride solution, the electrode half-equations are 2H⁺ + 2e⁻ → H₂ and 2Cl⁻ → Cl₂ + 2e⁻. Assuming neither gas dissolves, what is the theoretical volume ratio of hydrogen to chlorine produced?",
         options: [
           "2 : 1 (twice as much hydrogen as chlorine)",
           "1 : 2 (twice as much chlorine as hydrogen)",
@@ -1100,13 +1100,13 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Both half-equations transfer exactly 2 moles of electrons per 1 mole of gas produced (2e- → 1 H₂ and 2e- → 1 Cl₂). Because the same electric charge passes through both electrodes, equal moles — and therefore equal volumes — of hydrogen and chlorine are produced (1 : 1). A very common trap is answering 2 : 1 out of habit from the electrolysis of dilute sulfuric acid.",
+          "Both half-equations transfer exactly 2 moles of electrons per 1 mole of gas produced (2e⁻ → 1 H₂ and 2e⁻ → 1 Cl₂). Because the same electric charge passes through both electrodes, equal moles — and therefore equal volumes — of hydrogen and chlorine are produced (1 : 1). A very common trap is answering 2 : 1 out of habit from the electrolysis of dilute sulfuric acid.",
         difficulty: "core",
         hints: [
           "Compare how many electrons are required to make 1 mol of H₂ versus 1 mol of Cl₂.",
           "Equal moles of electrons pass both electrodes — so what is the mole (and volume) ratio of H₂ : Cl₂?",
         ],
-        strategy: "Match electrons per mole of gas (2e- for H₂, 2e- for Cl₂) → 1 : 1 mole and volume ratio",
+        strategy: "Match electrons per mole of gas (2e⁻ for H₂, 2e⁻ for Cl₂) → 1 : 1 mole and volume ratio",
         guideRef: "Worked Examples — Aqueous Electrolysis",
       },
       {
@@ -1121,13 +1121,13 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In copper purification, the impure copper anode dissolves (Cu → Cu2+ + 2e-) and shrinks, while pure copper deposits onto the pure copper cathode (Cu2+ + 2e- → Cu) so it grows. Because Cu2+ ions removed at the cathode are replaced from the anode, [Cu2+] and the blue colour remain constant. Common traps are swapping pure/impure electrodes or predicting that the blue colour fades (which only happens with inert anodes).",
+          "In copper purification, the impure copper anode dissolves (Cu → Cu²⁺ + 2e⁻) and shrinks, while pure copper deposits onto the pure copper cathode (Cu²⁺ + 2e⁻ → Cu) so it grows. Because Cu²⁺ ions removed at the cathode are replaced from the anode, [Cu²⁺] and the blue colour remain constant. Common traps are swapping pure/impure electrodes or predicting that the blue colour fades (which only happens with inert anodes).",
         difficulty: "core",
         hints: [
           "Which electrode is made of impure copper and dissolves, and which is pure copper and grows?",
-          "With an active copper anode replacing Cu2+ ions, does the blue colour fade or stay constant?",
+          "With an active copper anode replacing Cu²⁺ ions, does the blue colour fade or stay constant?",
         ],
-        strategy: "Check all three details: impure anode shrinks, pure cathode grows, [Cu2+] stays constant",
+        strategy: "Check all three details: impure anode shrinks, pure cathode grows, [Cu²⁺] stays constant",
         guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
       },
       {
@@ -1157,13 +1157,13 @@ const extraPapers: Paper<MCQ>[] = [
           "An aqueous solution of a magnesium halide is electrolysed with carbon electrodes. The cathode gas gives a squeaky pop with a lit splint, and the anode gas relights a glowing splint. What must be true about the electrolyte?",
         options: [
           "It is a concentrated magnesium halide solution, because magnesium is above hydrogen.",
-          "It is a very dilute magnesium halide solution, so OH- is oxidised instead of the halide.",
+          "It is a very dilute magnesium halide solution, so OH⁻ is oxidised instead of the halide.",
           "It is molten magnesium halide, because no halogen vapour appeared at the anode.",
           "It is contaminated with copper ions, which prevented the halogen from forming.",
         ],
         answerIndex: 1,
         explanation:
-          "A squeaky pop with a lit splint identifies hydrogen at the cathode (expected since Mg is more reactive than H), and relighting a glowing splint identifies oxygen at the anode. Even though the salt is a halide, oxygen forms at an inert anode only when the halide solution is very dilute, allowing OH- ions to be discharged instead. A common trap is assuming any halide salt produces a halogen at the anode.",
+          "A squeaky pop with a lit splint identifies hydrogen at the cathode (expected since Mg is more reactive than H), and relighting a glowing splint identifies oxygen at the anode. Even though the salt is a halide, oxygen forms at an inert anode only when the halide solution is very dilute, allowing OH⁻ ions to be discharged instead. A common trap is assuming any halide salt produces a halogen at the anode.",
         difficulty: "challenge",
         hints: [
           "Identify the two gases first using the splint tests: lit splint pop = ?, glowing splint relights = ?.",
@@ -1179,7 +1179,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["16.55 g", "15.80 g", "15.05 g", "14.95 g"],
         answerIndex: 2,
         explanation:
-          "The cathode gained 14.95 − 14.20 = 0.75 g of copper (Cu2+ + 2e- → Cu). Because the anode is also pure copper and carries the exact same charge, an equal mass of copper (0.75 g) dissolves from it (Cu → Cu2+ + 2e-): 15.80 − 0.75 = 15.05 g. Common traps are adding 0.75 g to get 16.55 g, assuming the anode is inert (15.80 g), or assuming both electrodes end at the same mass (14.95 g).",
+          "The cathode gained 14.95 − 14.20 = 0.75 g of copper (Cu²⁺ + 2e⁻ → Cu). Because the anode is also pure copper and carries the exact same charge, an equal mass of copper (0.75 g) dissolves from it (Cu → Cu²⁺ + 2e⁻): 15.80 − 0.75 = 15.05 g. Common traps are adding 0.75 g to get 16.55 g, assuming the anode is inert (15.80 g), or assuming both electrodes end at the same mass (14.95 g).",
         difficulty: "challenge",
         hints: [
           "Calculate the exact mass of copper deposited on the cathode: final mass minus initial mass.",
@@ -1193,18 +1193,18 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Aqueous copper(II) nitrate (Cu(NO₃)₂) is electrolysed with inert carbon electrodes. Which ions are discharged at the electrodes, and which ions remain in the solution?",
         options: [
-          "H+ and NO₃- are discharged; Cu2+ and OH- remain in solution.",
-          "Cu2+ and NO₃- are discharged; H+ and OH- remain in solution.",
-          "H+ and OH- are discharged; Cu2+ and NO₃- remain in solution.",
-          "Cu2+ and OH- are discharged; H+ and NO₃- remain in solution.",
+          "H⁺ and NO₃⁻ are discharged; Cu²⁺ and OH⁻ remain in solution.",
+          "Cu²⁺ and NO₃⁻ are discharged; H⁺ and OH⁻ remain in solution.",
+          "H⁺ and OH⁻ are discharged; Cu²⁺ and NO₃⁻ remain in solution.",
+          "Cu²⁺ and OH⁻ are discharged; H⁺ and NO₃⁻ remain in solution.",
         ],
         answerIndex: 3,
         explanation:
-          "The four ions present are Cu2+, NO₃-, H+, and OH-. At the cathode, Cu is less reactive than H, so Cu2+ is discharged as copper metal. At the inert anode, NO₃- is not a halide, so OH- is discharged as oxygen. That leaves H+ and NO₃- (dilute nitric acid) behind in solution. Common traps include thinking NO₃- is discharged at the anode or that H+ is discharged ahead of Cu2+.",
+          "The four ions present are Cu²⁺, NO₃⁻, H⁺, and OH⁻. At the cathode, Cu is less reactive than H, so Cu²⁺ is discharged as copper metal. At the inert anode, NO₃⁻ is not a halide, so OH⁻ is discharged as oxygen. That leaves H⁺ and NO₃⁻ (dilute nitric acid) behind in solution. Common traps include thinking NO₃⁻ is discharged at the anode or that H⁺ is discharged ahead of Cu²⁺.",
         difficulty: "challenge",
         hints: [
-          "List the four ions present in Cu(NO₃)₂(aq): Cu2+, NO₃-, H+, and OH-.",
-          "Apply the cathode rule (Cu vs H) and the inert anode rule (NO₃- is not a halide) to see which two leave.",
+          "List the four ions present in Cu(NO₃)₂(aq): Cu²⁺, NO₃⁻, H⁺, and OH⁻.",
+          "Apply the cathode rule (Cu vs H) and the inert anode rule (NO₃⁻ is not a halide) to see which two leave.",
         ],
         strategy: "Identify the two discharged ions first; the remaining two ions stay in solution",
         guideRef: "Writing Ionic Half-Equations",
@@ -1214,17 +1214,17 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "To extract 1.0 mol of each metal by electrolysing its molten compound, which order ranks the metals from LEAST to MOST moles of electrons required?",
         options: [
-          "Sodium (1 mol e-) < magnesium (2 mol e-) < aluminium (3 mol e-)",
-          "Aluminium (1 mol e-) < magnesium (2 mol e-) < sodium (3 mol e-)",
-          "Sodium (1 mol e-) = magnesium (1 mol e-) = aluminium (1 mol e-)",
-          "Magnesium (2 mol e-) < sodium (3 mol e-) < aluminium (4 mol e-)",
+          "Sodium (1 mol e⁻) < magnesium (2 mol e⁻) < aluminium (3 mol e⁻)",
+          "Aluminium (1 mol e⁻) < magnesium (2 mol e⁻) < sodium (3 mol e⁻)",
+          "Sodium (1 mol e⁻) = magnesium (1 mol e⁻) = aluminium (1 mol e⁻)",
+          "Magnesium (2 mol e⁻) < sodium (3 mol e⁻) < aluminium (4 mol e⁻)",
         ],
         answerIndex: 0,
         explanation:
-          "From the cathode half-equations: Na+ + e- → Na requires 1 mol of electrons per mol of Na; Mg2+ + 2e- → Mg requires 2 mol of electrons per mol of Mg; Al3+ + 3e- → Al requires 3 mol of electrons per mol of Al. Therefore, aluminium requires three times as much electrical charge per mole as sodium. A frequent trap is assuming 1 mol of any metal needs 1 mol of electrons regardless of ionic charge.",
+          "From the cathode half-equations: Na⁺ + e⁻ → Na requires 1 mol of electrons per mol of Na; Mg²⁺ + 2e⁻ → Mg requires 2 mol of electrons per mol of Mg; Al³⁺ + 3e⁻ → Al requires 3 mol of electrons per mol of Al. Therefore, aluminium requires three times as much electrical charge per mole as sodium. A frequent trap is assuming 1 mol of any metal needs 1 mol of electrons regardless of ionic charge.",
         difficulty: "challenge",
         hints: [
-          "Write the cathode half-equation for Na+, Mg2+, and Al3+.",
+          "Write the cathode half-equation for Na⁺, Mg²⁺, and Al³⁺.",
           "The number of moles of electrons needed per mole of metal equals the positive charge on its ion.",
         ],
         strategy: "Moles of electrons per mole of metal = ionic charge (+1, +2, +3)",
@@ -1235,20 +1235,20 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "When concentrated aqueous copper(II) bromide is electrolysed with carbon electrodes, what is the balanced overall ionic equation for the electrolysis?",
         options: [
-          "2H+ + 2Br- → H₂ + Br₂",
-          "2Cu2+ + 4OH- → 2Cu + O₂ + 2H₂O",
-          "Cu2+ + 2Br- → Cu + Br₂",
-          "Cu2+ + Br- → Cu + Br",
+          "2H⁺ + 2Br⁻ → H₂ + Br₂",
+          "2Cu²⁺ + 4OH⁻ → 2Cu + O₂ + 2H₂O",
+          "Cu²⁺ + 2Br⁻ → Cu + Br₂",
+          "Cu²⁺ + Br⁻ → Cu + Br",
         ],
         answerIndex: 2,
         explanation:
-          "At the cathode, Cu is below hydrogen so Cu2+ + 2e- → Cu. At the inert anode, concentrated Br- is discharged: 2Br- → Br₂ + 2e-. Both half-equations involve 2e-, so adding and cancelling 2e- gives Cu2+ + 2Br- → Cu + Br₂. Common traps are picking H+ instead of Cu2+, picking OH- instead of concentrated Br-, or failing to write diatomic Br₂.",
+          "At the cathode, Cu is below hydrogen so Cu²⁺ + 2e⁻ → Cu. At the inert anode, concentrated Br⁻ is discharged: 2Br⁻ → Br₂ + 2e⁻. Both half-equations involve 2e⁻, so adding and cancelling 2e⁻ gives Cu²⁺ + 2Br⁻ → Cu + Br₂. Common traps are picking H⁺ instead of Cu²⁺, picking OH⁻ instead of concentrated Br⁻, or failing to write diatomic Br₂.",
         difficulty: "challenge",
         hints: [
-          "First select the discharged ion at each electrode: Cu2+ vs H+, and concentrated Br- vs OH-.",
-          "Write both half-equations, check that electrons match (2e- each), and add them together.",
+          "First select the discharged ion at each electrode: Cu²⁺ vs H⁺, and concentrated Br⁻ vs OH⁻.",
+          "Write both half-equations, check that electrons match (2e⁻ each), and add them together.",
         ],
-        strategy: "Select discharged ions → write half-equations → cancel 2e- → verify diatomic Br₂",
+        strategy: "Select discharged ions → write half-equations → cancel 2e⁻ → verify diatomic Br₂",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1308,29 +1308,29 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["8.1 g", "24.3 g", "72.9 g", "12.2 g"],
         answerIndex: 0,
         explanation:
-          "From the cathode half-equation Al3+ + 3e- → Al, 3 mol of electrons produces 1 mol of Al. So moles of Al = 0.90 ÷ 3 = 0.30 mol, and mass = 0.30 × 27 = 8.1 g. Common calculation traps are forgetting to divide by 3 (0.90 × 27 = 24.3 g), dividing by 2 by assuming Al2+ (12.2 g), or multiplying by 3 instead of dividing (72.9 g).",
+          "From the cathode half-equation Al³⁺ + 3e⁻ → Al, 3 mol of electrons produces 1 mol of Al. So moles of Al = 0.90 ÷ 3 = 0.30 mol, and mass = 0.30 × 27 = 8.1 g. Common calculation traps are forgetting to divide by 3 (0.90 × 27 = 24.3 g), dividing by 2 by assuming Al²⁺ (12.2 g), or multiplying by 3 instead of dividing (72.9 g).",
         difficulty: "core",
         hints: [
-          "Write the cathode half-equation for Al3+ to find how many moles of electrons make 1 mol of Al.",
+          "Write the cathode half-equation for Al³⁺ to find how many moles of electrons make 1 mol of Al.",
           "Divide 0.90 mol of electrons by 3 to get moles of Al, then multiply by Ar = 27.",
         ],
-        strategy: "n(metal) = n(e-) ÷ ion charge; mass = n(metal) × Ar",
+        strategy: "n(metal) = n(e⁻) ÷ ion charge; mass = n(metal) × Ar",
         guideRef: "Electrolysis of Molten Compounds",
       },
       {
         id: "chem-electrochemistry-bm6-03",
         question:
-          "In the electrolysis of molten aluminium oxide, the anode half-equation is 2O2- → O₂ + 4e-. If 1.20 mol of electrons passes through the cell, how many moles of O₂ gas are produced?",
+          "In the electrolysis of molten aluminium oxide, the anode half-equation is 2O²⁻ → O₂ + 4e⁻. If 1.20 mol of electrons passes through the cell, how many moles of O₂ gas are produced?",
         options: ["1.20 mol", "0.60 mol", "0.30 mol", "4.80 mol"],
         answerIndex: 2,
         explanation:
-          "According to 2O2- → O₂ + 4e-, 4 mol of electrons is released for every 1 mol of O₂ molecules formed. Therefore, moles of O₂ = 1.20 ÷ 4 = 0.30 mol. A very frequent trap is dividing by 2 (giving 0.60 mol) because each oxide ion has a 2- charge, forgetting that each O₂ molecule comes from two O2- ions (4 electrons total).",
+          "According to 2O²⁻ → O₂ + 4e⁻, 4 mol of electrons is released for every 1 mol of O₂ molecules formed. Therefore, moles of O₂ = 1.20 ÷ 4 = 0.30 mol. A very frequent trap is dividing by 2 (giving 0.60 mol) because each oxide ion has a 2- charge, forgetting that each O₂ molecule comes from two O²⁻ ions (4 electrons total).",
         difficulty: "core",
         hints: [
-          "Read the mole ratio of O₂ to e- directly from 2O2- → O₂ + 4e-.",
+          "Read the mole ratio of O₂ to e⁻ directly from 2O²⁻ → O₂ + 4e⁻.",
           "Since 4 mol of electrons yields 1 mol of O₂, divide 1.20 by 4.",
         ],
-        strategy: "Use the stoichiometric ratio n(O₂) = n(e-) ÷ 4 from 2O2- → O₂ + 4e-",
+        strategy: "Use the stoichiometric ratio n(O₂) = n(e⁻) ÷ 4 from 2O²⁻ → O₂ + 4e⁻",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1345,11 +1345,11 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Magnesium is more reactive than hydrogen, so H₂ is evolved at the cathode in both aqueous solutions. At the inert anode, concentrated Br- in MgBr₂(aq) gives bromine (2Br- → Br₂ + 2e-), whereas sulfate in MgSO₄(aq) is not a halide so OH- gives oxygen (4OH- → O₂ + 2H₂O + 4e-). Common traps are thinking magnesium deposits from aqueous solution or predicting sulfur dioxide from sulfate ions.",
+          "Magnesium is more reactive than hydrogen, so H₂ is evolved at the cathode in both aqueous solutions. At the inert anode, concentrated Br⁻ in MgBr₂(aq) gives bromine (2Br⁻ → Br₂ + 2e⁻), whereas sulfate in MgSO₄(aq) is not a halide so OH⁻ gives oxygen (4OH⁻ → O₂ + 2H₂O + 4e⁻). Common traps are thinking magnesium deposits from aqueous solution or predicting sulfur dioxide from sulfate ions.",
         difficulty: "core",
         hints: [
           "Where is magnesium relative to hydrogen in the reactivity series?",
-          "Compare a concentrated halide anion (Br-) with a sulfate anion (SO₄2-) at an inert anode.",
+          "Compare a concentrated halide anion (Br⁻) with a sulfate anion (SO₄²⁻) at an inert anode.",
         ],
         strategy: "Apply aqueous cathode and anode selectivity rules independently to both solutions",
         guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
@@ -1380,20 +1380,20 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "During the electrolysis of a molten metal chloride, 0.75 mol of electrons deposits 0.25 mol of metal M at the cathode. What is the charge on the metal ion and the formula of its chloride?",
         options: [
-          "M+ and MCl",
-          "M2+ and MCl₂",
-          "M3+ and MCl₃",
-          "M4+ and MCl₄",
+          "M⁺ and MCl",
+          "M²⁺ and MCl₂",
+          "M³⁺ and MCl₃",
+          "M⁴⁺ and MCl₄",
         ],
         answerIndex: 2,
         explanation:
-          "Each mole of metal M required 0.75 ÷ 0.25 = 3 mol of electrons, so the cathode half-equation is M3+ + 3e- → M. A 3+ metal ion balances three Cl- ions to give the formula MCl₃. A common student trap is taking 0.25 mol to mean a 2+ ion or inverting the ratio (0.25 ÷ 0.75).",
+          "Each mole of metal M required 0.75 ÷ 0.25 = 3 mol of electrons, so the cathode half-equation is M³⁺ + 3e⁻ → M. A 3+ metal ion balances three Cl⁻ ions to give the formula MCl₃. A common student trap is taking 0.25 mol to mean a 2+ ion or inverting the ratio (0.25 ÷ 0.75).",
         difficulty: "core",
         hints: [
-          "Find how many moles of electrons are needed per 1 mol of metal M: divide n(e-) by n(M).",
+          "Find how many moles of electrons are needed per 1 mol of metal M: divide n(e⁻) by n(M).",
           "That electron-to-metal ratio equals the positive charge on the ion of M.",
         ],
-        strategy: "Ion charge = n(e-) ÷ n(metal), then balance with Cl- ions",
+        strategy: "Ion charge = n(e⁻) ÷ n(metal), then balance with Cl⁻ ions",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1401,41 +1401,41 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "A student wants to silver-plate a copper medallion using a silver anode. Why is aqueous silver nitrate used as the electrolyte instead of aqueous sodium nitrate?",
         options: [
-          "Silver nitrate supplies Ag+ ions immediately so silver is reduced at the cathode from the start.",
+          "Silver nitrate supplies Ag⁺ ions immediately so silver is reduced at the cathode from the start.",
           "Sodium nitrate does not dissolve in water and therefore cannot conduct an electric current.",
           "Silver nitrate lowers the melting point of the silver anode so it melts onto the medallion.",
           "Sodium nitrate would deposit solid sodium onto the medallion instead of silver metal.",
         ],
         answerIndex: 0,
         explanation:
-          "Electroplating requires an electrolyte containing ions of the plating metal (Ag+) so that Ag+ + e- → Ag occurs immediately at the cathode medallion while the silver anode dissolves to keep [Ag+] constant. With sodium nitrate, no Ag+ ions are initially present (and Na+ is too reactive to deposit, so H₂ bubbles would form at the cathode instead). A common trap is claiming NaNO₃ would plate sodium metal from aqueous solution.",
+          "Electroplating requires an electrolyte containing ions of the plating metal (Ag⁺) so that Ag⁺ + e⁻ → Ag occurs immediately at the cathode medallion while the silver anode dissolves to keep [Ag⁺] constant. With sodium nitrate, no Ag⁺ ions are initially present (and Na⁺ is too reactive to deposit, so H₂ bubbles would form at the cathode instead). A common trap is claiming NaNO₃ would plate sodium metal from aqueous solution.",
         difficulty: "core",
         hints: [
           "Which metal ion must already be in solution to deposit silver onto the cathode?",
           "Check why the sodium-plating distractor violates the aqueous cathode reactivity rule.",
         ],
-        strategy: "Electrolyte must provide cations of the plating metal; reactive Na+ never plates from water",
+        strategy: "Electrolyte must provide cations of the plating metal; reactive Na⁺ never plates from water",
         guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
       },
       {
         id: "chem-electrochemistry-bm6-08",
         question:
-          "In an alkaline hydrogen–oxygen fuel cell, the half-equations are H₂ + 2OH- → 2H₂O + 2e- and O₂ + 2H₂O + 4e- → 4OH-. What happens to the OH- ions when these two half-equations are combined?",
+          "In an alkaline hydrogen–oxygen fuel cell, the half-equations are H₂ + 2OH⁻ → 2H₂O + 2e⁻ and O₂ + 2H₂O + 4e⁻ → 4OH⁻. What happens to the OH⁻ ions when these two half-equations are combined?",
         options: [
-          "Four OH- ions remain on the product side, making the exhaust liquid strongly alkaline.",
-          "Four OH- ions appear on both sides and cancel out, leaving 2H₂ + O₂ → 2H₂O.",
-          "Two OH- ions remain on the reactant side because the alkali is steadily consumed.",
-          "OH- ions are converted into hydrogen peroxide alongside the water product.",
+          "Four OH⁻ ions remain on the product side, making the exhaust liquid strongly alkaline.",
+          "Four OH⁻ ions appear on both sides and cancel out, leaving 2H₂ + O₂ → 2H₂O.",
+          "Two OH⁻ ions remain on the reactant side because the alkali is steadily consumed.",
+          "OH⁻ ions are converted into hydrogen peroxide alongside the water product.",
         ],
         answerIndex: 1,
         explanation:
-          "Doubling the anode half-equation to match 4e- gives 2H₂ + 4OH- → 4H₂O + 4e-. Adding the cathode half-equation (O₂ + 2H₂O + 4e- → 4OH-) puts 4OH-, 4e-, and 2H₂O on both sides; cancelling them leaves 2H₂ + O₂ → 2H₂O. This shows why OH- acts only as the electrolyte carrier and is not consumed overall. A common trap is forgetting to double the first equation, leaving 2OH- uncancelled.",
+          "Doubling the anode half-equation to match 4e⁻ gives 2H₂ + 4OH⁻ → 4H₂O + 4e⁻. Adding the cathode half-equation (O₂ + 2H₂O + 4e⁻ → 4OH⁻) puts 4OH⁻, 4e⁻, and 2H₂O on both sides; cancelling them leaves 2H₂ + O₂ → 2H₂O. This shows why OH⁻ acts only as the electrolyte carrier and is not consumed overall. A common trap is forgetting to double the first equation, leaving 2OH⁻ uncancelled.",
         difficulty: "core",
         hints: [
           "First multiply the H₂ half-equation by 2 so both half-equations involve 4 electrons.",
-          "Add both equations together and cancel species that appear identically on both sides (4e-, 4OH-, and 2H₂O).",
+          "Add both equations together and cancel species that appear identically on both sides (4e⁻, 4OH⁻, and 2H₂O).",
         ],
-        strategy: "Scale to 4e-, sum both half-equations, and cancel common terms (e-, OH-, H₂O)",
+        strategy: "Scale to 4e⁻, sum both half-equations, and cancel common terms (e⁻, OH⁻, H₂O)",
         guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
       },
       {
@@ -1466,7 +1466,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "A pink-brown cathode deposit and a fading blue solution identify Cu2+ ions being removed as copper metal. A pale yellow-green gas that bleaches damp litmus is chlorine (Cl₂), which only forms at an inert anode when Cl- is concentrated. Therefore, the electrolyte is concentrated aqueous copper(II) chloride. A common trap is choosing very dilute CuCl₂ (which would release oxygen, not chlorine) or CuSO₄ (which has no chloride).",
+          "A pink-brown cathode deposit and a fading blue solution identify Cu²⁺ ions being removed as copper metal. A pale yellow-green gas that bleaches damp litmus is chlorine (Cl₂), which only forms at an inert anode when Cl⁻ is concentrated. Therefore, the electrolyte is concentrated aqueous copper(II) chloride. A common trap is choosing very dilute CuCl₂ (which would release oxygen, not chlorine) or CuSO₄ (which has no chloride).",
         difficulty: "core",
         hints: [
           "Which metal forms a blue solution and deposits as a pink-brown solid at the cathode?",
@@ -1482,30 +1482,30 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["0.64 g", "1.28 g", "2.56 g", "0.32 g"],
         answerIndex: 0,
         explanation:
-          "In Cell 1, moles of Ag = 2.16 ÷ 108 = 0.020 mol. From Ag+ + e- → Ag, moles of electrons passed = 0.020 mol. Because the cells are in series, the same 0.020 mol of electrons passes through Cell 2. From Cu2+ + 2e- → Cu, moles of Cu = 0.020 ÷ 2 = 0.010 mol, giving mass = 0.010 × 64 = 0.64 g. The classic trap is forgetting to divide by 2 for Cu2+, giving 1.28 g.",
+          "In Cell 1, moles of Ag = 2.16 ÷ 108 = 0.020 mol. From Ag⁺ + e⁻ → Ag, moles of electrons passed = 0.020 mol. Because the cells are in series, the same 0.020 mol of electrons passes through Cell 2. From Cu²⁺ + 2e⁻ → Cu, moles of Cu = 0.020 ÷ 2 = 0.010 mol, giving mass = 0.010 × 64 = 0.64 g. The classic trap is forgetting to divide by 2 for Cu²⁺, giving 1.28 g.",
         difficulty: "challenge",
         hints: [
-          "Calculate moles of Ag deposited (2.16 ÷ 108) and use Ag+ + e- → Ag to find moles of electrons.",
+          "Calculate moles of Ag deposited (2.16 ÷ 108) and use Ag⁺ + e⁻ → Ag to find moles of electrons.",
           "In a series circuit, the exact same moles of electrons pass through Cell 2.",
-          "Use Cu2+ + 2e- → Cu to find moles of Cu (divide by 2), then multiply by Ar = 64.",
+          "Use Cu²⁺ + 2e⁻ → Cu to find moles of Cu (divide by 2), then multiply by Ar = 64.",
         ],
-        strategy: "Series circuit → equal n(e-) → n(Ag) = n(e-) → n(Cu) = n(e-) ÷ 2 → mass(Cu)",
+        strategy: "Series circuit → equal n(e⁻) → n(Ag) = n(e⁻) → n(Cu) = n(e⁻) ÷ 2 → mass(Cu)",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
         id: "chem-electrochemistry-bm6-12",
         question:
-          "A steel component is electroplated with nickel from a solution containing Ni2+ ions. If 0.40 mol of electrons passes through the cell (relative atomic mass of Ni = 59), what maximum mass of nickel is deposited?",
+          "A steel component is electroplated with nickel from a solution containing Ni²⁺ ions. If 0.40 mol of electrons passes through the cell (relative atomic mass of Ni = 59), what maximum mass of nickel is deposited?",
         options: ["5.9 g", "11.8 g", "23.6 g", "47.2 g"],
         answerIndex: 1,
         explanation:
-          "The cathode half-equation is Ni2+ + 2e- → Ni, so 2 mol of electrons deposits 1 mol of nickel. Moles of Ni = 0.40 ÷ 2 = 0.20 mol, and maximum mass = 0.20 × 59 = 11.8 g. Common traps are forgetting the 2 : 1 electron ratio (0.40 × 59 = 23.6 g) or multiplying by 2 instead of dividing (47.2 g).",
+          "The cathode half-equation is Ni²⁺ + 2e⁻ → Ni, so 2 mol of electrons deposits 1 mol of nickel. Moles of Ni = 0.40 ÷ 2 = 0.20 mol, and maximum mass = 0.20 × 59 = 11.8 g. Common traps are forgetting the 2 : 1 electron ratio (0.40 × 59 = 23.6 g) or multiplying by 2 instead of dividing (47.2 g).",
         difficulty: "challenge",
         hints: [
-          "Write the cathode half-equation for Ni2+ gaining electrons.",
+          "Write the cathode half-equation for Ni²⁺ gaining electrons.",
           "Divide 0.40 mol of electrons by 2 to find moles of Ni, then multiply by Ar = 59.",
         ],
-        strategy: "Write Ni2+ + 2e- → Ni → n(Ni) = n(e-) ÷ 2 → mass = n × Ar",
+        strategy: "Write Ni²⁺ + 2e⁻ → Ni → n(Ni) = n(e⁻) ÷ 2 → mass = n × Ar",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1515,13 +1515,13 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["0.80 mol", "0.40 mol", "0.10 mol", "0.20 mol"],
         answerIndex: 3,
         explanation:
-          "From Cu2+ + 2e- → Cu, depositing 0.40 mol of Cu uses 0.40 × 2 = 0.80 mol of electrons. At the inert anode (4OH- → O₂ + 2H₂O + 4e-), 4 mol of electrons produces 1 mol of O₂, so moles of O₂ = 0.80 ÷ 4 = 0.20 mol (matching the overall equation 2Cu2+ + 4OH- → 2Cu + O₂ + 2H₂O, where Cu : O₂ = 2 : 1). A common trap is dividing 0.40 directly by 4 (giving 0.10 mol) without first doubling for 2e- per Cu.",
+          "From Cu²⁺ + 2e⁻ → Cu, depositing 0.40 mol of Cu uses 0.40 × 2 = 0.80 mol of electrons. At the inert anode (4OH⁻ → O₂ + 2H₂O + 4e⁻), 4 mol of electrons produces 1 mol of O₂, so moles of O₂ = 0.80 ÷ 4 = 0.20 mol (matching the overall equation 2Cu²⁺ + 4OH⁻ → 2Cu + O₂ + 2H₂O, where Cu : O₂ = 2 : 1). A common trap is dividing 0.40 directly by 4 (giving 0.10 mol) without first doubling for 2e⁻ per Cu.",
         difficulty: "challenge",
         hints: [
-          "First find how many moles of electrons are needed to deposit 0.40 mol of Cu (Cu2+ + 2e- → Cu).",
-          "Then use 4OH- → O₂ + 2H₂O + 4e- (divide moles of electrons by 4) to find moles of O₂.",
+          "First find how many moles of electrons are needed to deposit 0.40 mol of Cu (Cu²⁺ + 2e⁻ → Cu).",
+          "Then use 4OH⁻ → O₂ + 2H₂O + 4e⁻ (divide moles of electrons by 4) to find moles of O₂.",
         ],
-        strategy: "Bridge cathode and anode through n(e-) (or use overall 2Cu : 1O₂ ratio)",
+        strategy: "Bridge cathode and anode through n(e⁻) (or use overall 2Cu : 1O₂ ratio)",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1529,26 +1529,26 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Concentrated aqueous sodium chloride is electrolysed with carbon electrodes for a very long time until the chloride ion concentration becomes extremely low. How does the anode product change?",
         options: [
-          "It switches from chlorine gas to oxygen gas because OH- ions outcompete scarce Cl- ions.",
-          "It switches from chlorine gas to hydrogen gas because H+ ions move to the anode.",
+          "It switches from chlorine gas to oxygen gas because OH⁻ ions outcompete scarce Cl⁻ ions.",
+          "It switches from chlorine gas to hydrogen gas because H⁺ ions move to the anode.",
           "It switches from oxygen gas to chlorine gas as the solution becomes more concentrated.",
           "It stops completely because water contains no ions that can be oxidised at the anode.",
         ],
         answerIndex: 0,
         explanation:
-          "Initially, concentrated Cl- ions are discharged at the anode to give chlorine gas (2Cl- → Cl₂ + 2e-). Once nearly all Cl- ions have been used up, the solution behaves like a very dilute halide / aqueous NaOH solution, so OH- ions are preferentially oxidised instead to release oxygen gas (4OH- → O₂ + 2H₂O + 4e-). A common misconception is thinking electrolysis stops completely once Cl- runs out.",
+          "Initially, concentrated Cl⁻ ions are discharged at the anode to give chlorine gas (2Cl⁻ → Cl₂ + 2e⁻). Once nearly all Cl⁻ ions have been used up, the solution behaves like a very dilute halide / aqueous NaOH solution, so OH⁻ ions are preferentially oxidised instead to release oxygen gas (4OH⁻ → O₂ + 2H₂O + 4e⁻). A common misconception is thinking electrolysis stops completely once Cl⁻ runs out.",
         difficulty: "challenge",
         hints: [
           "Which two anions are present at the anode in brine, and what decides which one wins?",
-          "Once Cl- becomes very dilute, apply the dilute-halide anode rule.",
+          "Once Cl⁻ becomes very dilute, apply the dilute-halide anode rule.",
         ],
-        strategy: "Track concentration shift over time: concentrated Cl- (Cl₂) → depleted Cl- (O₂ from OH-)",
+        strategy: "Track concentration shift over time: concentrated Cl⁻ (Cl₂) → depleted Cl⁻ (O₂ from OH⁻)",
         guideRef: "Electrolysis of Aqueous Solutions — Selectivity Rules",
       },
       {
         id: "chem-electrochemistry-bm6-15",
         question:
-          "In a hydrogen–oxygen fuel cell (anode: H₂ → 2H+ + 2e-; overall: 2H₂ + O₂ → 2H₂O), 1.50 mol of hydrogen gas is completely reacted. How many moles of oxygen are consumed and how many moles of electrons flow through the external circuit?",
+          "In a hydrogen–oxygen fuel cell (anode: H₂ → 2H⁺ + 2e⁻; overall: 2H₂ + O₂ → 2H₂O), 1.50 mol of hydrogen gas is completely reacted. How many moles of oxygen are consumed and how many moles of electrons flow through the external circuit?",
         options: [
           "1.50 mol of O₂ consumed and 1.50 mol of electrons flow",
           "3.00 mol of O₂ consumed and 1.50 mol of electrons flow",
@@ -1557,13 +1557,13 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "From 2H₂ + O₂ → 2H₂O, the ratio H₂ : O₂ is 2 : 1, so 1.50 mol of H₂ reacts with 1.50 ÷ 2 = 0.75 mol of O₂. From H₂ → 2H+ + 2e-, each mole of H₂ releases 2 mol of electrons, so 1.50 × 2 = 3.00 mol of electrons flow through the circuit (also confirmed by O₂ + 4H+ + 4e- → 2H₂O: 0.75 × 4 = 3.00 mol e-). Students often forget to multiply H₂ moles by 2 when finding moles of electrons.",
+          "From 2H₂ + O₂ → 2H₂O, the ratio H₂ : O₂ is 2 : 1, so 1.50 mol of H₂ reacts with 1.50 ÷ 2 = 0.75 mol of O₂. From H₂ → 2H⁺ + 2e⁻, each mole of H₂ releases 2 mol of electrons, so 1.50 × 2 = 3.00 mol of electrons flow through the circuit (also confirmed by O₂ + 4H⁺ + 4e⁻ → 2H₂O: 0.75 × 4 = 3.00 mol e⁻). Students often forget to multiply H₂ moles by 2 when finding moles of electrons.",
         difficulty: "challenge",
         hints: [
           "Use the 2 : 1 ratio in 2H₂ + O₂ → 2H₂O to find moles of O₂ from 1.50 mol of H₂.",
-          "Use H₂ → 2H+ + 2e- to find how many moles of electrons 1.50 mol of H₂ releases.",
+          "Use H₂ → 2H⁺ + 2e⁻ to find how many moles of electrons 1.50 mol of H₂ releases.",
         ],
-        strategy: "Compute n(O₂) = n(H₂) ÷ 2 and n(e-) = 2 × n(H₂), then cross-check with 4 × n(O₂)",
+        strategy: "Compute n(O₂) = n(H₂) ÷ 2 and n(e⁻) = 2 × n(H₂), then cross-check with 4 × n(O₂)",
         guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",
       },
       {
@@ -1573,7 +1573,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["0.75 mol", "1.50 mol", "2.00 mol", "2.67 mol"],
         answerIndex: 1,
         explanation:
-          "First find moles of aluminium: 54 ÷ 27 = 2.00 mol Al. From 2Al₂O₃ → 4Al + 3O₂, the mole ratio Al : O₂ is 4 : 3, so moles of O₂ = 2.00 × (3 ÷ 4) = 1.50 mol (equivalently, 2.00 mol Al requires 6.00 mol e-, and 6.00 ÷ 4 = 1.50 mol O₂). Common traps are inverting the ratio to 4/3 (2.67 mol) or assuming a 1 : 1 ratio (2.00 mol).",
+          "First find moles of aluminium: 54 ÷ 27 = 2.00 mol Al. From 2Al₂O₃ → 4Al + 3O₂, the mole ratio Al : O₂ is 4 : 3, so moles of O₂ = 2.00 × (3 ÷ 4) = 1.50 mol (equivalently, 2.00 mol Al requires 6.00 mol e⁻, and 6.00 ÷ 4 = 1.50 mol O₂). Common traps are inverting the ratio to 4/3 (2.67 mol) or assuming a 1 : 1 ratio (2.00 mol).",
         difficulty: "challenge",
         hints: [
           "Convert 54 g of Al to moles using n = mass ÷ Ar (Ar = 27).",
@@ -1594,7 +1594,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Silver, gold, and platinum are less reactive than copper, meaning they lose electrons far less readily. At the operating voltage of the refining cell, copper is oxidised to Cu2+ while silver and gold remain as unoxidised metal particles that fall to the floor as valuable anode sludge. Common traps are reversing the reactivity order or claiming silver and gold are non-conductors.",
+          "Silver, gold, and platinum are less reactive than copper, meaning they lose electrons far less readily. At the operating voltage of the refining cell, copper is oxidised to Cu²⁺ while silver and gold remain as unoxidised metal particles that fall to the floor as valuable anode sludge. Common traps are reversing the reactivity order or claiming silver and gold are non-conductors.",
         difficulty: "challenge",
         hints: [
           "Compare the positions of silver and gold with copper in the reactivity series.",
@@ -1621,7 +1621,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Test each solution against BOTH aqueous rules: cathode reactivity vs H, and anode halide concentration.",
           "Remember that VERY DILUTE NaCl gives oxygen at the anode, not chlorine.",
         ],
-        strategy: "Eliminate every solution that reduces H+ and oxidises OH- to spot the one metal below H",
+        strategy: "Eliminate every solution that reduces H⁺ and oxidises OH⁻ to spot the one metal below H",
         guideRef: "Worked Examples — Aqueous Electrolysis",
       },
       {
@@ -1636,13 +1636,13 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "In Cell 1 (Pb2+ + 2e- → Pb), 0.50 mol of Pb corresponds to 0.50 × 2 = 1.00 mol of electrons. In series, the same 1.00 mol of electrons passes through dilute H₂SO₄: at the cathode (2H+ + 2e- → H₂), n(H₂) = 1.00 ÷ 2 = 0.50 mol; at the anode (4OH- → O₂ + 2H₂O + 4e-), n(O₂) = 1.00 ÷ 4 = 0.25 mol. Common traps are forgetting that Pb2+ and H₂ both require 2e- per mole (giving equal moles of Pb and H₂) or failing to keep the 2 : 1 ratio of H₂ to O₂.",
+          "In Cell 1 (Pb²⁺ + 2e⁻ → Pb), 0.50 mol of Pb corresponds to 0.50 × 2 = 1.00 mol of electrons. In series, the same 1.00 mol of electrons passes through dilute H₂SO₄: at the cathode (2H⁺ + 2e⁻ → H₂), n(H₂) = 1.00 ÷ 2 = 0.50 mol; at the anode (4OH⁻ → O₂ + 2H₂O + 4e⁻), n(O₂) = 1.00 ÷ 4 = 0.25 mol. Common traps are forgetting that Pb²⁺ and H₂ both require 2e⁻ per mole (giving equal moles of Pb and H₂) or failing to keep the 2 : 1 ratio of H₂ to O₂.",
         difficulty: "challenge",
         hints: [
-          "Use Pb2+ + 2e- → Pb to find how many moles of electrons flow when 0.50 mol of Pb forms.",
-          "Pass that exact same number of moles of electrons through 2H+ + 2e- → H₂ and 4OH- → O₂ + 2H₂O + 4e-.",
+          "Use Pb²⁺ + 2e⁻ → Pb to find how many moles of electrons flow when 0.50 mol of Pb forms.",
+          "Pass that exact same number of moles of electrons through 2H⁺ + 2e⁻ → H₂ and 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
         ],
-        strategy: "Find n(e-) from Cell 1 (1.00 mol e-), then apply 2e- per H₂ and 4e- per O₂ in Cell 2",
+        strategy: "Find n(e⁻) from Cell 1 (1.00 mol e⁻), then apply 2e⁻ per H₂ and 4e⁻ per O₂ in Cell 2",
         guideRef: "Writing Ionic Half-Equations",
       },
       {
@@ -1651,17 +1651,17 @@ const extraPapers: Paper<MCQ>[] = [
           "Which row correctly matches an industrial electrochemical process with the oxidation reaction that occurs at its anode?",
         options: [
           "Chlor-alkali electrolysis of brine — oxidation of hydroxide ions to oxygen gas",
-          "Electrolytic purification of copper — oxidation of impure copper metal to Cu2+ ions",
+          "Electrolytic purification of copper — oxidation of impure copper metal to Cu²⁺ ions",
           "Industrial extraction of aluminium — oxidation of cryolite to fluorine gas",
           "Hydrogen–oxygen fuel cell — oxidation of oxygen gas to liquid water",
         ],
         answerIndex: 1,
         explanation:
-          "In copper purification, the impure copper anode dissolves via oxidation: Cu → Cu2+ + 2e-. Each of the other rows misidentifies the anode reaction: concentrated brine oxidises Cl- to Cl₂ (not OH- to O₂); aluminium extraction oxidises O2- to O₂ while cryolite acts only as a solvent; and a fuel cell oxidises H₂ at its anode while O₂ is reduced at its cathode.",
+          "In copper purification, the impure copper anode dissolves via oxidation: Cu → Cu²⁺ + 2e⁻. Each of the other rows misidentifies the anode reaction: concentrated brine oxidises Cl⁻ to Cl₂ (not OH⁻ to O₂); aluminium extraction oxidises O²⁻ to O₂ while cryolite acts only as a solvent; and a fuel cell oxidises H₂ at its anode while O₂ is reduced at its cathode.",
         difficulty: "challenge",
         hints: [
           "Check the actual substance oxidised at the anode in each of the four processes.",
-          "Remember: cryolite is only a solvent, brine is concentrated Cl-, and in a fuel cell H₂ is oxidised while O₂ is reduced.",
+          "Remember: cryolite is only a solvent, brine is concentrated Cl⁻, and in a fuel cell H₂ is oxidised while O₂ is reduced.",
         ],
         strategy: "Audit the true anode oxidation species across all four industrial processes",
         guideRef: "Electroplating, Copper Purification, and the Hydrogen–Oxygen Fuel Cell",

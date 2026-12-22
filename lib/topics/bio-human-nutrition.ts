@@ -48,10 +48,10 @@ export const bioHumanNutrition: Topic = {
         problem:
           "Sailors on long voyages in the 1700s suffered bleeding gums, loose teeth, and poor wound healing — yet they ate enough food. What could cause disease not from eating too little, but from eating the wrong things?",
         idea:
-          "The sailors lacked vitamin C, which the body needs to synthesise collagen. Without collagen, connective tissue breaks down. This discovery led to the concept of 'vital amines' (vitamins) — specific molecules required in tiny amounts for normal body function.",
+          "The sailors lacked vitamin C, which the body needs to synthesise collagen. Without collagen, connective tissue breaks down. Diseases like scurvy and beriberi gave scientists the idea of 'vital amines' (vitamins) — specific molecules required in tiny amounts for normal body function.",
       },
       whyItWorks:
-        "Vitamin C is a cofactor for the enzyme prolyl hydroxylase, which adds hydroxyl groups to proline residues during collagen synthesis. Without hydroxylated proline, collagen triple helices cannot form stable cross-links, so connective tissue literally falls apart — explaining every symptom of scurvy.",
+        "Vitamin C is a cofactor for the enzyme prolyl hydroxylase, which adds hydroxyl groups to proline residues during collagen synthesis. Without hydroxylated proline, the collagen triple helix is unstable, so connective tissue becomes weak — which explains the bleeding gums, loose teeth and slow-healing wounds of scurvy.",
       strategies: ["Categorise by function (energy, structure, regulation) to remember which nutrient does what."],
       thinkDeeper:
         "Why can humans not synthesise vitamin C but most other mammals can? Humans, other great apes, and guinea pigs lost the ability through two separate mutations (one in an ancestor of monkeys and apes, another in guinea pigs) that disabled the gene GULO, which encodes the final enzyme in the ascorbic acid synthesis pathway.",
@@ -78,7 +78,7 @@ export const bioHumanNutrition: Topic = {
   <text x="14" y="112" fill="#b7bce0" font-size="9" font-family="sans-serif">Vitamin D</text>
   <text x="158" y="112" fill="#34d399" font-size="9" font-family="sans-serif">Ca absorption; bones (defic. = rickets)</text>
   <text x="14" y="127" fill="#b7bce0" font-size="9" font-family="sans-serif">Calcium</text>
-  <text x="158" y="127" fill="#a78bfa" font-size="9" font-family="sans-serif">Bone/teeth formation; muscle contraction</text>
+  <text x="158" y="127" fill="#a78bfa" font-size="9" font-family="sans-serif">Bones, teeth; muscle contraction</text>
   <text x="14" y="142" fill="#b7bce0" font-size="9" font-family="sans-serif">Iron</text>
   <text x="158" y="142" fill="#a78bfa" font-size="9" font-family="sans-serif">Haemoglobin (defic. = anaemia)</text>
   <text x="14" y="157" fill="#b7bce0" font-size="9" font-family="sans-serif">Fibre</text>
@@ -100,7 +100,7 @@ export const bioHumanNutrition: Topic = {
 - **Age**: Children and adolescents need more energy per kilogram of body mass for growth. Metabolic rate declines in old age.
 - **Sex**: Males generally have higher muscle mass and therefore a higher basal metabolic rate (BMR) than females of the same size.
 - **Activity level**: Physical work (e.g. a manual labourer vs. a desk worker) dramatically increases energy demand. Athletes can require >4000 kcal/day.
-- **Pregnancy and lactation**: Extra energy is needed to support foetal growth and milk production. Pregnant women require approximately 300 kcal/day extra in the third trimester.
+- **Pregnancy and lactation**: Extra energy is needed to support foetal growth and milk production. In the last three months of pregnancy a woman needs only a few hundred extra kcal a day (about 200 in UK advice, about 450 in Singapore advice).
 - **Body size**: A larger body has more cells to supply, so energy demand is greater.
 - **Climate**: In cold climates, extra energy is needed to maintain body temperature.
 
@@ -108,7 +108,7 @@ export const bioHumanNutrition: Topic = {
       keyPoints: [
         "Age, activity level, and pregnancy are major factors affecting daily energy requirements.",
         "Manual workers and athletes require significantly more energy than sedentary individuals.",
-        "Pregnancy increases energy requirements by approximately 300 kcal/day in late pregnancy.",
+        "Pregnancy increases energy requirements, but only by a few hundred kcal/day in late pregnancy (not 'eating for two').",
         "Malnutrition includes both undernutrition and overnutrition (excess intake).",
         "Basal metabolic rate (BMR) is the energy needed for vital functions at rest.",
       ],
@@ -144,7 +144,7 @@ export const bioHumanNutrition: Topic = {
 
 The five key processes are: **ingestion** (taking food into the body through the mouth), **digestion** (the mechanical and chemical breakdown of large, insoluble molecules into small, soluble ones), **absorption** (the movement of digested food molecules and water through the wall of the gut into the blood or lymph), **assimilation** (the movement of digested food molecules into the cells of the body, where they are used — becoming part of the cells), and **egestion** (the removal of undigested food — mainly fibre — as faeces through the anus).
 
-**Egestion is NOT excretion.** Faeces are mostly food that was never absorbed into cells and never took part in metabolism, so they are not a metabolic waste product. Excretion is the removal of the waste products *made by the body's own chemical reactions* (e.g. carbon dioxide from respiration, urea from the liver). Faeces also contain dead cells shed from the gut lining, bile pigments and bacteria, but the bulk — undigested fibre — has simply passed straight through.`,
+**Egestion is NOT excretion.** The undigested food in faeces was never absorbed into cells and never took part in metabolism, so it is not a metabolic waste product. Excretion is the removal of the waste products *made by the body's own chemical reactions* (e.g. carbon dioxide from respiration, urea from the liver). Faeces also contain water, very many gut bacteria, dead cells shed from the gut lining and a little bile pigment, but the undigested food (mainly fibre) has simply passed straight through.`,
       keyPoints: [
         "The order is: mouth → oesophagus → stomach → duodenum → ileum → colon → rectum → anus.",
         "Peristalsis — wave-like muscular contractions — propels food along the gut.",
@@ -156,39 +156,59 @@ The five key processes are: **ingestion** (taking food into the body through the
       diagrams: [
         {
           caption: "The human alimentary canal — labelled diagram",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labelled diagram of the human alimentary canal showing mouth, oesophagus, stomach, duodenum, ileum, colon, rectum and anus, plus liver and pancreas">
-  <rect width="320" height="200" fill="#0f172a" rx="8"/>
-  <!-- oesophagus -->
-  <rect x="138" y="22" width="14" height="38" rx="4" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- stomach -->
-  <ellipse cx="120" cy="82" rx="28" ry="22" fill="none" stroke="#fbbf24" stroke-width="2"/>
-  <!-- duodenum curve -->
-  <path d="M 148 82 Q 170 82 170 102 Q 170 122 148 122" fill="none" stroke="#34d399" stroke-width="2"/>
-  <!-- ileum loops -->
-  <path d="M 148 122 Q 130 130 120 145 Q 108 160 120 168 Q 132 178 150 168 Q 168 158 158 142 Q 148 128 148 122" fill="none" stroke="#34d399" stroke-width="2"/>
-  <!-- colon -->
-  <path d="M 150 168 Q 180 172 188 148 Q 194 120 188 90 Q 184 72 172 66" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <!-- rectum -->
-  <rect x="182" y="162" width="12" height="24" rx="4" fill="none" stroke="#a78bfa" stroke-width="2"/>
+          svg: `<svg viewBox="0 0 360 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labelled diagram of the human alimentary canal, seen from the front: mouth, oesophagus, stomach, duodenum, ileum, colon, rectum and anus joined in order, plus the liver, gall bladder and pancreas">
+  <rect width="360" height="356" fill="#0f172a" rx="8"/>
+  <!-- small intestine: duodenum, then the coiled ileum (drawn first, so the colon crosses in front of it) -->
+  <path d="M 166 142 C 142 136 132 148 134 166 C 136 186 158 186 176 182 C 194 179 194 194 194 206 L 194 218 Q 194 228 204 228 L 218 228 A 9 9 0 0 1 218 246 L 132 246 A 9 9 0 0 0 132 264 L 218 264 A 9 9 0 0 1 218 282 L 104 282" fill="none" stroke="#34d399" stroke-width="11"/>
+  <path d="M 166 142 C 142 136 132 148 134 166 C 136 186 158 186 176 182 C 194 179 194 194 194 206 L 194 218 Q 194 228 204 228 L 218 228 A 9 9 0 0 1 218 246 L 132 246 A 9 9 0 0 0 132 264 L 218 264 A 9 9 0 0 1 218 282 L 104 282" fill="none" stroke="#0f172a" stroke-width="7"/>
+  <!-- large intestine: colon up, across and down, then the rectum -->
+  <path d="M 98 298 L 98 220 Q 98 206 112 206 L 236 206 Q 250 206 250 220 L 250 284 Q 250 304 230 304 L 204 304 Q 188 304 188 318 L 188 332" fill="none" stroke="#a78bfa" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 98 298 L 98 220 Q 98 206 112 206 L 236 206 Q 250 206 250 220 L 250 284 Q 250 304 230 304 L 204 304 Q 188 304 188 318 L 188 332" fill="none" stroke="#0f172a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 109 282 L 98 282" fill="none" stroke="#0f172a" stroke-width="7"/>
   <!-- anus -->
-  <circle cx="188" cy="190" r="4" fill="none" stroke="#fb7185" stroke-width="2"/>
-  <!-- liver -->
-  <ellipse cx="72" cy="72" rx="22" ry="14" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4 2"/>
-  <!-- pancreas -->
-  <ellipse cx="72" cy="104" rx="18" ry="8" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>
-  <!-- mouth label -->
-  <circle cx="145" cy="14" r="6" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="188" cy="341" r="4" fill="#0f172a" stroke="#fb7185" stroke-width="2"/>
+  <!-- pancreas, lying in the curve of the duodenum -->
+  <path d="M 140 166 C 146 154 176 160 202 157 C 222 155 238 150 240 156 C 238 166 212 169 190 172 C 170 176 146 178 140 166 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <!-- oesophagus and stomach -->
+  <path d="M 180 22 L 180 86" fill="none" stroke="#38bdf8" stroke-width="11"/>
+  <path d="M 180 22 L 180 90" fill="none" stroke="#0f172a" stroke-width="7"/>
+  <path d="M 175.5 86 C 175.5 100 180 106 184 112 C 190 122 184 132 166 137 L 166 147 C 196 154 236 142 238 110 C 239 88 222 72 204 76 C 194 78 187 82 184.5 86" fill="#0f172a" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round"/>
+  <!-- mouth -->
+  <ellipse cx="180" cy="17" rx="12" ry="7" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <!-- liver, gall bladder and bile duct -->
+  <path d="M 66 108 C 60 82 92 72 126 74 C 148 75 166 80 168 88 C 156 98 134 104 114 113 C 98 121 72 126 66 108 Z" fill="#1e3a5f" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <ellipse cx="116" cy="124" rx="6" ry="9" fill="#1e3a5f" stroke="#34d399" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M 117 133 Q 119 150 129 156" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <!-- label lines, each ending in a dot on the part it names -->
+  <g stroke="#94a3b8" stroke-width="0.8" fill="#eef0ff">
+    <path d="M 262 17 L 180 17"/><circle cx="180" cy="17" r="1.6"/>
+    <path d="M 262 48 L 180 48"/><circle cx="180" cy="48" r="1.6"/>
+    <path d="M 262 100 L 214 100"/><circle cx="214" cy="100" r="1.6"/>
+    <path d="M 262 160 L 226 160"/><circle cx="226" cy="160" r="1.6"/>
+    <path d="M 266 236 L 250 236"/><circle cx="250" cy="236" r="1.6"/>
+    <path d="M 232 324 L 188 324"/><circle cx="188" cy="324" r="1.6"/>
+    <path d="M 232 342 L 188 341"/><circle cx="188" cy="341" r="1.6"/>
+    <path d="M 48 94 L 86 94"/><circle cx="86" cy="94" r="1.6"/>
+    <path d="M 50 130 L 116 126"/><circle cx="116" cy="126" r="1.6"/>
+    <path d="M 58 164 L 134 164"/><circle cx="134" cy="164" r="1.6"/>
+    <path d="M 58 255 L 123 255"/><circle cx="123" cy="255" r="1.6"/>
+  </g>
   <!-- labels -->
-  <text x="162" y="16" fill="#38bdf8" font-size="8" font-family="sans-serif">Mouth</text>
-  <text x="162" y="30" fill="#38bdf8" font-size="8" font-family="sans-serif">Oesophagus</text>
-  <text x="82" y="86" fill="#fbbf24" font-size="8" font-family="sans-serif">Stomach</text>
-  <text x="172" y="94" fill="#34d399" font-size="8" font-family="sans-serif">Duodenum</text>
-  <text x="96" y="155" fill="#34d399" font-size="8" font-family="sans-serif">Ileum</text>
-  <text x="196" y="110" fill="#a78bfa" font-size="8" font-family="sans-serif">Colon</text>
-  <text x="197" y="176" fill="#a78bfa" font-size="8" font-family="sans-serif">Rectum</text>
-  <text x="196" y="192" fill="#fb7185" font-size="8" font-family="sans-serif">Anus</text>
-  <text x="28" y="70" fill="#fbbf24" font-size="8" font-family="sans-serif">Liver</text>
-  <text x="24" y="106" fill="#38bdf8" font-size="8" font-family="sans-serif">Pancreas</text>
+  <text x="266" y="20" fill="#38bdf8" font-size="10" font-family="sans-serif">Mouth</text>
+  <text x="266" y="51" fill="#38bdf8" font-size="10" font-family="sans-serif">Oesophagus</text>
+  <text x="266" y="103" fill="#fbbf24" font-size="10" font-family="sans-serif">Stomach</text>
+  <text x="266" y="163" fill="#38bdf8" font-size="10" font-family="sans-serif">Pancreas</text>
+  <text x="270" y="239" fill="#a78bfa" font-size="10" font-family="sans-serif">Colon</text>
+  <text x="270" y="250" fill="#b7bce0" font-size="8" font-family="sans-serif">(large intestine)</text>
+  <text x="236" y="327" fill="#a78bfa" font-size="10" font-family="sans-serif">Rectum</text>
+  <text x="236" y="345" fill="#fb7185" font-size="10" font-family="sans-serif">Anus</text>
+  <text x="22" y="97" fill="#fbbf24" font-size="10" font-family="sans-serif">Liver</text>
+  <text x="8" y="128" fill="#34d399" font-size="10" font-family="sans-serif">Gall</text>
+  <text x="8" y="139" fill="#34d399" font-size="10" font-family="sans-serif">bladder</text>
+  <text x="6" y="167" fill="#34d399" font-size="10" font-family="sans-serif">Duodenum</text>
+  <text x="6" y="178" fill="#b7bce0" font-size="8" font-family="sans-serif">(small intestine)</text>
+  <text x="30" y="258" fill="#34d399" font-size="10" font-family="sans-serif">Ileum</text>
+  <text x="6" y="269" fill="#b7bce0" font-size="8" font-family="sans-serif">(small intestine)</text>
 </svg>`,
         },
       ],
@@ -217,7 +237,7 @@ Humans have two sets of teeth: **deciduous** (milk teeth, 20 total) and **perman
 
 **Tooth structure:**
 - *Enamel*: hardest substance in the body; protects the crown; made of calcium phosphate.
-- *Dentine*: slightly softer than enamel; forms the bulk of the tooth.
+- *Dentine*: softer than enamel; forms the bulk of the tooth.
 - *Pulp cavity*: contains nerves and blood vessels; supplies the tooth.
 - *Cement*: anchors the root to the jawbone via the periodontal ligament.
 
@@ -284,37 +304,37 @@ Bacteria in the mouth (especially *Streptococcus mutans*) feed on sugars and pro
   <rect x="8" y="30" width="80" height="28" rx="4" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="48" y="43" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">STARCH</text>
   <text x="48" y="54" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">(large; insoluble)</text>
-  <text x="108" y="46" fill="#fbbf24" font-size="9" text-anchor="middle" font-family="sans-serif">Amylase</text>
-  <text x="108" y="56" fill="#b7bce0" font-size="7" text-anchor="middle" font-family="sans-serif">+ H2O</text>
+  <text x="108" y="39" fill="#fbbf24" font-size="9" text-anchor="middle" font-family="sans-serif">Amylase</text>
+  <text x="108" y="56" fill="#b7bce0" font-size="7" text-anchor="middle" font-family="sans-serif">+ H₂O</text>
   <line x1="88" y1="44" x2="130" y2="44" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
   <rect x="132" y="30" width="80" height="28" rx="4" fill="#1e3a5f" stroke="#34d399" stroke-width="1.5"/>
   <text x="172" y="43" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">MALTOSE</text>
   <text x="172" y="54" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">→ glucose (maltase)</text>
-  <text x="240" y="44" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">Mouth / duodenum</text>
+  <text x="266" y="47" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">Mouth / duodenum</text>
 
   <!-- Protease row -->
   <rect x="8" y="80" width="80" height="28" rx="4" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="48" y="93" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">PROTEIN</text>
   <text x="48" y="104" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">(large; insoluble)</text>
-  <text x="108" y="96" fill="#fbbf24" font-size="9" text-anchor="middle" font-family="sans-serif">Protease</text>
-  <text x="108" y="106" fill="#b7bce0" font-size="7" text-anchor="middle" font-family="sans-serif">+ H2O</text>
+  <text x="108" y="89" fill="#fbbf24" font-size="9" text-anchor="middle" font-family="sans-serif">Protease</text>
+  <text x="108" y="106" fill="#b7bce0" font-size="7" text-anchor="middle" font-family="sans-serif">+ H₂O</text>
   <line x1="88" y1="94" x2="130" y2="94" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
   <rect x="132" y="80" width="80" height="28" rx="4" fill="#1e3a5f" stroke="#34d399" stroke-width="1.5"/>
   <text x="172" y="93" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">AMINO ACIDS</text>
   <text x="172" y="104" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">(small; soluble)</text>
-  <text x="240" y="94" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">Stomach / duodenum</text>
+  <text x="266" y="97" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">Stomach / duodenum</text>
 
   <!-- Lipase row -->
   <rect x="8" y="130" width="80" height="28" rx="4" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="48" y="143" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">FAT (LIPID)</text>
   <text x="48" y="154" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">(large; insoluble)</text>
-  <text x="108" y="146" fill="#fbbf24" font-size="9" text-anchor="middle" font-family="sans-serif">Lipase</text>
-  <text x="108" y="156" fill="#b7bce0" font-size="7" text-anchor="middle" font-family="sans-serif">+ H2O</text>
+  <text x="108" y="139" fill="#fbbf24" font-size="9" text-anchor="middle" font-family="sans-serif">Lipase</text>
+  <text x="108" y="156" fill="#b7bce0" font-size="7" text-anchor="middle" font-family="sans-serif">+ H₂O</text>
   <line x1="88" y1="144" x2="130" y2="144" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
   <rect x="132" y="130" width="80" height="28" rx="4" fill="#1e3a5f" stroke="#34d399" stroke-width="1.5"/>
   <text x="172" y="143" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">FATTY ACIDS</text>
   <text x="172" y="154" fill="#34d399" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">+ GLYCEROL</text>
-  <text x="240" y="144" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">Small intestine</text>
+  <text x="266" y="147" fill="#b7bce0" font-size="8" text-anchor="middle" font-family="sans-serif">Small intestine</text>
 
   <defs>
     <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
@@ -339,11 +359,11 @@ Bacteria in the mouth (especially *Streptococcus mutans*) feed on sugars and pro
 
 **Adaptations of villi for efficient absorption:**
 
-1. **Large surface area**: villi and microvilli increase the absorptive surface by up to 600-fold compared with a smooth tube.
+1. **Large surface area**: villi and microvilli together make the absorptive surface about 60–120 times bigger than a smooth lining.
 2. **Single layer of epithelial cells**: very short diffusion distance for nutrients to cross.
-3. **Rich blood capillary network**: carries glucose and amino acids away, maintaining a steep concentration gradient for diffusion/active transport.
+3. **Rich blood capillary network**: carries glucose and amino acids away, maintaining a steep concentration gradient for diffusion.
 4. **Central lacteal**: a lymph vessel that absorbs fatty acids and glycerol (reassembled into fats before entering the lacteal as chylomicrons).
-5. **Thin walls**: further reduces diffusion distance.
+5. **Thin capillary walls**: also only one cell thick, which further shortens the diffusion distance.
 6. **Constant movement**: villi move rhythmically, stirring the intestinal contents and maintaining concentration gradients.
 
 **What is absorbed where:**
@@ -363,57 +383,48 @@ Bacteria in the mouth (especially *Streptococcus mutans*) feed on sugars and pro
       diagrams: [
         {
           caption: "A single villus — labelled cross-section showing adaptations for absorption",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labelled diagram of a single intestinal villus showing epithelial cells with microvilli, blood capillaries and central lacteal">
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Labelled diagram of a single intestinal villus showing one layer of epithelial cells with microvilli, a network of blood capillaries and the central lacteal">
   <rect width="320" height="200" fill="#0f172a" rx="8"/>
-  <!-- villus outline -->
-  <path d="M 100 190 Q 100 50 130 30 Q 160 16 190 30 Q 220 50 220 190 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
-  <!-- microvilli top -->
-  <line x1="120" y1="32" x2="120" y2="22" stroke="#34d399" stroke-width="2"/>
-  <line x1="130" y1="26" x2="130" y2="16" stroke="#34d399" stroke-width="2"/>
-  <line x1="140" y1="22" x2="140" y2="12" stroke="#34d399" stroke-width="2"/>
-  <line x1="150" y1="20" x2="150" y2="10" stroke="#34d399" stroke-width="2"/>
-  <line x1="160" y1="18" x2="160" y2="8" stroke="#34d399" stroke-width="2"/>
-  <line x1="170" y1="20" x2="170" y2="10" stroke="#34d399" stroke-width="2"/>
-  <line x1="180" y1="22" x2="180" y2="12" stroke="#34d399" stroke-width="2"/>
-  <line x1="190" y1="26" x2="190" y2="16" stroke="#34d399" stroke-width="2"/>
-  <line x1="200" y1="32" x2="200" y2="22" stroke="#34d399" stroke-width="2"/>
+  <!-- microvilli: short hairs on the outer surface of the epithelial cells -->
+  <path d="M 102 180 L 102 80 Q 102 22 160 22 Q 218 22 218 80 L 218 180" fill="none" stroke="#34d399" stroke-width="7" stroke-dasharray="1.6 2.4"/>
+  <!-- single layer of epithelial cells -->
+  <path d="M 105 180 L 105 80 Q 105 25 160 25 Q 215 25 215 80 L 215 180 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
+  <path d="M 110.5 180 L 110.5 80 Q 110.5 30.5 160 30.5 Q 209.5 30.5 209.5 80 L 209.5 180" fill="none" stroke="#38bdf8" stroke-width="11" stroke-opacity="0.45" stroke-dasharray="8.5 1"/>
+  <path d="M 116 180 L 116 80 Q 116 36 160 36 Q 204 36 204 80 L 204 180" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <!-- blood capillary network around the lacteal -->
+  <path d="M 128 180 L 128 84 Q 128 48 160 48 Q 192 48 192 84 L 192 180" fill="none" stroke="#fb7185" stroke-width="3"/>
+  <path d="M 128 96 Q 160 74 192 96 M 128 128 Q 138 120 148 128 M 172 128 Q 182 120 192 128 M 128 156 Q 138 148 148 156 M 172 156 Q 182 148 192 156 M 148 128 L 148 156 M 172 128 L 172 156" fill="none" stroke="#fb7185" stroke-width="2"/>
   <!-- lacteal -->
-  <path d="M 155 185 Q 155 120 155 70 Q 155 50 155 40" fill="none" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/>
-  <!-- capillaries -->
-  <ellipse cx="130" cy="100" rx="12" ry="40" fill="none" stroke="#fb7185" stroke-width="2"/>
-  <ellipse cx="190" cy="100" rx="12" ry="40" fill="none" stroke="#fb7185" stroke-width="2"/>
-  <!-- epithelial cell layer hint -->
-  <path d="M 100 190 Q 100 50 130 30 Q 160 16 190 30 Q 220 50 220 190" fill="none" stroke="#38bdf8" stroke-width="3"/>
-
+  <path d="M 160 175 L 160 100" fill="none" stroke="#a78bfa" stroke-width="9" stroke-linecap="round"/>
+  <!-- label lines, each ending in a dot on the part it names -->
+  <g stroke="#e2e8f0" stroke-width="0.8" fill="#eef0ff">
+    <path d="M 230 28 L 205 35"/><circle cx="205" cy="35" r="1.6"/>
+    <path d="M 230 76 L 209 76"/><circle cx="209" cy="76" r="1.6"/>
+    <path d="M 230 140 L 160 140"/><circle cx="160" cy="140" r="1.6"/>
+    <path d="M 88 104 L 128 104"/><circle cx="128" cy="104" r="1.6"/>
+  </g>
   <!-- labels -->
-  <text x="222" y="25" fill="#34d399" font-size="8" font-family="sans-serif">Microvilli</text>
-  <text x="222" y="38" fill="#b7bce0" font-size="7" font-family="sans-serif">(brush border)</text>
-
-  <line x1="218" y1="44" x2="200" y2="55" stroke="#38bdf8" stroke-width="1"/>
-  <text x="220" y="58" fill="#38bdf8" font-size="8" font-family="sans-serif">Epithelial</text>
-  <text x="220" y="68" fill="#38bdf8" font-size="8" font-family="sans-serif">cells (1 layer)</text>
-
-  <line x1="140" y1="100" x2="118" y2="100" stroke="#fb7185" stroke-width="1"/>
-  <text x="46" y="98" fill="#fb7185" font-size="8" font-family="sans-serif">Blood</text>
-  <text x="46" y="108" fill="#fb7185" font-size="8" font-family="sans-serif">capillary</text>
-  <text x="46" y="118" fill="#b7bce0" font-size="7" font-family="sans-serif">(glucose,</text>
-  <text x="46" y="128" fill="#b7bce0" font-size="7" font-family="sans-serif">amino acids)</text>
-
-  <line x1="155" y1="105" x2="170" y2="105" stroke="#a78bfa" stroke-width="1"/>
-  <text x="194" y="102" fill="#a78bfa" font-size="8" font-family="sans-serif">Lacteal</text>
-  <text x="194" y="112" fill="#b7bce0" font-size="7" font-family="sans-serif">(fatty acids</text>
-  <text x="194" y="122" fill="#b7bce0" font-size="7" font-family="sans-serif">+ glycerol)</text>
-
-  <text x="90" y="185" fill="#b7bce0" font-size="7" font-family="sans-serif" text-anchor="middle">Gut lumen</text>
-  <text x="160" y="198" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">Single Villus</text>
+  <text x="233" y="29" fill="#34d399" font-size="9" font-family="sans-serif">Microvilli</text>
+  <text x="233" y="39" fill="#b7bce0" font-size="8" font-family="sans-serif">(brush border)</text>
+  <text x="233" y="75" fill="#38bdf8" font-size="9" font-family="sans-serif">Epithelial cells</text>
+  <text x="233" y="85" fill="#b7bce0" font-size="8" font-family="sans-serif">(one cell thick)</text>
+  <text x="233" y="139" fill="#a78bfa" font-size="9" font-family="sans-serif">Lacteal</text>
+  <text x="233" y="149" fill="#b7bce0" font-size="8" font-family="sans-serif">(fatty acids</text>
+  <text x="233" y="158" fill="#b7bce0" font-size="8" font-family="sans-serif">+ glycerol)</text>
+  <text x="85" y="98" fill="#fb7185" font-size="9" text-anchor="end" font-family="sans-serif">Blood capillaries</text>
+  <text x="85" y="108" fill="#b7bce0" font-size="8" text-anchor="end" font-family="sans-serif">(glucose,</text>
+  <text x="85" y="117" fill="#b7bce0" font-size="8" text-anchor="end" font-family="sans-serif">amino acids)</text>
+  <text x="14" y="28" fill="#b7bce0" font-size="8" font-family="sans-serif">Gut lumen</text>
+  <text x="14" y="38" fill="#b7bce0" font-size="8" font-family="sans-serif">(digested food)</text>
+  <text x="160" y="194" fill="#38bdf8" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">Single Villus</text>
 </svg>`,
         },
       ],
       discovery: {
         problem:
-          "The small intestine is about 6 m long. Even so, if its inner surface were perfectly smooth, only a few square metres of absorptive area would be available. Yet the rate of absorption of a large meal is remarkably fast. What structural features might account for this?",
+          "The small intestine is about 6 m long. Even so, if its inner surface were perfectly smooth, only about half a square metre of absorptive area would be available. Yet the rate of absorption of a large meal is remarkably fast. What structural features might account for this?",
         idea:
-          "Three levels of folding multiply the surface area enormously: (1) circular folds of the gut wall, (2) villi projecting from those folds, and (3) microvilli on each epithelial cell. Together they increase the surface area to approximately 200 m² — the size of a tennis court — in a tube less than 4 cm in diameter.",
+          "Three levels of folding multiply the surface area enormously: (1) circular folds of the gut wall, (2) villi projecting from those folds, and (3) microvilli on each epithelial cell. Together they increase the surface area to about 30 m² — roughly half a badminton court — in a tube only about 2.5 cm across. (Older books say 200 m², 'a tennis court', but measurements published in 2014 showed it is much less.)",
       },
       whyItWorks:
         "Absorption rate depends on Fick's law: rate ∝ (surface area × concentration difference) / diffusion distance. Villi maximise surface area; a single epithelial cell layer minimises diffusion distance; a dense capillary network maintains the concentration gradient by constantly removing absorbed molecules. Each adaptation directly targets one term in this relationship.",
@@ -494,7 +505,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
       ],
       discovery: {
         problem:
-          "You eat a huge plate of pasta. Your blood glucose should rocket — yet a blood test an hour later shows it has barely risen above normal. Where did all that glucose go, and what stopped a dangerous spike?",
+          "You eat a huge plate of pasta. Your blood glucose should rocket — yet a blood test two to three hours later shows it is back to normal. Where did all that glucose go, and what stopped a dangerous spike?",
         idea:
           "The hepatic portal vein takes the absorbed glucose to the liver before it reaches the general circulation. The liver mops up the excess and locks it away as insoluble glycogen, releasing it again only when blood glucose later falls. The liver acts as a buffer that smooths out the peaks and troughs of feeding.",
       },
@@ -511,12 +522,12 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
       heading: "Practical: Investigating Energy Content in a Food Sample (Triple 2.33B)",
       discovery: {
         problem: "A crisp packet claims 21 kJ per gram, yet when you burn a 1.0 g crisp under a boiling tube of 20 cm³ water in the school lab, the water warms by only 30 °C — giving just 2.5 kJ/g! Did the manufacturer lie, or where did nearly 90% of the thermal energy go?",
-        idea: "Simple boiling-tube calorimetry loses huge amounts of thermal energy to the surrounding air, to heating the glass tube and mounted needle, and through **incomplete combustion** (black soot). Real food labels use a sealed **bomb calorimeter** surrounded by an insulated water jacket and pure oxygen!"
+        idea: "Simple boiling-tube calorimetry loses huge amounts of thermal energy to the surrounding air, to heating the glass tube and mounted needle, and through **incomplete combustion** (black soot). The energy values behind food labels come from burning food in a sealed **bomb calorimeter**, filled with pure oxygen and surrounded by a water jacket!"
       },
       body: `**1. Method — Burning Food Calorimetry (Edexcel Core Practical 2.33B)**
 1. Measure a fixed volume of cold water (e.g. **20 cm³ = 20 g**, since 1 cm³ water has mass 1 g) into a boiling tube clamped at a fixed angle, and record its **initial temperature (T₁)** with a thermometer.
 2. Weigh a dry food sample (e.g. peanut, crisp, cracker) on an electronic balance to find its **initial mass (m)**.
-3. Impale the food on a **mounted needle**, ignite it in a Bunsen flame, and immediately hold the burning food directly underneath the boiling tube. If the flame goes out, relight it quickly and continue until the food will no longer burn.
+3. Impale the food on a **mounted needle**, ignite it in a Bunsen flame, and immediately hold the burning food directly underneath the boiling tube. If the flame goes out, relight it quickly and continue until the food will no longer burn. Weigh any unburned residue: mass of food burned = m − residue.
 4. Stir the water gently and record the **highest final temperature reached (T₂)**, so **ΔT = T₂ − T₁**.
 
 **2. Calculating Energy Content per Gram**
@@ -531,7 +542,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
       diagrams: [
         {
           caption: "Edexcel 2.33B Food Calorimetry setup and bomb-calorimeter style insulation upgrades",
-          svg: `<svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Food calorimetry boiling tube apparatus"><rect x="4" y="4" width="672" height="182" rx="12" fill="#131735" stroke="#2c3366"/><rect x="115" y="28" width="44" height="96" rx="18" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2.5"/><line x1="137" y1="16" x2="137" y2="108" stroke="#fb7185" stroke-width="3"/><polygon points="137,132 127,154 147,154" fill="#fbbf24"/><line x1="65" y1="162" x2="137" y2="154" stroke="#b7bce0" stroke-width="3"/><text x="205" y="55" fill="#38bdf8" font-size="12" font-weight="bold">Boiling tube: 20 cm³ (= 20 g) water</text><text x="205" y="76" fill="#fb7185" font-size="11">Thermometer records ΔT = T₂ − T₁</text><text x="205" y="98" fill="#fbbf24" font-size="11">Burning weighed food on mounted needle</text><text x="205" y="128" fill="#34d399" font-size="12" font-weight="bold">E (J/g) = (m_water × 4.2 × ΔT) ÷ m_food</text><text x="205" y="152" fill="#b7bce0" font-size="10">Upgrade: foil draught shield + lid + O₂ supply + stir water</text></svg>`
+          svg: `<svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Food calorimetry apparatus: burning food on a mounted needle held under an open boiling tube of water with a thermometer in it"><rect x="4" y="4" width="672" height="182" rx="12" fill="#131735" stroke="#2c3366"/><path d="M 115 54 L 159 54 L 159 102 A 22 22 0 0 1 115 102 Z" fill="#38bdf8" fill-opacity="0.3"/><path d="M 111 28 L 115 32 L 115 102 A 22 22 0 0 0 159 102 L 159 32 L 163 28" fill="none" stroke="#38bdf8" stroke-width="2.5"/><line x1="137" y1="14" x2="137" y2="106" stroke="#fb7185" stroke-width="3"/><polygon points="137,130 128,152 146,152" fill="#fbbf24"/><ellipse cx="137" cy="155" rx="9" ry="4.5" fill="#b45309"/><line x1="65" y1="164" x2="133" y2="156" stroke="#b7bce0" stroke-width="3"/><text x="205" y="55" fill="#38bdf8" font-size="12" font-weight="bold">Boiling tube: 20 cm³ (= 20 g) water</text><text x="205" y="76" fill="#fb7185" font-size="11">Thermometer records ΔT = T₂ − T₁</text><text x="205" y="98" fill="#fbbf24" font-size="11">Burning weighed food on mounted needle</text><text x="205" y="128" fill="#34d399" font-size="12" font-weight="bold">E (J/g) = (mass of water × 4.2 × ΔT) ÷ mass of food burned</text><text x="205" y="152" fill="#b7bce0" font-size="10">Upgrade: foil draught shield + lid + O₂ supply + stir water</text></svg>`
         }
       ],
       keyPoints: [
@@ -551,13 +562,13 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
   learn: {
     keyFacts: [
       "Food calorimetry (2.33B): Energy (J/g) = (mass of water \u00d7 4.2 \u00d7 \u0394T) \u00f7 mass of food; reduce heat loss with an insulated shield/lid and O\u2082 supply.",
-      "A balanced diet contains carbohydrates, fats, proteins, vitamins (C, D), minerals (Ca, Fe), dietary fibre, and water.",
+      "A balanced diet contains carbohydrates, fats, proteins, vitamins (including A, C and D), minerals (including calcium and iron), dietary fibre, and water.",
       "Vitamin C deficiency causes scurvy (bleeding gums, poor wound healing); vitamin D deficiency causes rickets (soft bones).",
       "Amylase converts starch → maltose in the mouth and duodenum; maltase then converts maltose → glucose.",
       "Pepsin (protease) digests proteins in the stomach at pH 2; the stomach also produces HCl to kill bacteria.",
       "Lipase digests fats → fatty acids + glycerol in the small intestine.",
       "Bile is produced by the liver, stored in the gall bladder, and emulsifies fats and neutralises acid in the duodenum.",
-      "Villi and microvilli in the ileum provide a large surface area (~200 m²) for absorption.",
+      "Folds, villi and microvilli give the small intestine a large surface area (about 30 m²) for absorption.",
       "Glucose and amino acids are absorbed into blood capillaries; fatty acids and glycerol enter lacteals (lymph).",
       "The colon absorbs water from undigested material to form faeces.",
       "The hepatic portal vein carries absorbed glucose and amino acids to the liver, the main site of assimilation.",
@@ -642,7 +653,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           "It absorbs glucose into the bloodstream.",
         ],
         answerIndex: 1,
-        explanation: "Bile is not an enzyme and does not chemically digest fats. It emulsifies fats — breaking large globules into smaller droplets to increase surface area for lipase — and neutralises the acidic chyme from the stomach, providing the alkaline pH needed for pancreatic enzymes. The other options describe functions of enzymes or absorption processes.",
+        explanation: "Bile is not an enzyme and does not chemically digest fats. It emulsifies fats — breaking large globules into smaller droplets to increase surface area for lipase — and neutralises the acidic chyme from the stomach, providing the alkaline pH needed for pancreatic enzymes. The other options describe jobs done by lipase, by hydrochloric acid and by the villi.",
         guideRef: "Digestive Enzymes and Bile",
         difficulty: "core",
         hints: [
@@ -735,10 +746,10 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
         modelAnswer:
           "The stomach produces pepsin, which is a protease enzyme that digests proteins by hydrolysing peptide bonds, breaking proteins into shorter peptides and amino acids. Hydrochloric acid (HCl) creates the strongly acidic conditions (pH ≈ 2) in the stomach lumen, which is the optimal pH for pepsin to work efficiently. HCl also kills most bacteria and other pathogens that enter with food, protecting against infection. Additionally, HCl denatures proteins, unfolding them and making their peptide bonds more accessible to pepsin.",
         markScheme: [
-          "Pepsin is a protease / digests proteins into peptides / amino acids",
+          "Pepsin is a protease / an enzyme that digests proteins",
           "HCl provides optimal (acidic) pH for pepsin activity",
           "HCl kills bacteria / pathogens in food",
-          "HCl denatures proteins / unfolds protein structure",
+          "Proteins are broken down into peptides / amino acids (or: HCl denatures / unfolds proteins, so they are easier to digest)",
         ],
         commonError:
           "Confusing pepsin and pepsinogen — pepsin is the active enzyme; it is secreted as inactive pepsinogen and activated by HCl. At IGCSE level, 'pepsin' is sufficient.",
@@ -755,7 +766,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
         question: "A student designs an experiment to investigate the effect of bile on the digestion of fat by lipase. Describe how the student should set up the experiment, identify the key variables, and explain the expected result. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Set-up: Prepare two test tubes, each containing: fat emulsion (e.g. full-fat milk), lipase solution, and a pH indicator (e.g. phenolphthalein — pink in alkaline, colourless in acid). Add sodium carbonate solution so that the mixture starts alkaline (about pH 9) and the indicator is pink. Test tube A also contains bile solution; test tube B contains an equal volume of water (control). Place both tubes in a water bath at 37°C (body temperature) and record the time for the indicator to change from pink to colourless (as fatty acids produced by lipase lower the pH).\n\nVariables: Independent — presence/absence of bile. Dependent — time for colour change (rate of fat digestion). Controlled — temperature, volume and concentration of lipase, fat, starting pH, volume of bile/water added.\n\nExpected result: Test tube A (with bile) will change colour faster than test tube B (without bile). Bile emulsifies fat globules into smaller droplets, greatly increasing the surface area available for lipase to act on, so digestion is faster.",
+          "Set-up: Prepare two test tubes, each containing: fat emulsion (e.g. full-fat milk), lipase solution, and a pH indicator (e.g. phenolphthalein — pink in alkaline, colourless in acid). Add sodium carbonate solution so that the mixture starts alkaline (about pH 9) and the indicator is pink. Test tube A also contains bile solution; test tube B contains an equal volume of water (control). Warm both tubes in a water bath at 37°C (body temperature), add the lipase last, and record the time for the indicator to change from pink to colourless (as fatty acids produced by lipase lower the pH).\n\nVariables: Independent — presence/absence of bile. Dependent — time for colour change (rate of fat digestion). Controlled — temperature, volume and concentration of lipase, fat, starting pH, volume of bile/water added.\n\nExpected result: Test tube A (with bile) will change colour faster than test tube B (without bile). Bile emulsifies fat globules into smaller droplets, greatly increasing the surface area available for lipase to act on, so digestion is faster.",
         markScheme: [
           "Two test tubes: one with bile, one without (water as control) / fair test",
           "Both contain lipase and fat (e.g. milk) at same concentrations",
@@ -779,9 +790,9 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           {
             label: "Method using phenolphthalein pH indicator",
             steps: [
-              "Add 5 cm³ full-fat milk + 1 cm³ lipase + 0.5 cm³ phenolphthalein to each tube; adjust starting pH to about 9 with Na2CO3 so indicator is pink.",
+              "Add 5 cm³ full-fat milk + 0.5 cm³ phenolphthalein to each tube, then the same volume of sodium carbonate solution to each, so that the indicator is pink (about pH 9).",
               "Add 1 cm³ bile solution to tube A; 1 cm³ distilled water to tube B (control).",
-              "Place both tubes in a 37°C water bath. Start a timer.",
+              "Warm both tubes in a 37°C water bath. Then add 1 cm³ lipase to each tube and start a timer.",
               "Record the time taken for the indicator to turn colourless (pH drops below about 8 as fatty acids form).",
               "Repeat 3 times; calculate mean. Shorter time in tube A → bile speeds fat digestion.",
             ],
@@ -881,7 +892,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Calcium — scurvy",
             ],
             answerIndex: 2,
-            explanation: "Vitamin D deficiency causes rickets in children (soft bones). Vitamin C deficiency causes scurvy (bleeding gums), and iron deficiency causes anaemia — so the first two rows are swapped. Calcium deficiency weakens bones, but scurvy is caused by a lack of vitamin C, not calcium.",
+            explanation: "Vitamin D deficiency causes rickets in children (soft bones). Vitamin C deficiency causes scurvy (bleeding gums), and iron deficiency causes anaemia — so the vitamin C and iron rows have each other's disease. Calcium deficiency weakens bones, but scurvy is caused by a lack of vitamin C, not calcium.",
             guideRef: "Balanced Diet and Nutrients",
             difficulty: "challenge",
             hints: [
@@ -1031,7 +1042,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Bile transports fatty acids into the lacteal.",
             ],
             answerIndex: 1,
-            explanation: "Bile contains bile salts that emulsify fats — they break large fat globules into many small droplets. This greatly increases the total surface area exposed to lipase, speeding up fat digestion. Bile is not an enzyme, so it does not hydrolyse fat itself; it is alkaline (it raises pH), and it does not transport fatty acids.",
+            explanation: "Bile contains bile salts that emulsify fats — they break large fat globules into many small droplets. This greatly increases the total surface area exposed to lipase, speeding up fat digestion. Bile is not an enzyme, so it does not hydrolyse fat itself; it is alkaline (it raises pH), and fatty acids reach the lacteal through the epithelial cells, not in bile.",
             guideRef: "Digestive Enzymes and Bile",
             difficulty: "core",
             hints: [
@@ -1088,7 +1099,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Fat is present",
             ],
             answerIndex: 2,
-            explanation: "Iodine solution turns from orange-brown to blue-black in the presence of starch. Reducing sugars are tested with Benedict's solution (brick-red when heated); protein with biuret (purple); fat with the emulsion test or ethanol.",
+            explanation: "Iodine solution turns from orange-brown to blue-black in the presence of starch. Reducing sugars are tested with Benedict's solution (brick-red when heated); protein with biuret (purple); fat with the emulsion test (ethanol, then water).",
             guideRef: "Digestive Enzymes and Bile",
             difficulty: "warmup",
           },
@@ -1118,12 +1129,12 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             question: "A patient cannot release bile into the duodenum. Apart from poorer fat digestion, what secondary problem is most likely?",
             options: [
               "Protein digestion stops completely in the stomach because gastric pepsin requires bile to remain active.",
-              "The chyme entering the duodenum is not neutralised, so it stays acidic and pancreatic enzymes work less well.",
+              "The chyme entering the duodenum is neutralised less, so it stays more acidic and pancreatic enzymes work less well.",
               "Starch can no longer be digested anywhere along the gut because salivary and pancreatic amylase require bile.",
               "Water can no longer be reabsorbed in the colon, because bile is needed to create the osmotic gradient there.",
             ],
             answerIndex: 1,
-            explanation: "Bile is alkaline and neutralises the acidic chyme arriving from the stomach, giving the slightly alkaline pH that pancreatic amylase, lipase and protease need. Without bile, the duodenum stays too acidic and these enzymes work less efficiently. Pepsin works in the stomach (not bile-dependent); starch is still digested by amylase; water absorption in the colon is unaffected.",
+            explanation: "Bile is alkaline and helps to neutralise the acidic chyme arriving from the stomach, giving the slightly alkaline pH that pancreatic amylase, lipase and protease need. Without bile, only the alkaline pancreatic juice is left to do this, so the duodenum is likely to be too acidic and these enzymes work less efficiently. Pepsin works in the stomach (not bile-dependent); starch is still digested by amylase; water absorption in the colon is unaffected.",
             guideRef: "Digestive Enzymes and Bile",
             difficulty: "challenge",
             hints: [
@@ -1242,7 +1253,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           },
           {
             id: "bio-human-nutrition-bm3-07",
-            question: "Most of the water remaining in the gut contents is absorbed in which region?",
+            question: "The small intestine absorbs most of the water in the gut. Which region then absorbs most of the water that is left?",
             options: [
               "Stomach (gastric chamber)",
               "Duodenum (upper small intestine)",
@@ -1250,7 +1261,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Colon (large intestine)",
             ],
             answerIndex: 3,
-            explanation: "While some water is absorbed throughout the gut, the colon (large intestine) reabsorbs most of the remaining water from the undigested material, helping to form solid faeces. Failure of this absorption (e.g. in diarrhoea) leaves the faeces watery.",
+            explanation: "Most of the water is absorbed in the small intestine. The colon (large intestine) then absorbs most of what is left in the undigested material, helping to form solid faeces. Failure of this absorption (e.g. in diarrhoea) leaves the faeces watery.",
             guideRef: "The Alimentary Canal",
             difficulty: "core",
             hints: [
@@ -1294,7 +1305,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           },
           {
             id: "bio-human-nutrition-bm3-10",
-            question: "The small intestine of an adult is about 6 m long, yet villi and microvilli give it an absorptive surface area of roughly 200 m². Why is such a large surface area an advantage?",
+            question: "The small intestine of an adult is about 6 m long, yet villi and microvilli give it an absorptive surface area of roughly 30 m². Why is such a large surface area an advantage?",
             options: [
               "It increases the rate of peristalsis along the gut.",
               "It increases the rate at which digested nutrients can be absorbed.",
@@ -1330,7 +1341,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Test for fat (triglyceride lipids)",
             ],
             answerIndex: 2,
-            explanation: "Benedict's solution is heated with a sample to test for reducing sugars such as glucose; a positive result changes from blue to brick-red. Starch uses iodine (blue-black); protein uses biuret (purple); fat uses the emulsion or ethanol test.",
+            explanation: "Benedict's solution is heated with a sample to test for reducing sugars such as glucose; a positive result changes from blue to brick-red. Starch uses iodine (blue-black); protein uses biuret (purple); fat uses the emulsion (ethanol) test.",
             guideRef: "Digestive Enzymes and Bile",
             difficulty: "warmup",
           },
@@ -1415,7 +1426,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             difficulty: "challenge",
             hints: [
               "Did the substance ever take part in the body's chemistry?",
-              "Faeces are mostly undigested food that never entered cells.",
+              "The undigested food in faeces never entered the body's cells.",
               "Urea and carbon dioxide are MADE by reactions inside cells.",
               "One term is for food waste, the other for metabolic waste.",
             ],
@@ -1545,8 +1556,8 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             markScheme: [
               "Vitamin C needed for collagen synthesis / strong connective tissue",
               "Deficiency disease named: scurvy",
-              "Symptom: bleeding / swollen gums (or loose teeth)",
-              "Symptom: slow / poor wound healing",
+              "Bleeding / swollen gums (or another correct symptom)",
+              "A second symptom, e.g. slow wound healing / loose teeth / easy bruising",
             ],
             commonError:
               "Naming the deficiency as rickets or anaemia — those are vitamin D and iron deficiencies. Scurvy is specifically the vitamin C disease.",
@@ -1567,8 +1578,8 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             markScheme: [
               "Calcium is deposited in / hardens bones (and teeth)",
               "Vitamin D is needed for absorption of calcium from the gut",
-              "Without vitamin D, calcium is poorly absorbed even if eaten",
-              "Child develops rickets / soft / bowed / deformed bones",
+              "Rickets develops / child has rickets",
+              "Bones are soft / bowed / deformed (poorly mineralised)",
             ],
             commonError:
               "Stating that vitamin D itself hardens the bone — its role is to enable calcium absorption; calcium is the mineral that hardens bone.",
@@ -1621,7 +1632,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             hints: [
               "Think of biological factors (age, sex, size) and lifestyle factors (activity, pregnancy).",
               "For each, say what it does to energy demand.",
-              "Growth and muscle activity are the two biggest energy uses.",
+              "Growth and muscle activity both need a lot of extra energy.",
             ],
           },
           {
@@ -1669,7 +1680,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           },
           {
             id: "bio-human-nutrition-bq1-09",
-            question: "A dietician compares two adults of the same age, sex and body mass: Adult A is a manual labourer; Adult B works at a desk. (a) State who needs more energy each day. (b) A food label gives 250 kJ per 100 g for a yoghurt. Calculate the energy in a 150 g pot. Show your working. [4 marks]",
+            question: "A dietician compares two adults of the same age, sex and body mass: Adult A is a manual labourer; Adult B works at a desk. (a) State who needs more energy each day, and why. (b) A food label gives 250 kJ per 100 g for a yoghurt. Calculate the energy in a 150 g pot. Show your working. [4 marks]",
             marks: 4,
             modelAnswer:
               "(a) Adult A (the manual labourer) needs more energy per day, because greater physical activity means more muscle contraction and therefore more energy use.\n(b) Energy per gram = 250 ÷ 100 = 2.5 kJ per g. For 150 g: 2.5 × 150 = 375 kJ. So a 150 g pot provides 375 kJ.",
@@ -1707,11 +1718,11 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             modelAnswer:
               "Overnutrition means taking in more energy (calories) than the body uses. The excess energy is stored as fat, leading to obesity. Obesity increases the risk of type 2 diabetes, high blood pressure, heart disease and joint problems, because of the strain of extra body mass and the metabolic effects of excess fat. Undernutrition is the opposite: too little food overall (causing marasmus) or too little of a specific nutrient (e.g. protein causing kwashiorkor, or vitamins/minerals causing deficiency diseases). So overnutrition is a problem of excess energy stored as fat, whereas undernutrition is a problem of insufficient energy or nutrients leading to weight loss, poor growth and deficiency diseases. Both are forms of malnutrition (an unbalanced diet).",
             markScheme: [
-              "Overnutrition: energy intake exceeds energy used / output",
-              "Excess energy stored as fat → obesity",
+              "Excess energy stored as fat",
+              "Obesity / becoming very overweight",
               "Obesity raises risk of named disease (type 2 diabetes / heart disease / high blood pressure)",
               "Undernutrition: too little food (marasmus) or too little of a nutrient (kwashiorkor / deficiency disease)",
-              "Both are types of malnutrition / unbalanced diet",
+              "Undernutrition causes weight loss / poor growth (or: both are forms of malnutrition)",
             ],
             commonError:
               "Treating 'malnutrition' as meaning only starvation — malnutrition includes overnutrition (too much) as well as undernutrition (too little).",
@@ -1721,9 +1732,9 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "What happens to energy that is taken in but not used?",
               "Name a disease linked to obesity.",
               "Undernutrition can be a lack of total food OR a lack of one nutrient — give both.",
-              "What word covers BOTH too much and too little?",
+              "What happens to the body of someone who eats too little? Contrast it with your first part.",
             ],
-            strategy: "Define each term, give a consequence with an example, then state what they share (malnutrition).",
+            strategy: "Explain the harm done by excess energy, then contrast it with too little food: give a cause and an effect for each.",
           },
         ],
       },
@@ -1773,7 +1784,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Peristalsis = wave(s) of muscular contraction moving food along the gut",
               "Two muscle layers: circular and longitudinal",
               "Circular muscle contracts behind the bolus to push it forward",
-              "Coordinated contraction/relaxation forms a travelling wave / moves food one way",
+              "Ahead of the food, longitudinal muscle contracts / circular muscle relaxes, so the tube widens (or: the wave travels along, moving food one way)",
             ],
             commonError:
               "Saying the gut has only one muscle, or that gravity moves the food — peristalsis works even when upside down.",
@@ -1807,7 +1818,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             question: "Describe the structure of a tooth, naming the enamel, dentine and pulp cavity and giving the role of each. [4 marks]",
             marks: 4,
             modelAnswer:
-              "Enamel is the hard, white outer layer covering the crown of the tooth; it is the hardest substance in the body (made of calcium phosphate) and protects the tooth from wear and acid. Dentine lies beneath the enamel and forms the bulk of the tooth; it is slightly softer than enamel and supports it. The pulp cavity is the central space containing nerves (which give sensation/pain) and blood vessels (which supply oxygen and nutrients to the living tooth tissue).",
+              "Enamel is the hard, white outer layer covering the crown of the tooth; it is the hardest substance in the body (made of calcium phosphate) and protects the tooth from wear and acid. Dentine lies beneath the enamel and forms the bulk of the tooth; it is softer than enamel and supports it. The pulp cavity is the central space containing nerves (which give sensation/pain) and blood vessels (which supply oxygen and nutrients to the living tooth tissue).",
             markScheme: [
               "Enamel = hard outer layer / protects tooth / hardest substance",
               "Dentine = softer layer forming the bulk of the tooth beneath enamel",
@@ -1894,7 +1905,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             question: "State the difference between egestion and excretion, and classify each of these as egested or excreted: (i) faeces, (ii) urea, (iii) carbon dioxide. [4 marks]",
             marks: 4,
             modelAnswer:
-              "Egestion is the removal of undigested food material that was never absorbed into the body's cells. Excretion is the removal of waste products made by the body's own metabolic reactions. (i) Faeces — egested (mostly undigested food). (ii) Urea — excreted (a metabolic waste from breaking down excess amino acids). (iii) Carbon dioxide — excreted (a waste product of respiration).",
+              "Egestion is the removal of undigested food material that was never absorbed into the body's cells. Excretion is the removal of waste products made by the body's own metabolic reactions. (i) Faeces — egested (undigested food). (ii) Urea — excreted (a metabolic waste from breaking down excess amino acids). (iii) Carbon dioxide — excreted (a waste product of respiration).",
             markScheme: [
               "Egestion = removal of undigested food (not made by the body)",
               "Excretion = removal of metabolic waste made by the body",
@@ -1931,7 +1942,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             guideRef: "The Alimentary Canal",
             difficulty: "challenge",
             hints: [
-              "Which part of the gut normally reabsorbs most of the water?",
+              "After the small intestine, which part of the gut absorbs most of the water that is left?",
               "What happens if the contents move through too fast?",
               "List why water is essential in the body.",
               "Why is a baby especially at risk from losing fluid?",
@@ -1952,8 +1963,8 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             modelAnswer:
               "Amylase digests starch into maltose; it is produced in the salivary glands and the pancreas, and acts in the mouth and the small intestine (duodenum).",
             markScheme: [
-              "Substrate: starch",
-              "Product: maltose",
+              "Starch",
+              "Maltose",
               "Also produced in the pancreas",
               "Acts in the small intestine / duodenum",
             ],
@@ -1989,7 +2000,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Provides low / acidic pH (about pH 2)",
               "This is the optimum pH for pepsin / lets pepsin work",
               "Kills bacteria / pathogens in food",
-              "(Extra) denatures proteins, aiding digestion",
+              "This helps to prevent infection / food poisoning (or: the acid unfolds proteins, making them easier to digest)",
             ],
             commonError:
               "Saying the acid digests the food directly — it is the enzymes that digest; the acid provides the right conditions and kills bacteria.",
@@ -2101,7 +2112,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Lipase digests fat into fatty acids (and glycerol)",
               "Fatty acids are acidic → lower pH → indicator changes colour",
               "Bile emulsifies fat / increases surface area",
-              "Greater surface area → faster lipase action → faster colour change",
+              "Larger surface area lets lipase digest the fat faster, so the colour changes sooner",
             ],
             commonError:
               "Saying bile digests the fat or that bile changes the pH directly here — the faster colour change is due to faster lipase action because of the increased surface area.",
@@ -2134,7 +2145,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             guideRef: "Digestive Enzymes and Bile",
             difficulty: "core",
             hints: [
-              "Each enzyme has its own substrate ending in '-ase' clue.",
+              "Enzyme names end in '-ase', and the start of the name is a clue to the substrate (protease → protein, lipase → lipid).",
               "Amylase → maltose, not glucose directly.",
               "Lipase gives TWO products — name both.",
             ],
@@ -2213,7 +2224,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               "Rich blood capillary supply maintains concentration gradient (or lacteal for fats)",
             ],
             commonError:
-              "Listing 'long' rather than the actual adaptations — give specific features (surface area, thin wall, blood supply).",
+              "Listing 'long': length is an adaptation of the whole small intestine, not of a villus. Give features of the villus itself (surface area, thin wall, blood supply).",
             guideRef: "Absorption: Structure of Villi",
             difficulty: "core",
             hints: [
@@ -2229,7 +2240,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             modelAnswer:
               "By the end of absorbing a meal, the concentration of glucose in the gut can become lower than in the blood and epithelial cells. Diffusion would only move glucose down its concentration gradient and would stop (or reverse) once levels equalised, so some glucose would be left unabsorbed. Active transport can move glucose against its concentration gradient, from low to high concentration, ensuring that as much glucose as possible is absorbed. This requires energy in the form of ATP, which comes from respiration in the epithelial cells (which contain many mitochondria), and carrier proteins in the cell membrane.",
             markScheme: [
-              "Glucose may need to move against the concentration gradient",
+              "The glucose concentration in the gut can become lower than in the cells / blood",
               "Diffusion only works down a gradient / would leave glucose unabsorbed",
               "Active transport moves glucose from low to high concentration",
               "Requires energy / ATP from respiration (and carrier proteins)",
@@ -2271,7 +2282,7 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             question: "Describe two functions of the liver in human nutrition (assimilation). [4 marks]",
             marks: 4,
             modelAnswer:
-              "1. Regulation of blood glucose: the liver removes excess glucose from the blood arriving in the hepatic portal vein and stores it as glycogen; it later breaks glycogen back down to glucose when blood glucose is low, keeping the level steady. 2. Processing of amino acids: the liver removes excess amino acids that cannot be stored and breaks them down (deamination), forming urea (which is excreted by the kidneys) and a carbohydrate part that can be used for energy.",
+              "1. Regulation of blood glucose: the liver removes excess glucose from the blood arriving in the hepatic portal vein and stores it as glycogen; it later breaks glycogen back down to glucose when blood glucose is low, keeping the level steady. 2. Processing of amino acids: the liver removes excess amino acids that cannot be stored and breaks them down (deamination), forming urea (which is excreted by the kidneys) and leaving a carbon-containing part that can be respired for energy or stored.",
             markScheme: [
               "Regulates blood glucose / stores excess glucose as glycogen",
               "Releases glucose from glycogen when blood glucose is low",
@@ -2336,18 +2347,18 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
           },
           {
             id: "bio-human-nutrition-bq4-09",
-            question: "The small intestine is about 6 m long with a folded surface giving roughly 200 m² of absorptive area. (a) Explain how this large area aids absorption. (b) If a smooth tube of the same length had only about 0.5 m² of surface, how many times greater is the villi-folded surface? Show your working. [4 marks]",
+            question: "The small intestine is about 6 m long with a folded surface giving roughly 30 m² of absorptive area. (a) Explain how this large area aids absorption. (b) If a smooth tube of the same length had only about 0.5 m² of surface, how many times greater is the villi-folded surface? Show your working. [4 marks]",
             marks: 4,
             modelAnswer:
-              "(a) A large surface area means many more molecules can be absorbed at the same time, so the rate of absorption of digested nutrients is much higher than across a smooth tube; this lets a whole meal be absorbed quickly. (b) Number of times greater = 200 ÷ 0.5 = 400. So the folded surface is about 400 times greater than a smooth tube of the same length.",
+              "(a) A large surface area means many more molecules can be absorbed at the same time, so the rate of absorption of digested nutrients is much higher than across a smooth tube; this lets a whole meal be absorbed quickly. (b) Number of times greater = 30 ÷ 0.5 = 60. So the folded surface is about 60 times greater than a smooth tube of the same length.",
             markScheme: [
-              "Large surface area increases the rate/amount of absorption",
+              "Higher rate of absorption / faster absorption",
               "More molecules absorbed at once / meal absorbed quickly",
-              "Working: 200 ÷ 0.5",
-              "Answer: 400 (times greater)",
+              "Working: 30 ÷ 0.5",
+              "Answer: 60 (times greater)",
             ],
             commonError:
-              "Dividing the wrong way round (0.5 ÷ 200) or forgetting that dividing by 0.5 is the same as multiplying by 2.",
+              "Dividing the wrong way round (0.5 ÷ 30) or forgetting that dividing by 0.5 is the same as multiplying by 2.",
             guideRef: "Absorption: Structure of Villi",
             difficulty: "core",
             hints: [
@@ -2359,10 +2370,10 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
               {
                 label: "Ratio of surface areas",
                 steps: [
-                  "Folded (villi) area = 200 m²; smooth tube area = 0.5 m².",
-                  "Times greater = folded ÷ smooth = 200 ÷ 0.5.",
-                  "Dividing by 0.5 is the same as multiplying by 2: 200 × 2 = 400.",
-                  "So the folded surface is 400 times greater than the smooth tube.",
+                  "Folded (villi) area = 30 m²; smooth tube area = 0.5 m².",
+                  "Times greater = folded ÷ smooth = 30 ÷ 0.5.",
+                  "Dividing by 0.5 is the same as multiplying by 2: 30 × 2 = 60.",
+                  "So the folded surface is 60 times greater than the smooth tube.",
                 ],
               },
             ],
@@ -2372,13 +2383,13 @@ So the liver sits at the crossroads of digestion and metabolism: it receives the
             question: "Using the idea of surface area, concentration gradient and diffusion distance, explain fully why the structure of a villus allows very rapid absorption of glucose. [5 marks]",
             marks: 5,
             modelAnswer:
-              "The rate of absorption depends on the surface area available, the steepness of the concentration gradient and the distance molecules must travel. A villus increases all three favourably. First, the finger-like villi and their microvilli give a very large surface area, so many glucose molecules can cross at once. Second, the wall is only one epithelial cell thick, giving a very short diffusion distance, so glucose crosses quickly. Third, a dense network of blood capillaries continuously carries absorbed glucose away (and active transport pumps glucose in), keeping the concentration of glucose inside low compared with the gut, so a steep concentration gradient is maintained. Together — large area, short distance and a maintained steep gradient — these features make absorption of glucose very rapid.",
+              "The rate of absorption depends on the surface area available, the steepness of the concentration gradient and the distance molecules must travel. A villus improves all three. First, the finger-like villi and their microvilli give a very large surface area, so many glucose molecules can cross at once. Second, the wall is only one epithelial cell thick, giving a very short diffusion distance, so glucose crosses quickly. Third, a dense network of blood capillaries continuously carries absorbed glucose away, keeping the concentration of glucose inside the villus low compared with the gut, so a steep concentration gradient is maintained. (Active transport, using ATP, also takes in glucose when there is little left in the gut.) Together — large area, short distance and a maintained steep gradient — these features make absorption of glucose very rapid.",
             markScheme: [
               "Large surface area (villi + microvilli) → more glucose absorbed at once",
-              "Single epithelial cell layer → short diffusion distance → faster crossing",
-              "Rich blood capillaries carry glucose away → maintains steep concentration gradient",
-              "Active transport also moves glucose in / keeps internal concentration low",
-              "Conclusion: all three factors combine to give rapid absorption",
+              "Wall is one epithelial cell thick → short diffusion distance",
+              "Dense network of blood capillaries carries absorbed glucose away",
+              "This maintains a steep concentration gradient",
+              "All three features together make absorption rapid (or: active transport, using ATP, also takes in glucose)",
             ],
             commonError:
               "Listing the features without linking each to the correct factor (surface area, distance or gradient). Marks come from the explanation, not just naming the parts.",

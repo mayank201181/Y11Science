@@ -265,7 +265,7 @@ function PaperRunnerInner({
         <div className="flex items-center gap-2 mb-2 flex-wrap">
           <span className="chip">Q{idx + 1}</span>
           {diff && <span className={`chip ${diff.cls}`}>{diff.label}</span>}
-          {cur.q.strategy && <span className="chip">🧠 {cur.q.strategy}</span>}
+          {cur.q.strategy && st.recorded && <span className="chip">🧠 {cur.q.strategy}</span>}
           {"marks" in cur.q && cur.q.marks ? <span className="chip">[{cur.q.marks} marks]</span> : null}
         </div>
 
@@ -427,7 +427,7 @@ function QaBody({
 
   const fallbackGrade =
     st.revealed && !st.aiResult && answerText
-      ? gradeAnswer(answerText, q.markScheme, q.question, q.modelAnswer)
+      ? gradeAnswer(answerText, q.markScheme, q.question, q.modelAnswer, q.marks)
       : null;
 
   const overLimit = answerText.length > MAX_STUDENT_ANSWER_CHARS;
@@ -465,7 +465,7 @@ function QaBody({
       return;
     }
 
-    const grade = gradeAnswer(trimmed, q.markScheme, q.question, q.modelAnswer);
+    const grade = gradeAnswer(trimmed, q.markScheme, q.question, q.modelAnswer, q.marks);
     const note =
       res.code === "rate_limited"
         ? "Marked automatically by keywords (daily AI marking limit reached)."

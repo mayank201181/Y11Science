@@ -56,9 +56,9 @@ Net ionic: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)
 
 **Relative formula mass (Mᵣ)** (also called relative molecular mass for molecules) is the sum of all the Aᵣ values in one formula unit:
 
-Mᵣ(H₂O) = 2(1) + 16 = 18
-Mᵣ(CaCO₃) = 40 + 12 + 3(16) = 100
-Mᵣ(Al₂(SO₄)₃) = 2(27) + 3(32 + 4×16) = 54 + 288 = 342
+- Mᵣ(H₂O) = 2(1) + 16 = 18
+- Mᵣ(CaCO₃) = 40 + 12 + 3(16) = 100
+- Mᵣ(Al₂(SO₄)₃) = 2(27) + 3(32 + 4×16) = 54 + 288 = 342
 
 The **mole (mol)** is the SI unit of amount of substance. One mole contains 6.02 × 10²³ particles (to 3 significant figures) (the **Avogadro constant, Nₐ**). This number was chosen so that the molar mass of any substance in g/mol numerically equals its Mᵣ — a convenient bridge between the invisible atomic world and the measurable macro world.
 
@@ -72,24 +72,7 @@ Rearranged: m = n × M and M = m / n.`,
       diagrams: [
         {
           caption: "The Mole Triangle — three quantities, one triangle",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mole triangle showing n equals m divided by M">
-  <polygon points="160,20 20,180 300,180" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="20" y1="180" x2="300" y2="180" stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="160" y1="90" x2="20" y2="180" stroke="#38bdf8" stroke-width="1" stroke-dasharray="6,4"/>
-  <line x1="160" y1="90" x2="300" y2="180" stroke="#38bdf8" stroke-width="1" stroke-dasharray="6,4"/>
-  <line x1="160" y1="90" x2="160" y2="180" stroke="#fbbf24" stroke-width="2"/>
-  <!-- labels -->
-  <text x="160" y="80" text-anchor="middle" font-size="18" font-weight="bold" fill="#fbbf24">m</text>
-  <text x="155" y="74" text-anchor="end" font-size="10" fill="#b7bce0">(g)</text>
-  <text x="80" y="175" text-anchor="middle" font-size="18" font-weight="bold" fill="#34d399">n</text>
-  <text x="75" y="169" text-anchor="end" font-size="10" fill="#b7bce0">(mol)</text>
-  <text x="240" y="175" text-anchor="middle" font-size="18" font-weight="bold" fill="#a78bfa">M</text>
-  <text x="255" y="169" text-anchor="start" font-size="10" fill="#b7bce0">(g/mol)</text>
-  <!-- dividing line label -->
-  <text x="168" y="135" text-anchor="start" font-size="11" fill="#b7bce0">divide</text>
-  <!-- formula -->
-  <text x="160" y="198" text-anchor="middle" font-size="12" fill="#eef0ff">n = m / M</text>
-</svg>`,
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formula triangle: m, mass in grams, on top; n, moles, and M, molar mass in grams per mole, side by side underneath. The horizontal line means divide and the vertical line means multiply."><polygon points="160,10 32,170 288,170" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/><line x1="96" y1="90" x2="224" y2="90" stroke="#fbbf24" stroke-width="2"/><line x1="160" y1="90" x2="160" y2="170" stroke="#fbbf24" stroke-width="2"/><text x="160" y="62" text-anchor="middle" font-size="20" font-weight="bold" fill="#fbbf24">m</text><text x="160" y="78" text-anchor="middle" font-size="10" fill="#b7bce0">(g)</text><text x="108" y="140" text-anchor="middle" font-size="20" font-weight="bold" fill="#34d399">n</text><text x="108" y="157" text-anchor="middle" font-size="10" fill="#b7bce0">(mol)</text><text x="212" y="140" text-anchor="middle" font-size="20" font-weight="bold" fill="#a78bfa">M</text><text x="212" y="157" text-anchor="middle" font-size="10" fill="#b7bce0">(g/mol)</text><text x="232" y="88" text-anchor="start" font-size="11" fill="#fbbf24">÷ divide</text><circle cx="160" cy="132" r="9" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/><text x="160" y="136.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#fbbf24">×</text><g font-size="12" fill="#eef0ff" text-anchor="middle"><text x="70" y="191">n = m ÷ M</text><text x="160" y="191">m = n × M</text><text x="250" y="191">M = m ÷ n</text></g></svg>`,
         },
       ],
       discovery: {
@@ -99,7 +82,7 @@ Rearranged: m = n × M and M = m / n.`,
           "n = m/M = 2.24/56 = 0.04 mol. For 6.02×10²³ atoms: that is exactly 1 mol, so mass = 1 × 56 = 56 g. The mole is the chemist's 'dozen' — a counting unit chosen to link atom masses to gram-scale measurements.",
       },
       whyItWorks:
-        "Aᵣ is defined relative to ¹²C = 12. So the mass of one ¹²C atom is 12 u (atomic mass units). The Avogadro constant is defined such that 12 g of ¹²C contains exactly Nₐ atoms — meaning 1 g = Nₐ × 1 u. This makes the molar mass in g/mol numerically equal to Mᵣ in u, a deliberate design feature of the SI mole.",
+        "Aᵣ is defined relative to ¹²C = 12. So the mass of one ¹²C atom is 12 u (atomic mass units). The Avogadro constant was chosen so that 12 g of ¹²C contains Nₐ atoms, meaning 1 g = Nₐ × 1 u. (Since 2019 the mole has been defined by the number itself: exactly 6.02214076 × 10²³ particles.) This makes the molar mass in g/mol numerically equal to Mᵣ (which has no units), a deliberate design feature of the SI mole.",
       keyPoints: [
         "Aᵣ is dimensionless; read it from the periodic table.",
         "Mᵣ = sum of all Aᵣ values in the formula (count brackets and subscripts carefully).",
@@ -124,10 +107,11 @@ Rearranged: m = n × M and M = m / n.`,
 4. Convert moles of the required substance to the answer (m = n × M, or volume, or concentration…).
 
 **Example:** What mass of water is produced when 8 g of hydrogen burns in excess oxygen?
-2H₂ + O₂ → 2H₂O
-Moles of H₂ = 8/2 = 4 mol
-Mole ratio H₂:H₂O = 2:2 = 1:1, so moles of H₂O = 4 mol
-Mass of H₂O = 4 × 18 = 72 g
+
+- 2H₂ + O₂ → 2H₂O
+- Moles of H₂ = 8/2 = 4 mol
+- Mole ratio H₂:H₂O = 2:2 = 1:1, so moles of H₂O = 4 mol
+- Mass of H₂O = 4 × 18 = 72 g
 
 **Limiting reactant:** When two reactants are both given in specific amounts, one will run out first — this is the **limiting reactant** and it determines the maximum amount of product. The **excess reactant** is not fully used.
 
@@ -199,7 +183,7 @@ Mass of H₂O = 4 × 18 = 72 g
         "Convert given mass to moles first: n = m/M.",
         "Apply the mole ratio from the balanced equation.",
         "The limiting reactant is whichever gives the smaller moles/coefficient value.",
-        "% yield = (actual/theoretical) × 100; always ≤ 100%.",
+        "% yield = (actual/theoretical) × 100. A pure, dry product cannot give more than 100%; a result above 100% means it was still wet or impure when weighed.",
         "% purity = (mass of pure / total sample mass) × 100; work back from a measured product.",
         "% of element by mass = (atoms × Aᵣ)/Mᵣ × 100.",
       ],
@@ -211,7 +195,7 @@ Mass of H₂O = 4 × 18 = 72 g
     // ── 4. Empirical & Molecular Formulae ─────────────────
     {
       heading: "Empirical and Molecular Formulae",
-      body: `The **empirical formula** is the simplest whole-number ratio of atoms in a compound. The **molecular formula** gives the actual number of atoms in one molecule; it is always a whole-number multiple of the empirical formula.
+      body: `The **empirical formula** is the simplest whole-number ratio of atoms in a compound. The **molecular formula** gives the actual number of atoms of each element in one molecule; it is always a whole-number multiple of the empirical formula.
 
 **Finding the empirical formula from percentage composition (or masses):**
 1. Write down the percentage (or mass) of each element.
@@ -220,27 +204,30 @@ Mass of H₂O = 4 × 18 = 72 g
 4. If the ratio contains a .5, multiply all by 2; if it contains a .33, multiply by 3.
 
 **Example:** A compound contains 40.0% C, 6.7% H, 53.3% O by mass.
+
 - C: 40.0/12 = 3.33; H: 6.7/1 = 6.7; O: 53.3/16 = 3.33
 - Divide by 3.33: C:1, H:2, O:1 → empirical formula CH₂O
 
 **Finding the molecular formula from empirical formula + Mᵣ:**
+
 - Empirical formula mass (EFM) of CH₂O = 12 + 2 + 16 = 30
 - If Mᵣ = 180, then n = 180/30 = 6
 - Molecular formula = C₆H₁₂O₆ (glucose)
 
-**From combustion data:** burning a hydrocarbon and measuring masses of CO₂ and H₂O produced gives the moles of C and H; subtract from total mass to find O if present.
+**From combustion data:** burning an organic compound and measuring the masses of CO₂ and H₂O produced gives the moles, and so the masses, of C and H. Subtract these masses from the total mass to find the mass of O, if there is any (a hydrocarbon has none).
 
 **Water of crystallisation (hydrated salts):** A hydrated salt contains water locked into its crystal structure, written as salt·xH₂O (e.g. CuSO₄·5H₂O). The value of x is found by an empirical-formula method using moles of the anhydrous salt and moles of water.
 
-**Worked example (water of crystallisation):** 6.25 g of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated until all water is driven off, leaving 4.00 g of white anhydrous CuSO₄ (Mᵣ = 160; Mᵣ H₂O = 18).
+**Worked example (water of crystallisation):** 6.25 g of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated until all water is driven off, leaving 4.00 g of white anhydrous CuSO₄ (Mᵣ = 159.5; Mᵣ H₂O = 18).
+
 - Mass of water lost = 6.25 − 4.00 = 2.25 g
-- n(CuSO₄) = 4.00/160 = 0.0250 mol; n(H₂O) = 2.25/18 = 0.125 mol
-- Ratio CuSO₄ : H₂O = 0.0250 : 0.125 = 1 : 5, so x = 5 and the formula is CuSO₄·5H₂O.`,
+- n(CuSO₄) = 4.00/159.5 = 0.0251 mol; n(H₂O) = 2.25/18 = 0.125 mol
+- Ratio CuSO₄ : H₂O = 0.0251 : 0.125 = 1 : 4.98, which is 1 : 5 to the nearest whole number, so x = 5 and the formula is CuSO₄·5H₂O.`,
       discovery: {
         problem:
-          "An oxide of copper contains 79.9% Cu and 20.1% O. What is its empirical formula? (Aᵣ: Cu = 64, O = 16). Try it before reading the idea.",
+          "An oxide of copper contains 79.9% Cu and 20.1% O. What is its empirical formula? (Aᵣ: Cu = 63.5, O = 16). Try it before reading the idea.",
         idea:
-          "Cu: 79.9/64 = 1.248; O: 20.1/16 = 1.256. Divide both by 1.248: Cu = 1.00, O = 1.006 ≈ 1. Empirical formula: CuO. This is copper(II) oxide. The near-perfect ratio confirms the formula — small rounding errors are normal.",
+          "Cu: 79.9/63.5 = 1.258; O: 20.1/16 = 1.256. Divide both by 1.256: Cu = 1.002 ≈ 1, O = 1.00. Empirical formula: CuO. This is copper(II) oxide. The near-perfect ratio confirms the formula — small rounding errors are normal.",
       },
       keyPoints: [
         "Empirical formula = simplest whole-number atom ratio.",
@@ -250,7 +237,7 @@ Mass of H₂O = 4 × 18 = 72 g
         "Combustion analysis: moles C = moles CO₂; moles H = 2 × moles H₂O.",
         "Water of crystallisation: x = n(H₂O)/n(anhydrous salt), an empirical-formula ratio.",
       ],
-      strategies: ["Tabulate elements in columns: %, ÷Aᵣ, ratio", "Check: do atom counts add up to 100% mass?"],
+      strategies: ["Tabulate elements in columns: %, ÷Aᵣ, ratio", "Check: do the percentages by mass add up to 100%?"],
     },
 
     // ── 5. Gas Volume Calculations ─────────────────────────
@@ -266,16 +253,18 @@ This applies to ALL gases at r.t.p., regardless of their molar mass (a consequen
 **Gas volume in reactions:** once you have moles from a reacting-mass calculation, simply multiply by 24 to get volume in dm³.
 
 **Example:** What volume of CO₂ at r.t.p. is produced when 10 g of CaCO₃ is completely decomposed?
-CaCO₃(s) → CaO(s) + CO₂(g)
-n(CaCO₃) = 10/100 = 0.1 mol → n(CO₂) = 0.1 mol
-V(CO₂) = 0.1 × 24 = 2.4 dm³
+
+- CaCO₃(s) → CaO(s) + CO₂(g)
+- n(CaCO₃) = 10/100 = 0.1 mol → n(CO₂) = 0.1 mol
+- V(CO₂) = 0.1 × 24 = 2.4 dm³
 
 **Reacting gas volumes (Avogadro's law shortcut):** Because equal volumes of gases contain equal moles at the same T and P, for gases only you can use the mole ratio *directly as a volume ratio* — no need to convert to moles at all.
 
 **Example:** What volume of oxygen reacts with 50 cm³ of methane, and what volume of CO₂ forms (all at r.t.p.)?
+
 CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)
-Volume ratio CH₄ : O₂ : CO₂ = 1 : 2 : 1.
-So 50 cm³ CH₄ needs 50 × 2 = 100 cm³ O₂ and produces 50 cm³ CO₂. (The water is liquid at r.t.p., so it is not counted as a gas volume.)
+
+Volume ratio CH₄ : O₂ : CO₂ = 1 : 2 : 1. So 50 cm³ CH₄ needs 50 × 2 = 100 cm³ O₂ and produces 50 cm³ CO₂. (The water is liquid at r.t.p., so it is not counted as a gas volume.)
 
 **Note on units:** 1 dm³ = 1 litre = 1000 cm³. Always check whether the question gives volume in dm³ or cm³ and convert if needed.
 
@@ -297,6 +286,7 @@ So 50 cm³ CH₄ needs 50 × 2 = 100 cm³ O₂ and produces 50 cm³ CO₂. (The 
       body: `**Concentration** measures how much solute is dissolved in a given volume of solution.
 
 Two common units:
+
 - **mol/dm³** (molar): c = n/V → n = c × V (V in dm³)
 - **g/dm³**: c(g/dm³) = c(mol/dm³) × M
 
@@ -312,48 +302,16 @@ Reverse check: 10.0 g/dm³ ÷ 40 = 0.250 mol/dm³. ✓
 **Typical acid–alkali titration calculation:**
 Given: 25.0 cm³ of NaOH of unknown concentration is neutralised by 18.60 cm³ of 0.100 mol/dm³ HCl.
 Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
-1. n(HCl) = c × V = 0.100 × (18.60/1000) = 0.001860 mol
-2. Mole ratio HCl:NaOH = 1:1, so n(NaOH) = 0.001860 mol
-3. c(NaOH) = n/V = 0.001860 / (25.0/1000) = 0.0744 mol/dm³
+
+- Step 1: n(HCl) = c × V = 0.100 × (18.60/1000) = 0.001860 mol
+- Step 2: Mole ratio HCl:NaOH = 1:1, so n(NaOH) = 0.001860 mol
+- Step 3: c(NaOH) = n/V = 0.001860 / (25.0/1000) = 0.0744 mol/dm³
 
 **Back-titration** involves reacting excess of one reagent with the unknown, then titrating the leftover reagent — used when the sample doesn't dissolve easily or reacts slowly.`,
       diagrams: [
         {
           caption: "Titration apparatus: burette, conical flask, indicator",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Titration setup showing burette above conical flask with indicator">
-  <!-- Stand -->
-  <rect x="148" y="10" width="8" height="130" rx="2" fill="#555"/>
-  <rect x="100" y="135" width="120" height="6" rx="2" fill="#555"/>
-  <!-- Burette body -->
-  <rect x="140" y="12" width="24" height="100" rx="4" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Acid fill -->
-  <rect x="141" y="13" width="22" height="60" rx="3" fill="#38bdf847"/>
-  <text x="152" y="50" text-anchor="middle" font-size="9" fill="#38bdf8">HCl</text>
-  <!-- Burette tip -->
-  <line x1="152" y1="112" x2="152" y2="130" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Scale marks -->
-  <line x1="140" y1="30" x2="145" y2="30" stroke="#b7bce0" stroke-width="1"/>
-  <text x="138" y="33" text-anchor="end" font-size="7" fill="#b7bce0">0</text>
-  <line x1="140" y1="50" x2="145" y2="50" stroke="#b7bce0" stroke-width="1"/>
-  <text x="138" y="53" text-anchor="end" font-size="7" fill="#b7bce0">10</text>
-  <line x1="140" y1="70" x2="145" y2="70" stroke="#b7bce0" stroke-width="1"/>
-  <text x="138" y="73" text-anchor="end" font-size="7" fill="#b7bce0">20</text>
-  <line x1="140" y1="90" x2="145" y2="90" stroke="#b7bce0" stroke-width="1"/>
-  <text x="138" y="93" text-anchor="end" font-size="7" fill="#b7bce0">30</text>
-  <!-- Conical flask -->
-  <polygon points="130,140 170,140 185,190 115,190" fill="none" stroke="#34d399" stroke-width="2"/>
-  <!-- Flask contents (pink at equivalence) -->
-  <polygon points="133,160 167,160 180,190 120,190" fill="#fb718544"/>
-  <text x="152" y="178" text-anchor="middle" font-size="8" fill="#fb7185">NaOH</text>
-  <text x="152" y="188" text-anchor="middle" font-size="7" fill="#fb7185">+ indicator</text>
-  <!-- Arrow drop -->
-  <line x1="152" y1="130" x2="152" y2="138" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3,2"/>
-  <!-- Labels -->
-  <text x="175" y="25" font-size="10" fill="#b7bce0">Burette</text>
-  <text x="175" y="37" font-size="8" fill="#b7bce0">(acid)</text>
-  <text x="192" y="170" font-size="10" fill="#b7bce0">Flask</text>
-  <text x="192" y="182" font-size="8" fill="#b7bce0">(alkali)</text>
-</svg>`,
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Titration apparatus: hydrochloric acid in a clamped burette, above a conical flask of sodium hydroxide and indicator on a white tile. The burette scale starts at 0 at the top, and the acid fills the tube from its surface at the 10 mark down to the tap."><rect x="112" y="191" width="140" height="6" rx="2" fill="#64748b"/><rect x="232" y="6" width="5" height="186" rx="2" fill="#64748b"/><rect x="160" y="62" width="74" height="4" rx="1" fill="#64748b"/><rect x="141" y="58" width="20" height="12" rx="2" fill="none" stroke="#94a3b8" stroke-width="1.5"/><path d="M145,36 H157 V118 L152.4,123.6 V140 H149.6 V123.6 L145,118 Z" fill="#38bdf8" fill-opacity="0.45"/><path d="M144,8 L144,118 L149,124 L149,140 M158,8 L158,118 L153,124 L153,140" fill="none" stroke="#38bdf8" stroke-width="1.8"/><rect x="140" y="125" width="22" height="5" rx="1.5" fill="#fbbf24"/><g stroke="#eef0ff" stroke-width="1"><line x1="144" y1="18" x2="150" y2="18"/><line x1="144" y1="36" x2="150" y2="36"/><line x1="144" y1="54" x2="150" y2="54"/><line x1="144" y1="72" x2="150" y2="72"/><line x1="144" y1="90" x2="150" y2="90"/><line x1="144" y1="108" x2="150" y2="108"/></g><g font-size="8" fill="#b7bce0" text-anchor="end"><text x="140" y="21">0</text><text x="140" y="39">10</text><text x="140" y="57">20</text><text x="138" y="75">30</text><text x="140" y="93">40</text><text x="140" y="111">50</text></g><line x1="151" y1="141" x2="151" y2="151" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/><path d="M131.4,170 L170.6,170 L183,187 L119,187 Z" fill="#fb7185" fill-opacity="0.4"/><path d="M142,144 L142,155.5 L119,187 L183,187 L160,155.5 L160,144" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="round"/><rect x="114" y="188" width="74" height="3" fill="#f1f5f9"/><text x="166" y="24" font-size="10" fill="#eef0ff">Burette</text><text x="166" y="36" font-size="9" fill="#b7bce0">HCl (acid)</text><text x="167" y="131" font-size="9" fill="#b7bce0">tap</text><text x="110" y="158" font-size="10" fill="#eef0ff" text-anchor="end">Conical flask</text><text x="110" y="170" font-size="9" fill="#b7bce0" text-anchor="end">NaOH (alkali)</text><text x="110" y="181" font-size="9" fill="#b7bce0" text-anchor="end">+ indicator</text><text x="108" y="193" font-size="8" fill="#b7bce0" text-anchor="end">white tile</text></svg>`,
         },
       ],
       whyItWorks:
@@ -363,10 +321,10 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
         "c (g/dm³) = c (mol/dm³) × M.",
         "n(acid) × coefficient ratio = n(alkali) at equivalence.",
         "Always convert cm³ → dm³ before using n = cV.",
-        "Titration concordant results: two readings within 0.10 cm³ of each other.",
+        "Titration concordant results: two or more titres within 0.20 cm³ of each other (the limit 4CH1 questions give).",
       ],
       thinkDeeper:
-        "Why do we take a mean of concordant titration results (within 0.10 cm³) and discard the rough titre? The rough titre helps identify the approximate end-point colour change, but random errors in reading the meniscus mean any single titre is uncertain. Averaging concordant repeats reduces random error and gives a more reliable mean volume.",
+        "Why do we take a mean of concordant titration results (within 0.20 cm³) and discard the rough titre? The rough titre helps identify the approximate end-point colour change, but random errors in reading the meniscus mean any single titre is uncertain. Averaging concordant repeats reduces random error and gives a more reliable mean volume.",
       strategies: ["Convert cm³ → dm³ first (÷1000)", "Write n = cV with units as a check", "Use the mole ratio from the equation explicitly"],
     },
   ],
@@ -380,12 +338,12 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
       "Molar gas volume at r.t.p. (25 °C, 1 atm) = 24 dm³/mol for any gas.",
       "n = m/M (moles = mass ÷ molar mass); m = nM; M = m/n.",
       "n = cV where c is in mol/dm³ and V is in dm³; n = V/24 for gases at r.t.p.",
-      "% yield = (actual yield / theoretical yield) × 100%; always ≤ 100%.",
+      "% yield = (actual yield / theoretical yield) × 100%. Above 100% means the product was still wet or impure when it was weighed.",
       "% purity = (mass of pure substance / total sample mass) × 100%.",
       "Empirical formula: simplest whole-number atom ratio; molecular formula = n × empirical formula.",
       "State symbols: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution.",
       "The limiting reactant runs out first and determines maximum product; found by dividing moles by coefficient.",
-      "Titration concordant results must agree within 0.10 cm³; discard rough titre from mean.",
+      "Titration concordant results must agree within 0.20 cm³; discard rough titre from mean.",
       "% of an element by mass = (number of atoms × Aᵣ) / Mᵣ × 100%.",
       "Convert concentrations: c(g/dm³) = c(mol/dm³) × M; c(mol/dm³) = c(g/dm³) / M.",
       "Avogadro's law: equal volumes of gases (same T, P) have equal moles, so the mole ratio = volume ratio for gases.",
@@ -403,7 +361,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
       { front: "How do you find the limiting reactant?", back: "Divide moles of each reactant by its coefficient in the balanced equation; the smallest value identifies the limiting reactant." },
       { front: "What is a net ionic equation?", back: "An equation showing only the ions/species that change — spectator ions (unchanged on both sides) are removed." },
       { front: "Steps to find empirical formula from %", back: "1. Divide % by Aᵣ. 2. Divide all by smallest. 3. Round to integers (×2 if ending in .5)." },
-      { front: "Why does % yield never exceed 100%?", back: "Mass is conserved; you cannot produce more product than the reactants allow. Losses (side reactions, incomplete reaction, mechanical) reduce yield further." },
+      { front: "Why should % yield not exceed 100%, and what does it mean if it does?", back: "Mass is conserved, so a pure, dry product cannot weigh more than the theoretical yield; losses (side reactions, incomplete reaction, transfers) make it less. A value above 100% means the product was still wet or impure when it was weighed." },
       { front: "How do you find % of an element by mass in a compound?", back: "% = (number of atoms × Aᵣ) / Mᵣ × 100. e.g. N in NH₄NO₃: (28/80)×100 = 35%." },
       { front: "How do you convert mol/dm³ to g/dm³?", back: "Multiply by the molar mass M: c(g/dm³) = c(mol/dm³) × M." },
       { front: "State Avogadro's law and its use for volumes.", back: "Equal volumes of gases at the same temperature and pressure contain equal numbers of molecules — so for gas-only reactions the mole ratio equals the volume ratio." },
@@ -502,8 +460,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
         marks: 4,
         modelAnswer: "(a) n(CO₂) = 4.40/44 = 0.100 mol. Mole ratio CaCO₃:CO₂ = 1:1, so n(CaCO₃) = 0.100 mol. Mass of CaCO₃ = 0.100 × 100 = 10.0 g.\n(b) V(CO₂) = 0.100 × 24 = 2.40 dm³",
         markScheme: [
-          "n(CO₂) = 4.40/44 = 0.100 mol [1]",
-          "n(CaCO₃) = 0.100 mol (by 1:1 ratio) [1]",
+          "n(CO₂) = 4.40/44 = 0.100 mol (or 100 g CaCO₃ gives 44 g CO₂) [1]",
+          "n(CaCO₃) = 0.100 mol (by 1:1 ratio) (or scale factor 4.40 ÷ 44) [1]",
           "mass(CaCO₃) = 0.100 × 100 = 10.0 g [1]",
           "V(CO₂) = 0.100 × 24 = 2.40 dm³ [1]",
         ],
@@ -542,15 +500,15 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
         id: "chem-stoichiometry-qa-q02",
         question: "A student reacts 4.00 g of iron with 3.20 g of sulfur to form iron(II) sulfide:\nFe(s) + S(s) → FeS(s)\n(Aᵣ: Fe = 56, S = 32)\n(a) Identify the limiting reactant and justify your answer. [3]\n(b) Calculate the mass of FeS produced. [2]\n(c) Calculate the mass of the excess reactant remaining. [2]",
         marks: 7,
-        modelAnswer: "(a) n(Fe) = 4.00/56 = 0.0714 mol; n(S) = 3.20/32 = 0.100 mol. Mole ratio 1:1. Divide by coefficient: Fe = 0.0714/1 = 0.0714; S = 0.100/1 = 0.100. Fe gives the smaller value → Fe is the limiting reactant.\n(b) n(FeS) = n(Fe) = 0.0714 mol; m(FeS) = 0.0714 × 88 = 6.28 g (Mᵣ FeS = 56+32=88).\n(c) S reacts: n(S reacted) = 0.0714 mol; m(S reacted) = 0.0714 × 32 = 2.29 g; m(S remaining) = 3.20 – 2.29 = 0.91 g.",
+        modelAnswer: "(a) n(Fe) = 4.00/56 = 0.0714 mol; n(S) = 3.20/32 = 0.100 mol. Mole ratio 1:1. Divide by coefficient: Fe = 0.0714/1 = 0.0714; S = 0.100/1 = 0.100. Fe gives the smaller value → Fe is the limiting reactant.\n(b) n(FeS) = n(Fe) = 0.07143 mol (keep the unrounded value in your calculator); m(FeS) = 0.07143 × 88 = 6.29 g (Mᵣ FeS = 56+32=88).\n(c) S reacts: n(S reacted) = 0.07143 mol; m(S reacted) = 0.07143 × 32 = 2.29 g; m(S remaining) = 3.20 – 2.29 = 0.91 g.",
         markScheme: [
           "n(Fe) = 4.00/56 = 0.0714 mol [1]",
           "n(S) = 3.20/32 = 0.100 mol [1]",
           "Fe is the limiting reactant (1:1 ratio and 0.0714 < 0.100 / smaller value) [1]",
-          "n(FeS) = n(Fe) = 0.0714 mol and Mᵣ(FeS) = 56 + 32 = 88 [1]",
-          "m(FeS) = 0.0714 × 88 = 6.28 g (accept 6.29 g) [1]",
-          "n(S reacted) = 0.0714 mol → m(S reacted) = 0.0714 × 32 = 2.29 g [1]",
-          "m(S remaining) = 3.20 − 2.29 = 0.91 g [1]",
+          "n(FeS) = n(Fe) = 0.0714 mol and Mᵣ(FeS) = 56 + 32 = 88 (or 56 g Fe gives 88 g FeS) [1]",
+          "m(FeS) = 0.07143 × 88 = 6.29 g (accept 6.28 g) [1]",
+          "m(S reacted) = 0.07143 × 32 = 2.29 g (accept 2.28 g) or n(S left) = 0.100 − 0.0714 = 0.0286 mol or total mass 7.20 g − mass of FeS [1]",
+          "m(S remaining) = 3.20 − 2.29 = 0.91 g (accept 0.92 g) [1]",
         ],
         commonError: "Assuming the reactant present in greater mass is in excess — you must compare moles, not masses.",
         guideRef: "Reacting Masses and the Limiting Reactant",
@@ -583,8 +541,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
         marks: 4,
         modelAnswer: "(a) n(NaOH) = 0.100 × (24.00/1000) = 0.00240 mol. Mole ratio H₂SO₄:NaOH = 1:2, so n(H₂SO₄) = 0.00240/2 = 0.00120 mol. c(H₂SO₄) = 0.00120/(20.0/1000) = 0.00120/0.0200 = 0.0600 mol/dm³.\n(b) c = 0.0600 × 98 = 5.88 g/dm³",
         markScheme: [
-          "n(NaOH) = 0.100 × 0.02400 = 0.00240 mol [1]",
-          "n(H₂SO₄) = 0.00240/2 = 0.00120 mol [1]",
+          "n(NaOH) = 0.100 × 0.02400 = 0.00240 mol (or c₁V₁ ÷ 1 = c₂V₂ ÷ 2 with the values put in) [1]",
+          "n(H₂SO₄) = 0.00240/2 = 0.00120 mol (or the 1:2 ratio used in that formula) [1]",
           "c(H₂SO₄) = 0.00120/0.0200 = 0.0600 mol/dm³ [1]",
           "c(H₂SO₄) in g/dm³ = 0.0600 × 98 = 5.88 g/dm³ [1]",
         ],
@@ -867,16 +825,16 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
           },
           {
             id: "chem-stoichiometry-bm2-08",
-            question: "5.40 g of aluminium reacts with excess copper(II) sulfate: 2Al + 3CuSO₄ → Al₂(SO₄)₃ + 3Cu. What maximum mass of copper is deposited? (Aᵣ: Al = 27, Cu = 64)",
-            options: ["6.40 g", "12.8 g", "19.2 g", "9.60 g"],
+            question: "5.40 g of aluminium reacts with excess copper(II) sulfate: 2Al + 3CuSO₄ → Al₂(SO₄)₃ + 3Cu. What maximum mass of copper is deposited? (Aᵣ: Al = 27, Cu = 63.5)",
+            options: ["6.35 g", "12.7 g", "19.1 g", "9.53 g"],
             answerIndex: 2,
-            explanation: "n(Al) = 5.40/27 = 0.200 mol. Ratio Al:Cu = 2:3 → n(Cu) = 0.200 × 3/2 = 0.300 mol. m(Cu) = 0.300 × 64 = 19.2 g.",
+            explanation: "n(Al) = 5.40/27 = 0.200 mol. Ratio Al:Cu = 2:3 → n(Cu) = 0.200 × 3/2 = 0.300 mol. m(Cu) = 0.300 × 63.5 = 19.05 g, which is 19.1 g to 3 significant figures.",
             guideRef: "Reacting Masses and the Limiting Reactant",
             difficulty: "challenge",
             hints: [
               "n(Al) = 5.40/27 = 0.200 mol.",
               "Mole ratio Al:Cu = 2:3, so n(Cu) = n(Al) × 3/2.",
-              "m(Cu) = n × 64.",
+              "m(Cu) = n × 63.5.",
             ],
             strategy: "scale by the ratio 3/2, not 1:1",
           },
@@ -1185,12 +1143,12 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             question: "Which procedure gives the most reliable mean titre in a titration?",
             options: [
               "Averaging every titre recorded in the table, including the initial rough trial run",
-              "Averaging two or more concordant titres (within 0.10 cm³), discarding the rough trial",
+              "Averaging two or more concordant titres (within 0.20 cm³), discarding the rough trial",
               "Recording only the first accurate titre after the rough run and ignoring repeat trials",
               "Averaging only the single largest and single smallest titres measured in the experiment",
             ],
             answerIndex: 1,
-            explanation: "Concordant titres agree within 0.10 cm³; the rough (trial) titre is discarded and the mean of the concordant results is taken to reduce random error.",
+            explanation: "Concordant titres agree within 0.20 cm³; the rough (trial) titre is discarded and the mean of the concordant results is taken to reduce random error.",
             guideRef: "Concentration, Solutions and Titration Calculations",
             difficulty: "warmup",
           },
@@ -1282,8 +1240,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 5,
             modelAnswer: "(a) n(Mg) = 6.0/24 = 0.25 mol. Ratio Mg:O₂ = 2:1 → n(O₂) = 0.125 mol. m(O₂) = 0.125 × 32 = 4.0 g.\n(b) Mass of MgO = 6.0 + 4.0 = 10.0 g. By conservation of mass, the total mass of products equals the total mass of reactants, so MgO mass = mass of Mg + mass of O₂.",
             markScheme: [
-              "n(Mg) = 6.0/24 = 0.25 mol [1]",
-              "n(O₂) = 0.125 mol (2:1 ratio) [1]",
+              "n(Mg) = 6.0/24 = 0.25 mol (or 48 g Mg reacts with 32 g O₂) [1]",
+              "n(O₂) = 0.125 mol (2:1 ratio) (or scale factor 6.0 ÷ 48) [1]",
               "m(O₂) = 0.125 × 32 = 4.0 g [1]",
               "m(MgO) = 10.0 g [1]",
               "by conservation of mass (mass products = mass reactants) [1]",
@@ -1314,8 +1272,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 3,
             modelAnswer: "n(H₂O₂) = 6.8/34 = 0.20 mol. Ratio H₂O₂:O₂ = 2:1 → n(O₂) = 0.10 mol. m(O₂) = 0.10 × 32 = 3.2 g.",
             markScheme: [
-              "n(H₂O₂) = 6.8/34 = 0.20 mol [1]",
-              "n(O₂) = 0.10 mol (2:1 ratio) [1]",
+              "n(H₂O₂) = 6.8/34 = 0.20 mol (or 68 g H₂O₂ gives 32 g O₂) [1]",
+              "n(O₂) = 0.10 mol (2:1 ratio) (or scale factor 6.8 ÷ 68) [1]",
               "m(O₂) = 0.10 × 32 = 3.2 g [1]",
             ],
             commonError: "Forgetting the 2:1 ratio and equating moles of O₂ to moles of H₂O₂.",
@@ -1357,10 +1315,10 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 5,
             modelAnswer: "(a) Mᵣ(Fe₂O₃) = 160. n(Fe₂O₃) = 32.0/160 = 0.200 mol. Ratio Fe₂O₃:Al = 1:2 → n(Al) = 0.400 mol. m(Al) = 0.400 × 27 = 10.8 g.\n(b) Ratio Fe₂O₃:Fe = 1:2 → n(Fe) = 0.400 mol. m(Fe) = 0.400 × 56 = 22.4 g.",
             markScheme: [
-              "n(Fe₂O₃) = 32.0/160 = 0.200 mol [1]",
-              "n(Al) = 0.400 mol (1:2 ratio) [1]",
+              "n(Fe₂O₃) = 32.0/160 = 0.200 mol (or 160 g Fe₂O₃ reacts with 54 g Al) [1]",
+              "n(Al) = 0.400 mol (1:2 ratio) (or scale factor 32.0 ÷ 160) [1]",
               "m(Al) = 0.400 × 27 = 10.8 g [1]",
-              "n(Fe) = 0.400 mol [1]",
+              "n(Fe) = 0.400 mol (or 160 g Fe₂O₃ gives 112 g Fe) [1]",
               "m(Fe) = 0.400 × 56 = 22.4 g [1]",
             ],
             commonError: "Using a 1:1 ratio for Fe₂O₃:Al or Fe₂O₃:Fe instead of 1:2.",
@@ -1385,21 +1343,21 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
           },
           {
             id: "chem-stoichiometry-bq1-08",
-            question: "A student heats 10.0 g of copper(II) carbonate until no further change occurs.\nCuCO₃ → CuO + CO₂\n(Mᵣ: CuCO₃ = 124, CuO = 80, CO₂ = 44)\n(a) Calculate the mass of copper(II) oxide produced. [3]\n(b) Calculate the mass of carbon dioxide given off, and show your answer is consistent with conservation of mass. [2]",
+            question: "A student heats 10.0 g of copper(II) carbonate until no further change occurs.\nCuCO₃ → CuO + CO₂\n(Mᵣ: CuCO₃ = 123.5, CuO = 79.5, CO₂ = 44)\n(a) Calculate the mass of copper(II) oxide produced. [3]\n(b) Calculate the mass of carbon dioxide given off, and show your answer is consistent with conservation of mass. [2]",
             marks: 5,
-            modelAnswer: "(a) n(CuCO₃) = 10.0/124 = 0.0806 mol. Ratio 1:1 → n(CuO) = 0.0806 mol. m(CuO) = 0.0806 × 80 = 6.45 g.\n(b) n(CO₂) = 0.0806 mol → m(CO₂) = 0.0806 × 44 = 3.55 g. Check: 6.45 + 3.55 = 10.0 g = starting mass, consistent with conservation of mass.",
+            modelAnswer: "(a) n(CuCO₃) = 10.0/123.5 = 0.0810 mol. Ratio 1:1 → n(CuO) = 0.0810 mol. m(CuO) = 0.0810 × 79.5 = 6.44 g.\n(b) n(CO₂) = 0.0810 mol → m(CO₂) = 0.0810 × 44 = 3.56 g. Check: 6.44 + 3.56 = 10.0 g = starting mass, consistent with conservation of mass.",
             markScheme: [
-              "n(CuCO₃) = 10.0/124 = 0.0806 mol [1]",
-              "n(CuO) = 0.0806 mol [1]",
-              "m(CuO) = 0.0806 × 80 = 6.45 g [1]",
-              "m(CO₂) = 0.0806 × 44 = 3.55 g [1]",
-              "6.45 + 3.55 = 10.0 g shows conservation of mass [1]",
+              "n(CuCO₃) = 10.0/123.5 = 0.0810 mol (or 123.5 g CuCO₃ gives 79.5 g CuO) [1]",
+              "n(CuO) = 0.0810 mol (or scale factor 10.0 ÷ 123.5) [1]",
+              "m(CuO) = 0.0810 × 79.5 = 6.44 g [1]",
+              "m(CO₂) = 0.0810 × 44 = 3.56 g [1]",
+              "6.44 + 3.56 = 10.0 g shows conservation of mass [1]",
             ],
             commonError: "Rounding moles too early, causing the masses not to sum to 10.0 g.",
             guideRef: "Reacting Masses and the Limiting Reactant",
             difficulty: "core",
             hints: [
-              "n(CuCO₃) = 10.0/124.",
+              "n(CuCO₃) = 10.0/123.5.",
               "1:1 ratios throughout.",
               "m(CuO) + m(CO₂) should equal the original 10.0 g.",
             ],
@@ -1407,10 +1365,10 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
               {
                 label: "Full working",
                 steps: [
-                  "n(CuCO₃) = 10.0/124 = 0.08065 mol",
-                  "n(CuO) = 0.08065 mol → m(CuO) = 0.08065 × 80 = 6.45 g",
-                  "n(CO₂) = 0.08065 mol → m(CO₂) = 0.08065 × 44 = 3.55 g",
-                  "Check: 6.45 + 3.55 = 10.0 g (mass conserved)",
+                  "n(CuCO₃) = 10.0/123.5 = 0.08097 mol",
+                  "n(CuO) = 0.08097 mol → m(CuO) = 0.08097 × 79.5 = 6.44 g",
+                  "n(CO₂) = 0.08097 mol → m(CO₂) = 0.08097 × 44 = 3.56 g",
+                  "Check: 6.44 + 3.56 = 10.0 g (mass conserved)",
                 ],
               },
             ],
@@ -1421,8 +1379,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 5,
             modelAnswer: "(a) Mᵣ(ZnO) = 81. n(ZnO) = 8.10/81 = 0.100 mol. Ratio 1:1 → n(Zn) = 0.100 mol. m(Zn) = 0.100 × 65 = 6.50 g.\n(b) % yield = (5.85/6.50) × 100 = 90.0%.",
             markScheme: [
-              "(a) Mᵣ(ZnO) = 65 + 16 = 81 and n(ZnO) = 8.10/81 = 0.100 mol [1]",
-              "(a) 1:1 ratio so n(Zn) = 0.100 mol [1]",
+              "(a) Mᵣ(ZnO) = 65 + 16 = 81 and n(ZnO) = 8.10/81 = 0.100 mol (or 81 g ZnO gives 65 g Zn) [1]",
+              "(a) 1:1 ratio so n(Zn) = 0.100 mol (or scale factor 8.10 ÷ 81) [1]",
               "(a) Maximum mass m(Zn) = 0.100 × 65 = 6.50 g [1]",
               "(b) Percentage yield method: (5.85/6.50) × 100 [1]",
               "(b) Final percentage yield = 90.0% [1]",
@@ -1454,10 +1412,10 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             modelAnswer: "(a) n(Pb(NO₃)₂) = 16.55/331 = 0.0500 mol.\n(b) Ratio Pb(NO₃)₂:PbO = 2:2 = 1:1 → n(PbO) = 0.0500 mol. m(PbO) = 0.0500 × 223 = 11.15 g.\n(c) From 2 mol Pb(NO₃)₂ → 4 NO₂ + 1 O₂ = 5 mol gas. So 0.0500 mol Pb(NO₃)₂ → (5/2) × 0.0500 = 0.125 mol gas. (n(NO₂) = 0.100 mol; n(O₂) = 0.025 mol; total 0.125 mol.)",
             markScheme: [
               "n(Pb(NO₃)₂) = 16.55/331 = 0.0500 mol [1]",
-              "2:2 (1:1) mole ratio so n(PbO) = 0.0500 mol [1]",
+              "2:2 (1:1) mole ratio so n(PbO) = 0.0500 mol (or 331 g of the nitrate gives 223 g PbO) [1]",
               "m(PbO) = 0.0500 × 223 = 11.15 g [1]",
-              "n(NO₂) = 2 × 0.0500 = 0.100 mol [1]",
-              "n(O₂) = 0.0500/2 = 0.025 mol [1]",
+              "n(NO₂) = 2 × 0.0500 = 0.100 mol (or 2 mol of the nitrate gives 5 mol of gas) [1]",
+              "n(O₂) = 0.0500/2 = 0.025 mol (or multiply 0.0500 by 2.5) [1]",
               "total moles of gas = 0.100 + 0.025 = 0.125 mol [1]",
             ],
             commonError: "Misreading the gas ratios — there are 4 NO₂ and 1 O₂ per 2 Pb(NO₃)₂, i.e. NO₂ is 2× and O₂ is 0.5× the Pb(NO₃)₂ moles.",
@@ -1498,7 +1456,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             modelAnswer: "The empirical formula is the simplest whole-number ratio of atoms of each element in a compound. The molecular formula gives the actual number of atoms of each element in one molecule. For ethane, the molecular formula is C₂H₆ (2 carbons, 6 hydrogens), but the simplest ratio C:H is 1:3, so the empirical formula is CH₃.",
             markScheme: [
               "empirical = simplest whole-number ratio of atoms [1]",
-              "molecular = actual number of atoms in one molecule [1]",
+              "molecular = actual number of atoms of each element in one molecule [1]",
               "ethane: molecular C₂H₆, empirical CH₃ [1]",
             ],
             commonError: "Stating that the empirical formula of ethane is CH₂ (that is ethene's empirical formula) — for C₂H₆ the ratio is 1:3, giving CH₃.",
@@ -1577,7 +1535,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
               "n(O) = 2.7/16 = 0.169 mol [1]",
               "n(M) = (2/3) × n(O) = 0.1125 mol [1]",
               "Aᵣ(M) = 10.0/0.1125 [1]",
-              "Aᵣ(M) = 88.9 ≈ 89 [1]",
+              "Aᵣ(M) = 88.9 ≈ 89 (accept 88.5 to 89) [1]",
             ],
             commonError: "Using a 1:1 M:O ratio instead of 2:3 from the formula M₂O₃.",
             guideRef: "Empirical and Molecular Formulae",
@@ -1809,7 +1767,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             modelAnswer: "One mole of any gas occupies 24 dm³ at r.t.p. (25 °C, 1 atm). This is the same for all gases because, by Avogadro's law, equal volumes of gases at the same temperature and pressure contain equal numbers of molecules — the molecules themselves take up negligible volume compared with the space between them.",
             markScheme: [
               "24 dm³/mol (at r.t.p.) [1]",
-              "equal volumes of gases contain equal numbers of molecules at same T and P / Avogadro's law [1]",
+              "equal volumes of gases contain equal numbers of molecules at same T and P / Avogadro's law / the molecules are so far apart that their own size makes almost no difference to the volume [1]",
             ],
             commonError: "Quoting 22.4 dm³ (the STP value) instead of 24 dm³ (the IGCSE r.t.p. value).",
             guideRef: "Molar Gas Volume and Gas Calculations",
@@ -1844,8 +1802,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 3,
             modelAnswer: "n(Mg) = 0.48/24 = 0.020 mol. Ratio Mg:H₂ = 1:1 → n(H₂) = 0.020 mol. V = 0.020 × 24 = 0.48 dm³ (480 cm³).",
             markScheme: [
-              "n(Mg) = 0.48/24 = 0.020 mol [1]",
-              "n(H₂) = 0.020 mol (1:1) [1]",
+              "n(Mg) = 0.48/24 = 0.020 mol (or 24 g Mg gives 24 dm³ H₂) [1]",
+              "n(H₂) = 0.020 mol (1:1) (or scale factor 0.48 ÷ 24) [1]",
               "V = 0.020 × 24 = 0.48 dm³ [1]",
             ],
             commonError: "Misreading the 1:1 Mg:H₂ ratio because there are 2 HCl in the equation.",
@@ -1873,8 +1831,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 6,
             modelAnswer: "(a) n(CaCO₃) = 2.50/100 = 0.0250 mol. Ratio 1:1 → n(CO₂) = 0.0250 mol. V = 0.0250 × 24 = 0.600 dm³ (600 cm³).\n(b) Ratio CaCO₃:HCl = 1:2 → n(HCl) = 0.0500 mol. V = n/c = 0.0500/2.00 = 0.0250 dm³ = 25.0 cm³.",
             markScheme: [
-              "(a) n(CaCO₃) = 2.50/100 = 0.0250 mol [1]",
-              "(a) 1:1 ratio so n(CO₂) = 0.0250 mol [1]",
+              "(a) n(CaCO₃) = 2.50/100 = 0.0250 mol (or 100 g CaCO₃ gives 24 dm³ CO₂) [1]",
+              "(a) 1:1 ratio so n(CO₂) = 0.0250 mol (or scale factor 2.50 ÷ 100) [1]",
               "(a) V(CO₂) = 0.0250 × 24 = 0.600 dm³ (accept 600 cm³) [1]",
               "(b) Ratio CaCO₃:HCl = 1:2 → n(HCl) = 0.0500 mol [1]",
               "(b) Method: V = n/c = 0.0500/2.00 [1]",
@@ -2001,10 +1959,10 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 4,
             modelAnswer: "(a) n(Mg) = 0.240/24 = 0.0100 mol. Ratio 1:1 → n(H₂) = 0.0100 mol. V = 0.0100 × 24000 = 240 cm³.\n(b) Some gas may have dissolved in the water, or some was lost before collection began, or some reaction had not completed — any of these reduces the measured volume.",
             markScheme: [
-              "n(Mg) = 0.240/24 = 0.0100 mol [1]",
-              "n(H₂) = 0.0100 mol [1]",
+              "n(Mg) = 0.240/24 = 0.0100 mol (or 24 g Mg gives 24 000 cm³ H₂) [1]",
+              "n(H₂) = 0.0100 mol (or scale factor 0.240 ÷ 24) [1]",
               "V = 0.0100 × 24000 = 240 cm³ [1]",
-              "valid reason for loss (gas dissolved / escaped / incomplete collection) [1]",
+              "valid reason for loss (gas dissolved / escaped / incomplete collection / reaction not finished / magnesium impure or coated in oxide / gas colder than r.t.p.) [1]",
             ],
             commonError: "Using 24 dm³ but reporting the answer as cm³ without converting (e.g. writing 0.24 cm³).",
             guideRef: "Molar Gas Volume and Gas Calculations",
@@ -2150,8 +2108,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 3,
             modelAnswer: "n(HCl) = 0.100 × (22.0/1000) = 0.00220 mol. Ratio 1:1 → n(NaOH) = 0.00220 mol. c(NaOH) = 0.00220/(25.0/1000) = 0.00220/0.0250 = 0.0880 mol/dm³.",
             markScheme: [
-              "n(HCl) = 0.100 × 0.0220 = 0.00220 mol [1]",
-              "n(NaOH) = 0.00220 mol (1:1) [1]",
+              "n(HCl) = 0.100 × 0.0220 = 0.00220 mol (or c₁V₁ = c₂V₂ with the values put in) [1]",
+              "n(NaOH) = 0.00220 mol (1:1) (or the 1:1 ratio used in that formula) [1]",
               "c(NaOH) = 0.00220/0.0250 = 0.0880 mol/dm³ [1]",
             ],
             commonError: "Dividing by the acid volume (22.0) instead of the alkali volume (25.0) when finding c(NaOH).",
@@ -2239,7 +2197,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             modelAnswer: "(a) n(HCl) = 0.500 × (100/1000) = 0.0500 mol.\n(b) The moles are unchanged on dilution. New volume = 500/1000 = 0.500 dm³. c = 0.0500/0.500 = 0.100 mol/dm³.",
             markScheme: [
               "n(HCl) = 0.500 × 0.100 = 0.0500 mol [1]",
-              "moles unchanged; new V = 0.500 dm³ [1]",
+              "moles unchanged; new V = 0.500 dm³ (or diluted 5 times) [1]",
               "c = 0.0500/0.500 = 0.100 mol/dm³ [1]",
             ],
             commonError: "Recalculating moles after dilution — dilution adds only water, so the moles of solute do not change.",
@@ -2267,8 +2225,8 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             marks: 4,
             modelAnswer: "(a) n(H₂SO₄) = 0.200 × (25.0/1000) = 0.00500 mol. Ratio H₂SO₄:KOH = 1:2 → n(KOH) = 0.0100 mol. c(KOH) = 0.0100/(20.0/1000) = 0.0100/0.0200 = 0.500 mol/dm³.\n(b) c = 0.500 × 56 = 28.0 g/dm³.",
             markScheme: [
-              "n(H₂SO₄) = 0.200 × 0.0250 = 0.00500 mol [1]",
-              "n(KOH) = 2 × 0.00500 = 0.0100 mol [1]",
+              "n(H₂SO₄) = 0.200 × 0.0250 = 0.00500 mol (or c₁V₁ ÷ 1 = c₂V₂ ÷ 2 with the values put in) [1]",
+              "n(KOH) = 2 × 0.00500 = 0.0100 mol (or the 1:2 ratio used in that formula) [1]",
               "c(KOH) = 0.0100/0.0200 = 0.500 mol/dm³ [1]",
               "c(KOH) = 0.500 × 56 = 28.0 g/dm³ [1]",
             ],
@@ -2300,7 +2258,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
             markScheme: [
               "n(HCl) = 0.100 × (28.0/1000) = 0.00280 mol [1]",
               "1:1 ratio → n(NaOH in 25.0 cm³) = 0.00280 mol [1]",
-              "scale up by 250/25.0 = 10 → n(NaOH total) = 10 × 0.00280 = 0.0280 mol [1]",
+              "scale up by 250/25.0 = 10 → n(NaOH total) = 10 × 0.00280 = 0.0280 mol (or 0.112 g in 25.0 cm³ then × 10) [1]",
               "mass method: m(NaOH) = 0.0280 × 40 [1]",
               "m(NaOH) = 1.12 g [1]",
               "% purity = (1.12/1.50) × 100 = 74.7% [1]",
@@ -2329,7 +2287,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
           },
           {
             id: "chem-stoichiometry-bq4-09",
-            question: "An indigestion tablet of mass 1.00 g contains calcium carbonate as its only acid-neutralising ingredient. The whole tablet is added to 40.0 cm³ of 0.500 mol/dm³ hydrochloric acid (an excess). The excess acid is then titrated with 0.250 mol/dm³ NaOH, requiring 24.0 cm³.\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nHCl + NaOH → NaCl + H₂O\n(Mᵣ CaCO₃ = 100)\n(a) Calculate the total moles of HCl added. [1]\n(b) Calculate the moles of excess (unreacted) HCl. [2]\n(c) Calculate the moles of HCl that reacted with the CaCO₃. [1]\n(d) Calculate the mass of CaCO₃ in the tablet and its percentage by mass. [3]",
+            question: "An indigestion tablet of mass 1.00 g contains calcium carbonate as its only acid-neutralising ingredient. The whole tablet is added to 40.0 cm³ of 0.500 mol/dm³ hydrochloric acid (an excess). The excess acid is then titrated with 0.250 mol/dm³ NaOH, requiring 24.0 cm³.\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\n\nHCl + NaOH → NaCl + H₂O\n(Mᵣ CaCO₃ = 100)\n(a) Calculate the total moles of HCl added. [1]\n(b) Calculate the moles of excess (unreacted) HCl. [2]\n(c) Calculate the moles of HCl that reacted with the CaCO₃. [1]\n(d) Calculate the mass of CaCO₃ in the tablet and its percentage by mass. [3]",
             marks: 7,
             modelAnswer: "(a) n(HCl) total = 0.500 × (40.0/1000) = 0.0200 mol.\n(b) n(NaOH) = 0.250 × (24.0/1000) = 0.00600 mol. Ratio 1:1 → n(HCl) excess = 0.00600 mol.\n(c) n(HCl) reacted with CaCO₃ = 0.0200 − 0.00600 = 0.0140 mol.\n(d) Ratio CaCO₃:HCl = 1:2 → n(CaCO₃) = 0.0140/2 = 0.00700 mol. m(CaCO₃) = 0.00700 × 100 = 0.700 g. % by mass = (0.700/1.00) × 100 = 70.0%.",
             markScheme: [
@@ -2378,7 +2336,7 @@ Equation: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
               "volume of NaOH = 20.0/1000 = 0.0200 dm³ (method: c = 0.00200/0.0200) [1]",
               "c(NaOH) = 0.100 mol/dm³ [1]",
             ],
-            commonError: "Using the hydrated Mᵣ but a 1:1 ratio, or forgetting the 1:2 acid:base ratio for the diprotic acid.",
+            commonError: "Using the anhydrous Mᵣ (90) instead of 126 for the hydrated crystals, or forgetting the 1:2 acid:base ratio for the diprotic acid.",
             guideRef: "Concentration, Solutions and Titration Calculations",
             difficulty: "challenge",
             hints: [

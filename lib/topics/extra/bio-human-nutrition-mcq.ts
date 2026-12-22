@@ -115,17 +115,17 @@ const p1Extra: MCQ[] = [
       "They decrease by about 300 kcal/day because maternal metabolic rate slows to conserve food.",
       "They stay completely unchanged because the placenta supplies energy independently of diet.",
       "They double to over 4,000 kcal/day strictly because pregnant women must eat for two adults.",
-      "They increase by about 300 kcal/day in late pregnancy for foetal growth, and rise further during lactation for milk production.",
+      "They increase by a few hundred kcal/day in late pregnancy for foetal growth, and rise further during lactation for milk production.",
     ],
     answerIndex: 3,
     explanation:
-      "Pregnancy and lactation raise energy demand to support foetal growth and milk production, requiring approximately 300 kcal/day extra in the third trimester. A widespread misconception is the myth of 'eating for two' (doubling calorie intake), whereas the actual increase is roughly 300 kcal/day.",
+      "Pregnancy and lactation raise energy demand to support foetal growth and milk production. In the last three months of pregnancy the extra need is only a few hundred kcal/day (about 200 in UK advice, about 450 in Singapore advice). A widespread misconception is the myth of 'eating for two' (doubling calorie intake).",
     difficulty: "core",
     hints: [
-      "Recall the approximate extra daily calorie figure given for the third trimester.",
+      "Does a growing baby really need a second adult's worth of food, or just a little extra?",
       "Think about the two biological processes requiring extra energy: building a foetus and producing milk.",
     ],
-    strategy: "Recall quantitative syllabus values",
+    strategy: "Rule out the extreme answers",
     guideRef: "Energy Requirements",
   },
   {
@@ -161,7 +161,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Peristalsis is driven by the coordinated contraction and relaxation of circular and longitudinal muscles in the wall of the alimentary canal, pushing food in one direction from mouth to anus. Students often mistakenly name cilia (found in airways) or skeletal/cardiac muscles (not found in the gut wall).",
+      "Peristalsis is driven by the coordinated contraction and relaxation of circular and longitudinal muscles in the wall of the alimentary canal, pushing food in one direction from mouth to anus. Students often mistakenly name cilia (found in airways) or cardiac muscle (found only in the heart).",
     difficulty: "challenge",
     hints: [
       "To squeeze a tube narrower and push a bolus forward, two muscle orientations work together.",
@@ -182,7 +182,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Enamel and dentine do not contain pain-sensing nerves, whereas the central pulp cavity contains nerves and blood vessels supplying the tooth; when decay reaches the pulp, it triggers pain and infection. A common trap is confusing the pulp cavity with cement (which anchors the root to the jawbone) or enamel (the hardest outer layer).",
+      "Enamel has no nerves, so early decay does not hurt. Dentine can feel sensitive (to cold or sweet things, for example), but the tooth's nerves and blood vessels lie in the central pulp cavity; when decay reaches the pulp, it triggers severe pain and infection. A common trap is confusing the pulp cavity with cement (which anchors the root to the jawbone) or enamel (the hardest outer layer).",
     difficulty: "challenge",
     hints: [
       "Which tissue type is needed to detect damage and send pain impulses to the brain?",
@@ -344,7 +344,7 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-human-nutrition-bm2-17",
     question:
-      "When lipase is added to full-fat milk containing an alkaline pH indicator at 37 °C, the pH steadily falls. Why does the mixture become more acidic?",
+      "When lipase is added to full-fat milk that has been made slightly alkaline and mixed with a pH indicator at 37 °C, the pH steadily falls. Why does the mixture become more acidic?",
     options: [
       "Lipase itself breaks down into hydrochloric acid as the temperature reaches 37 °C.",
       "Hydrolysis of fats releases fatty acids, which lower the pH of the solution.",
@@ -436,16 +436,16 @@ const p3Extra: MCQ[] = [
     options: [
       "By roughly 2-fold",
       "By roughly 10-fold",
-      "By roughly 50-fold",
-      "By up to 600-fold",
+      "By roughly 5-fold",
+      "By roughly 100-fold",
     ],
     answerIndex: 3,
     explanation:
-      "Folding the ileum wall into villi and folding each epithelial cell surface into microvilli (the brush border) increases the absorptive surface area by up to 600-fold compared with a smooth tube. Students often underestimate the combined amplification of villi plus microvilli.",
+      "Folds of the gut wall, villi and microvilli (the brush border) each multiply the area, so together they increase the absorptive surface area by roughly 100-fold compared with a smooth tube. (Measurements published in 2014 put villi and microvilli at 60–120 times; older books often say up to 600-fold.) Students often underestimate the combined amplification of villi plus microvilli.",
     difficulty: "warmup",
     hints: [
       "Remember that microvilli multiply the surface area on top of the already large folds of the villi.",
-      "Each level of folding multiplies the area again, so the combined factor runs into the hundreds.",
+      "Each level of folding multiplies the area again, so the combined factor is much bigger than any one of them.",
     ],
     strategy: "Recall key structural scaling figures",
     guideRef: "Absorption: Structure of Villi",
@@ -975,7 +975,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Both conditions belong to undernutrition rather than overnutrition.",
           "One is linked specifically to missing protein; the other is overall starvation (lack of total food).",
         ],
-        strategy: "Contrast paired syllabus terms",
+        strategy: "Contrast the two terms",
         guideRef: "Energy Requirements",
       },
       {
@@ -1023,9 +1023,9 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-human-nutrition-bm5-09",
         question:
-          "Although faeces contain small amounts of bile pigments, dead gut-lining cells, and bacteria, why is removing faeces through the anus still classified as egestion rather than excretion?",
+          "Faeces contain water, gut bacteria, dead cells and a little bile pigment as well as undigested food. Why is removing faeces through the anus still classified as egestion rather than excretion?",
         options: [
-          "The bulk of faeces is undigested food (mainly fibre) that was never absorbed into body cells or metabolism.",
+          "The undigested food in faeces (mainly fibre) was never absorbed into body cells or used in metabolism.",
           "Excretion applies solely to gases breathed out from the lungs and never includes liquid or solid wastes.",
           "Faeces are produced inside the kidneys before being pushed into the rectum for storage.",
           "Undigested fibre is synthesised by liver cells during deamination of excess amino acids.",
@@ -1035,7 +1035,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Egestion removes undigested food — primarily plant cellulose fibre — that passed straight through the gut without entering cells or taking part in metabolic reactions, whereas excretion removes waste products made by the body's own metabolism (such as CO₂ and urea). A common error is thinking excretion only refers to gases.",
         difficulty: "core",
         hints: [
-          "Ask whether the main component of faeces (dietary fibre) was ever made by the body's chemical reactions.",
+          "Ask whether the undigested food in faeces (mainly dietary fibre) was ever made by the body's chemical reactions.",
           "Compare faeces with true metabolic wastes like urea and carbon dioxide.",
         ],
         strategy: "Test against the 'made by metabolism' criterion",
@@ -1250,7 +1250,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-human-nutrition-bm5-20",
         question:
-          "Under identical calorimetry conditions, burning 1.0 g of dry peanut causes roughly twice the temperature rise in 20 cm³ of water as burning 1.0 g of dry starch cracker. Which nutritional fact best explains this result?",
+          "Under identical calorimetry conditions, burning 1.0 g of dry peanut causes a much bigger temperature rise in 20 cm³ of water than burning 1.0 g of dry starch cracker. Which nutritional fact best explains this result?",
         options: [
           "Peanuts consist almost entirely of water, which transfers heat more rapidly than dry starch.",
           "Crackers contain large amounts of dietary fibre, which absorbs heat energy during combustion.",
@@ -1259,7 +1259,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Fats (lipids), abundant in nuts such as peanuts, provide a concentrated energy store containing roughly twice the energy per gram of carbohydrates (such as starch in crackers), so equal masses release about twice as much heat. Students sometimes falsely blame vitamins or water for releasing combustion energy.",
+          "Peanuts are about half fat (lipid), a concentrated energy store with roughly twice the energy per gram of carbohydrates (such as the starch in crackers), so a gram of peanut releases much more heat than a gram of cracker. Students sometimes falsely blame vitamins or water for releasing combustion energy.",
         difficulty: "challenge",
         hints: [
           "Compare the main energy-providing nutrient in peanuts versus crackers.",
@@ -1594,15 +1594,15 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-human-nutrition-bm6-16",
         question:
-          "Suppose the human ileum were a smooth cylindrical tube with an internal surface area of 0.35 m². If villi and microvilli increase its absorptive surface area 600-fold, what is the resulting absorptive surface area?",
-        options: ["210 m²", "21.0 m²", "600 m²", "2,100 m²"],
+          "Suppose the human small intestine were a smooth cylindrical tube with an internal surface area of 0.35 m². If its folds, villi and microvilli increase the absorptive surface area 90-fold, what is the resulting absorptive surface area?",
+        options: ["31.5 m²", "3.15 m²", "90 m²", "315 m²"],
         answerIndex: 0,
         explanation:
-          "Multiplying the smooth-tube area by the 600-fold amplification factor gives 0.35 m² × 600 = 210 m² (closely matching the ~200 m² absorptive area of an adult small intestine). A common arithmetic trap is misplacing the decimal point by a factor of 10 (obtaining 21.0 m² or 2,100 m²).",
+          "Multiplying the smooth-tube area by the 90-fold amplification factor gives 0.35 m² × 90 = 31.5 m² (close to the ~30 m² measured for an adult small intestine). A common arithmetic trap is misplacing the decimal point by a factor of 10 (obtaining 3.15 m² or 315 m²).",
         difficulty: "challenge",
         hints: [
-          "Rewrite 0.35 × 600 as 35 × 6 by shifting the decimal point two places right and cancelling the two zeros.",
-          "Check your answer against the rough adult small-intestine surface area (~200 m²).",
+          "Rewrite 0.35 × 90 as 3.5 × 9 by moving the decimal point one place right and cancelling the zero.",
+          "Check your answer against the measured area of an adult small intestine (~30 m²).",
         ],
         strategy: "Cancel powers of 10 and sanity-check magnitude",
         guideRef: "Absorption: Structure of Villi",

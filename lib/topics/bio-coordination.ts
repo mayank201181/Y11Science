@@ -15,11 +15,11 @@ export const bioCoordination: Topic = {
     {
       heading: "The Human Nervous System",
       body:
-        "The nervous system is split into two divisions. The **central nervous system (CNS)** consists of the **brain** and the **spinal cord**; it is the site of coordination and decision-making. The **peripheral nervous system** is the network of nerves that carry signals between the CNS and the rest of the body.\n\nThree types of **neurone** (nerve cell) carry information:\n\n- **Sensory neurones** carry impulses *from* receptors (sense organs, skin) *to* the CNS.\n- **Relay neurones** (interneurones) sit entirely within the CNS, linking sensory and motor pathways.\n- **Motor neurones** carry impulses *from* the CNS *to* effectors (muscles or glands).\n\nAll neurones share the same basic structure: a cell body (with nucleus), **dendrites** that receive incoming signals, and an **axon** that transmits the impulse away. Many axons are wrapped in a **myelin sheath** — a fatty insulating layer that speeds transmission.\n\nA **stimulus** is any change in the environment (internal or external) that an organism detects. A **receptor** is a cell (or group of cells) that detects a stimulus and converts it into an electrical impulse. A **sense organ** is a group of receptor cells responding to a specific stimulus. The main human sense organs and their stimuli are:\n\n- **Eyes** — light.\n- **Ears** — sound (and position/balance).\n- **Nose** — chemicals in the air (smell).\n- **Tongue** — chemicals in food and drink (taste).\n- **Skin** — touch, pressure, temperature and pain.\n\n**Effectors** are the muscles (which contract) or glands (which secrete hormones or enzymes) that carry out the response.\n\nResponses can be **voluntary** (conscious, decided by the brain — e.g. picking up a pen) or **involuntary** (automatic, not under conscious control — e.g. a reflex, the heartbeat, peristalsis). Both use the same neurone types; the difference is whether the conscious brain makes the decision.",
+        "The nervous system is split into two divisions. The **central nervous system (CNS)** consists of the **brain** and the **spinal cord**; it is the site of coordination and decision-making. The **peripheral nervous system** is the network of nerves that carry signals between the CNS and the rest of the body.\n\nThree types of **neurone** (nerve cell) carry information:\n\n- **Sensory neurones** carry impulses *from* receptors (sense organs, skin) *to* the CNS.\n- **Relay neurones** (interneurones) sit entirely within the CNS, linking sensory and motor pathways.\n- **Motor neurones** carry impulses *from* the CNS *to* effectors (muscles or glands).\n\nAll neurones share the same basic structure: a cell body (with nucleus), **dendrites** that receive incoming signals, and an **axon** that transmits the impulse away. Many axons are wrapped in a **myelin sheath** — a fatty insulating layer that speeds transmission.\n\nA **stimulus** is any change in the environment (internal or external) that an organism detects. A **receptor** is a cell (or group of cells) that detects a stimulus and converts it into an electrical impulse. A **sense organ** is a group of receptor cells responding to a specific stimulus. The main human sense organs and their stimuli are:\n\n- **Eyes** — light.\n- **Ears** — sound (and position/balance).\n- **Nose** — chemicals in the air (smell).\n- **Tongue** — chemicals in food and drink (taste).\n- **Skin** — touch, pressure, temperature and pain.\n\n**Effectors** are the muscles (which contract) or glands (which secrete substances such as hormones, enzymes or sweat) that carry out the response.\n\nResponses can be **voluntary** (conscious, decided by the brain — e.g. picking up a pen) or **involuntary** (automatic, not under conscious control — e.g. a reflex, the heartbeat, peristalsis). Both use the same neurone types; the difference is whether the conscious brain makes the decision.",
       diagrams: [
         {
           caption: "Three types of neurone and their roles in the nervous system",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram showing sensory, relay and motor neurones">\n  <rect width="320" height="200" fill="#0f172a"/>\n  <!-- Sensory neurone -->\n  <text x="10" y="20" fill="#38bdf8" font-size="11" font-weight="bold">Sensory neurone</text>\n  <circle cx="40" cy="50" r="10" fill="none" stroke="#34d399" stroke-width="1.5"/>\n  <text x="34" cy="54" y="54" fill="#34d399" font-size="8">R</text>\n  <line x1="50" y1="50" x2="120" y2="50" stroke="#38bdf8" stroke-width="2"/>\n  <polygon points="120,46 130,50 120,54" fill="#38bdf8"/>\n  <ellipse cx="145" cy="50" rx="12" ry="9" fill="none" stroke="#fbbf24" stroke-width="1.5"/>\n  <text x="139" y="53" fill="#fbbf24" font-size="8">cell</text>\n  <line x1="157" y1="50" x2="210" y2="50" stroke="#38bdf8" stroke-width="2"/>\n  <polygon points="210,46 220,50 210,54" fill="#38bdf8"/>\n  <text x="222" y="54" fill="#b7bce0" font-size="9">to CNS</text>\n  <!-- Relay neurone -->\n  <text x="10" y="90" fill="#38bdf8" font-size="11" font-weight="bold">Relay neurone</text>\n  <text x="18" y="108" fill="#b7bce0" font-size="9">(inside CNS)</text>\n  <ellipse cx="145" cy="105" rx="15" ry="10" fill="none" stroke="#a78bfa" stroke-width="1.5"/>\n  <text x="134" y="109" fill="#a78bfa" font-size="8">relay</text>\n  <line x1="100" y1="105" x2="130" y2="105" stroke="#a78bfa" stroke-width="2"/>\n  <polygon points="130,101 140,105 130,109" fill="#a78bfa"/>\n  <line x1="160" y1="105" x2="200" y2="105" stroke="#a78bfa" stroke-width="2"/>\n  <polygon points="200,101 210,105 200,109" fill="#a78bfa"/>\n  <!-- Motor neurone -->\n  <text x="10" y="150" fill="#38bdf8" font-size="11" font-weight="bold">Motor neurone</text>\n  <text x="18" y="165" fill="#b7bce0" font-size="9">from CNS</text>\n  <line x1="70" y1="175" x2="150" y2="175" stroke="#fb7185" stroke-width="2"/>\n  <ellipse cx="165" cy="175" rx="12" ry="9" fill="none" stroke="#fbbf24" stroke-width="1.5"/>\n  <line x1="177" y1="175" x2="240" y2="175" stroke="#fb7185" stroke-width="2"/>\n  <polygon points="240,171 250,175 240,179" fill="#fb7185"/>\n  <rect x="252" y="167" width="18" height="16" rx="3" fill="none" stroke="#34d399" stroke-width="1.5"/>\n  <text x="255" y="178" fill="#34d399" font-size="8">eff.</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Three neurones. The sensory neurone runs from a receptor to the CNS, with its cell body on a side branch. The relay neurone is short and lies wholly inside the CNS. The motor neurone has its cell body inside the CNS and a long axon running to an effector.">\n  <rect width="320" height="240" fill="#0f172a"/>\n  <!-- Sensory neurone: receptor to CNS, cell body on a side branch -->\n  <text x="10" y="18" fill="#38bdf8" font-size="11" font-weight="bold">Sensory neurone</text>\n  <rect x="262" y="34" width="50" height="30" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4,3"/>\n  <text x="287" y="53" fill="#a78bfa" font-size="10" text-anchor="middle">CNS</text>\n  <circle cx="22" cy="49" r="9" fill="none" stroke="#34d399" stroke-width="2"/>\n  <text x="10" y="71" fill="#34d399" font-size="9">receptor</text>\n  <line x1="31" y1="49" x2="266" y2="49" stroke="#38bdf8" stroke-width="2.5"/>\n  <polygon points="84,44 95,49 84,54" fill="#38bdf8"/>\n  <polygon points="236,44 247,49 236,54" fill="#38bdf8"/>\n  <line x1="150" y1="49" x2="150" y2="36" stroke="#38bdf8" stroke-width="2"/>\n  <circle cx="150" cy="28" r="8" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>\n  <circle cx="150" cy="28" r="2.5" fill="#fbbf24"/>\n  <text x="163" y="25" fill="#fbbf24" font-size="9">cell body</text>\n  <!-- Relay neurone: wholly inside the CNS -->\n  <text x="10" y="98" fill="#38bdf8" font-size="11" font-weight="bold">Relay neurone</text>\n  <rect x="102" y="88" width="210" height="54" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4,3"/>\n  <text x="110" y="101" fill="#a78bfa" font-size="10">CNS</text>\n  <path d="M 134 106 L 162 117 M 130 117 L 162 117 M 134 128 L 162 117" fill="none" stroke="#a78bfa" stroke-width="2"/>\n  <circle cx="170" cy="117" r="8" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>\n  <circle cx="170" cy="117" r="2.5" fill="#fbbf24"/>\n  <text x="170" y="137" fill="#fbbf24" font-size="9" text-anchor="middle">cell body</text>\n  <line x1="178" y1="117" x2="262" y2="117" stroke="#a78bfa" stroke-width="2.5"/>\n  <polygon points="214,112 225,117 214,122" fill="#a78bfa"/>\n  <path d="M 262 117 L 276 108 M 262 117 L 278 117 M 262 117 L 276 126" fill="none" stroke="#a78bfa" stroke-width="2"/>\n  <!-- Motor neurone: cell body inside the CNS, long axon to the effector -->\n  <text x="10" y="168" fill="#38bdf8" font-size="11" font-weight="bold">Motor neurone</text>\n  <rect x="8" y="176" width="78" height="56" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4,3"/>\n  <text x="14" y="188" fill="#a78bfa" font-size="10">CNS</text>\n  <path d="M 30 194 L 47 204 M 24 204 L 47 204 M 30 214 L 47 204" fill="none" stroke="#fb7185" stroke-width="2"/>\n  <circle cx="55" cy="204" r="8" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>\n  <circle cx="55" cy="204" r="2.5" fill="#fbbf24"/>\n  <text x="55" y="226" fill="#fbbf24" font-size="9" text-anchor="middle">cell body</text>\n  <line x1="63" y1="204" x2="254" y2="204" stroke="#fb7185" stroke-width="2.5"/>\n  <polygon points="243,199 254,204 243,209" fill="#fb7185"/>\n  <rect x="98" y="199" width="38" height="10" rx="4" fill="#0f172a" stroke="#b7bce0" stroke-width="1.5"/>\n  <rect x="142" y="199" width="38" height="10" rx="4" fill="#0f172a" stroke="#b7bce0" stroke-width="1.5"/>\n  <rect x="186" y="199" width="38" height="10" rx="4" fill="#0f172a" stroke="#b7bce0" stroke-width="1.5"/>\n  <line x1="98" y1="204" x2="224" y2="204" stroke="#fb7185" stroke-width="2.5"/>\n  <text x="161" y="222" fill="#b7bce0" font-size="9" text-anchor="middle">axon in a myelin sheath</text>\n  <rect x="256" y="188" width="56" height="32" rx="6" fill="none" stroke="#34d399" stroke-width="2"/>\n  <text x="284" y="201" fill="#34d399" font-size="9" text-anchor="middle">effector</text>\n  <text x="284" y="213" fill="#34d399" font-size="9" text-anchor="middle">(muscle)</text>\n</svg>',
         },
       ],
       keyPoints: [
@@ -48,7 +48,7 @@ export const bioCoordination: Topic = {
       diagrams: [
         {
           caption: "The reflex arc — from stimulus to response",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Reflex arc diagram showing receptor, sensory neurone, relay neurone in spinal cord, motor neurone and effector">\n  <rect width="320" height="200" fill="#0f172a"/>\n  <!-- Spinal cord box -->\n  <rect x="120" y="60" width="80" height="80" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>\n  <text x="127" y="97" fill="#a78bfa" font-size="10" font-weight="bold">Spinal cord</text>\n  <text x="133" y="111" fill="#a78bfa" font-size="9">(relay neurone)</text>\n  <!-- Receptor -->\n  <circle cx="28" cy="100" r="18" fill="none" stroke="#34d399" stroke-width="2"/>\n  <text x="14" y="98" fill="#34d399" font-size="8">Recep-</text>\n  <text x="16" y="108" fill="#34d399" font-size="8">tor</text>\n  <!-- Sensory neurone arrow -->\n  <line x1="46" y1="90" x2="118" y2="82" stroke="#38bdf8" stroke-width="2.5"/>\n  <polygon points="115,78 122,82 116,88" fill="#38bdf8"/>\n  <text x="55" y="75" fill="#38bdf8" font-size="9">sensory</text>\n  <!-- Motor neurone arrow -->\n  <line x1="118" y1="122" x2="46" y2="130" stroke="#fb7185" stroke-width="2.5"/>\n  <polygon points="49,125 43,130 50,135" fill="#fb7185"/>\n  <text x="55" y="148" fill="#fb7185" font-size="9">motor</text>\n  <!-- Effector -->\n  <rect x="264" y="78" width="46" height="44" rx="6" fill="none" stroke="#fbbf24" stroke-width="2"/>\n  <text x="269" y="98" fill="#fbbf24" font-size="9">Effector</text>\n  <text x="270" y="112" fill="#fbbf24" font-size="8">(muscle)</text>\n  <!-- Arrow from cord to effector -->\n  <line x1="200" y1="100" x2="262" y2="100" stroke="#fb7185" stroke-width="2.5"/>\n  <polygon points="259,96 266,100 259,104" fill="#fb7185"/>\n  <!-- Stimulus label -->\n  <text x="2" y="148" fill="#b7bce0" font-size="9">Stimulus</text>\n  <text x="268" y="140" fill="#b7bce0" font-size="9">Response</text>\n  <!-- Arrows direction labels -->\n  <text x="130" y="50" fill="#eef0ff" font-size="10" font-weight="bold">Reflex Arc</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Reflex arc for touching a hot object: stimulus, receptor in the skin, sensory neurone to the spinal cord, relay neurone inside the spinal cord, motor neurone back out to the effector (a muscle), response.">\n  <rect width="320" height="200" fill="#0f172a"/>\n  <!-- Spinal cord with the relay neurone inside it -->\n  <rect x="206" y="26" width="106" height="138" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>\n  <text x="259" y="42" fill="#a78bfa" font-size="10" font-weight="bold" text-anchor="middle">Spinal cord</text>\n  <line x1="232" y1="76" x2="232" y2="108" stroke="#a78bfa" stroke-width="3"/>\n  <polygon points="226,106 232,118 238,106" fill="#a78bfa"/>\n  <text x="244" y="94" fill="#eef0ff" font-size="10">4 Relay</text>\n  <text x="244" y="106" fill="#eef0ff" font-size="10">neurone</text>\n  <text x="240" y="74" fill="#fbbf24" font-size="9">synapse</text>\n  <text x="240" y="127" fill="#fbbf24" font-size="9">synapse</text>\n  <!-- Stimulus and receptor -->\n  <text x="8" y="20" fill="#b7bce0" font-size="10">1 Stimulus: hot object</text>\n  <line x1="46" y1="25" x2="46" y2="42" stroke="#b7bce0" stroke-width="2"/>\n  <polygon points="41,37 46,47 51,37" fill="#b7bce0"/>\n  <rect x="8" y="49" width="78" height="34" rx="6" fill="none" stroke="#34d399" stroke-width="2"/>\n  <text x="47" y="63" fill="#34d399" font-size="10" text-anchor="middle">2 Receptor</text>\n  <text x="47" y="76" fill="#34d399" font-size="9" text-anchor="middle">(in the skin)</text>\n  <!-- Sensory neurone: receptor to spinal cord -->\n  <line x1="87" y1="66" x2="228" y2="66" stroke="#38bdf8" stroke-width="2.5"/>\n  <polygon points="140,61 151,66 140,71" fill="#38bdf8"/>\n  <circle cx="229" cy="66" r="3.5" fill="#38bdf8"/>\n  <text x="146" y="55" fill="#38bdf8" font-size="10" text-anchor="middle">3 Sensory neurone</text>\n  <!-- Motor neurone: spinal cord to effector -->\n  <line x1="232" y1="128" x2="96" y2="128" stroke="#fb7185" stroke-width="2.5"/>\n  <circle cx="232" cy="128" r="3.5" fill="#fb7185"/>\n  <polygon points="98,123 87,128 98,133" fill="#fb7185"/>\n  <text x="146" y="145" fill="#fb7185" font-size="10" text-anchor="middle">5 Motor neurone</text>\n  <!-- Effector and response -->\n  <rect x="8" y="111" width="78" height="34" rx="6" fill="none" stroke="#fbbf24" stroke-width="2"/>\n  <text x="47" y="125" fill="#fbbf24" font-size="10" text-anchor="middle">6 Effector</text>\n  <text x="47" y="138" fill="#fbbf24" font-size="9" text-anchor="middle">(muscle)</text>\n  <line x1="46" y1="147" x2="46" y2="164" stroke="#b7bce0" stroke-width="2"/>\n  <polygon points="41,159 46,169 51,159" fill="#b7bce0"/>\n  <text x="8" y="182" fill="#b7bce0" font-size="10">7 Response: muscle contracts and pulls the hand away</text>\n</svg>',
         },
       ],
       keyPoints: [
@@ -62,7 +62,7 @@ export const bioCoordination: Topic = {
       thinkDeeper:
         "Why can transmission only go in one direction across a synapse? Because neurotransmitter is only released from the pre-synaptic membrane and receptors only exist on the post-synaptic membrane. This one-way gate ensures coordinated, controlled signalling — no backward crosstalk.",
       whyItWorks:
-        "Reflexes evolved because in the time it takes a sensory signal to reach the brain, be processed, and a decision sent back, tissue damage can occur. Routing through the spinal cord reduces the path length from metres to centimetres, cutting response time from ~500 ms to ~80 ms.",
+        "Reflexes evolved because in the time it takes a sensory signal to reach the brain, be processed, and a decision sent back, tissue damage can occur. Going through the spinal cord gives a shorter route, fewer synapses and no time spent deciding, so the muscle starts to contract well before a conscious decision could be made.",
     },
 
     {
@@ -72,7 +72,7 @@ export const bioCoordination: Topic = {
       diagrams: [
         {
           caption: "Cross-section of the human eye with key structures labelled",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Cross-section of the human eye showing cornea, iris, pupil, lens, retina and optic nerve">\n  <rect width="320" height="200" fill="#0f172a"/>\n  <!-- Eyeball outline -->\n  <ellipse cx="150" cy="100" rx="90" ry="85" fill="#1e293b" stroke="#b7bce0" stroke-width="2"/>\n  <!-- Cornea (front arc) -->\n  <path d="M 80,65 Q 55,100 80,135" fill="none" stroke="#38bdf8" stroke-width="3"/>\n  <text x="22" y="103" fill="#38bdf8" font-size="9">Cornea</text>\n  <line x1="57" y1="100" x2="79" y2="100" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,2"/>\n  <!-- Iris -->\n  <ellipse cx="100" cy="100" rx="20" ry="28" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>\n  <!-- Pupil -->\n  <ellipse cx="100" cy="100" rx="9" ry="13" fill="#0f172a" stroke="#eef0ff" stroke-width="1"/>\n  <text x="2" y="145" fill="#a78bfa" font-size="9">Iris</text>\n  <line x1="30" y1="140" x2="85" y2="115" stroke="#a78bfa" stroke-width="1" stroke-dasharray="3,2"/>\n  <text x="2" y="162" fill="#eef0ff" font-size="9">Pupil</text>\n  <line x1="30" y1="158" x2="92" y2="105" stroke="#eef0ff" stroke-width="1" stroke-dasharray="3,2"/>\n  <!-- Lens -->\n  <ellipse cx="130" cy="100" rx="14" ry="22" fill="none" stroke="#fbbf24" stroke-width="2"/>\n  <text x="122" y="170" fill="#fbbf24" font-size="9">Lens</text>\n  <line x1="130" y1="165" x2="130" y2="122" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3,2"/>\n  <!-- Retina (back arc) -->\n  <path d="M 210,45 Q 240,100 210,155" fill="none" stroke="#34d399" stroke-width="3"/>\n  <text x="245" y="55" fill="#34d399" font-size="9">Retina</text>\n  <line x1="243" y1="58" x2="213" y2="70" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>\n  <!-- Optic nerve -->\n  <rect x="238" y="94" width="32" height="12" rx="4" fill="none" stroke="#fb7185" stroke-width="2"/>\n  <text x="243" y="103" fill="#fb7185" font-size="8">Optic n.</text>\n  <line x1="238" y1="100" x2="212" y2="100" stroke="#fb7185" stroke-width="2"/>\n  <!-- Ciliary muscle label -->\n  <text x="105" y="52" fill="#b7bce0" font-size="8">Ciliary m.</text>\n  <line x1="127" y1="56" x2="130" y2="78" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-label="Side view of the human eye. At the front are the cornea, then the iris with a gap in it called the pupil, then the lens. Suspensory ligaments join the lens to the ciliary muscle. The wall has three layers: sclera outside, choroid, then retina inside. The fovea is on the retina straight behind the lens. The blind spot is where the optic nerve leaves the eye.">\n  <rect width="320" height="224" fill="#0f172a"/>\n  <!-- Sclera (outer wall) and cornea (clear front) -->\n  <path d="M 97.5 73 A 78 78 0 1 1 97.5 151" fill="#1e293b" stroke="#e2e8f0" stroke-width="4"/>\n  <path d="M 97.5 73 Q 50.5 112 97.5 151" fill="#1e293b" stroke="#38bdf8" stroke-width="3.5"/>\n  <!-- Choroid, then retina -->\n  <path d="M 119.7 54.1 A 73.5 73.5 0 1 1 119.7 169.9" fill="none" stroke="#f97316" stroke-width="3"/>\n  <path d="M 139.2 48 A 69 69 0 1 1 139.2 176" fill="none" stroke="#34d399" stroke-width="3.5"/>\n  <!-- Optic nerve leaving at the blind spot -->\n  <line x1="227" y1="137.3" x2="294" y2="158.5" stroke="#fb7185" stroke-width="11"/>\n  <circle cx="229" cy="138" r="4" fill="#0f172a" stroke="#eef0ff" stroke-width="1.5"/>\n  <!-- Fovea, straight behind the lens -->\n  <circle cx="233.5" cy="112" r="4" fill="#fbbf24"/>\n  <!-- Ciliary muscle and suspensory ligaments, top and bottom -->\n  <ellipse cx="111" cy="63" rx="8" ry="6" fill="#f472b6"/>\n  <ellipse cx="111" cy="161" rx="8" ry="6" fill="#f472b6"/>\n  <path d="M 109 69 L 114 88 M 115 68 L 120 87 M 109 155 L 114 136 M 115 156 L 120 137" fill="none" stroke="#eef0ff" stroke-width="1.5"/>\n  <!-- Lens -->\n  <ellipse cx="118" cy="112" rx="11" ry="25" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-width="2"/>\n  <!-- Iris, with the pupil as the gap -->\n  <line x1="100" y1="77" x2="101" y2="99" stroke="#a78bfa" stroke-width="5"/>\n  <line x1="100" y1="147" x2="101" y2="125" stroke="#a78bfa" stroke-width="5"/>\n  <!-- Labels: front of the eye -->\n  <text x="4" y="24" fill="#f472b6" font-size="10">ciliary muscle</text>\n  <line x1="70" y1="23" x2="107" y2="60" stroke="#f472b6" stroke-width="1"/>\n  <text x="4" y="86" fill="#38bdf8" font-size="10">cornea</text>\n  <line x1="37" y1="84" x2="77" y2="96" stroke="#38bdf8" stroke-width="1"/>\n  <text x="4" y="115" fill="#eef0ff" font-size="10">pupil</text>\n  <line x1="28" y1="112" x2="101" y2="112" stroke="#eef0ff" stroke-width="1"/>\n  <text x="4" y="143" fill="#a78bfa" font-size="10">iris</text>\n  <line x1="21" y1="140" x2="100" y2="135" stroke="#a78bfa" stroke-width="1"/>\n  <text x="142" y="115" fill="#fbbf24" font-size="10">lens</text>\n  <line x1="139" y1="112" x2="122" y2="112" stroke="#fbbf24" stroke-width="1"/>\n  <text x="96" y="214" fill="#eef0ff" font-size="10">suspensory ligament</text>\n  <line x1="140" y1="204" x2="118" y2="147" stroke="#eef0ff" stroke-width="1"/>\n  <!-- Labels: back of the eye -->\n  <text x="258" y="36" fill="#e2e8f0" font-size="10">sclera</text>\n  <line x1="256" y1="34" x2="221" y2="56" stroke="#e2e8f0" stroke-width="1"/>\n  <text x="258" y="61" fill="#f97316" font-size="10">choroid</text>\n  <line x1="256" y1="58" x2="228" y2="73" stroke="#f97316" stroke-width="1"/>\n  <text x="258" y="86" fill="#34d399" font-size="10">retina</text>\n  <line x1="256" y1="83" x2="232" y2="94" stroke="#34d399" stroke-width="1"/>\n  <text x="258" y="110" fill="#fbbf24" font-size="10">fovea</text>\n  <line x1="256" y1="107" x2="236" y2="112" stroke="#fbbf24" stroke-width="1"/>\n  <text x="258" y="133" fill="#eef0ff" font-size="10">blind spot</text>\n  <line x1="256" y1="131" x2="232" y2="137" stroke="#eef0ff" stroke-width="1"/>\n  <text x="258" y="184" fill="#fb7185" font-size="10">optic nerve</text>\n  <line x1="280" y1="174" x2="276" y2="157" stroke="#fb7185" stroke-width="1"/>\n</svg>',
         },
       ],
       keyPoints: [
@@ -92,13 +92,13 @@ export const bioCoordination: Topic = {
       },
       strategies: ["Antagonistic pairs: one contracts, the other relaxes", "Near = fat lens (more refraction needed)"],
       whyItWorks:
-        "Antagonistic muscles work in opposition because a muscle can only pull, not push. To return to the original position, a second muscle must pull in the opposite direction. In the iris, circular muscles reduce pupil diameter and radial muscles increase it — they can never both be contracted simultaneously at full tension.",
+        "Antagonistic muscles work in opposition because a muscle can only pull, not push. To return to the original position, a second muscle must pull in the opposite direction. In the iris, circular muscles reduce pupil diameter and radial muscles increase it, so in the pupil reflex one set contracts while the other relaxes.",
     },
 
     {
       heading: "Hormonal Control and Blood Glucose Regulation",
       body:
-        "**Hormones** are chemical messengers secreted by **endocrine glands** directly into the blood. They travel to **target organs** where they produce a response. Effects are slower and longer-lasting than nerve impulses.\n\nKey hormones for IGCSE:\n\n- **Adrenaline** (secreted by the adrenal glands, above the kidneys): the 'fight or flight' hormone. Effects: increases heart rate, dilates pupils, diverts blood to muscles, raises blood glucose, prepares the body for emergency action.\n- **Insulin** (secreted by the **pancreas**): released when blood glucose rises. Causes liver and muscle cells to convert glucose → glycogen (**glycogenesis**); glucose uptake by cells increases. Blood glucose falls back to normal.\n- **Glucagon** (secreted by the **pancreas**): released when blood glucose falls. Causes liver to convert glycogen → glucose (**glycogenolysis**) and release it into the blood. Blood glucose rises back to normal.\n\n**Blood glucose regulation — negative feedback:**\n\nIf blood glucose **rises** (e.g. after a meal): pancreas secretes **insulin** → blood glucose falls → less insulin secreted.\n\nIf blood glucose **falls** (e.g. during exercise): pancreas secretes **glucagon** → blood glucose rises → less glucagon secreted.\n\nThis is **negative feedback**: the response opposes the initial change and restores the set point. It is a fundamental principle of **homeostasis** (maintaining a constant internal environment).\n\nIn **Type 1 diabetes**, the pancreas cannot produce insulin; blood glucose rises dangerously. Management involves monitoring glucose and injecting insulin. In **Type 2 diabetes**, cells become less responsive to insulin.",
+        "**Hormones** are chemical messengers secreted by **endocrine glands** directly into the blood. They travel to **target organs** where they produce a response. Effects are slower and longer-lasting than nerve impulses.\n\nKey hormones in this section (4BI1 names adrenaline and insulin; glucagon is extra, but it completes the story):\n\n- **Adrenaline** (secreted by the adrenal glands, above the kidneys): the 'fight or flight' hormone. Effects: increases heart rate, dilates pupils, diverts blood to muscles, raises blood glucose, prepares the body for emergency action.\n- **Insulin** (secreted by the **pancreas**): released when blood glucose rises. Causes liver and muscle cells to convert glucose → glycogen (**glycogenesis**); glucose uptake by cells increases. Blood glucose falls back to normal.\n- **Glucagon** (secreted by the **pancreas**): released when blood glucose falls. Causes liver to convert glycogen → glucose (**glycogenolysis**) and release it into the blood. Blood glucose rises back to normal.\n\n**Blood glucose regulation — negative feedback:**\n\nIf blood glucose **rises** (e.g. after a meal): pancreas secretes **insulin** → blood glucose falls → less insulin secreted.\n\nIf blood glucose **falls** (e.g. during exercise): pancreas secretes **glucagon** → blood glucose rises → less glucagon secreted.\n\nThis is **negative feedback**: the response opposes the initial change and restores the set point. It is a fundamental principle of **homeostasis** (maintaining a constant internal environment).\n\nIn **Type 1 diabetes**, the pancreas cannot produce insulin; blood glucose rises dangerously. Management involves monitoring glucose and injecting insulin. In **Type 2 diabetes**, cells become less responsive to insulin.",
       keyPoints: [
         "Hormones are chemical messengers carried in the blood to target organs.",
         "Insulin: released when blood glucose is high; promotes glycogen storage; lowers glucose.",
@@ -110,10 +110,10 @@ export const bioCoordination: Topic = {
         problem:
           "A student eats a large sugary meal at noon. Draw a sketch graph showing how blood glucose might change from noon to 2 pm, and annotate when insulin and glucagon would be secreted. What would happen to a Type 1 diabetic who ate the same meal without injecting insulin?",
         idea:
-          "Blood glucose rises steeply after the meal (peak ~30-60 min). Insulin is secreted as it rises, causing glucose to be absorbed into cells/stored as glycogen, so blood glucose falls back to the normal range (~90 mg/dL) by ~2 pm. Glucagon would be secreted if it dipped below normal. A Type 1 diabetic without insulin would show persistently high blood glucose (hyperglycaemia) because cells cannot take up glucose without insulin — glucose spills into urine and cells are starved despite high blood levels.",
+          "Blood glucose rises steeply after the meal (peak ~30-60 min). Insulin is secreted as it rises, causing glucose to be absorbed into cells/stored as glycogen, so blood glucose falls back to the normal range (about 5 mmol/dm³) by ~2 pm. Glucagon would be secreted if it dipped below normal. A Type 1 diabetic without insulin would show persistently high blood glucose (hyperglycaemia) because cells cannot take up glucose without insulin — glucose spills into urine and cells are starved despite high blood levels.",
       },
       whyItWorks:
-        "Negative feedback is stable because the corrective response is proportional to the deviation from the set point. As the error shrinks (blood glucose approaches normal), the stimulus for correction also shrinks, preventing overshoot. This is mathematically equivalent to a proportional controller — the very reason biological systems are so precisely regulated.",
+        "Negative feedback is stable because the corrective response is proportional to the deviation from the set point. As the error shrinks (blood glucose approaches normal), the stimulus for correction also shrinks, so any overshoot is small and the level stays close to the set point. Engineers use the same idea in a proportional controller.",
       thinkDeeper:
         "Adrenaline also raises blood glucose. Why would it be counterproductive for the body to release insulin at the same time as adrenaline? During 'fight or flight', you need maximum blood glucose available to muscles and brain — any insulin response would counteract this. The adrenal signal actually suppresses insulin release temporarily, illustrating that hormone systems have override mechanisms.",
       strategies: ["Negative feedback loop diagram", "Track insulin/glucagon relative to glucose level"],
@@ -126,7 +126,7 @@ export const bioCoordination: Topic = {
       diagrams: [
         {
           caption: "Skin responses to hot and cold — vasodilation and vasoconstriction",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram showing skin blood vessel responses in hot and cold conditions">\n  <rect width="320" height="200" fill="#0f172a"/>\n  <!-- HOT side -->\n  <text x="10" y="18" fill="#fb7185" font-size="11" font-weight="bold">TOO HOT</text>\n  <!-- Skin surface -->\n  <rect x="10" y="25" width="140" height="8" rx="2" fill="#a78bfa" opacity="0.4"/>\n  <text x="12" y="33" fill="#eef0ff" font-size="7">Skin surface</text>\n  <!-- Wide blood vessel -->\n  <rect x="50" y="33" width="60" height="50" rx="6" fill="none" stroke="#fb7185" stroke-width="3"/>\n  <text x="55" y="62" fill="#fb7185" font-size="8">Wide vessel</text>\n  <text x="52" y="74" fill="#fb7185" font-size="8">(vasodilation)</text>\n  <!-- Heat arrows up -->\n  <line x1="80" y1="33" x2="80" y2="8" stroke="#fbbf24" stroke-width="2"/>\n  <polygon points="76,12 80,4 84,12" fill="#fbbf24"/>\n  <text x="85" y="22" fill="#fbbf24" font-size="8">Heat lost</text>\n  <!-- Sweat drops -->\n  <ellipse cx="30" cy="30" rx="4" ry="5" fill="#38bdf8" opacity="0.8"/>\n  <ellipse cx="120" cy="28" rx="4" ry="5" fill="#38bdf8" opacity="0.8"/>\n  <text x="10" y="98" fill="#38bdf8" font-size="8">Sweat evaporates</text>\n  <!-- COLD side -->\n  <text x="172" y="18" fill="#38bdf8" font-size="11" font-weight="bold">TOO COLD</text>\n  <!-- Skin surface -->\n  <rect x="172" y="25" width="140" height="8" rx="2" fill="#a78bfa" opacity="0.4"/>\n  <text x="174" y="33" fill="#eef0ff" font-size="7">Skin surface</text>\n  <!-- Narrow blood vessel -->\n  <rect x="212" y="33" width="60" height="50" rx="6" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <rect x="228" y="43" width="28" height="30" rx="4" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>\n  <text x="215" y="62" fill="#38bdf8" font-size="8">Narrow vessel</text>\n  <text x="212" y="74" fill="#38bdf8" font-size="8">(vasoconstriction)</text>\n  <!-- Less heat arrows -->\n  <line x1="242" y1="33" x2="242" y2="18" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3,2"/>\n  <text x="249" y="22" fill="#b7bce0" font-size="8">Less heat</text>\n  <!-- Hair standing -->\n  <line x1="182" y1="25" x2="178" y2="10" stroke="#b7bce0" stroke-width="1.5"/>\n  <line x1="194" y1="25" x2="190" y2="8" stroke="#b7bce0" stroke-width="1.5"/>\n  <line x1="306" y1="25" x2="302" y2="10" stroke="#b7bce0" stroke-width="1.5"/>\n  <text x="172" y="98" fill="#b7bce0" font-size="8">Hairs erect; shivering</text>\n  <!-- Labels -->\n  <text x="10" y="120" fill="#34d399" font-size="9" font-weight="bold">Both: negative feedback → restore 37 C</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 204" role="img" aria-label="Two drawings of the same patch of skin. Too hot: the arteriole is wide (vasodilation), more blood flows through the capillaries near the surface, sweat evaporates, hairs lie flat and more heat is lost. Too cold: the arteriole is narrow (vasoconstriction), less blood flows through the capillaries, hairs stand upright and less heat is lost. The capillaries are at the same depth in both drawings.">\n  <rect width="320" height="204" fill="#0f172a"/>\n  <!-- TOO HOT -->\n  <rect x="4" y="4" width="153" height="172" rx="8" fill="#1e293b"/>\n  <text x="12" y="19" fill="#fb7185" font-size="11" font-weight="bold">TOO HOT</text>\n  <line x1="12" y1="62" x2="149" y2="62" stroke="#a78bfa" stroke-width="4"/>\n  <text x="149" y="75" fill="#c4b5fd" font-size="9" text-anchor="end">skin surface</text>\n  <line x1="28" y1="56" x2="28" y2="35" stroke="#fbbf24" stroke-width="3.5"/>\n  <polygon points="22,36 28,26 34,36" fill="#fbbf24"/>\n  <line x1="56" y1="56" x2="56" y2="35" stroke="#fbbf24" stroke-width="3.5"/>\n  <polygon points="50,36 56,26 62,36" fill="#fbbf24"/>\n  <line x1="84" y1="56" x2="84" y2="35" stroke="#fbbf24" stroke-width="3.5"/>\n  <polygon points="78,36 84,26 90,36" fill="#fbbf24"/>\n  <text x="93" y="34" fill="#fbbf24" font-size="9">more heat lost</text>\n  <ellipse cx="42" cy="56" rx="4" ry="4.5" fill="#38bdf8"/>\n  <ellipse cx="70" cy="56" rx="4" ry="4.5" fill="#38bdf8"/>\n  <path d="M 102 60 L 120 55 M 122 60 L 140 55" fill="none" stroke="#eef0ff" stroke-width="1.5"/>\n  <path d="M 26 98 L 26 86 Q 26 78 34 78 L 64 78 Q 72 78 72 86 L 72 124" fill="none" stroke="#fb7185" stroke-width="3.5"/>\n  <line x1="26" y1="124" x2="26" y2="96" stroke="#fb7185" stroke-width="13"/>\n  <polygon points="34,74 42,78 34,82" fill="#ffffff"/>\n  <polygon points="46,74 54,78 46,82" fill="#ffffff"/>\n  <polygon points="58,74 66,78 58,82" fill="#ffffff"/>\n  <text x="82" y="98" fill="#fda4af" font-size="9">capillaries</text>\n  <line x1="81" y1="94" x2="73.5" y2="89" stroke="#fda4af" stroke-width="1"/>\n  <text x="82" y="121" fill="#fda4af" font-size="9">arteriole</text>\n  <line x1="81" y1="117" x2="28" y2="110" stroke="#fda4af" stroke-width="1"/>\n  <text x="12" y="142" fill="#eef0ff" font-size="9">arteriole wide = vasodilation</text>\n  <text x="12" y="154" fill="#eef0ff" font-size="9">more blood near the surface</text>\n  <text x="12" y="166" fill="#eef0ff" font-size="9">sweat evaporates; hairs flat</text>\n  <!-- TOO COLD -->\n  <rect x="163" y="4" width="153" height="172" rx="8" fill="#1e293b"/>\n  <text x="171" y="19" fill="#38bdf8" font-size="11" font-weight="bold">TOO COLD</text>\n  <line x1="171" y1="62" x2="308" y2="62" stroke="#a78bfa" stroke-width="4"/>\n  <text x="308" y="75" fill="#c4b5fd" font-size="9" text-anchor="end">skin surface</text>\n  <line x1="215" y1="56" x2="215" y2="42" stroke="#fbbf24" stroke-width="1.5"/>\n  <polygon points="211,43 215,36 219,43" fill="#fbbf24"/>\n  <text x="252" y="34" fill="#fbbf24" font-size="9">less heat lost</text>\n  <path d="M 267 60 L 271 40 M 287 60 L 291 40" fill="none" stroke="#eef0ff" stroke-width="1.5"/>\n  <path d="M 185 98 L 185 86 Q 185 78 193 78 L 223 78 Q 231 78 231 86 L 231 124" fill="none" stroke="#fb7185" stroke-width="3.5"/>\n  <line x1="185" y1="124" x2="185" y2="96" stroke="#fb7185" stroke-width="5"/>\n  <polygon points="205,74 213,78 205,82" fill="#ffffff"/>\n  <text x="241" y="98" fill="#fda4af" font-size="9">capillaries</text>\n  <line x1="240" y1="94" x2="232.5" y2="89" stroke="#fda4af" stroke-width="1"/>\n  <text x="241" y="121" fill="#fda4af" font-size="9">arteriole</text>\n  <line x1="240" y1="117" x2="187" y2="110" stroke="#fda4af" stroke-width="1"/>\n  <text x="171" y="142" fill="#eef0ff" font-size="8.6">arteriole narrow = vasoconstriction</text>\n  <text x="171" y="154" fill="#eef0ff" font-size="9">less blood near the surface</text>\n  <text x="171" y="166" fill="#eef0ff" font-size="9">little sweat; hairs upright</text>\n  <text x="160" y="193" fill="#34d399" font-size="10" font-weight="bold" text-anchor="middle">Both: negative feedback → back to 37 °C</text>\n</svg>',
         },
       ],
       keyPoints: [
@@ -142,7 +142,7 @@ export const bioCoordination: Topic = {
     {
       heading: "Nervous vs Hormonal Control and Plant Tropisms",
       body:
-        "**Comparison of nervous and hormonal control:**\n\n| Feature | Nervous | Hormonal |\n|---------|---------|----------|\n| Speed | Fast (milliseconds) | Slow (seconds to hours) |\n| Transmission | Electrical impulse along neurones | Chemical in blood |\n| Duration | Short-lived | Long-lasting |\n| Target | Specific effector | All target organs with receptors |\n| Examples | Reflex, muscle contraction | Blood glucose, puberty |\n\n**Plant tropisms** — growth responses to directional stimuli:\n\n- **Phototropism**: growth response to light.\n  - Shoots: positively phototropic (grow *towards* light).\n  - Roots: negatively phototropic (grow *away from* light, though this is less critical).\n- **Gravitropism (geotropism)**: growth response to gravity.\n  - Roots: positively gravitropic (grow *downward*, with gravity).\n  - Shoots: negatively gravitropic (grow *upward*, against gravity).\n\n**The role of auxin:**\n\nAuxin (IAA) is a plant hormone produced at the tip of shoots. It diffuses down the shoot and promotes cell elongation.\n\nIn a shoot lit from one side:\n- Auxin migrates to the *shaded* side.\n- Higher auxin concentration on shaded side → greater cell elongation there.\n- Unequal growth causes the shoot to **bend towards the light** (positive phototropism).\n\nIn roots, auxin has the *opposite* effect at high concentrations — it *inhibits* elongation. So auxin accumulating on the lower side of a horizontal root *inhibits* growth there → root bends downward (positive gravitropism).\n\n**Commercial uses of auxins:**\n\n- **Rooting powder**: synthetic auxin applied to the cut end of a stem cutting stimulates the rapid growth of new (adventitious) roots, so the cutting establishes itself as a new plant. This lets growers clone many copies of a desirable plant quickly.\n- **Selective weedkillers (herbicides)** such as 2,4-D: synthetic auxins sprayed at high concentration. Broad-leaved weeds (dicots) are far more sensitive than narrow-leaved crops and grasses (monocots); the weeds are forced into uncontrolled, abnormal growth and die, while the crop/lawn is left largely unharmed.",
+        "**Comparison of nervous and hormonal control:**\n\n| Feature | Nervous | Hormonal |\n|---------|---------|----------|\n| Speed | Fast (milliseconds) | Slow (seconds to hours) |\n| Transmission | Electrical impulse along neurones | Chemical in blood |\n| Duration | Short-lived | Long-lasting |\n| Target | Specific effector | All target organs with receptors |\n| Examples | Reflex, muscle contraction | Blood glucose, puberty |\n\n**Plant tropisms** — growth responses to directional stimuli:\n\n- **Phototropism**: growth response to light.\n  - Shoots: positively phototropic (grow *towards* light).\n  - Roots: negatively phototropic (grow *away from* light).\n- **Gravitropism (geotropism)**: growth response to gravity.\n  - Roots: positively gravitropic (grow *downward*, with gravity).\n  - Shoots: negatively gravitropic (grow *upward*, against gravity).\n\n**The role of auxin:**\n\nAuxin (IAA) is a plant hormone produced at the tip of shoots. It diffuses down the shoot and promotes cell elongation.\n\nIn a shoot lit from one side:\n- Auxin migrates to the *shaded* side.\n- Higher auxin concentration on shaded side → greater cell elongation there.\n- Unequal growth causes the shoot to **bend towards the light** (positive phototropism).\n\nIn roots, auxin has the *opposite* effect at high concentrations — it *inhibits* elongation. So auxin accumulating on the lower side of a horizontal root *inhibits* growth there → root bends downward (positive gravitropism).\n\n**Commercial uses of auxins (extra, not required by 4BI1):**\n\n- **Rooting powder**: synthetic auxin applied to the cut end of a stem cutting stimulates the rapid growth of new (adventitious) roots, so the cutting establishes itself as a new plant. This lets growers clone many copies of a desirable plant quickly.\n- **Selective weedkillers (herbicides)** such as 2,4-D: synthetic auxins sprayed at high concentration. Broad-leaved weeds (dicots) are far more sensitive than narrow-leaved crops and grasses (monocots); the weeds are forced into uncontrolled, abnormal growth and die, while the crop/lawn is left largely unharmed.",
       keyPoints: [
         "Nervous: fast, electrical, short-lived, precise target. Hormonal: slow, chemical in blood, long-lasting, widespread.",
         "Phototropism: shoots grow towards light (positive); role of auxin redistribution.",
@@ -158,13 +158,13 @@ export const bioCoordination: Topic = {
           "Auxin is produced in the shoot tip. With the tip placed off-centre, auxin diffuses down predominantly on the side where the tip is located. That side elongates faster than the other. The shoot bends away from the side with more auxin — i.e. towards the tipless side. This demonstrates that auxin causes bending by promoting unequal cell elongation, not by pulling the shoot.",
       },
       whyItWorks:
-        "Auxin promotes the uptake of H⁺ ions into the cell wall space (acid growth theory), loosening cross-links between cellulose microfibrils and allowing cells to absorb water and expand. Because cell division is roughly equal on both sides, it is this differential *elongation* — not cell division — that produces directional bending.",
+        "Auxin makes cells pump H⁺ ions out into their cell walls (acid growth theory), loosening cross-links between cellulose microfibrils and allowing cells to absorb water and expand. Because cell division is roughly equal on both sides, it is this differential *elongation* — not cell division — that produces directional bending.",
       strategies: ["Draw shaded/lit shoot, mark auxin distribution, predict bending direction"],
       thinkDeeper:
         "Weed killers like 2,4-D are synthetic auxins. At high concentrations they cause uncontrolled, disorganised growth in broad-leaved plants (dicots), killing them. Narrow-leaved grasses (monocots) are much less sensitive. How does this make 2,4-D useful as a selective herbicide on lawns?",
     },
     {
-      heading: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+      heading: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
       discovery: {
         problem: "Every day your glomeruli filter ~180 litres of fluid out of your blood, including all your blood glucose — yet you only produce ~1.5 litres of urine and healthy urine contains ZERO glucose. Where did the other 178.5 litres of water and 100% of the glucose go?",
         idea: "Small molecules (water, glucose, urea, ions) are squeezed into **Bowman's capsule** by high-pressure **ultrafiltration**, leaving blood cells and plasma proteins behind. Immediately in the **proximal convoluted tubule (PCT)**, **100% of the glucose** is reclaimed by **active transport** (packed with mitochondria). Most of the water follows by osmosis along the tubule (PCT and **loop of Henle**), and the final amount is fine-tuned in the **collecting duct** by the pituitary hormone **ADH**."
@@ -178,7 +178,7 @@ export const bioCoordination: Topic = {
 - **Urinary pathway:** Renal artery (oxygenated blood high in urea) → **Kidney** → **Ureter** (carries urine to bladder) → **Bladder** (stores urine) → **Urethra** (releases urine outside); cleaned blood leaves via the **renal vein**.
 - Each kidney contains ~1 million microscopic filtering units called **nephrons**:
   - **Ultrafiltration (Glomerulus → Bowman's capsule, 2.75B):** The afferent arteriole entering the glomerulus is wider than the efferent vessel leaving it, creating **high hydrostatic blood pressure**. This forces small molecules — **water, glucose, urea, and mineral ions** — through the capillary wall and basement membrane into Bowman's capsule as **glomerular filtrate**. **Red/white blood cells and large plasma proteins** are too big to pass through.
-  - **Selective Reabsorption of Glucose (Proximal Convoluted Tubule, 2.77B):** **All (100%) of the glucose** (plus needed amino acids) is pumped back into the peritubular capillaries at the **PCT** by **active transport** against its concentration gradient, powered by ATP from abundant mitochondria. *(Glucose in urine indicates untreated diabetes — filtrate glucose exceeds PCT transporter capacity).*
+  - **Selective Reabsorption of Glucose (Proximal Convoluted Tubule, 2.77B):** **All (100%) of the glucose** (plus needed amino acids) is pumped back into the peritubular capillaries at the **PCT** by **active transport** against its concentration gradient, powered by ATP from abundant mitochondria. *(Glucose in urine can be a sign of untreated diabetes: there is more glucose in the filtrate than the PCT can reabsorb.)*
   - **Water & Ion Reabsorption (Loop of Henle & Collecting Duct, 2.76B & 2.79B):** The loop of Henle establishes a salty medulla gradient for osmosis, and the **collecting duct** reabsorbs regulated amounts of water. Final **urine** leaving for the ureter contains **water, urea, and excess ions** (zero protein, zero glucose).
 
 **3. Osmoregulation by ADH Negative Feedback (Triple 2.78B & 2.95B)**
@@ -186,12 +186,58 @@ export const bioCoordination: Topic = {
 - **Dehydrated / heavy sweating / salty meal (low blood water content):** Osmoreceptors in the **hypothalamus** detect concentrated blood → stimulate the **pituitary gland** to secrete **MORE ADH** (antidiuretic hormone) into the blood → ADH makes **collecting duct walls MORE permeable** to water → **more water is reabsorbed** into blood by osmosis → **small volume of concentrated** (dark yellow) urine.
 - **Over-hydrated (high blood water content):** Hypothalamus detects dilute blood → pituitary releases **LESS ADH** → collecting duct becomes **LESS permeable** → less water reabsorbed → **large volume of dilute** (pale) urine.
 
-**4. Additional Edexcel Triple Hormones (2.94–2.95B)**
+**4. Hormones: 2.94 (all students) and 2.95B (Triple only)**
 - Alongside **Adrenaline** (adrenal glands: raises heart/breathing rate and glycogenolysis for fight-or-flight), **Insulin** (pancreas: converts blood glucose → glycogen in liver/muscles), **Testosterone** (testes), **Oestrogen** (ovaries: repairs uterus lining, inhibits FSH, stimulates LH surge), and **Progesterone** (corpus luteum/placenta: maintains uterus lining), Triple Paper 2 also examines pituitary **FSH** (matures ovarian follicle + stimulates oestrogen), **LH** (triggers ovulation at day 14), and **ADH**.`,
       diagrams: [
         {
           caption: "Edexcel 4BI1 Nephron: high-pressure ultrafiltration, 100% glucose selective reabsorption at the PCT, and ADH control at the collecting duct",
-          svg: `<svg viewBox="0 0 680 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kidney nephron ultrafiltration selective reabsorption and ADH"><rect x="4" y="4" width="672" height="237" rx="12" fill="#131735" stroke="#2c3366"/><circle cx="88" cy="78" r="34" fill="none" stroke="#38bdf8" stroke-width="5"/><circle cx="84" cy="78" r="19" fill="#fb7185" fill-opacity="0.35" stroke="#fb7185" stroke-width="3"/><text x="88" y="34" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="bold">1. Glomerulus &amp; Bowman's Capsule</text><text x="88" y="128" text-anchor="middle" fill="#b7bce0" font-size="10">High-P ultrafiltration:</text><text x="88" y="141" text-anchor="middle" fill="#b7bce0" font-size="10">H2O, glucose, urea, ions IN</text><text x="88" y="154" text-anchor="middle" fill="#fb7185" font-size="10">(Cells &amp; proteins STAY in blood)</text><path d="M 122 78 Q 175 45 225 78 T 310 78" fill="none" stroke="#fbbf24" stroke-width="6"/><text x="220" y="42" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">2. Proximal Convoluted Tubule (PCT)</text><text x="220" y="106" text-anchor="middle" fill="#34d399" font-size="10">100% Glucose selectively reabsorbed</text><text x="220" y="119" text-anchor="middle" fill="#b7bce0" font-size="10">(Active transport + mitochondria)</text><path d="M 310 78 L 310 190 Q 340 222 370 190 L 370 78 Q 415 55 460 78" fill="none" stroke="#38bdf8" stroke-width="5"/><text x="340" y="228" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">3. Loop of Henle (H2O &amp; ions)</text><line x1="460" y1="52" x2="460" y2="215" stroke="#a78bfa" stroke-width="8" stroke-linecap="round"/><text x="565" y="65" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="bold">4. Collecting Duct + ADH</text><text x="565" y="85" text-anchor="middle" fill="#e2e8f0" font-size="10">Pituitary ADH ↑ permeability</text><text x="565" y="100" text-anchor="middle" fill="#e2e8f0" font-size="10">→ More H2O reabsorbed by osmosis</text><text x="565" y="118" text-anchor="middle" fill="#fbbf24" font-size="10">Dehydrated: High ADH → small conc. urine</text><text x="565" y="133" text-anchor="middle" fill="#38bdf8" font-size="10">Hydrated: Low ADH → large dilute urine</text><text x="565" y="195" text-anchor="middle" fill="#34d399" font-size="11" font-weight="bold">5. Urine to Ureter → Bladder</text><text x="565" y="210" text-anchor="middle" fill="#b7bce0" font-size="10">(Water + Urea + Ions ONLY)</text></svg>`
+          svg: `<svg viewBox="0 0 340 314" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A nephron. Blood enters the glomerulus by a wide vessel and leaves by a narrower one. The glomerulus sits in the cup-shaped Bowman's capsule, which leads into the proximal convoluted tubule, the loop of Henle, the distal convoluted tubule and the collecting duct. All the glucose returns to the blood from the proximal convoluted tubule. Water returns to the blood from the collecting duct, more of it when there is more ADH.">
+  <rect width="340" height="314" fill="#0f172a"/>
+  <!-- Bowman's capsule -->
+  <path d="M 45.3 58.1 A 26 26 0 0 1 87.2 71.7" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+  <path d="M 45.3 97.9 A 26 26 0 0 0 87.2 84.3" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+  <!-- Wide vessel in, glomerulus, narrow vessel out -->
+  <line x1="4" y1="66" x2="50" y2="72" stroke="#fb7185" stroke-width="9"/>
+  <line x1="50" y1="86" x2="4" y2="92" stroke="#fb7185" stroke-width="4"/>
+  <path d="M 49 72 C 72 56, 82 70, 66 75 S 58 88, 72 83 S 74 99, 60 91 L 49 86" fill="none" stroke="#fb7185" stroke-width="4"/>
+  <text x="4" y="55" fill="#fda4af" font-size="9">blood in</text>
+  <text x="4" y="107" fill="#fda4af" font-size="9">blood out</text>
+  <!-- Tubules and collecting duct -->
+  <path d="M 87 78 C 96 54, 106 54, 112 78 S 128 102, 134 78 S 150 54, 158 78" fill="none" stroke="#fbbf24" stroke-width="8"/>
+  <path d="M 158 76 L 158 178 Q 158 198 173 198 Q 188 198 188 178 L 188 76" fill="none" stroke="#38bdf8" stroke-width="7"/>
+  <path d="M 188 78 C 196 54, 206 54, 212 78 S 228 102, 234 78 S 250 62, 264 70" fill="none" stroke="#fb923c" stroke-width="8"/>
+  <line x1="268" y1="52" x2="268" y2="202" stroke="#a78bfa" stroke-width="12"/>
+  <polygon points="258,200 268,218 278,200" fill="#a78bfa"/>
+  <!-- What goes back into the blood -->
+  <line x1="123" y1="92" x2="123" y2="112" stroke="#34d399" stroke-width="3"/>
+  <polygon points="117,110 123,121 129,110" fill="#34d399"/>
+  <text x="123" y="133" fill="#34d399" font-size="9" text-anchor="middle">glucose</text>
+  <line x1="262" y1="132" x2="238" y2="132" stroke="#7dd3fc" stroke-width="3"/>
+  <polygon points="240,126 229,132 240,138" fill="#7dd3fc"/>
+  <line x1="262" y1="164" x2="238" y2="164" stroke="#7dd3fc" stroke-width="3"/>
+  <polygon points="240,158 229,164 240,170" fill="#7dd3fc"/>
+  <text x="242" y="151" fill="#7dd3fc" font-size="9" text-anchor="middle">water</text>
+  <!-- Names -->
+  <text x="4" y="16" fill="#fda4af" font-size="10">1 glomerulus</text>
+  <line x1="44" y1="20" x2="64" y2="63" stroke="#fda4af" stroke-width="1"/>
+  <text x="4" y="150" fill="#38bdf8" font-size="10">2 Bowman's capsule</text>
+  <line x1="62" y1="140" x2="64" y2="106" stroke="#38bdf8" stroke-width="1"/>
+  <text x="120" y="29" fill="#fbbf24" font-size="9.5" text-anchor="middle">3 proximal convoluted</text>
+  <text x="120" y="41" fill="#fbbf24" font-size="9.5" text-anchor="middle">tubule (PCT)</text>
+  <text x="173" y="216" fill="#38bdf8" font-size="10" text-anchor="middle">4 loop of Henle</text>
+  <text x="224" y="29" fill="#fb923c" font-size="9.5" text-anchor="middle">5 distal convoluted</text>
+  <text x="224" y="41" fill="#fb923c" font-size="9.5" text-anchor="middle">tubule</text>
+  <text x="279" y="96" fill="#c4b5fd" font-size="10">6 collecting</text>
+  <text x="279" y="108" fill="#c4b5fd" font-size="10">duct</text>
+  <text x="282" y="213" fill="#fde68a" font-size="10">urine</text>
+  <!-- What happens where -->
+  <text x="6" y="238" fill="#eef0ff" font-size="9.5">1 to 2 Ultrafiltration: high pressure forces water, glucose, urea and</text>
+  <text x="6" y="250" fill="#eef0ff" font-size="9.5">ions out of the blood. Blood cells and proteins stay in the blood.</text>
+  <text x="6" y="264" fill="#eef0ff" font-size="9.5">3 All the glucose goes back into the blood by active transport.</text>
+  <text x="6" y="278" fill="#eef0ff" font-size="9.5">6 More ADH makes the duct wall more permeable, so more water</text>
+  <text x="6" y="290" fill="#eef0ff" font-size="9.5">goes back into the blood: a small volume of concentrated urine.</text>
+  <text x="6" y="304" fill="#eef0ff" font-size="9.5">Urine is water, urea and ions. It flows to the ureter, then the bladder.</text>
+</svg>`
         }
       ],
       keyPoints: [
@@ -230,7 +276,7 @@ export const bioCoordination: Topic = {
       "A sense organ is a group of receptor cells: eyes (light), ears (sound), nose and tongue (chemicals), skin (touch, pressure, temperature, pain).",
     ],
     flashcards: [
-      { front: "What does ADH stand for, where is it made, and what is its target structure?", back: "Antidiuretic hormone; secreted by the pituitary gland; increases water permeability of the kidney's collecting duct." },
+      { front: "What does ADH stand for, which gland secretes it, and what is its target structure?", back: "Antidiuretic hormone; secreted by the pituitary gland; increases water permeability of the kidney's collecting duct." },
       { front: "Why is there glucose in glomerular filtrate but NONE in healthy urine?", back: "Small glucose molecules enter Bowman's capsule in ultrafiltration, then 100% is selectively reabsorbed by active transport in the proximal convoluted tubule." },
       { front: "What are the two main divisions of the human nervous system?", back: "Central nervous system (brain + spinal cord) and peripheral nervous system." },
       { front: "What is the function of a relay neurone?", back: "To connect sensory and motor neurones inside the CNS; it processes and relays impulses." },
@@ -335,7 +381,7 @@ export const bioCoordination: Topic = {
           "Ciliary muscles relax; suspensory ligaments slacken; lens becomes fat",
         ],
         answerIndex: 1,
-        explanation: "For a near object, greater refraction is needed. Ciliary muscles contract, reducing the tension on the suspensory ligaments, which slacken. The elastic lens is then free to bulge into its natural fat (more convex) shape. ‘Ciliary muscles relax; suspensory ligaments tighten; lens becomes flat’ and ‘Ciliary muscles contract; suspensory ligaments tighten; lens becomes flat’ have incorrect ligament/lens relationships.",
+        explanation: "For a near object, greater refraction is needed. Ciliary muscles contract, reducing the tension on the suspensory ligaments, which slacken. The elastic lens is then free to bulge into its natural fat (more convex) shape. ‘Ciliary muscles relax; suspensory ligaments tighten; lens becomes flat’ is a correct chain, but for a DISTANT object. The other two wrong answers mismatch muscle and ligament: contracting the ciliary muscles always slackens the ligaments, and relaxing them always tightens the ligaments.",
         difficulty: "core",
         hints: [
           "A fatter lens refracts light more strongly — needed for near objects.",
@@ -386,7 +432,7 @@ export const bioCoordination: Topic = {
         ],
         answerIndex: 1,
         explanation: "All glucose in the glomerular filtrate is selectively reabsorbed at the proximal convoluted tubule (PCT) by active transport (using ATP from numerous mitochondria) so zero glucose remains in urine.",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
         difficulty: "core"
       },
       {
@@ -400,7 +446,7 @@ export const bioCoordination: Topic = {
         ],
         answerIndex: 2,
         explanation: "Hypothalamic osmoreceptors detect lower blood water potential; the pituitary secretes more ADH, making the collecting duct walls more permeable so more water re-enters the blood by osmosis, producing a small volume of concentrated urine.",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
         difficulty: "core"
       }
   ],
@@ -434,13 +480,7 @@ export const bioCoordination: Topic = {
         marks: 5,
         modelAnswer:
           "After a meal, blood glucose concentration rises above the normal set point. The pancreas detects this rise and secretes insulin into the blood. Insulin travels to the liver and muscle cells (target organs), causing them to absorb glucose and convert it to glycogen for storage (glycogenesis). As blood glucose falls back toward the normal level, the stimulus for insulin secretion decreases. The pancreas reduces insulin secretion. This is negative feedback because the response (lowering blood glucose) opposes the original change (the rise) and restores the set point.",
-        markScheme: [
-          "Blood glucose rises above normal / set point",
-          "Pancreas detects rise and secretes insulin",
-          "Insulin causes liver/muscle to convert glucose to glycogen / take up glucose",
-          "Blood glucose returns to normal / set point",
-          "Negative feedback: response opposes the original change / restores set point",
-        ],
+        markScheme: ["Pancreas detects the rise and secretes insulin","Insulin travels in the blood to the liver / muscles (target organs)","Cells take up more glucose from the blood","Liver / muscle cells convert glucose to glycogen","Blood glucose falls back to normal / the set point, so less insulin is secreted","Negative feedback: response opposes the original change / restores set point"],
         commonError: "Confusing insulin (lowers glucose) with glucagon (raises glucose). Also, stating that 'the body destroys glucose' rather than converting it to glycogen for storage.",
         guideRef: "Hormonal Control and Blood Glucose Regulation",
         difficulty: "core",
@@ -454,18 +494,11 @@ export const bioCoordination: Topic = {
       },
       {
         id: "bio-coordination-qa-q03",
-        question: "A student investigates phototropism by placing seedlings in boxes with a single hole on one side. After 5 days, all shoots bend towards the hole. Design a controlled experiment to show that the bending is caused by auxin redistribution, not by the shoot simply growing faster overall on the lit side. [6 marks]",
+        question: "A student investigates phototropism by placing seedlings in boxes with a single hole on one side. After 5 days, all shoots bend towards the hole. Design a controlled experiment to show that the bending is caused by auxin redistribution, not by light simply slowing down growth on the lit side. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Hypothesis: Auxin accumulates on the shaded side of the shoot tip, causing greater cell elongation there. Set up two groups of seedlings:\n\nGroup 1 (experimental): Intact shoot tip, lit from one side. Expected result: shoot bends towards the light, as auxin migrates to the shaded side.\n\nGroup 2 (control): Remove the shoot tip (decapitated); lit from one side. Expected result: no bending occurs, confirming the tip produces the signal.\n\nGroup 3 (auxin redistribution test): Place a thin piece of impermeable material (mica) down the centre of the shoot tip, splitting it, lit from one side. Expected result: no bending — auxin cannot migrate to one side.\n\nMeasure rate of elongation on the lit and shaded sides using a ruler and growth marks every 24 h. All other variables (light intensity, temperature, water, species of seedling) kept constant. If auxin redistribution is the mechanism, the shaded side should show measurably greater elongation. Compare results across groups.",
-        markScheme: [
-          "Clear hypothesis / prediction stated",
-          "Control: removal of shoot tip prevents bending / tip produces the tropism signal",
-          "Experimental: intact seedling bends towards light",
-          "Measurement of elongation on lit vs shaded sides",
-          "Identification of variables kept constant (temperature, light intensity, species)",
-          "Mica/barrier experiment or mention that auxin redistribution can be tested",
-        ],
+          "Hypothesis: Auxin accumulates on the shaded side of the shoot tip, causing greater cell elongation there. Set up three groups, each with several seedlings:\n\nGroup 1 (experimental): Intact shoot tip, lit from one side. Expected result: shoot bends towards the light, as auxin migrates to the shaded side.\n\nGroup 2 (control): Remove the shoot tip (decapitated); lit from one side. Expected result: no bending occurs, confirming the tip produces the signal.\n\nGroup 3 (auxin redistribution test): Push a thin piece of impermeable material (mica) down through the centre of the shoot tip so that it separates the lit half from the shaded half; lit from one side. Expected result: no bending — auxin cannot move across to the shaded side. (If light simply slowed growth on the lit side, this shoot would still bend.)\n\nMeasure rate of elongation on the lit and shaded sides using a ruler and growth marks every 24 h. All other variables (light intensity, temperature, water, species of seedling) kept constant. If auxin redistribution is the mechanism, the shaded side should show measurably greater elongation. Compare results across groups.",
+        markScheme: ["Clear hypothesis / prediction stated","Control: removal of shoot tip prevents bending / tip produces the tropism signal","Experimental: intact seedling bends towards light","Measurement of elongation on lit vs shaded sides, or of the angle of bend, after a stated time","Identification of variables kept constant (temperature, light intensity, species)","Impermeable barrier (mica) between the lit and shaded halves of the tip gives no bending, or another test of auxin movement (needed for full marks)","Several seedlings in each group / repeats"],
         commonError: "Students design experiments that test whether shoots respond to light but not whether auxin redistribution is the mechanism. The experiment must specifically isolate auxin movement.",
         guideRef: "Nervous vs Hormonal Control and Plant Tropisms",
         difficulty: "challenge",
@@ -491,7 +524,7 @@ export const bioCoordination: Topic = {
             steps: [
               "Remove the tip, collect auxin by placing agar block under cut tip.",
               "Place agar block off-centre on the cut stump of a decapitated seedling in the dark.",
-              "Observe bending towards the side without agar — auxin from agar promotes elongation on that side.",
+              "Observe bending towards the side without agar — auxin from the agar promotes elongation on the side under the block.",
               "This directly demonstrates auxin causes bending without any light being involved.",
             ],
           },
@@ -510,7 +543,7 @@ export const bioCoordination: Topic = {
           "concentrating the remaining urea in a much smaller volume of urine"
         ],
         commonError: "Saying urea is 'actively pumped into the collecting duct to reach 20 g/dm³' — urea concentration rises simply because water is reabsorbed out of the tubule!",
-        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (Triple 2.70–2.79B)",
+        guideRef: "Excretion, the Kidney Nephron & ADH Osmoregulation (2.70–2.71 & Triple 2.72B–2.79B)",
         difficulty: "challenge",
         hints: ["Why can't plasma proteins enter Bowman's capsule?", "Where does all the glucose go after Bowman's capsule?", "Why does urea's concentration jump about 67-fold even though no extra urea is added?"]
       }
@@ -696,16 +729,16 @@ export const bioCoordination: Topic = {
               "Reflexes use thicker, myelinated neurones that conduct faster",
               "Reflexes bypass the cerebral cortex, reducing the number of synapses in the pathway",
               "Reflex impulses travel at twice the speed along the axon",
-              "The spinal cord is closer to muscles than the brain, so distance is shorter",
+              "Reflex arcs contain no synapses, so nothing slows the impulse down",
             ],
             answerIndex: 1,
             explanation:
-              "The key factor is the number of synapses. Each synapse introduces a delay (~0.5 ms) because of neurotransmitter release and diffusion. By routing through just the spinal cord rather than the brain, the reflex arc has fewer synapses and no cortical processing time.",
+              "The key factors are the number of synapses and the time the brain needs to decide. Each synapse introduces a delay (~0.5 ms) because of neurotransmitter release and diffusion. By routing through just the spinal cord rather than the brain, the reflex arc has fewer synapses (but not none), a shorter path and no cortical processing time.",
             difficulty: "challenge",
             hints: [
               "Myelination does speed conduction, but both reflexes and voluntary actions can use myelinated neurones.",
               "Each synapse adds a delay — count how many synapses each route has.",
-              "The question asks about 'faster', not 'shorter distance'.",
+              "A reflex arc does have synapses, in the spinal cord. Does a pathway through the brain have fewer of them or more?",
               "What role does the cerebral cortex play in voluntary movement?",
             ],
             strategy:
@@ -1171,19 +1204,19 @@ export const bioCoordination: Topic = {
             question:
               "An investigator removes the tip of a seedling shoot and replaces it with a plain agar block (no auxin). The seedling is then illuminated from one side. What will happen?",
             options: [
-              "The shoot will grow straight upward with no bending",
+              "The shoot will hardly grow and will not bend",
               "The shoot will bend towards the light because the stump still produces auxin",
               "The shoot will bend away from the light due to photosynthesis in the stump",
-              "The shoot will not grow at all and will die",
+              "The shoot will grow faster than normal because the agar replaces the tip",
             ],
             answerIndex: 0,
             explanation:
-              "The tip is the source of auxin. Without the tip (and with only a plain agar block providing no auxin), no auxin gradient can be set up. Growth may continue slightly using stored resources, but no differential elongation occurs and no bending towards or away from light is seen. The shoot grows straight (or very little).",
+              "The tip is the source of auxin. With the tip gone and only plain agar in its place, almost no auxin reaches the cells below, so they elongate very little. There is also no extra auxin on the shaded side, so the shoot does not bend.",
             difficulty: "core",
             hints: [
               "Where is auxin produced? The tip.",
               "If the tip is gone and agar has no auxin, what happens to the auxin gradient?",
-              "No gradient = equal growth on both sides = no bending.",
+              "No auxin from the tip = very little elongation on either side = no bending.",
             ],
             guideRef: "Nervous vs Hormonal Control and Plant Tropisms",
           },
@@ -1310,7 +1343,7 @@ export const bioCoordination: Topic = {
             ],
             answerIndex: 1,
             explanation:
-              "A reflex arc is a local circuit: damage anywhere in the arc (sensory neurone, relay neurone in the spinal cord, motor neurone, or the neuromuscular junction) abolishes the reflex. Brain damage affects voluntary movement but not spinal reflexes (they can actually become exaggerated). Hormonal causes would not selectively eliminate one reflex.",
+              "A reflex arc is a local circuit: damage anywhere in the arc (sensory neurone, synapse in the spinal cord, motor neurone, or the neuromuscular junction) abolishes the reflex. Brain damage affects voluntary movement but not spinal reflexes (they can actually become exaggerated). Hormonal causes would not selectively eliminate one reflex.",
             difficulty: "challenge",
             hints: [
               "The knee-jerk reflex arc runs through the lumbar spinal cord — the brain is not part of the reflex.",
@@ -1355,7 +1388,7 @@ export const bioCoordination: Topic = {
               "The myelin sheath is a fatty (lipid) insulating layer that wraps around the axon of many neurones. It is produced by Schwann cells. It insulates the axon electrically, so the nerve impulse cannot leak across the membrane between gaps (nodes of Ranvier). This allows saltatory conduction — the impulse jumps from node to node — greatly increasing the speed of transmission.",
             markScheme: [
               "Fatty / lipid insulating layer around the axon (1)",
-              "Produced by Schwann cells / description of wrapping (credit if stated) (0 — not required at IGCSE but credit if accurate)",
+              "Wraps round the axon in layers / made by Schwann cells / has gaps called nodes of Ranvier (1)",
               "Insulates axon / prevents ion leakage across membrane (1)",
               "Saltatory conduction / impulse jumps between nodes of Ranvier (1)",
               "Increases speed of impulse transmission (can replace saltatory conduction point) (1)",
@@ -1404,8 +1437,8 @@ export const bioCoordination: Topic = {
               "Reflexes are faster because the nerve impulse travels via the spinal cord rather than up to the brain. This means fewer synapses are involved in the reflex arc compared with a voluntary pathway. Each synapse introduces a delay because neurotransmitter must be released, diffuse across the cleft, and trigger a new impulse. Fewer synapses means less total delay, so the reflex response happens sooner.",
             markScheme: [
               "Reflex arc goes through spinal cord, not the brain / bypasses cerebral cortex (1)",
-              "Fewer synapses in the reflex arc (1)",
-              "Each synapse introduces a delay (neurotransmitter release / diffusion) (1)",
+              "Fewer synapses in the reflex arc / shorter route for the impulse (1)",
+              "Each synapse introduces a delay (neurotransmitter release / diffusion) / no time needed for the brain to process and decide (1)",
             ],
             commonError:
               "Students often say 'impulses travel faster in reflexes.' This is not accurate — conduction speed along the axon is the same. The difference is in the NUMBER of synapses and absence of brain processing.",
@@ -1472,7 +1505,7 @@ export const bioCoordination: Topic = {
               "Rods: black and white / no colour discrimination (1)",
               "Cones: require bright light / high light intensity (1)",
               "Cones: colour vision / different types for different wavelengths (1)",
-              "Cones concentrated at the fovea (credit for this bonus point)",
+              "Distribution: cones concentrated at the fovea / rods spread over the rest of the retina (1)",
             ],
             commonError:
               "Students often say 'rods see at night' without clarifying that they only give monochromatic vision. In exams, always state what type of vision each cell provides.",
@@ -1491,14 +1524,7 @@ export const bioCoordination: Topic = {
             marks: 5,
             modelAnswer:
               "For the nearby book: ciliary muscles contract → the ciliary body ring becomes smaller → suspensory ligaments slacken (go slack) → the elastic lens is no longer stretched and recoils to a thicker, more curved shape → greater refraction bends light from the close source onto the retina. For the distant mountain: ciliary muscles relax → the ciliary body ring expands → suspensory ligaments are pulled taut (tighten) → the lens is stretched and becomes thinner and flatter → less refraction is needed because light from a distant source arrives nearly parallel.",
-            markScheme: [
-              "Near object: ciliary muscles CONTRACT (1)",
-              "Suspensory ligaments slacken / go slack (1)",
-              "Lens becomes fatter / thicker / more curved (1)",
-              "Distant object: ciliary muscles RELAX (1)",
-              "Suspensory ligaments tighten / become taut (1)",
-              "Lens becomes thinner / flatter / less curved (1)",
-            ],
+            markScheme: ["Near object: ciliary muscles CONTRACT (1)","Suspensory ligaments slacken / go slack (1)","Lens becomes fatter / thicker / more curved (1)","Distant object: ciliary muscles RELAX (1)","Suspensory ligaments tighten / become taut (1)","Lens becomes thinner / flatter / less curved (1)","Light is refracted more for the near object / less for the distant object (1)"],
             commonError:
               "The most common error is reversing the lens shape. Near vision requires a FATTER lens (more converging power). Students often confuse 'ciliary muscles contract' with 'ligaments tighten' — they are opposite: contraction shrinks the ring, which SLACKENS the ligaments.",
             difficulty: "challenge",
@@ -1595,7 +1621,7 @@ export const bioCoordination: Topic = {
             modelAnswer:
               "The rise in blood glucose is detected by beta cells in the islets of Langerhans in the pancreas. These cells secrete insulin into the blood. Insulin travels in the blood to target cells (liver, muscle, and fat cells). It causes cells to take up glucose by increasing the rate of glucose absorption. In the liver, insulin promotes glycogenesis — the conversion of glucose into glycogen for storage. As a result, blood glucose concentration falls back to normal.",
             markScheme: [
-              "Detected by beta cells / islets of Langerhans in pancreas (1)",
+              "Rise detected by the pancreas (beta cells / islets of Langerhans not needed) (1)",
               "Insulin secreted / released into blood (1)",
               "Glucose uptake by cells increased / cells absorb more glucose (1)",
               "Liver converts glucose to glycogen / glycogenesis (1)",
@@ -1612,7 +1638,7 @@ export const bioCoordination: Topic = {
             modelAnswer:
               "Low blood glucose is detected by alpha cells in the islets of Langerhans in the pancreas. Alpha cells secrete glucagon into the blood. Glucagon travels to the liver and stimulates glycogenolysis — the breakdown of stored glycogen into glucose. Glucose is released from the liver into the bloodstream, raising blood glucose concentration back towards normal.",
             markScheme: [
-              "Detected by alpha cells / islets of Langerhans in pancreas (1)",
+              "Fall detected by the pancreas (alpha cells / islets of Langerhans not needed) (1)",
               "Glucagon secreted / released (1)",
               "Glucagon stimulates liver to break down glycogen (glycogenolysis) (1)",
               "Glucose released into blood (1)",
@@ -1683,11 +1709,11 @@ export const bioCoordination: Topic = {
             modelAnswer:
               "Adrenaline is released by the adrenal glands when a person perceives a threat or stress. It rapidly prepares the body to either fight or run away. Three effects: 1. Increases heart rate — pumps oxygenated blood to muscles faster so they can work harder. 2. Raises blood glucose — stimulates glycogenolysis in the liver, providing more fuel for cellular respiration in muscles and the brain. 3. Dilates bronchioles — widens the airways to increase oxygen uptake per breath, supplying more oxygen to muscles.",
             markScheme: [
-              "Released by adrenal glands in response to stress/fear (1)",
+              "Released in response to stress / fear / danger, so the body is ready to fight or run away (naming the adrenal glands is not needed) (1)",
               "Effect 1: increased heart rate (+ benefit to muscles) (1)",
               "Effect 2: raised blood glucose / glycogen → glucose in liver (+ provides fuel) (1)",
               "Effect 3: bronchiole dilation / dilated airways (+ more oxygen intake) (1)",
-              "Accept also: redirects blood from digestive organs to muscles / dilates pupils",
+              "Accept also: increases breathing rate / redirects blood from digestive organs to muscles / dilates pupils",
             ],
             difficulty: "warmup",
             guideRef: "Hormonal Control and Blood Glucose Regulation",
@@ -1698,19 +1724,19 @@ export const bioCoordination: Topic = {
               "Compare how insulin and glucagon together maintain blood glucose within normal limits. Your answer should refer to both hormones. [5]",
             marks: 5,
             modelAnswer:
-              "Insulin and glucagon are both produced by islet cells in the pancreas and work antagonistically (in opposition) to keep blood glucose stable. When blood glucose is HIGH, beta cells release insulin. Insulin causes body cells to absorb more glucose and the liver to convert glucose to glycogen (glycogenesis) → blood glucose falls. When blood glucose is LOW, alpha cells release glucagon. Glucagon causes the liver to convert glycogen to glucose (glycogenolysis) → blood glucose rises. Together, these opposing hormones form a negative feedback system maintaining blood glucose near 90 mg per 100 cm³.",
+              "Insulin and glucagon are both produced by islet cells in the pancreas and work antagonistically (in opposition) to keep blood glucose stable. When blood glucose is HIGH, beta cells release insulin. Insulin causes body cells to absorb more glucose and the liver to convert glucose to glycogen (glycogenesis) → blood glucose falls. When blood glucose is LOW, alpha cells release glucagon. Glucagon causes the liver to convert glycogen to glucose (glycogenolysis) → blood glucose rises. Together, these opposing hormones form a negative feedback system maintaining blood glucose near 5 mmol/dm³ (90 mg per 100 cm³).",
             markScheme: [
               "Both produced in pancreas / islets of Langerhans (1)",
-              "High glucose → insulin from beta cells (1)",
+              "High glucose → insulin released (beta cells not needed) (1)",
               "Insulin: cells absorb glucose / glycogenesis in liver → glucose falls (1)",
-              "Low glucose → glucagon from alpha cells (1)",
+              "Low glucose → glucagon released (alpha cells not needed) (1)",
               "Glucagon: glycogenolysis in liver → glucose rises (1)",
               "Reference to negative feedback / antagonistic / opposing action (1)",
             ],
             difficulty: "core",
             hints: [
               "Structure your answer: HIGH glucose paragraph, then LOW glucose paragraph.",
-              "Name the specific cell type for each hormone.",
+              "Name the organ that makes both hormones. (Alpha and beta cells are extra detail, not needed for the marks.)",
               "Name the process in the liver for each hormone (glycogenesis / glycogenolysis).",
               "Conclude with 'negative feedback' to get the quality mark.",
             ],
@@ -1912,7 +1938,7 @@ export const bioCoordination: Topic = {
               "Consequences for metabolism / vital organ function (1)",
               "Cooling mechanism 1: vasodilation (correctly explained) (1)",
               "Cooling mechanism 2: sweating / evaporative cooling (correctly explained) (1)",
-              "Why mechanisms were overwhelmed: high heat production / hot environment / dehydration reduces sweating (1)",
+              "Third cooling mechanism (hairs lie flat, so less insulating air) / why the mechanisms were overwhelmed: high heat production, hot environment, dehydration reduces sweating (1)",
             ],
             commonError:
               "Students often list symptoms of heatstroke (confusion, collapse) without linking them to the underlying enzyme denaturation. Always connect the physiological failure to the molecular mechanism.",
@@ -2064,14 +2090,8 @@ export const bioCoordination: Topic = {
               "Describe an experiment to demonstrate that auxin is produced in the shoot tip and is responsible for growth. [5]",
             marks: 5,
             modelAnswer:
-              "Experiment: 1. Take several seedlings with intact tips — these grow normally (control). 2. Remove the tips of a second group — growth stops, confirming the tip is needed for growth. 3. Replace the removed tip with an agar block that has been left in contact with the cut tip (so auxin has diffused into the agar). Growth resumes, showing that a chemical (not the tissue) causes growth. 4. Place an auxin-containing agar block off-centre on a decapitated seedling in the dark (so light is not involved). The seedling bends away from the block side — confirming that auxin promotes differential growth. Each step controls for a different variable, building the evidence progressively.",
-            markScheme: [
-              "Control: intact seedling grows normally (1)",
-              "Removing tip stops growth — tip is required (1)",
-              "Replacing tip with auxin-containing agar restores growth — chemical responsible (1)",
-              "Off-centre agar block causes bending — auxin causes differential growth (1)",
-              "Dark conditions used to exclude light as a variable (1)",
-            ],
+              "Experiment: 1. Take several seedlings with intact tips — these grow normally (control). 2. Remove the tips of a second group — growth stops, confirming the tip is needed for growth. 3. Replace the removed tip with an agar block that has been left in contact with the cut tip (so auxin has diffused into the agar). Growth resumes, showing that a chemical (not the tissue) causes growth. Another group gets a plain agar block with no auxin: growth does not resume, so the agar itself is not the cause. 4. Place an auxin-containing agar block off-centre on a decapitated seedling in the dark (so light is not involved). The seedling bends away from the block side — confirming that auxin promotes differential growth. Each step controls for a different variable, building the evidence progressively.",
+            markScheme: ["Control: intact seedling grows normally (1)","Removing tip stops growth — tip is required (1)","Replacing tip with auxin-containing agar restores growth — chemical responsible (1)","Plain agar block (no auxin) used as a control — no growth (1)","Off-centre agar block causes bending — auxin causes differential growth (1)","Dark conditions used to exclude light as a variable (1)","Growth measured (length before and after) / several seedlings in each group / other conditions kept the same (1)"],
             commonError:
               "Students describe only one step and call it the full experiment. A valid experiment needs controls and progressive steps that isolate each variable.",
             difficulty: "challenge",
@@ -2095,17 +2115,17 @@ export const bioCoordination: Topic = {
             markScheme: [
               "Speed: nervous faster / hormonal slower (with values or comparison) (1)",
               "Duration: nervous short-lived / hormonal longer-lasting (1)",
-              "Specificity: nervous specific to named effectors / hormonal widespread but receptor-dependent (1)",
+              "Specificity: nervous is precise; impulses travel along neurones to specific effectors (1)",
               "Transmission: nervous = electrical along axon + chemical at synapse (1)",
               "Transmission: hormonal = chemical in blood / bloodstream transport (1)",
-              "Overall conclusion or summary comparison (quality mark) (1)",
+              "Specificity: hormonal is widespread; hormones reach all tissues but only target cells with the right receptor respond (1)",
             ],
             difficulty: "core",
             hints: [
               "Organise your answer by the four criteria given in the question.",
               "Use comparative language: 'nervous is X; hormonal is Y'.",
               "Don't forget to mention that hormonal response requires receptors on target cells.",
-              "Include a brief summary sentence at the end.",
+              "Check that you have said something about BOTH systems for each of the four criteria.",
             ],
             guideRef: "Nervous vs Hormonal Control and Plant Tropisms",
           },
@@ -2137,13 +2157,7 @@ export const bioCoordination: Topic = {
             marks: 5,
             modelAnswer:
               "When placed horizontally: Gravity causes auxin to settle on the lower side of both the shoot and root. In the SHOOT: High auxin on the lower side promotes MORE cell elongation on the lower side. The lower side becomes longer → shoot curves upward (negative geotropism). In the ROOT: High auxin on the lower side INHIBITS elongation in root cells. The lower side elongates LESS than the upper side → the upper side becomes relatively longer → root curves downward (positive geotropism). Both responses are due to the same gravitational redistribution of auxin, but the OPPOSITE responses of shoot and root cells to the same auxin concentration.",
-            markScheme: [
-              "Gravity redistributes auxin to lower side of both organs (1)",
-              "Shoot: high auxin lower side → promotes elongation → lower side longer → curves UP (1)",
-              "Root: high auxin lower side → INHIBITS elongation → lower side shorter → curves DOWN (1)",
-              "Key distinction: same auxin concentration, opposite effect in shoot vs root (1)",
-              "Correct directional outcome: shoot negative geotropism, root positive geotropism (1)",
-            ],
+            markScheme: ["Gravity redistributes auxin to lower side of both organs (1)","Shoot: high auxin on the lower side PROMOTES elongation (1)","Shoot: lower side grows longer, so the shoot curves UP (1)","Root: high auxin on the lower side INHIBITS elongation (1)","Root: upper side grows longer, so the root curves DOWN (1)","Names the responses: shoot negatively geotropic, root positively geotropic (1)"],
             commonError:
               "Students describe the shoot correctly but then incorrectly apply the same logic to the root. The exam-critical distinction is that auxin has opposite effects in root vs shoot cells.",
             difficulty: "challenge",
@@ -2209,10 +2223,10 @@ export const bioCoordination: Topic = {
           {
             id: "bio-coordination-bq4-10",
             question:
-              "A researcher investigates the effect of auxin concentration on the growth of shoot and root tissue. The graph shows that low auxin concentrations promote growth in both tissues, but above a certain concentration, root growth is inhibited while shoot growth continues to be promoted. Explain these results in terms of receptor sensitivity and use them to explain geotropism in a horizontal seedling. [6]",
+              "A researcher investigates the effect of auxin concentration on the growth of shoot and root tissue. Her results show that low auxin concentrations promote growth in both tissues, but above a certain concentration, root growth is inhibited while shoot growth continues to be promoted. Explain these results in terms of receptor sensitivity and use them to explain geotropism in a horizontal seedling. [6]",
             marks: 6,
             modelAnswer:
-              "The graph shows that roots are more sensitive to auxin than shoots — roots are inhibited at concentrations that still promote shoot growth. This is because root cells have receptors that respond to auxin differently from shoot cells; at concentrations optimal for shoot elongation, the root cell response becomes inhibitory (possibly because the receptor pathway triggers a different cellular response at high occupancy). Application to geotropism: When a seedling is placed horizontally, gravity redistributes auxin to the lower side of both organs. The lower side of the SHOOT has high auxin → promotes elongation → lower side longer → shoot curves upward (negative geotropism). The lower side of the ROOT also has high auxin → but this INHIBITS root elongation → lower side shorter → root curves downward (positive geotropism). The same auxin gradient produces opposite bending responses because of the different sensitivities of the two tissues. This explains the observation that shoots and roots respond oppositely to gravity.",
+              "The results show that roots are more sensitive to auxin than shoots — roots are inhibited at concentrations that still promote shoot growth. This is because root cells have receptors that respond to auxin differently from shoot cells; at concentrations optimal for shoot elongation, the root cell response becomes inhibitory (possibly because the receptor pathway triggers a different cellular response at high occupancy). Application to geotropism: When a seedling is placed horizontally, gravity redistributes auxin to the lower side of both organs. The lower side of the SHOOT has high auxin → promotes elongation → lower side longer → shoot curves upward (negative geotropism). The lower side of the ROOT also has high auxin → but this INHIBITS root elongation → lower side shorter → root curves downward (positive geotropism). The same auxin gradient produces opposite bending responses because of the different sensitivities of the two tissues. This explains the observation that shoots and roots respond oppositely to gravity.",
             markScheme: [
               "Roots more sensitive to auxin / inhibited at lower concentrations than shoots (1)",
               "Different receptor sensitivity or different cellular response in root vs shoot (1)",
@@ -2222,10 +2236,10 @@ export const bioCoordination: Topic = {
               "Conclusion: same auxin distribution, opposite bending because different sensitivity (1)",
             ],
             commonError:
-              "Students describe the graph but fail to apply it to geotropism. The question requires BOTH interpretation and application — don't stop at describing the graph.",
+              "Students describe the results but fail to apply them to geotropism. The question requires BOTH interpretation and application — don't stop at describing the results.",
             difficulty: "challenge",
             hints: [
-              "First, state what the graph tells you about relative sensitivity of roots vs shoots.",
+              "First, state what the results tell you about relative sensitivity of roots vs shoots.",
               "Then apply this to geotropism: auxin accumulates on the lower side due to gravity.",
               "For the shoot: high auxin = promoted. For the root: same concentration = inhibited.",
               "Conclude by explaining why the two organs bend in OPPOSITE directions.",

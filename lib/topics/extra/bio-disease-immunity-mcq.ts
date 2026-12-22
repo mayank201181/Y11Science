@@ -291,7 +291,7 @@ const p2Extra: MCQ[] = [
       "A patient takes strong medication that reduces stomach acid secretion, raising stomach pH from 1–2 to about 6. Why does this increase the risk of intestinal infections?",
     options: [
       "Raising pH to 6 stops cilia in the trachea from sweeping mucus upward",
-      "Stomach acid at pH 1–2 normally denatures pathogen proteins, so more survive",
+      "At pH 6 fewer pathogen proteins are denatured, so more pathogens survive",
       "Stomach acid normally produces memory B-cells that protect the intestine",
       "Higher stomach pH prevents platelets from converting fibrinogen into fibrin",
     ],
@@ -852,10 +852,10 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Insecticide-treated bed nets and indoor residual spraying reduce adult mosquito biting and populations (especially Anopheles for malaria), while draining standing water eliminates stagnant breeding sites needed for mosquito larvae (controlling dengue, Zika, and malaria). A common trap is picking water chlorination or antibiotics, neither of which controls mosquito vectors or viral/protoctist transmission.",
+      "Insecticide-treated bed nets and indoor residual spraying reduce adult mosquito biting and populations (especially Anopheles for malaria), while draining standing water eliminates stagnant breeding sites needed for mosquito larvae (controlling dengue, Zika, and malaria). A common trap is picking water chlorination or antibiotics, neither of which controls mosquitoes.",
     difficulty: "challenge",
     hints: [
-      "Mosquitoes lay eggs in stagnant water and bite humans indoors at night.",
+      "Mosquitoes lay their eggs in standing water, and it is the adults that bite people.",
       "Eliminate any pair designed for foodborne or faecal–oral diseases instead of vectors.",
     ],
     strategy: "Match each public-health intervention to the exact transmission chain of vector-borne diseases.",

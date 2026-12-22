@@ -40,26 +40,7 @@ export const chemEnergetics: Topic = {
         {
           caption: "Temperature changes: exothermic (left) vs endothermic (right) in a beaker",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two beakers side by side: left beaker shows temperature rising (exothermic), right beaker shows temperature falling (endothermic)">' +
-            // Left beaker - exothermic
-            '<rect x="20" y="60" width="110" height="100" rx="8" fill="none" stroke="#fb7185" stroke-width="2.5"/>' +
-            '<rect x="30" y="110" width="90" height="45" rx="4" fill="#fb718530"/>' +
-            '<text x="75" y="95" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">EXOTHERMIC</text>' +
-            '<text x="75" y="140" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">e.g. combustion</text>' +
-            // thermometer up arrow
-            '<line x1="75" y1="175" x2="75" y2="155" stroke="#fb7185" stroke-width="2"/>' +
-            '<polygon points="75,148 71,157 79,157" fill="#fb7185"/>' +
-            '<text x="75" y="195" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">T rises, DeltaH negative</text>' +
-            // Right beaker - endothermic
-            '<rect x="190" y="60" width="110" height="100" rx="8" fill="none" stroke="#38bdf8" stroke-width="2.5"/>' +
-            '<rect x="200" y="110" width="90" height="45" rx="4" fill="#38bdf830"/>' +
-            '<text x="245" y="95" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">ENDOTHERMIC</text>' +
-            '<text x="245" y="140" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">e.g. decomposition</text>' +
-            // thermometer down arrow
-            '<line x1="245" y1="148" x2="245" y2="168" stroke="#38bdf8" stroke-width="2"/>' +
-            '<polygon points="245,175 241,166 249,166" fill="#38bdf8"/>' +
-            '<text x="245" y="195" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">T falls, DeltaH positive</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two beakers side by side. Left, exothermic: an arrow carries energy out of the beaker to the surroundings, the temperature rises and delta H is negative. Right, endothermic: an arrow carries energy from the surroundings into the beaker, the temperature falls and delta H is positive"><rect x="20" y="60" width="110" height="100" rx="8" fill="none" stroke="#fb7185" stroke-width="2.5"/><rect x="30" y="110" width="90" height="45" rx="4" fill="#fb718530"/><text x="75" y="18" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">energy OUT to surroundings</text><line x1="75" y1="80" x2="75" y2="34" stroke="#fb7185" stroke-width="2"/><polygon points="75,26 71,35 79,35" fill="#fb7185"/><text x="75" y="97" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">EXOTHERMIC</text><text x="75" y="136" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">e.g. acid + alkali</text><text x="75" y="180" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">T rises, ΔH negative</text><rect x="190" y="60" width="110" height="100" rx="8" fill="none" stroke="#38bdf8" stroke-width="2.5"/><rect x="200" y="110" width="90" height="45" rx="4" fill="#38bdf830"/><text x="245" y="18" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">energy IN from surroundings</text><line x1="245" y1="26" x2="245" y2="74" stroke="#38bdf8" stroke-width="2"/><polygon points="245,82 241,73 249,73" fill="#38bdf8"/><text x="245" y="97" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">ENDOTHERMIC</text><text x="245" y="130" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">e.g. dissolving</text><text x="245" y="143" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">ammonium nitrate</text><text x="245" y="180" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">T falls, ΔH positive</text></svg>',
         },
       ],
       keyPoints: [
@@ -93,107 +74,26 @@ export const chemEnergetics: Topic = {
     {
       heading: "Energy Level Diagrams",
       body:
-        "An **energy level diagram** (also called a reaction pathway diagram) shows how the " +
-        "energy of the reacting system changes as reactants convert to products.\n\n" +
-        "Key features to label:\n" +
-        "- **Reactants** energy level (left horizontal line)\n" +
-        "- **Products** energy level (right horizontal line)\n" +
-        "- **ΔH**: the enthalpy change = energy of products − energy of reactants " +
-        "(drawn as a downward arrow for exothermic, upward arrow for endothermic)\n" +
-        "- **Activation energy (Ea)**: the minimum energy needed to start the reaction — " +
-        "shown as the height from the reactants level to the peak (transition state)\n\n" +
-        "For an **exothermic** diagram: products sit lower than reactants; ΔH arrow points down.\n\n" +
-        "For an **endothermic** diagram: products sit higher than reactants; ΔH arrow points up.\n\n" +
-        "A **catalyst** provides an alternative pathway with a **lower activation energy** — the " +
-        "peak is lower — but the reactants and products energy levels are unchanged, so ΔH " +
-        "is exactly the same with or without a catalyst.",
+        "An **energy level diagram** shows the energy levels of the reactants and the products, with ΔH as the gap between them. When the curve and its peak are drawn in as well, so that the activation energy can be shown, 4CH1 calls it a **reaction profile**.\n\nKey features to label:\n- **Reactants** energy level (left horizontal line)\n- **Products** energy level (right horizontal line)\n- **ΔH**: the enthalpy change = energy of products − energy of reactants (drawn as a downward arrow for exothermic, upward arrow for endothermic)\n- **Activation energy (Ea)**: the minimum energy needed to start the reaction — shown as the height from the reactants level to the peak (transition state)\n\nFor an **exothermic** diagram: products sit lower than reactants; ΔH arrow points down.\n\nFor an **endothermic** diagram: products sit higher than reactants; ΔH arrow points up.\n\nA **catalyst** provides an alternative pathway with a **lower activation energy** — the peak is lower — but the reactants and products energy levels are unchanged, so ΔH is exactly the same with or without a catalyst.",
       diagrams: [
         {
-          caption: "Exothermic energy level diagram showing Ea and ΔH (negative)",
+          caption: "Exothermic energy level diagram (reaction profile) showing Ea and ΔH (negative)",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exothermic energy level diagram: reactants higher than products, peak shows activation energy, delta H is negative">' +
-            // axes
-            '<line x1="30" y1="10" x2="30" y2="180" stroke="#b7bce0" stroke-width="1.5"/>' +
-            '<line x1="30" y1="180" x2="300" y2="180" stroke="#b7bce0" stroke-width="1.5"/>' +
-            '<text x="12" y="100" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Energy</text>' +
-            '<text x="160" y="197" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Reaction pathway</text>' +
-            // curve path: reactants at y=70, peak at y=30, products at y=130
-            '<path d="M45,70 C80,70 90,30 130,30 C170,30 175,130 210,130 L270,130" fill="none" stroke="#fbbf24" stroke-width="2.5"/>' +
-            // reactants line
-            '<line x1="40" y1="70" x2="70" y2="70" stroke="#34d399" stroke-width="2"/>' +
-            '<text x="52" y="62" font-size="9" fill="#34d399" font-family="sans-serif">Reactants</text>' +
-            // products line
-            '<line x1="210" y1="130" x2="270" y2="130" stroke="#38bdf8" stroke-width="2"/>' +
-            '<text x="230" y="148" font-size="9" fill="#38bdf8" font-family="sans-serif">Products</text>' +
-            // Ea arrow
-            '<line x1="140" y1="70" x2="140" y2="32" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4,3"/>' +
-            '<polygon points="140,26 136,36 144,36" fill="#fb7185"/>' +
-            '<text x="145" y="52" font-size="9" fill="#fb7185" font-family="sans-serif">Ea</text>' +
-            // DeltaH arrow (down)
-            '<line x1="260" y1="70" x2="260" y2="128" stroke="#a78bfa" stroke-width="1.5"/>' +
-            '<polygon points="260,134 256,124 264,124" fill="#a78bfa"/>' +
-            '<line x1="255" y1="70" x2="265" y2="70" stroke="#a78bfa" stroke-width="1"/>' +
-            '<text x="268" y="103" font-size="9" fill="#a78bfa" font-family="sans-serif">DH -ve</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exothermic reaction profile. The products level is lower than the reactants level. The Ea arrow points up from the reactants level to the peak. The delta H arrow points down from the reactants level to the products level, so delta H is negative"><line x1="30" y1="10" x2="30" y2="180" stroke="#b7bce0" stroke-width="1.5"/><line x1="30" y1="180" x2="300" y2="180" stroke="#b7bce0" stroke-width="1.5"/><text x="12" y="100" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Energy</text><text x="165" y="196" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Progress of reaction</text><line x1="80" y1="80" x2="265" y2="80" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,3"/><path d="M80,80 C105,80 110,30 140,30 C170,30 178,140 205,140" fill="none" stroke="#fbbf24" stroke-width="2.5"/><line x1="40" y1="80" x2="80" y2="80" stroke="#34d399" stroke-width="2.5"/><text x="38" y="73" font-size="9" fill="#34d399" font-family="sans-serif">Reactants</text><line x1="205" y1="140" x2="270" y2="140" stroke="#38bdf8" stroke-width="2.5"/><text x="218" y="155" font-size="9" fill="#38bdf8" font-family="sans-serif">Products</text><line x1="140" y1="80" x2="140" y2="39" stroke="#fb7185" stroke-width="1.5"/><polygon points="140,31 136,40 144,40" fill="#fb7185"/><text x="146" y="62" font-size="10" fill="#fb7185" font-family="sans-serif">Ea</text><line x1="245" y1="80" x2="245" y2="131" stroke="#a78bfa" stroke-width="1.5"/><polygon points="245,139 241,130 249,130" fill="#a78bfa"/><text x="251" y="113" font-size="9" fill="#a78bfa" font-family="sans-serif">ΔH negative</text></svg>',
         },
         {
-          caption: "Endothermic energy level diagram showing Ea and ΔH (positive)",
+          caption: "Endothermic energy level diagram (reaction profile) showing Ea and ΔH (positive)",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Endothermic energy level diagram: products higher than reactants, peak shows activation energy, delta H is positive">' +
-            // axes
-            '<line x1="30" y1="10" x2="30" y2="180" stroke="#b7bce0" stroke-width="1.5"/>' +
-            '<line x1="30" y1="180" x2="300" y2="180" stroke="#b7bce0" stroke-width="1.5"/>' +
-            '<text x="12" y="100" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Energy</text>' +
-            '<text x="160" y="197" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Reaction pathway</text>' +
-            // curve: reactants at y=130, peak at y=30, products at y=80
-            '<path d="M45,130 C80,130 90,30 130,30 C170,30 175,80 210,80 L270,80" fill="none" stroke="#fbbf24" stroke-width="2.5"/>' +
-            // reactants line
-            '<line x1="40" y1="130" x2="70" y2="130" stroke="#34d399" stroke-width="2"/>' +
-            '<text x="52" y="148" font-size="9" fill="#34d399" font-family="sans-serif">Reactants</text>' +
-            // products line
-            '<line x1="210" y1="80" x2="270" y2="80" stroke="#38bdf8" stroke-width="2"/>' +
-            '<text x="228" y="70" font-size="9" fill="#38bdf8" font-family="sans-serif">Products</text>' +
-            // Ea arrow
-            '<line x1="140" y1="130" x2="140" y2="32" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4,3"/>' +
-            '<polygon points="140,26 136,36 144,36" fill="#fb7185"/>' +
-            '<text x="145" y="82" font-size="9" fill="#fb7185" font-family="sans-serif">Ea</text>' +
-            // DeltaH arrow (up)
-            '<line x1="258" y1="128" x2="258" y2="82" stroke="#a78bfa" stroke-width="1.5"/>' +
-            '<polygon points="258,76 254,86 262,86" fill="#a78bfa"/>' +
-            '<line x1="253" y1="130" x2="263" y2="130" stroke="#a78bfa" stroke-width="1"/>' +
-            '<text x="266" y="108" font-size="9" fill="#a78bfa" font-family="sans-serif">DH +ve</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Endothermic reaction profile. The products level is higher than the reactants level. The Ea arrow points up from the reactants level to the peak. The delta H arrow points up from the reactants level to the products level, so delta H is positive"><line x1="30" y1="10" x2="30" y2="180" stroke="#b7bce0" stroke-width="1.5"/><line x1="30" y1="180" x2="300" y2="180" stroke="#b7bce0" stroke-width="1.5"/><text x="12" y="100" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Energy</text><text x="165" y="196" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Progress of reaction</text><line x1="80" y1="140" x2="265" y2="140" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,3"/><path d="M80,140 C105,140 110,30 140,30 C170,30 178,85 205,85" fill="none" stroke="#fbbf24" stroke-width="2.5"/><line x1="40" y1="140" x2="80" y2="140" stroke="#34d399" stroke-width="2.5"/><text x="38" y="155" font-size="9" fill="#34d399" font-family="sans-serif">Reactants</text><line x1="205" y1="85" x2="270" y2="85" stroke="#38bdf8" stroke-width="2.5"/><text x="218" y="78" font-size="9" fill="#38bdf8" font-family="sans-serif">Products</text><line x1="140" y1="140" x2="140" y2="39" stroke="#fb7185" stroke-width="1.5"/><polygon points="140,31 136,40 144,40" fill="#fb7185"/><text x="146" y="95" font-size="10" fill="#fb7185" font-family="sans-serif">Ea</text><line x1="245" y1="140" x2="245" y2="94" stroke="#a78bfa" stroke-width="1.5"/><polygon points="245,86 241,95 249,95" fill="#a78bfa"/><text x="251" y="117" font-size="9" fill="#a78bfa" font-family="sans-serif">ΔH positive</text></svg>',
         },
         {
           caption: "Effect of a catalyst: lower peak (lower Ea), same reactants, products and ΔH",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exothermic reaction profile with two curves: the catalysed pathway has a lower peak than the uncatalysed pathway, while reactants, products and delta H are unchanged">' +
-            // axes
-            '<line x1="30" y1="10" x2="30" y2="180" stroke="#b7bce0" stroke-width="1.5"/>' +
-            '<line x1="30" y1="180" x2="300" y2="180" stroke="#b7bce0" stroke-width="1.5"/>' +
-            '<text x="12" y="100" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Energy</text>' +
-            '<text x="160" y="197" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Reaction pathway</text>' +
-            // uncatalysed curve: reactants y=80, high peak y=30, products y=140
-            '<path d="M45,80 C80,80 90,30 130,30 C170,30 175,140 210,140 L270,140" fill="none" stroke="#fb7185" stroke-width="2.5"/>' +
-            // catalysed curve: same reactants/products, lower peak y=60
-            '<path d="M45,80 C80,80 95,60 130,60 C165,60 175,140 210,140 L270,140" fill="none" stroke="#34d399" stroke-width="2.5" stroke-dasharray="5,3"/>' +
-            // reactants / products lines
-            '<line x1="40" y1="80" x2="70" y2="80" stroke="#eef0ff" stroke-width="2"/>' +
-            '<text x="40" y="74" font-size="9" fill="#eef0ff" font-family="sans-serif">Reactants</text>' +
-            '<line x1="210" y1="140" x2="270" y2="140" stroke="#eef0ff" stroke-width="2"/>' +
-            '<text x="222" y="156" font-size="9" fill="#eef0ff" font-family="sans-serif">Products</text>' +
-            // labels for the two peaks
-            '<text x="118" y="24" font-size="9" fill="#fb7185" font-family="sans-serif">without catalyst (higher Ea)</text>' +
-            '<text x="150" y="54" font-size="9" fill="#34d399" font-family="sans-serif">with catalyst (lower Ea)</text>' +
-            // DeltaH unchanged arrow
-            '<line x1="285" y1="80" x2="285" y2="138" stroke="#a78bfa" stroke-width="1.5"/>' +
-            '<polygon points="285,140 281,130 289,130" fill="#a78bfa"/>' +
-            '<text x="292" y="113" font-size="9" fill="#a78bfa" font-family="sans-serif" transform="rotate(90,292,113)">DH same</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exothermic reaction profile with two curves. The catalysed pathway has a lower peak, so a lower activation energy, than the uncatalysed pathway. The reactants level, the products level and delta H are the same for both"><line x1="30" y1="10" x2="30" y2="180" stroke="#b7bce0" stroke-width="1.5"/><line x1="30" y1="180" x2="300" y2="180" stroke="#b7bce0" stroke-width="1.5"/><text x="12" y="100" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Energy</text><text x="165" y="196" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Progress of reaction</text><line x1="80" y1="80" x2="265" y2="80" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,3"/><path d="M80,80 C105,80 110,30 140,30 C170,30 178,140 205,140" fill="none" stroke="#fb7185" stroke-width="2.5"/><path d="M80,80 C105,80 114,56 138,56 C162,56 174,140 205,140" fill="none" stroke="#34d399" stroke-width="2.5" stroke-dasharray="5,3"/><line x1="40" y1="80" x2="80" y2="80" stroke="#eef0ff" stroke-width="2.5"/><text x="38" y="73" font-size="9" fill="#eef0ff" font-family="sans-serif">Reactants</text><line x1="205" y1="140" x2="270" y2="140" stroke="#eef0ff" stroke-width="2.5"/><text x="218" y="155" font-size="9" fill="#eef0ff" font-family="sans-serif">Products</text><text x="100" y="20" font-size="9" fill="#fb7185" font-family="sans-serif">without catalyst (higher Ea)</text><text x="98" y="96" font-size="9" fill="#34d399" font-family="sans-serif">with catalyst</text><text x="98" y="108" font-size="9" fill="#34d399" font-family="sans-serif">(lower Ea)</text><line x1="245" y1="80" x2="245" y2="131" stroke="#a78bfa" stroke-width="1.5"/><polygon points="245,139 241,130 249,130" fill="#a78bfa"/><text x="251" y="113" font-size="9" fill="#a78bfa" font-family="sans-serif">same ΔH</text></svg>',
         },
       ],
       keyPoints: [
-        "Energy level diagrams show reactants, products, the transition state peak, Ea, and ΔH.",
+        "An energy level diagram shows the reactants and products levels and ΔH. A reaction profile also shows the curve, its peak (the transition state) and Ea.",
         "Activation energy (Ea) is the minimum energy particles must have to react; measured from the reactants level to the peak.",
         "In an exothermic diagram, products are lower than reactants; ΔH is shown as a downward arrow (negative value).",
         "In an endothermic diagram, products are higher than reactants; ΔH is shown as an upward arrow (positive value).",
@@ -216,24 +116,7 @@ export const chemEnergetics: Topic = {
     {
       heading: "Bond Breaking and Bond Making",
       body:
-        "Every chemical reaction involves rearranging atoms: old bonds break and new bonds form.\n\n" +
-        "**Bond breaking is always endothermic** — energy must be supplied to overcome the " +
-        "electrostatic attraction between atoms (or ions). You put energy IN.\n\n" +
-        "**Bond making is always exothermic** — energy is released when new attractions form " +
-        "between atoms. Energy comes OUT.\n\n" +
-        "The **overall energy change** (ΔH) of a reaction depends on which is greater:\n" +
-        "- If more energy is released making bonds than is needed to break bonds → exothermic (ΔH negative)\n" +
-        "- If more energy is needed to break bonds than is released making bonds → endothermic (ΔH positive)\n\n" +
-        "**Bond energy** (also called bond enthalpy) is the energy required to break one mole " +
-        "of a particular bond in the gaseous state, measured in kJ mol⁻¹. " +
-        "Values are always positive (breaking is endothermic). Typical values (these are given in the exam — you do not need to memorise them):\n" +
-        "- H–H: 436 kJ mol⁻¹\n" +
-        "- O=O: 498 kJ mol⁻¹\n" +
-        "- O–H: 464 kJ mol⁻¹\n" +
-        "- C–H: 413 kJ mol⁻¹\n" +
-        "- C=O (in CO₂): 805 kJ mol⁻¹\n" +
-        "- Cl–Cl: 243 kJ mol⁻¹\n" +
-        "- H–Cl: 432 kJ mol⁻¹",
+        "Every chemical reaction involves rearranging atoms: old bonds break and new bonds form.\n\n**Bond breaking is always endothermic** — energy must be supplied to overcome the electrostatic attraction between atoms (or ions). You put energy IN.\n\n**Bond making is always exothermic** — energy is released when new attractions form between atoms. Energy comes OUT.\n\nThe **overall energy change** (ΔH) of a reaction depends on which is greater:\n- If more energy is released making bonds than is needed to break bonds → exothermic (ΔH negative)\n- If more energy is needed to break bonds than is released making bonds → endothermic (ΔH positive)\n\n**Bond energy** (also called bond enthalpy) is the energy required to break one mole of a particular bond in the gaseous state, measured in kJ mol⁻¹ (4CH1 papers print this as kJ/mol). Values are always positive (breaking is endothermic). Typical values (these are given in the exam — you do not need to memorise them):\n- H–H: 436 kJ mol⁻¹\n- O=O: 498 kJ mol⁻¹\n- O–H: 464 kJ mol⁻¹\n- C–H: 413 kJ mol⁻¹\n- C=O (in CO₂): 805 kJ mol⁻¹\n- Cl–Cl: 243 kJ mol⁻¹\n- H–Cl: 432 kJ mol⁻¹",
       keyPoints: [
         "Bond breaking is endothermic — energy is absorbed to break bonds.",
         "Bond making is exothermic — energy is released when bonds form.",
@@ -285,27 +168,7 @@ export const chemEnergetics: Topic = {
         {
           caption: "Bond energy calculation: breaking and making bonds for H₂ + Cl₂ → 2HCl",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bond energy calculation diagram for H2 plus Cl2 to form 2 HCl, showing bonds broken and bonds made">' +
-            // Title
-            '<text x="160" y="18" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif" font-weight="bold">H2 + Cl2 → 2 HCl</text>' +
-            // Bonds broken box
-            '<rect x="10" y="28" width="130" height="80" rx="6" fill="#fb718520" stroke="#fb7185" stroke-width="1.5"/>' +
-            '<text x="75" y="44" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif" font-weight="bold">Bonds BROKEN</text>' +
-            '<text x="75" y="60" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">1 x H-H: 436 kJ</text>' +
-            '<text x="75" y="75" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">1 x Cl-Cl: 243 kJ</text>' +
-            '<line x1="30" y1="84" x2="120" y2="84" stroke="#fb7185" stroke-width="1"/>' +
-            '<text x="75" y="98" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">Total: 679 kJ</text>' +
-            // Bonds made box
-            '<rect x="180" y="28" width="130" height="80" rx="6" fill="#34d39920" stroke="#34d399" stroke-width="1.5"/>' +
-            '<text x="245" y="44" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif" font-weight="bold">Bonds MADE</text>' +
-            '<text x="245" y="60" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">2 x H-Cl: 2x432 kJ</text>' +
-            '<line x1="200" y1="70" x2="290" y2="70" stroke="#34d399" stroke-width="1"/>' +
-            '<text x="245" y="84" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">Total: 864 kJ</text>' +
-            // Arrow and result
-            '<text x="160" y="135" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">DeltaH = 679 - 864</text>' +
-            '<text x="160" y="155" text-anchor="middle" font-size="12" fill="#a78bfa" font-family="sans-serif" font-weight="bold">DeltaH = -185 kJ/mol</text>' +
-            '<text x="160" y="173" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">EXOTHERMIC</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bond energy calculation diagram for H2 plus Cl2 to form 2 HCl, showing bonds broken and bonds made"><text x="160" y="18" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif" font-weight="bold">H₂ + Cl₂ → 2HCl</text><rect x="10" y="28" width="130" height="80" rx="6" fill="#fb718520" stroke="#fb7185" stroke-width="1.5"/><text x="75" y="44" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif" font-weight="bold">Bonds BROKEN</text><text x="75" y="60" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">1 × H–H: 436 kJ</text><text x="75" y="75" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">1 × Cl–Cl: 243 kJ</text><line x1="30" y1="84" x2="120" y2="84" stroke="#fb7185" stroke-width="1"/><text x="75" y="98" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">Total: 679 kJ</text><rect x="180" y="28" width="130" height="80" rx="6" fill="#34d39920" stroke="#34d399" stroke-width="1.5"/><text x="245" y="44" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif" font-weight="bold">Bonds MADE</text><text x="245" y="60" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">2 × H–Cl: 2 × 432 kJ</text><line x1="200" y1="70" x2="290" y2="70" stroke="#34d399" stroke-width="1"/><text x="245" y="84" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">Total: 864 kJ</text><text x="160" y="135" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">ΔH = 679 − 864</text><text x="160" y="155" text-anchor="middle" font-size="12" fill="#a78bfa" font-family="sans-serif" font-weight="bold">ΔH = −185 kJ/mol</text><text x="160" y="173" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">EXOTHERMIC</text></svg>',
         },
       ],
       keyPoints: [
@@ -359,7 +222,7 @@ export const chemEnergetics: Topic = {
       ],
       strategies: [
         "identify what is being compared — reactants vs products vs peak",
-        "read from the energy axis, not from zero, when calculating Ea",
+        "measure Ea from the reactants level, not from zero",
       ],
     },
 
@@ -373,7 +236,7 @@ export const chemEnergetics: Topic = {
         "**The key relationship:**\n\n" +
         "**q = m × c × ΔT**\n\n" +
         "where\n" +
-        "- **q** = energy transferred, in joules (J)\n" +
+        "- **q** = energy transferred, in joules (J). 4CH1 papers print it as a capital: Q = mcΔT\n" +
         "- **m** = mass of the water/solution being heated or cooled, in grams (g)\n" +
         "- **c** = specific heat capacity of water = **4.2 J/g/°C** (also written 4.2 J g⁻¹ °C⁻¹)\n" +
         "- **ΔT** = change in temperature of the water/solution, in °C\n\n" +
@@ -388,7 +251,7 @@ export const chemEnergetics: Topic = {
         "temperature reached.\n\n" +
         "**Finding ΔH per mole** (the molar enthalpy change you quote in kJ mol⁻¹):\n" +
         "1. Calculate the energy transferred: q = m × c × ΔT (in J), then divide by 1000 to get kJ.\n" +
-        "2. Calculate the number of moles of the fuel (or limiting reactant): moles = mass ÷ Mr.\n" +
+        "2. Calculate the number of moles of the fuel (moles = mass ÷ Mr) or of the limiting reactant (for a solution, moles = concentration × volume in dm³).\n" +
         "3. ΔH = energy (kJ) ÷ moles, in **kJ mol⁻¹**.\n" +
         "4. Add the correct **sign**: temperature rise → exothermic → ΔH negative; " +
         "temperature fall → endothermic → ΔH positive.\n\n" +
@@ -396,20 +259,20 @@ export const chemEnergetics: Topic = {
         "Burning 1.0 g of ethanol (Mr = 46) raises the temperature of 100 g of water by 18 °C.\n" +
         "- Energy to water: q = m c ΔT = 100 × 4.2 × 18 = 7560 J = 7.56 kJ\n" +
         "- Moles of ethanol: 1.0 ÷ 46 = 0.0217 mol\n" +
-        "- ΔH = 7.56 ÷ 0.0217 = 348 kJ mol⁻¹, so ΔH ≈ **−348 kJ mol⁻¹** (negative: combustion is exothermic)\n\n" +
+        "- Energy per mole = 7.56 ÷ 0.0217 = 348 kJ mol⁻¹, so ΔH ≈ **−348 kJ mol⁻¹** (negative: combustion is exothermic)\n\n" +
         "**Worked example — neutralisation:**\n" +
         "Mixing 50 cm³ of 1.0 mol/dm³ HCl with 50 cm³ of 1.0 mol/dm³ NaOH gives a 6.8 °C rise.\n" +
         "- Total volume = 100 cm³, so mass of solution m = 100 g.\n" +
         "- q = 100 × 4.2 × 6.8 = 2856 J = 2.856 kJ\n" +
         "- Moles of water formed = moles of acid = 0.050 mol (1.0 mol/dm³ × 0.050 dm³)\n" +
-        "- ΔH = 2.856 ÷ 0.050 = 57.1 kJ mol⁻¹ ≈ **−57 kJ mol⁻¹** (exothermic)\n\n" +
+        "- Energy per mole = 2.856 ÷ 0.050 = 57.1 kJ mol⁻¹, so ΔH ≈ **−57 kJ mol⁻¹** (exothermic)\n\n" +
         "**Sources of error** make the experimental ΔH numerically smaller (less energy measured) " +
         "than data-book values:\n" +
         "- **Heat loss to the surroundings** — to the air, the apparatus (the can, thermometer) and, in " +
         "burner experiments, heat carried away in the rising hot gases. This is the biggest error.\n" +
         "- **Incomplete combustion** of the fuel (soot/carbon shows not all the fuel burned fully).\n" +
         "- **Evaporation of the fuel** from the wick between weighings.\n" +
-        "- Assuming the solution has exactly the density and specific heat capacity of pure water.\n" +
+        "- Assuming the solution has exactly the density and specific heat capacity of pure water (a small error that can shift the answer either way).\n" +
         "- Not all the heat from the flame reaches the water.\n\n" +
         "**Reducing the errors:** insulate the calorimeter / use a lid, shield the apparatus from " +
         "draughts, keep the flame close to the can, and stir the solution so the temperature is even.",
@@ -417,29 +280,7 @@ export const chemEnergetics: Topic = {
         {
           caption: "Calorimetry: burning a fuel to heat water and the q = mcΔT calculation",
           svg:
-            '<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calorimetry apparatus: a spirit burner heating a metal can of water with a thermometer, and the energy equation q equals m c delta T">' +
-            // thermometer
-            '<line x1="120" y1="10" x2="120" y2="70" stroke="#b7bce0" stroke-width="2"/>' +
-            '<circle cx="120" cy="74" r="5" fill="#fb7185"/>' +
-            '<text x="130" y="22" font-size="9" fill="#b7bce0" font-family="sans-serif">thermometer</text>' +
-            // can of water
-            '<rect x="90" y="60" width="80" height="55" rx="4" fill="none" stroke="#b7bce0" stroke-width="2"/>' +
-            '<rect x="95" y="80" width="70" height="32" rx="2" fill="#38bdf830"/>' +
-            '<text x="130" y="100" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">water (mass m)</text>' +
-            // flame
-            '<polygon points="130,150 122,128 130,118 138,128" fill="#fbbf24"/>' +
-            '<polygon points="130,148 125,134 130,126 135,134" fill="#fb7185"/>' +
-            // spirit burner
-            '<rect x="110" y="150" width="40" height="28" rx="3" fill="none" stroke="#fb7185" stroke-width="2"/>' +
-            '<text x="130" y="194" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">fuel burner</text>' +
-            // equation block
-            '<text x="240" y="70" text-anchor="middle" font-size="13" fill="#a78bfa" font-family="sans-serif" font-weight="bold">q = m c DeltaT</text>' +
-            '<text x="240" y="92" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">c(water) = 4.2 J/g/C</text>' +
-            '<text x="240" y="116" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">100 x 4.2 x 18</text>' +
-            '<text x="240" y="132" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">= 7560 J = 7.56 kJ</text>' +
-            '<text x="240" y="156" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">DeltaH = 7.56 / moles</text>' +
-            '<text x="240" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">(in kJ per mol)</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calorimetry apparatus: a spirit burner heats a metal can of water, with the thermometer bulb in the water, and the energy equation q equals m c delta T"><text x="112" y="22" font-size="9" fill="#b7bce0" font-family="sans-serif">thermometer</text><rect x="90" y="60" width="80" height="55" rx="4" fill="none" stroke="#b7bce0" stroke-width="2"/><rect x="92" y="74" width="76" height="39" rx="2" fill="#38bdf830"/><line x1="104" y1="12" x2="104" y2="98" stroke="#b7bce0" stroke-width="2"/><circle cx="104" cy="101" r="4.5" fill="#fb7185"/><text x="139" y="91" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">water</text><text x="139" y="103" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">(mass m)</text><polygon points="130,150 122,128 130,118 138,128" fill="#fbbf24"/><polygon points="130,148 125,134 130,126 135,134" fill="#fb7185"/><rect x="110" y="150" width="40" height="28" rx="3" fill="none" stroke="#fb7185" stroke-width="2"/><text x="130" y="194" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">fuel burner</text><text x="240" y="70" text-anchor="middle" font-size="13" fill="#a78bfa" font-family="sans-serif" font-weight="bold">q = m c ΔT</text><text x="240" y="92" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">c(water) = 4.2 J/g/°C</text><text x="240" y="116" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">100 × 4.2 × 18</text><text x="240" y="132" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">= 7560 J = 7.56 kJ</text><text x="240" y="156" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">ΔH = −7.56 ÷ moles</text><text x="240" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">(in kJ/mol)</text></svg>',
         },
       ],
       keyPoints: [
@@ -458,7 +299,7 @@ export const chemEnergetics: Topic = {
           "whether the real (data-book) value would be larger or smaller than your answer, and why.",
         idea:
           "q = m c ΔT = 150 × 4.2 × 9.0 = 5670 J = 5.67 kJ. Moles of methanol = 0.50 ÷ 32 = 0.0156 mol. " +
-          "ΔH = 5.67 ÷ 0.0156 = 363 kJ mol⁻¹, so ΔH ≈ −363 kJ mol⁻¹ (exothermic). The true value is " +
+          "Energy per mole = 5.67 ÷ 0.0156 = 363 kJ mol⁻¹, so ΔH ≈ −363 kJ mol⁻¹ (exothermic). The true value is " +
           "larger in magnitude because heat is lost to the surroundings and apparatus and combustion " +
           "may be incomplete, so the experiment under-measures the energy actually released.",
       },
@@ -479,24 +320,11 @@ export const chemEnergetics: Topic = {
     {
       heading: "Common Examples and Applications",
       body:
-        "Knowing specific real-world examples helps you answer 'give an example of…' questions " +
-        "and supports understanding in contexts like fuels, food science, and industry.\n\n" +
-        "**Exothermic examples:**\n" +
-        "- **Combustion**: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g). Used in heating and cooking.\n" +
-        "- **Neutralisation**: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l). Temperature rises approx. 6°C per 50 cm³ typical school experiment.\n" +
-        "- **Respiration**: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. Releases energy for life.\n" +
-        "- **Rusting / oxidation of metals**: energy slowly released.\n\n" +
-        "**Endothermic examples:**\n" +
-        "- **Thermal decomposition**: CaCO₃(s) → CaO(s) + CO₂(g). Requires continuous heating.\n" +
-        "- **Photosynthesis**: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Light energy absorbed.\n" +
-        "- **Dissolving ammonium nitrate in water**: temperature drops noticeably.\n\n" +
-        "Note: thermal decomposition is endothermic because you must continually supply heat — " +
-        "if you remove the heat source the reaction stops. This is a quick way to identify " +
-        "endothermic reactions in practice.",
+        "Knowing specific real-world examples helps you answer 'give an example of…' questions and supports understanding in contexts like fuels, food science, and industry.\n\n**Exothermic examples:**\n- **Combustion**: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g). Used in heating and cooking.\n- **Neutralisation**: HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l). Mixing equal volumes of 1.0 mol/dm³ solutions gives a rise of about 6–7 °C, however much you mix.\n- **Respiration**: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. Releases energy for life.\n- **Rusting / oxidation of metals**: energy slowly released.\n\n**Endothermic examples:**\n- **Thermal decomposition**: CaCO₃(s) → CaO(s) + CO₂(g). Requires continuous heating.\n- **Photosynthesis**: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Light energy absorbed.\n- **Dissolving ammonium nitrate in water**: temperature drops noticeably.\n\nNote: thermal decomposition is endothermic, so you must keep supplying heat — if you remove the heat source the reaction stops. Needing heat is a clue, not proof: nitrogen and hydrogen have to be kept at about 450 °C to make ammonia, yet that reaction is exothermic.",
       keyPoints: [
         "Combustion and neutralisation are classic exothermic reactions (ΔH negative).",
         "Thermal decomposition and photosynthesis are classic endothermic reactions (ΔH positive).",
-        "If a reaction requires continuous heating to proceed, it is endothermic.",
+        "Thermal decomposition needs continuous heating because it is endothermic. Needing heat is a clue, not proof: some exothermic reactions have to be kept hot too.",
         "Respiration is exothermic — it releases energy to the body from glucose.",
         "Dissolving ammonium nitrate in water is a simple endothermic demonstration.",
       ],
@@ -520,8 +348,8 @@ export const chemEnergetics: Topic = {
       "The main source of error in calorimetry is heat loss to the surroundings/apparatus, which makes the measured energy (and ΔH magnitude) too small.",
     ],
     flashcards: [
-      { front: "What is an exothermic reaction?", back: "A reaction that releases energy to the surroundings, causing a temperature rise. ΔH is negative." },
-      { front: "What is an endothermic reaction?", back: "A reaction that absorbs energy from the surroundings, causing a temperature fall. ΔH is positive." },
+      { front: "What is an exothermic reaction?", back: "A reaction that gives out heat energy to the surroundings, causing a temperature rise. ΔH is negative." },
+      { front: "What is an endothermic reaction?", back: "A reaction that takes in heat energy from the surroundings, causing a temperature fall. ΔH is positive." },
       { front: "Is bond breaking exothermic or endothermic?", back: "Endothermic — energy must be supplied to break bonds." },
       { front: "Is bond making exothermic or endothermic?", back: "Exothermic — energy is released when new bonds form." },
       { front: "What is the formula for ΔH using bond energies?", back: "ΔH = Σ(bonds broken) − Σ(bonds formed), in kJ mol⁻¹." },
@@ -536,15 +364,15 @@ export const chemEnergetics: Topic = {
       { front: "In q = mcΔT, which mass do you use for a combustion (burning) experiment?", back: "The mass of the WATER being heated — not the mass of fuel burned." },
       { front: "How do you calculate ΔH per mole of fuel from a calorimetry experiment?", back: "ΔH = energy (in kJ) ÷ number of moles of fuel. Find moles from mass ÷ Mr, then attach the sign (rise → negative)." },
       { front: "Why is an experimental combustion ΔH smaller in magnitude than the data-book value?", back: "Heat is lost to the surroundings and apparatus, and combustion may be incomplete, so less energy is measured." },
-      { front: "Name two ways to reduce heat loss in a calorimetry experiment.", back: "Insulate the container / use a lid, shield from draughts, keep the flame close to the can, and stir the solution (any two)." },
+      { front: "Name two ways to reduce heat loss in a calorimetry experiment.", back: "Insulate the container / use a lid, shield it from draughts, keep the flame close to the can (any two). Write 'less heat is lost': 4CH1 mark schemes reject 'prevents heat loss'." },
     ],
     keyTerms: [
-      { term: "Exothermic reaction", definition: "A reaction in which energy is transferred to the surroundings, causing the temperature of the surroundings to rise. ΔH is negative." },
-      { term: "Endothermic reaction", definition: "A reaction in which energy is absorbed from the surroundings, causing the temperature of the surroundings to fall. ΔH is positive." },
+      { term: "Exothermic reaction", definition: "A reaction in which heat energy is given out to the surroundings, so the temperature of the surroundings rises. ΔH is negative." },
+      { term: "Endothermic reaction", definition: "A reaction in which heat energy is taken in from the surroundings, so the temperature of the surroundings falls. ΔH is positive." },
       { term: "Enthalpy change (ΔH)", definition: "The heat energy change at constant pressure for a reaction; ΔH = H(products) − H(reactants), in kJ mol⁻¹." },
       { term: "Activation energy (Ea)", definition: "The minimum energy that colliding particles must have for a reaction to occur; shown as the height from the reactants energy level to the transition state peak on an energy level diagram." },
       { term: "Bond energy", definition: "The energy required to break one mole of a specific covalent bond in the gaseous state, measured in kJ mol⁻¹. Always a positive value." },
-      { term: "Energy level diagram", definition: "A diagram (also called a reaction pathway diagram) showing how the energy of the reacting system changes from reactants through a transition state to products, with Ea and ΔH labelled." },
+      { term: "Energy level diagram", definition: "A diagram showing the energy levels of the reactants and the products, with ΔH as the gap between them. With the curve, the peak (transition state) and Ea drawn in as well, it is called a reaction profile." },
       { term: "Transition state", definition: "The highest-energy point along the reaction pathway, represented by the peak of the energy level diagram." },
       { term: "Catalyst", definition: "A substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, without being used up or changing ΔH." },
       { term: "Thermal decomposition", definition: "A reaction in which a compound breaks down into simpler substances when heated; it is endothermic and requires continuous heat input." },
@@ -597,7 +425,7 @@ export const chemEnergetics: Topic = {
           "The activation energy decreases and ΔH decreases.",
           "The activation energy increases and ΔH is unchanged.",
           "The activation energy decreases and ΔH is unchanged.",
-          "Both the activation energy and ΔH decrease.",
+          "The activation energy is unchanged and ΔH decreases.",
         ],
         answerIndex: 2,
         explanation:
@@ -642,7 +470,7 @@ export const chemEnergetics: Topic = {
         ],
         answerIndex: 2,
         explanation:
-          "Requiring continuous heat input to proceed is a hallmark of an endothermic reaction. If heat is removed, an endothermic reaction stops because it cannot absorb the energy needed to form products.",
+          "This decomposition has to take in heat energy all the time it is happening, so it stops when the heating stops: it is endothermic. (Some endothermic changes, such as ammonium nitrate dissolving, need no heating at all.)",
         guideRef: "Common Examples and Applications",
         difficulty: "warmup",
       },
@@ -689,7 +517,7 @@ export const chemEnergetics: Topic = {
         markScheme: [
           "Exothermic (1)",
           "ΔH is negative / ΔH < 0 (1)",
-          "acid + alkali → salt + water / sulfuric acid + sodium hydroxide → sodium sulfate + water (1)",
+          "sulfuric acid + sodium hydroxide → sodium sulfate + water (1)",
         ],
         commonError:
           "Students often confuse ΔH sign with temperature change. Temperature RISES (surroundings gain energy) means energy was RELEASED → ΔH is NEGATIVE (not positive).",
@@ -731,7 +559,7 @@ export const chemEnergetics: Topic = {
           "For part (c), compare the position of products vs reactants.",
           "For part (d), think: does a catalyst change WHAT is reacting, or only HOW FAST?",
         ],
-        strategy: "read from the energy axis, not from zero, when calculating Ea",
+        strategy: "measure Ea from the reactants level, not from zero",
       },
       {
         id: "chem-energetics-qa-q03",
@@ -1132,7 +960,7 @@ export const chemEnergetics: Topic = {
           {
             id: "chem-energetics-bm2-08",
             question:
-              "Hydrogen burns: 2H₂(g) + O₂(g) → 2H₂O(g). Using H–H = 436, O=O = 498, O–H = 464 kJ mol⁻¹, what is ΔH?",
+              "Hydrogen burns: 2H₂(g) + O₂(g) → 2H₂O(g). Using H–H = 436, O=O = 498, O–H = 464 kJ mol⁻¹, what is ΔH for the equation as written?",
             options: [
               "−486 kJ mol⁻¹",
               "+486 kJ mol⁻¹",
@@ -1141,7 +969,7 @@ export const chemEnergetics: Topic = {
             ],
             answerIndex: 0,
             explanation:
-              "Bonds broken: 2 × H–H (2 × 436 = 872) + 1 × O=O (498) = 1370 kJ. Bonds made: 2H₂O has 4 O–H bonds = 4 × 464 = 1856 kJ. ΔH = 1370 − 1856 = −486 kJ mol⁻¹ (exothermic).",
+              "Bonds broken: 2 × H–H (2 × 436 = 872) + 1 × O=O (498) = 1370 kJ. Bonds made: 2H₂O has 4 O–H bonds = 4 × 464 = 1856 kJ. ΔH = 1370 − 1856 = −486 kJ mol⁻¹ (exothermic). −243 kJ mol⁻¹ would be the value for burning just 1 mol of H₂.",
             guideRef: "Calculating ΔH from Bond Energies",
             difficulty: "challenge",
             hints: [
@@ -1384,7 +1212,7 @@ export const chemEnergetics: Topic = {
             ],
             answerIndex: 2,
             explanation:
-              "Ea is the height from the reactants level up to the peak; ΔH is the vertical difference between reactants and products levels. They are independent quantities.",
+              "Ea is the height from the reactants level up to the peak; ΔH is the vertical difference between reactants and products levels. They are two different quantities.",
             guideRef: "Energy Level Diagrams",
             difficulty: "core",
             hints: [
@@ -1635,16 +1463,16 @@ export const chemEnergetics: Topic = {
               "(b) Endothermic reaction. [2]",
             marks: 4,
             modelAnswer:
-              "(a) A reaction that transfers/releases energy to the surroundings, so the temperature of the surroundings rises (ΔH negative).\n" +
-              "(b) A reaction that takes in/absorbs energy from the surroundings, so the temperature of the surroundings falls (ΔH positive).",
+              "(a) A reaction that gives out heat energy to the surroundings, so the temperature of the surroundings rises (ΔH negative).\n" +
+              "(b) A reaction that takes in heat energy from the surroundings, so the temperature of the surroundings falls (ΔH positive).",
             markScheme: [
-              "Exothermic: energy released / transferred to surroundings (1)",
+              "Exothermic: gives out heat energy / energy released / transferred to surroundings (1)",
               "Exothermic: temperature of surroundings rises / ΔH negative (1)",
-              "Endothermic: energy taken in / absorbed from surroundings (1)",
+              "Endothermic: takes in heat energy / energy absorbed / taken in from surroundings (1)",
               "Endothermic: temperature of surroundings falls / ΔH positive (1)",
             ],
             commonError:
-              "Vague answers such as 'gives out heat' without saying TO the surroundings, or muddling which way energy flows.",
+              "Muddling which way the energy flows, or writing only 'it gets hot' without saying that heat energy is given out (or taken in).",
             guideRef: "Exothermic and Endothermic Reactions",
             difficulty: "warmup",
           },
@@ -1693,14 +1521,14 @@ export const chemEnergetics: Topic = {
               "(c) ΔH is positive.\n" +
               "(d) The reaction absorbs/takes in energy from the surroundings (the solution). As the surroundings lose energy, their temperature falls.",
             markScheme: [
-              "Temperature change = 7 °C fall / −7 °C (1)",
+              "Temperature change = 7 °C / −7 °C / a fall of 7 °C (1)",
               "Endothermic (1)",
               "ΔH positive (1)",
               "Energy absorbed / taken in from surroundings (1)",
               "Surroundings lose energy so temperature falls (1)",
             ],
             commonError:
-              "Forgetting to state the direction of the change (a fall) or giving ΔH the wrong sign for an endothermic reaction.",
+              "Giving ΔH a negative sign because the temperature went down. A fall means heat energy was taken in, so ΔH is positive.",
             guideRef: "Interpreting Energy Changes from Evidence",
             difficulty: "core",
             hints: [
@@ -1948,7 +1776,7 @@ export const chemEnergetics: Topic = {
               "(c) ΔH is unchanged.\n" +
               "(d) ΔH depends only on the energy levels of the reactants and products. A catalyst provides an alternative pathway (lower peak) but does not change the reactants or products, so their energy levels — and so ΔH — stay the same.",
             markScheme: [
-              "Catalyst speeds up reaction / not used up (1)",
+              "Speeds up a reaction without being used up / increases the rate but is chemically unchanged at the end (1)",
               "Lowers / decreases activation energy (1)",
               "ΔH unchanged (1)",
               "ΔH depends only on reactant and product energy levels (1)",
@@ -2014,9 +1842,9 @@ export const chemEnergetics: Topic = {
             modelAnswer:
               "Activation energy is the minimum energy needed to start the reaction; on the profile it is the height from the reactants level up to the peak. ΔH is the overall energy change of the reaction; on the profile it is the difference between the reactants and products energy levels. Ea is about the pathway/barrier, while ΔH is about the start and end points.",
             markScheme: [
-              "Ea = minimum energy to start / from reactants to peak (1)",
-              "ΔH = overall energy change / difference between reactants and products (1)",
-              "Ea is about the barrier/pathway; ΔH is about start and end (1)",
+              "Ea = the minimum energy needed to start the reaction / for particles to react (1)",
+              "On the profile, Ea goes from the reactants level up to the peak (1)",
+              "ΔH = the overall energy change / the difference between the reactants and products levels (1)",
             ],
             commonError:
               "Treating Ea and ΔH as the same thing, or measuring both from the same point incorrectly.",
@@ -2066,7 +1894,7 @@ export const chemEnergetics: Topic = {
               "Peak at +40 kJ mol⁻¹ (1)",
               "Products at −110 kJ mol⁻¹ (1)",
               "Curve rises from 0 to +40 then falls to −110 (1)",
-              "Products below reactants → exothermic (1)",
+              "Products level is below the reactants level (1)",
             ],
             commonError:
               "Placing the products above the reactants for an exothermic reaction, or adding Ea and ΔH together.",
@@ -2076,7 +1904,7 @@ export const chemEnergetics: Topic = {
               "Peak = reactants level + Ea.",
               "Products = reactants level + ΔH.",
               "ΔH is negative, so the products are below the start.",
-              "Ea and ΔH are independent — don't combine them.",
+              "Ea and ΔH are separate measurements — don't add them together.",
             ],
             solutions: [
               {
@@ -2100,7 +1928,7 @@ export const chemEnergetics: Topic = {
             markScheme: [
               "Particles gain more kinetic energy / move faster (1)",
               "Greater proportion of particles have energy ≥ Ea (1)",
-              "More successful collisions / faster rate (1)",
+              "More successful collisions per second / more frequent successful collisions (1)",
             ],
             commonError:
               "Saying heating lowers the activation energy — it does not; heating raises the energy of the particles.",
@@ -2153,7 +1981,7 @@ export const chemEnergetics: Topic = {
           {
             id: "chem-energetics-bq2-10",
             question:
-              "State two things shown by a reaction pathway (energy level) diagram and one thing it does NOT tell you. [3]",
+              "State two things shown by a reaction profile (energy level diagram) and one thing it does NOT tell you. [3]",
             marks: 3,
             modelAnswer:
               "It shows the activation energy (height from reactants to the peak) and whether the reaction is exothermic or endothermic (from the relative heights of reactants and products / the value of ΔH). It does not tell you the rate of the reaction or how long it will take.",
@@ -2188,8 +2016,8 @@ export const chemEnergetics: Topic = {
             markScheme: [
               "Bond breaking endothermic (1)",
               "Bond making exothermic (1)",
-              "Energy to break one mole of a bond / in the gaseous state (1)",
-              "Units kJ mol⁻¹ (1)",
+              "Energy needed to break a particular bond (1)",
+              "One mole of that bond / in the gaseous state / per mole / kJ mol⁻¹ (1)",
             ],
             commonError:
               "Reversing the two: bond breaking takes energy IN (endothermic); bond making gives energy OUT (exothermic).",
@@ -2282,9 +2110,9 @@ export const chemEnergetics: Topic = {
             modelAnswer:
               "Breaking the bonds in the reactants absorbs energy and making the bonds in the products releases energy. In an exothermic reaction, more energy is released when the new bonds form than is absorbed breaking the old bonds, so there is a net release of energy to the surroundings and ΔH is negative.",
             markScheme: [
-              "Bond breaking absorbs energy / bond making releases energy (1)",
-              "Energy released making bonds > energy absorbed breaking bonds (1)",
-              "Net energy released / ΔH negative (1)",
+              "Energy taken in / absorbed to break bonds (1)",
+              "Energy given out / released when bonds are made (1)",
+              "More energy is released making bonds than is absorbed breaking bonds (1)",
             ],
             commonError:
               "Saying 'bonds give out energy' without distinguishing breaking (in) from making (out).",
@@ -2342,20 +2170,13 @@ export const chemEnergetics: Topic = {
               "Bond energies (kJ mol⁻¹): N≡N = 945, H–H = 436, N–H = 391.\n\n" +
               "(a) State the number and type of each bond broken. [2]\n" +
               "(b) State the number of N–H bonds made. [1]\n" +
-              "(c) Calculate ΔH, showing your working, and state the type of reaction. [3]",
-            marks: 6,
+              "(c) Calculate ΔH, showing your working, and state the type of reaction. [4]",
+            marks: 7,
             modelAnswer:
               "(a) 1 × N≡N and 3 × H–H bonds are broken.\n" +
               "(b) 6 × N–H bonds are made (2 NH₃ × 3 N–H).\n" +
               "(c) Bonds broken = 945 + (3 × 436) = 945 + 1308 = 2253 kJ. Bonds made = 6 × 391 = 2346 kJ. ΔH = 2253 − 2346 = −93 kJ mol⁻¹; exothermic.",
-            markScheme: [
-              "1 × N≡N broken (1)",
-              "3 × H–H broken (1)",
-              "6 × N–H made (1)",
-              "Bonds broken = 945 + 1308 = 2253 kJ (1)",
-              "Bonds made = 2346 kJ; ΔH = 2253 − 2346 = −93 kJ mol⁻¹ (1)",
-              "Exothermic (1)",
-            ],
+            markScheme: ["1 × N≡N broken (1)","3 × H–H broken (1)","6 × N–H made (1)","Bonds broken = 945 + 1308 = 2253 kJ (1)","Bonds made = 6 × 391 = 2346 kJ (1)","ΔH = 2253 − 2346 = −93 kJ mol⁻¹ (1)","Exothermic (1)"],
             commonError:
               "Forgetting the factor of 2 for the N–H bonds: 2NH₃ has 6 N–H bonds, not 3.",
             guideRef: "Calculating ΔH from Bond Energies",
@@ -2392,7 +2213,7 @@ export const chemEnergetics: Topic = {
               "Same bond has slightly different energy in different molecules (1)",
               "Average taken over many compounds (1)",
               "Real bonds differ from the average values (1)",
-              "So calculated ΔH is approximate / differs from experiment (1)",
+              "So the calculated ΔH is only approximate / bond energies apply only to gases / heat is lost in the experiment (1)",
             ],
             commonError:
               "Concluding the method is 'wrong' — it is approximate, not incorrect.",
@@ -2425,7 +2246,7 @@ export const chemEnergetics: Topic = {
               "Exothermic (1)",
             ],
             commonError:
-              "Including all four C–H bonds of methane — only the one C–H bond that is replaced changes.",
+              "Breaking all four C–H bonds of methane but not counting the three that re-form in CH₃Cl. Count only the bonds that change, or every bond on both sides: both ways give −115.",
             guideRef: "Calculating ΔH from Bond Energies",
             difficulty: "challenge",
             hints: [
@@ -2595,9 +2416,9 @@ export const chemEnergetics: Topic = {
               "(b) Energy per mole = 7.56 ÷ 0.0217 = 348 kJ mol⁻¹ (≈ 350 kJ mol⁻¹).\n" +
               "(c) Heat is lost to the surroundings/apparatus (not all the energy reaches the water), and combustion may be incomplete, so the measured value is too low.",
             markScheme: [
-              "moles = 1.0 ÷ 46 = 0.0217 mol (1)",
-              "Energy per mole = 7.56 ÷ 0.0217 (1)",
-              "= 348 / ≈ 350 kJ mol⁻¹ (1)",
+              "moles = 1.0 ÷ 46 = 0.0217 mol / 0.022 mol (1)",
+              "Energy per mole = 7.56 ÷ number of moles (1)",
+              "= 348 / ≈ 350 / 344 kJ mol⁻¹ (1)",
               "Heat loss to surroundings / incomplete combustion (1)",
             ],
             commonError:
@@ -2693,7 +2514,7 @@ export const chemEnergetics: Topic = {
             question:
               "Compare a reaction with and without a catalyst.\n\n" +
               "(a) State two quantities that are the SAME with and without the catalyst. [2]\n" +
-              "(b) State the one quantity that is DIFFERENT, and how it changes. [1]\n" +
+              "(b) State the one quantity on the reaction profile that is DIFFERENT, and how it changes. [1]\n" +
               "(c) Explain why a catalyst increases the rate of reaction. [2]",
             marks: 5,
             modelAnswer:
@@ -2705,7 +2526,7 @@ export const chemEnergetics: Topic = {
               "Energy levels of reactants and products unchanged (1)",
               "Activation energy is lowered (1)",
               "Lower Ea → more particles have energy ≥ Ea (1)",
-              "More successful collisions / faster rate (1)",
+              "More successful collisions per second / more frequent successful collisions (1)",
             ],
             commonError:
               "Saying a catalyst changes ΔH, or not linking lower Ea to more successful collisions.",
@@ -2722,7 +2543,7 @@ export const chemEnergetics: Topic = {
             question:
               "Hydrogen is promoted as a clean fuel: 2H₂ + O₂ → 2H₂O.\n\n" +
               "(a) Explain, using bond breaking and bond making, why burning hydrogen is exothermic. [3]\n" +
-              "(b) State one reason, in terms of energetics or products, why hydrogen is considered a clean fuel. [1]",
+              "(b) State one reason, in terms of its products, why hydrogen is considered a clean fuel. [1]",
             marks: 4,
             modelAnswer:
               "(a) Energy is absorbed breaking the H–H and O=O bonds, and energy is released making the O–H bonds in water. More energy is released making the O–H bonds than is absorbed breaking the reactant bonds, so there is a net release of energy — the reaction is exothermic.\n" +
@@ -2827,7 +2648,7 @@ export const chemEnergetics: Topic = {
               "Exothermic (1)",
             ],
             commonError:
-              "Counting bonds that do not change (e.g. the C–H bonds already present in ethene); only the bonds listed as breaking/forming should be used.",
+              "Counting unchanged bonds (e.g. the four C–H bonds already in ethene) on one side only. Leave them out, or count them on both sides: both ways give −42.",
             guideRef: "Calculating ΔH from Bond Energies",
             difficulty: "challenge",
             hints: [

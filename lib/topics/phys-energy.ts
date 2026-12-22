@@ -9,7 +9,7 @@ export const physEnergy: Topic = {
   icon: "⚡",
   blurb: "Energy stores, transfers, work, power, efficiency, Sankey diagrams and energy resources.",
   intro:
-    "Energy is the capacity to do work — it cannot be created or destroyed, only transferred between stores. " +
+    "Energy is what allows things to happen, such as work, heating and radiation — it cannot be created or destroyed, only transferred between stores. " +
     "In this topic you will master the key formulae (Ek, GPE, W, P, efficiency), read and draw Sankey diagrams, " +
     "and evaluate the full range of energy resources that power modern society.",
 
@@ -24,20 +24,20 @@ export const physEnergy: Topic = {
         "- **Chemical** — energy stored in bonds (food, fuel, batteries)\n" +
         "- **Elastic/strain** — energy stored in a stretched or compressed object\n" +
         "- **Nuclear** — energy stored in the nucleus of an atom\n" +
-        "- **Internal (thermal)** — total kinetic and potential energy of the particles in a substance\n" +
+        "- **Internal (thermal)** — total kinetic and potential energy of the particles in a substance (4PH1 papers call it the *thermal* store)\n" +
         "- **Electrostatic** — energy stored between charged objects (charges in an electric field)\n" +
         "- **Magnetic** — energy stored between magnets, or between a magnet and a magnetic material, in a magnetic field\n\n" +
-        "Energy is **transferred** from one store to another by four mechanisms:\n\n" +
+        "Energy is **transferred** from one store to another in four ways. 4PH1 papers call them *mechanically*, *electrically*, *by heating* and *by radiation*:\n\n" +
         "- **Mechanical work** — a force acting over a distance\n" +
         "- **Electrical working** — charge flowing through a potential difference\n" +
         "- **Heating** — energy flowing from a hot region to a cooler one\n" +
-        "- **Waves** — including electromagnetic (light, infrared) and sound waves\n\n" +
+        "- **Radiation** — light and other electromagnetic waves (such as infrared), and sound\n\n" +
         "When you switch on a torch, chemical energy (battery) is transferred electrically to the bulb, " +
-        "which then radiates light energy (waves) and dissipates heat energy (heating).",
+        "which then transfers energy usefully by radiation (light) and wastes some by heating the surroundings.",
       keyPoints: [
         "There are 8 key energy stores: kinetic, GPE, chemical, elastic, nuclear, internal (thermal), electrostatic, magnetic.",
-        "Energy is transferred by: mechanical work, electrical working, heating, and waves.",
-        "No energy store is ever 'used up' — energy is always transferred, never destroyed.",
+        "Energy is transferred mechanically, electrically, by heating, or by radiation (light and sound).",
+        "Energy is never 'used up'. A store can empty (a battery runs down), but its energy has been transferred to other stores, never destroyed.",
         "Dissipation means energy spreads into the surroundings as less useful thermal energy.",
         "Identifying the store → transfer → store chain is the first step in any energy problem.",
       ],
@@ -55,32 +55,7 @@ export const physEnergy: Topic = {
         {
           caption: "Energy transfer chain: spring → ball → height",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy transfer chain showing spring elastic store transferring to kinetic store of a ball, then to gravitational potential store at height">' +
-            '<rect width="320" height="200" fill="#0f172a"/>' +
-            // Spring box
-            '<rect x="10" y="75" width="80" height="50" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>' +
-            '<text x="50" y="96" text-anchor="middle" font-size="9" fill="#a78bfa" font-family="sans-serif">Elastic</text>' +
-            '<text x="50" y="110" text-anchor="middle" font-size="9" fill="#a78bfa" font-family="sans-serif">Store</text>' +
-            // Arrow 1
-            '<line x1="92" y1="100" x2="118" y2="100" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>' +
-            '<text x="105" y="94" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Work</text>' +
-            // Kinetic box
-            '<rect x="120" y="75" width="80" height="50" rx="6" fill="#1e293b" stroke="#34d399" stroke-width="2"/>' +
-            '<text x="160" y="96" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">Kinetic</text>' +
-            '<text x="160" y="110" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">Store</text>' +
-            // Arrow 2
-            '<line x1="202" y1="100" x2="228" y2="100" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>' +
-            '<text x="215" y="94" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Work</text>' +
-            // GPE box
-            '<rect x="230" y="75" width="80" height="50" rx="6" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>' +
-            '<text x="270" y="96" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">GPE</text>' +
-            '<text x="270" y="110" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">Store</text>' +
-            // Labels
-            '<text x="160" y="165" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Ball rises: Ek decreases, GPE increases</text>' +
-            // Arrow marker
-            '<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">' +
-            '<path d="M0,0 L6,3 L0,6 Z" fill="#38bdf8"/></marker></defs>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy transfer chain showing spring elastic store transferring to kinetic store of a ball, then to gravitational potential store at height"><rect width="320" height="200" fill="#0f172a"/><rect x="10" y="75" width="80" height="50" rx="6" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/><text x="50" y="96" text-anchor="middle" font-size="9" fill="#a78bfa" font-family="sans-serif">Elastic</text><text x="50" y="110" text-anchor="middle" font-size="9" fill="#a78bfa" font-family="sans-serif">Store</text><line x1="92" y1="102" x2="112" y2="102" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/><text x="105" y="91" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Work</text><rect x="120" y="75" width="80" height="50" rx="6" fill="#1e293b" stroke="#34d399" stroke-width="2"/><text x="160" y="96" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">Kinetic</text><text x="160" y="110" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">Store</text><line x1="202" y1="102" x2="222" y2="102" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/><text x="215" y="91" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Work</text><rect x="230" y="75" width="80" height="50" rx="6" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/><text x="270" y="96" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">GPE</text><text x="270" y="110" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">Store</text><text x="160" y="165" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Ball rises: Ek decreases, GPE increases</text><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#38bdf8"/></marker></defs></svg>',
         },
       ],
       strategies: ["List all stores at each stage", "Follow the transfer mechanism between stages"],
@@ -130,36 +105,7 @@ export const physEnergy: Topic = {
         {
           caption: "Pendulum energy exchange: GPE ↔ Kinetic",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pendulum diagram showing GPE at top positions converting to kinetic energy at the bottom">' +
-            '<rect width="320" height="200" fill="#0f172a"/>' +
-            // Pivot
-            '<circle cx="160" cy="20" r="6" fill="#b7bce0"/>' +
-            '<text x="170" y="25" font-size="9" fill="#b7bce0" font-family="sans-serif">Pivot</text>' +
-            // Left string + bob (high GPE, low KE)
-            '<line x1="160" y1="20" x2="80" y2="120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,2"/>' +
-            '<circle cx="80" cy="120" r="12" fill="#a78bfa" stroke="#7c3aed" stroke-width="2"/>' +
-            '<text x="16" y="112" font-size="8" fill="#a78bfa" font-family="sans-serif">Max GPE</text>' +
-            '<text x="16" y="123" font-size="8" fill="#a78bfa" font-family="sans-serif">Ek = 0</text>' +
-            // Right string + bob (high GPE, low KE)
-            '<line x1="160" y1="20" x2="240" y2="120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,2"/>' +
-            '<circle cx="240" cy="120" r="12" fill="#a78bfa" stroke="#7c3aed" stroke-width="2"/>' +
-            '<text x="252" y="112" font-size="8" fill="#a78bfa" font-family="sans-serif">Max GPE</text>' +
-            '<text x="252" y="123" font-size="8" fill="#a78bfa" font-family="sans-serif">Ek = 0</text>' +
-            // Centre string + bob (zero GPE, max KE)
-            '<line x1="160" y1="20" x2="160" y2="155" stroke="#38bdf8" stroke-width="2"/>' +
-            '<circle cx="160" cy="167" r="12" fill="#34d399" stroke="#059669" stroke-width="2"/>' +
-            '<text x="172" y="162" font-size="8" fill="#34d399" font-family="sans-serif">Max Ek</text>' +
-            '<text x="172" y="173" font-size="8" fill="#34d399" font-family="sans-serif">GPE = 0</text>' +
-            // Height arrow
-            '<line x1="60" y1="120" x2="60" y2="167" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#parr)" marker-start="url(#parr2)"/>' +
-            '<text x="30" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif">h</text>' +
-            // Arrow markers
-            '<defs>' +
-            '<marker id="parr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker>' +
-            '<marker id="parr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker>' +
-            '</defs>' +
-            '<text x="160" y="195" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Total energy = GPE + Ek = constant</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pendulum diagram showing GPE at top positions converting to kinetic energy at the bottom"><rect width="320" height="200" fill="#0f172a"/><circle cx="160" cy="20" r="6" fill="#b7bce0"/><text x="170" y="25" font-size="9" fill="#b7bce0" font-family="sans-serif">Pivot</text><line x1="160" y1="20" x2="80" y2="120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,2"/><circle cx="80" cy="120" r="12" fill="#a78bfa" stroke="#7c3aed" stroke-width="2"/><text x="16" y="112" font-size="8" fill="#a78bfa" font-family="sans-serif">Max GPE</text><text x="16" y="123" font-size="8" fill="#a78bfa" font-family="sans-serif">Ek = 0</text><line x1="160" y1="20" x2="240" y2="120" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,2"/><circle cx="240" cy="120" r="12" fill="#a78bfa" stroke="#7c3aed" stroke-width="2"/><text x="258" y="112" font-size="8" fill="#a78bfa" font-family="sans-serif">Max GPE</text><text x="258" y="123" font-size="8" fill="#a78bfa" font-family="sans-serif">Ek = 0</text><line x1="160" y1="20" x2="160" y2="136" stroke="#38bdf8" stroke-width="2"/><line x1="56" y1="148" x2="147" y2="148" stroke="#fbbf24" stroke-width="0.8" stroke-dasharray="3,2"/><circle cx="160" cy="148" r="12" fill="#34d399" stroke="#059669" stroke-width="2"/><text x="178" y="146" font-size="8" fill="#34d399" font-family="sans-serif">Max Ek</text><text x="178" y="157" font-size="8" fill="#34d399" font-family="sans-serif">GPE = 0</text><line x1="60" y1="124.5" x2="60" y2="143.5" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#parr)" marker-start="url(#parr2)"/><text x="46" y="138" font-size="8" fill="#fbbf24" font-family="sans-serif">h</text><defs><marker id="parr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker><marker id="parr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs><text x="160" y="195" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Total energy = GPE + Ek = constant</text></svg>',
         },
       ],
       thinkDeeper:
@@ -182,10 +128,10 @@ export const physEnergy: Topic = {
         "perpendicular (e.g. a satellite in circular orbit), no work is done.\n\n" +
         "**Power** is the rate of energy transfer:\n\n" +
         "`P = W / t = E / t`\n\n" +
-        "Unit: watt (W), where 1 W = 1 J/s. Also useful: `P = Fv` when force and velocity are constant.\n\n" +
+        "Unit: watt (W), where 1 W = 1 J/s. Also useful: `P = Fv` when force and velocity are constant (not on the 4PH1 equation list, but it follows from W = Fd and P = W/t).\n\n" +
         "**Efficiency** measures how much of the input energy is usefully used:\n\n" +
         "`efficiency = (useful energy output / total energy input) × 100%`\n\n" +
-        "Or equivalently:\n\n" +
+        "The 4PH1 equation list writes *total energy output* on the bottom. The value is the same, because energy is conserved (total output = total input).\n\nUsing power instead:\n\n" +
         "`efficiency = (useful power output / total power input) × 100%`\n\n" +
         "Efficiency is always between 0 % and 100 %. It can never exceed 100 % — that would violate " +
         "conservation of energy.\n\n" +
@@ -206,32 +152,14 @@ export const physEnergy: Topic = {
         idea:
           "Useful output = GPE gained = mgh = 50 × 10 × 8 = 4000 J. " +
           "Efficiency = (4000 / 5000) × 100% = **80%**. " +
-          "The guess depends on intuition about motor losses — the actual 80% tells us very little energy " +
+          "The guess depends on intuition about motor losses — the actual 80% tells us only a fifth of the energy " +
           "is wasted, which is typical of a well-designed electric motor.",
       },
       diagrams: [
         {
           caption: "Sankey diagram: motor with 80% efficiency",
           svg:
-            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sankey diagram for a motor showing 5000 J input, 4000 J useful mechanical output and 1000 J wasted as heat">' +
-            '<rect width="320" height="200" fill="#0f172a"/>' +
-            // Input arrow (full width = 100 J ~ 80px tall, centred at y=100)
-            '<rect x="10" y="60" width="100" height="80" rx="4" fill="#38bdf8" opacity="0.85"/>' +
-            '<text x="60" y="97" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="bold" font-family="sans-serif">Input</text>' +
-            '<text x="60" y="111" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="bold" font-family="sans-serif">5000 J</text>' +
-            // Arrow body
-            '<rect x="110" y="60" width="60" height="80" fill="#38bdf8" opacity="0.7"/>' +
-            // Useful output arrow (80% = 64px tall, top-aligned)
-            '<rect x="170" y="60" width="100" height="64" rx="4" fill="#34d399" opacity="0.9"/>' +
-            '<text x="220" y="87" text-anchor="middle" font-size="9" fill="#0f172a" font-weight="bold" font-family="sans-serif">Useful GPE</text>' +
-            '<text x="220" y="100" text-anchor="middle" font-size="9" fill="#0f172a" font-weight="bold" font-family="sans-serif">4000 J (80%)</text>' +
-            // Wasted heat arrow (20% = 16px tall, drops below)
-            '<rect x="170" y="124" width="80" height="16" rx="3" fill="#fb7185" opacity="0.85"/>' +
-            '<path d="M250,132 L270,149 L170,149 L170,140 L250,140 Z" fill="#fb7185" opacity="0.6"/>' +
-            '<text x="220" y="163" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">Wasted heat 1000 J (20%)</text>' +
-            // Labels
-            '<text x="160" y="188" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Arrow width proportional to energy</text>' +
-            '</svg>',
+            '<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sankey diagram for a motor showing 5000 J input, 4000 J useful mechanical output and 1000 J wasted as heat"><rect width="320" height="200" fill="#0f172a"/><path d="M10,40 H170 V120 H10 Z" fill="#38bdf8" opacity="0.85"/><text x="80" y="77" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="bold" font-family="sans-serif">Input</text><text x="80" y="91" text-anchor="middle" font-size="10" fill="#0f172a" font-weight="bold" font-family="sans-serif">5000 J</text><path d="M170,40 H270 V32 L306,72 L270,112 V104 H170 Z" fill="#34d399" opacity="0.9"/><text x="226" y="69" text-anchor="middle" font-size="9" fill="#0f172a" font-weight="bold" font-family="sans-serif">Useful GPE</text><text x="226" y="82" text-anchor="middle" font-size="9" fill="#0f172a" font-weight="bold" font-family="sans-serif">4000 J (80%)</text><path d="M170,104 H190 Q206,104 206,120 V148 H214 L198,166 L182,148 H190 V120 H170 Z" fill="#fb7185" opacity="0.9"/><text x="222" y="140" font-size="9" fill="#fb7185" font-family="sans-serif">Wasted heat</text><text x="222" y="153" font-size="9" fill="#fb7185" font-family="sans-serif">1000 J (20%)</text><text x="160" y="188" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Arrow width proportional to energy</text></svg>',
         },
       ],
       strategies: ["Write the efficiency formula first, then identify useful and total values", "Check units — W/t gives watts, Fd gives joules"],
@@ -304,8 +232,8 @@ export const physEnergy: Topic = {
         "risk of accidents, public opposition.",
       keyPoints: [
         "Fossil fuels and nuclear fuel are non-renewable; they will eventually run out.",
-        "Electricity generation: fuel → heat → steam → turbine → generator (all power stations use this chain).",
-        "Nuclear uses fission (not combustion); produces no CO₂ but generates radioactive waste.",
+        "Electricity generation: fuel → heat → steam → turbine → generator (fossil-fuel and nuclear power stations use this chain; wind, wave, tidal and hydroelectric turn the turbine directly, without steam).",
+        "Nuclear uses fission (not combustion); produces no CO₂ while generating, but makes radioactive waste.",
         "Fossil fuels release CO₂ (greenhouse gas) contributing to global warming.",
         "Reliability advantage of both: output does not depend on weather or time of day.",
       ],
@@ -316,26 +244,26 @@ export const physEnergy: Topic = {
     {
       heading: "Renewable Energy Resources",
       body:
-        "Renewable resources are naturally replenished and produce little or no CO₂ during operation.\n\n" +
+        "Renewable resources are naturally replenished, and most produce little or no CO₂ during operation (burning biofuel is the exception).\n\n" +
         "**Solar:** Photovoltaic cells convert light → electricity directly; solar thermal panels heat water. " +
         "Advantage: no fuel cost, low maintenance. Disadvantage: only works in daylight, needs storage.\n\n" +
         "**Wind:** Wind drives turbines → generators. Advantage: no fuel cost. Disadvantage: unreliable, noisy, visual impact.\n\n" +
-        "**Hydroelectric:** Water stored in a reservoir falls through turbines. Advantage: very reliable, can respond quickly to demand, no emissions. " +
+        "**Hydroelectric:** Water stored in a reservoir falls through turbines. Advantage: very reliable, can respond quickly to demand, no CO₂ from burning fuel. " +
         "Disadvantage: requires suitable geography, large land flooding.\n\n" +
         "**Geothermal:** Hot underground rocks heat water → steam → turbines. Reliable. Limited to geologically active regions.\n\n" +
-        "**Tidal:** Tidal barrage or turbines harness tidal flow. Reliable (tides are predictable), but high construction cost.\n\n" +
+        "**Tidal:** Tidal barrage or turbines harness tidal flow. Reliable (tides are predictable). Disadvantages: can harm wildlife habitats, output varies with the tide, few suitable sites, high construction cost.\n\n" +
         "**Wave:** Floating devices convert wave motion → electricity. Variable output.\n\n" +
         "**Biofuel:** Burning biological material (wood, plant oils, biogas). Arguably carbon-neutral if replanted. " +
-        "Disadvantage: land use, can produce CO₂ during combustion.\n\n" +
+        "Disadvantage: land use, and burning it does release CO₂.\n\n" +
         "**The Sun as ultimate source:** Most renewables (solar, wind, wave, hydroelectric) depend ultimately on " +
         "solar radiation. The Sun drives the water cycle (enabling hydroelectric), heats the atmosphere " +
         "(creating wind), and drives photosynthesis (biofuels). Tidal energy is an exception — it comes " +
-        "from the gravitational pull of the Moon and rotational energy of the Earth.",
+        "from the gravitational pull of the Moon and rotational energy of the Earth. Geothermal energy is another exception: it comes from hot rocks inside the Earth.",
       keyPoints: [
         "Renewables include: solar, wind, hydroelectric, geothermal, tidal, wave, biofuel.",
         "Most renewables (solar, wind, wave, hydro, biofuel) trace back to the Sun as the original energy source.",
-        "Tidal energy comes from the Moon's gravity and Earth's rotation — NOT from the Sun.",
-        "Hydroelectric is the most reliable renewable — not weather-dependent once water is stored.",
+        "Tidal energy comes from the Moon's gravity and Earth's rotation, and geothermal energy from heat inside the Earth — NOT from sunlight.",
+        "Geothermal and hydroelectric (once water is stored) are among the most reliable renewables — output does not depend on the day's weather.",
         "Intermittency (wind, solar, wave) is a major disadvantage requiring energy storage solutions.",
       ],
       diagrams: [
@@ -365,7 +293,7 @@ export const physEnergy: Topic = {
             '<text x="186" y="132" font-size="9" fill="#b7bce0" font-family="sans-serif">Biofuel</text>' +
             '<line x1="186" y1="144" x2="302" y2="144" stroke="#334155" stroke-width="1"/>' +
             '<text x="186" y="160" font-size="8" fill="#34d399" font-family="sans-serif">+ Low CO2, replenishable</text>' +
-            '<text x="186" y="175" font-size="8" fill="#34d399" font-family="sans-serif">- Intermittent, costly</text>' +
+            '<text x="186" y="175" font-size="8" fill="#34d399" font-family="sans-serif">- Some intermittent, costly</text>' +
             '</svg>',
         },
       ],
@@ -373,7 +301,7 @@ export const physEnergy: Topic = {
         "Biofuel combustion releases CO₂ like fossil fuels. Why is biofuel described as 'carbon neutral'? " +
         "Is that description always accurate, or does it depend on how the biofuel is produced and managed? " +
         "Think about the full lifecycle of the carbon atoms involved.",
-      strategies: ["Group renewables by source: Sun-derived vs tidal (Moon/Earth)", "Learn one advantage AND one disadvantage for each resource"],
+      strategies: ["Group renewables by source: Sun-derived, tidal (Moon/Earth) or geothermal (heat inside the Earth)", "Learn one advantage AND one disadvantage for each resource (not just cost: 4PH1 mark schemes usually ignore it)"],
     },
 
     // ─── SECTION 6 ───────────────────────────────────────────────────────────
@@ -391,7 +319,7 @@ export const physEnergy: Topic = {
         "**Overall efficiency** of electricity generation and transmission to the consumer involves " +
         "multiplying stage efficiencies:\n\n" +
         "Overall η = η₁ × η₂ × η₃\n\n" +
-        "For example: generator efficiency 40%, transformer efficiency 98%, transmission efficiency 97%:\n\n" +
+        "For example: power station efficiency 40%, transformer efficiency 98%, transmission efficiency 97%:\n\n" +
         "Overall = 0.40 × 0.98 × 0.97 ≈ 0.38 = **38%**\n\n" +
         "**Reducing waste:** Combined heat and power (CHP) plants use the 'waste' heat for local heating, " +
         "boosting overall useful efficiency to 70–80%.",
@@ -405,7 +333,7 @@ export const physEnergy: Topic = {
       strategies: ["Convert % to decimal before multiplying efficiencies", "Check: overall efficiency must be LESS than each individual stage"],
       whyItWorks:
         "Each stage passes on only its efficient fraction: if stage 1 wastes 60%, only 40% enters stage 2. " +
-        "Stage 2 then takes 40% of that 40%, and so on. Multiplying decimals captures this cascading loss correctly.",
+        "Stage 2 then passes on its own fraction of that 40% (98% of it in the example above), and so on. Multiplying decimals captures this cascading loss correctly.",
     },
   ],
 
@@ -413,7 +341,7 @@ export const physEnergy: Topic = {
   learn: {
     keyFacts: [
       "The 8 energy stores: kinetic, gravitational potential, chemical, elastic (strain), nuclear, internal (thermal), electrostatic, magnetic.",
-      "Energy transfer mechanisms: mechanical work, electrical working, heating, waves.",
+      "Energy transfers (4PH1 wording): mechanically, electrically, by heating, by radiation (light and sound).",
       "Conservation of energy: energy cannot be created or destroyed, only transferred.",
       "Ek = ½mv² (kinetic energy in joules; m in kg, v in m/s).",
       "ΔGPE = mgΔh (g = 10 N/kg at IGCSE; h in metres).",
@@ -421,7 +349,7 @@ export const physEnergy: Topic = {
       "P = W/t = E/t (power in watts; 1 W = 1 J/s); also P = Fv.",
       "Efficiency = useful energy out / total energy in × 100% (max 100%).",
       "Sankey diagrams show energy flow with arrow widths proportional to energy.",
-      "Most renewables trace their energy to the Sun; tidal energy comes from Moon/Earth gravity.",
+      "Most renewables trace their energy to the Sun; tidal energy comes from the Moon's gravity and the Earth's rotation, and geothermal from heat inside the Earth.",
       "Wasted energy is reduced by lubrication (less friction), streamlining (less drag) and thermal insulation (less heat loss).",
       "All thermal power stations use the same chain: fuel → heat → steam → turbine → generator → electricity.",
       "Nuclear stations heat water by fission of uranium-235; fossil-fuel stations heat it by combustion.",
@@ -434,12 +362,12 @@ export const physEnergy: Topic = {
       { front: "Formula for power", back: "P = W/t = E/t (watts); also P = Fv (force × velocity)" },
       { front: "Formula for efficiency", back: "Efficiency = (useful energy output / total energy input) × 100%; always ≤ 100%" },
       { front: "What is a Sankey diagram?", back: "A diagram where arrow widths are proportional to energy; useful output goes straight ahead, wasted energy branches off" },
-      { front: "Name the 4 energy transfer mechanisms", back: "Mechanical work (force), electrical working, heating, waves" },
+      { front: "Name the 4 energy transfer mechanisms", back: "Mechanically (a force doing work), electrically, by heating, by radiation (light and sound)" },
       { front: "Name the 8 energy stores", back: "Kinetic, gravitational potential, chemical, elastic/strain, nuclear, internal/thermal, electrostatic, magnetic" },
       { front: "What is the magnetic energy store?", back: "Energy stored between two magnets, or between a magnet and a magnetic material, in a magnetic field" },
       { front: "What is the electrostatic energy store?", back: "Energy stored between charged objects (charges held apart or together in an electric field)" },
       { front: "Difference: nuclear fission vs combustion as a heat source", back: "A nuclear station heats water by fission (splitting uranium-235 nuclei); a fossil-fuel station heats water by burning (combustion) — both then use the same steam→turbine→generator chain" },
-      { front: "Two ways to reduce wasted (dissipated) energy", back: "Lubrication to reduce friction, streamlining to reduce air/water resistance, and thermal insulation to reduce heat loss" },
+      { front: "Two ways to reduce wasted (dissipated) energy", back: "Any two of: lubrication to reduce friction; streamlining to reduce air/water resistance; thermal insulation to reduce heat loss" },
       { front: "Which renewables originate from the Sun?", back: "Solar, wind, wave, hydroelectric, biofuel — all driven by solar radiation" },
       { front: "Which energy resource is NOT from the Sun?", back: "Tidal — comes from gravitational pull of the Moon and rotational energy of the Earth. (Geothermal and nuclear do not come from the Sun either.)" },
       { front: "What is dissipation?", back: "Energy spreading into the surroundings as thermal energy (heat), making it less useful but not destroyed" },
@@ -447,7 +375,7 @@ export const physEnergy: Topic = {
     ],
     keyTerms: [
       { term: "Energy store", definition: "A way in which energy is held by an object or system (e.g. kinetic, gravitational potential, chemical)." },
-      { term: "Energy transfer", definition: "The process by which energy moves from one store to another (by work, heating, electrical working or waves)." },
+      { term: "Energy transfer", definition: "The process by which energy moves from one store to another (mechanically, electrically, by heating or by radiation)." },
       { term: "Conservation of energy", definition: "The principle that energy cannot be created or destroyed; the total energy of a closed system is constant." },
       { term: "Work done", definition: "The energy transferred when a force causes movement in the direction of the force; W = Fd (joules)." },
       { term: "Power", definition: "The rate of energy transfer or work done; P = E/t (watts, W)." },
@@ -532,7 +460,7 @@ export const physEnergy: Topic = {
         question: "A 50 N force is applied to a box that moves 6 m in the direction of the force. How much work is done?",
         options: ["8.3 J", "56 J", "300 J", "900 J"],
         answerIndex: 2,
-        explanation: "W = Fd = 50 × 6 = 300 J. ‘900 J’ would be 50 × 18 — perhaps squaring or multiplying incorrectly.",
+        explanation: "W = Fd = 50 × 6 = 300 J. ‘900 J’ is ½ × 50 × 6², which copies the kinetic energy pattern. ‘8.3 J’ divides instead of multiplying, and ‘56 J’ adds.",
         guideRef: "Work Done, Power and Efficiency",
         difficulty: "warmup",
       },
@@ -541,8 +469,7 @@ export const physEnergy: Topic = {
       {
         id: "phys-energy-qa-q01",
         question:
-          "A skier of mass 70 kg starts from rest at the top of a ski slope that is 40 m high. Assuming no friction, " +
-          "calculate (a) the skier's gravitational potential energy at the top, and (b) the skier's speed at the bottom of the slope. [4]",
+          "A skier of mass 70 kg starts from rest at the top of a ski slope that is 40 m high. Assuming no friction and taking g = 10 N/kg, calculate (a) the skier's gravitational potential energy at the top, and (b) the skier's speed at the bottom of the slope. [4]",
         marks: 4,
         modelAnswer:
           "(a) GPE = mgh = 70 × 10 × 40 = 28 000 J (28 kJ).\n" +
@@ -554,7 +481,7 @@ export const physEnergy: Topic = {
           "KE = GPE / energy conservation stated or implied (1 mark)",
           "v = 28.3 m/s (allow 28 m/s) with correct working (1 mark)",
         ],
-        commonError: "Using v = u + at or other kinematics — energy conservation is the intended route and is simpler here.",
+        commonError: "Forgetting the ½ in ½mv²: v² = 28 000 / 70 = 400 gives v = 20 m/s. Double the energy before dividing by the mass.",
         guideRef: "Conservation of Energy and Key Equations",
         difficulty: "core",
         hints: [
@@ -579,9 +506,7 @@ export const physEnergy: Topic = {
       {
         id: "phys-energy-qa-q02",
         question:
-          "A pump raises 200 kg of water per second from a well 15 m deep. " +
-          "(a) Calculate the useful power output of the pump. " +
-          "(b) If the pump is 60% efficient, calculate the electrical power input required. [4]",
+          "A pump raises 200 kg of water per second from a well 15 m deep (g = 10 N/kg). (a) Calculate the useful power output of the pump. (b) If the pump is 60% efficient, calculate the electrical power input required. [4]",
         marks: 4,
         modelAnswer:
           "(a) Work done per second = GPE gained per second = mgh = 200 × 10 × 15 = 30 000 J.\n" +
@@ -620,7 +545,7 @@ export const physEnergy: Topic = {
         id: "phys-energy-qa-q03",
         question:
           "Compare the advantages and disadvantages of using (a) coal-fired power stations and (b) wind turbines to generate electricity. " +
-          "Include comment on reliability, environmental impact and cost. [6]",
+          "Include comments on reliability, environmental impact and whether the energy resource will run out. [6]",
         marks: 6,
         modelAnswer:
           "(a) Coal: Advantages — very reliable (operates 24/7 regardless of weather); well-established technology; fuel is relatively cheap and widely available; high energy density. " +
@@ -629,9 +554,9 @@ export const physEnergy: Topic = {
           "Disadvantages — intermittent/unreliable (depends on wind speed); lower power density than fossil fuels; visual and noise impact; suitable sites may be remote; requires backup or storage for calm periods.",
         markScheme: [
           "Coal: reliable / not weather-dependent (1 mark)",
-          "Coal: releases CO₂ / greenhouse gas / contributes to climate change (1 mark)",
+          "Coal: releases CO₂ / greenhouse gas / contributes to climate change / releases SO₂, which causes acid rain (1 mark)",
           "Coal: finite / will eventually run out (1 mark)",
-          "Wind: no CO₂ / low emissions during operation (1 mark)",
+          "Wind: no CO₂ / low emissions during operation / noise or spoiling the view as a drawback (1 mark)",
           "Wind: intermittent / unreliable / depends on wind (1 mark)",
           "Wind: renewable / free fuel (1 mark)",
         ],
@@ -640,7 +565,7 @@ export const physEnergy: Topic = {
         difficulty: "core",
         hints: [
           "Structure your answer with separate paragraphs for each source.",
-          "Cover three aspects for each: reliability, environmental impact, cost/resource.",
+          "Cover three aspects for each: reliability, environmental impact, and whether the resource is renewable.",
           "Use comparison language: 'unlike wind turbines, coal can...'.",
         ],
         strategy: "Compare in parallel: reliability → environmental → resource for each source",
@@ -1278,16 +1203,16 @@ export const physEnergy: Topic = {
             question:
               "A torch contains a battery, a bulb and a switch.\n\n" +
               "(a) Name the energy store in the battery. [1]\n" +
-              "(b) Describe the sequence of energy transfers from the moment the torch is switched on until light leaves the bulb. [3]",
+              "(b) Describe the sequence of energy transfers from the moment the torch is switched on until light leaves the bulb, including any wasted energy. [3]",
             marks: 4,
             modelAnswer:
               "(a) Chemical (energy) store.\n\n" +
               "(b) Chemical store in the battery → transferred electrically (electrical working) to the bulb → " +
-              "the bulb transfers energy by light/waves (useful) and by heating to the surroundings (wasted thermal energy).",
+              "the bulb transfers energy by radiation (light, useful) and by heating to the thermal store of the surroundings (wasted).",
             markScheme: [
               "Chemical store (1 mark)",
               "Energy transferred electrically / by electrical working from battery to bulb (1 mark)",
-              "Bulb emits light / energy carried away by waves (1 mark)",
+              "Bulb emits light / energy transferred by radiation (1 mark)",
               "Some energy dissipated / wasted as heat / thermal energy to surroundings (1 mark)",
             ],
             commonError: "Calling electricity an energy 'store' — it is a transfer mechanism (electrical working), not a store.",
@@ -1338,7 +1263,7 @@ export const physEnergy: Topic = {
               "Ek = ½mv² with values substituted (1 mark)",
               "= 108 000 J / 108 kJ (1 mark)",
               "Factor of 4 (1 mark)",
-              "Because Ek ∝ v² and speed doubled, so 2² = 4 (1 mark)",
+              "Because Ek ∝ v² and speed doubled, so 2² = 4 / new Ek = 432 000 J, which is 4 × 108 000 J (1 mark)",
             ],
             commonError: "Thinking that doubling the speed doubles the KE — KE depends on v², so it quadruples.",
             guideRef: "Conservation of Energy and Key Equations",
@@ -1417,7 +1342,7 @@ export const physEnergy: Topic = {
               "Ek = ½mv² substituted (1 mark)",
               "= 24.3 J (1 mark)",
               "GPE at top = KE at launch / mgh = 24.3 (1 mark)",
-              "6h = 24.3 rearranged (1 mark)",
+              "6h = 24.3 rearranged / h = v²/(2g) = 81/20 used (1 mark)",
               "h = 4.05 m / 4.1 m (1 mark)",
             ],
             commonError: "Using the mass inconsistently — note the m cancels overall, so h = v²/(2g) = 81/20 = 4.05 m also works.",
@@ -1472,17 +1397,15 @@ export const physEnergy: Topic = {
             question:
               "A 1.0 kg steel ball falls from rest from a height of 1.25 m onto sand and embeds itself, stopping after sinking 0.05 m into the sand. (g = 10 N/kg)\n\n" +
               "(a) Calculate the kinetic energy of the ball just before it hits the sand. [2]\n" +
-              "(b) Calculate the average resistive force exerted by the sand. [3]",
+              "(b) Calculate the average resistive force exerted by the sand. Ignore the small amount of extra GPE lost while the ball sinks. [3]",
             marks: 5,
             modelAnswer:
-              "(a) KE just before impact = GPE lost = mgh = 1.0 × 10 × 1.25 = 12.5 J.\n\n" +
-              "(b) The sand must do work to stop the ball. The ball also falls a further 0.05 m, but taking the impact KE as 12.5 J, " +
-              "work done by resistive force = KE = F × d → F = W/d = 12.5 / 0.05 = 250 N.",
+              "(a) KE just before impact = GPE lost = mgh = 1.0 × 10 × 1.25 = 12.5 J.\n\n(b) The sand must do work to stop the ball. Ignoring the extra 0.5 J of GPE lost as it sinks, work done by resistive force = KE = F × d → F = W/d = 12.5 / 0.05 = 250 N. (Including it gives 13.0 / 0.05 = 260 N.)",
             markScheme: [
               "KE = mgh = 1.0 × 10 × 1.25 (1 mark)",
               "= 12.5 J (1 mark)",
               "Work done against sand = KE = F × d (1 mark)",
-              "F = 12.5 / 0.05 (1 mark)",
+              "F = 12.5 / 0.05 (or 13.0 / 0.05) (1 mark)",
               "F = 250 N (allow 260 N if the 0.5 J of GPE lost while sinking is included) (1 mark)",
             ],
             commonError: "Confusing the fall height (1.25 m) with the sinking distance (0.05 m) when using W = Fd.",
@@ -1522,7 +1445,7 @@ export const physEnergy: Topic = {
               "Rebound GPE = 1.2 J (1 mark)",
               "Energy dissipated = 1.8 − 1.2 = 0.6 J (1 mark)",
               "Transferred to thermal / internal store (and sound) (1 mark)",
-              "Energy not destroyed / conserved overall (1 mark)",
+              "Says where it goes (ball, ground or surroundings) / some transferred by sound / energy is not destroyed (1 mark)",
             ],
             commonError: "Stating energy is lost or destroyed rather than dissipated as thermal energy and sound.",
             guideRef: "Conservation of Energy and Key Equations",
@@ -1579,8 +1502,8 @@ export const physEnergy: Topic = {
             markScheme: [
               "Ek = ½mv² substituted (1 mark)",
               "= 0.5 J (1 mark)",
-              "Work done by friction = KE = F × d (1 mark)",
-              "F = 0.5 / 0.80 (1 mark)",
+              "Work done by friction = KE = F × d / a = 2.5 m/s² from v² = u² + 2as (1 mark)",
+              "F = 0.5 / 0.80 / F = ma = 0.25 × 2.5 (1 mark)",
               "F = 0.63 N (allow 0.625 N) (1 mark)",
             ],
             commonError: "Forgetting to convert 250 g to 0.25 kg, giving a KE 1000 times too large.",
@@ -1726,11 +1649,11 @@ export const physEnergy: Topic = {
             marks: 5,
             modelAnswer:
               "(a) Weight of load = mg = 25 × 10 = 250 N. At steady speed the lifting force equals the weight.\n" +
-              "Useful power = Fv = 250 × 0.40 = 100 W.\n\n" +
+              "Useful power = Fv = 250 × 0.40 = 100 W. (Or: in 1 s the load rises 0.40 m, so GPE gained = 25 × 10 × 0.40 = 100 J each second = 100 W.)\n\n" +
               "(b) Efficiency = (useful/total) × 100% = (100/150) × 100% = 66.7% (≈ 67%).",
             markScheme: [
-              "Weight = mg = 250 N (1 mark)",
-              "P = Fv = 250 × 0.40 (1 mark)",
+              "Weight = mg = 250 N / GPE gained each second = mgh = 25 × 10 × 0.40 (1 mark)",
+              "P = Fv = 250 × 0.40 / power = energy ÷ time = 100 J ÷ 1 s (1 mark)",
               "Useful power = 100 W (1 mark)",
               "Efficiency = (100/150) × 100% (1 mark)",
               "= 67% (allow 66.7%) (1 mark)",
@@ -1875,9 +1798,9 @@ export const physEnergy: Topic = {
               "(a) Overall efficiency = 0.38 × 0.96 × 0.92 = 0.3356 ≈ 0.336 = 33.6%.\n\n" +
               "(b) Useful energy = 0.336 × 5.0 × 10⁹ = 1.68 × 10⁹ J (≈ 1.7 × 10⁹ J).",
             markScheme: [
-              "Multiplies efficiencies as decimals 0.38 × 0.96 × 0.92 (1 mark)",
-              "= 0.336 (1 mark)",
-              "= 33.6% (1 mark)",
+              "Uses decimals 0.38, 0.96 and 0.92 (1 mark)",
+              "0.38 × 0.96 × 0.92 multiplied (1 mark)",
+              "= 33.6% or 0.336 (allow 34% or 0.34) (1 mark)",
               "Useful = 0.336 × 5.0 × 10⁹ (1 mark)",
               "= 1.68 × 10⁹ J / 1.7 × 10⁹ J (1 mark)",
             ],
@@ -1905,7 +1828,7 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bq2-09",
             question:
-              "A 70 kg cyclist freewheels (no pedalling) down a hill, descending a vertical height of 25 m. At the bottom the cyclist is moving at 18 m/s. (g = 10 N/kg)\n\n" +
+              "A 70 kg cyclist starts from rest and freewheels (no pedalling) down a hill, descending a vertical height of 25 m. At the bottom the cyclist is moving at 18 m/s. (g = 10 N/kg)\n\n" +
               "(a) Calculate the GPE lost during the descent. [2]\n" +
               "(b) Calculate the kinetic energy at the bottom. [2]\n" +
               "(c) Calculate the energy dissipated by friction and air resistance during the descent. [2]",
@@ -2044,13 +1967,13 @@ export const physEnergy: Topic = {
               "Wind: the Sun heats the air unevenly, causing pressure differences that make air move (wind).\n" +
               "Hydroelectric: the Sun evaporates water, which falls as rain and collects in high reservoirs (the water cycle), storing GPE.\n" +
               "Biofuel: plants capture sunlight by photosynthesis, storing chemical energy that is released when the biofuel is burned.\n\n" +
-              "Tidal energy does NOT come from the Sun — it comes mainly from the gravitational pull of the Moon and the Earth's rotation.",
+              "Tidal energy does NOT come from the Sun — it comes mainly from the gravitational pull of the Moon and the Earth's rotation. (Geothermal is also correct: it comes from heat inside the Earth.)",
             markScheme: [
               "Sun drives weather / water cycle / photosynthesis (1 mark)",
               "Wind: uneven heating of air by the Sun causes air to move (1 mark)",
               "Hydroelectric: Sun evaporates water → rain → reservoir (water cycle) (1 mark)",
               "Biofuel: photosynthesis stores the Sun's energy as chemical energy in plants (1 mark)",
-              "Tidal does not come from the Sun (Moon's gravity / Earth's rotation) (1 mark)",
+              "Not from the Sun: tidal / geothermal (1 mark)",
             ],
             commonError: "Stating geothermal or tidal comes from the Sun — geothermal comes from the Earth's internal heat and tidal from the Moon's gravity.",
             guideRef: "Renewable Energy Resources",
@@ -2059,7 +1982,7 @@ export const physEnergy: Topic = {
               "How does the Sun cause wind?",
               "How does the Sun drive the water cycle that fills reservoirs?",
               "How do plants store the Sun's energy?",
-              "Which resource depends on gravity, not sunlight?",
+              "Which resource depends on the Moon's gravity, or on heat inside the Earth, instead of sunlight?",
             ],
           },
           {
@@ -2100,10 +2023,10 @@ export const physEnergy: Topic = {
               "(a) Any two of: Solar PV — the island is very sunny, so PV cells would generate a lot of electricity. Wind turbines — the island is windy, so turbines would turn frequently. Hydroelectric — the fast-flowing river down a steep hillside can drive turbines reliably.\n\n" +
               "(b) Solar and wind are intermittent — solar gives no output at night and wind stops in calm weather, so supply may not match demand. This could be overcome by storing energy (e.g. in batteries or by pumped-storage hydroelectric) or by combining them with the more reliable hydroelectric source.",
             markScheme: [
-              "First suitable renewable resource named (solar / wind / hydroelectric) (1 mark)",
-              "Valid reason linked to island conditions for first resource (very sunny / windy / fast-flowing river on steep hillside) (1 mark)",
-              "Second different renewable resource named (solar / wind / hydroelectric) (1 mark)",
-              "Valid reason linked to island conditions for second resource (very sunny / windy / fast-flowing river on steep hillside) (1 mark)",
+              "First suitable renewable resource named (solar / wind / hydroelectric / wave or tidal) (1 mark)",
+              "Valid reason linked to island conditions for first resource (very sunny / windy / fast-flowing river on steep hillside / surrounded by sea) (1 mark)",
+              "Second different renewable resource named (solar / wind / hydroelectric / wave or tidal) (1 mark)",
+              "Valid reason linked to island conditions for second resource (very sunny / windy / fast-flowing river on steep hillside / surrounded by sea) (1 mark)",
               "Disadvantage: solar and wind are intermittent / weather-dependent (1 mark)",
               "Solution: energy storage / batteries / pumped storage / combine with hydroelectric (1 mark)",
             ],
@@ -2131,7 +2054,7 @@ export const physEnergy: Topic = {
               "Blades turn a generator (1 mark)",
               "Generator: kinetic → electrical energy (1 mark)",
               "Advantage: no CO₂ / free fuel / renewable (1 mark)",
-              "Disadvantage: intermittent / unreliable / weather-dependent (1 mark)",
+              "Disadvantage: intermittent / unreliable / weather-dependent / noisy / spoils the view / many turbines over a large area needed (1 mark)",
             ],
             commonError: "Saying the blades 'make electricity' directly — the generator does the conversion.",
             guideRef: "Renewable Energy Resources",
@@ -2201,9 +2124,9 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bq3-09",
             question:
-              "A 1.5 kW solar PV array receives 8.0 kW of solar power on a sunny day.\n\n" +
+              "On a sunny day a solar PV array receives 8.0 kW of solar power and gives out 1.5 kW of electrical power.\n\n" +
               "(a) Calculate the efficiency of the array. [2]\n" +
-              "(b) The owner runs it for an average of 6.0 hours per day. Calculate the useful electrical energy generated per day, in kWh and in joules. [3]",
+              "(b) The owner runs it for an average of 6.0 hours per day. Calculate the useful electrical energy generated per day, in kWh and in joules (1 kWh = 3.6 × 10⁶ J). [3]",
             marks: 5,
             modelAnswer:
               "(a) Efficiency = (useful/total) × 100% = (1.5/8.0) × 100% = 18.75% ≈ 19%.\n\n" +
@@ -2213,7 +2136,7 @@ export const physEnergy: Topic = {
               "Efficiency = (1.5/8.0) × 100% (1 mark)",
               "= 18.75% ≈ 19% (1 mark)",
               "Energy = 1.5 × 6.0 = 9.0 kWh (1 mark)",
-              "Uses 1 kWh = 3.6 × 10⁶ J (1 mark)",
+              "Uses 1 kWh = 3.6 × 10⁶ J / 1500 W × 21 600 s (1 mark)",
               "= 3.24 × 10⁷ J (1 mark)",
             ],
             commonError: "Forgetting that 1 kWh = 3.6 × 10⁶ J (not 3600 J) when converting to joules.",
@@ -2252,7 +2175,7 @@ export const physEnergy: Topic = {
               "Biofuel crops absorb CO₂ during growth by photosynthesis (1 mark)",
               "CO₂ released on burning ≈ CO₂ absorbed, so no net increase if replanted (1 mark)",
               "Fossil fuels release carbon stored underground long ago / adds new CO₂ (1 mark)",
-              "Practical reason: fuel used to grow/process/transport / land clearance (1 mark)",
+              "Practical reason: fuel used to grow/process/transport / land clearance / crops not replanted or slow to regrow (1 mark)",
             ],
             commonError: "Stating biofuels release no CO₂ — they do; the point is the CO₂ is reabsorbed by replacement crops.",
             guideRef: "Renewable Energy Resources",
@@ -2401,8 +2324,8 @@ export const physEnergy: Topic = {
             markScheme: [
               "Ek = ½ × 0.020 × 400² (1 mark)",
               "= 1600 J (1 mark)",
-              "Work done = KE = F × d (1 mark)",
-              "F = 1600 / 0.16 (1 mark)",
+              "Work done = KE = F × d / a = 500 000 m/s² from v² = u² + 2as (1 mark)",
+              "F = 1600 / 0.16 / F = ma = 0.020 × 500 000 (1 mark)",
               "F = 10 000 N (1 mark)",
             ],
             commonError: "Errors squaring 400 (400² = 160 000, not 1600) or using the wrong distance.",
@@ -2429,7 +2352,7 @@ export const physEnergy: Topic = {
           {
             id: "phys-energy-bq4-05",
             question:
-              "A child of mass 40 kg slides down a slide. The top of the slide is 2.5 m above the bottom. The child reaches the bottom at 5.0 m/s. (g = 10 N/kg)\n\n" +
+              "A child of mass 40 kg starts from rest and slides down a slide. The top of the slide is 2.5 m above the bottom. The child reaches the bottom at 5.0 m/s. (g = 10 N/kg)\n\n" +
               "(a) Calculate the GPE lost. [2]\n" +
               "(b) Calculate the KE at the bottom. [2]\n" +
               "(c) Calculate the efficiency of the energy transfer (KE gained as a fraction of GPE lost), and state where the 'lost' energy has gone. [2]",
@@ -2513,17 +2436,17 @@ export const physEnergy: Topic = {
             question:
               "A pole-vaulter of mass 60 kg sprints at 9.0 m/s and converts kinetic energy into gravitational potential energy to clear the bar. (g = 10 N/kg, ignore other energy inputs.)\n\n" +
               "(a) Calculate the maximum height the centre of mass could be raised if all the kinetic energy became GPE. [4]\n" +
-              "(b) Suggest why a real vaulter clears a bar slightly lower than this maximum. [1]",
+              "(b) Suggest why, in practice, the vaulter's centre of mass rises by less than this. [1]",
             marks: 5,
             modelAnswer:
               "(a) KE = ½mv² = ½ × 60 × 9.0² = ½ × 60 × 81 = 2430 J.\n" +
               "Setting GPE = KE: mgh = 2430 → 60 × 10 × h = 2430 → 600h = 2430 → h = 4.05 m.\n\n" +
-              "(b) In practice some energy is dissipated (e.g. to heat/sound, or not all the run-up speed is converted), so the real height is a little lower.",
+              "(b) In practice some energy is dissipated (e.g. to heat/sound), and the vaulter still has some kinetic energy moving over the bar, so the centre of mass rises by less than 4.05 m.",
             markScheme: [
-              "KE = ½ × 60 × 9.0² (1 mark)",
-              "= 2430 J (1 mark)",
-              "mgh = 2430 → 600h = 2430 (1 mark)",
-              "h = 4.05 m (1 mark)",
+              "KE = ½ × 60 × 9.0² / ½mv² = mgh with m cancelled (1 mark)",
+              "= 2430 J / v² = 81 (1 mark)",
+              "mgh = 2430 → 600h = 2430 / h = v²/(2g) = 81/20 (1 mark)",
+              "h = 4.05 m (allow 4.1 m) (1 mark)",
               "Energy dissipated / not all KE converted, so lower in practice (1 mark)",
             ],
             commonError: "Cancelling the mass too early and then re-introducing it inconsistently — note h = v²/(2g) = 81/20 = 4.05 m also works.",
@@ -2562,7 +2485,7 @@ export const physEnergy: Topic = {
               "Mechanical power = 0.35 × 90 = 31.5 kW (1 mark)",
               "Electrical power = 0.90 × 31.5 (1 mark)",
               "= 28.35 kW / 28.4 kW (1 mark)",
-              "Overall efficiency = 0.35 × 0.90 (1 mark)",
+              "Overall efficiency = 0.35 × 0.90 / 28.35 ÷ 90 (1 mark)",
               "= 0.315 = 31.5% (1 mark)",
             ],
             commonError: "Adding the efficiencies or averaging them instead of multiplying the decimals.",
@@ -2645,7 +2568,7 @@ export const physEnergy: Topic = {
               "GPE before drop = 6.0 J (1 mark)",
               "Height after first bounce = 0.64 × 2.0 (1 mark)",
               "Height after first bounce = 1.28 m (1 mark)",
-              "GPE after first bounce = 0.30 × 10 × 1.28 = 3.84 J (1 mark)",
+              "GPE after first bounce = 0.30 × 10 × 1.28 = 3.84 J / 36% of 6.0 J is dissipated (1 mark)",
               "Energy dissipated = 6.0 − 3.84 = 2.16 J (1 mark)",
             ],
             commonError: "Taking 64% of the energy and 64% of the height as different things — since GPE ∝ h, the GPE after the bounce is also 64% of 6.0 J = 3.84 J.",

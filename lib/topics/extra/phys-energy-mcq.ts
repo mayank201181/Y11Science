@@ -31,7 +31,7 @@ const p1Extra: MCQ[] = [
       "Chemical store → electrical working → kinetic store of moving blades and air",
       "Electrical store → mechanical work → thermal store of the battery casing",
       "Chemical store → heating transfer → gravitational potential store of the blades",
-      "Elastic store → waves transfer → kinetic store of moving blades and air",
+      "Elastic store → radiation transfer → kinetic store of moving blades and air",
     ],
     answerIndex: 0,
     explanation:
@@ -446,7 +446,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Renewable versus non-renewable depends on whether the resource is naturally replenished on a human timescale, not on CO₂ emissions. Uranium and plutonium ores are finite and will eventually run out, making nuclear non-renewable. Many students wrongly assume 'low CO₂' automatically means 'renewable'.",
+      "Renewable versus non-renewable depends on whether the resource is naturally replenished on a human timescale, not on CO₂ emissions. Uranium ore is finite and will eventually run out (plutonium is made from uranium inside reactors), making nuclear non-renewable. Many students wrongly assume 'low CO₂' automatically means 'renewable'.",
     difficulty: "core",
     hints: [
       "Recall the strict definition of a non-renewable resource.",
@@ -788,14 +788,14 @@ const paper5Questions: MCQ[] = [
       "Transfer by heating; stored in the electrostatic store",
       "Transfer by electrical working; stored in the nuclear store",
       "Transfer by mechanical work; stored in the kinetic store",
-      "Transfer by waves; stored in the chemical store",
+      "Transfer by radiation (light); stored in the chemical store",
     ],
     answerIndex: 3,
     explanation:
-      "Sunlight carries energy from the Sun across space by electromagnetic waves, and charging a battery stores energy in chemical bonds within its chemical store. Students often slip by calling sunlight a 'heating transfer' in this context or picking electrostatic instead of chemical for a battery.",
+      "Sunlight carries energy from the Sun across space by radiation (light is an electromagnetic wave), and charging the battery increases its chemical store. Students often slip by calling sunlight a 'heating transfer' in this context or picking electrostatic instead of chemical for a battery.",
     difficulty: "warmup",
     hints: [
-      "Light is an electromagnetic wave — which of the four transfer mechanisms is that?",
+      "Which of the four transfer mechanisms covers light and sound?",
       "Which energy store holds energy inside food, fuels, and batteries?",
     ],
     strategy: "Distinguish wave radiation transfer from the battery's chemical store",
@@ -1337,7 +1337,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "phys-energy-bm6-11",
     question:
-      "Even in a well-maintained gas-fired power station connected to the national grid, more than half of the fuel's chemical energy fails to reach consumers as useful electricity. Where is most of this wasted energy transferred?",
+      "Even in a well-maintained coal-fired power station connected to the national grid, more than half of the fuel's chemical energy fails to reach consumers as useful electricity. Where is most of this wasted energy transferred?",
     options: [
       "As thermal energy to the surroundings from the boiler, condenser, generator and cables",
       "As gravitational potential energy stored permanently inside high-voltage pylon towers",

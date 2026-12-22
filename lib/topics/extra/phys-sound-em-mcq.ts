@@ -156,7 +156,7 @@ const p1Extra: MCQ[] = [
     options: ["10 Hz", "40 Hz", "100 Hz", "400 Hz"],
     answerIndex: 2,
     explanation:
-      "First find the period T for one complete cycle: T = 4.0 divisions × 2.5 ms/div = 10 ms = 0.010 s. Then calculate frequency using f = 1 / T = 1 / 0.010 = 100 Hz. Common errors are forgetting to convert milliseconds into seconds (giving 0.1 Hz or 10 Hz) or using 1 / 0.0025 = 400 Hz without multiplying by the 4.0 divisions.",
+      "First find the period T for one complete cycle: T = 4.0 divisions × 2.5 ms/div = 10 ms = 0.010 s. Then calculate frequency using f = 1 / T = 1 / 0.010 = 100 Hz. Common errors are forgetting to convert milliseconds into seconds (1 / 10 = 0.1), quoting the period of 10 ms as 10 Hz, or using 1 / 0.0025 = 400 Hz without multiplying by the 4.0 divisions.",
     guideRef: "Oscilloscope Traces: Comparing Pitch and Loudness",
     difficulty: "challenge",
     hints: [
@@ -1359,7 +1359,7 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Why can an ultrasonic cleaning bath remove trapped dirt from tiny crevices inside intricate surgical instruments without scrubbing them physically?",
         options: [
-          "Ultrasound waves travel at 3 × 10^8 m/s through the liquid and vapourise dirt instantaneously",
+          "Ultrasound waves travel at 3 × 10^8 m/s through the liquid and vaporise dirt instantaneously",
           "Ultrasound ionises the dirt molecules so they repel each other and dissolve into the metal",
           "Rapid pressure oscillations create and collapse microscopic bubbles in the liquid inside crevices",
           "Ultrasound reflects only off outer smooth edges, shaking the metal at 10 Hz until dirt drops off",

@@ -25,11 +25,11 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p1-02",
           question:
-            "Which characteristic of living organisms describes the chemical reactions that build up and break down molecules in cells?",
+            "Which term describes ALL the chemical reactions that build up and break down molecules in an organism's cells?",
           options: ["Excretion", "Metabolism", "Sensitivity", "Respiration"],
           answerIndex: 1,
           explanation:
-            "Metabolism is the sum of all chemical reactions in cells. Respiration is one such reaction; excretion removes wastes; sensitivity is detecting and responding to stimuli.",
+            "Metabolism is the sum of all the chemical reactions in an organism's cells. Respiration is only one part of it; excretion removes waste products; sensitivity is detecting and responding to stimuli. (Metabolism is not one of the eight characteristics of living organisms in 4BI1.)",
           difficulty: "warmup",
         },
         {
@@ -50,11 +50,11 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p1-04",
           question:
-            "Red blood cells are placed in distilled water and burst. What is the name of this process?",
+            "Extension (beyond 4BI1): Red blood cells are placed in distilled water and burst. What is the name of this process?",
           options: ["Plasmolysis", "Crenation", "Haemolysis", "Active transport"],
           answerIndex: 2,
           explanation:
-            "Distilled water is hypotonic to the cell, so water enters by osmosis until the cell bursts. In animal cells this bursting is called haemolysis (lysis). Plasmolysis and crenation describe water LOSS; active transport requires energy.",
+            "Distilled water is hypotonic to the cell, so water enters by osmosis until the cell bursts. In red blood cells this bursting is called haemolysis (for other animal cells it is just called lysis). Plasmolysis and crenation describe water LOSS; active transport requires energy. (4BI1 does not ask for the word haemolysis, but you do need to explain, using osmosis, why the cells burst.)",
           difficulty: "core",
           hints: [
             "Distilled water has a higher water potential than the cytoplasm.",
@@ -89,7 +89,7 @@ export const biologyExam: ComprehensiveExam = {
           options: ["Nitrate", "Magnesium", "Phosphate", "Potassium"],
           answerIndex: 1,
           explanation:
-            "Magnesium is needed to make chlorophyll; without it leaves cannot make the green pigment and turn yellow (chlorosis). Nitrate deficiency causes stunted growth and older yellow leaves, but magnesium is the standard cause of chlorosis tested at IGCSE.",
+            "Magnesium is needed to make chlorophyll; without it leaves cannot make the green pigment and turn yellow (chlorosis). Nitrate deficiency causes stunted growth and yellowing of the older leaves, but magnesium is the standard cause of chlorosis tested at IGCSE.",
           difficulty: "core",
           hints: [
             "Which ion is part of the chlorophyll molecule?",
@@ -196,7 +196,7 @@ export const biologyExam: ComprehensiveExam = {
           options: ["Pulmonary artery", "Vena cava", "Pulmonary vein", "Renal vein"],
           answerIndex: 2,
           explanation:
-            "The pulmonary vein carries oxygenated blood from the lungs to the left atrium. The pulmonary artery (uniquely) carries deoxygenated blood; the vena cava and renal vein carry deoxygenated blood.",
+            "The pulmonary vein carries oxygenated blood from the lungs to the left atrium. The pulmonary artery is the only artery in an adult that carries deoxygenated blood; the vena cava and renal vein, like most veins, also carry deoxygenated blood.",
           difficulty: "core",
           hints: [
             "Most arteries carry oxygenated blood, but the lungs are the exception.",
@@ -350,7 +350,7 @@ export const biologyExam: ComprehensiveExam = {
           ],
           answerIndex: 2,
           explanation:
-            "Carbon dioxide (from burning fossil fuels and respiration) and methane are the principal greenhouse gases. CO2 traps long-wave radiation, contributing to global warming.",
+            "Burning fossil fuels adds carbon dioxide to the air faster than photosynthesis removes it. Carbon dioxide absorbs the long-wave (infra-red) radiation given off by the Earth, which contributes to global warming. Water vapour, methane, nitrous oxide and CFCs are greenhouse gases too; oxygen, nitrogen and hydrogen are not.",
           difficulty: "warmup",
         },
         {
@@ -403,7 +403,7 @@ export const biologyExam: ComprehensiveExam = {
           ],
           answerIndex: 1,
           explanation:
-            "The levels of organisation increase: cell → tissue → organ → organ system → organism.",
+            "The levels of organisation, from smallest to largest, are: organelle → cell → tissue → organ → organ system → organism.",
           difficulty: "warmup",
         },
         {
@@ -472,7 +472,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p2-07",
           question:
-            "Which factor would NOT limit the rate of photosynthesis on a bright, warm day with plenty of light?",
+            "A plant is in bright light. Making the light even brighter does not increase its rate of photosynthesis. Which factor can you be sure is NOT limiting the rate?",
           options: [
             "Carbon dioxide concentration",
             "Temperature",
@@ -481,11 +481,11 @@ export const biologyExam: ComprehensiveExam = {
           ],
           answerIndex: 2,
           explanation:
-            "On a bright day light is plentiful, so it is unlikely to be the limiting factor; CO2 and temperature are then more likely to limit the rate. (Water is rarely limiting as it is needed in small amounts relative to supply.)",
+            "If brighter light makes no difference, light is not the limiting factor. Something else must be holding the rate back, most often the CO2 concentration or the temperature. (Water is rarely the limiting factor, because photosynthesis uses only a small part of the water that a plant takes up.)",
           difficulty: "core",
           hints: [
             "A limiting factor is the one in shortest supply.",
-            "If light is plentiful, can it be limiting?",
+            "If more light makes no difference, can light be the limiting factor?",
           ],
         },
         {
@@ -690,7 +690,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p2-20",
           question:
-            "Which structure protects the developing fetus and allows exchange of substances with the mother's blood?",
+            "Which structure allows substances to be exchanged between the blood of the developing fetus and the mother's blood?",
           options: ["Amnion", "Placenta", "Umbilical artery", "Cervix"],
           answerIndex: 1,
           explanation:
@@ -700,16 +700,16 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p2-21",
           question:
-            "A characteristic controlled by a single gene with two alleles, where neither allele is completely dominant, results in:",
+            "A characteristic is controlled by a single gene with two alleles. In a heterozygous organism both alleles affect the phenotype, because neither is dominant over the other. This is an example of:",
           options: [
             "Continuous variation",
-            "Codominance or incomplete dominance",
+            "Codominance",
             "Sex linkage",
-            "A 3 : 1 phenotype ratio always",
+            "Polygenic inheritance",
           ],
           answerIndex: 1,
           explanation:
-            "When both alleles are expressed together (e.g. AB blood group), this is codominance. Where the heterozygote is intermediate, it is incomplete dominance. Both differ from simple dominance giving 3 : 1.",
+            "When both alleles of a heterozygous organism affect the phenotype, this is codominance. Either both features show (blood group AB) or together they give a third phenotype (pink flowers from red and white). Some books call the second case incomplete dominance, but 4BI1 only uses the word codominance. Polygenic inheritance and continuous variation involve many genes, not one.",
           difficulty: "challenge",
           hints: [
             "Think about the human ABO blood group system.",
@@ -719,7 +719,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p2-22",
           question:
-            "Which is an example of discontinuous variation?",
+            "Extension (beyond 4BI1): Which is an example of discontinuous variation?",
           options: ["Human height", "Body mass", "ABO blood group", "Leaf surface area"],
           answerIndex: 2,
           explanation:
@@ -736,13 +736,13 @@ export const biologyExam: ComprehensiveExam = {
             "In a pyramid of numbers for the food chain: oak tree → caterpillar → bird, the shape is:",
           options: [
             "A regular upright pyramid",
-            "Inverted at the producer level (wide top, narrow bottom)",
+            "Completely upside down, with the birds as the widest bar",
             "A perfect rectangle",
             "Narrow at the producer because one large tree supports many caterpillars",
           ],
           answerIndex: 3,
           explanation:
-            "A single large oak tree (one producer) supports many caterpillars, so the producer bar is very narrow while the next level is wide — an inverted/irregular pyramid of numbers. A pyramid of biomass would be upright.",
+            "A single large oak tree (one producer) supports many caterpillars, so the producer bar is very narrow while the next bar is wide. The bar for the birds is narrow again, because there are fewer birds than caterpillars, so the pyramid of numbers has an irregular shape. A pyramid of biomass would be upright.",
           difficulty: "challenge",
           hints: [
             "Pyramids of numbers count organisms, ignoring size.",
@@ -879,7 +879,7 @@ export const biologyExam: ComprehensiveExam = {
             "Burning paraffin releases heat (raising temperature, increasing enzyme activity) and carbon dioxide (a raw material), both of which can increase the rate of photosynthesis if they are limiting.",
           difficulty: "core",
           hints: [
-            "What two products does burning a fuel give off?",
+            "Burning a fuel gives out heat. Which gas that plants need does it also release?",
             "Which of those are limiting factors for photosynthesis?",
           ],
         },
@@ -929,20 +929,20 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-mcq-p3-10",
           question:
-            "Translocation in the phloem is best described as the transport of:",
+            "Which of these best describes what is transported in the phloem?",
           options: [
             "Water from roots to leaves",
             "Mineral ions from leaves to roots",
-            "Sucrose and amino acids from sources to sinks",
+            "Sucrose and amino acids around the plant",
             "Oxygen to all cells",
           ],
           answerIndex: 2,
           explanation:
-            "Translocation is the movement of assimilates (mainly sucrose and amino acids) in the phloem from sources (e.g. leaves) to sinks (e.g. growing or storage regions). It can occur in either direction.",
+            "Phloem carries sucrose and amino acids between the leaves, where they are made, and other parts of the plant, such as growing or storage regions. It can carry them up or down. (This movement is also called translocation, from a 'source' to a 'sink', but 4BI1 does not ask for those words.)",
           difficulty: "core",
           hints: [
             "Phloem carries the products of photosynthesis.",
-            "Source = where made; sink = where used/stored.",
+            "Where in the plant are sugars made, and where are they needed?",
           ],
         },
         {
@@ -1082,13 +1082,13 @@ export const biologyExam: ComprehensiveExam = {
             "Which statement about the menstrual cycle is correct?",
           options: [
             "Ovulation occurs at the start of menstruation.",
-            "The uterus lining thickens after ovulation, ready for implantation.",
+            "The uterus lining stays thick after ovulation, ready for implantation.",
             "Progesterone causes the lining to break down while it is high.",
             "FSH is produced by the ovary to stimulate the pituitary.",
           ],
           answerIndex: 1,
           explanation:
-            "After ovulation (around day 14) the corpus luteum secretes progesterone, which maintains and thickens the uterus lining for possible implantation. A fall in progesterone triggers menstruation.",
+            "Oestrogen repairs and thickens the uterus lining before ovulation. After ovulation (around day 14) the corpus luteum secretes progesterone, which maintains the thick lining for possible implantation. A fall in progesterone triggers menstruation.",
           difficulty: "challenge",
           hints: [
             "What does progesterone do to the uterus lining?",
@@ -1229,17 +1229,17 @@ export const biologyExam: ComprehensiveExam = {
             "To provide a rigid cellulose wall that prevents the cell bursting",
             "To control what enters and leaves the cell (partially permeable)",
             "To store the cell's genetic information as chromosomal DNA strands",
-            "To release ATP energy from glucose during aerobic cell respiration",
+            "To release energy from glucose during aerobic respiration in cells",
           ],
           answerIndex: 1,
           explanation:
-            "The cell-surface membrane is partially permeable and controls the movement of substances into and out of the cell. The cell wall provides rigidity in plants; the nucleus stores genetic information.",
+            "The cell-surface membrane is partially permeable and controls the movement of substances into and out of the cell. The cell wall provides rigidity in plants; the nucleus stores genetic information; mitochondria release energy in aerobic respiration.",
           difficulty: "warmup",
         },
         {
           id: "exam-biology-mcq-p4-02",
           question:
-            "Which kingdom do organisms with cells that have no nucleus belong to?",
+            "Which group do organisms with cells that have no nucleus belong to?",
           options: [
             "Plants (multicellular autotrophs)",
             "Animals (multicellular heterotrophs)",
@@ -1388,7 +1388,7 @@ export const biologyExam: ComprehensiveExam = {
           ],
           answerIndex: 2,
           explanation:
-            "Arteries normally carry oxygenated blood, but the pulmonary artery carries deoxygenated blood from the right ventricle to the lungs. It still carries blood AWAY from the heart at high pressure.",
+            "Arteries normally carry oxygenated blood, but the pulmonary artery carries deoxygenated blood from the right ventricle to the lungs. It still carries blood AWAY from the heart, which is what makes it an artery.",
           difficulty: "core",
           hints: [
             "Arteries carry blood away from the heart.",
@@ -1666,17 +1666,17 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p1-01",
           question:
-            "A student observes onion epidermal cells under a light microscope at a magnification of x400. The image of one cell measures 8 mm across.\n\n(a) Calculate the real width of the cell in micrometres (um). Show your working. [2]\n(b) State one structure visible in the onion cell that would NOT be present in a human cheek cell. [1]",
+            "A student observes onion epidermal cells under a light microscope at a magnification of x400. The image of one cell measures 8 mm across.\n\n(a) Calculate the real width of the cell in micrometres (µm). Show your working. [2]\n(b) State one structure visible in the onion cell that would NOT be present in a human cheek cell. [1]",
           marks: 3,
           modelAnswer:
-            "(a) Real size = image size / magnification = 8 mm / 400 = 0.02 mm. Convert to micrometres: 0.02 x 1000 = 20 um.\n\n(b) Cellulose cell wall (accept: large permanent vacuole / chloroplasts not in cheek cell but onion epidermis usually lacks chloroplasts, so cell wall/vacuole are safest).",
+            "(a) Real size = image size / magnification = 8 mm / 400 = 0.02 mm. Convert to micrometres: 0.02 x 1000 = 20 µm.\n\n(b) Cellulose cell wall (or a large permanent vacuole). Chloroplasts are not a correct answer here: onion bulb cells grow underground, out of the light, and have none.",
           markScheme: [
             "(a) real size = image / magnification = 8/400 = 0.02 mm [1]",
-            "(a) converted correctly to 20 um [1]",
+            "(a) converted correctly to 20 µm [1]",
             "(b) cell wall / large permanent vacuole [1]",
           ],
           commonError:
-            "Multiplying by the magnification instead of dividing, or forgetting to convert mm to um (1 mm = 1000 um).",
+            "Multiplying by the magnification instead of dividing, or forgetting to convert mm to µm (1 mm = 1000 µm).",
           difficulty: "warmup",
           solutions: [
             {
@@ -1684,7 +1684,7 @@ export const biologyExam: ComprehensiveExam = {
               steps: [
                 "magnification = image size / real size, so real size = image size / magnification",
                 "real size = 8 mm / 400 = 0.02 mm",
-                "0.02 mm x 1000 um/mm = 20 um",
+                "0.02 mm x 1000 µm/mm = 20 µm",
               ],
             },
           ],
@@ -1697,12 +1697,12 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "Diffusion is the net movement of particles (molecules or ions) from a region of higher concentration to a region of lower concentration, down a concentration gradient, due to their random movement. It does not require energy from the cell. Example: carbon dioxide diffuses into the leaf through the stomata for photosynthesis (or oxygen diffuses out).",
           markScheme: [
-            "net movement from higher to lower concentration / down a concentration gradient [1]",
+            "(net) movement from higher to lower concentration / down a concentration gradient [1]",
             "due to random movement / does not require energy [1]",
             "valid leaf example, e.g. CO2 in / O2 out through stomata [1]",
           ],
           commonError:
-            "Saying 'movement' without 'net' or omitting that it is from high to low concentration.",
+            "Leaving out the direction: particles move from a higher to a lower concentration. (It is also good practice to say 'net' movement.)",
           difficulty: "warmup",
         },
         {
@@ -1713,10 +1713,10 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "(a) Any two of: concentration/volume of hydrogen peroxide; concentration/mass of catalase (e.g. same source/amount); pH; volume of solution; same apparatus.\n\n(b) As temperature rises from 10 to 40 degrees C, the enzyme and substrate molecules gain kinetic energy and move faster, so there are more frequent successful collisions and more enzyme-substrate complexes form per second, increasing the rate. Above about 45 degrees C the high temperature breaks the bonds holding the enzyme's tertiary structure, so the active site changes shape (denaturation). The substrate can no longer fit, fewer complexes form, and the rate falls sharply.",
           markScheme: [
-            "(a) Controlled variable 1: concentration or volume of hydrogen peroxide / concentration or mass of catalase",
-            "(a) Controlled variable 2: pH / volume of solution / same apparatus / same source of catalase",
+            "(a) One controlled variable: concentration of hydrogen peroxide / volume of hydrogen peroxide / concentration, mass or source of catalase / pH / total volume of solution",
+            "(a) A second, different controlled variable: concentration of hydrogen peroxide / volume of hydrogen peroxide / concentration, mass or source of catalase / pH / total volume of solution",
             "(b) Increased kinetic energy / faster movement giving more frequent successful collisions",
-            "(b) More enzyme-substrate complexes form per second / rate rises to optimum",
+            "(b) So more enzyme-substrate complexes form per second",
             "(b) Above 45 degrees C high temperature breaks bonds and denatures the enzyme / active site changes shape",
             "(b) Substrate no longer fits the active site / fewer complexes form so rate falls sharply",
           ],
@@ -1737,11 +1737,11 @@ export const biologyExam: ComprehensiveExam = {
             "(a) State the balanced symbol equation for photosynthesis. [2]\n(b) Describe how the structure of a leaf is adapted to obtain the raw materials for photosynthesis. [3]",
           marks: 5,
           modelAnswer:
-            "(a) 6CO2 + 6H2O -> C6H12O6 + 6O2 (in the presence of light and chlorophyll).\n\n(b) The broad, flat lamina gives a large surface area to absorb light and carbon dioxide. Many stomata (mainly on the lower epidermis) allow CO2 to diffuse in. A network of veins (xylem) delivers water to the mesophyll cells. The thin leaf gives short diffusion distances, and air spaces in the spongy mesophyll allow gases to circulate to the photosynthesising cells.",
+            "(a) 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in the presence of light and chlorophyll).\n\n(b) The broad, flat lamina gives a large surface area to absorb light and carbon dioxide. Many stomata (mainly on the lower epidermis) allow CO2 to diffuse in. A network of veins (xylem) delivers water to the mesophyll cells. The thin leaf gives short diffusion distances, and air spaces in the spongy mesophyll allow gases to circulate to the photosynthesising cells.",
           markScheme: [
             "(a) correct reactants and products [1]",
             "(a) balanced with correct numbers (6CO2, 6H2O, 6O2) [1]",
-            "(b) large surface area / thin for light and gas exchange [1]",
+            "(b) broad, flat leaf gives a large surface area / leaf is thin, so CO2 has a short distance to diffuse / air spaces let CO2 reach the cells [1]",
             "(b) stomata allow CO2 to diffuse in [1]",
             "(b) xylem/veins supply water [1]",
           ],
@@ -1750,7 +1750,7 @@ export const biologyExam: ComprehensiveExam = {
           difficulty: "core",
           hints: [
             "Balance carbon, hydrogen and oxygen atoms on both sides.",
-            "Raw materials are CO2 (gas), water (liquid) and light.",
+            "The raw materials are CO2 (a gas) and water (a liquid). Light is the energy source, not a raw material.",
             "Match each raw material to a leaf feature that supplies it.",
           ],
         },
@@ -1761,14 +1761,7 @@ export const biologyExam: ComprehensiveExam = {
           marks: 6,
           modelAnswer:
             "Amylase digests starch (in bread) into maltose; maltase then converts maltose to glucose. Protease (e.g. pepsin in the stomach, trypsin from the pancreas) digests proteins (in meat) into amino acids. Lipase digests fats/lipids (in butter) into fatty acids and glycerol. Bile (from the liver) first emulsifies the fat to increase surface area so lipase works faster. The products (glucose, amino acids, fatty acids and glycerol) are then small and soluble enough to be absorbed.",
-          markScheme: [
-            "amylase: starch -> maltose [1]",
-            "(maltase) maltose -> glucose [1]",
-            "protease: protein -> amino acids [1]",
-            "named protease or site (pepsin/stomach or trypsin/pancreas) [1]",
-            "lipase: fats/lipids -> fatty acids and glycerol [1]",
-            "bile emulsifies fat / increases surface area for lipase [1]",
-          ],
+          markScheme: ["amylase: substrate is starch (in the bread) [1]","amylase: gives maltose (accept sugar) [1]","protease: substrate is protein (in the meat) [1]","protease: gives amino acids [1]","lipase: substrate is fats / lipids (in the butter) [1]","lipase: gives fatty acids and glycerol [1]"],
           commonError:
             "Saying lipase produces 'glucose' or that bile is an enzyme (it is not; it emulsifies fats).",
           difficulty: "core",
@@ -1817,11 +1810,11 @@ export const biologyExam: ComprehensiveExam = {
             "Describe the pathway of water through a plant, from the soil to the atmosphere, naming the tissues and processes involved. [5]",
           marks: 5,
           modelAnswer:
-            "Water is absorbed from the soil into the root hair cells by osmosis (down a water potential gradient). It passes across the root to the xylem. Water travels up the xylem vessels from the roots to the leaves, pulled by the transpiration stream. In the leaf, water moves into the mesophyll cells and evaporates from their surfaces into the air spaces. Finally, water vapour diffuses out through the stomata into the atmosphere (transpiration).",
+            "Water is absorbed from the soil into the root hair cells by osmosis (down a water potential gradient). It passes across the root to the xylem. Water travels up the xylem vessels from the roots to the leaves in the transpiration stream, pulled up as water evaporates from the leaves. In the leaf, water moves into the mesophyll cells and evaporates from their surfaces into the air spaces. Finally, water vapour diffuses out through the stomata into the atmosphere (transpiration).",
           markScheme: [
             "uptake into root hair cells by osmosis [1]",
-            "water enters and travels up the xylem [1]",
-            "moves up to the leaf / transpiration pull [1]",
+            "water passes across the root into the xylem [1]",
+            "water moves up the xylem to the leaves / transpiration pull [1]",
             "evaporation from mesophyll cell surfaces into air spaces [1]",
             "diffusion of water vapour out of stomata [1]",
           ],
@@ -1864,13 +1857,7 @@ export const biologyExam: ComprehensiveExam = {
           marks: 5,
           modelAnswer:
             "Phagocytes (a type of white blood cell) detect and engulf the bacteria by phagocytosis, then digest them using enzymes. Lymphocytes recognise the antigens on the surface of the bacteria. A lymphocyte with a complementary antibody is activated and divides to produce many identical cells. These produce specific antibodies that bind to the antigens, clumping the bacteria together (agglutination) and marking them for destruction, or neutralising toxins. Memory cells are also produced, allowing a faster, larger response if the same pathogen is met again.",
-          markScheme: [
-            "phagocytes engulf / ingest bacteria by phagocytosis [1]",
-            "lymphocytes recognise antigens [1]",
-            "lymphocytes produce specific antibodies [1]",
-            "antibodies bind to antigens / agglutinate / neutralise toxins [1]",
-            "memory cells produced for faster future response [1]",
-          ],
+          markScheme: ["phagocytes engulf / ingest bacteria by phagocytosis [1]","phagocytes digest the bacteria using enzymes [1]","lymphocytes recognise antigens [1]","lymphocytes produce specific antibodies [1]","antibodies bind to antigens / agglutinate / neutralise toxins [1]","memory cells produced for faster future response [1]"],
           commonError:
             "Saying antibodies 'eat' the bacteria — antibodies bind and mark them; phagocytes do the engulfing.",
           difficulty: "core",
@@ -1909,7 +1896,7 @@ export const biologyExam: ComprehensiveExam = {
             "Describe the sequence of events in a reflex action when a person touches a hot object, naming the parts of the reflex arc in order. [5]",
           marks: 5,
           modelAnswer:
-            "The heat is detected by temperature/pain receptors in the skin (the stimulus). An electrical impulse passes along a sensory neurone to the spinal cord (the CNS). In the spinal cord the impulse passes across a synapse to a relay neurone, and then across another synapse to a motor neurone. The motor neurone carries the impulse to the effector, a muscle in the arm, which contracts to pull the hand away (the response). This happens rapidly and automatically, without conscious thought, protecting the body from harm.",
+            "The heat (the stimulus) is detected by temperature/pain receptors in the skin. An electrical impulse passes along a sensory neurone to the spinal cord (the CNS). In the spinal cord the impulse passes across a synapse to a relay neurone, and then across another synapse to a motor neurone. The motor neurone carries the impulse to the effector, a muscle in the arm, which contracts to pull the hand away (the response). This happens rapidly and automatically, without conscious thought, protecting the body from harm.",
           markScheme: [
             "receptor in skin detects stimulus [1]",
             "sensory neurone carries impulse to CNS/spinal cord [1]",
@@ -1929,16 +1916,16 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p1-12",
           question:
-            "(a) Define the term pollination. [1]\n(b) Describe two ways in which an insect-pollinated flower is adapted to attract insects and ensure pollen transfer. [4]",
+            "(a) Define the term pollination. [1]\n(b) Describe two ways in which an insect-pollinated flower is adapted for pollination by insects, and explain how each one helps. [4]",
           marks: 5,
           modelAnswer:
             "(a) Pollination is the transfer of pollen grains from the anther (male part) to the stigma (female part) of a flower.\n\n(b) Insect-pollinated flowers have large, brightly coloured petals and a scent to attract insects, and produce nectar as a reward. The anthers and stigma are positioned inside the flower so that a visiting insect brushes against them. The pollen is often sticky or spiky so it sticks to the insect's body, and the stigma is sticky to pick up pollen from the insect.",
           markScheme: [
             "(a) transfer of pollen from anther to stigma [1]",
-            "(b) brightly coloured petals/scent/nectar to attract insects [1]",
-            "(b) explanation that this draws insects in [1]",
-            "(b) sticky/spiky pollen sticks to insect [1]",
-            "(b) anthers/stigma positioned so insect touches them / sticky stigma [1]",
+            "(b) first adaptation: large, brightly coloured petals / scent / nectar / sticky or spiky pollen / anthers and stigma inside the flower / sticky stigma [1]",
+            "(b) how the first one helps: attracts insects / rewards insects so they visit / pollen sticks to the insect's body / insect brushes against the anthers and stigma / stigma picks up pollen from the insect [1]",
+            "(b) second, different adaptation: large, brightly coloured petals / scent / nectar / sticky or spiky pollen / anthers and stigma inside the flower / sticky stigma [1]",
+            "(b) how the second one helps: attracts insects / rewards insects so they visit / pollen sticks to the insect's body / insect brushes against the anthers and stigma / stigma picks up pollen from the insect [1]",
           ],
           commonError:
             "Confusing pollination with fertilisation, or giving wind-pollination features for an insect-pollinated flower.",
@@ -1955,12 +1942,12 @@ export const biologyExam: ComprehensiveExam = {
             "In pea plants, the allele for round seeds (R) is dominant to the allele for wrinkled seeds (r). A heterozygous round-seeded plant is crossed with a wrinkled-seeded plant.\n\n(a) State the genotypes of the two parents. [1]\n(b) Draw a genetic diagram (Punnett square) to show the offspring genotypes and give the expected phenotype ratio. [4]",
           marks: 5,
           modelAnswer:
-            "(a) Heterozygous round = Rr; wrinkled = rr.\n\n(b) Parents: Rr x rr. Gametes from Rr are R and r; gametes from rr are r and r.\nPunnett square:\n      r       r\nR |  Rr  |  Rr\nr |  rr  |  rr\nOffspring genotypes: 2 Rr : 2 rr, i.e. 1 Rr : 1 rr.\nPhenotypes: 1 round : 1 wrinkled (a 1 : 1 ratio).",
+            "(a) Heterozygous round = Rr; wrinkled = rr.\n\n(b) Parents: Rr x rr. Gametes from Rr are R and r; gametes from rr are r and r.\nPunnett square:\n\n|  | r | r |\n| --- | --- | --- |\n| **R** | Rr | Rr |\n| **r** | rr | rr |\n\nOffspring genotypes: 2 Rr : 2 rr, i.e. 1 Rr : 1 rr.\nPhenotypes: Rr is round and rr is wrinkled, so the ratio is 1 round : 1 wrinkled (1 : 1).",
           markScheme: [
             "(a) parents Rr and rr [1]",
             "(b) correct gametes R and r / r and r [1]",
             "(b) Punnett square with Rr, Rr, rr, rr [1]",
-            "(b) genotype ratio 1 Rr : 1 rr [1]",
+            "(b) links genotype to phenotype: Rr = round, rr = wrinkled (or gives the genotype ratio 1 Rr : 1 rr) [1]",
             "(b) phenotype ratio 1 round : 1 wrinkled [1]",
           ],
           commonError:
@@ -2030,14 +2017,7 @@ export const biologyExam: ComprehensiveExam = {
           marks: 6,
           modelAnswer:
             "1. Large surface area: the millions of alveoli provide a very large total surface area, so more gas can diffuse at once. 2. Thin walls (one cell thick): the alveolar wall and capillary wall are each one cell thick, giving a short diffusion distance for oxygen and carbon dioxide. 3. Rich blood (capillary) supply: blood constantly flows past carrying oxygen away and bringing carbon dioxide, maintaining a steep concentration gradient. 4. Moist lining: gases dissolve in the moisture before diffusing across. (Any three explained.)",
-          markScheme: [
-            "Adaptation 1: large surface area (millions of alveoli)",
-            "Explanation 1: more gas can diffuse at once / faster exchange",
-            "Adaptation 2: thin walls / alveolar and capillary walls one cell thick",
-            "Explanation 2: gives a very short diffusion distance for oxygen and carbon dioxide",
-            "Adaptation 3: rich blood (capillary) supply / moist lining",
-            "Explanation 3: maintains a steep concentration gradient / gases dissolve before diffusing",
-          ],
+          markScheme: ["large surface area (millions of alveoli)","so more gas can diffuse at once / faster exchange","thin walls / alveolar and capillary walls one cell thick","so there is a very short diffusion distance for oxygen and carbon dioxide","rich blood (capillary) supply","so a steep concentration gradient is maintained","moist lining","so gases dissolve before they diffuse across"],
           commonError:
             "Listing the adaptations without explaining how each one helps gas exchange (the explanation marks are lost).",
           difficulty: "core",
@@ -2077,7 +2057,7 @@ export const biologyExam: ComprehensiveExam = {
             "Cystic fibrosis is caused by a recessive allele (f); the normal allele (F) is dominant. Two parents who are both carriers have a child.\n\n(a) Using a genetic diagram, find the probability that the child has cystic fibrosis. [3]\n(b) Explain why two unaffected parents can have an affected child. [2]",
           marks: 5,
           modelAnswer:
-            "(a) Both parents are carriers: Ff x Ff. Gametes: F and f from each.\nPunnett square:\n      F       f\nF |  FF  |  Ff\nf |  Ff  |  ff\nOffspring: 1 FF : 2 Ff : 1 ff. Only ff has cystic fibrosis, so the probability is 1 in 4 (25%).\n\n(b) Each parent is heterozygous (Ff): they carry one recessive f allele but are unaffected because the dominant F allele produces a functional protein. If both pass on their f allele, the child is ff and is affected.",
+            "(a) Both parents are carriers: Ff x Ff. Gametes: F and f from each.\nPunnett square:\n\n|  | F | f |\n| --- | --- | --- |\n| **F** | FF | Ff |\n| **f** | Ff | ff |\n\nOffspring: 1 FF : 2 Ff : 1 ff. Only ff has cystic fibrosis, so the probability is 1 in 4 (25%).\n\n(b) Each parent is heterozygous (Ff): they carry one recessive f allele but are unaffected because the dominant F allele produces a functional protein. If both pass on their f allele, the child is ff and is affected.",
           markScheme: [
             "(a) parents Ff x Ff with correct gametes [1]",
             "(a) Punnett square giving FF, Ff, Ff, ff [1]",
@@ -2166,9 +2146,9 @@ export const biologyExam: ComprehensiveExam = {
             "List, in order of increasing size, the levels of organisation in a multicellular organism, and give an example of each from a flowering plant. [4]",
           marks: 4,
           modelAnswer:
-            "Cell (e.g. a palisade mesophyll cell) -> tissue (e.g. xylem or palisade mesophyll tissue) -> organ (e.g. a leaf) -> organ system (e.g. the shoot/transport system) -> organism (the whole plant). A tissue is a group of similar cells with a common function; an organ is several tissues working together.",
+            "Organelle (e.g. a chloroplast) -> cell (e.g. a palisade mesophyll cell) -> tissue (e.g. xylem or palisade mesophyll tissue) -> organ (e.g. a leaf) -> organ system (e.g. the shoot/transport system) -> organism (the whole plant). A tissue is a group of similar cells with a common function; an organ is several tissues working together.",
           markScheme: [
-            "correct order: cell -> tissue -> organ -> organ system (-> organism) [1]",
+            "correct order: (organelle ->) cell -> tissue -> organ -> organ system (-> organism) [1]",
             "valid cell example (e.g. palisade cell) [1]",
             "valid tissue example (e.g. xylem) [1]",
             "valid organ example (e.g. leaf) [1]",
@@ -2185,7 +2165,7 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "Osmosis is the net movement of water molecules from a region of higher water potential to a region of lower water potential through a partially permeable membrane; it is passive and needs no energy. Example: water uptake into root hair cells from the soil. Active transport is the movement of particles against a concentration gradient using energy from respiration. Example: uptake of mineral ions (e.g. nitrate) into root hair cells from dilute soil water.",
           markScheme: [
-            "osmosis = movement of water, high to low water potential, through partially permeable membrane, passive [1]",
+            "osmosis = (net) movement of water from higher to lower water potential / from dilute to concentrated solution, through a partially permeable membrane ('passive' is not needed for the mark) [1]",
             "osmosis example (water into root hair cell) [1]",
             "active transport = against gradient, requires energy from respiration [1]",
             "active transport example (mineral ion uptake) [1]",
@@ -2218,7 +2198,7 @@ export const biologyExam: ComprehensiveExam = {
           difficulty: "core",
           hints: [
             "All three contain C, H, O; one has an extra element.",
-            "Which element is unique to proteins?",
+            "Which element do proteins contain that carbohydrates and lipids do not?",
             "Biuret is the protein test.",
           ],
         },
@@ -2229,12 +2209,7 @@ export const biologyExam: ComprehensiveExam = {
           marks: 4,
           modelAnswer:
             "At a low pH (acidic), conditions are far from amylase's optimum of about 7. The excess hydrogen ions interfere with and break the bonds (hydrogen bonds and ionic interactions) that hold the enzyme's tertiary structure, so the active site changes shape. The substrate (starch) can no longer fit into the active site, so fewer or no enzyme-substrate complexes form. The enzyme is denatured and its activity falls greatly or stops.",
-          markScheme: [
-            "pH far below the optimum [1]",
-            "bonds maintaining tertiary structure are broken [1]",
-            "active site changes shape [1]",
-            "substrate no longer fits / enzyme denatured / activity falls [1]",
-          ],
+          markScheme: ["far below the optimum pH the enzyme works more slowly / stops working [1]","the enzyme is denatured / the bonds that hold its shape are broken [1]","the active site changes shape [1]","starch (the substrate) no longer fits the active site / fewer enzyme-substrate complexes form [1]"],
           commonError:
             "Saying low pH simply 'slows' the enzyme down, without explaining the change to the active-site shape.",
           difficulty: "core",
@@ -2247,17 +2222,11 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p2-05",
           question:
-            "Describe an experiment to show that light is needed for photosynthesis, using a destarched plant. Include how you would obtain a control. [5]",
+            "Describe an experiment, using a potted plant, to show that light is needed for photosynthesis. Include how you would destarch the plant and what you would use as a control. [5]",
           marks: 5,
           modelAnswer:
-            "Destarch the plant by keeping it in the dark for 24-48 hours so any stored starch is used up. Cover part of one leaf with aluminium foil (or a card stencil) so that part is in darkness, leaving the rest exposed to light; this provides the variable. Leave the plant in bright light for several hours. Remove the leaf, boil it in water (to kill cells/stop reactions), then boil it in ethanol to remove the chlorophyll, rinse in water to soften, and add iodine solution. The part that was exposed to light turns blue-black (starch present); the covered part stays orange-brown (no starch). This shows light is needed for photosynthesis. The covered region acts as the control, identical except for the absence of light.",
-          markScheme: [
-            "destarch plant by leaving in the dark [1]",
-            "cover part of a leaf to exclude light (the control comparison) [1]",
-            "leave in light, then test the leaf for starch with iodine (after ethanol) [1]",
-            "exposed part turns blue-black; covered part stays brown [1]",
-            "conclusion: light needed for photosynthesis / covered area is the control [1]",
-          ],
+            "Destarch the plant by keeping it in the dark for 24-48 hours so any stored starch is used up. Cover part of one leaf with aluminium foil (or a card stencil) so that this part gets no light, and leave the rest of the leaf uncovered. Leave the plant in bright light for several hours. Remove the leaf and dip it in boiling water (to kill the cells and stop reactions). Then warm it in ethanol in a hot-water bath to remove the chlorophyll, with no flame nearby because ethanol is highly flammable. Rinse it in water to soften it, and add iodine solution. The part that was exposed to light turns blue-black (starch present); the covered part stays orange-brown (no starch). This shows light is needed for photosynthesis. The uncovered part is the control: it is the same leaf, treated in the same way, but it does get light.",
+          markScheme: ["destarch the plant by leaving it in the dark (24-48 hours) [1]","cover part of a leaf with foil or card so that it gets no light [1]","leave the plant in bright light for several hours [1]","test the leaf for starch: remove the chlorophyll with ethanol, then add iodine solution [1]","control: the uncovered part of the leaf (or an uncovered leaf), treated in the same way but given light [1]","uncovered part turns blue-black and covered part stays orange-brown, so light is needed [1]"],
           commonError:
             "Forgetting to destarch the plant first, so the result could be due to pre-existing starch.",
           difficulty: "core",
@@ -2292,13 +2261,7 @@ export const biologyExam: ComprehensiveExam = {
           marks: 5,
           modelAnswer:
             "The inner surface is folded and covered in many villi, and each villus has microvilli, giving a very large surface area for absorption. The wall of each villus is one cell thick (thin), giving a short diffusion distance into the blood. Each villus has a dense network of blood capillaries that carry away absorbed glucose and amino acids, maintaining a steep concentration gradient. There is also a lacteal that absorbs fatty acids and glycerol. The intestine is also long, increasing the time and area for absorption.",
-          markScheme: [
-            "large surface area from villi and microvilli [1]",
-            "thin wall (one cell thick) / short diffusion distance [1]",
-            "good blood supply (capillaries) maintains gradient [1]",
-            "lacteal for fat absorption / long length [1]",
-            "any further valid adaptation explained [1]",
-          ],
+          markScheme: ["many villi and microvilli / folded lining / great length [1]","so there is a very large surface area for absorption [1]","wall of each villus is one cell thick [1]","so there is a short diffusion distance into the blood [1]","dense network of capillaries / good blood supply [1]","carries absorbed food away, so a steep concentration gradient is maintained [1]","lacteal absorbs fatty acids and glycerol [1]"],
           commonError:
             "Confusing villi (absorption) with the function of the stomach or describing digestion rather than absorption.",
           difficulty: "core",
@@ -2314,7 +2277,7 @@ export const biologyExam: ComprehensiveExam = {
             "Explain how guard cells open and close the stomata, and why stomata usually close at night. [5]",
           marks: 5,
           modelAnswer:
-            "When guard cells take in water by osmosis they become turgid. Because the inner wall of each guard cell is thicker and less stretchy than the outer wall, the cells bend/bow apart, opening the stoma. To open, guard cells actively accumulate ions (e.g. potassium), lowering their water potential so water enters by osmosis. When guard cells lose water and become flaccid, they straighten and the stoma closes. At night there is no light for photosynthesis, so there is no need to take in carbon dioxide; closing the stomata reduces water loss by transpiration without affecting photosynthesis.",
+            "When guard cells take in water by osmosis they become turgid. Because the inner wall of each guard cell is thicker and less stretchy than the outer wall, the cells bend/bow apart, opening the stoma. (Extension, beyond 4BI1: to open, guard cells actively take in potassium ions. This lowers their water potential, so water enters by osmosis.) When guard cells lose water and become flaccid, they straighten and the stoma closes. At night there is no light for photosynthesis, so there is no need to take in carbon dioxide; closing the stomata reduces water loss by transpiration without affecting photosynthesis.",
           markScheme: [
             "guard cells become turgid when they gain water by osmosis [1]",
             "uneven wall thickening causes the cells to bow / open the pore [1]",
@@ -2339,12 +2302,12 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "Arteries carry blood away from the heart at high pressure. They have thick, muscular and elastic walls and a narrow lumen to withstand and maintain the pressure. Veins carry blood back to the heart at low pressure. They have thinner walls, a wide lumen, and valves to prevent backflow of blood. Capillaries are tiny vessels that link arteries to veins and are the site of exchange of substances with tissues. They have walls one cell thick, giving a short diffusion distance, allowing oxygen, glucose and wastes to be exchanged with cells.",
           markScheme: [
-            "artery: carries blood away from heart at high pressure [1]",
-            "artery: thick muscular/elastic wall, narrow lumen [1]",
-            "vein: carries blood to heart at low pressure, has valves [1]",
-            "vein: thin wall, wide lumen [1]",
-            "capillary: one-cell-thick wall, site of exchange [1]",
-            "capillary: short diffusion distance for substances [1]",
+            "artery: carries blood away from the heart (at high pressure) [1]",
+            "artery: thick, muscular / elastic wall (and a narrow lumen) [1]",
+            "vein: carries blood back to the heart (at low pressure) [1]",
+            "vein: thin wall / wide lumen / valves to stop backflow [1]",
+            "capillary: where substances are exchanged with the tissues [1]",
+            "capillary: wall one cell thick / short diffusion distance [1]",
           ],
           commonError:
             "Stating veins have thick muscular walls (that is arteries) or that capillaries have valves.",
@@ -2358,16 +2321,16 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p2-10",
           question:
-            "(a) Write the word equation for aerobic respiration. [1]\n(b) Compare the energy released and products of aerobic and anaerobic respiration in a human muscle cell. [4]",
+            "(a) Write the word equation for aerobic respiration. [1]\n(b) Compare aerobic and anaerobic respiration in a human muscle cell. Include the use of oxygen, the products and the energy released. [4]",
           marks: 5,
           modelAnswer:
             "(a) glucose + oxygen -> carbon dioxide + water (+ energy).\n\n(b) Aerobic respiration uses oxygen and completely breaks down glucose to carbon dioxide and water, releasing a large amount of energy per glucose molecule. Anaerobic respiration in muscle occurs without oxygen and only partly breaks down glucose into lactic acid, releasing a much smaller amount of energy. The lactic acid builds up and must later be oxidised, creating an oxygen debt. So aerobic respiration releases more energy and has different products from anaerobic respiration.",
           markScheme: [
             "(a) glucose + oxygen -> carbon dioxide + water [1]",
             "(b) aerobic uses oxygen / anaerobic does not [1]",
-            "(b) aerobic products CO2 + water; anaerobic product lactic acid [1]",
+            "(b) aerobic products are carbon dioxide and water [1]",
+            "(b) anaerobic product is lactic acid [1]",
             "(b) aerobic releases much more energy than anaerobic [1]",
-            "(b) anaerobic produces lactic acid / oxygen debt [1]",
           ],
           commonError:
             "Stating that anaerobic respiration in muscle produces ethanol and CO2 (that is yeast, not human muscle).",
@@ -2453,10 +2416,10 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "(a) A sperm cell has a tail (flagellum) to swim to the egg, and many mitochondria to release energy for swimming. It also has an acrosome containing enzymes to digest a path into the egg, and a haploid nucleus.\n\n(b) An egg cell is large and contains a store of food (yolk/cytoplasm) to nourish the early embryo. After fertilisation its membrane changes to prevent the entry of more than one sperm. It also has a haploid nucleus and a jelly coat.",
           markScheme: [
-            "(a) tail/flagellum for swimming [1]",
-            "(a) many mitochondria for energy / acrosome with enzymes [1]",
-            "(b) food store (yolk/cytoplasm) for the embryo [1]",
-            "(b) membrane changes after fertilisation to block more sperm / large size [1]",
+            "(a) One adaptation of a sperm: tail/flagellum for swimming / many mitochondria to release energy / acrosome with enzymes to enter the egg / haploid nucleus [1]",
+            "(a) A second, different adaptation of a sperm: tail/flagellum for swimming / many mitochondria to release energy / acrosome with enzymes to enter the egg / haploid nucleus [1]",
+            "(b) One adaptation of an egg: food store (yolk/cytoplasm) for the embryo / large size / membrane or jelly coat changes after fertilisation to block more sperm / haploid nucleus [1]",
+            "(b) A second, different adaptation of an egg: food store (yolk/cytoplasm) for the embryo / large size / membrane or jelly coat changes after fertilisation to block more sperm / haploid nucleus [1]",
           ],
           commonError:
             "Giving the same adaptation for both, or saying the egg 'swims' to the sperm.",
@@ -2493,8 +2456,8 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "(a) A pyramid of biomass shows the total dry mass of all the organisms at each trophic level in an area, drawn as bars to scale. Because energy and biomass are lost between levels, each bar is usually smaller than the one below, giving an upright pyramid.\n\n(b) A pyramid of numbers counts the number of organisms at each level, ignoring their size. One very large oak tree (a single producer) supports many caterpillars, so the producer bar is narrow while the primary consumer bar is wide - the pyramid is inverted at the bottom. The birds are fewer than the caterpillars, so the top narrows again, giving an irregular shape.",
           markScheme: [
-            "(a) total (dry) mass of organisms at each level [1]",
-            "(a) usually upright because biomass decreases up the chain [1]",
+            "(a) total (dry) mass / biomass of the organisms [1]",
+            "(a) at each trophic level (of a food chain or in an area) [1]",
             "(b) numbers ignore organism size [1]",
             "(b) one large tree supports many caterpillars [1]",
             "(b) so the producer bar is narrow / pyramid is inverted or irregular [1]",
@@ -2511,7 +2474,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p2-17",
           question:
-            "Describe the processes in the nitrogen cycle that (a) convert nitrogen gas into nitrogen compounds and (b) return nitrogen gas to the atmosphere. Name the type of bacteria involved in each. [5]",
+            "Describe the processes in the nitrogen cycle that (a) convert nitrogen gas into ammonium ions and then into nitrate ions, and (b) return nitrogen gas to the atmosphere. Name the type of bacteria involved in each process. [5]",
           marks: 5,
           modelAnswer:
             "(a) Nitrogen fixation converts nitrogen gas (N2) from the air into ammonium compounds/nitrates that plants can use. This is carried out by nitrogen-fixing bacteria (e.g. in the root nodules of legumes) and also by lightning. Nitrifying bacteria then convert ammonium ions into nitrites and nitrates (nitrification).\n\n(b) Denitrifying bacteria convert nitrates in the soil back into nitrogen gas, which returns to the atmosphere (denitrification). This commonly happens in waterlogged, anaerobic soils.",
@@ -2534,18 +2497,18 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p2-18",
           question:
-            "A field of 600 m^2 contains dandelions. A student throws ten 0.5 m x 0.5 m quadrats at random and counts a mean of 4 dandelions per quadrat.\n\n(a) Calculate the estimated total number of dandelions in the field. Show your working. [3]\n(b) Give one way the student could improve the reliability of the estimate. [1]",
+            "A field of 600 m² contains dandelions. A student places ten 0.5 m x 0.5 m quadrats at random positions and counts a mean of 4 dandelions per quadrat.\n\n(a) Calculate the estimated total number of dandelions in the field. Show your working. [3]\n(b) Give one way the student could improve the reliability of the estimate. [1]",
           marks: 4,
           modelAnswer:
-            "(a) Area of one quadrat = 0.5 x 0.5 = 0.25 m^2. Mean density = 4 dandelions / 0.25 m^2 = 16 dandelions per m^2. Estimated total = 16 x 600 = 9600 dandelions.\n\n(b) Use more quadrats / a larger number of samples (to give a more representative mean and reduce the effect of anomalies). (Accept: ensure sampling is genuinely random.)",
+            "(a) Area of one quadrat = 0.5 x 0.5 = 0.25 m². Mean density = 4 dandelions / 0.25 m² = 16 dandelions per m². Estimated total = 16 x 600 = 9600 dandelions. (Or: 600 / 0.25 = 2400 quadrats would fit in the field, and 2400 x 4 = 9600.)\n\n(b) Use more quadrats / a larger number of samples (to give a more representative mean and reduce the effect of anomalies).",
           markScheme: [
-            "(a) quadrat area = 0.25 m^2 [1]",
-            "(a) density = 4 / 0.25 = 16 per m^2 [1]",
-            "(a) total = 16 x 600 = 9600 [1]",
-            "(b) take more quadrats / more samples / ensure random [1]",
+            "(a) quadrat area = 0.25 m² [1]",
+            "(a) density = 4 / 0.25 = 16 per m² (or 600 / 0.25 = 2400 quadrats would fit in the field) [1]",
+            "(a) total = 16 x 600 = 9600 (or 2400 x 4 = 9600) [1]",
+            "(b) take more quadrats / more samples [1]",
           ],
           commonError:
-            "Forgetting to convert per-quadrat counts to per-m^2 before scaling up (multiplying 4 x 600 = 2400 is wrong because the quadrat is not 1 m^2).",
+            "Forgetting to allow for the size of the quadrat before scaling up (4 x 600 = 2400 dandelions is wrong because the quadrat is not 1 m²).",
           difficulty: "core",
           hints: [
             "First find the area of one quadrat.",
@@ -2556,8 +2519,8 @@ export const biologyExam: ComprehensiveExam = {
             {
               label: "Estimating population from quadrats",
               steps: [
-                "quadrat area = 0.5 m x 0.5 m = 0.25 m^2",
-                "density = mean count / quadrat area = 4 / 0.25 = 16 per m^2",
+                "quadrat area = 0.5 m x 0.5 m = 0.25 m²",
+                "density = mean count / quadrat area = 4 / 0.25 = 16 per m²",
                 "total = density x field area = 16 x 600 = 9600 dandelions",
               ],
             },
@@ -2571,10 +2534,10 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "Deforestation destroys habitats, so the species that lived there lose their food and shelter and their populations fall or become extinct, reducing biodiversity. Pollution, for example water pollution by fertilisers, causes eutrophication that kills aquatic organisms and reduces the variety of species in the water. (Other valid examples: overfishing/hunting reducing populations; introduction of non-native species outcompeting natives.) Each reduces the number and variety of species in an ecosystem.",
           markScheme: [
-            "First named example: deforestation",
-            "Effect of deforestation: destroys habitats / species lose food and shelter / populations fall or become extinct",
-            "Second named example: water pollution by fertilisers (eutrophication) / overfishing / non-native species",
-            "Effect of second example: kills aquatic organisms / outcompetes natives / reduces the variety of species",
+            "First named activity: deforestation / pollution, e.g. fertiliser causing eutrophication / overfishing or hunting / introducing non-native species / any other valid human activity",
+            "Effect of the first activity: habitats destroyed / loss of food or shelter / organisms killed / native species outcompeted, so populations fall or species die out",
+            "Second, different named activity: deforestation / pollution, e.g. fertiliser causing eutrophication / overfishing or hunting / introducing non-native species / any other valid human activity",
+            "Effect of the second activity: habitats destroyed / loss of food or shelter / organisms killed / native species outcompeted, so populations fall or species die out",
           ],
           commonError:
             "Naming an activity but not stating how it actually reduces the number/variety of species.",
@@ -2623,7 +2586,7 @@ export const biologyExam: ComprehensiveExam = {
             "State three characteristics that all living organisms share, and briefly explain what each means. [3]",
           marks: 3,
           modelAnswer:
-            "Any three of: Nutrition - taking in materials for energy, growth and development. Respiration - chemical reactions in cells that release energy from nutrient molecules. Excretion - removal of toxic metabolic wastes. Growth - a permanent increase in size and dry mass. Movement - an action causing a change of position or place. Sensitivity - the ability to detect and respond to stimuli. Reproduction - producing more of the same kind of organism.",
+            "Any three of: Nutrition - taking in materials for energy, growth and development. Respiration - chemical reactions in cells that release energy from nutrient molecules. Excretion - removal of toxic metabolic wastes. Growth - a permanent increase in size and dry mass. Movement - an action causing a change of position or place. Sensitivity - the ability to detect and respond to stimuli. Reproduction - producing more of the same kind of organism. Control of internal conditions - keeping conditions inside the body, such as temperature and water content, steady (homeostasis).",
           markScheme: [
             "first characteristic correctly named and explained [1]",
             "second characteristic correctly named and explained [1]",
@@ -2639,15 +2602,15 @@ export const biologyExam: ComprehensiveExam = {
             "Describe how you could demonstrate osmosis using Visking (dialysis) tubing, sugar solution and water, and predict the result. [4]",
           marks: 4,
           modelAnswer:
-            "Fill a length of Visking tubing with concentrated sugar solution, tie both ends, and record its starting mass (or place it through a stopper into a capillary tube to watch the level). Place the tubing in a beaker of distilled water. Leave it for a set time. Water has a higher water potential outside than inside, so water moves into the tubing by osmosis through the partially permeable Visking membrane. The tubing increases in mass / the level in the capillary rises, showing that water has moved in by osmosis. The sugar molecules are too large to pass out.",
+            "Fill a length of Visking tubing with concentrated sucrose (sugar) solution, tie both ends, and record its starting mass (or fix the open end to a capillary tube to watch the level). Place the tubing in a beaker of distilled water. Leave it for a set time. Water has a higher water potential outside than inside, so water moves into the tubing by osmosis through the partially permeable Visking membrane. The tubing increases in mass / the level in the capillary rises, showing that water has moved in by osmosis. The sucrose molecules are too large to pass out easily.",
           markScheme: [
             "set up: sugar solution in Visking tubing placed in water [1]",
-            "water has higher water potential outside than inside [1]",
+            "water has higher water potential outside than inside / the liquid outside is more dilute than the solution inside [1]",
             "water moves in by osmosis through the partially permeable membrane [1]",
             "result: tubing gains mass / level rises [1]",
           ],
           commonError:
-            "Saying sugar moves out (it is too large) instead of water moving in.",
+            "Saying that sugar moves out instead of water moving in (sucrose molecules are too large to pass through easily).",
           difficulty: "core",
           hints: [
             "Visking tubing models a partially permeable membrane.",
@@ -2665,7 +2628,7 @@ export const biologyExam: ComprehensiveExam = {
           markScheme: [
             "active site has a particular/complementary shape [1]",
             "only a substrate of matching shape fits (like a key in a lock) [1]",
-            "so each enzyme acts on only one substrate / is specific [1]",
+            "so each enzyme acts on only one substrate / catalyses only one type of reaction [1]",
           ],
           commonError:
             "Saying any substrate can fit if forced; the shape must be complementary.",
@@ -2682,8 +2645,8 @@ export const biologyExam: ComprehensiveExam = {
             "(a) CO2 is a raw material for photosynthesis [1]",
             "(a) more CO2 = faster rate of reaction [1]",
             "(a) rate plateaus when another factor becomes limiting [1]",
-            "(b) increases photosynthesis / growth / yield [1]",
-            "(b) economic benefit (more/faster crop) [1]",
+            "(b) raises the rate of photosynthesis, so more glucose is made [1]",
+            "(b) so the crop grows faster / yield increases / more profit [1]",
           ],
           commonError:
             "Saying CO2 'gives the plant energy' - it is a raw material; light provides the energy.",
@@ -2702,10 +2665,10 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "The liver produces bile, which is stored in the gall bladder and released into the small intestine; bile emulsifies fats (increasing their surface area for lipase) and neutralises acidic chyme from the stomach. The liver also receives the products of digestion (e.g. glucose, amino acids) from the small intestine via the hepatic portal vein. It regulates blood glucose by converting excess glucose to glycogen for storage (under the action of insulin). Excess amino acids are broken down in the liver (deamination), forming urea, which is excreted by the kidneys.",
           markScheme: [
-            "produces bile which emulsifies fat / neutralises acid [1]",
-            "receives products of digestion from the small intestine [1]",
-            "regulates blood glucose / stores glycogen [1]",
-            "deaminates excess amino acids forming urea [1]",
+            "makes bile [1]",
+            "bile emulsifies fats / neutralises stomach acid [1]",
+            "converts excess glucose into glycogen for storage / helps to control blood glucose [1]",
+            "breaks down excess amino acids (deamination), forming urea [1]",
           ],
           commonError:
             "Saying bile is an enzyme, or that the liver makes urine (the kidney does).",
@@ -2750,7 +2713,7 @@ export const biologyExam: ComprehensiveExam = {
             "pulmonary: heart to lungs and back [1]",
             "systemic: heart to body and back [1]",
             "separation means fully oxygenated blood delivered to body [1]",
-            "blood can be pumped at high pressure / efficient O2 delivery [1]",
+            "so the cells get more oxygen for respiration / blood can be pumped to the body at higher pressure [1]",
           ],
           commonError:
             "Reversing the two circuits or thinking the left side pumps to the lungs.",
@@ -2933,10 +2896,10 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p3-15",
           question:
-            "Explain the difference between continuous and discontinuous variation, giving one example of each in humans, and state how each type is determined. [4]",
+            "Extension (beyond 4BI1): Explain the difference between continuous and discontinuous variation, giving one example of each in humans, and state how each type is determined. [4]",
           marks: 4,
           modelAnswer:
-            "Continuous variation shows a range of values with no distinct categories, for example human height or mass. It is controlled by several genes (polygenic) and is also influenced by the environment. Discontinuous variation shows distinct categories with no intermediates, for example ABO blood group or the ability to roll the tongue. It is usually controlled by one or a few genes and is little affected by the environment.",
+            "Continuous variation shows a range of values with no distinct categories, for example human height or mass. It is controlled by several genes (polygenic) and is also influenced by the environment. Discontinuous variation shows distinct categories with no intermediates, for example ABO blood group. It is usually controlled by one or a few genes and is little affected by the environment.",
           markScheme: [
             "continuous = range of values, no distinct categories [1]",
             "continuous example (height/mass) controlled by many genes and environment [1]",
@@ -2958,13 +2921,13 @@ export const biologyExam: ComprehensiveExam = {
             "A food web in a garden is shown by the relationships: lettuce is eaten by slugs and aphids; slugs are eaten by thrushes; aphids are eaten by ladybirds; ladybirds are eaten by thrushes.\n\n(a) Name a producer and a tertiary consumer in this web. [2]\n(b) Predict and explain what would happen to the lettuce and ladybird populations if all the thrushes were removed. [3]",
           marks: 5,
           modelAnswer:
-            "(a) Producer = lettuce. Tertiary consumer = thrush (when it eats ladybirds, which eat aphids, which eat lettuce). \n\n(b) With the thrushes removed, the slug population would increase because they are no longer eaten by thrushes, so more lettuce would be eaten and the lettuce population would fall. The ladybird population would increase at first because thrushes no longer eat them; this could reduce the aphid population. The effects ripple through the web because removing one organism changes the populations it feeds on and is fed on by.",
+            "(a) Producer = lettuce. Tertiary consumer = thrush (when it eats ladybirds, which eat aphids, which eat lettuce). \n\n(b) With the thrushes removed, the slug population would increase because they are no longer eaten by thrushes, so more lettuce would be eaten and the lettuce population would fall. The ladybird population would increase at first because thrushes no longer eat them; this could reduce the aphid population. With fewer aphids feeding on it, the lettuce may lose a little less than expected, and the ladybirds may later fall again because they are short of food.",
           markScheme: [
             "(a) producer = lettuce [1]",
             "(a) tertiary consumer = thrush [1]",
-            "(b) slug numbers rise (no predator) so lettuce falls [1]",
+            "(b) slug numbers rise (no predator) so lettuce falls / accept lettuce rises because more ladybirds eat the aphids [1]",
             "(b) ladybird numbers rise (no predator) [1]",
-            "(b) knock-on effect through the web explained [1]",
+            "(b) knock-on effect explained, e.g. more ladybirds so fewer aphids / ladybirds later fall as aphids run short [1]",
           ],
           commonError:
             "Predicting only one population change without explaining the knock-on (cause-and-effect) reasoning.",
@@ -3026,11 +2989,11 @@ export const biologyExam: ComprehensiveExam = {
             "Describe the process of decomposition and explain why it is important for the continued growth of plants. [4]",
           marks: 4,
           modelAnswer:
-            "Decomposition is the breakdown of dead organisms and waste by decomposers (bacteria and fungi). The decomposers secrete enzymes that digest the dead material, then absorb the soluble products. As they do so, they respire (releasing carbon dioxide) and release mineral ions (e.g. nitrates) back into the soil. This recycling of nutrients is important because plants absorb these mineral ions through their roots to make proteins and other molecules needed for growth. Without decomposition, nutrients would stay locked in dead organisms and plant growth would eventually be limited.",
+            "Decomposition is the breakdown of dead organisms and waste by decomposers (bacteria and fungi). The decomposers secrete enzymes that digest the dead material, then absorb the soluble products. As they do so, they respire (releasing carbon dioxide) and release mineral ions back into the soil (e.g. ammonium, which nitrifying bacteria then turn into nitrate). This recycling of nutrients is important because plants absorb these mineral ions through their roots to make proteins and other molecules needed for growth. Without decomposition, nutrients would stay locked in dead organisms and plant growth would eventually be limited.",
           markScheme: [
             "decomposers (bacteria/fungi) break down dead material [1]",
             "secrete enzymes / digest and absorb / respire [1]",
-            "release mineral ions (e.g. nitrate) into the soil [1]",
+            "release mineral ions into the soil (e.g. ammonium, which is then turned into nitrate) [1]",
             "plants absorb these ions for growth / nutrient recycling [1]",
           ],
           commonError:
@@ -3052,7 +3015,7 @@ export const biologyExam: ComprehensiveExam = {
           markScheme: [
             "(a) genetically identical organisms from one parent [1]",
             "(b) named technique (micropropagation / tissue culture / taking cuttings) [1]",
-            "(b) explant/cutting grown on sterile medium / with hormones [1]",
+            "(b) explant grown on a sterile nutrient medium (with plant hormones) / cutting planted in moist soil or compost (with rooting hormone) [1]",
             "(b) cells divide by mitosis to give identical plantlets [1]",
             "(b) advantage: many identical desirable plants produced quickly [1]",
           ],
@@ -3081,10 +3044,10 @@ export const biologyExam: ComprehensiveExam = {
           modelAnswer:
             "Both plant and animal cells have: a cell-surface membrane, cytoplasm, a nucleus, mitochondria and ribosomes (any two). Only the plant cell has: a cellulose cell wall, a large permanent (sap) vacuole, and chloroplasts (in green parts) (any two). The cell wall gives support and shape, the vacuole helps keep the cell turgid, and chloroplasts allow photosynthesis.",
           markScheme: [
-            "Shared structure 1: cell-surface membrane / cytoplasm",
-            "Shared structure 2: nucleus / mitochondria / ribosomes",
-            "Plant-only structure 1: cellulose cell wall / large permanent (sap) vacuole",
-            "Plant-only structure 2: chloroplasts / large permanent (sap) vacuole",
+            "One shared structure: cell-surface membrane / cytoplasm / nucleus / mitochondria / ribosomes",
+            "A second, different shared structure: cell-surface membrane / cytoplasm / nucleus / mitochondria / ribosomes",
+            "One plant-only structure: cellulose cell wall / large permanent (sap) vacuole / chloroplasts",
+            "A second, different plant-only structure: cellulose cell wall / large permanent (sap) vacuole / chloroplasts",
           ],
           commonError:
             "Listing the cell membrane as plant-only (both have it); confusing cell wall with cell membrane.",
@@ -3158,12 +3121,7 @@ export const biologyExam: ComprehensiveExam = {
           marks: 4,
           modelAnswer:
             "Glucose made in photosynthesis is used by the plant in several ways: (1) it is used in respiration to release energy for the plant's processes; (2) it is converted to starch for storage (an insoluble store that does not affect water potential); (3) it is converted to cellulose to build cell walls; (4) it is used with nitrate ions to make amino acids and then proteins; (5) it is converted to lipids/oils for storage (e.g. in seeds), or to sucrose for transport. (Any three uses, plus storage as starch.)",
-          markScheme: [
-            "used in respiration to release energy [1]",
-            "stored as starch (insoluble) [1]",
-            "converted to cellulose for cell walls [1]",
-            "used to make amino acids/proteins (with nitrate) or lipids/sucrose [1]",
-          ],
+          markScheme: ["used in respiration to release energy [1]","stored as starch / an insoluble store [1]","converted to cellulose for cell walls [1]","used with nitrate ions to make amino acids / proteins [1]","converted to lipids / oils, stored in seeds [1]","converted to sucrose for transport in the phloem [1]"],
           commonError:
             "Saying glucose is stored directly (it is converted to starch for storage, as glucose would affect water potential).",
           difficulty: "core",
@@ -3176,7 +3134,7 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p4-06",
           question:
-            "(a) Name the substrate, enzyme and products for the chemical digestion of protein in the stomach. [3]\n(b) Explain why the stomach contents are acidic. [2]",
+            "(a) Name the substrate, enzyme and products for the chemical digestion of protein in the stomach. [3]\n(b) The stomach lining secretes hydrochloric acid. Explain two ways in which this acid is useful. [2]",
           marks: 5,
           modelAnswer:
             "(a) The substrate is protein; the enzyme is a protease (pepsin); the products are smaller peptides/amino acids.\n\n(b) Cells in the stomach lining secrete hydrochloric acid. This makes the contents acidic (about pH 2), which provides the optimum pH for pepsin to work, and it also kills many of the bacteria/pathogens that are taken in with food.",
@@ -3226,13 +3184,13 @@ export const biologyExam: ComprehensiveExam = {
             "Blood is made up of red blood cells, white blood cells, platelets and plasma.\n\n(a) Explain how platelets help to protect the body when the skin is cut. [3]\n(b) State two substances, other than blood cells and platelets, that are transported in the plasma. [2]",
           marks: 5,
           modelAnswer:
-            "(a) When the skin is cut, platelets at the wound cause the blood to clot. The clot plugs the wound (and later dries to form a scab). This prevents further loss of blood and stops micro-organisms (pathogens) from entering the body through the wound.\n\n(b) Any two of: carbon dioxide; digested food (such as glucose or amino acids); urea; hormones.",
+            "(a) When the skin is cut, platelets at the wound cause the blood to clot. The clot plugs the wound (and later dries to form a scab). This prevents further loss of blood and stops micro-organisms (pathogens) from entering the body through the wound.\n\n(b) Any two of: carbon dioxide; digested food (such as glucose or amino acids); urea; hormones. (Water, mineral ions, vitamins and plasma proteins such as antibodies are also correct.)",
           markScheme: [
             "(a) platelets cause the blood to clot / form a clot at the wound [1]",
             "(a) prevents (further) blood loss [1]",
             "(a) prevents entry of micro-organisms / pathogens [1]",
-            "(b) first correct substance (carbon dioxide / digested food e.g. glucose, amino acids / urea / hormones) [1]",
-            "(b) second correct substance [1]",
+            "(b) one substance: carbon dioxide / glucose / amino acids / other digested food / urea / hormones / water / mineral ions / vitamins / plasma proteins such as antibodies [1]",
+            "(b) a second, different substance: carbon dioxide / glucose / amino acids / other digested food / urea / hormones / water / mineral ions / vitamins / plasma proteins such as antibodies [1]",
           ],
           commonError:
             "Saying that platelets kill pathogens (that is the job of white blood cells), or naming oxygen as mainly carried in the plasma (it is carried by haemoglobin in red blood cells).",
@@ -3255,7 +3213,7 @@ export const biologyExam: ComprehensiveExam = {
             "lymphocytes produce antibodies specific to the pathogen [1]",
             "memory cells are made (and remain in the body) [1]",
             "on later infection antibodies are produced sooner / faster [1]",
-            "and in greater quantity, so the pathogen is destroyed before symptoms develop [1]",
+            "antibodies are made in greater quantity / the pathogen is destroyed before symptoms develop [1]",
           ],
           commonError:
             "Saying that the vaccine contains antibodies, or that it kills the pathogen directly - a vaccine contains antigens that stimulate the body to make its own memory cells.",
@@ -3320,10 +3278,10 @@ export const biologyExam: ComprehensiveExam = {
             "(a) The adrenal glands (on top of the kidneys).\n\n(b) Adrenaline increases the heart rate, so blood (carrying oxygen and glucose) is delivered faster to the muscles for respiration. It increases the breathing rate and depth, so more oxygen is taken in and more carbon dioxide removed. It causes the liver to release glucose (from glycogen), raising blood glucose to provide more substrate for respiration in the muscles. It can also dilate the pupils and divert blood to the muscles. These changes prepare the body for 'fight or flight'.",
           markScheme: [
             "(a) adrenal gland(s) [1]",
-            "(b) increases heart rate -> faster delivery of O2/glucose to muscles [1]",
-            "(b) increases breathing rate -> more oxygen taken in [1]",
-            "(b) raises blood glucose (from liver glycogen) -> more respiration substrate [1]",
-            "(b) explanation links the effect to readiness for action [1]",
+            "(b) increases heart rate [1]",
+            "(b) increases breathing rate [1]",
+            "(b) raises blood glucose (from liver glycogen) / another correct effect, e.g. more blood sent to the muscles, wider pupils [1]",
+            "(b) explains how an effect prepares the body, e.g. muscles get more oxygen and glucose, so they respire faster and release more energy for action [1]",
           ],
           commonError:
             "Listing effects without explaining how each helps the body respond to danger.",
@@ -3359,12 +3317,12 @@ export const biologyExam: ComprehensiveExam = {
         {
           id: "exam-biology-qa-p4-14",
           question:
-            "Mitosis and meiosis are two types of nuclear division.\n\n(a) State one role of mitosis and one role of meiosis. [2]\n(b) Explain two ways meiosis differs from mitosis. [3]",
+            "Mitosis and meiosis are two types of nuclear division.\n\n(a) State one role of mitosis and one role of meiosis. [2]\n(b) Explain three ways meiosis differs from mitosis. [3]",
           marks: 5,
           modelAnswer:
-            "(a) Mitosis is used for growth, repair of tissues, and asexual reproduction (producing identical cells). Meiosis is used to produce gametes (sex cells) for sexual reproduction.\n\n(b) In meiosis the chromosome number is halved (diploid to haploid), whereas in mitosis it stays the same (diploid to diploid). Meiosis produces four genetically different (non-identical) daughter cells, whereas mitosis produces two genetically identical daughter cells. Meiosis involves two divisions; mitosis involves one. (Any two clear differences.)",
+            "(a) Mitosis is used for growth, repair of tissues, and asexual reproduction (producing identical cells). Meiosis is used to produce gametes (sex cells) for sexual reproduction.\n\n(b) In meiosis the chromosome number is halved (diploid to haploid), whereas in mitosis it stays the same (diploid to diploid). Meiosis produces four genetically different (non-identical) daughter cells, whereas mitosis produces two genetically identical daughter cells. Meiosis involves two divisions; mitosis involves one. (Any three clear differences.)",
           markScheme: [
-            "(a) mitosis: growth/repair/asexual reproduction [1]",
+            "(a) mitosis: growth / repair / cloning / asexual reproduction [1]",
             "(a) meiosis: produces gametes for sexual reproduction [1]",
             "(b) meiosis halves chromosome number / mitosis keeps it the same [1]",
             "(b) meiosis gives genetically varied cells / mitosis gives identical cells [1]",
@@ -3385,7 +3343,7 @@ export const biologyExam: ComprehensiveExam = {
             "In humans, sex is determined by the X and Y chromosomes.\n\n(a) State the sex chromosomes of a normal human male and female. [1]\n(b) Use a genetic diagram to explain why approximately equal numbers of male and female offspring are produced. [4]",
           marks: 5,
           modelAnswer:
-            "(a) Male = XY; female = XX.\n\n(b) The mother (XX) produces eggs that all carry an X chromosome. The father (XY) produces sperm of two types in equal numbers: half carry X and half carry Y.\nPunnett square:\n        X        X\nX |  XX  |  XX\nY |  XY  |  XY\nFertilisation is random, so an egg (X) is equally likely to be fertilised by an X-sperm (giving XX, female) or a Y-sperm (giving XY, male). This gives a 1 : 1 ratio of females to males, so approximately equal numbers of each sex are produced.",
+            "(a) Male = XY; female = XX.\n\n(b) The mother (XX) produces eggs that all carry an X chromosome. The father (XY) produces sperm of two types in equal numbers: half carry X and half carry Y.\nPunnett square:\n\n|  | X | X |\n| --- | --- | --- |\n| **X** | XX | XX |\n| **Y** | XY | XY |\n\nFertilisation is random, so an egg (X) is equally likely to be fertilised by an X-sperm (giving XX, female) or a Y-sperm (giving XY, male). This gives a 1 : 1 ratio of females to males, so approximately equal numbers of each sex are produced.",
           markScheme: [
             "(a) male XY and female XX [1]",
             "(b) mother's gametes all X; father's gametes half X, half Y [1]",

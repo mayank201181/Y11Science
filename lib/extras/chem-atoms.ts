@@ -3,14 +3,14 @@ import type { TopicExtras } from "../types";
 export const extras: TopicExtras = {
   topicId: "chem-atoms",
   hook:
-    "Every atom in your body was forged inside a star — the carbon in your DNA, the iron in your blood, the calcium in your bones all existed inside a sun that exploded billions of years before Earth formed. You are, quite literally, made of stardust.",
+    "The carbon in your DNA, the iron in your blood and the calcium in your bones were all made by stars that died before the Earth formed. Only your hydrogen is older: it was made in the Big Bang. You are, quite literally, made of stardust.",
   didYouKnow: [
     "Atoms are almost entirely empty space. If a hydrogen atom's nucleus were the size of a marble (about 1 cm), the electron would orbit roughly 500 metres away — the atom itself would be about 1 km across.",
-    "Rutherford's famous gold-foil experiment in 1909 fired alpha particles at thin gold foil and expected them all to pass straight through — instead a tiny fraction bounced back, proving atoms contain a tiny, dense, positively charged nucleus.",
+    "In 1909 Hans Geiger and Ernest Marsden, working in Ernest Rutherford's laboratory, fired alpha particles at thin gold foil. They expected them all to pass almost straight through — instead a tiny fraction bounced back. In 1911 Rutherford explained why: an atom has a tiny, dense, positively charged nucleus.",
     "The number of protons in an atom (its atomic number) defines which element it is — change even one proton and you have a completely different element with different chemical properties.",
-    "Electrons occupy energy levels (shells) rather than random positions. The first shell holds up to 2 electrons, the second and third up to 8 each — this arrangement directly explains why elements in the same group of the periodic table behave similarly.",
+    "Electrons occupy energy levels (shells) rather than random positions. The first shell holds up to 2 electrons and, for the first 20 elements, the second and third up to 8 each — this arrangement directly explains why elements in the same group of the periodic table behave similarly.",
     "Isotopes are atoms of the same element with different numbers of neutrons. Carbon-14 has 2 extra neutrons compared to the common Carbon-12, making it slightly unstable and radioactive — this is the basis of carbon-14 dating used to date ancient organic material.",
-    "Atoms are unimaginably small: a single human hair is roughly 1 million carbon atoms wide, and yet each of those carbon atoms contains 6 protons, 6 neutrons, and 6 electrons interacting through fundamental forces."
+    "Atoms are unimaginably small: a single human hair is roughly half a million carbon atoms wide, and yet almost every one of those carbon atoms contains 6 protons, 6 neutrons, and 6 electrons interacting through fundamental forces."
   ],
   experiments: [
     {
@@ -24,7 +24,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Choose an element from the first three periods of the periodic table (e.g. sodium, Na, atomic number 11).",
-        "Look up its atomic number (protons) and most common mass number on the periodic table to calculate neutrons (mass number − atomic number).",
+        "Look up its atomic number (the number of protons) on the periodic table. The table gives the relative atomic mass, not a mass number, so round that to the nearest whole number to get the mass number of the commonest isotope (for chlorine, use 35). Then neutrons = mass number − atomic number.",
         "Use one type of bead/coin for protons and another for neutrons. Arrange them in a tight cluster in the centre of the paper to form the nucleus.",
         "Draw concentric circles around the nucleus for electron shells: shell 1, shell 2, shell 3.",
         "Place beads or draw dots for electrons: fill shell 1 with 2, shell 2 with up to 8, then the rest in shell 3.",
@@ -35,26 +35,26 @@ export const extras: TopicExtras = {
       safety: "No hazards. This is a purely physical modelling activity."
     },
     {
-      title: "Flame test colours at home (with adult supervision)",
+      title: "Flame test for sodium at home (with an adult)",
       materials: [
         "Table salt (sodium chloride, NaCl)",
-        "Copper sulfate solution (from a garden centre, labelled as fungicide — small amount)",
-        "A gas hob or a long fireplace lighter/splint",
+        "Safety glasses and an oven glove",
+        "A gas hob (a lighter or a burning splint is no use: its own flame is yellow)",
         "Metal skewer or long-handled metal spoon",
-        "Small dishes of water to dissolve each substance"
+        "A small dish and a little water"
       ],
       steps: [
-        "Dissolve a small pinch of table salt in a few drops of water in a dish. Prepare a separate dish with a tiny amount of copper sulfate dissolved in water.",
+        "Dissolve a small pinch of table salt in a few drops of water in a dish.",
         "Darken the room slightly if possible.",
-        "With an adult present, carefully hold the metal skewer in the flame of the hob until it glows and gives no colour itself (it is 'clean').",
+        "With an adult present, put on the safety glasses. Hold the far end of the skewer with the oven glove, keeping the glove well away from the flame, and heat the tip in the hob flame until it adds no colour of its own (it is 'clean'). Then let it cool: a red-hot skewer makes the salt water spit.",
         "Dip the skewer into the salt solution and hold it at the edge of the blue flame. Observe the colour produced.",
-        "Clean the skewer by heating until no colour appears, then repeat with the copper sulfate solution.",
+        "Let the skewer cool, then repeat to check that you see the same colour each time. To see other metals, such as copper (blue-green), watch your teacher's demonstration or a video.",
         "Record the colour produced by each substance and look up which metal ion is responsible."
       ],
       science:
-        "Heat gives electrons in metal ions energy, exciting them to higher energy levels. When they fall back to lower levels they release that energy as visible light of specific wavelengths — sodium produces a vivid yellow-orange (589 nm) and copper produces blue-green. Each element has a unique set of energy levels, producing a characteristic colour — this is the basis of atomic emission spectroscopy.",
+        "Heat gives electrons in metal ions energy, exciting them to higher energy levels. When they fall back to lower levels they release that energy as visible light of specific wavelengths — sodium produces a vivid yellow (589 nm) and copper produces blue-green. Each element has a unique set of energy levels, producing a characteristic colour — this is the basis of atomic emission spectroscopy.",
       safety:
-        "Adult supervision required. Keep hair and clothing away from the flame. Use only small amounts of chemicals. Copper sulfate is an irritant — wash hands thoroughly after use and keep away from eyes and mouth. Never taste chemicals."
+        "Do this only with an adult. Wear safety glasses, tie back long hair, and keep loose sleeves and the oven glove away from the flame. The whole skewer gets hot, so put it down on something heatproof and don't touch it until it has cooled. Use table salt only: copper sulfate and other laboratory chemicals must never be used in a kitchen."
     }
   ]
 };

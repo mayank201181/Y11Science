@@ -101,7 +101,7 @@ function Section({ s, topicTitle }: { s: GuideSection; topicTitle: string }) {
       )}
 
       {s.thinkDeeper && (
-        <p className="text-sm text-ink-soft mt-3 italic">🤔 Think deeper: {s.thinkDeeper}</p>
+        <div className="text-sm text-ink-soft mt-3 italic"><Markdown text={`🤔 Think deeper: ${s.thinkDeeper}`} /></div>
       )}
 
       <div className="mt-3">
@@ -208,7 +208,7 @@ export function GuideView({
 
       {extras?.experiments && extras.experiments.length > 0 && (
         <section className="card p-5">
-          <h3 className="text-lg font-black mb-3">🧪 Try this at home</h3>
+          <h3 className="text-lg font-black mb-3">🧪 Experiments (read the safety note first)</h3>
           <div className="space-y-3">
             {extras.experiments.map((ex, i) => (
               <details key={i} className="rounded-xl bg-bg-soft border border-line p-3">

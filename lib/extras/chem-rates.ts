@@ -4,13 +4,13 @@ export const extras: TopicExtras = {
   topicId: "chem-rates",
 
   hook:
-    "Iron rusts over years, but TNT explodes in microseconds — both are chemical reactions, yet their rates differ by a factor of billions. Understanding what controls reaction rate is what lets chemists brew medicines in hours, keep food fresh for months, and engineer catalytic converters that clean car exhaust in milliseconds.",
+    "Iron rusts over years, but TNT explodes in microseconds — both are chemical reactions, yet their rates differ by a factor of trillions. Understanding what controls reaction rate is what lets chemists brew medicines in hours, keep food fresh for months, and engineer catalytic converters that clean car exhaust in milliseconds.",
 
   didYouKnow: [
     "Collision theory requires not just any collision but one with sufficient energy (the activation energy) and the correct orientation of molecules — most collisions in a gas at room temperature are simply not energetic enough to react.",
     "Increasing temperature by just 10 °C typically doubles the rate of many reactions, because the Maxwell–Boltzmann distribution shifts so that a much larger fraction of molecules exceed the activation energy.",
     "Catalysts work by providing an alternative reaction pathway with a lower activation energy — they are chemically unchanged at the end of the reaction, which is why a tiny amount can process enormous quantities of reactant.",
-    "The enzyme catalase, found in almost every living cell, can decompose hydrogen peroxide at a rate of up to 6 million molecules per second per enzyme molecule — one of the fastest known biological catalysts.",
+    "The enzyme catalase, found in almost every living cell, can decompose up to about 40 million hydrogen peroxide molecules per second per enzyme molecule — one of the fastest known biological catalysts.",
     "Powdered sugar can explode in the right conditions: when dispersed as fine dust in air, the hugely increased surface area allows combustion to propagate almost instantaneously — a real hazard in food factories.",
     "A glow stick shows temperature controlling rate: in a freezer its chemiluminescent reaction slows so much that it glows dimly for days, while in hot water it glows brightly but is used up within minutes.",
   ],
@@ -19,9 +19,9 @@ export const extras: TopicExtras = {
     {
       title: "Alka-Seltzer race: surface area and temperature",
       materials: [
-        "4 Alka-Seltzer tablets (or generic effervescent vitamin C tablets)",
+        "4 effervescent vitamin C tablets, or 4 Alka-Seltzer tablets (these contain aspirin: use them for the experiment only, never drink them)",
         "4 clear glasses or beakers",
-        "Cold water, room-temperature water, and hot water (from a kettle, allowed to cool to ~60 °C — not boiling)",
+        "Cold water, room-temperature water, and hot water from the tap (about 45–50 °C, not from a kettle)",
         "Stopwatch or phone timer",
         "Pestle and mortar, or a spoon and hard surface to crush one tablet",
       ],
@@ -35,32 +35,32 @@ export const extras: TopicExtras = {
         "Record all four times in a table and write a conclusion about the effect of temperature and surface area on rate.",
       ],
       science:
-        "The tablet reacts with water to produce CO₂ gas (the fizzing). Higher temperature gives water molecules more kinetic energy, increasing the frequency and energy of successful collisions with the tablet surface — so the reaction is faster. Crushing the tablet dramatically increases the surface area exposed to water molecules, providing far more sites where collisions can occur simultaneously, also speeding up the reaction. Both observations are explained by collision theory.",
+        "The tablet contains citric acid and sodium hydrogencarbonate. They can only react once they dissolve in the water, and the reaction makes CO₂ gas (the fizzing). At a higher temperature the particles have more kinetic energy, so they collide more often and a greater proportion of collisions have enough energy to react, and the reaction is faster. Crushing the tablet greatly increases the surface area touching the water, so the tablet dissolves and reacts sooner. Both observations are explained by collision theory.",
       safety:
-        "Use hot water carefully — ask an adult to pour water above 60 °C. Do not use boiling water directly. The chemicals are safe and the tablets are designed for human use. Avoid eye contact with splashes.",
+        "Use hot tap water only, never water from a kettle: water at 60 °C can scald badly in a few seconds. Do not drink any of the mixtures. Alka-Seltzer contains aspirin, which under-16s must not take unless a doctor tells them to. Keep your face away from the fizz and rinse splashes out of your eyes with plenty of water.",
     },
     {
-      title: "Disappearing cross: concentration and rate",
+      title: "Disappearing cross: concentration and rate (school lab with a teacher only, NOT at home)",
       materials: [
-        "Sodium thiosulfate solution (from a school/pharmacy) OR lemon juice (citric acid) + a packet of sodium thiosulfate from a pool-testing kit",
-        "Dilute hydrochloric acid (bench acid, 1 mol/L) OR white vinegar as a safer substitute",
-        "3–4 clear glasses",
-        "Black marker pen and white paper",
-        "Measuring jug and teaspoons",
+        "Sodium thiosulfate solution (about 50 g/dm³, made up in the school lab)",
+        "Dilute hydrochloric acid (1 mol/dm³)",
+        "3–4 small beakers or conical flasks (never drinking glasses)",
+        "Black marker pen, white paper and safety goggles",
+        "Measuring cylinders",
         "Stopwatch",
       ],
       steps: [
         "Draw a bold X on a piece of white paper and place it on a flat surface.",
-        "Mix 50 ml of sodium thiosulfate solution with 10 ml of dilute acid in a glass placed over the X. Start the timer.",
+        "Mix 50 ml of sodium thiosulfate solution with 10 ml of dilute acid in a beaker placed over the X. Start the timer.",
         "Look down through the liquid at the X. Stop the timer when the X is no longer visible.",
         "Repeat with a more dilute sodium thiosulfate solution (add water to halve the concentration) and the same amount of acid.",
         "Compare the two times and discuss which was faster and why.",
-        "Optional: repeat at a warmer temperature (place the glass in a bowl of warm water for 2 minutes first) and note the difference.",
+        "Optional: your teacher can warm the thiosulfate solution first, to no more than about 50 °C. Repeat and note the difference.",
       ],
       science:
         "When sodium thiosulfate reacts with acid, sulfur precipitates as a cloudy yellow-white solid, obscuring the X. The more concentrated the thiosulfate, the more particles are present per unit volume, so collisions with acid particles happen more frequently. This increases the reaction rate, so the X disappears sooner. The experiment provides a measurable proxy (time for the X to vanish) for comparing rates at different concentrations — a classic demonstration of how concentration affects rate via collision frequency.",
       safety:
-        "Dilute hydrochloric acid is an irritant — wear eye protection if available and avoid skin contact. White vinegar is a safer household substitute. Sodium thiosulfate is non-toxic but should not be ingested. Perform in a ventilated room as a small amount of sulfur dioxide can be produced. An adult should supervise acid handling.",
+        "Do this only in a school lab with your teacher, not at home. The reaction gives off sulfur dioxide, a toxic gas that can trigger asthma, so tell your teacher first if you have asthma. Always wear eye protection, work in a well-ventilated room or fume cupboard, do not breathe in the gas, and wash the mixture away with plenty of water as soon as you have your time.",
     },
   ],
 

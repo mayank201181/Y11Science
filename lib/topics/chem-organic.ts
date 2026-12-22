@@ -21,7 +21,7 @@ export const chemOrganic: Topic = {
 
 - **Refinery gas** — C1–C4; bp below 25 °C; used as fuel (LPG, camping gas)
 - **Gasoline / petrol** — C5–C10; bp 25–75 °C; road vehicle fuel
-- **Naphtha** — C8–C12; bp 75–150 °C; feedstock for chemicals/plastics
+- **Naphtha** — C8–C12; bp 75–150 °C; feedstock for chemicals/plastics (extra: 4CH1 names only the other six)
 - **Kerosene / paraffin** — C10–C16; bp 150–250 °C; jet fuel, heating
 - **Diesel / gas oil** — C14–C20; bp 250–350 °C; lorries, trains
 - **Fuel oil** — C20–C70; bp 350–400 °C; ships, industrial boilers
@@ -62,13 +62,14 @@ Key trend: going **down** the column, chain length increases, boiling point incr
   <text x="212" y="181" fill="#b7bce0" font-size="9" font-family="sans-serif">Fuel oil (C20-C70)</text>
   <text x="105" y="268" fill="#fbbf24" font-size="9" font-family="sans-serif">Bitumen residue</text>
   <!-- Temperature labels -->
-  <text x="10" y="28" fill="#fb7185" font-size="8" font-family="sans-serif">~25 C</text>
-  <text x="10" y="225" fill="#fb7185" font-size="8" font-family="sans-serif">~350 C</text>
-  <line x1="45" y1="30" x2="45" y2="215" stroke="#fb7185" stroke-width="1" marker-end="url(#arr)"/>
-  <text x="5" y="125" fill="#fb7185" font-size="8" font-family="sans-serif" transform="rotate(-90,20,125)">HOT</text>
+  <text x="28" y="24" fill="#fb7185" font-size="8" font-family="sans-serif">~25 °C (cool)</text>
+  <text x="50" y="198" fill="#fb7185" font-size="8" font-family="sans-serif">~350 °C (hot)</text>
+  <line x1="45" y1="30" x2="45" y2="194" stroke="#fb7185" stroke-width="1"/>
+  <polygon points="41,193 45,201 49,193" fill="#fb7185"/>
+  <text x="38" y="135" fill="#fb7185" font-size="8" font-family="sans-serif" transform="rotate(-90,38,135)">gets hotter</text>
   <!-- Crude oil inlet -->
-  <line x1="60" y1="210" x2="110" y2="210" stroke="#a78bfa" stroke-width="2"/>
-  <polygon points="108,206 110,210 108,214" fill="#a78bfa"/>
+  <line x1="60" y1="210" x2="103" y2="210" stroke="#a78bfa" stroke-width="2"/>
+  <polygon points="101,206 109,210 101,214" fill="#a78bfa"/>
   <text x="2" y="214" fill="#a78bfa" font-size="8" font-family="sans-serif">Crude oil</text>
   <text x="2" y="224" fill="#a78bfa" font-size="8" font-family="sans-serif">(vaporised)</text>
 </svg>`,
@@ -99,9 +100,9 @@ Key trend: going **down** the column, chain length increases, boiling point incr
 
 First four members:
 
-| Name | Formula | Displayed formula |
+| Name | Molecular formula | Structural formula |
 |------|---------|------------------|
-| Methane | CH₄ | H–C(–H)(–H)–H |
+| Methane | CH₄ | CH₄ |
 | Ethane | C₂H₆ | H₃C–CH₃ |
 | Propane | C₃H₈ | H₃C–CH₂–CH₃ |
 | Butane | C₄H₁₀ | H₃C–(CH₂)₂–CH₃ |
@@ -132,7 +133,7 @@ Alkanes are **fairly unreactive** under normal conditions because C–H and C–
   <!-- 4 H -->
   <circle cx="70" cy="45" r="8" fill="#34d399"/>
   <text x="67" y="49" fill="#0f172a" font-size="9" font-family="sans-serif">H</text>
-  <line x1="70" y1="55" x2="70" y2="70" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="70" y1="53" x2="70" y2="70" stroke="#eef0ff" stroke-width="1.5"/>
   <circle cx="70" cy="115" r="8" fill="#34d399"/>
   <text x="67" y="119" fill="#0f172a" font-size="9" font-family="sans-serif">H</text>
   <line x1="70" y1="90" x2="70" y2="107" stroke="#eef0ff" stroke-width="1.5"/>
@@ -144,6 +145,7 @@ Alkanes are **fairly unreactive** under normal conditions because C–H and C–
   <line x1="80" y1="80" x2="97" y2="80" stroke="#eef0ff" stroke-width="1.5"/>
 
   <!-- Ethane C2H6 -->
+  <g transform="translate(40,0)">
   <text x="130" y="15" fill="#fbbf24" font-size="10" font-family="sans-serif" font-weight="bold">Ethane (C2H6)</text>
   <circle cx="155" cy="80" r="10" fill="#38bdf8"/>
   <text x="151" y="84" fill="#0f172a" font-size="10" font-family="sans-serif" font-weight="bold">C</text>
@@ -171,6 +173,7 @@ Alkanes are **fairly unreactive** under normal conditions because C–H and C–
   <text x="222" y="84" fill="#0f172a" font-size="9" font-family="sans-serif">H</text>
   <line x1="205" y1="80" x2="217" y2="80" stroke="#eef0ff" stroke-width="1.5"/>
 
+  </g>
   <!-- Labels below -->
   <text x="30" y="150" fill="#b7bce0" font-size="9" font-family="sans-serif">Saturated: all single C-C bonds</text>
   <text x="30" y="163" fill="#b7bce0" font-size="9" font-family="sans-serif">General formula: CnH2n+2</text>
@@ -186,7 +189,7 @@ Alkanes are **fairly unreactive** under normal conditions because C–H and C–
         "Alkanes are fairly unreactive because C–H bonds are strong and non-polar.",
       ],
       thinkDeeper: "Why does incomplete combustion produce carbon monoxide rather than just soot? Carbon monoxide forms when there is enough oxygen to oxidise the carbon atom once (C → CO) but not twice (CO → CO₂). At very low oxygen levels you get solid carbon (soot) instead.",
-      whyItWorks: "The saturation of alkanes (all single bonds) means there are no available pi electrons for electrophiles to attack. Reactions therefore require UV-generated radicals (highly reactive species with unpaired electrons) to abstract H atoms and initiate substitution.",
+      whyItWorks: "The saturation of alkanes (all single bonds) means there are no available pi electrons for electrophiles to attack. Reactions with halogens therefore need UV-generated radicals (highly reactive species with unpaired electrons) to abstract H atoms and initiate substitution.",
     },
     {
       heading: "Naming, Formulae and Structural Isomerism",
@@ -203,7 +206,7 @@ Alkanes are **fairly unreactive** under normal conditions because C–H and C–
 | Alcohol | -ol | propanol, C₃H₇OH |
 | Carboxylic acid | -oic acid | propanoic acid, C₂H₅COOH |
 
-For alkenes and alcohols with four or more carbons, a **number** shows where the functional group is: but-1-ene has the C=C between carbons 1 and 2; but-2-ene has it between carbons 2 and 3.
+When the functional group could be in more than one place (alkenes with four or more carbons, alcohols with three or more), a **number** shows where it is: but-1-ene has the C=C between carbons 1 and 2; but-2-ene has it between carbons 2 and 3.
 
 **Types of formula** (using ethanol as the example):
 
@@ -244,7 +247,8 @@ Both are C₄H₁₀ (saturated alkanes), but the branched isomer is more compac
   <text x="28" y="100" fill="#34d399" font-size="8" font-family="sans-serif">(H atoms fill every spare bond)</text>
 
   <!-- 2-methylpropane: branched -->
-  <text x="10" y="130" fill="#b7bce0" font-size="9" font-family="sans-serif" font-weight="bold">2-methylpropane (branched)</text>
+  <text x="10" y="123" fill="#b7bce0" font-size="9" font-family="sans-serif" font-weight="bold">2-methylpropane (branched)</text>
+  <g transform="translate(0,22)">
   <circle cx="60" cy="160" r="9" fill="#38bdf8"/>
   <text x="56" y="164" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
   <line x1="69" y1="160" x2="91" y2="160" stroke="#eef0ff" stroke-width="1.5"/>
@@ -257,8 +261,9 @@ Both are C₄H₁₀ (saturated alkanes), but the branched isomer is more compac
   <line x1="100" y1="151" x2="100" y2="133" stroke="#eef0ff" stroke-width="1.5"/>
   <circle cx="100" cy="124" r="9" fill="#38bdf8"/>
   <text x="96" y="128" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
-  <text x="150" y="164" fill="#34d399" font-size="8" font-family="sans-serif">CH3 branch on the</text>
-  <text x="150" y="175" fill="#34d399" font-size="8" font-family="sans-serif">central carbon</text>
+  <text x="113" y="123" fill="#34d399" font-size="8" font-family="sans-serif">CH3 branch on the</text>
+  <text x="113" y="133" fill="#34d399" font-size="8" font-family="sans-serif">central carbon</text>
+  </g>
 </svg>`,
         },
       ],
@@ -313,7 +318,7 @@ The C=C double bond is reactive — it can open to allow atoms to add across it:
         idea: "Shake the gas with bromine water in the dark. If the orange-brown colour disappears (becomes colourless), the gas is ethene — bromine has added across the C=C. Ethane does not decolourise bromine water under these conditions.",
       },
       strategies: ["Balance cracking equations by counting C and H atoms on each side.", "Remember: addition = one product; substitution = two products (the main product + HX)."],
-      whyItWorks: "The C=C double bond consists of a sigma bond and a pi bond. The pi bond has electron density above and below the C–C axis, making it accessible to electrophiles such as Br₂. The bromine molecule is polarised by this electron cloud (Br⁺–Br⁻), and the pi electrons attack the Br⁺ end, breaking the pi bond and forming two new C–Br sigma bonds.",
+      whyItWorks: "The C=C double bond consists of a sigma bond and a pi bond. The pi bond has electron density above and below the C–C axis, making it accessible to electrophiles such as Br₂. The bromine molecule is polarised by this electron cloud (Brδ⁺–Brδ⁻), and the pi electrons attack the Brδ⁺ end, breaking the pi bond and forming two new C–Br sigma bonds.",
     },
     {
       heading: "Alcohols and Ethanol",
@@ -324,7 +329,7 @@ The C=C double bond is reactive — it can open to allow atoms to add across it:
 *Route 1: Fermentation of glucose*
 C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂
 
-Conditions: yeast (contains enzyme zymase), temperature ~30–37 °C, anaerobic (no air), aqueous solution. Ethanol concentration reaches ~15% before yeast is killed; distillation concentrates it further.
+Conditions: yeast (contains enzyme zymase), temperature about 30 °C, anaerobic (no air), aqueous solution. Ethanol concentration reaches ~15% before yeast is killed; distillation concentrates it further.
 
 *Route 2: Hydration of ethene*
 H₂C=CH₂ + H₂O(g) → CH₃CH₂OH
@@ -338,7 +343,7 @@ Conditions: phosphoric acid catalyst (H₃PO₄), ~300 °C, ~60 atm. Gives a pur
 | Raw material | glucose (sugar cane) — renewable | ethene (from crude oil) — non-renewable |
 | Rate | slow (batch) | fast (continuous) |
 | Purity | low (needs distillation) | high |
-| Temperature | low (~35 °C) | high (~300 °C) |
+| Temperature | low (~30 °C) | high (~300 °C) |
 
 **Combustion of ethanol:**
 C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O
@@ -346,7 +351,7 @@ C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O
 Ethanol burns cleanly and is used as a **fuel** (e.g. in Brazil mixed with petrol as "gasohol") and as a **solvent** (in perfumes, medicines, cleaning products).`,
       keyPoints: [
         "Alcohols contain the –OH functional group; ethanol formula: C₂H₅OH.",
-        "Fermentation: glucose → ethanol + CO₂; yeast, ~35 °C, anaerobic.",
+        "Fermentation: glucose → ethanol + CO₂; yeast, ~30 °C, anaerobic.",
         "Hydration of ethene: C₂H₄ + H₂O → C₂H₅OH; H₃PO₄ catalyst, ~300 °C, ~60 atm.",
         "Fermentation uses renewable raw materials; hydration uses non-renewable ethene from crude oil.",
         "Ethanol is used as a fuel and solvent; it undergoes complete combustion to CO₂ and H₂O.",
@@ -383,7 +388,7 @@ CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
 
 **Uses of esters:** flavourings and perfumes (because of their pleasant smells), and as solvents.
 
-Ethanoic acid has a sharp, vinegar-like smell. It has a higher boiling point than ethanol (with similar molar mass) because –COOH forms strong hydrogen bonds.`,
+Ethanoic acid has a sharp, vinegar-like smell. It has a higher boiling point than ethanol (118 °C against 78 °C), mainly because –COOH groups form stronger hydrogen bonding between molecules than –OH groups do; its molecules are also a little larger.`,
       keyPoints: [
         "Carboxylic acids contain –COOH; ethanoic acid CH₃COOH is the IGCSE example.",
         "Ethanoic acid is made by oxidising ethanol (oxidising agent, or air/bacteria — souring of wine).",
@@ -404,7 +409,7 @@ n CH₂=CH₂ → –(CH₂–CH₂)ₙ–
 The repeat unit is –CH₂–CH₂–. The double bond in ethene opens and the molecules link together.
 
 **Drawing the repeat unit:**
-The repeat unit is always drawn inside square brackets with a bond crossing each bracket end and "n" as the subscript. For poly(propene):
+Draw the repeat unit with a **continuation bond** sticking out at each end (examiners look for these). To show the whole polymer, put the unit in brackets, with those bonds crossing the brackets, and write "n" after the bracket. For poly(propene):
 
 Monomer: CH₂=CH–CH₃ (propene)
 Repeat unit: –(CH₂–CH(CH₃))ₙ–
@@ -441,19 +446,22 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
   <!-- Monomer 1: ethene -->
   <text x="10" y="38" fill="#b7bce0" font-size="9" font-family="sans-serif">Monomers:</text>
   <!-- C=C double bond representation -->
-  <circle cx="60" cy="65" r="9" fill="#38bdf8"/>
-  <text x="56" y="69" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
-  <line x1="69" y1="62" x2="82" y2="62" stroke="#eef0ff" stroke-width="1.5"/>
-  <line x1="69" y1="68" x2="82" y2="68" stroke="#eef0ff" stroke-width="1.5"/>
-  <circle cx="91" cy="65" r="9" fill="#38bdf8"/>
-  <text x="87" y="69" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
-  <!-- H atoms on monomer 1 -->
-  <text x="57" y="53" fill="#34d399" font-size="8" font-family="sans-serif">H</text><text x="88" y="53" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
-  <text x="57" y="82" fill="#34d399" font-size="8" font-family="sans-serif">H</text><text x="88" y="82" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
-  <line x1="60" y1="56" x2="60" y2="56" stroke="#eef0ff" stroke-width="1"/>
-  <line x1="91" y1="56" x2="91" y2="56" stroke="#eef0ff" stroke-width="1"/>
-
-  <text x="105" y="69" fill="#b7bce0" font-size="14" font-family="sans-serif">...</text>
+  <text x="20" y="70" fill="#fbbf24" font-size="11" font-family="sans-serif" font-style="italic">n</text>
+  <circle cx="65" cy="66" r="9" fill="#38bdf8"/>
+  <text x="61" y="70" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
+  <line x1="74" y1="63" x2="93" y2="63" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="74" y1="69" x2="93" y2="69" stroke="#eef0ff" stroke-width="1.5"/>
+  <circle cx="102" cy="66" r="9" fill="#38bdf8"/>
+  <text x="98" y="70" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
+  <!-- H atoms and C-H bonds -->
+  <line x1="59" y1="59" x2="51" y2="51" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="59" y1="73" x2="51" y2="81" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="108" y1="59" x2="116" y2="51" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="108" y1="73" x2="116" y2="81" stroke="#eef0ff" stroke-width="1.5"/>
+  <text x="44" y="51" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="44" y="87" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="117" y="51" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="117" y="87" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
 
   <!-- Arrow -->
   <text x="10" y="105" fill="#b7bce0" font-size="9" font-family="sans-serif">Polymerisation (UV / initiator):</text>
@@ -465,37 +473,38 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
 
   <!-- Square bracket notation -->
   <!-- left bracket -->
-  <line x1="40" y1="148" x2="40" y2="185" stroke="#eef0ff" stroke-width="2"/>
-  <line x1="40" y1="148" x2="47" y2="148" stroke="#eef0ff" stroke-width="2"/>
-  <line x1="40" y1="185" x2="47" y2="185" stroke="#eef0ff" stroke-width="2"/>
-  <!-- bond into bracket -->
-  <line x1="30" y1="166" x2="40" y2="166" stroke="#eef0ff" stroke-width="1.5"/>
-
+  <line x1="46" y1="141" x2="46" y2="194" stroke="#eef0ff" stroke-width="2"/>
+  <line x1="46" y1="141" x2="52" y2="141" stroke="#eef0ff" stroke-width="2"/>
+  <line x1="46" y1="194" x2="52" y2="194" stroke="#eef0ff" stroke-width="2"/>
+  <!-- continuation bond through left bracket -->
+  <line x1="34" y1="168" x2="60" y2="168" stroke="#eef0ff" stroke-width="1.5"/>
   <!-- repeat unit: -CH2-CH2- -->
-  <circle cx="68" cy="166" r="9" fill="#38bdf8"/>
-  <text x="64" y="170" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
-  <line x1="77" y1="166" x2="100" y2="166" stroke="#eef0ff" stroke-width="1.5"/>
-  <circle cx="109" cy="166" r="9" fill="#38bdf8"/>
-  <text x="105" y="170" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
-  <!-- H labels -->
-  <text x="65" y="155" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
-  <text x="65" y="182" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
-  <text x="106" y="155" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
-  <text x="106" y="182" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
-
+  <circle cx="69" cy="168" r="9" fill="#38bdf8"/>
+  <text x="65" y="172" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
+  <line x1="78" y1="168" x2="97" y2="168" stroke="#eef0ff" stroke-width="1.5"/>
+  <circle cx="106" cy="168" r="9" fill="#38bdf8"/>
+  <text x="102" y="172" fill="#0f172a" font-size="9" font-family="sans-serif" font-weight="bold">C</text>
+  <!-- H atoms and C-H bonds -->
+  <line x1="69" y1="159" x2="69" y2="153" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="69" y1="177" x2="69" y2="183" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="106" y1="159" x2="106" y2="153" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="106" y1="177" x2="106" y2="183" stroke="#eef0ff" stroke-width="1.5"/>
+  <text x="66" y="151" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="66" y="190" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="103" y="151" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
+  <text x="103" y="190" fill="#34d399" font-size="8" font-family="sans-serif">H</text>
   <!-- right bracket -->
-  <line x1="118" y1="148" x2="118" y2="185" stroke="#eef0ff" stroke-width="2"/>
-  <line x1="118" y1="148" x2="111" y2="148" stroke="#eef0ff" stroke-width="2"/>
-  <line x1="118" y1="185" x2="111" y2="185" stroke="#eef0ff" stroke-width="2"/>
-  <!-- bond out of bracket -->
-  <line x1="118" y1="166" x2="128" y2="166" stroke="#eef0ff" stroke-width="1.5"/>
+  <line x1="129" y1="141" x2="129" y2="194" stroke="#eef0ff" stroke-width="2"/>
+  <line x1="129" y1="141" x2="123" y2="141" stroke="#eef0ff" stroke-width="2"/>
+  <line x1="129" y1="194" x2="123" y2="194" stroke="#eef0ff" stroke-width="2"/>
+  <!-- continuation bond through right bracket -->
+  <line x1="115" y1="168" x2="141" y2="168" stroke="#eef0ff" stroke-width="1.5"/>
   <!-- n subscript -->
-  <text x="120" y="188" fill="#fbbf24" font-size="11" font-family="sans-serif" font-style="italic">n</text>
-
+  <text x="132" y="198" fill="#fbbf24" font-size="11" font-family="sans-serif" font-style="italic">n</text>
   <!-- Labels -->
-  <text x="145" y="155" fill="#b7bce0" font-size="9" font-family="sans-serif">Single C-C bonds only</text>
-  <text x="145" y="170" fill="#b7bce0" font-size="9" font-family="sans-serif">in the polymer chain</text>
-  <text x="145" y="185" fill="#34d399" font-size="9" font-family="sans-serif">(non-biodegradable)</text>
+  <text x="158" y="157" fill="#b7bce0" font-size="9" font-family="sans-serif">Single C-C bonds only</text>
+  <text x="158" y="170" fill="#b7bce0" font-size="9" font-family="sans-serif">in the polymer chain</text>
+  <text x="158" y="183" fill="#34d399" font-size="9" font-family="sans-serif">(non-biodegradable)</text>
 </svg>`,
         },
       ],
@@ -511,7 +520,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         problem: "A polymer has the repeat unit –CH₂–CHCl–. What is the monomer and what is the common name of the polymer?",
         idea: "Restore the double bond in the repeat unit: CH₂=CHCl — this is chloroethene (vinyl chloride). The polymer is poly(chloroethene), better known as PVC (polyvinyl chloride).",
       },
-      strategies: ["To draw the repeat unit: remove the double bond and add a bond crossing each bracket.", "To find the monomer: look at the repeat unit and add back a C=C between the two carbon atoms."],
+      strategies: ["To draw the repeat unit: change the C=C double bond to a single bond and add a bond at each end, crossing the brackets.", "To find the monomer: look at the repeat unit and add back a C=C between the two carbon atoms."],
       whyItWorks: "In addition polymerisation the pi bond (the weaker component of the C=C) breaks homolytically or under initiation to generate reactive radical/ionic sites. Each monomer's end is then bonded to the next in an exothermic chain reaction, releasing energy because the sigma bond formed is stronger than the pi bond broken.",
     },
   ],
@@ -524,7 +533,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
       "Complete combustion of hydrocarbons: → CO₂ + H₂O. Incomplete: → CO and/or C + H₂O.",
       "Alkenes: unsaturated (contain C=C), CₙH₂ₙ; made by cracking; decolourise bromine water.",
       "Cracking breaks long-chain alkanes → shorter alkanes + alkenes (high temp ± catalyst).",
-      "Ethanol made by fermentation (glucose + yeast, ~35 °C) or hydration of ethene (H₃PO₄, ~300 °C).",
+      "Ethanol made by fermentation (glucose + yeast, ~30 °C) or hydration of ethene (H₃PO₄, ~300 °C).",
       "Addition polymerisation: n(CH₂=CH₂) → –(CH₂CH₂)ₙ–; no by-product; polymer is non-biodegradable.",
       "Ethanoic acid (CH₃COOH) is a weak acid; reacts with metals, bases, carbonates, and alcohols (esterification).",
       "Ethanoic acid is made by oxidising ethanol (oxidising agent or air/bacteria); esters form from acid + alcohol and are named alkyl …anoate.",
@@ -539,7 +548,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
       { front: "Conditions for cracking alkanes", back: "High temperature (600–700 °C) with silica or alumina catalyst (catalytic cracking) OR steam cracking at very high temperature" },
       { front: "Products of complete combustion of a hydrocarbon", back: "Carbon dioxide (CO₂) + water (H₂O)" },
       { front: "Products of incomplete combustion", back: "Carbon monoxide (CO) and/or carbon (soot) + water (H₂O)" },
-      { front: "Conditions for fermentation to make ethanol", back: "Glucose solution + yeast (enzyme zymase), ~35 °C, anaerobic (no air)" },
+      { front: "Conditions for fermentation to make ethanol", back: "Glucose solution + yeast (enzyme zymase), ~30 °C, anaerobic (no air)" },
       { front: "Conditions for hydration of ethene to ethanol", back: "H₂O(g) + ethene; phosphoric acid catalyst, ~300 °C, ~60 atm" },
       { front: "What makes alkenes more reactive than alkanes?", back: "The C=C double bond (pi bond) is accessible to electrophiles; alkanes have only strong non-polar C–H and C–C sigma bonds" },
       { front: "Repeat unit of poly(ethene)", back: "–(CH₂–CH₂)ₙ– drawn with square brackets and subscript n" },
@@ -610,10 +619,10 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         id: "chem-organic-mcq-q04",
         question: "Ethanol can be manufactured by two routes. Which row correctly describes the raw material and conditions for the hydration of ethene?",
         options: [
-          "Raw material: glucose; conditions: yeast, 35 °C, anaerobic",
+          "Raw material: glucose; conditions: yeast, 30 °C, anaerobic",
           "Raw material: ethene; conditions: H₃PO₄ catalyst, ~300 °C, ~60 atm",
           "Raw material: ethane; conditions: H₂SO₄ catalyst, 200 °C, 1 atm",
-          "Raw material: ethene; conditions: yeast, 35 °C, anaerobic",
+          "Raw material: ethene; conditions: yeast, 30 °C, anaerobic",
         ],
         answerIndex: 1,
         explanation: "Hydration of ethene: C₂H₄ + H₂O(g) → C₂H₅OH, using a phosphoric acid catalyst at ~300 °C and ~60 atm pressure. Fermentation uses glucose + yeast. Ethane is not a raw material for either industrial route.",
@@ -639,7 +648,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         guideRef: "Addition Polymerisation and Plastics",
         difficulty: "core",
         hints: [
-          "Remove the double bond from the monomer and draw the remaining atoms.",
+          "Change the monomer's C=C double bond to a C–C single bond and give each of those carbons a bond to the next unit.",
           "The CH₃ group on propene becomes a side branch on the polymer chain.",
         ],
       },
@@ -671,7 +680,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
           "Observation for ethene: decolourises / turns colourless / orange to colourless",
           "Observation for ethane: no change / remains orange",
         ],
-        commonError: "Saying the solution turns brown or black — bromine water goes colourless (or very pale yellow), not brown. Also, some students forget to specify 'in the dark', which excludes the UV-driven radical substitution that would occur with alkanes in bright light.",
+        commonError: "Saying the solution turns brown or black — bromine water goes colourless, not brown. Also, some students forget to specify 'in the dark', which excludes the UV-driven radical substitution that would occur with alkanes in bright light.",
         guideRef: "Alkenes, Cracking and Addition Reactions",
         difficulty: "core",
         hints: [
@@ -684,16 +693,16 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         id: "chem-organic-qa-q02",
         question: "Compare the manufacture of ethanol by fermentation and by hydration of ethene. In your answer, include the raw materials, conditions, and one advantage of each method. (6 marks)",
         marks: 6,
-        modelAnswer: "Fermentation: the raw material is glucose (from sugar cane or other plant material — renewable). Conditions: aqueous solution, yeast (containing enzyme zymase), temperature ~35 °C, anaerobic (absence of air/oxygen). One advantage: uses a renewable raw material (sustainable), and the process requires little energy (low temperature).\n\nHydration of ethene: the raw material is ethene (derived from crude oil by cracking — non-renewable). Conditions: steam (water vapour) and ethene gas, phosphoric acid (H₃PO₄) catalyst, temperature ~300 °C, pressure ~60 atm. Equation: C₂H₄ + H₂O → C₂H₅OH. One advantage: faster, continuous process giving a purer product; useful for industrial-scale production.",
+        modelAnswer: "Fermentation: the raw material is glucose (from sugar cane or other plant material — renewable). Conditions: aqueous solution, yeast (containing enzyme zymase), temperature ~30 °C, anaerobic (absence of air/oxygen). One advantage: uses a renewable raw material (sustainable), and the process requires little energy (low temperature).\n\nHydration of ethene: the raw material is ethene (derived from crude oil by cracking — non-renewable). Conditions: steam (water vapour) and ethene gas, phosphoric acid (H₃PO₄) catalyst, temperature ~300 °C, pressure ~60 atm. Equation: C₂H₄ + H₂O → C₂H₅OH. One advantage: faster, continuous process giving a purer product; useful for industrial-scale production.",
         markScheme: [
           "Fermentation raw material: glucose / sugars / sugar cane / biomass (renewable)",
-          "Fermentation conditions: yeast / enzyme zymase; ~35 °C; anaerobic/no air",
+          "Fermentation conditions: yeast / enzymes in yeast (zymase); about 30 °C (accept 20–40 °C); anaerobic/no air",
           "Fermentation advantage: renewable raw material / sustainable / low energy requirement",
           "Hydration raw material: ethene (from cracking crude oil / non-renewable)",
-          "Hydration conditions: H₃PO₄ / phosphoric acid catalyst; ~300 °C; ~60 atm / high pressure",
+          "Hydration conditions: H₃PO₄ / phosphoric acid catalyst; about 300 °C; 60–70 atm / high pressure",
           "Hydration advantage: faster / continuous process / higher purity product",
         ],
-        commonError: "Confusing the two routes — e.g., saying fermentation uses a catalyst, or that hydration uses yeast. Also, omitting 'anaerobic' for fermentation conditions.",
+        commonError: "Confusing the two routes — e.g., saying fermentation uses a phosphoric acid catalyst, or that hydration uses yeast. Also, omitting 'anaerobic' for fermentation conditions.",
         guideRef: "Alcohols and Ethanol",
         difficulty: "core",
         hints: [
@@ -711,9 +720,9 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         markScheme: [
           "(a) Addition polymerisation (1 mark)",
           "(b) Monomer: CH₂=CCl₂ / 1,1-dichloroethene — must show C=C double bond (1 mark)",
-          "(c) Environmental problem: produces toxic/corrosive gases e.g. HCl / hydrogen chloride; or toxic dioxins (1 mark)",
-          "(c) Explanation: chlorine atoms in the polymer are released as toxic compounds on combustion (1 mark)",
-          "(c) Impact: corrosive to lungs / air pollution / long-term health/ecological harm (1 mark)",
+          "(c) Environmental problem: produces toxic/corrosive gases e.g. HCl / hydrogen chloride, or toxic dioxins; accept carbon dioxide, a greenhouse gas (1 mark)",
+          "(c) Explanation: the polymer contains chlorine, which ends up in these toxic compounds when it burns; for CO₂, the carbon in the polymer reacts with oxygen (1 mark)",
+          "(c) Impact: harms the lungs / acid rain / air pollution / long-term health or ecological harm; for CO₂, adds to global warming (1 mark)",
         ],
         commonError: "For (b), students often draw ethene (forgetting the Cl atoms) or draw the repeat unit instead of restoring the C=C. Always check: the monomer must contain a double bond.",
         guideRef: "Addition Polymerisation and Plastics",
@@ -988,7 +997,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "Nickel catalyst, ~150 °C, product ethane",
               "Phosphoric acid catalyst, ~300 °C, product ethanol",
               "UV light, product chloroethane",
-              "Yeast, ~35 °C, product ethanol",
+              "Yeast, ~30 °C, product ethanol",
             ],
             answerIndex: 0,
             explanation: "Hydrogenation: CH₂=CH₂ + H₂ → CH₃CH₃ (ethane), using a nickel catalyst at about 150 °C. Adding water (steam) with a phosphoric acid catalyst would give ethanol instead.",
@@ -1066,11 +1075,11 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             options: [
               "Nickel catalyst, ~150 °C",
               "Phosphoric acid catalyst, ~300 °C, ~60 atm",
-              "Yeast, ~35 °C, anaerobic",
+              "Yeast, ~30 °C, anaerobic",
               "Concentrated sulfuric acid, room temperature",
             ],
             answerIndex: 1,
-            explanation: "Catalytic hydration: CH₂=CH₂ + H₂O(g) → CH₃CH₂OH using a phosphoric acid (H₃PO₄) catalyst at about 300 °C and 60 atm. Nickel/150 °C is for hydrogenation; yeast/35 °C/anaerobic is fermentation.",
+            explanation: "Catalytic hydration: CH₂=CH₂ + H₂O(g) → CH₃CH₂OH using a phosphoric acid (H₃PO₄) catalyst at about 300 °C and 60 atm. Nickel/150 °C is for hydrogenation; yeast/30 °C/anaerobic is fermentation.",
             guideRef: "Alcohols and Ethanol",
             difficulty: "core",
             hints: [
@@ -1097,7 +1106,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
           },
           {
             id: "chem-organic-bm3-02",
-            question: "Which is the correct molecular formula of ethanol?",
+            question: "Which is the correct formula of ethanol?",
             options: ["CH₃OH", "C₂H₅OH", "C₃H₇OH", "CH₃COOH"],
             answerIndex: 1,
             explanation: "Ethanol has two carbon atoms and the –OH group: C₂H₅OH (also written CH₃CH₂OH). CH₃OH is methanol; CH₃COOH is ethanoic acid.",
@@ -1114,7 +1123,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O",
             ],
             answerIndex: 0,
-            explanation: "Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, carried out by yeast under anaerobic conditions at ~35 °C. ‘C₂H₄ + H₂O → C₂H₅OH’ is hydration of ethene, ‘C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O’ is combustion of ethanol, and ‘C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O’ is aerobic respiration of glucose.",
+            explanation: "Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, carried out by yeast under anaerobic conditions at ~30 °C. ‘C₂H₄ + H₂O → C₂H₅OH’ is hydration of ethene, ‘C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O’ is combustion of ethanol, and ‘C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O’ is aerobic respiration of glucose.",
             guideRef: "Alcohols and Ethanol",
             difficulty: "core",
             hints: [
@@ -1133,7 +1142,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "It does not require any living organisms",
             ],
             answerIndex: 2,
-            explanation: "Fermentation uses sugar from plants — a renewable resource — and runs at a low temperature (~35 °C), so it needs less energy. However, it is slow (batch), gives impure ethanol needing distillation, and requires yeast. Hydration is the route that is fast, continuous and gives a purer product.",
+            explanation: "Fermentation uses sugar from plants — a renewable resource — and runs at a low temperature (~30 °C), so it needs less energy. However, it is slow (batch), gives impure ethanol needing distillation, and requires yeast. Hydration is the route that is fast, continuous and gives a purer product.",
             guideRef: "Alcohols and Ethanol",
             difficulty: "core",
             hints: [
@@ -1166,9 +1175,9 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
           {
             id: "chem-organic-bm3-06",
             question: "Which functional group is present in carboxylic acids such as ethanoic acid?",
-            options: ["–OH", "–COOH", "C=C", "–O– (ester linkage)"],
+            options: ["–OH", "–COOH", "C=C", "–COO– (ester linkage)"],
             answerIndex: 1,
-            explanation: "Carboxylic acids contain the carboxyl group, –COOH. Ethanoic acid is CH₃COOH. The –O– linkage is found in esters, –OH in alcohols, and C=C in alkenes.",
+            explanation: "Carboxylic acids contain the carboxyl group, –COOH. Ethanoic acid is CH₃COOH. Esters contain the –COO– linkage, where the H of –COOH is replaced by a carbon group; –OH is found in alcohols, and C=C in alkenes.",
             guideRef: "Carboxylic Acids",
             difficulty: "warmup",
           },
@@ -1196,12 +1205,12 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             question: "Ethanol can be oxidised to produce which compound, for example when wine turns sour?",
             options: ["Ethene", "Ethanoic acid", "Ethyl ethanoate", "Methanol"],
             answerIndex: 1,
-            explanation: "Oxidation of ethanol (by air/microbes, or by an oxidising agent such as acidified potassium manganate(VII)) produces ethanoic acid, CH₃COOH — the acid in vinegar. This is why wine left open turns sour.",
+            explanation: "Oxidation of ethanol (by air/microbes, or by an oxidising agent such as potassium dichromate(VI) in dilute sulfuric acid) produces ethanoic acid, CH₃COOH — the acid in vinegar. This is why wine left open turns sour.",
             guideRef: "Carboxylic Acids",
             difficulty: "core",
             hints: [
               "What sharp-smelling acid is found in vinegar?",
-              "Oxidation adds oxygen / removes hydrogen, converting –OH into –COOH.",
+              "Oxidation adds oxygen / removes hydrogen, turning the –CH₂OH end into –COOH.",
               "Ethanol (2 carbons) gives the matching 2-carbon acid.",
             ],
           },
@@ -1227,7 +1236,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
           },
           {
             id: "chem-organic-bm3-10",
-            question: "Why does ethanoic acid have a higher boiling point than ethanol, even though their molar masses are similar?",
+            question: "Ethanoic acid boils at 118 °C but ethanol boils at 78 °C. What is the main reason for this difference?",
             options: [
               "Ethanoic acid is a giant ionic lattice with strong electrostatic forces",
               "Ethanoic acid forms stronger hydrogen bonds through its –COOH group",
@@ -1235,7 +1244,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "Ethanol is a gas at room temperature with no intermolecular attractions",
             ],
             answerIndex: 1,
-            explanation: "The –COOH group has two sites (C=O and O–H) for hydrogen bonding, so ethanoic acid molecules attract one another more strongly than ethanol molecules do, raising the boiling point. Both are covalent molecular liquids; neither has a C=C bond.",
+            explanation: "The –COOH group has two sites (C=O and O–H) for hydrogen bonding, so ethanoic acid molecules attract one another more strongly than ethanol molecules do, raising the boiling point. (They are also a little larger: Mr 60 against 46.) Both are covalent molecular liquids; neither has a C=C bond.",
             guideRef: "Carboxylic Acids",
             difficulty: "challenge",
             hints: [
@@ -1271,7 +1280,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             question: "What is the repeat unit of poly(ethene)?",
             options: ["–(CH₂–CH₂)ₙ–", "–(CH=CH₂)ₙ–", "–(CHCl–CH₂)ₙ–", "–(CH₂–CH(CH₃))ₙ–"],
             answerIndex: 0,
-            explanation: "Ethene (CH₂=CH₂) polymerises by opening the double bond to give the repeat unit –CH₂–CH₂–. The chain has only single bonds. The other options are repeat units of different polymers (e.g. PVC, poly(propene)).",
+            explanation: "Ethene (CH₂=CH₂) polymerises by opening the double bond to give the repeat unit –CH₂–CH₂–. The chain has only single bonds. –(CHCl–CH₂)ₙ– is PVC and –(CH₂–CH(CH₃))ₙ– is poly(propene); –(CH=CH₂)ₙ– is impossible: with the double bond kept, its CH₂ carbon would have five bonds once joined to the next unit.",
             guideRef: "Addition Polymerisation and Plastics",
             difficulty: "warmup",
           },
@@ -1496,11 +1505,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             question: "Give the meaning of the term 'homologous series' by stating THREE characteristics that the members share. [3]",
             marks: 3,
             modelAnswer: "Members of a homologous series have the same general formula; they have the same functional group, giving similar chemical properties; and they show a gradual change in physical properties (e.g. boiling point) as chain length increases, with each member differing from the next by –CH₂–.",
-            markScheme: [
-              "Same general formula (1)",
-              "Same functional group / similar chemical properties (1)",
-              "Gradual change/trend in physical properties / differ by CH₂ (1)",
-            ],
+            markScheme: ["Same general formula (1)","Same functional group (1)","Similar chemical properties (1)","Gradual change (trend) in physical properties, e.g. boiling point (1)","Each member differs from the next by CH₂ (1). Any three of these five points score full marks."],
             commonError: "Saying members have identical physical properties. Physical properties change gradually; it is the chemical properties that stay similar.",
             guideRef: "Homologous Series and Alkanes",
             difficulty: "core",
@@ -1557,8 +1562,8 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             modelAnswer: "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. Each butane gives 4 CO₂ and 5 H₂O, so two butane molecules give 8 CO₂ and 10 H₂O, needing 16 + 10 = 26 oxygen atoms = 13 O₂.",
             markScheme: [
               "Correct products CO₂ and H₂O (1)",
-              "Carbon and hydrogen balanced (8CO₂ and 10H₂O for 2 butane) (1)",
-              "Oxygen balanced with 13O₂ and equation fully balanced (1)",
+              "Carbon and hydrogen balanced: 8CO₂ and 10H₂O for 2C₄H₁₀, or 4CO₂ and 5H₂O for C₄H₁₀ (1)",
+              "Oxygen balanced: 13O₂ for 2C₄H₁₀, or 6½O₂ for C₄H₁₀ (any correct multiple) (1)",
             ],
             commonError: "Leaving an odd number of oxygen atoms unbalanced. Doubling the whole equation (2 butane) avoids fractional O₂.",
             guideRef: "Homologous Series and Alkanes",
@@ -1610,8 +1615,8 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             modelAnswer: "(a) Finite means crude oil is non-renewable — it formed over millions of years and is being used up far faster than it can be replaced, so supplies will eventually run out. (b) Any two of: to reduce dependence on a dwindling/limited oil supply; to reduce carbon dioxide and other pollutant emissions / slow climate change; alternatives such as bio-ethanol can be made from renewable plant material.",
             markScheme: [
               "(a) Non-renewable / will run out / used faster than replaced (1)",
-              "(b) Reason 1: conserve limited oil supplies / oil running out (1)",
-              "(b) Reason 2: reduce CO₂ / pollution / use renewable source (1)",
+              "(b) One valid reason: oil supplies are limited / running out, or less CO₂ (climate change), or less air pollution, or the new fuel comes from a renewable source (1)",
+              "(b) A second, different reason from that list (1)",
             ],
             commonError: "Treating 'finite' and 'polluting' as the same idea. Finite is about quantity (running out); pollution is a separate environmental reason.",
             guideRef: "Crude Oil and Fractional Distillation",
@@ -1654,7 +1659,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
           },
           {
             id: "chem-organic-bq2-03",
-            question: "Explain what cracking is and give two reasons why it is carried out in industry. [4]",
+            question: "Explain what cracking is, including the conditions it needs, and give two reasons why it is carried out in industry. [4]",
             marks: 4,
             modelAnswer: "Cracking is the breaking down of long-chain alkanes into shorter alkanes and alkenes, using a high temperature and a catalyst (or steam). It is carried out because: (1) long-chain fractions are in low demand but short-chain fractions (e.g. petrol) are in high demand, so cracking matches supply to demand; and (2) it produces alkenes such as ethene, which are valuable feedstock for making polymers/plastics and other chemicals.",
             markScheme: [
@@ -1853,16 +1858,16 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
         questions: [
           {
             id: "chem-organic-bq3-01",
-            question: "Ethanol is the most important alcohol at IGCSE. (a) Give the functional group of alcohols. (b) Write the molecular formula of ethanol. (c) State two uses of ethanol. [4]",
+            question: "Ethanol is the most important alcohol at IGCSE. (a) Give the functional group of alcohols. (b) Write the structural formula of ethanol. (c) State two uses of ethanol. [4]",
             marks: 4,
             modelAnswer: "(a) The hydroxyl group, –OH. (b) C₂H₅OH (or CH₃CH₂OH). (c) Any two of: as a fuel (e.g. in 'gasohol' / mixed with petrol); as a solvent (in perfumes, cosmetics, medicines, cleaning products); in alcoholic drinks.",
             markScheme: [
               "(a) –OH / hydroxyl group (1)",
               "(b) C₂H₅OH / CH₃CH₂OH (1)",
-              "(c) Use 1: fuel (1)",
-              "(c) Use 2: solvent / in drinks (1)",
+              "(c) One correct use: fuel / solvent (perfumes, medicines, cleaning products) / alcoholic drinks (1)",
+              "(c) A second, different use, e.g. any other from that list or an antiseptic such as hand sanitiser (1)",
             ],
-            commonError: "Writing the formula as C₂H₆O without showing the –OH, or giving –COOH as the functional group (that is a carboxylic acid).",
+            commonError: "Writing C₂H₆O, which is the molecular formula: a structural formula must show the –OH group. Another slip is giving –COOH as the functional group (that is a carboxylic acid).",
             guideRef: "Alcohols and Ethanol",
             difficulty: "warmup",
           },
@@ -1870,11 +1875,11 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             id: "chem-organic-bq3-02",
             question: "Describe how ethanol is manufactured by fermentation, including the raw material, the conditions and a balanced equation. [4]",
             marks: 4,
-            modelAnswer: "Glucose (sugar) solution is used as the raw material. Yeast (which contains the enzyme zymase) is added, and the mixture is kept warm at about 30–35 °C in anaerobic conditions (no air). The yeast breaks down the glucose to form ethanol and carbon dioxide: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. The ethanol can then be concentrated by fractional distillation.",
+            modelAnswer: "Glucose (sugar) solution is used as the raw material. Yeast (which contains the enzyme zymase) is added, and the mixture is kept warm at about 30 °C in anaerobic conditions (no air). The yeast breaks down the glucose to form ethanol and carbon dioxide: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. The ethanol can then be concentrated by fractional distillation.",
             markScheme: [
               "Raw material: glucose / sugar solution (1)",
               "Yeast / enzyme zymase used (1)",
-              "Conditions: ~30–35 °C and anaerobic (no air) (1)",
+              "Conditions: about 30 °C (accept 20–40 °C) and anaerobic / no air (1)",
               "Equation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (1)",
             ],
             commonError: "Omitting 'anaerobic', or balancing the equation without the 2 in front of ethanol and CO₂.",
@@ -1894,7 +1899,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             markScheme: [
               "(a) C₂H₄ + H₂O → C₂H₅OH (1)",
               "(b) H₃PO₄ / phosphoric acid catalyst (1)",
-              "(b) ~300 °C and ~60 atm / high temperature and pressure (1)",
+              "(b) About 300 °C and 60–70 atm / high temperature and high pressure (1)",
               "(c) Advantage: fast / continuous / high purity (1)",
               "(c) Disadvantage: uses non-renewable ethene / high energy demand (1)",
             ],
@@ -1947,7 +1952,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             modelAnswer: "(a) A weak acid only partially ionises (dissociates) in water, so only a small proportion of its molecules release H⁺ ions. (b) CH₃COOH ⇌ CH₃COO⁻ + H⁺ — the reversible arrow shows that ionisation is incomplete.",
             markScheme: [
               "(a) Partially ionises / dissociates in water (1)",
-              "(a) Only a small fraction releases H⁺ ions (1)",
+              "(a) …to give H⁺ ions / so only a small fraction of its molecules release H⁺ ions (1)",
               "(b) CH₃COOH ⇌ CH₃COO⁻ + H⁺ (reversible arrow) (1)",
             ],
             commonError: "Confusing 'weak' with 'dilute'. Weak refers to the degree of ionisation, not the concentration.",
@@ -1965,10 +1970,10 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             marks: 4,
             modelAnswer: "(a) With magnesium: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂. The salt is magnesium ethanoate, and hydrogen gas is given off. (b) With sodium hydroxide (neutralisation): CH₃COOH + NaOH → CH₃COONa + H₂O. The salt is sodium ethanoate.",
             markScheme: [
-              "(a) Reaction with Mg gives magnesium ethanoate + hydrogen (1)",
-              "(a) Balanced equation 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂ (1)",
-              "(b) Reaction with NaOH gives sodium ethanoate + water (1)",
-              "(b) Equation CH₃COOH + NaOH → CH₃COONa + H₂O (1)",
+              "(a) Salt named: magnesium ethanoate (1)",
+              "(a) Correct equation, in words (ethanoic acid + magnesium → magnesium ethanoate + hydrogen) or balanced symbols (2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂) (1)",
+              "(b) Salt named: sodium ethanoate (1)",
+              "(b) Correct equation, in words (ethanoic acid + sodium hydroxide → sodium ethanoate + water) or symbols (CH₃COOH + NaOH → CH₃COONa + H₂O) (1)",
             ],
             commonError: "Forgetting that the reaction with a metal gives hydrogen (not water), and producing the wrong salt name (it should end in -ethanoate).",
             guideRef: "Carboxylic Acids",
@@ -1983,7 +1988,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             id: "chem-organic-bq3-07",
             question: "Describe how ethanoic acid can be produced from ethanol, and explain what is observed when a bottle of wine is left open to the air for a long time. [3]",
             marks: 3,
-            modelAnswer: "Ethanol can be oxidised to ethanoic acid, for example by an oxidising agent (such as acidified potassium manganate(VII)) or by bacteria in the air. When wine is left open, oxygen and microbes oxidise the ethanol in the wine to ethanoic acid, so the wine develops a sharp, sour (vinegary) taste and smell.",
+            modelAnswer: "Ethanol can be oxidised to ethanoic acid, for example by an oxidising agent (such as potassium dichromate(VI) in dilute sulfuric acid) or by bacteria in the air. When wine is left open, oxygen and microbes oxidise the ethanol in the wine to ethanoic acid, so the wine develops a sharp, sour (vinegary) taste and smell.",
             markScheme: [
               "Ethanol is oxidised to ethanoic acid (1)",
               "Oxidation by oxidising agent / by air/bacteria (1)",
@@ -2053,13 +2058,13 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
           },
           {
             id: "chem-organic-bq3-10",
-            question: "Esterification is described as a reversible reaction. Explain what this means and state how a high yield of ester can be encouraged. [3]",
+            question: "Esterification is described as a reversible reaction. Explain what this means and state two ways to encourage a high yield of ester. [3]",
             marks: 3,
             modelAnswer: "Reversible means the products (ester + water) can react together to re-form the reactants (acid + alcohol), so the reaction reaches an equilibrium rather than going to completion. To increase the yield of ester, the water (a product) can be removed as it forms, or an excess of one reactant (the acid or the alcohol) can be used, which shifts the position of equilibrium towards the ester.",
             markScheme: [
               "Reversible = products can react back to form reactants / reaches equilibrium (1)",
-              "Remove water as it forms to increase ester yield (1)",
-              "Use an excess of acid or alcohol (1)",
+              "One way: remove the water as it forms (accept: distil off the ester as it forms) (1)",
+              "Another way: use an excess of the acid or the alcohol (1)",
             ],
             commonError: "Thinking a reversible reaction must give 50% of each. The position of equilibrium can be shifted by changing conditions to favour the ester.",
             guideRef: "Carboxylic Acids",
@@ -2098,7 +2103,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             markScheme: [
               "(a) Equation n CH₂=CH₂ → –(CH₂–CH₂)ₙ– (1)",
               "(b) Repeat unit –CH₂–CH₂– (1)",
-              "(b) Continuation bonds shown crossing the brackets / single bonds only (1)",
+              "(b) Only single bonds, with a continuation bond at each end (brackets and n are not needed for a repeat unit) (1)",
             ],
             commonError: "Leaving the C=C double bond in the polymer repeat unit. In addition polymerisation the double bond opens to form single bonds along the chain.",
             guideRef: "Addition Polymerisation and Plastics",
@@ -2136,9 +2141,9 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             markScheme: [
               "Most plastics are non-biodegradable / not broken down by microbes (1)",
               "They persist in the environment / harm wildlife (1)",
-              "Method 1 named (e.g. landfill) with a disadvantage (takes up space / does not rot) (1)",
+              "Method 1 named with a matching disadvantage (e.g. landfill: takes up space / does not rot) (1)",
               "Method 2 named (e.g. incineration) (1)",
-              "Disadvantage of method 2 (CO₂ / toxic gases such as HCl) (1)",
+              "Disadvantage that matches method 2 (e.g. incineration: CO₂ / toxic gases such as HCl; landfill: takes up space / does not rot; recycling: plastics must be collected and sorted) (1)",
             ],
             commonError: "Giving two versions of the same method, or stating an advantage instead of a disadvantage. Read carefully: each method needs a disadvantage.",
             guideRef: "Addition Polymerisation and Plastics",
@@ -2174,8 +2179,8 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             marks: 3,
             modelAnswer: "(a) In condensation polymerisation a small molecule (usually water) is released each time two monomers join, whereas in addition polymerisation no other product is formed. (b) The monomers each have two reactive functional groups (e.g. a diamine and a dicarboxylic acid for nylon), and the small molecule usually lost is water.",
             markScheme: [
-              "(a) Condensation loses a small molecule / addition forms no by-product (1)",
-              "(b) Monomers have two functional groups each / two different monomers (1)",
+              "(a) Condensation loses a small molecule but addition forms no by-product; or condensation monomers have two functional groups but addition monomers have a C=C bond (1)",
+              "(b) Monomers with two functional groups each / a diamine and a dicarboxylic acid (1)",
               "(b) Small molecule lost is water (1)",
             ],
             commonError: "Saying condensation monomers contain C=C. They contain two functional groups; it is addition monomers that need a C=C double bond.",
@@ -2193,9 +2198,9 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
             marks: 3,
             modelAnswer: "Recycling PET conserves the crude oil from which the polymer is made, because the plastic is reprocessed instead of new plastic being manufactured from raw materials. It also reduces the amount of waste sent to landfill, saving land/space, and since PET is non-biodegradable, landfill waste would otherwise remain for a very long time. Recycling can also use less energy than making new plastic from scratch.",
             markScheme: [
-              "Conserves crude oil / saves raw materials (1)",
-              "Reduces waste going to landfill / saves land (1)",
-              "Saves energy / reduces litter harming wildlife (any valid second/third point) (1)",
+              "One advantage, e.g. conserves crude oil / saves raw materials (1)",
+              "A second, different advantage, e.g. less waste in landfill / saves land / uses less energy than making new plastic / less litter harming wildlife (1)",
+              "Explains one of them, e.g. crude oil is finite / PET is non-biodegradable, so in landfill it would remain for a very long time (1)",
             ],
             commonError: "Saying recycling makes the plastic biodegradable. Recycling reuses the material; it does not change the polymer's biodegradability.",
             guideRef: "Addition Polymerisation and Plastics",
@@ -2216,7 +2221,7 @@ Not all polymers are made by addition. In **condensation polymerisation**, monom
               "56 000 ÷ 28 (1)",
               "n = 2000 (1)",
             ],
-            commonError: "Dividing by the Mr of ethene as a monomer with a double bond rather than the repeat unit (here both are 28, but students sometimes use 14 for CH₂). The repeat unit –CH₂CH₂– has Mr 28.",
+            commonError: "Dividing by 14 (the mass of one CH₂) instead of 28, which gives n = 4000. The repeat unit –CH₂CH₂– has Mr 28, the same as the ethene monomer.",
             guideRef: "Addition Polymerisation and Plastics",
             difficulty: "challenge",
             hints: [

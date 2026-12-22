@@ -36,24 +36,30 @@ This two-factor view is the key to understanding every factor that changes the r
   <!-- Axis labels -->
   <text x="155" y="192" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif">Progress of reaction</text>
   <text x="12" y="100" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif" transform="rotate(-90 12 100)">Energy</text>
+  <!-- Reactant and product energy levels -->
+  <line x1="38" y1="140" x2="95" y2="140" stroke="#b7bce0" stroke-width="2"/>
+  <line x1="250" y1="115" x2="298" y2="115" stroke="#b7bce0" stroke-width="2"/>
+  <text x="40" y="154" fill="#b7bce0" font-size="10" font-family="sans-serif">Reactants</text>
+  <text x="250" y="129" fill="#b7bce0" font-size="10" font-family="sans-serif">Products</text>
+  <!-- Thin guides from each peak to its arrow -->
+  <line x1="42" y1="28" x2="170" y2="28" stroke="#fb7185" stroke-width="0.75" stroke-dasharray="2,3"/>
+  <line x1="68" y1="66" x2="170" y2="66" stroke="#34d399" stroke-width="0.75" stroke-dasharray="2,3"/>
   <!-- Without catalyst curve (higher) -->
-  <path d="M 40,140 C 80,140 90,30 140,28 C 190,26 195,110 260,115" stroke="#fb7185" stroke-width="2" fill="none"/>
+  <path d="M 95,140 C 125,140 135,28 170,28 C 205,28 215,115 250,115" stroke="#fb7185" stroke-width="2" fill="none"/>
   <!-- With catalyst curve (lower peak) -->
-  <path d="M 40,140 C 80,140 100,65 140,62 C 180,59 200,110 260,115" stroke="#34d399" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
-  <!-- Ea arrow without catalyst -->
-  <line x1="148" y1="28" x2="148" y2="140" stroke="#fb7185" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="155" y="88" fill="#fb7185" font-size="9" font-family="sans-serif">Ea (no cat.)</text>
-  <!-- Ea arrow with catalyst -->
-  <line x1="128" y1="62" x2="128" y2="140" stroke="#34d399" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="132" y="108" fill="#34d399" font-size="9" font-family="sans-serif">Ea (cat.)</text>
-  <!-- Reactants and products labels -->
-  <text x="42" y="136" fill="#b7bce0" font-size="10" font-family="sans-serif">Reactants</text>
-  <text x="222" y="111" fill="#b7bce0" font-size="10" font-family="sans-serif">Products</text>
+  <path d="M 95,140 C 127,140 138,66 170,66 C 202,66 217,115 250,115" stroke="#34d399" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <!-- Ea arrows: one arrowhead, from the reactant level up to the peak -->
+  <line x1="46" y1="139" x2="46" y2="35" stroke="#fb7185" stroke-width="1.5"/>
+  <polygon points="42,36 50,36 46,28" fill="#fb7185"/>
+  <text x="52" y="50" fill="#fb7185" font-size="9" font-family="sans-serif">Ea (no cat.)</text>
+  <line x1="72" y1="139" x2="72" y2="73" stroke="#34d399" stroke-width="1.5"/>
+  <polygon points="68,74 76,74 72,66" fill="#34d399"/>
+  <text x="77" y="98" fill="#34d399" font-size="9" font-family="sans-serif">Ea (cat.)</text>
   <!-- Legend -->
-  <line x1="170" y1="20" x2="190" y2="20" stroke="#fb7185" stroke-width="2"/>
-  <text x="193" y="23" fill="#fb7185" font-size="9" font-family="sans-serif">no catalyst</text>
-  <line x1="170" y1="34" x2="190" y2="34" stroke="#34d399" stroke-width="2" stroke-dasharray="5,3"/>
-  <text x="193" y="37" fill="#34d399" font-size="9" font-family="sans-serif">with catalyst</text>
+  <line x1="214" y1="20" x2="234" y2="20" stroke="#fb7185" stroke-width="2"/>
+  <text x="238" y="23" fill="#fb7185" font-size="9" font-family="sans-serif">no catalyst</text>
+  <line x1="214" y1="34" x2="234" y2="34" stroke="#34d399" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="238" y="37" fill="#34d399" font-size="9" font-family="sans-serif">with catalyst</text>
 </svg>`
         }
       ],
@@ -65,7 +71,7 @@ This two-factor view is the key to understanding every factor that changes the r
         "A catalyst lowers Ea, providing an alternative reaction pathway."
       ],
       discovery: {
-        problem: "Consider two flasks of hydrogen gas and iodine vapour at room temperature. They sit for weeks without reacting noticeably. When heated to 300 °C, they react quickly. Yet the particles are colliding constantly at room temperature — trillions of times per second. Why doesn't every collision cause a reaction?",
+        problem: "Consider a flask holding a mixture of hydrogen gas and iodine vapour at room temperature. It can sit for weeks without reacting noticeably. When heated to about 450 °C, the gases react within minutes. Yet the particles are colliding constantly at room temperature — each molecule collides billions of times per second. Why doesn't every collision cause a reaction?",
         idea: "Most collisions lack sufficient energy. At room temperature, only a tiny fraction of molecules have kinetic energy ≥ Ea. Heating shifts the energy distribution so a much larger fraction exceeds Ea — far more effective collisions per second, hence a much faster rate."
       },
       whyItWorks: "The Maxwell-Boltzmann energy distribution shows that particle energies span a wide range. The area under the curve to the right of Ea represents the fraction of particles able to react. Raising temperature shifts and broadens this curve, dramatically increasing that fraction — which is why a 10 °C rise often roughly doubles the rate."
@@ -104,37 +110,38 @@ Note: a catalyst does *not* increase the collision frequency; it lowers the ener
   <!-- Low concentration box -->
   <rect x="10" y="30" width="130" height="130" rx="6" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="75" y="22" text-anchor="middle" fill="#38bdf8" font-size="11" font-family="sans-serif">Low concentration</text>
-  <!-- Sparse particles -->
-  <circle cx="35" cy="60" r="8" fill="#38bdf8" fill-opacity="0.7"/>
-  <circle cx="80" cy="90" r="8" fill="#fb7185" fill-opacity="0.7"/>
-  <circle cx="50" cy="130" r="8" fill="#38bdf8" fill-opacity="0.7"/>
-  <circle cx="110" cy="65" r="8" fill="#fb7185" fill-opacity="0.7"/>
-  <circle cx="95" cy="140" r="8" fill="#38bdf8" fill-opacity="0.7"/>
-  <circle cx="30" cy="100" r="8" fill="#fb7185" fill-opacity="0.7"/>
+  <!-- Few particles -->
+  <circle cx="35" cy="60" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="80" cy="90" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="50" cy="130" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="110" cy="65" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="95" cy="140" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="30" cy="100" r="7" fill="#fb7185" fill-opacity="0.8"/>
   <!-- High concentration box -->
   <rect x="180" y="30" width="130" height="130" rx="6" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <text x="245" y="22" text-anchor="middle" fill="#34d399" font-size="11" font-family="sans-serif">High concentration</text>
-  <!-- Dense particles -->
-  <circle cx="200" cy="55" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="225" cy="55" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="250" cy="55" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="275" cy="55" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="200" cy="80" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="225" cy="80" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="250" cy="80" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="275" cy="80" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="200" cy="105" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="225" cy="105" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="250" cy="105" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="275" cy="105" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="200" cy="130" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="225" cy="130" r="7" fill="#38bdf8" fill-opacity="0.8"/>
-  <circle cx="250" cy="130" r="7" fill="#fb7185" fill-opacity="0.8"/>
-  <circle cx="275" cy="130" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <!-- Many particles, still arranged at random because this is a solution -->
+  <circle cx="249" cy="113" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="291" cy="101" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="267" cy="66" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="215" cy="144" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="272" cy="120" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="293" cy="65" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="204" cy="99" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="230" cy="60" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="295" cy="130" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="268" cy="92" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="271" cy="43" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="200" cy="49" r="7" fill="#fb7185" fill-opacity="0.8"/>
+  <circle cx="222" cy="118" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="192" cy="126" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="224" cy="82" r="7" fill="#38bdf8" fill-opacity="0.8"/>
+  <circle cx="264" cy="140" r="7" fill="#38bdf8" fill-opacity="0.8"/>
   <!-- Arrow -->
-  <text x="155" y="100" text-anchor="middle" fill="#fbbf24" font-size="18" font-family="sans-serif">-&gt;</text>
-  <text x="155" y="115" text-anchor="middle" fill="#fbbf24" font-size="9" font-family="sans-serif">more</text>
-  <text x="155" y="126" text-anchor="middle" fill="#fbbf24" font-size="9" font-family="sans-serif">collisions</text>
+  <line x1="146" y1="95" x2="167" y2="95" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="166,90 166,100 175,95" fill="#fbbf24"/>
+  <text x="245" y="180" text-anchor="middle" fill="#fbbf24" font-size="9" font-family="sans-serif">more particles, same volume</text>
+  <text x="245" y="191" text-anchor="middle" fill="#fbbf24" font-size="9" font-family="sans-serif">= more frequent collisions</text>
   <!-- Legend -->
   <circle cx="20" cy="180" r="5" fill="#38bdf8" fill-opacity="0.8"/>
   <text x="28" y="184" fill="#b7bce0" font-size="9" font-family="sans-serif">Reactant A</text>
@@ -193,24 +200,25 @@ Common experimental methods — choose one that detects a change you can measure
   <polygon points="36,20 44,20 40,12" fill="#b7bce0"/>
   <!-- Axis labels -->
   <text x="172" y="192" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif">Time / s</text>
-  <text x="14" y="100" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif" transform="rotate(-90 14 100)">Volume of gas / cm3</text>
-  <!-- Gridline for plateau -->
+  <text x="20" y="98" text-anchor="middle" fill="#b7bce0" font-size="11" font-family="sans-serif" transform="rotate(-90 20 98)">Volume of gas / cm³</text>
+  <!-- Final volume: neither curve may rise above this line -->
   <line x1="40" y1="60" x2="300" y2="60" stroke="#b7bce0" stroke-width="0.5" stroke-dasharray="4,4"/>
-  <text x="36" y="63" text-anchor="end" fill="#b7bce0" font-size="9" font-family="sans-serif">V max</text>
-  <!-- Higher concentration curve (faster, steeper) -->
-  <path d="M 40,170 C 65,120 100,65 150,61 C 200,57 240,59 295,60" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
-  <!-- Lower concentration / temperature curve (slower) -->
-  <path d="M 40,170 C 80,145 140,90 200,63 C 240,52 270,58 295,60" stroke="#fbbf24" stroke-width="2.5" fill="none" stroke-dasharray="7,4"/>
-  <!-- Gradient tangent for steep curve -->
-  <line x1="40" y1="170" x2="80" y2="105" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,2" opacity="0.6"/>
-  <text x="85" y="100" fill="#38bdf8" font-size="9" font-family="sans-serif">steeper gradient</text>
-  <text x="85" y="112" fill="#38bdf8" font-size="9" font-family="sans-serif">= faster rate</text>
+  <text x="45" y="55" fill="#b7bce0" font-size="9" font-family="sans-serif">V max</text>
+  <!-- Higher concentration curve (faster, steeper), flat from x = 165 -->
+  <path d="M 40,170 C 62,100 95,60 165,60 L 295,60" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+  <!-- Lower concentration curve (slower), flat from x = 255 at the same final volume -->
+  <path d="M 40,170 C 85,105 150,60 255,60 L 295,60" stroke="#fbbf24" stroke-width="2.5" fill="none" stroke-dasharray="7,4"/>
+  <!-- Tangent to the steeper curve at time = 0 -->
+  <line x1="40" y1="170" x2="65" y2="90.5" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3,2" opacity="0.8"/>
   <!-- Labels for each curve -->
-  <text x="160" y="40" fill="#38bdf8" font-size="10" font-family="sans-serif">Higher concentration</text>
-  <text x="208" y="88" fill="#fbbf24" font-size="10" font-family="sans-serif">Lower concentration</text>
+  <text x="100" y="32" fill="#38bdf8" font-size="10" font-family="sans-serif">Higher concentration</text>
+  <text x="100" y="44" fill="#38bdf8" font-size="9" font-family="sans-serif">steeper gradient = faster rate</text>
+  <line x1="112" y1="48" x2="107" y2="69" stroke="#38bdf8" stroke-width="0.75"/>
+  <text x="152" y="108" fill="#fbbf24" font-size="10" font-family="sans-serif">Lower concentration</text>
+  <line x1="150" y1="103" x2="134" y2="91" stroke="#fbbf24" stroke-width="0.75"/>
   <!-- Same final volume note -->
-  <text x="170" y="155" text-anchor="middle" fill="#34d399" font-size="9" font-family="sans-serif">Same final volume</text>
-  <text x="170" y="165" text-anchor="middle" fill="#34d399" font-size="9" font-family="sans-serif">(same amount of reactant)</text>
+  <text x="300" y="76" text-anchor="end" fill="#34d399" font-size="9" font-family="sans-serif">Same final volume</text>
+  <text x="300" y="87" text-anchor="end" fill="#34d399" font-size="9" font-family="sans-serif">(same amount of reactant)</text>
 </svg>`
         }
       ],
@@ -242,7 +250,7 @@ NH4Cl(s) ⇌ NH3(g) + HCl(g)
 
 When heated, it decomposes; on cooling, the gases recombine.
 
-**Two reversible reactions you must know (they are also chemical tests for water):**
+**Two reversible reactions that are also chemical tests for water** (4CH1 names the first one, and the ammonium chloride reaction above; cobalt(II) chloride is extra):
 
 *Hydrated copper(II) sulfate:*
 CuSO4·5H2O(s) ⇌ CuSO4(s) + 5H2O(l)
@@ -281,7 +289,7 @@ Key points about equilibrium:
       heading: "Le Chatelier's Principle",
       body: `**Le Chatelier's Principle**: if a system at equilibrium is subjected to a change, the equilibrium will shift in the direction that **opposes** that change.
 
-This lets us predict how the position of equilibrium moves when we change temperature, pressure, or concentration.
+This lets us predict how the position of equilibrium moves when we change temperature, pressure, or concentration. (For Edexcel 4CH1 you need the temperature, pressure and catalyst rules. The name 'Le Chatelier' and the concentration rule are extra.)
 
 **Temperature**
 - Increase temperature → equilibrium shifts in the **endothermic** direction (absorbs the extra heat).
@@ -315,7 +323,7 @@ This lets us predict how the position of equilibrium moves when we change temper
 
     {
       heading: "The Haber Process",
-      body: `The Haber process manufactures ammonia (NH3) from nitrogen and hydrogen:
+      body: `The Haber process manufactures ammonia (NH3) from nitrogen and hydrogen. (It is not in the Edexcel 4CH1 specification, so you don't have to memorise these conditions. It is here to practise the temperature, pressure and catalyst rules; an exam question would give you the facts.)
 
 **N2(g) + 3H2(g) ⇌ 2NH3(g)     ΔH = −92 kJ/mol (exothermic)**
 
@@ -330,7 +338,7 @@ Sources of raw materials:
 
 **Why these conditions? The compromise:**
 
-*Temperature*: The forward reaction is exothermic. Low temperature favours product formation (Le Chatelier), giving higher yield of NH3. However, low temperature means a very slow rate — uneconomical. 450 °C is a **compromise**: acceptable yield (around 15–25%) at an acceptable rate.
+*Temperature*: The forward reaction is exothermic. Low temperature favours product formation (Le Chatelier), giving higher yield of NH3. However, low temperature means a very slow rate — uneconomical. 450 °C is a **compromise**: acceptable yield (around 15–25% on each pass) at an acceptable rate.
 
 *Pressure*: Left side has 4 moles of gas (1 + 3); right side has 2 moles. High pressure favours the right (fewer gas moles) → higher yield. Very high pressure is extremely expensive and hazardous to maintain. 200 atm is a **compromise**: good yield, manageable engineering cost.
 
@@ -338,7 +346,7 @@ Sources of raw materials:
 
 Unreacted N2 and H2 are recycled back into the reactor, so overall conversion is efficient despite the low single-pass yield. The **ammonia is removed** as it forms (cooled and liquefied), which keeps pulling the equilibrium to the right.
 
-**A second industrial equilibrium — the Contact process (Cambridge 0620; useful context for Edexcel):**
+**A second industrial equilibrium — the Contact process (Cambridge 0620; also not required for Edexcel 4CH1):**
 The Contact process makes sulfuric acid. Its key reversible step is:
 **2SO2(g) + O2(g) ⇌ 2SO3(g)     ΔH negative (exothermic)**
 - Conditions: about **450 °C**, **1–2 atm** (only slightly above atmospheric), **vanadium(V) oxide (V2O5)** catalyst.
@@ -467,7 +475,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           "Both curves are identical because the mass of marble is the same."
         ],
         answerIndex: 1,
-        explanation: "Powder has greater surface area → higher collision frequency → steeper initial gradient → faster reaction. However, both experiments use the same mass of marble and the same amount of acid, so the total amount of CO2 produced (final volume) is identical. A is wrong because the quantity of reactant hasn't changed.",
+        explanation: "Powder has greater surface area → higher collision frequency → steeper initial gradient → faster reaction. However, both experiments use the same mass of marble and the same amount of acid, so the total amount of CO2 produced (final volume) is identical. A higher final volume would need more reactant, and the quantity of reactant hasn't changed.",
         guideRef: "Measuring Rate & Interpreting Rate Graphs",
         difficulty: "core",
         hints: [
@@ -486,7 +494,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           "Only the forward reaction is occurring."
         ],
         answerIndex: 2,
-        explanation: "At dynamic equilibrium both reactions continue at equal rates. Concentrations are constant but not necessarily equal. The system is dynamic — it has not stopped. A, B, and D are all classic misconceptions.",
+        explanation: "At dynamic equilibrium both reactions continue at equal rates. Concentrations are constant but not necessarily equal. The system is dynamic — it has not stopped. The other three options are all classic misconceptions.",
         guideRef: "Reversible Reactions & Dynamic Equilibrium",
         difficulty: "core",
         hints: [
@@ -505,7 +513,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           "Shift equilibrium to the right because higher temperature always increases yield."
         ],
         answerIndex: 1,
-        explanation: "The forward reaction is exothermic (ΔH negative). Le Chatelier predicts the equilibrium shifts in the endothermic direction (reverse) to oppose the temperature increase. This means less NH3 at equilibrium — a lower yield. D is a common misconception.",
+        explanation: "The forward reaction is exothermic (ΔH negative). Le Chatelier predicts the equilibrium shifts in the endothermic direction (reverse) to oppose the temperature increase. This means less NH3 at equilibrium — a lower yield. 'Higher temperature always increases yield' is a common misconception: it always raises the rate, not the yield.",
         guideRef: "Le Chatelier's Principle",
         difficulty: "core",
         hints: [
@@ -524,7 +532,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           "Recycling increases the temperature in the reactor."
         ],
         answerIndex: 1,
-        explanation: "The equilibrium yield at 450 °C and 200 atm is only around 15–25%. Rather than waste unreacted gases, they are separated from ammonia (which is liquefied) and fed back. This does not shift the equilibrium — it simply ensures raw material is not wasted.",
+        explanation: "At 450 °C and 200 atm only about 15–25% of the nitrogen and hydrogen turns into ammonia on each pass through the reactor. Rather than waste the unreacted gases, they are separated from ammonia (which is liquefied) and fed back. This does not shift the equilibrium — it simply ensures raw material is not wasted.",
         guideRef: "The Haber Process",
         difficulty: "core",
         hints: [
@@ -536,7 +544,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
     qa: [
       {
         id: "chem-rates-qa-q01",
-        question: "A student reacts zinc with dilute sulfuric acid and collects the hydrogen gas produced. She repeats the experiment at a higher temperature, keeping all other variables the same.\n\n(a) Describe how the rate of reaction changes.\n(b) Explain, in terms of particles, why this change occurs.\n(c) Sketch the volume-of-hydrogen-versus-time curves for both experiments on the same axes, labelling which curve is at the higher temperature.",
+        question: "A student reacts zinc with dilute sulfuric acid and collects the hydrogen gas produced. She repeats the experiment at a higher temperature, keeping all other variables the same.\n\n(a) Describe how the rate of reaction changes.\n(b) Explain, in terms of particles, why this change occurs.\n(c) Describe in words how you would sketch the volume-of-hydrogen-versus-time curves for both experiments on the same axes. Say which curve is at the higher temperature.",
         marks: 6,
         modelAnswer: "(a) The rate of reaction increases at higher temperature.\n\n(b) At higher temperature, the zinc and acid particles have greater kinetic energy. A greater proportion of collisions have energy greater than or equal to the activation energy, so there are more successful collisions per second. (Also: particles move faster, slightly increasing collision frequency.)\n\n(c) The higher-temperature curve is steeper at the start and reaches the plateau (same final volume) sooner. Both curves level off at the same final volume because the same quantity of zinc/acid is used.",
         markScheme: [
@@ -545,7 +553,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           "Greater proportion of collisions have energy ≥ activation energy / more frequent successful collisions (1)",
           "Curve for higher temperature is steeper / reaches plateau faster (1)",
           "Both curves reach the same final volume (1)",
-          "Correct labels on the sketch identifying higher and lower temperature curves (1)"
+          "Makes clear which curve is at the higher temperature (1)"
         ],
         commonError: "Students often state 'particles collide more frequently' as the only explanation, omitting the crucial point that a greater *proportion* of collisions exceed Ea. The energy effect is more important than the frequency effect for temperature.",
         guideRef: "Factors Affecting Rate of Reaction",
@@ -584,19 +592,19 @@ The Contact process makes sulfuric acid. Its key reversible step is:
       },
       {
         id: "chem-rates-qa-q03",
-        question: "A student uses the 'disappearing cross' method to investigate the rate of the reaction between sodium thiosulfate solution and dilute hydrochloric acid. A sulfur precipitate slowly obscures a cross drawn below the flask.\n\n(a) Explain how the student can calculate the rate of reaction from this experiment.\n(b) The student repeats the experiment five times, each time using a higher concentration of sodium thiosulfate. Describe and explain the trend in results expected.\n(c) Why is this method less reliable than collecting a gas, and what assumption does it make?",
+        question: "A student uses the 'disappearing cross' method to investigate the rate of the reaction between sodium thiosulfate solution and dilute hydrochloric acid. A sulfur precipitate slowly obscures a cross drawn below the flask.\n\n(a) Explain how the student can calculate the rate of reaction from this experiment.\n(b) The student repeats the experiment five times, each time using a higher concentration of sodium thiosulfate. Describe and explain the trend in results expected.\n(c) Give two disadvantages of this method compared with collecting a gas in a syringe, and state the assumption it makes.",
         marks: 7,
         modelAnswer: "(a) The student measures the time (t) from mixing to when the cross is no longer visible. Rate is proportional to 1/t (rate ∝ 1/time). A shorter time means a faster rate.\n\n(b) As concentration of sodium thiosulfate increases, the time for the cross to disappear decreases (faster rate). This is because more sodium thiosulfate particles per unit volume means more frequent collisions with HCl particles, so more successful collisions per second, and the sulfur precipitate forms faster.\n\n(c) This method assumes the cross disappears at the same fixed amount of precipitate each time (the endpoint is subjective and depends on the observer's judgement). Collecting gas in a syringe gives a continuous, objective measurement of the volume at any time, allowing a full rate curve to be drawn rather than just one rate value.",
         markScheme: [
-          "Rate ∝ 1/time / rate = 1/t (1)",
-          "Shorter time = faster rate (1)",
-          "As concentration increases, time decreases / rate increases (1)",
-          "More particles per unit volume → more frequent collisions → more successful collisions per second (1)",
-          "Subjective endpoint — observer decides when cross disappears (1)",
-          "Only gives a single rate value (not a continuous curve) (1)",
-          "Gas collection gives objective, continuous data (1)"
+          "(a) Measure the time taken for the cross to disappear (1)",
+          "(a) Rate = 1/time, or rate ∝ 1/time, so a shorter time means a faster rate (1)",
+          "(b) As concentration increases, the time decreases / rate increases (1)",
+          "(b) More particles per unit volume → more frequent collisions → more successful collisions per second (1)",
+          "(c) Subjective endpoint: the observer judges when the cross disappears (1)",
+          "(c) Gives only one rate value per run, whereas collecting gas gives continuous data / a full curve (1)",
+          "(c) Assumption: the same amount of sulfur has formed each time the cross disappears (1)"
         ],
-        commonError: "Students sometimes say 'the reaction produces more sulfur' at higher concentration — the amount of precipitate is the same; what changes is how quickly it forms.",
+        commonError: "Students sometimes say the cross disappears sooner because 'more sulfur is needed' or 'more sulfur is made'. The cross disappears when the same amount of sulfur has formed each time; what changes is how quickly that amount forms.",
         guideRef: "Measuring Rate & Interpreting Rate Graphs",
         difficulty: "core",
         hints: [
@@ -1009,7 +1017,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
               "only possible with a catalyst"
             ],
             answerIndex: 1,
-            explanation: "Heating drives the forward (dehydration) reaction and adding water drives it back, so the colour change can be reversed — the reaction is reversible. The blue↔white colour change is a classic test for water.",
+            explanation: "Heating drives the forward (dehydration) reaction and adding water drives it back, so the colour change can be reversed — the reaction is reversible. The white → blue change is a classic test for water.",
             guideRef: "Reversible Reactions & Dynamic Equilibrium",
             difficulty: "warmup"
           },
@@ -1244,7 +1252,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             guideRef: "The Haber Process",
             difficulty: "core",
             hints: [
-              "Is the student right that a lower temperature raises the yield?",
+              "Would a lower temperature really give a higher yield?",
               "If yield improves at low temperature, what gets worse?",
               "Industry must balance yield against rate (and cost)."
             ]
@@ -1313,11 +1321,11 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             options: [
               "They are used up as the reaction proceeds.",
               "They raise the activation energy of biochemical reactions.",
-              "They lower the activation energy and are not used up, working best around body temperature.",
+              "They lower the activation energy and are not used up, and each works best at its own optimum temperature.",
               "They work fastest at very high temperatures because rate always rises with temperature."
             ],
             answerIndex: 2,
-            explanation: "Enzymes are biological catalysts: they provide an alternative pathway with a lower activation energy and are not consumed. Unlike most catalysts they have an optimum temperature (around body temperature) and are denatured if it gets too high.",
+            explanation: "Enzymes are biological catalysts: they provide an alternative pathway with a lower activation energy and are not consumed. Unlike most catalysts, each enzyme has an optimum temperature (about 37 °C for enzymes in the human body) and is denatured if it gets too hot.",
             guideRef: "Factors Affecting Rate of Reaction",
             difficulty: "challenge",
             hints: [
@@ -1363,10 +1371,10 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             markScheme: [
               "One correct method: increase concentration / increase surface area (smaller pieces or powder) / add a catalyst (1)",
               "A second, different correct method (1)",
-              "More particles per unit volume / more exposed surface → more frequent collisions (1)",
-              "More successful collisions per second → faster rate (1)"
+              "(b) More particles per unit volume, or more exposed surface → more frequent collisions; for a catalyst: alternative pathway with a lower activation energy (1)",
+              "(b) More successful collisions per second / a greater proportion of collisions are successful → faster rate (1)"
             ],
-            commonError: "Listing 'stir the mixture' or 'add more acid' (more volume at the same concentration) — neither reliably increases the rate per the collision-theory marks expected here.",
+            commonError: "Writing 'add more acid'. A bigger volume at the same concentration has the same number of acid particles in each cm³, so collisions are no more frequent. Write 'use more concentrated acid'.",
             guideRef: "Factors Affecting Rate of Reaction",
             difficulty: "warmup"
           },
@@ -1512,9 +1520,9 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             id: "chem-rates-bq1-07",
             question: "This question is about energy and catalysts.\n\n(a) Define what is meant by a catalyst. [1]\n(b) Sketch (describe) an energy-level (reaction-profile) diagram for an exothermic reaction, showing the activation energy with and without a catalyst. Label the reactants, products, and both activation energies. [3]\n(c) Explain why a catalyst does NOT change the overall energy change (ΔH) of the reaction. [2]",
             marks: 6,
-            modelAnswer: "(a) A catalyst is a substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, and is not used up in the reaction.\n\n(b) The diagram has 'progress of reaction' on the x-axis and 'energy' on the y-axis. The reactants are at a higher energy level than the products (exothermic). From the reactants the curve rises to a peak (the activation energy without a catalyst) and then falls to the products. A second curve with a lower peak represents the catalysed pathway (lower activation energy). Both curves start at the same reactant level and end at the same product level; the vertical drop from reactants to products is ΔH.\n\n(c) The catalyst only lowers the activation-energy barrier (the height of the peak). It does not change the energies of the reactants or the products themselves. Because ΔH is the difference between the product and reactant energies, and these are unchanged, ΔH is the same with or without the catalyst.",
+            modelAnswer: "(a) A catalyst is a substance that increases the rate of a reaction by providing an alternative pathway with a lower activation energy, and is not used up in the reaction.\n\n(b) The diagram has 'progress of reaction' on the x-axis and 'energy' on the y-axis. The reactants are at a higher energy level than the products (exothermic). From the reactants the curve rises to a peak (the activation energy without a catalyst) and then falls to the products. A second curve with a lower peak represents the catalysed pathway (lower activation energy). Both curves start at the same reactant level and end at the same product level; the vertical drop from reactants to products is ΔH. Show each activation energy with a one-headed arrow pointing up from the reactant level to its peak, and ΔH with a one-headed arrow pointing down from reactants to products.\n\n(c) The catalyst only lowers the activation-energy barrier (the height of the peak). It does not change the energies of the reactants or the products themselves. Because ΔH is the difference between the product and reactant energies, and these are unchanged, ΔH is the same with or without the catalyst.",
             markScheme: [
-              "Catalyst increases rate / provides alternative pathway with lower Ea / not used up (1)",
+              "(a) Increases the rate of a reaction AND is chemically unchanged / not used up at the end (both ideas) (1)",
               "Axes and reactants above products (exothermic) (1)",
               "Activation energy shown as the peak above the reactants; lower peak for catalysed route (1)",
               "Both routes start and end at the same energy levels (1) (max 3 for part b)",
@@ -1525,7 +1533,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             guideRef: "Collision Theory: Why Reactions Happen",
             difficulty: "challenge",
             hints: [
-              "Part (a): include both 'lowers activation energy' and 'not used up'.",
+              "Part (a): say that it increases the rate AND that it is chemically unchanged (not used up) at the end.",
               "Part (b): the catalyst changes the height of the peak, not the start or end levels.",
               "Part (c): ΔH depends only on the difference between reactant and product energies."
             ],
@@ -1682,7 +1690,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
               "(a) Mixture turns darker / deeper brown (1)",
               "(a) Raising temperature shifts equilibrium in the endothermic (forward) direction (1)",
               "(a) More brown NO2 is produced (1)",
-              "(b) Mixture becomes paler / colour fades (1)",
+              "(b) The brown colour becomes paler / fades as the equilibrium shifts (it may darken at first because the gas is squashed) (1)",
               "(b) Fewer moles of gas on the left (1 vs 2) (1)",
               "(b) Higher pressure shifts equilibrium to the left, forming more colourless N2O4 / less NO2 (1)"
             ],
@@ -1743,14 +1751,14 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           },
           {
             id: "chem-rates-bq2-07",
-            question: "The equilibrium 2NO(g) + O2(g) ⇌ 2NO2(g) has ΔH = −114 kJ/mol.\n\n(a) State and explain the conditions of temperature and pressure that would give the maximum equilibrium yield of NO2. [4]\n(b) Explain why, in practice, simply choosing the 'maximum-yield' temperature may not give the best rate of production of NO2. [2]",
+            question: "The equilibrium 4HCl(g) + O2(g) ⇌ 2H2O(g) + 2Cl2(g) has ΔH = −114 kJ/mol.\n\n(a) State and explain the conditions of temperature and pressure that would give the maximum equilibrium yield of chlorine, Cl2. [4]\n(b) Explain why, in practice, simply choosing the 'maximum-yield' temperature may not give the best rate of production of chlorine. [2]",
             marks: 6,
-            modelAnswer: "(a) Maximum yield is given by low temperature and high pressure.\n\nLow temperature: the forward reaction is exothermic (ΔH = −114 kJ/mol), so Le Chatelier predicts that lowering the temperature shifts the equilibrium in the exothermic (forward) direction, increasing the yield of NO2.\n\nHigh pressure: there are 3 moles of gas on the left (2 NO + 1 O2) and 2 moles on the right (2 NO2). Increasing the pressure shifts the equilibrium toward the side with fewer gas moles (the right), increasing the yield of NO2.\n\n(b) At a very low temperature the rate of reaction is very slow, because few particles have energy ≥ the activation energy. Although the equilibrium yield is high, it would take a very long time to reach equilibrium, so the actual rate of production is low. A compromise (higher) temperature is used to give an acceptable rate, accepting a somewhat lower yield.",
+            modelAnswer: "(a) Maximum yield is given by low temperature and high pressure.\n\nLow temperature: the forward reaction is exothermic (ΔH = −114 kJ/mol), so Le Chatelier predicts that lowering the temperature shifts the equilibrium in the exothermic (forward) direction, increasing the yield of Cl2.\n\nHigh pressure: there are 5 moles of gas on the left (4 HCl + 1 O2) and 4 moles on the right (2 H2O + 2 Cl2). Increasing the pressure shifts the equilibrium toward the side with fewer gas moles (the right), increasing the yield of Cl2.\n\n(b) At a very low temperature the rate of reaction is very slow, because few particles have energy ≥ the activation energy. Although the equilibrium yield is high, it would take a very long time to reach equilibrium, so the actual rate of production is low. A compromise (higher) temperature is used to give an acceptable rate, accepting a somewhat lower yield.",
             markScheme: [
               "(a) Low temperature (1)",
               "(a) Forward reaction is exothermic so lowering temperature shifts equilibrium in the forward direction (1)",
               "(a) High pressure (1)",
-              "(a) Fewer moles of gas on the right (2 vs 3) so increasing pressure shifts equilibrium to the right (1)",
+              "(a) Fewer moles of gas on the right (4 vs 5) so increasing pressure shifts equilibrium to the right (1)",
               "(b) Low temperature gives a slow rate / few particles have energy ≥ activation energy (1)",
               "(b) Compromise higher temperature used for an acceptable rate of production (1)"
             ],
@@ -1813,16 +1821,16 @@ The Contact process makes sulfuric acid. Its key reversible step is:
           },
           {
             id: "chem-rates-bq2-10",
-            question: "A sealed flask contains an equilibrium mixture of brown NO2 and colourless N2O4: N2O4(g) ⇌ 2NO2(g), forward reaction endothermic.\n\n(a) The flask is cooled in iced water and the brown colour fades. Explain this observation fully in terms of Le Chatelier's principle. [3]\n(b) A second identical flask is connected to the first by a tap. When the tap is opened, the total volume available to the gases doubles (so the pressure roughly halves) at constant temperature. Predict and explain the effect on the colour. [3]",
+            question: "A sealed flask contains an equilibrium mixture of brown NO2 and colourless N2O4: N2O4(g) ⇌ 2NO2(g), forward reaction endothermic.\n\n(a) The flask is cooled in iced water and the brown colour fades. Explain this observation fully in terms of Le Chatelier's principle. [3]\n(b) An empty (evacuated) flask of the same size is connected to the first by a tap. When the tap is opened, the total volume available to the gases doubles (so the pressure roughly halves) at constant temperature. Predict and explain the effect on the colour. [3]",
             marks: 6,
-            modelAnswer: "(a) Cooling lowers the temperature. The forward reaction (forming NO2) is endothermic, so the reverse reaction (forming N2O4) is exothermic. Le Chatelier predicts that lowering the temperature shifts the equilibrium in the exothermic direction — the reverse direction — forming more colourless N2O4 and less brown NO2. With less NO2 present, the brown colour fades.\n\n(b) Doubling the volume halves the pressure. Le Chatelier predicts the equilibrium shifts toward the side with more gas moles to oppose the drop in pressure. There is 1 mole of gas on the left (N2O4) and 2 moles on the right (NO2), so the equilibrium shifts to the right, forming more NO2 molecules. However, the gas now fills twice the volume, so the concentration of NO2 is still lower than before: the colour becomes paler, though not as pale as dilution alone would make it (the shift only partly opposes the change).",
+            modelAnswer: "(a) Cooling lowers the temperature. The forward reaction (forming NO2) is endothermic, so the reverse reaction (forming N2O4) is exothermic. Le Chatelier predicts that lowering the temperature shifts the equilibrium in the exothermic direction — the reverse direction — forming more colourless N2O4 and less brown NO2. With less NO2 present, the brown colour fades.\n\n(b) Doubling the volume halves the pressure. Le Chatelier predicts the equilibrium shifts toward the side with more gas moles to oppose the drop in pressure. There is 1 mole of gas on the left (N2O4) and 2 moles on the right (NO2), so the equilibrium shifts to the right, forming more NO2 molecules. What you see: the colour goes paler at the moment the tap is opened, because the gas spreads into twice the volume, and then darkens again as more brown NO2 forms. (It ends up a little paler than at the start, because the shift only partly opposes the change.)",
             markScheme: [
               "(a) Reverse reaction is exothermic (since forward reaction is endothermic) (1)",
               "(a) Cooling / lowering temperature shifts equilibrium in the exothermic (reverse) direction (1)",
               "(a) Forming more colourless N2O4 and less brown NO2 so colour fades / less NO2 present (1)",
               "(b) Lower pressure shifts equilibrium toward the side with more moles of gas (1)",
               "(b) Right side has more moles of gas (2 mol NO2 vs 1 mol N2O4) so equilibrium shifts right (1)",
-              "(b) More NO2 forms, but its concentration is still lower than before, so the colour becomes paler (though less pale than dilution alone would give) (1)"
+              "(b) More brown NO2 forms, so after going paler at first (the gas spreads out) the colour darkens again; accept 'darker because more NO2 forms', or 'paler overall, but less pale than dilution alone would make it' (1)"
             ],
             commonError: "For part (b), stopping at 'the gas is diluted so the colour fades' and missing the equilibrium shift. Lowering the pressure shifts the position toward the side with more gas moles (more NO2), which increases the amount of NO2.",
             guideRef: "Le Chatelier's Principle",
@@ -1880,8 +1888,8 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             markScheme: [
               "Lower temperature would give a slower rate / fewer particles with E ≥ Ea (1)",
               "450 °C is a compromise between yield and rate (1)",
-              "Higher pressure is expensive / dangerous / needs stronger equipment (1)",
-              "200 atm is a compromise between yield and cost/safety (1)",
+              "(b) Higher pressure costs more: stronger equipment / more energy to compress the gases (1)",
+              "(b) It is also more dangerous (risk of explosion), or 200 atm is a compromise between yield and cost/safety (1)",
               "Iron catalyst speeds up the reaction / equilibrium reached faster (1)",
               "Catalyst has no effect on yield / does not change equilibrium position (1)"
             ],
@@ -1903,8 +1911,8 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             markScheme: [
               "Higher pressure shifts equilibrium toward fewer gas moles (right) (1)",
               "4 moles gas → 2 moles gas, so yield of NH3 increases (1)",
-              "Higher pressure gives little extra yield but high cost / danger (1)",
-              "200 atm is a compromise (1) (max 2 for part b)",
+              "(b) Much higher pressure increases the cost: stronger plant / more energy to compress the gases (1)",
+              "(b) It is also dangerous, or gives only a little extra yield, or 200 atm is a compromise between yield and cost/safety (1)",
               "Ammonia removed by cooling/condensing it to a liquid (1)",
               "Unreacted N2 and H2 are recycled, raising overall conversion (1)"
             ],
@@ -1916,19 +1924,19 @@ The Contact process makes sulfuric acid. Its key reversible step is:
               "Part (b): if the curve is nearly flat, is a large pressure increase worth the cost?",
               "Part (c): how is ammonia separated, and what happens to the leftover gases?"
             ],
-            strategy: "Distinguish single-pass yield (set by equilibrium) from overall conversion (raised by recycling). Removing product and recycling reactants drive the process efficiency."
+            strategy: "Distinguish single-pass yield (limited by the position of equilibrium and by the short time in the reactor) from overall conversion (raised by recycling). Removing product and recycling reactants drive the process efficiency."
           },
           {
             id: "chem-rates-bq3-05",
-            question: "A chemical company is choosing operating conditions for the Haber process. The table gives the equilibrium percentage yield of ammonia at different conditions.\n\nAt 200 atm: 350 °C → 38%; 450 °C → 19%; 550 °C → 10%.\nAt 450 °C: 100 atm → 11%; 200 atm → 19%; 400 atm → 32%.\n\n(a) Using the data, describe how the yield changes (i) as temperature rises at constant pressure and (ii) as pressure rises at constant temperature. [2]\n(b) Explain, using Le Chatelier's principle, both trends you described. [3]\n(c) Given that 350 °C gives a higher yield than 450 °C, suggest why the company still operates at about 450 °C. [2]",
+            question: "A chemical company is choosing operating conditions for the Haber process. The table gives the equilibrium percentage yield of ammonia at different conditions.\n\nAt 200 atm: 350 °C → 51%; 450 °C → 27%; 550 °C → 13%.\nAt 450 °C: 100 atm → 16%; 200 atm → 27%; 400 atm → 42%.\n\n(a) Using the data, describe how the yield changes (i) as temperature rises at constant pressure and (ii) as pressure rises at constant temperature. [2]\n(b) Explain, using Le Chatelier's principle, both trends you described. [3]\n(c) Given that 350 °C gives a higher yield than 450 °C, suggest why the company still operates at about 450 °C. [2]",
             marks: 7,
-            modelAnswer: "(a)(i) As the temperature rises at constant pressure, the yield of ammonia decreases (38% → 19% → 10% as temperature goes 350 → 450 → 550 °C).\n\n(ii) As the pressure rises at constant temperature, the yield of ammonia increases (11% → 19% → 32% as pressure goes 100 → 200 → 400 atm).\n\n(b) Temperature: the forward reaction is exothermic, so raising the temperature shifts the equilibrium in the endothermic (reverse) direction, decreasing the yield. Pressure: there are more gas moles on the left (4) than on the right (2), so raising the pressure shifts the equilibrium toward fewer gas moles (the right), increasing the yield.\n\n(c) At 350 °C the yield is higher, but the rate of reaction is slower. At 450 °C the reaction is fast enough to produce ammonia at an economic rate; the company accepts the lower yield (made up for by recycling) in return for a much faster rate. 450 °C is the compromise between yield and rate.",
+            modelAnswer: "(a)(i) As the temperature rises at constant pressure, the yield of ammonia decreases (51% → 27% → 13% as temperature goes 350 → 450 → 550 °C).\n\n(ii) As the pressure rises at constant temperature, the yield of ammonia increases (16% → 27% → 42% as pressure goes 100 → 200 → 400 atm).\n\n(b) Temperature: the forward reaction is exothermic, so raising the temperature shifts the equilibrium in the endothermic (reverse) direction, decreasing the yield. Pressure: there are more gas moles on the left (4) than on the right (2), so raising the pressure shifts the equilibrium toward fewer gas moles (the right), increasing the yield.\n\n(c) At 350 °C the yield is higher, but the rate of reaction is slower. At 450 °C the reaction is fast enough to produce ammonia at an economic rate; the company accepts the lower yield (made up for by recycling) in return for a much faster rate. 450 °C is the compromise between yield and rate.",
             markScheme: [
               "(a)(i) Yield decreases as temperature rises (1)",
               "(a)(ii) Yield increases as pressure rises (1)",
-              "Temperature: exothermic forward reaction → higher T shifts left, lower yield (1)",
-              "Pressure: more gas moles on left (4 vs 2) → higher P shifts right, higher yield (1)",
-              "(b) correct linkage of both to Le Chatelier (1) (max 3)",
+              "(b) Temperature: the forward reaction is exothermic (1)",
+              "(b) so a higher temperature shifts the equilibrium in the endothermic (reverse) direction, lowering the yield (1)",
+              "(b) Pressure: fewer gas moles on the right (2 vs 4), so a higher pressure shifts the equilibrium to the right, raising the yield (1)",
               "Lower temperature gives a slower rate (1)",
               "450 °C is a compromise between rate and yield / recycling makes up the yield (1)"
             ],
@@ -2005,11 +2013,11 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             id: "chem-rates-bq3-08",
             question: "Compare the conditions used in the Haber process (N2 + 3H2 ⇌ 2NH3, ~450 °C, ~200 atm) with those in the Contact process (2SO2 + O2 ⇌ 2SO3, ~450 °C, ~1–2 atm). Both forward reactions are exothermic.\n\n(a) Both processes use a temperature of about 450 °C. Explain why a similar temperature is chosen in each case. [2]\n(b) Explain, in terms of moles of gas and equilibrium yield, why the Haber process uses ~200 atm but the Contact process uses only ~1–2 atm. [4]",
             marks: 6,
-            modelAnswer: "(a) In both processes the forward reaction is exothermic, so a lower temperature would give a higher yield but a slower rate. About 450 °C is a compromise in each case: it is high enough to give an economic rate of reaction (and to let the catalyst work effectively) while not lowering the yield too far.\n\n(b) In the Haber process there are 4 moles of gas on the left and 2 on the right, but even so the equilibrium yield of ammonia is low (about 15–25%) at moderate pressure. A high pressure (~200 atm) is therefore needed to shift the equilibrium to the right and obtain an economic yield. In the Contact process there are 3 moles of gas on the left and 2 on the right, and the equilibrium yield of SO3 is already very high (about 98%) at low pressure. Increasing the pressure would give only a tiny extra yield, which would not justify the large cost and danger of high-pressure equipment, so only ~1–2 atm is used.",
+            modelAnswer: "(a) In both processes the forward reaction is exothermic, so a lower temperature would give a higher yield but a slower rate. About 450 °C is a compromise in each case: it is high enough to give an economic rate of reaction (and to let the catalyst work effectively) while not lowering the yield too far.\n\n(b) In the Haber process there are 4 moles of gas on the left and 2 on the right, but at 450 °C and only 1–2 atm the equilibrium yield of ammonia would be less than 1%. A high pressure (~200 atm) is therefore needed to shift the equilibrium to the right and obtain an economic yield. In the Contact process there are 3 moles of gas on the left and 2 on the right, and the equilibrium yield of SO3 is already very high (about 98%) at low pressure. Increasing the pressure would give only a tiny extra yield, which would not justify the large cost and danger of high-pressure equipment, so only ~1–2 atm is used.",
             markScheme: [
               "Both forward reactions exothermic → low T favours yield but slow rate (1)",
               "~450 °C is a compromise between rate and yield in both (1)",
-              "Haber: yield is low at moderate pressure, so high pressure needed to raise yield (1)",
+              "Haber: at low pressure the yield is far too low, so high pressure is needed to raise it (1)",
               "Haber: fewer gas moles on the right (2 vs 4) → high P shifts right (1)",
               "Contact: yield already ~98% at low pressure (1)",
               "Contact: extra yield from high pressure not worth the cost → ~1–2 atm used (1) (max 4 for part b)"
@@ -2020,7 +2028,7 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             hints: [
               "Part (a): both forward reactions are exothermic, so the temperature argument is the same.",
               "Part (b): both have fewer gas moles on the product side, so Le Chatelier favours high pressure in both — so why differ?",
-              "Compare the actual equilibrium yields at low pressure: ~15–25% vs ~98%."
+              "Compare the equilibrium yields at 1–2 atm: less than 1% for ammonia vs ~98% for SO3."
             ],
             strategy: "When comparing two industrial processes, find what is the SAME (here, exothermic → temperature compromise) and what DIFFERS (here, the equilibrium yield already attainable at low pressure)."
           },
@@ -2112,8 +2120,8 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             markScheme: [
               "(a) First valid factor: temperature / surface area / pressure / catalyst (1)",
               "(a) Second valid factor: surface area / particle size / pressure / catalyst / temperature (1)",
-              "(b) Temperature or catalyst changes mainly the proportion of successful collisions (1)",
-              "(b) Surface area or pressure changes the collision frequency (1)"
+              "(b) First factor matched correctly: temperature or catalyst → proportion of successful collisions; surface area or pressure → collision frequency (1)",
+              "(b) Second factor matched correctly: temperature or catalyst → proportion of successful collisions; surface area or pressure → collision frequency (1)"
             ],
             commonError: "Pairing surface area or pressure with 'energy of collisions' — these act on collision frequency, not on the proportion exceeding Ea.",
             guideRef: "Factors Affecting Rate of Reaction",
@@ -2250,16 +2258,16 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             id: "chem-rates-bq4-07",
             question: "An exothermic equilibrium reaction X(g) + Y(g) ⇌ Z(g) is run in a sealed reactor.\n\n(a) State three changes that would increase the rate at which equilibrium is reached. [3]\n(b) Of the three changes you gave, state which (if any) would also increase the equilibrium yield of Z, and justify your answer for each. [3]",
             marks: 6,
-            modelAnswer: "(a) Any three of: increase the temperature; increase the pressure (or concentration of X or Y); increase the surface area (if a solid catalyst is involved); add a catalyst.\n\n(b) Increase the temperature: speeds up reaching equilibrium, but DECREASES the yield because the forward reaction is exothermic (higher T shifts equilibrium to the reactants). Increase the pressure: speeds up reaching equilibrium AND increases the yield, because there are 2 moles of gas on the left and 1 on the right, so higher pressure shifts the equilibrium toward Z. Add a catalyst: speeds up reaching equilibrium but has NO effect on the yield, because it speeds both directions equally and does not change the equilibrium position.",
+            modelAnswer: "(a) Any three of: increase the temperature; increase the pressure (or concentration of X or Y); increase the surface area (if a solid catalyst is involved); add a catalyst.\n\n(b) Increase the temperature: speeds up reaching equilibrium, but DECREASES the yield because the forward reaction is exothermic (higher T shifts equilibrium to the reactants). Increase the pressure: speeds up reaching equilibrium AND increases the yield, because there are 2 moles of gas on the left and 1 on the right, so higher pressure shifts the equilibrium toward Z. Add a catalyst: speeds up reaching equilibrium but has NO effect on the yield, because it speeds both directions equally and does not change the equilibrium position. (If you chose a higher concentration of X or Y: it speeds the reaction up and also shifts the equilibrium to the right, so more Z is made.)",
             markScheme: [
-              "(a) Increase the temperature (1)",
-              "(a) Increase the pressure / concentration of reactants (1)",
-              "(a) Add a catalyst (1)",
-              "(b) Temperature: faster but decreases yield because forward reaction is exothermic / shifts to reactants (1)",
-              "(b) Pressure: faster and increases yield because fewer gas moles on product side (2 → 1) (1)",
-              "(b) Catalyst: faster but no effect on yield because it speeds both directions equally (1)"
+              "(a) One valid change, e.g. increase the temperature (1)",
+              "(a) A second valid change, e.g. increase the pressure (1)",
+              "(a) A third valid change, e.g. add a catalyst / increase the concentration of X or Y (1)",
+              "(b) First change: correct effect on the yield of Z with a reason, e.g. temperature: decreases it because the forward reaction is exothermic (1)",
+              "(b) Second change: correct effect with a reason, e.g. pressure: increases it because there are fewer gas moles on the product side (2 → 1) (1)",
+              "(b) Third change: correct effect with a reason, e.g. catalyst: no effect because it speeds both directions equally; more X or Y: more Z because the equilibrium shifts right (1)"
             ],
-            commonError: "Assuming that anything which speeds up the reaction must also increase the yield. Only changes that shift the equilibrium position (here, pressure) affect the yield; a catalyst and (for an exothermic reaction) raising the temperature do not increase it.",
+            commonError: "Assuming that anything which speeds up the reaction must also increase the yield. Only a change that shifts the equilibrium to the right (here, higher pressure or more X or Y) increases the yield. Raising the temperature shifts this exothermic equilibrium to the left, and a catalyst does not shift it at all.",
             guideRef: "Le Chatelier's Principle",
             difficulty: "challenge",
             hints: [
@@ -2277,11 +2285,11 @@ The Contact process makes sulfuric acid. Its key reversible step is:
             markScheme: [
               "Moles Mg = 0.24 ÷ 24 = 0.010 mol (1)",
               "Moles HCl = 1.0 × 50/1000 = 0.050 mol (1)",
-              "Correct working shown (1) (max 3 for part a)",
+              "(a) Volume of acid converted to dm³: 50 ÷ 1000 = 0.050 dm³ (1)",
               "HCl needed for all Mg = 2 × 0.010 = 0.020 mol (1)",
               "0.050 > 0.020, so HCl in excess / Mg limiting (1)",
-              "Moles H2 = 0.010 mol; volume = 0.010 × 24 = 0.24 dm³ (240 cm³) (1)",
-              "Correct units (dm³ or cm³) (1) (max 7)"
+              "(c) Moles H2 = moles Mg = 0.010 mol (1)",
+              "(c) Volume = 0.010 × 24 = 0.24 dm³ (or 240 cm³), with the unit (1)"
             ],
             commonError: "Forgetting the 1 : 2 ratio of Mg : HCl when checking which reactant is in excess, leading to the wrong limiting reactant.",
             guideRef: "Measuring Rate & Interpreting Rate Graphs",

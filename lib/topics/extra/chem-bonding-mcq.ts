@@ -488,7 +488,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Because silicon(IV) oxide consists of a rigid 3D giant covalent lattice with all outer electrons localised in strong Si–O covalent bonds, it is very hard, has a very high melting point (around 1710 °C), and has no free ions or delocalised electrons to conduct electricity. Students sometimes think molten SiO₂ conducts like an ionic compound, forgetting that it contains neutral covalently bonded atoms, not ions.",
+      "Because silicon(IV) oxide consists of a rigid 3D giant covalent lattice with all outer electrons held in strong Si–O covalent bonds or in lone pairs on oxygen, it is very hard, has a very high melting point (around 1710 °C), and has no free ions or delocalised electrons to conduct electricity. Students sometimes think molten SiO₂ conducts like an ionic compound, forgetting that it contains neutral covalently bonded atoms, not ions.",
     difficulty: "core",
     hints: [
       "Compare silicon(IV) oxide's 3D network with diamond — both have rigid covalent networks and no delocalised electrons.",
@@ -989,7 +989,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Compare O=C=O (no lone pairs on C) with H₂O (two lone pairs on O).",
           "Four single bonds evenly arranged in 3D space around carbon give a tetrahedral shape.",
         ],
-        strategy: "Recall the required molecular geometries from the guide",
+        strategy: "Recall the molecular shapes given in the guide",
         guideRef: "Covalent Bonding & Simple Molecules",
       },
       {
@@ -1221,7 +1221,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-bonding-bm5-19",
         question:
-          "Four sets of experimental observations for unknown pure substances are listed below. Which set of properties is IMPOSSIBLE for any of the four bonding types?",
+          "Four sets of experimental observations for unknown pure substances are listed below. Which set of properties is IMPOSSIBLE for any of the four structure types?",
         options: [
           "Melts at 1085 °C, is malleable, and conducts electricity both when solid and when molten",
           "Melts at −150 °C, boils at −110 °C, and conducts electricity strongly both when solid and when molten",
@@ -1469,7 +1469,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "An ultra-low boiling point (−183 °C, like oxygen gas) and complete lack of electrical conductivity show that W is made of small, discrete covalent molecules held together only by weak intermolecular forces, with no mobile ions or delocalised electrons. All three giant structures (ionic, metallic, giant covalent) have high or very high melting and boiling points.",
+          "An ultra-low boiling point (−183 °C, like oxygen gas) and complete lack of electrical conductivity show that W is made of small, discrete covalent molecules held together only by weak intermolecular forces, with no mobile ions or delocalised electrons. All three giant structures (ionic, metallic, giant covalent) have boiling points far higher than this.",
         difficulty: "core",
         hints: [
           "A gas at room temperature with a boiling point of −183 °C requires very little energy to separate its particles.",

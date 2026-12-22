@@ -23,21 +23,21 @@ export const extras: TopicExtras = {
         "Sugar (sucrose)",
         "Distilled water",
         "Two glasses or beakers",
-        "A simple conductivity tester (9 V battery, two wires with metal probes, an LED or small bulb)",
+        "A simple conductivity tester (9 V battery, two wires with metal probes, and either a small bulb or an LED with a 470 Ω resistor in series)",
         "A teaspoon"
       ],
       steps: [
-        "Set up your conductivity tester: connect the battery to the LED/bulb in series, leaving two bare wire ends as probes.",
+        "Set up your conductivity tester: connect the battery in series with the bulb (or with the LED and its resistor), leaving two bare wire ends as probes.",
         "Fill one glass with about 150 cm3 of distilled water and dissolve a heaped teaspoon of salt in it; fill the second glass with the same volume of distilled water and dissolve a heaped teaspoon of sugar.",
         "Dip the two probes into the salt solution (do not let them touch each other). Observe the LED.",
-        "Remove the probes, dry them, and dip them into the sugar solution. Observe the LED.",
+        "Remove the probes, rinse them in distilled water, dry them, and dip them into the sugar solution. Observe the LED.",
         "Try dipping the probes into plain distilled water as a control.",
         "Record your results: which solution lights the LED and which does not?"
       ],
       science:
-        "Salt (NaCl) is an ionic compound. When dissolved in water, it dissociates into free Na+ and Cl− ions that can carry electric charge, completing the circuit and lighting the LED. Sugar (sucrose) is a molecular covalent compound: it dissolves as neutral molecules with no free ions, so it cannot conduct electricity. This demonstrates the key difference between ionic and covalent bonding — ionic compounds produce ions in solution, covalent compounds do not.",
+        "Salt (NaCl) is an ionic compound. When dissolved in water, it dissociates into free Na+ and Cl− ions that can carry electric charge, completing the circuit and lighting the LED. Sugar (sucrose) is a molecular covalent compound: it dissolves as neutral molecules with no free ions, so it cannot conduct electricity. This demonstrates the key difference between ionic and covalent bonding — ionic compounds release ions when they dissolve, but most covalent compounds, like sugar, do not (hydrogen chloride is an exception: it forms ions in water).",
       safety:
-        "Use only a low-voltage battery (9 V or less). Keep probes well apart in solution to prevent short-circuit. Do not submerge the battery or any connections."
+        "Do this with an adult nearby. Use only a battery of 9 V or less, never the mains. Dip the probes for just a few seconds at a time in a well-ventilated room: the current makes a little chlorine from salt solution, and chlorine is toxic. Stop at once if you smell swimming pools, and don't do this if you have asthma. Keep the probes apart, keep the battery and connections dry, never taste the solutions, and wash your hands afterwards."
     },
     {
       title: "Modelling giant lattice vs simple molecular structures with sweets",
@@ -55,7 +55,7 @@ export const extras: TopicExtras = {
       ],
       science:
         "The lattice model shows why ionic compounds have high melting points: you must break many strong electrostatic forces simultaneously to release even one ion. The molecular model shows why simple covalent compounds (like water) have much lower melting points: only weak intermolecular forces between whole molecules need to be overcome, not the covalent bonds within each molecule. The activity makes the abstract idea of 'structure' visible and physically intuitive.",
-      safety: "No hazards — edible materials only. Wash hands before and after."
+      safety: "Cocktail sticks are sharp: point them away from your face and fingers, and take every stick out before anyone eats the sweets. Wash hands before and after."
     }
   ]
 };

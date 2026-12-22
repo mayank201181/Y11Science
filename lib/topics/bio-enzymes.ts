@@ -28,7 +28,7 @@ export const bioEnzymes: Topic = {
         "- **Photosynthesis** — enzymes build glucose from carbon dioxide and water.\n" +
         "- **DNA replication** — DNA polymerase copies genetic information.\n\n" +
         "The naming convention is straightforward: most enzymes end in **-ase**, often named after their substrate. " +
-        "Amylase acts on amyl- (starch); lipase on lipids; protease on proteins; catalase on hydrogen peroxide.",
+        "Amylase acts on amyl- (starch); lipase on lipids; protease on proteins. Some names do not follow the rule: catalase acts on hydrogen peroxide, and pepsin and trypsin are both proteases.",
       keyPoints: [
         "Enzymes are protein molecules that act as biological catalysts.",
         "They speed up reactions without being used up (not consumed).",
@@ -68,35 +68,7 @@ export const bioEnzymes: Topic = {
       diagrams: [
         {
           caption: "Lock-and-key model: enzyme, substrate, enzyme–substrate complex, and products",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Lock-and-key model showing enzyme active site binding substrate to form enzyme-substrate complex then releasing products">' +
-            // Enzyme 1 — free
-            '<rect x="10" y="60" width="70" height="80" rx="8" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>' +
-            '<text x="45" y="52" text-anchor="middle" font-size="10" fill="#b7bce0">Enzyme</text>' +
-            // active site notch
-            '<rect x="70" y="88" width="20" height="24" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>' +
-            '<text x="45" y="108" text-anchor="middle" font-size="8" fill="#38bdf8">Active</text>' +
-            '<text x="45" y="118" text-anchor="middle" font-size="8" fill="#38bdf8">site</text>' +
-            // Substrate 1 — free
-            '<rect x="105" y="88" width="24" height="24" rx="4" fill="#fbbf24" stroke="#fbbf24" stroke-width="1"/>' +
-            '<text x="117" y="124" text-anchor="middle" font-size="8" fill="#b7bce0">Substrate</text>' +
-            // Arrow 1
-            '<line x1="142" y1="100" x2="162" y2="100" stroke="#34d399" stroke-width="2" marker-end="url(#arr)"/>' +
-            // Enzyme–substrate complex
-            '<rect x="165" y="60" width="70" height="80" rx="8" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>' +
-            '<text x="200" y="52" text-anchor="middle" font-size="9" fill="#b7bce0">E–S Complex</text>' +
-            '<rect x="225" y="88" width="20" height="24" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>' +
-            '<rect x="225" y="88" width="20" height="24" rx="4" fill="#fbbf24" fill-opacity="0.8"/>' +
-            // Arrow 2
-            '<line x1="248" y1="100" x2="268" y2="100" stroke="#34d399" stroke-width="2" marker-end="url(#arr)"/>' +
-            // Products
-            '<circle cx="282" cy="93" r="8" fill="#fb7185" stroke="#fb7185" stroke-width="1"/>' +
-            '<circle cx="296" cy="108" r="7" fill="#a78bfa" stroke="#a78bfa" stroke-width="1"/>' +
-            '<text x="289" y="128" text-anchor="middle" font-size="8" fill="#b7bce0">Products</text>' +
-            // Enzyme released label
-            '<text x="200" y="160" text-anchor="middle" font-size="8" fill="#34d399">Enzyme released unchanged</text>' +
-            // Arrow marker
-            '<defs><marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker></defs>' +
-            '</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Lock-and-key model in three stages. An enzyme has an active site shaped to match its substrate. The substrate fits into the active site to form an enzyme-substrate complex. The products leave and the enzyme is unchanged."><path d="M14,60 H58 Q66,60 66,68 V84 H44 V100 H55 V116 H66 V132 Q66,140 58,140 H14 Q6,140 6,132 V68 Q6,60 14,60 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><text x="36" y="52" text-anchor="middle" font-size="10" fill="#b7bce0">Enzyme</text><text x="9" y="98" font-size="9" fill="#7dd3fc">Active</text><text x="9" y="109" font-size="9" fill="#7dd3fc">site</text><line x1="36" y1="96" x2="43" y2="92" stroke="#7dd3fc" stroke-width="1"/><path d="M80,84 H102 V116 H91 V100 H80 Z" fill="#fbbf24"/><text x="92" y="130" text-anchor="middle" font-size="9" fill="#fbbf24">Substrate</text><line x1="108" y1="100" x2="117" y2="100" stroke="#34d399" stroke-width="2"/><path d="M116,96 L123,100 L116,104 Z" fill="#34d399"/><path d="M136,60 H180 Q188,60 188,68 V84 H166 V100 H177 V116 H188 V132 Q188,140 180,140 H136 Q128,140 128,132 V68 Q128,60 136,60 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><path d="M167,84 H189 V116 H178 V100 H167 Z" fill="#fbbf24"/><text x="158" y="41" text-anchor="middle" font-size="10" fill="#b7bce0">Enzyme–substrate</text><text x="158" y="52" text-anchor="middle" font-size="10" fill="#b7bce0">complex</text><line x1="194" y1="100" x2="203" y2="100" stroke="#34d399" stroke-width="2"/><path d="M202,96 L209,100 L202,104 Z" fill="#34d399"/><path d="M222,60 H266 Q274,60 274,68 V84 H252 V100 H263 V116 H274 V132 Q274,140 266,140 H222 Q214,140 214,132 V68 Q214,60 222,60 Z" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><text x="244" y="41" text-anchor="middle" font-size="10" fill="#b7bce0">Enzyme</text><text x="244" y="52" text-anchor="middle" font-size="10" fill="#34d399">unchanged</text><path d="M286,76 H308 V92 H286 Z" fill="#fb7185"/><path d="M293,104 H304 V120 H293 Z" fill="#a78bfa"/><text x="298" y="134" text-anchor="middle" font-size="9" fill="#b7bce0">Products</text><text x="96" y="160" text-anchor="middle" font-size="9" fill="#fbbf24">complementary shapes: it fits</text><text x="254" y="160" text-anchor="middle" font-size="9" fill="#34d399">ready to be used again</text></svg>',
         },
       ],
       keyPoints: [
@@ -109,14 +81,14 @@ export const bioEnzymes: Topic = {
       strategies: ["Visualise the 3D shape", "Use complementary as a keyword", "Draw and label the sequence"],
       thinkDeeper:
         "The lock-and-key model implies a perfectly rigid active site. In reality, X-ray crystallography shows the active site subtly reshapes when the substrate arrives — " +
-        "this is the **induced-fit model** (Koshland, 1958). Both models agree on specificity and complementary shape; induced-fit better explains why some enzymes can act on a small range of similar substrates.",
+        "this is the induced-fit model (Koshland, 1958). Both models agree on specificity and complementary shape; induced-fit better explains why some enzymes can act on a small range of similar substrates.",
     },
 
     // ── Section 3 ──────────────────────────────────────────────────────────────
     {
       heading: "Effect of Temperature on Enzyme Activity",
       body:
-        "Temperature has a dramatic and predictable effect on enzyme activity, producing a characteristic **bell-shaped curve** when rate is plotted against temperature.\n\n" +
+        "Temperature has a dramatic and predictable effect on enzyme activity, producing a characteristic lopsided **bell-shaped curve** when rate is plotted against temperature: a gradual rise, then a much steeper fall.\n\n" +
         "**Rising temperature (below optimum):**\n" +
         "- Increasing temperature gives molecules more kinetic energy.\n" +
         "- Substrate molecules move faster and collide with the active site more frequently.\n" +
@@ -124,51 +96,18 @@ export const bioEnzymes: Topic = {
         "**Optimum temperature:**\n" +
         "- The temperature at which the enzyme works fastest.\n" +
         "- For most human body enzymes, this is close to 37 °C (body temperature).\n" +
-        "- Different organisms have different optima (e.g. thermophilic bacteria have optima above 70 °C).\n\n" +
+        "- Different organisms have different optima (e.g. some thermophilic, or heat-loving, bacteria have enzymes with optima above 70 °C).\n\n" +
         "**Above the optimum — denaturation:**\n" +
         "- Excessive heat breaks the **hydrogen bonds** and other interactions that maintain the enzyme's 3D shape.\n" +
         "- The active site changes shape so it is no longer complementary to the substrate.\n" +
         "- The enzyme is **denatured** — its activity is permanently lost.\n" +
         "- **Important misconception:** enzymes are NOT 'killed' — they are not alive. The correct term is **denatured**.\n\n" +
-        "A useful rule of thumb: the **Q₁₀ value** describes how much the rate changes for a 10 °C rise in temperature. " +
+        "*Extension (Q₁₀ is not in the 4BI1 specification):* the **Q₁₀ value** describes how much the rate changes for a 10 °C rise in temperature. " +
         "For many enzymes below the optimum, Q₁₀ ≈ 2 (rate roughly doubles per 10 °C rise).",
       diagrams: [
         {
           caption: "Rate of reaction vs temperature — showing optimum and denaturation",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of enzyme activity rate versus temperature showing a bell curve with optimum at 40 degrees Celsius and denaturation beyond that">' +
-            // Axes
-            '<line x1="40" y1="170" x2="300" y2="170" stroke="#b7bce0" stroke-width="2"/>' +
-            '<line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="2"/>' +
-            // Axis labels
-            '<text x="170" y="192" text-anchor="middle" font-size="11" fill="#b7bce0">Temperature (degrees C)</text>' +
-            '<text x="12" y="100" text-anchor="middle" font-size="10" fill="#b7bce0" transform="rotate(-90 12 100)">Rate of reaction</text>' +
-            // X-axis ticks
-            '<line x1="80" y1="170" x2="80" y2="175" stroke="#b7bce0" stroke-width="1"/>' +
-            '<text x="80" y="184" text-anchor="middle" font-size="9" fill="#b7bce0">10</text>' +
-            '<line x1="120" y1="170" x2="120" y2="175" stroke="#b7bce0" stroke-width="1"/>' +
-            '<text x="120" y="184" text-anchor="middle" font-size="9" fill="#b7bce0">20</text>' +
-            '<line x1="160" y1="170" x2="160" y2="175" stroke="#b7bce0" stroke-width="1"/>' +
-            '<text x="160" y="184" text-anchor="middle" font-size="9" fill="#b7bce0">30</text>' +
-            '<line x1="200" y1="170" x2="200" y2="175" stroke="#b7bce0" stroke-width="1"/>' +
-            '<text x="200" y="184" text-anchor="middle" font-size="9" fill="#b7bce0">40</text>' +
-            '<line x1="240" y1="170" x2="240" y2="175" stroke="#b7bce0" stroke-width="1"/>' +
-            '<text x="240" y="184" text-anchor="middle" font-size="9" fill="#b7bce0">50</text>' +
-            '<line x1="280" y1="170" x2="280" y2="175" stroke="#b7bce0" stroke-width="1"/>' +
-            '<text x="280" y="184" text-anchor="middle" font-size="9" fill="#b7bce0">60</text>' +
-            // Bell curve path (approx, peak at 40 C = x=200)
-            '<path d="M40,168 C60,165 80,155 100,138 C120,118 140,72 160,42 C180,25 195,22 200,22 C205,22 215,28 230,55 C248,88 265,138 285,165 L295,168" fill="none" stroke="#38bdf8" stroke-width="2.5"/>' +
-            // Optimum label
-            '<line x1="200" y1="22" x2="200" y2="170" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/>' +
-            '<text x="202" y="38" font-size="9" fill="#fbbf24">Optimum</text>' +
-            '<text x="202" y="49" font-size="9" fill="#fbbf24">~40 C</text>' +
-            // Denaturation annotation
-            '<text x="248" y="85" font-size="9" fill="#fb7185">Denaturation</text>' +
-            '<text x="248" y="96" font-size="9" fill="#fb7185">active site</text>' +
-            '<text x="248" y="107" font-size="9" fill="#fb7185">shape changes</text>' +
-            // Increasing kinetic energy label
-            '<text x="70" y="130" font-size="8" fill="#34d399">More</text>' +
-            '<text x="70" y="140" font-size="8" fill="#34d399">collisions</text>' +
-            '</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of rate of reaction against temperature for an enzyme. The rate rises slowly at first, then faster, to a peak at an optimum of about 40 degrees Celsius, then falls steeply to zero at 60 degrees Celsius because the enzyme is denatured."><line x1="40" y1="170" x2="304" y2="170" stroke="#b7bce0" stroke-width="2"/><line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="2"/><text x="14" y="95" text-anchor="middle" font-size="10" fill="#b7bce0" transform="rotate(-90 14 95)">Rate of reaction</text><line x1="40" y1="170" x2="40" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="40" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">0</text><line x1="80" y1="170" x2="80" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="80" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">10</text><line x1="120" y1="170" x2="120" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="120" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">20</text><line x1="160" y1="170" x2="160" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="160" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">30</text><line x1="200" y1="170" x2="200" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="200" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">40</text><line x1="240" y1="170" x2="240" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="240" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">50</text><line x1="280" y1="170" x2="280" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="280" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">60</text><text x="170" y="196" text-anchor="middle" font-size="10" fill="#b7bce0">Temperature (°C)</text><line x1="200" y1="40" x2="200" y2="170" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/><path d="M40,162 C46.7,160.7 53.3,159.5 60,158 C66.7,156.5 73.3,155.2 80,153 C86.7,150.8 93.3,148.2 100,145 C106.7,141.8 113.3,138.5 120,134 C126.7,129.5 133.3,124.5 140,118 C146.7,111.5 153.3,104.3 160,95 C166.7,85.7 173.3,72.5 180,62 C184,55.7 188,48 192,44 C194.7,41.3 197.3,40 200,40 C202.7,40 205.3,41.6 208,45 C212,50.1 216,58.5 220,68 C224,77.5 228,90.8 232,102 C234.7,109.4 237.3,117.6 240,124 C244,133.7 248,142.5 252,149 C256,155.5 260,159.8 264,163 C269.3,167.3 274.7,167.7 280,170" fill="none" stroke="#38bdf8" stroke-width="2.5"/><text x="200" y="20" text-anchor="middle" font-size="10" fill="#fbbf24">Optimum</text><text x="200" y="31" text-anchor="middle" font-size="9" fill="#fbbf24">about 40 °C</text><text x="56" y="74" font-size="9" fill="#34d399">More kinetic energy,</text><text x="56" y="85" font-size="9" fill="#34d399">more collisions</text><text x="244" y="74" font-size="9" fill="#fb7185">Denatured:</text><text x="244" y="85" font-size="9" fill="#fb7185">active site</text><text x="244" y="96" font-size="9" fill="#fb7185">changes shape</text></svg>',
         },
       ],
       keyPoints: [
@@ -190,9 +129,9 @@ export const bioEnzymes: Topic = {
       },
       whyItWorks:
         "The enzyme's 3D shape is maintained by many weak interactions — hydrogen bonds, ionic bonds, and van der Waals forces — between amino acid side chains. " +
-        "These bonds have a total energy comparable to thermal energy at high temperatures. " +
+        "Each of these bonds is weak, so at high temperatures the molecule vibrates strongly enough to break it. " +
         "When the temperature exceeds a threshold, enough bonds break simultaneously that the polypeptide chain collapses into a different, non-functional conformation. " +
-        "Re-cooling provides insufficient energy to re-form the same specific bonds in the original arrangement.",
+        "Cooling does not undo this: the chain is now tangled, so the same bonds cannot re-form in their original arrangement.",
       strategies: ["Sketch the rate–temperature curve first", "Distinguish reversible vs irreversible", "Use 'denatured' not 'killed'"],
       thinkDeeper:
         "The Q₁₀ concept: Q₁₀ = rate at (T+10)/rate at T. For a typical enzyme below its optimum, Q₁₀ ≈ 2. " +
@@ -219,34 +158,7 @@ export const bioEnzymes: Topic = {
       diagrams: [
         {
           caption: "Effect of pH on three different enzymes — each has a unique optimum pH",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph showing rate of reaction versus pH for pepsin, amylase, and trypsin with peaks at pH 2, 7, and 8 respectively">' +
-            // Axes
-            '<line x1="40" y1="170" x2="300" y2="170" stroke="#b7bce0" stroke-width="2"/>' +
-            '<line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="2"/>' +
-            // Axis labels
-            '<text x="170" y="192" text-anchor="middle" font-size="11" fill="#b7bce0">pH</text>' +
-            '<text x="12" y="100" text-anchor="middle" font-size="10" fill="#b7bce0" transform="rotate(-90 12 100)">Rate of reaction</text>' +
-            // X-axis ticks pH 1–13
-            '<text x="50" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">1</text>' +
-            '<text x="70" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">2</text>' +
-            '<text x="90" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">3</text>' +
-            '<text x="130" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">5</text>' +
-            '<text x="170" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">7</text>' +
-            '<text x="190" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">8</text>' +
-            '<text x="250" y="182" text-anchor="middle" font-size="8" fill="#b7bce0">11</text>' +
-            // Pepsin curve — peak at pH 2 (x=70)
-            '<path d="M40,168 C50,150 60,50 70,30 C80,50 90,150 110,168" fill="none" stroke="#fb7185" stroke-width="2"/>' +
-            '<text x="58" y="25" font-size="8" fill="#fb7185">Pepsin</text>' +
-            '<text x="58" y="34" font-size="8" fill="#fb7185">pH 2</text>' +
-            // Amylase curve — peak at pH 7 (x=170)
-            '<path d="M120,168 C140,140 155,50 170,30 C185,50 200,140 220,168" fill="none" stroke="#38bdf8" stroke-width="2"/>' +
-            '<text x="172" y="25" font-size="8" fill="#38bdf8">Amylase</text>' +
-            '<text x="172" y="34" font-size="8" fill="#38bdf8">pH 7</text>' +
-            // Trypsin curve — peak at pH 8 (x=190)
-            '<path d="M150,168 C165,145 178,60 190,35 C202,60 215,145 235,168" fill="none" stroke="#a78bfa" stroke-width="2"/>' +
-            '<text x="238" y="50" font-size="8" fill="#a78bfa">Trypsin</text>' +
-            '<text x="238" y="59" font-size="8" fill="#a78bfa">pH 8</text>' +
-            '</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of rate of reaction against pH for three enzymes. Pepsin peaks at pH 2, salivary amylase at pH 7 and trypsin at pH 8. Each rate falls on both sides of its peak."><line x1="40" y1="170" x2="304" y2="170" stroke="#b7bce0" stroke-width="2"/><line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="2"/><text x="14" y="95" text-anchor="middle" font-size="10" fill="#b7bce0" transform="rotate(-90 14 95)">Rate of reaction</text><line x1="40" y1="170" x2="40" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="40" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">0</text><line x1="58" y1="170" x2="58" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="58" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">1</text><line x1="76" y1="170" x2="76" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="76" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">2</text><line x1="94" y1="170" x2="94" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="94" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">3</text><line x1="112" y1="170" x2="112" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="112" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">4</text><line x1="130" y1="170" x2="130" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="130" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">5</text><line x1="148" y1="170" x2="148" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="148" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">6</text><line x1="166" y1="170" x2="166" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="166" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">7</text><line x1="184" y1="170" x2="184" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="184" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">8</text><line x1="202" y1="170" x2="202" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="202" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">9</text><line x1="220" y1="170" x2="220" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="220" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">10</text><line x1="238" y1="170" x2="238" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="238" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">11</text><line x1="256" y1="170" x2="256" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="256" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">12</text><line x1="274" y1="170" x2="274" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="274" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">13</text><line x1="292" y1="170" x2="292" y2="174" stroke="#b7bce0" stroke-width="1"/><text x="292" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">14</text><text x="166" y="196" text-anchor="middle" font-size="10" fill="#b7bce0">pH</text><line x1="76" y1="44" x2="76" y2="170" stroke="#fb7185" stroke-width="0.8" stroke-dasharray="3,3"/><line x1="166" y1="44" x2="166" y2="170" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="3,3"/><line x1="184" y1="44" x2="184" y2="170" stroke="#a78bfa" stroke-width="0.8" stroke-dasharray="3,3"/><path d="M40,164.5 C43,161.6 46,156.8 49,148.3 C52,139.8 55,127.3 58,112.3 C61,97.3 64,79.9 67,66.4 C70,52.9 73,44 76,44 C79,44 82,52.9 85,66.4 C88,79.9 91,97.3 94,112.3 C97,127.3 100,139.8 103,148.3 C106,156.8 109,161.6 112,164.5 C115,167.3 118,168.4 121,169" fill="none" stroke="#fb7185" stroke-width="2.2"/><path d="M103,169.5 C106,169.3 109,168.8 112,167.9 C115,166.9 118,165.4 121,162.6 C124,159.8 127,155.7 130,149.5 C133,143.3 136,134.9 139,124.6 C142,114.3 145,102 148,89.9 C151,77.8 154,66 157,57.5 C160,49 163,44 166,44 C169,44 172,49 175,57.5 C178,66 181,77.8 184,89.9 C187,102 190,114.3 193,124.6 C196,134.9 199,143.3 202,149.5 C205,155.7 208,159.8 211,162.6 C214,165.4 217,166.9 220,167.9 C223,168.8 226,169.3 229,169.5" fill="none" stroke="#38bdf8" stroke-width="2.2"/><path d="M130,169.1 C133,168.7 136,167.9 139,166.1 C142,164.2 145,161.3 148,156.3 C151,151.2 154,143.8 157,133.8 C160,123.7 163,111 166,97.6 C169,84.2 172,70.4 175,60.3 C178,50.2 181,44 184,44 C187,44 190,50.2 193,60.3 C196,70.4 199,84.2 202,97.6 C205,111 208,123.7 211,133.8 C214,143.8 217,151.2 220,156.3 C223,161.3 226,164.2 229,166.1 C232,167.9 235,168.7 238,169.1" fill="none" stroke="#a78bfa" stroke-width="2.2"/><text x="76" y="26" text-anchor="middle" font-size="9" fill="#fb7185">Pepsin</text><text x="76" y="37" text-anchor="middle" font-size="9" fill="#fb7185">pH 2</text><text x="168" y="26" text-anchor="end" font-size="9" fill="#38bdf8">Amylase</text><text x="168" y="37" text-anchor="end" font-size="9" fill="#38bdf8">pH 7</text><text x="182" y="26" font-size="9" fill="#a78bfa">Trypsin</text><text x="182" y="37" font-size="9" fill="#a78bfa">pH 8</text></svg>',
         },
       ],
       keyPoints: [
@@ -263,7 +175,7 @@ export const bioEnzymes: Topic = {
     {
       heading: "Effect of Substrate Concentration",
       body:
-        "Substrate concentration is the third factor you must be able to explain. Unlike temperature and pH, increasing substrate concentration **never denatures** the enzyme — it only changes how busy the active sites are, so this graph rises and then levels off, but it never falls.\n\n" +
+        "Substrate concentration is a third factor that affects the rate. *This is extension: the 4BI1 specification names only temperature and pH, but an exam question could still give you a graph like this one to explain.* Unlike temperature and pH, increasing substrate concentration **never denatures** the enzyme — it only changes how busy the active sites are, so this graph rises and then levels off, but it never falls.\n\n" +
         "When rate is plotted against substrate concentration, the curve has **two distinct phases**:\n\n" +
         "**Phase 1 — rising (low substrate concentration):**\n" +
         "- At low concentration there are many more free active sites than substrate molecules.\n" +
@@ -277,26 +189,7 @@ export const bioEnzymes: Topic = {
       diagrams: [
         {
           caption: "Rate of reaction vs substrate concentration — rising phase then plateau (saturation)",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of rate of reaction versus substrate concentration showing a steep initial rise that levels off into a horizontal plateau when all active sites are saturated">' +
-            // Axes
-            '<line x1="40" y1="170" x2="300" y2="170" stroke="#b7bce0" stroke-width="2"/>' +
-            '<line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="2"/>' +
-            // Axis labels
-            '<text x="170" y="192" text-anchor="middle" font-size="11" fill="#b7bce0">Substrate concentration</text>' +
-            '<text x="12" y="100" text-anchor="middle" font-size="10" fill="#b7bce0" transform="rotate(-90 12 100)">Rate of reaction</text>' +
-            // Curve: steep rise then plateau
-            '<path d="M40,168 C72,118 102,55 150,42 C200,33 250,32 295,32" fill="none" stroke="#38bdf8" stroke-width="2.5"/>' +
-            // Plateau guide line
-            '<line x1="150" y1="40" x2="295" y2="32" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/>' +
-            // Rising phase label
-            '<text x="66" y="96" font-size="9" fill="#34d399">Rising:</text>' +
-            '<text x="66" y="107" font-size="9" fill="#34d399">free active</text>' +
-            '<text x="66" y="118" font-size="9" fill="#34d399">sites spare</text>' +
-            // Plateau label
-            '<text x="196" y="58" font-size="9" fill="#fb7185">Plateau: active</text>' +
-            '<text x="196" y="69" font-size="9" fill="#fb7185">sites saturated</text>' +
-            '<text x="196" y="80" font-size="9" fill="#fb7185">enzyme is limiting</text>' +
-            '</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of rate of reaction against substrate concentration. The rate rises steeply at first, then levels off to a flat plateau when all the active sites are occupied."><line x1="40" y1="170" x2="304" y2="170" stroke="#b7bce0" stroke-width="2"/><line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="2"/><text x="14" y="95" text-anchor="middle" font-size="10" fill="#b7bce0" transform="rotate(-90 14 95)">Rate of reaction</text><text x="170" y="190" text-anchor="middle" font-size="10" fill="#b7bce0">Substrate concentration</text><line x1="40" y1="40" x2="295" y2="40" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/><text x="46" y="34" font-size="9" fill="#fbbf24">maximum rate</text><path d="M40,170 C42.7,160.9 45.3,150.9 48,142.7 C50.7,134.6 53.3,127.6 56,121.2 C59.3,113.3 62.7,106.5 66,100.5 C70,93.4 74,87.6 78,82.5 C82.7,76.6 87.3,72.1 92,68.2 C97.3,63.7 102.7,60.4 108,57.6 C114,54.4 120,52.3 126,50.4 C132.7,48.3 139.3,46.9 146,45.8 C154,44.3 162,43.5 170,42.8 C180,42 190,41.6 200,41.2 C213.3,40.7 226.7,40.5 240,40.4 C258.3,40.1 276.7,40.1 295,40" fill="none" stroke="#38bdf8" stroke-width="2.5"/><text x="84" y="116" font-size="9" fill="#34d399">Rising:</text><text x="84" y="127" font-size="9" fill="#34d399">active sites are free</text><text x="186" y="64" font-size="9" fill="#fb7185">Plateau: active sites</text><text x="186" y="75" font-size="9" fill="#fb7185">all occupied (saturated),</text><text x="186" y="86" font-size="9" fill="#fb7185">enzyme is limiting</text></svg>',
         },
       ],
       keyPoints: [
@@ -312,7 +205,7 @@ export const bioEnzymes: Topic = {
           "At first the rate climbs quickly, but past a certain concentration the rate stops increasing no matter how much more H₂O₂ she adds. Why does the rate stop rising?",
         idea:
           "Once every active site is occupied and working flat out, the enzyme is **saturated**. Extra substrate molecules cannot speed things up because there are no free active sites for them to bind to. " +
-          "The only way to raise the rate now would be to add more enzyme — that is, more active sites.",
+          "At this temperature and pH, the way to raise the rate now is to add more enzyme — that is, more active sites.",
       },
       whyItWorks:
         "Picture active sites as supermarket tills and substrate molecules as shoppers. " +
@@ -328,23 +221,7 @@ export const bioEnzymes: Topic = {
     {
       heading: "Investigating Enzyme Activity",
       body:
-        "IGCSE biology includes practical investigations of enzyme activity. Two classic experiments are frequently examined:\n\n" +
-        "**Experiment 1 — Amylase and starch (iodine test):**\n" +
-        "- Iodine solution turns blue-black in the presence of starch and remains orange-brown when starch is absent.\n" +
-        "- Place amylase solution + starch in a water bath at a chosen temperature.\n" +
-        "- At regular intervals (e.g. every 30 s), remove a drop and add to iodine on a spotting tile.\n" +
-        "- Time until the iodine no longer turns blue-black = starch completely digested.\n" +
-        "- Control variables: concentration of amylase, concentration of starch, pH (buffer), volume.\n" +
-        "- Independent variable: temperature (or pH). Dependent variable: time for starch to disappear.\n\n" +
-        "**Experiment 2 — Catalase and hydrogen peroxide:**\n" +
-        "- Catalase (e.g. from potato or liver discs) catalyses: 2H₂O₂ → 2H₂O + O₂.\n" +
-        "- Measure the volume of oxygen gas collected in a gas syringe (or inverted measuring cylinder over water) per unit time.\n" +
-        "- Rate = volume of O₂ / time. Compare rates at different temperatures or substrate concentrations.\n\n" +
-        "**Key experimental design principles:**\n" +
-        "- Change only ONE variable at a time (independent variable); keep all others constant (control variables).\n" +
-        "- Repeat at least 3 times and calculate a mean to reduce the effect of random errors.\n" +
-        "- Use a water bath (not direct heat) for accurate temperature control.\n" +
-        "- Use a buffer solution to maintain constant pH when investigating temperature.",
+        "IGCSE biology includes practical investigations of enzyme activity. Two classic experiments are frequently examined:\n\n**Experiment 1 — Amylase and starch (iodine test):**\n- Iodine solution turns blue-black in the presence of starch and remains orange-brown when starch is absent.\n- Put the amylase and the starch in separate tubes in a water bath at the chosen temperature for about 5 minutes. Then mix them and start timing.\n- At regular intervals (e.g. every 30 s), remove a drop and add to iodine on a spotting tile.\n- Time until the iodine no longer turns blue-black = starch completely digested.\n- Independent variable: temperature (or pH). Dependent variable: time for starch to disappear.\n- Control variables: the concentration and volume of amylase and of starch, plus pH (with a buffer) if you are testing temperature, or temperature (with a water bath) if you are testing pH.\n\n**Experiment 2 — Catalase and hydrogen peroxide:**\n- Catalase (e.g. from potato or liver discs) catalyses: 2H₂O₂ → 2H₂O + O₂.\n- Measure the volume of oxygen gas collected in a gas syringe (or inverted measuring cylinder over water) per unit time.\n- Rate = volume of O₂ / time. Compare rates at different temperatures or substrate concentrations.\n\n**Key experimental design principles:**\n- Change only ONE variable at a time (independent variable); keep all others constant (control variables).\n- Repeat at least 3 times and calculate a mean to reduce the effect of random errors.\n- Use a water bath (not direct heat) for accurate temperature control.\n- Use a buffer solution to maintain constant pH when investigating temperature.",
       keyPoints: [
         "Iodine solution is orange-brown; it turns blue-black in the presence of starch — used to detect starch.",
         "Amylase + starch: measure time until iodine no longer turns blue-black (starch fully digested).",
@@ -364,12 +241,12 @@ export const bioEnzymes: Topic = {
       heading: "Uses of Enzymes",
       body:
         "Because enzymes are fast, specific, and work in mild conditions (low temperature, no harsh chemicals), they are used widely in the home and in industry. " +
-        "This topic is examined in detail and rewards a few concrete examples.\n\n" +
+        "*This section is extension: the 4BI1 specification does not list these uses (washing powders appear only as a suggested extra practical), so you do not need to learn them by heart. Use them to practise applying what you know about enzymes to unfamiliar examples.*\n\n" +
         "**Biological washing powders (detergents):**\n" +
         "- Contain **proteases** to digest protein stains (blood, egg, grass) and **lipases** to digest fat and grease stains.\n" +
         "- The enzymes break large, insoluble stain molecules into small, soluble products that wash away easily.\n" +
-        "- They work effectively at **lower temperatures** than ordinary powders, saving energy and money and protecting delicate fabrics.\n" +
-        "- *Limitations:* they are denatured by very hot washes, so the water must not be too hot; some people are allergic to the enzymes; they are less effective in very hard water.\n\n" +
+        "- They work effectively at **lower temperatures** than ordinary powders, saving energy and money and protecting fabrics that shrink or fade in hot water.\n" +
+        "- *Limitations:* they are denatured by very hot washes, so the water must not be too hot; some people are allergic to the enzymes; and the protease can damage wool and silk, because these fibres are made of protein.\n\n" +
         "**Food and industry:**\n" +
         "- **Pectinase** breaks down pectin in fruit cells to release more juice and produce clearer fruit juice — increasing the yield.\n" +
         "- **Lactase** breaks down lactose into glucose and galactose to make **lactose-free milk** for people who are lactose intolerant.\n" +
@@ -397,7 +274,7 @@ export const bioEnzymes: Topic = {
         "A specific protease targets only the protein, works in mild conditions, and is needed only in tiny amounts because it is reused — so the process is cheaper, safer, and gentler.",
       strategies: ["Match the enzyme to the molecule it digests", "Always give an advantage AND a limitation", "Link 'low temperature' to energy saving and to avoiding denaturation"],
       thinkDeeper:
-        "Many industrial enzymes are now **immobilised** — fixed onto an inert support such as alginate beads — so the product flows past them and the enzyme is not lost with the product. " +
+        "Many industrial enzymes are now immobilised — fixed onto an inert support such as alginate beads — so the product flows past them and the enzyme is not lost with the product. " +
         "This lets the same enzyme be reused for a long time and keeps the product enzyme-free, which is why lactase columns can continuously turn milk into lactose-free milk.",
     },
 
@@ -408,7 +285,7 @@ export const bioEnzymes: Topic = {
         "Several misconceptions about enzymes consistently cost marks in IGCSE examinations.\n\n" +
         "**Misconception 1 — 'The enzyme is killed by high temperature.'**\n" +
         "Enzymes are proteins, not living things. They cannot be killed. The correct term is **denatured**. " +
-        "Denaturation means the active-site shape has changed so the substrate no longer fits. Say: 'the enzyme is denatured' or 'the active site changes shape'.\n\n" +
+        "Denaturation means the active-site shape has changed so the substrate no longer fits. Say both: 'the enzyme is denatured' and 'its active site changes shape, so the substrate no longer fits'.\n\n" +
         "**Misconception 2 — 'The enzyme is used up in the reaction.'**\n" +
         "Enzymes are regenerated after each reaction cycle. A tiny amount of enzyme can catalyse enormous quantities of substrate. " +
         "Mark schemes penalise answers that imply the enzyme is consumed.\n\n" +
@@ -417,10 +294,10 @@ export const bioEnzymes: Topic = {
         "Freezing a sample (e.g. for laboratory storage) typically preserves enzyme function — this is why biological samples are often stored at −80 °C.\n\n" +
         "**Misconception 4 — 'All enzymes work best at 37 °C.'**\n" +
         "37 °C is the optimum for many human body enzymes because that is body temperature. " +
-        "But enzymes from other organisms have different optima — thermophilic bacteria have optima above 70 °C.\n\n" +
+        "But enzymes from other organisms have different optima — some thermophilic (heat-loving) bacteria have enzymes with optima above 70 °C.\n\n" +
         "**Exam technique for graph questions:**\n" +
         "- Read the axes carefully; note whether the y-axis is 'rate' or 'time taken'.\n" +
-        "- Describe the trend in three phases for a temperature curve: rising (reason = more kinetic energy), peak (optimum), falling (denaturation).\n" +
+        "- Describe a temperature curve in three phases: rising, peak (optimum), falling. If the question says 'explain', you must also give the reasons: more kinetic energy on the way up, denaturation on the way down.\n" +
         "- Quote values from the graph when describing results.",
       keyPoints: [
         "Use 'denatured', never 'killed' — enzymes are not alive.",
@@ -445,11 +322,11 @@ export const bioEnzymes: Topic = {
       "Pepsin: optimum pH 2; salivary amylase: pH 7; trypsin: pH 8; catalase: pH 7.",
       "Iodine turns blue-black with starch; used to measure when amylase has fully digested starch.",
       "Catalase catalyses 2H₂O₂ → 2H₂O + O₂; oxygen volume collected measures its activity.",
-      "Q₁₀ ≈ 2 for many enzymes below their optimum: rate roughly doubles per 10 °C rise.",
+      "Extension: Q₁₀ ≈ 2 for many enzymes below their optimum, so the rate roughly doubles per 10 °C rise.",
       "Enzymes work by lowering the activation energy — the minimum energy needed for the reaction to occur.",
-      "Substrate concentration: rate rises then plateaus when active sites are saturated; it never falls (no denaturation).",
-      "Biological washing powders contain proteases (protein stains) and lipases (fat stains) and work at lower temperatures.",
-      "Industrial uses: pectinase (fruit juice yield/clarity), lactase (lactose-free milk), isomerase (glucose → fructose).",
+      "Extension: as substrate concentration increases, the rate rises then plateaus when active sites are saturated; it never falls (no denaturation).",
+      "Extension: biological washing powders contain proteases (protein stains) and lipases (fat stains) and work at lower temperatures.",
+      "Extension: industrial uses include pectinase (fruit juice yield/clarity), lactase (lactose-free milk) and isomerase (glucose → fructose).",
     ],
     flashcards: [
       { front: "What is an enzyme?", back: "A biological catalyst — a protein molecule that speeds up a chemical reaction without being used up." },
@@ -581,7 +458,7 @@ export const bioEnzymes: Topic = {
       },
       {
         id: "bio-enzymes-mcq-q06",
-        question: "The enzyme catalase has a Q₁₀ of 2.0 between 10 °C and 40 °C. If the rate of reaction at 20 °C is 6 arbitrary units, what is the predicted rate at 40 °C?",
+        question: "An enzyme has a Q₁₀ of 2.0 between 10 °C and 40 °C. If the rate of reaction at 20 °C is 6 arbitrary units, what is the predicted rate at 40 °C?",
         options: ["12 units", "18 units", "24 units", "36 units"],
         answerIndex: 2,
         explanation: "Q₁₀ = 2 means rate doubles for every 10 °C rise. From 20 °C to 30 °C: 6 × 2 = 12 units. From 30 °C to 40 °C: 12 × 2 = 24 units. This is a two-step application of Q₁₀.",
@@ -604,13 +481,7 @@ export const bioEnzymes: Topic = {
         marks: 3,
         modelAnswer:
           "Amylase has an active site with a specific three-dimensional shape that is complementary to the starch molecule (substrate). When starch binds to the active site, an enzyme–substrate complex forms and starch is hydrolysed. Protein has a different molecular shape and is not complementary to amylase's active site, so it cannot bind and no reaction occurs. This specificity is explained by the lock-and-key model: only the correct substrate (key) fits the active site (lock).",
-        markScheme: [
-          "Active site has a specific / precise 3D shape",
-          "Shape is complementary to starch / substrate",
-          "Protein has a different shape / is not complementary to amylase's active site",
-          "Protein cannot bind to the active site so no enzyme–substrate complex forms / no reaction",
-          "Reference to lock-and-key model: substrate fits active site like key in lock",
-        ],
+        markScheme: ["Active site has a specific / precise 3D shape","Shape is complementary to starch / starch fits the active site like a key in a lock","Protein has a different shape / is not complementary to amylase's active site","Protein cannot bind to the active site so no enzyme–substrate complex forms / no reaction"],
         commonError: "Saying the enzyme 'chooses' its substrate or 'recognises' it — credit is only given for shape-based explanations (complementary).",
         guideRef: "The Lock-and-Key Model",
         difficulty: "core",
@@ -634,9 +505,9 @@ export const bioEnzymes: Topic = {
           "Reason for increase: more kinetic energy / more frequent collisions between substrate and active site",
           "Maximum rate at optimum temperature (~40 °C)",
           "Rate falls above optimum / drops sharply above 40–50 °C",
-          "Reason for fall: bonds maintaining active-site shape break / active site changes shape / enzyme denatured",
+          "Reason for fall: high temperature breaks the bonds that hold the active site in shape / active site changes shape",
           "Substrate no longer fits active site / no enzyme–substrate complex formed",
-          "Use of term 'denatured' (not 'killed')",
+          "Enzyme is denatured / denatures",
         ],
         commonError: "Saying the enzyme is 'killed' above the optimum — penalised. Also failing to explain both sides of the curve separately.",
         guideRef: "Effect of Temperature on Enzyme Activity",
@@ -726,7 +597,7 @@ export const bioEnzymes: Topic = {
             question: "An enzyme that digests proteins is most likely to be named:",
             options: ["lipase", "amylase", "protease", "catalase"],
             answerIndex: 2,
-            explanation: "Most enzymes are named after their substrate with the suffix -ase. A protease acts on protein; lipase on lipids; amylase on starch; catalase on hydrogen peroxide.",
+            explanation: "Most enzymes are named after their substrate with the suffix -ase. A protease acts on protein; lipase on lipids; amylase on starch. Catalase, which breaks down hydrogen peroxide, is an exception.",
             guideRef: "Enzymes as Biological Catalysts",
             difficulty: "warmup",
           },
@@ -1108,7 +979,7 @@ export const bioEnzymes: Topic = {
             ],
             answerIndex: 1,
             explanation: "When substrate is scarce, many active sites are empty. Adding substrate raises collision frequency, so more enzyme–substrate complexes form per second and the rate rises.",
-            guideRef: "Investigating Enzyme Activity",
+            guideRef: "Effect of Substrate Concentration",
             difficulty: "core",
             hints: [
               "At low concentration, are active sites busy or often empty?",
@@ -1127,7 +998,7 @@ export const bioEnzymes: Topic = {
             ],
             answerIndex: 1,
             explanation: "When substrate is in excess, every active site is working continuously (saturation). Adding more substrate cannot increase the rate; the number of enzyme molecules now limits it.",
-            guideRef: "Investigating Enzyme Activity",
+            guideRef: "Effect of Substrate Concentration",
             difficulty: "challenge",
             hints: [
               "What happens to the active sites when substrate is plentiful?",
@@ -1328,7 +1199,7 @@ export const bioEnzymes: Topic = {
             ],
             answerIndex: 1,
             explanation: "Protease and lipase digest protein and fat stains (e.g. blood, grass, grease) into soluble products, allowing effective washing at lower temperatures and saving energy.",
-            guideRef: "Enzymes as Biological Catalysts",
+            guideRef: "Uses of Enzymes",
             difficulty: "core",
             hints: [
               "Which stains are protein- or fat-based?",
@@ -1347,7 +1218,7 @@ export const bioEnzymes: Topic = {
             ],
             answerIndex: 1,
             explanation: "As substrate increases, more active sites are occupied until all are saturated. Beyond that point, adding substrate cannot raise the rate — the amount of enzyme is now limiting.",
-            guideRef: "Investigating Enzyme Activity",
+            guideRef: "Effect of Substrate Concentration",
             difficulty: "challenge",
             hints: [
               "What is happening to the active sites as substrate rises?",
@@ -1392,11 +1263,11 @@ export const bioEnzymes: Topic = {
             modelAnswer:
               "An enzyme is a protein molecule that acts as a biological catalyst, speeding up the rate of a chemical reaction without being used up (changed permanently) in the process.",
             markScheme: [
-              "(A) protein molecule / made of protein",
+              "protein molecule / made of protein",
               "biological catalyst / speeds up a reaction / increases rate of reaction",
               "without being used up / not changed permanently / can be reused",
             ],
-            commonError: "Writing only 'speeds up reactions' without stating it is a protein, or omitting 'not used up'.",
+            commonError: "Writing only 'speeds up reactions', which is one mark. For the second mark, add that it is a protein or that it is not used up.",
             guideRef: "Enzymes as Biological Catalysts",
             difficulty: "warmup",
           },
@@ -1470,8 +1341,8 @@ export const bioEnzymes: Topic = {
             markScheme: [
               "Enzyme/catalase is not used up / not consumed in the reaction",
               "It is released unchanged after each reaction / regenerated",
-              "Each molecule can be reused / catalyses many reactions per second",
-              "So a small amount processes a large amount of substrate",
+              "Each molecule can be reused / its active site is free to bind another substrate molecule",
+              "Each enzyme molecule catalyses a very large number of reactions per second",
             ],
             commonError: "Implying the enzyme is gradually consumed, or that more substrate destroys the enzyme.",
             guideRef: "Enzymes as Biological Catalysts",
@@ -1525,20 +1396,16 @@ export const bioEnzymes: Topic = {
             marks: 2,
             modelAnswer:
               "In the lock-and-key model the active site is treated as a rigid shape that is already an exact fit for the substrate. In the induced-fit model the active site is flexible and changes shape slightly to mould around the substrate as it binds. Both still rely on a complementary fit and explain specificity.",
-            markScheme: [
-              "Lock-and-key: active site is rigid / fixed shape",
-              "Induced-fit: active site is flexible / changes shape slightly to mould around the substrate",
-              "(Accept) both still require complementary shape / explain specificity",
-            ],
+            markScheme: ["Lock-and-key: active site is rigid / fixed shape","Induced-fit: active site is flexible / changes shape slightly to mould around the substrate"],
             commonError: "Saying induced-fit means any substrate can fit — the fit is still specific, just slightly flexible.",
             guideRef: "The Lock-and-Key Model",
             difficulty: "challenge",
             hints: [
               "Think rigid versus flexible active site.",
               "Which model has the active site change shape?",
-              "Note what both models still share.",
+              "Write one sentence about each model, so that the contrast is clear.",
             ],
-            strategy: "Contrast rigid (lock-and-key) with flexible (induced-fit), then note the shared idea.",
+            strategy: "Contrast rigid (lock-and-key) with flexible (induced-fit), one sentence for each.",
           },
           {
             id: "bio-enzymes-bq1-09",
@@ -1610,7 +1477,7 @@ export const bioEnzymes: Topic = {
               "Molecules gain (more) kinetic energy / move faster",
               "More frequent collisions between substrate and active site",
               "More enzyme–substrate complexes form (per unit time)",
-              "Rate increases",
+              "Collisions have more energy, so more of them are successful",
             ],
             commonError: "Saying the active site 'opens up' or 'fits better' with heat — it is collision frequency that increases, not the fit.",
             guideRef: "Effect of Temperature on Enzyme Activity",
@@ -1726,9 +1593,9 @@ export const bioEnzymes: Topic = {
               "Rate = volume of oxygen ÷ time = 24 cm³ ÷ 40 s = 0.6 cm³/s.",
             markScheme: [
               "Rate = volume ÷ time / 24 ÷ 40",
-              "0.6 cm³/s (with correct units)",
+              "0.6 cm³/s (accept 0.6)",
             ],
-            commonError: "Forgetting the units, or dividing time by volume.",
+            commonError: "Dividing time by volume (40 ÷ 24 = 1.67) instead of volume by time.",
             guideRef: "Investigating Enzyme Activity",
             difficulty: "core",
             hints: [
@@ -1887,7 +1754,7 @@ export const bioEnzymes: Topic = {
               "Enzyme concentration becomes the limiting factor",
             ],
             commonError: "Saying the rate keeps rising indefinitely, or attributing the plateau to denaturation.",
-            guideRef: "Investigating Enzyme Activity",
+            guideRef: "Effect of Substrate Concentration",
             difficulty: "core",
             hints: [
               "What limits the rate when substrate is scarce?",
@@ -1991,7 +1858,7 @@ export const bioEnzymes: Topic = {
               "Further substrate has little effect / enzyme concentration becomes limiting",
             ],
             commonError: "Not identifying saturation of active sites as the reason proportionality breaks down.",
-            guideRef: "Investigating Enzyme Activity",
+            guideRef: "Effect of Substrate Concentration",
             difficulty: "challenge",
             hints: [
               "At low concentration, are active sites mostly free or busy?",
@@ -2037,7 +1904,7 @@ export const bioEnzymes: Topic = {
               "Sample drops of the mixture at regular time intervals onto iodine (spotting tile)",
               "Iodine turns blue-black while starch is present",
               "When starch is fully digested, iodine stays orange-brown / no longer blue-black",
-              "Time taken for colour to stop changing = measure of activity",
+              "Time taken until the iodine first stays orange-brown = measure of activity",
             ],
             commonError: "Saying iodine reacts with amylase; iodine detects starch, not the enzyme.",
             guideRef: "Investigating Enzyme Activity",
@@ -2058,8 +1925,8 @@ export const bioEnzymes: Topic = {
             markScheme: [
               "Independent variable: temperature",
               "Dependent variable: time for starch to be digested / rate of reaction",
-              "Control variable 1: concentration/volume of amylase",
-              "Control variable 2: concentration/volume of starch / pH (buffer) / volume of iodine",
+              "One control variable: concentration of amylase / volume of amylase / concentration of starch / volume of starch / pH (buffer) / volume of iodine",
+              "A second, different control variable: concentration of amylase / volume of amylase / concentration of starch / volume of starch / pH (buffer) / volume of iodine",
             ],
             commonError: "Listing pH as the independent variable, or confusing dependent and control variables.",
             guideRef: "Investigating Enzyme Activity",
@@ -2076,20 +1943,17 @@ export const bioEnzymes: Topic = {
             question: "A student measures the time for starch to be digested by amylase at several temperatures. Suggest two ways she could improve the reliability of her results. [2 marks]",
             marks: 2,
             modelAnswer:
-              "She could repeat the experiment at each temperature several times (at least three) and calculate a mean, which reduces the effect of random errors. She could also use a water bath to keep each temperature constant and accurate, and use a buffer to keep the pH constant so that only temperature varies.",
-            markScheme: [
-              "Repeat at each temperature (≥3 times) and calculate a mean / identify anomalies",
-              "Control other variables accurately, e.g. water bath for temperature / buffer for pH",
-            ],
-            commonError: "Suggesting only 'do it again' without saying to take a mean, or naming an irrelevant change.",
+              "She could repeat the test at each temperature at least three times. She could then look for anomalous results, leave them out and calculate a mean, which reduces the effect of random errors. (A water bath and a buffer are also good practice, but controlling variables makes the test valid, or fair; it does not make it more reliable.)",
+            markScheme: ["Repeat the test at each temperature (at least three times)","Calculate a mean / leave out anomalous results"],
+            commonError: "Saying only 'do it again' without taking a mean, or naming a control variable such as pH: that makes the test valid (fair), not more reliable.",
             guideRef: "Investigating Enzyme Activity",
             difficulty: "core",
             hints: [
               "How can repeating help?",
               "What do you do with repeated readings?",
-              "How can you keep conditions constant?",
+              "What should you do with a result that does not fit the others?",
             ],
-            strategy: "Improve reliability via repeats/means and tighter control of variables.",
+            strategy: "Reliability: repeat, leave out anomalies, take a mean.",
           },
           {
             id: "bio-enzymes-bq4-04",
@@ -2131,10 +1995,10 @@ export const bioEnzymes: Topic = {
               "An advantage is that proteases and lipases break down protein and fat stains into soluble products, so clothes can be cleaned effectively at lower (cooler) wash temperatures, saving energy. A possible disadvantage is that the enzymes may cause allergic reactions or skin irritation in some people, or they are denatured and stop working if the wash is too hot.",
             markScheme: [
               "Advantage: digest protein/fat stains / effective cleaning at lower temperature / saves energy",
-              "Disadvantage: can cause allergy/skin irritation OR denatured (ineffective) at high temperatures",
+              "Disadvantage: can cause allergy/skin irritation OR denatured (ineffective) at high temperatures OR damages wool/silk (protein fibres)",
             ],
             commonError: "Giving two advantages, or saying enzymes work better the hotter the wash (they denature).",
-            guideRef: "Enzymes as Biological Catalysts",
+            guideRef: "Uses of Enzymes",
             difficulty: "core",
             hints: [
               "Why are enzymes useful in cleaning stains?",
@@ -2189,13 +2053,13 @@ export const bioEnzymes: Topic = {
             question: "Describe a method to investigate the effect of temperature on catalase activity using potato discs and hydrogen peroxide. Include the measurement made and one control variable. [4 marks]",
             marks: 4,
             modelAnswer:
-              "Add the same number of equal-sized potato discs to a fixed volume and concentration of hydrogen peroxide in a tube connected to a gas syringe. Place the tube in a water bath at a set temperature (e.g. 20 °C) and measure the volume of oxygen collected in a fixed time (e.g. 60 s), giving the rate. Repeat at several temperatures (e.g. 20, 30, 40, 50 °C). Control variables include the volume and concentration of hydrogen peroxide, the number and surface area of potato discs, and the pH; repeat each temperature and take a mean to improve reliability.",
+              "Put a fixed volume and concentration of hydrogen peroxide in one tube, and a set number of equal-sized potato discs in another. Leave both tubes in a water bath at a set temperature (e.g. 20 °C) for about 5 minutes, so that they reach that temperature. Add the discs to the hydrogen peroxide, quickly connect a gas syringe and measure the volume of oxygen collected in a fixed time (e.g. 60 s), giving the rate. Repeat at several temperatures (e.g. 20, 30, 40, 50 °C). Control variables include the volume and concentration of hydrogen peroxide, the number and surface area of potato discs, and the pH; repeat each temperature and take a mean to improve reliability.",
             markScheme: [
               "Use potato discs (catalase source) with a fixed volume/concentration of hydrogen peroxide",
               "Use a water bath set to different temperatures",
               "Measure volume of oxygen produced in a set time (gas syringe) / rate",
               "Control variable named (e.g. volume/concentration of H₂O₂, number/size of discs, pH)",
-              "(Accept) repeat and take a mean for reliability",
+              "(Accept) both tubes left in the water bath to reach the temperature before mixing / repeat and take a mean for reliability",
             ],
             commonError: "Not stating what is measured (oxygen volume) or omitting a control variable.",
             guideRef: "Investigating Enzyme Activity",
@@ -2230,16 +2094,12 @@ export const bioEnzymes: Topic = {
           },
           {
             id: "bio-enzymes-bq4-10",
-            question: "A typical graph of the rate of an enzyme reaction against temperature rises from 10 °C to a peak at 40 °C, then falls to zero at 60 °C. Describe, in three phases and quoting suitable values, how you would gain full marks describing such a curve. [3 marks]",
+            question: "A graph of the rate of an enzyme reaction against temperature rises from 10 °C to a peak at 40 °C, then falls to zero at 60 °C. Explain the shape of the graph in three phases, quoting temperatures from it. [3 marks]",
             marks: 3,
             modelAnswer:
-              "First describe the rising phase: from low temperature up to the optimum (for example up to about 40 °C) the rate increases, because molecules gain kinetic energy and collide more often. Second, identify the peak: the rate is maximum at the optimum temperature (quote the value read from the graph, e.g. 40 °C). Third, describe the falling phase: above the optimum the rate falls sharply (for example reaching zero near 60 °C) because the enzyme is denatured and the active site changes shape. Quoting values from the axes and naming the three phases gains full marks.",
-            markScheme: [
-              "Rising phase described with a value (rate increases up to ~optimum, e.g. 40 °C) + reason (kinetic energy/collisions)",
-              "Peak identified as optimum (quote the optimum temperature)",
-              "Falling phase described with a value (e.g. near zero by 60 °C) + reason (denaturation/active site changes shape)",
-            ],
-            commonError: "Describing the trend without quoting any values, or merging the three phases into one vague sentence.",
+              "From 10 °C to 40 °C the rate rises, because the molecules gain kinetic energy and collide with the active sites more often. At 40 °C the rate is at its maximum: this is the optimum temperature. Above 40 °C the rate falls sharply, reaching zero at 60 °C, because the enzyme is denatured: its active site changes shape, so the substrate no longer fits.",
+            markScheme: ["Rising up to 40 °C: more kinetic energy / more frequent collisions","Peak at 40 °C: optimum temperature / enzyme works fastest","Falling to zero at 60 °C: enzyme is denatured / active site changes shape / substrate no longer fits"],
+            commonError: "Saying only that the rate rises and then falls. 'Explain' needs a reason for each part.",
             guideRef: "Common Misconceptions and Exam Technique",
             difficulty: "challenge",
             hints: [
@@ -2247,7 +2107,7 @@ export const bioEnzymes: Topic = {
               "Give a reason for each phase.",
               "Quote temperature values read off the graph.",
             ],
-            strategy: "Three-phase description with a quoted value and a reason for each.",
+            strategy: "Three phases, each with a temperature and a reason.",
           },
         ],
       },

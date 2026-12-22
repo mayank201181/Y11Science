@@ -26,7 +26,7 @@ Together these cells form a physical and biological barrier protecting the delic
       diagrams: [
         {
           caption: "The human breathing system — major structures labelled",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram of the human breathing system showing trachea, bronchi, bronchioles, alveoli, ribs and diaphragm"><rect width="320" height="200" fill="#0f172a"/><rect x="148" y="10" width="24" height="50" rx="4" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="178" y="36" fill="#b7bce0" font-size="10" font-family="sans-serif">Trachea</text><path d="M148 60 Q120 75 100 90" fill="none" stroke="#38bdf8" stroke-width="2"/><path d="M172 60 Q200 75 220 90" fill="none" stroke="#38bdf8" stroke-width="2"/><ellipse cx="90" cy="120" rx="45" ry="55" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/><ellipse cx="230" cy="120" rx="45" ry="55" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/><path d="M100 90 Q85 105 75 115" fill="none" stroke="#34d399" stroke-width="1.5"/><path d="M100 90 Q95 110 90 125" fill="none" stroke="#34d399" stroke-width="1.5"/><path d="M100 90 Q110 108 105 122" fill="none" stroke="#34d399" stroke-width="1.5"/><path d="M220 90 Q215 105 215 118" fill="none" stroke="#34d399" stroke-width="1.5"/><path d="M220 90 Q225 108 230 122" fill="none" stroke="#34d399" stroke-width="1.5"/><path d="M220 90 Q235 105 242 117" fill="none" stroke="#34d399" stroke-width="1.5"/><circle cx="72" cy="120" r="7" fill="#a78bfa" opacity="0.7"/><circle cx="87" cy="130" r="7" fill="#a78bfa" opacity="0.7"/><circle cx="102" cy="128" r="7" fill="#a78bfa" opacity="0.7"/><circle cx="212" cy="123" r="7" fill="#a78bfa" opacity="0.7"/><circle cx="228" cy="130" r="7" fill="#a78bfa" opacity="0.7"/><circle cx="245" cy="122" r="7" fill="#a78bfa" opacity="0.7"/><path d="M60 85 Q65 70 160 68 Q255 70 260 85" fill="none" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/><path d="M55 100 Q60 85 160 83 Q260 85 265 100" fill="none" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/><path d="M45 170 Q160 148 275 170" fill="none" stroke="#fb7185" stroke-width="2.5"/><text x="42" y="108" fill="#b7bce0" font-size="9" font-family="sans-serif">Right lung</text><text x="225" y="78" fill="#b7bce0" font-size="9" font-family="sans-serif">Left lung</text><text x="63" y="115" fill="#a78bfa" font-size="8" font-family="sans-serif">Alveoli</text><text x="118" y="88" fill="#34d399" font-size="8" font-family="sans-serif">Bronchioles</text><text x="155" y="185" fill="#fb7185" font-size="9" font-family="sans-serif">Diaphragm</text><text x="268" y="108" fill="#fbbf24" font-size="9" font-family="sans-serif">Ribs</text></svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Front view of the human breathing system: the trachea divides into two bronchi, one to each lung; each bronchus divides into bronchioles that end in clusters of alveoli. The ribs surround the lungs and the domed diaphragm lies underneath them"><rect width="320" height="200" fill="#0f172a"/><ellipse cx="88" cy="112" rx="46" ry="46" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/><ellipse cx="232" cy="112" rx="46" ry="46" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/><path d="M160 52 L104 84 M160 52 L216 84" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/><rect x="151" y="8" width="18" height="46" rx="3" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/><path d="M153 16 H167 M153 24 H167 M153 32 H167 M153 40 H167" stroke="#38bdf8" stroke-width="2"/><path d="M104 84 L72 108 M104 84 L90 118 M104 84 L113 116" fill="none" stroke="#34d399" stroke-width="2"/><path d="M216 84 L248 108 M216 84 L230 118 M216 84 L207 116" fill="none" stroke="#34d399" stroke-width="2"/><g fill="#a78bfa"><circle cx="66" cy="109" r="4.5"/><circle cx="72" cy="115" r="4.5"/><circle cx="64" cy="117" r="4.5"/><circle cx="86" cy="122" r="4.5"/><circle cx="94" cy="122" r="4.5"/><circle cx="90" cy="129" r="4.5"/><circle cx="110" cy="120" r="4.5"/><circle cx="118" cy="120" r="4.5"/><circle cx="114" cy="127" r="4.5"/><circle cx="254" cy="109" r="4.5"/><circle cx="248" cy="115" r="4.5"/><circle cx="256" cy="117" r="4.5"/><circle cx="226" cy="122" r="4.5"/><circle cx="234" cy="122" r="4.5"/><circle cx="230" cy="129" r="4.5"/><circle cx="202" cy="120" r="4.5"/><circle cx="210" cy="120" r="4.5"/><circle cx="206" cy="127" r="4.5"/></g><g fill="#fbbf24"><ellipse cx="33" cy="80" rx="4" ry="6"/><ellipse cx="29" cy="101" rx="4" ry="6"/><ellipse cx="29" cy="122" rx="4" ry="6"/><ellipse cx="33" cy="143" rx="4" ry="6"/><ellipse cx="287" cy="80" rx="4" ry="6"/><ellipse cx="291" cy="101" rx="4" ry="6"/><ellipse cx="291" cy="122" rx="4" ry="6"/><ellipse cx="287" cy="143" rx="4" ry="6"/></g><path d="M30 176 Q160 140 290 176" fill="none" stroke="#fb7185" stroke-width="3"/><text x="176" y="26" fill="#b7bce0" font-size="10" font-family="sans-serif">Trachea</text><text x="204" y="62" fill="#38bdf8" font-size="9" font-family="sans-serif">Bronchus</text><text x="160" y="93" text-anchor="middle" fill="#34d399" font-size="8" font-family="sans-serif">Bronchiole</text><line x1="139" y1="94" x2="110" y2="103" stroke="#34d399" stroke-width="0.8"/><text x="160" y="125" text-anchor="middle" fill="#a78bfa" font-size="8" font-family="sans-serif">Alveoli</text><line x1="145" y1="122" x2="124" y2="121" stroke="#a78bfa" stroke-width="0.8"/><text x="88" y="148" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">Right lung</text><text x="232" y="148" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">Left lung</text><text x="299" y="114" fill="#fbbf24" font-size="9" font-family="sans-serif">Ribs</text><text x="160" y="176" text-anchor="middle" fill="#fb7185" font-size="9" font-family="sans-serif">Diaphragm</text></svg>',
         },
       ],
       keyPoints: [
@@ -63,7 +63,7 @@ During **forced expiration** (e.g., blowing hard), the **internal intercostal mu
       diagrams: [
         {
           caption: "Breathing mechanism — inspiration (left) vs expiration (right)",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Comparison diagram showing rib and diaphragm positions during inspiration and expiration"><rect width="320" height="200" fill="#0f172a"/><line x1="160" y1="5" x2="160" y2="195" stroke="#334155" stroke-width="1" stroke-dasharray="5,4"/><text x="30" y="18" fill="#38bdf8" font-size="11" font-family="sans-serif" font-weight="bold">INSPIRATION</text><ellipse cx="80" cy="90" rx="55" ry="65" fill="none" stroke="#38bdf8" stroke-width="1.5"/><path d="M30 155 Q80 152 130 155" fill="none" stroke="#fb7185" stroke-width="2.5"/><line x1="20" y1="90" x2="8" y2="90" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/><line x1="140" y1="90" x2="152" y2="90" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/><line x1="80" y1="148" x2="80" y2="162" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/><text x="14" y="170" fill="#34d399" font-size="9" font-family="sans-serif">Volume increases</text><text x="18" y="180" fill="#34d399" font-size="9" font-family="sans-serif">Pressure decreases</text><text x="28" y="190" fill="#38bdf8" font-size="9" font-family="sans-serif">Air flows IN</text><text x="56" y="110" fill="#b7bce0" font-size="8" font-family="sans-serif">Diaphragm</text><text x="50" y="120" fill="#b7bce0" font-size="8" font-family="sans-serif">contracts (flat)</text><text x="172" y="18" fill="#fb7185" font-size="11" font-family="sans-serif" font-weight="bold">EXPIRATION</text><ellipse cx="240" cy="95" rx="45" ry="57" fill="none" stroke="#fb7185" stroke-width="1.5"/><path d="M195 148 Q240 130 285 148" fill="none" stroke="#fb7185" stroke-width="2.5"/><line x1="200" y1="95" x2="210" y2="95" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr2)"/><line x1="280" y1="95" x2="270" y2="95" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr2)"/><line x1="240" y1="140" x2="240" y2="128" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr2)"/><text x="174" y="170" fill="#fbbf24" font-size="9" font-family="sans-serif">Volume decreases</text><text x="174" y="180" fill="#fbbf24" font-size="9" font-family="sans-serif">Pressure increases</text><text x="182" y="190" fill="#fb7185" font-size="9" font-family="sans-serif">Air flows OUT</text><text x="212" y="110" fill="#b7bce0" font-size="8" font-family="sans-serif">Diaphragm</text><text x="210" y="120" fill="#b7bce0" font-size="8" font-family="sans-serif">relaxes (domed)</text><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="arr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs></svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Comparison diagram showing rib and diaphragm positions during inspiration and expiration"><rect width="320" height="200" fill="#0f172a"/><line x1="160" y1="5" x2="160" y2="195" stroke="#334155" stroke-width="1" stroke-dasharray="5,4"/><text x="30" y="18" fill="#38bdf8" font-size="11" font-family="sans-serif" font-weight="bold">INSPIRATION</text><ellipse cx="80" cy="90" rx="55" ry="65" fill="none" stroke="#38bdf8" stroke-width="1.5"/><path d="M30 155 Q80 152 130 155" fill="none" stroke="#fb7185" stroke-width="2.5"/><line x1="20" y1="90" x2="8" y2="90" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/><line x1="140" y1="90" x2="152" y2="90" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/><line x1="80" y1="132" x2="80" y2="146" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/><text x="14" y="170" fill="#34d399" font-size="9" font-family="sans-serif">Volume increases</text><text x="18" y="180" fill="#34d399" font-size="9" font-family="sans-serif">Pressure decreases</text><text x="28" y="190" fill="#38bdf8" font-size="9" font-family="sans-serif">Air flows IN</text><text x="80" y="60" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">Ribs move</text><text x="80" y="70" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">up and out</text><text x="56" y="110" fill="#b7bce0" font-size="8" font-family="sans-serif">Diaphragm</text><text x="50" y="120" fill="#b7bce0" font-size="8" font-family="sans-serif">contracts (flat)</text><text x="172" y="18" fill="#fb7185" font-size="11" font-family="sans-serif" font-weight="bold">EXPIRATION</text><ellipse cx="240" cy="90" rx="45" ry="48" fill="none" stroke="#fb7185" stroke-width="1.5"/><path d="M195 148 Q240 130 285 148" fill="none" stroke="#fb7185" stroke-width="2.5"/><line x1="200" y1="95" x2="210" y2="95" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr2)"/><line x1="280" y1="95" x2="270" y2="95" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr2)"/><line x1="240" y1="140" x2="240" y2="128" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr2)"/><text x="174" y="170" fill="#fbbf24" font-size="9" font-family="sans-serif">Volume decreases</text><text x="174" y="180" fill="#fbbf24" font-size="9" font-family="sans-serif">Pressure increases</text><text x="182" y="190" fill="#fb7185" font-size="9" font-family="sans-serif">Air flows OUT</text><text x="240" y="62" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">Ribs move</text><text x="240" y="72" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">down and in</text><text x="212" y="110" fill="#b7bce0" font-size="8" font-family="sans-serif">Diaphragm</text><text x="210" y="120" fill="#b7bce0" font-size="8" font-family="sans-serif">relaxes (domed)</text><defs><marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="arr2" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs></svg>',
         },
       ],
       keyPoints: [
@@ -101,7 +101,7 @@ All five features work together to maximise the **rate of diffusion** described 
       diagrams: [
         {
           caption: "Alveolus and surrounding capillary — gas exchange across the thin membrane",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Cross-section diagram showing gas exchange between an alveolus and surrounding blood capillary, with oxygen and carbon dioxide arrows"><rect width="320" height="200" fill="#0f172a"/><ellipse cx="130" cy="100" rx="80" ry="70" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/><text x="90" y="55" fill="#38bdf8" font-size="11" font-family="sans-serif" font-weight="bold">Alveolus</text><text x="85" y="68" fill="#b7bce0" font-size="9" font-family="sans-serif">(air space)</text><text x="190" y="72" fill="#34d399" font-size="9" font-family="sans-serif">Alveolar</text><text x="190" y="82" fill="#34d399" font-size="9" font-family="sans-serif">epithelium</text><text x="190" y="92" fill="#34d399" font-size="9" font-family="sans-serif">(1 cell thick)</text><ellipse cx="230" cy="110" rx="58" ry="48" fill="#7f1d1d" stroke="#fb7185" stroke-width="2"/><text x="210" y="145" fill="#fb7185" font-size="9" font-family="sans-serif">Capillary</text><text x="205" y="155" fill="#fb7185" font-size="9" font-family="sans-serif">(1 cell thick)</text><ellipse cx="222" cy="108" rx="14" ry="9" fill="#dc2626" opacity="0.8"/><ellipse cx="248" cy="118" rx="13" ry="8" fill="#dc2626" opacity="0.8"/><line x1="175" y1="95" x2="210" y2="100" stroke="#34d399" stroke-width="2" marker-end="url(#o2arr)"/><text x="178" y="88" fill="#34d399" font-size="10" font-family="sans-serif" font-weight="bold">O2</text><line x1="208" y1="118" x2="175" y2="115" stroke="#fbbf24" stroke-width="2" marker-end="url(#co2arr)"/><text x="178" y="130" fill="#fbbf24" font-size="10" font-family="sans-serif" font-weight="bold">CO2</text><line x1="172" y1="103" x2="208" y2="103" stroke="#a78bfa" stroke-width="1" stroke-dasharray="3,2"/><text x="165" y="140" fill="#a78bfa" font-size="8" font-family="sans-serif">~1-2 um</text><text x="155" y="150" fill="#a78bfa" font-size="8" font-family="sans-serif">diffusion distance</text><text x="50" y="105" fill="#b7bce0" font-size="8" font-family="sans-serif">Moist</text><text x="45" y="115" fill="#b7bce0" font-size="8" font-family="sans-serif">lining</text><text x="278" y="85" fill="#b7bce0" font-size="8" font-family="sans-serif">Blood</text><text x="276" y="94" fill="#b7bce0" font-size="8" font-family="sans-serif">flow</text><line x1="286" y1="97" x2="286" y2="115" stroke="#b7bce0" stroke-width="1" marker-end="url(#blarr)"/><defs><marker id="o2arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="co2arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker><marker id="blarr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#b7bce0"/></marker></defs></svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Cross-section of an alveolus touching a blood capillary. Oxygen diffuses from the air in the alveolus into the blood and carbon dioxide diffuses from the blood into the alveolus, each crossing two walls that are one cell thick"><rect width="320" height="200" fill="#0f172a"/><ellipse cx="100" cy="106" rx="86" ry="72" fill="#1e3a5f" stroke="#38bdf8" stroke-width="4"/><ellipse cx="100" cy="106" rx="81" ry="67" fill="none" stroke="#bae6fd" stroke-width="1.2" stroke-dasharray="3,2"/><rect x="190" y="26" width="58" height="160" rx="10" fill="#7f1d1d" stroke="#fb7185" stroke-width="4"/><ellipse cx="222" cy="48" rx="12" ry="8" fill="#dc2626"/><ellipse cx="226" cy="106" rx="12" ry="8" fill="#dc2626"/><ellipse cx="216" cy="166" rx="12" ry="8" fill="#dc2626"/><text x="100" y="60" text-anchor="middle" fill="#38bdf8" font-size="11" font-family="sans-serif" font-weight="bold">Alveolus</text><text x="100" y="71" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">(air space)</text><line x1="150" y1="84" x2="210" y2="84" stroke="#34d399" stroke-width="2" marker-end="url(#o2arr)"/><text x="146" y="87" text-anchor="end" fill="#34d399" font-size="10" font-family="sans-serif" font-weight="bold">O₂</text><line x1="210" y1="130" x2="150" y2="130" stroke="#fbbf24" stroke-width="2" marker-end="url(#co2arr)"/><text x="145" y="133" text-anchor="end" fill="#fbbf24" font-size="10" font-family="sans-serif" font-weight="bold">CO₂</text><path d="M179 102 V112 M179 107 H196 M196 102 V112" fill="none" stroke="#f0abfc" stroke-width="1.5"/><text x="174" y="105" text-anchor="end" fill="#f0abfc" font-size="8" font-family="sans-serif">short diffusion distance</text><text x="174" y="115" text-anchor="end" fill="#f0abfc" font-size="8" font-family="sans-serif">(about 1–2 µm)</text><text x="6" y="12" fill="#38bdf8" font-size="8" font-family="sans-serif">Alveolus wall: one cell thick</text><line x1="60" y1="15" x2="72" y2="37" stroke="#38bdf8" stroke-width="0.8"/><text x="100" y="156" text-anchor="middle" fill="#bae6fd" font-size="8" font-family="sans-serif">moist lining</text><line x1="100" y1="159" x2="100" y2="172" stroke="#bae6fd" stroke-width="0.8"/><text x="219" y="18" text-anchor="middle" fill="#fb7185" font-size="9" font-family="sans-serif">Capillary</text><text x="257" y="70" fill="#fb7185" font-size="8" font-family="sans-serif">Capillary wall:</text><text x="257" y="80" fill="#fb7185" font-size="8" font-family="sans-serif">one cell thick</text><line x1="256" y1="74" x2="249" y2="74" stroke="#fb7185" stroke-width="0.8"/><line x1="240" y1="122" x2="240" y2="160" stroke="#e2e8f0" stroke-width="1.5" marker-end="url(#blarr)"/><text x="257" y="138" fill="#b7bce0" font-size="8" font-family="sans-serif">blood flow</text><defs><marker id="o2arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="co2arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker><marker id="blarr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#e2e8f0"/></marker></defs></svg>',
         },
       ],
       keyPoints: [
@@ -112,7 +112,7 @@ All five features work together to maximise the **rate of diffusion** described 
         "Fick's Law: rate ∝ (surface area × concentration difference) / diffusion distance.",
       ],
       thinkDeeper: "In emphysema, alveolar walls break down, reducing surface area dramatically. Using Fick's Law, predict two quantitative effects on gas exchange rate, and explain why emphysema patients feel breathless even at rest.",
-      whyItWorks: "Each adaptation independently increases the rate predicted by Fick's Law — and they multiply. Doubling surface area doubles rate; halving diffusion distance also doubles rate. An alveolus achieves both simultaneously, so diffusion can be tens of thousands of times faster than across a flat, thick, dry membrane of the same overall area.",
+      whyItWorks: "Each adaptation independently increases the rate predicted by Fick's Law — and they multiply. Doubling surface area doubles rate; halving diffusion distance also doubles rate. The lungs do both at once: hundreds of millions of alveoli give a huge total area, and their walls are extremely thin, so gas exchange is fast enough to supply the whole body.",
     },
 
     {
@@ -134,7 +134,7 @@ Key points:
 - Temperature of expired air is higher (body temperature ~37°C)
 
 **Testing for CO₂ — limewater experiment:**
-Breathe through a straw into **limewater** (calcium hydroxide solution). Exhaled air turns it **milky/cloudy** much faster than inspired air, because CO₂ reacts with Ca(OH)₂ to form insoluble calcium carbonate:
+Wear eye protection and blow out gently through a straw into **limewater** (calcium hydroxide solution). Never suck: limewater is an irritant and must not be swallowed. Exhaled air turns it **milky/cloudy** much faster than inspired air, because CO₂ reacts with Ca(OH)₂ to form insoluble calcium carbonate:
 
 Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l)
 
@@ -159,7 +159,7 @@ A control flask with inspired (atmospheric) air bubbled through it should show l
 
     {
       heading: "Aerobic Respiration",
-      body: `**Aerobic respiration** is the complete oxidation of glucose using oxygen, releasing a large amount of energy as ATP.
+      body: `**Aerobic respiration** is the complete oxidation of glucose using oxygen, releasing a large amount of energy, some of which is used to make ATP (the rest is given out as heat).
 
 **Word equation:**
 glucose + oxygen → carbon dioxide + water (+ energy)
@@ -167,7 +167,7 @@ glucose + oxygen → carbon dioxide + water (+ energy)
 **Symbol equation (balanced):**
 C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O
 
-This reaction takes place mainly in the **mitochondria** (the cristae of the inner mitochondrial membrane) and releases approximately **2870 kJ per mole** of glucose.
+This reaction takes place mainly in the **mitochondria** (most of the ATP is made on the cristae, the folds of the inner membrane) and releases approximately **2870 kJ per mole** of glucose.
 
 Energy released is used for:
 - **Muscle contraction** (movement)
@@ -178,13 +178,13 @@ Energy released is used for:
 
 Aerobic respiration is far more efficient than anaerobic respiration — it fully oxidises glucose to CO₂ and water, releasing much more energy per glucose molecule.`,
       keyPoints: [
-        "Word equation: glucose + oxygen → carbon dioxide + water (+ energy released as ATP).",
+        "Word equation: glucose + oxygen → carbon dioxide + water (energy is released and used to make ATP).",
         "Symbol equation: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
         "Occurs in mitochondria; releases ~2870 kJ mol⁻¹ of glucose.",
         "Energy is used for muscle contraction, active transport, growth, synthesis, thermoregulation.",
         "Aerobic respiration releases far more energy per glucose than anaerobic.",
       ],
-      whyItWorks: "Complete combustion of glucose fully breaks all C–H and C–C bonds, transferring electrons through the electron transport chain to oxygen (the terminal electron acceptor). Each step releases energy in small, manageable packets as ATP, rather than all at once as heat. The mitochondrial cristae maximise surface area for these ATP-synthesising enzymes.",
+      whyItWorks: "Complete oxidation of glucose breaks all its C–H and C–C bonds, transferring electrons through the electron transport chain to oxygen (the terminal electron acceptor). The energy is released in small, manageable steps and used to make ATP, rather than all at once as heat. The mitochondrial cristae maximise surface area for these ATP-synthesising enzymes.",
     },
 
     {
@@ -197,7 +197,7 @@ glucose → lactic acid (+ small amount of energy)
 
 This occurs during intense exercise when the cardiovascular system cannot deliver oxygen fast enough. Lactic acid accumulates in muscles, causing fatigue and the characteristic burning sensation. When exercise stops, oxygen is used to convert lactic acid back to glucose (in the liver) or to oxidise it directly. The extra oxygen needed for this recovery is called the **oxygen debt** (excess post-exercise oxygen consumption, EPOC).
 
-**In yeast (and other microorganisms) — fermentation:**
+**In yeast and in plant cells — fermentation:**
 
 glucose → ethanol + carbon dioxide (+ small amount of energy)
 
@@ -210,7 +210,7 @@ This process, called **fermentation**, is exploited commercially:
 
 **Comparison summary:**
 
-| Feature | Aerobic | Anaerobic (human) | Anaerobic (yeast) |
+| Feature | Aerobic | Anaerobic (human) | Anaerobic (yeast and plants) |
 |---|---|---|---|
 | Oxygen needed | Yes | No | No |
 | Products | CO₂ + H₂O | Lactic acid | Ethanol + CO₂ |
@@ -248,7 +248,7 @@ This process, called **fermentation**, is exploited commercially:
 - **In bright light:** photosynthesis is much faster than respiration. The leaf has a **net uptake of CO₂** and a **net release of O₂**.
 - **At the compensation point** (dim light): the rate of photosynthesis exactly equals the rate of respiration. The CO₂ made by respiration is all used by photosynthesis, so there is **no net gas exchange** with the air.
 
-> **Common trap:** never write "plants respire at night and photosynthesise in the day." Respiration is continuous; it is the *net* exchange that flips, because photosynthesis only happens in the light.
+**Common trap:** never write "plants respire at night and photosynthesise in the day." Respiration is continuous; it is the *net* exchange that flips, because photosynthesis only happens in the light.
 
 **The hydrogencarbonate-indicator practical:**
 Hydrogencarbonate indicator changes colour with dissolved CO₂ — **purple** at low CO₂ (more alkaline), **orange-red** at atmospheric CO₂, and **yellow** at high CO₂ (more acidic, because CO₂ forms a weak acid in water). Seal pondweed in tubes with the indicator at different light levels:
@@ -261,7 +261,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
       diagrams: [
         {
           caption: "Net leaf gas exchange in the dark, at the compensation point, and in bright light",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Three leaf diagrams comparing net gas exchange in darkness, at the compensation point, and in bright light"><rect width="320" height="200" fill="#0f172a"/><text x="8" y="20" fill="#94a3b8" font-size="11" font-family="sans-serif" font-weight="bold">DARK</text><ellipse cx="55" cy="90" rx="38" ry="52" fill="#14532d" stroke="#34d399" stroke-width="1.5"/><line x1="6" y1="78" x2="20" y2="80" stroke="#34d399" stroke-width="1.5" marker-end="url(#gin)"/><text x="2" y="70" fill="#34d399" font-size="8" font-family="sans-serif">O2 in</text><line x1="20" y1="103" x2="6" y2="105" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#gout)"/><text x="0" y="120" fill="#fbbf24" font-size="8" font-family="sans-serif">CO2 out</text><text x="22" y="160" fill="#b7bce0" font-size="7" font-family="sans-serif">respiration only</text><text x="110" y="20" fill="#94a3b8" font-size="10" font-family="sans-serif" font-weight="bold">COMP. POINT</text><ellipse cx="160" cy="90" rx="38" ry="52" fill="#1e3a2f" stroke="#a3a3a3" stroke-width="1.5"/><line x1="125" y1="90" x2="113" y2="90" stroke="#a3a3a3" stroke-width="1.5"/><text x="118" y="82" fill="#a3a3a3" font-size="8" font-family="sans-serif">no net</text><text x="135" y="160" fill="#b7bce0" font-size="7" font-family="sans-serif">PS rate = resp rate</text><text x="222" y="20" fill="#fde047" font-size="11" font-family="sans-serif" font-weight="bold">BRIGHT</text><ellipse cx="262" cy="90" rx="38" ry="52" fill="#166534" stroke="#4ade80" stroke-width="1.5"/><line x1="215" y1="78" x2="227" y2="80" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#gout2)"/><text x="208" y="70" fill="#fbbf24" font-size="8" font-family="sans-serif">CO2 in</text><line x1="227" y1="103" x2="215" y2="105" stroke="#34d399" stroke-width="1.5" marker-end="url(#gin2)"/><text x="206" y="120" fill="#34d399" font-size="8" font-family="sans-serif">O2 out</text><text x="226" y="160" fill="#b7bce0" font-size="7" font-family="sans-serif">PS &gt; respiration</text><defs><marker id="gin" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="gout" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker><marker id="gin2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="gout2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs></svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" role="img" aria-label="Three leaf diagrams of net gas exchange. In the dark oxygen goes in and carbon dioxide comes out. At the compensation point there is no net exchange. In bright light carbon dioxide goes in and oxygen comes out"><rect width="320" height="170" fill="#0f172a"/><line x1="107" y1="8" x2="107" y2="162" stroke="#334155" stroke-width="1" stroke-dasharray="5,4"/><line x1="213" y1="8" x2="213" y2="162" stroke="#334155" stroke-width="1" stroke-dasharray="5,4"/><text x="53" y="20" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="sans-serif" font-weight="bold">DARK</text><ellipse cx="70" cy="84" rx="28" ry="48" fill="#14532d" stroke="#34d399" stroke-width="1.5"/><text x="4" y="62" fill="#34d399" font-size="8.5" font-family="sans-serif">O₂ in</text><line x1="8" y1="70" x2="52" y2="70" stroke="#34d399" stroke-width="2" marker-end="url(#gin)"/><line x1="52" y1="98" x2="8" y2="98" stroke="#fbbf24" stroke-width="2" marker-end="url(#gout)"/><text x="4" y="113" fill="#fbbf24" font-size="8.5" font-family="sans-serif">CO₂ out</text><text x="53" y="152" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">respiration only</text><text x="160" y="14" text-anchor="middle" fill="#cbd5e1" font-size="9" font-family="sans-serif" font-weight="bold">COMPENSATION</text><text x="160" y="25" text-anchor="middle" fill="#cbd5e1" font-size="9" font-family="sans-serif" font-weight="bold">POINT (dim light)</text><ellipse cx="160" cy="84" rx="28" ry="48" fill="#1e3a2f" stroke="#a3a3a3" stroke-width="1.5"/><text x="160" y="82" text-anchor="middle" fill="#e2e8f0" font-size="8.5" font-family="sans-serif">no net</text><text x="160" y="93" text-anchor="middle" fill="#e2e8f0" font-size="8.5" font-family="sans-serif">exchange</text><text x="160" y="147" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">photosynthesis</text><text x="160" y="157" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">= respiration</text><text x="267" y="20" text-anchor="middle" fill="#fde047" font-size="10" font-family="sans-serif" font-weight="bold">BRIGHT LIGHT</text><ellipse cx="284" cy="84" rx="28" ry="48" fill="#166534" stroke="#4ade80" stroke-width="1.5"/><text x="218" y="62" fill="#fbbf24" font-size="8.5" font-family="sans-serif">CO₂ in</text><line x1="222" y1="70" x2="266" y2="70" stroke="#fbbf24" stroke-width="2" marker-end="url(#gout2)"/><line x1="266" y1="98" x2="222" y2="98" stroke="#34d399" stroke-width="2" marker-end="url(#gin2)"/><text x="218" y="113" fill="#34d399" font-size="8.5" font-family="sans-serif">O₂ out</text><text x="267" y="147" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">photosynthesis</text><text x="267" y="157" text-anchor="middle" fill="#b7bce0" font-size="8" font-family="sans-serif">&gt; respiration</text><defs><marker id="gin" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="gout" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker><marker id="gin2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/></marker><marker id="gout2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs></svg>',
         },
       ],
       keyPoints: [
@@ -281,18 +281,18 @@ A tube with no plant acts as a control, showing the colour change is caused by t
 
     {
       heading: "The Effects of Smoking",
-      body: `Tobacco smoke contains thousands of chemicals. Four are essential to know for the exam, each with a specific harmful effect:
+      body: `Tobacco smoke contains thousands of chemicals. Learn these four, each with its own harmful effect:
 
 | Component | Effect on the body |
 |---|---|
-| **Tar** | A sticky brown chemical that coats the airways. It **paralyses and destroys cilia**, stops mucus being cleared (→ smoker's cough, chest infections), and contains **carcinogens** that cause **lung cancer**. |
+| **Tar** | A sticky brown mixture of chemicals that coats the airways. It **paralyses and destroys cilia**, stops mucus being cleared (→ smoker's cough, chest infections), and contains **carcinogens** that cause **lung cancer**. |
 | **Nicotine** | The **addictive** drug in tobacco. It is a stimulant that **raises heart rate and blood pressure** and makes blood vessels narrower (vasoconstriction), increasing the risk of heart disease and blood clots. |
 | **Carbon monoxide (CO)** | A toxic gas that binds **very strongly** to haemoglobin (forming **carboxyhaemoglobin**), so the blood carries **less oxygen**. The heart must work harder; in pregnancy this can deprive the fetus of oxygen, leading to low birth weight. |
 | **Particulates / smoke** | Irritate the airway lining, increasing mucus production and inflammation. |
 
 **Why smokers get more chest infections:** Tar **paralyses and destroys the cilia** on the ciliated epithelial cells. Mucus (and the trapped dust and bacteria) is no longer swept up to the throat, so it collects in the airways. Smokers cough to try to clear it ("smoker's cough"). The trapped bacteria multiply and reach the lungs, causing frequent infections such as **bronchitis** (inflammation of the bronchi).
 
-**Emphysema** is the long-term destruction of the alveolar walls. Coughing and inflammation break down the delicate walls, so many small alveoli merge into a few large air sacs. Using **Fick's Law**, this drastically **reduces the total surface area** for gas exchange, so far less oxygen can diffuse into the blood. Sufferers become **breathless even at rest** and cannot exercise. Together, chronic bronchitis and emphysema are known as **COPD** (chronic obstructive pulmonary disease).
+**Emphysema** is the long-term destruction of the alveolar walls. Coughing and inflammation break down the delicate walls, so many small alveoli merge into a few large air sacs. Using **Fick's Law**, this drastically **reduces the total surface area** for gas exchange, so far less oxygen can diffuse into the blood. Sufferers can become **breathless even at rest** and find exercise very hard. Together, chronic bronchitis and emphysema are known as **COPD** (chronic obstructive pulmonary disease).
 
 **Other linked diseases:** the carcinogens in tar cause **lung cancer**; nicotine and carbon monoxide together raise the risk of **coronary heart disease**, **strokes**, and **atherosclerosis** (fatty deposits narrowing arteries).`,
       diagrams: [
@@ -361,11 +361,11 @@ A tube with no plant acts as a control, showing the colour change is caused by t
     keyTerms: [
       { term: "Alveolus", definition: "Tiny air sac at the end of bronchioles in the lungs; the site of gas exchange between air and blood." },
       { term: "Ventilation", definition: "The process of moving air into and out of the lungs by muscular action (breathing)." },
-      { term: "Tidal volume", definition: "The volume of air inhaled or exhaled in one normal breath at rest." },
+      { term: "Tidal volume", definition: "The volume of air breathed in or out in one breath (about 500 cm³ at rest; it increases during exercise)." },
       { term: "Goblet cell", definition: "Specialised epithelial cell in the airway lining that secretes mucus to trap particles and pathogens." },
       { term: "Ciliated epithelial cell", definition: "Airway cell bearing cilia that beat rhythmically to sweep mucus and trapped particles upward away from the lungs." },
       { term: "Oxygen debt", definition: "The extra oxygen consumed after exercise to metabolise the lactic acid produced during anaerobic respiration." },
-      { term: "Fermentation", definition: "Anaerobic respiration in yeast and some bacteria; glucose is converted to ethanol and carbon dioxide." },
+      { term: "Fermentation", definition: "Anaerobic respiration in microorganisms. Yeast converts glucose to ethanol and carbon dioxide; Lactobacillus bacteria convert sugar to lactic acid." },
       { term: "Aerobic respiration", definition: "The complete oxidation of glucose using oxygen, releasing a large amount of energy: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O." },
       { term: "Anaerobic respiration", definition: "The partial breakdown of glucose without oxygen, releasing a small amount of energy; produces lactic acid (in humans) or ethanol and CO₂ (in yeast)." },
       { term: "Concentration gradient", definition: "The difference in concentration of a substance across a distance; steeper gradients drive faster diffusion." },
@@ -403,7 +403,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           "Pressure rises above atmospheric, so air flows out",
         ],
         answerIndex: 1,
-        explanation: "Inspiration increases thoracic volume (diaphragm flattens, ribs rise). By Boyle's Law, pressure falls below atmospheric — air then flows from high (atmosphere) to low (lungs) pressure. ‘Pressure rises above atmospheric, so air flows in’ and ‘Pressure rises above atmospheric, so air flows out’ describe expiration; ‘Pressure falls below atmospheric, so air flows out’ has the direction wrong.",
+        explanation: "Inspiration increases thoracic volume (diaphragm flattens, ribs rise). By Boyle's Law, pressure falls below atmospheric — air then flows from high (atmosphere) to low (lungs) pressure. ‘Pressure rises above atmospheric, so air flows out’ describes expiration. The other two are impossible, because they have air moving from low pressure to high pressure.",
         guideRef: "Ventilation — Breathing In and Out",
         difficulty: "core",
         hints: [
@@ -464,13 +464,13 @@ A tube with no plant acts as a control, showing the colour change is caused by t
         id: "bio-gas-respiration-mcq-q06",
         question: "A runner finishes a 400 m sprint and continues to breathe rapidly for several minutes. The most accurate explanation is:",
         options: [
-          "The runner needs extra O₂ to produce more glucose",
+          "The extra O₂ is converted into glucose to refuel the muscles",
           "Extra O₂ is needed to oxidise lactic acid accumulated during the sprint",
           "The runner is inhaling extra nitrogen to dilute CO₂",
           "Aerobic respiration stops after exercise, so O₂ is stored in muscles",
         ],
         answerIndex: 1,
-        explanation: "During sprinting, insufficient O₂ leads to anaerobic respiration and lactic acid buildup. After the sprint, excess oxygen is consumed to break down (oxidise or reconvert) lactic acid — this is oxygen debt. Glucose is not produced from O₂ (that is photosynthesis). Nitrogen has no metabolic role. Aerobic respiration continues after exercise.",
+        explanation: "During sprinting, insufficient O₂ leads to anaerobic respiration and lactic acid buildup. After the sprint, extra oxygen is used to break down (oxidise or reconvert) the lactic acid — this is oxygen debt. Oxygen itself is never turned into glucose: plants make glucose from CO₂ and water. Nitrogen has no metabolic role. Aerobic respiration continues after exercise.",
         guideRef: "Anaerobic Respiration — Humans & Yeast",
         difficulty: "core",
         hints: [
@@ -509,16 +509,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
         question: "Compare aerobic respiration and anaerobic respiration in humans. For each, state: (a) whether oxygen is required; (b) the products; (c) the relative energy yield; (d) where in the cell it occurs. (6 marks)",
         marks: 6,
         modelAnswer: "Aerobic respiration requires oxygen. It produces carbon dioxide and water. It releases a large amount of energy (approximately 2870 kJ per mole of glucose). It occurs mainly in the mitochondria.\n\nAnaerobic respiration in humans does not require oxygen. It produces lactic acid. It releases only a small amount of energy. It occurs in the cytoplasm.\n\nAerobic respiration is therefore far more efficient in terms of energy yield per glucose molecule.",
-        markScheme: [
-          "Aerobic: requires oxygen",
-          "Aerobic: products are carbon dioxide and water",
-          "Aerobic: high / large energy yield",
-          "Aerobic: occurs in mitochondria",
-          "Anaerobic (human): no oxygen required",
-          "Anaerobic (human): product is lactic acid",
-          "Anaerobic (human): low / small energy yield",
-          "Anaerobic (human): occurs in cytoplasm",
-        ],
+        markScheme: ["(a) Aerobic respiration needs oxygen; anaerobic respiration does not","(b) Aerobic products: carbon dioxide and water","(b) Anaerobic product (human): lactic acid","(c) Aerobic releases much more energy per glucose molecule than anaerobic","(d) Aerobic: in the mitochondria","(d) Anaerobic: in the cytoplasm"],
         commonError: "Students often say anaerobic respiration produces 'CO₂ and water' — this is wrong for human muscle cells. CO₂ and ethanol is the yeast product, not the human product.",
         guideRef: "Anaerobic Respiration — Humans & Yeast",
         difficulty: "core",
@@ -533,17 +524,9 @@ A tube with no plant acts as a control, showing the colour change is caused by t
         id: "bio-gas-respiration-qa-q03",
         question: "A student measures the breathing rate and tidal volume of a person at rest, after 5 minutes of moderate exercise, and after 10 minutes of intense exercise. The results are shown below:\n\nAt rest: 14 breaths/min, 500 cm³/breath\nAfter moderate exercise: 22 breaths/min, 800 cm³/breath\nAfter intense exercise: 38 breaths/min, 1600 cm³/breath\n\n(a) Calculate the total volume of air breathed per minute at rest and after intense exercise. Show your working. (2 marks)\n(b) Explain why both rate AND depth of breathing increase during intense exercise. (3 marks)\n(c) State one reason why it is important that depth (tidal volume) increases, not just rate. (1 mark)",
         marks: 6,
-        modelAnswer: "(a) At rest: 14 × 500 = 7000 cm³/min (7 dm³/min). After intense exercise: 38 × 1600 = 60 800 cm³/min (60.8 dm³/min).\n\n(b) During intense exercise, muscles respire aerobically at a faster rate, producing much more CO₂. This CO₂ dissolves in the blood plasma, forming carbonic acid, which lowers blood pH. Chemoreceptors in the brain (medulla oblongata) and aortic/carotid bodies detect this drop in pH (rise in CO₂). They send nerve signals to the intercostal muscles and diaphragm to contract more frequently (increasing rate) and more forcefully (increasing depth/tidal volume). This removes excess CO₂ and delivers more O₂ to the respiring muscles.\n\n(c) Increasing tidal volume ensures that fresh air reaches deep into the alveoli (rather than just ventilating the dead space of the trachea and bronchi), making gas exchange more efficient.",
-        markScheme: [
-          "At rest: 14 × 500 = 7000 cm³ min⁻¹ (correctly calculated)",
-          "Intense exercise: 38 × 1600 = 60 800 cm³ min⁻¹ (correctly calculated)",
-          "Muscles produce more CO₂ during intense exercise",
-          "CO₂ dissolves in blood / lowers blood pH",
-          "Chemoreceptors detect rise in CO₂ / fall in pH",
-          "Nerve signals increase rate and depth of contraction of breathing muscles",
-          "Increased tidal volume ventilates alveoli / not just dead space",
-        ],
-        commonError: "Students often say 'more O₂ is needed so breathing increases' — while true, the primary trigger is rising CO₂/falling pH, not falling O₂. Chemoreceptors are primarily CO₂-sensitive.",
+        modelAnswer: "(a) At rest: 14 × 500 = 7000 cm³/min (7 dm³/min). After intense exercise: 38 × 1600 = 60 800 cm³/min (60.8 dm³/min).\n\n(b) During intense exercise, muscles respire aerobically at a faster rate, producing much more CO₂. This CO₂ dissolves in the blood plasma, forming carbonic acid, which lowers blood pH. Chemoreceptors in the brain (medulla oblongata) and aortic/carotid bodies detect this drop in pH (rise in CO₂). The brain then sends nerve impulses to the intercostal muscles and diaphragm, which contract more frequently (increasing rate) and more forcefully (increasing depth/tidal volume). This removes excess CO₂ and delivers more O₂ to the respiring muscles.\n\n(c) Increasing tidal volume ensures that fresh air reaches deep into the alveoli (rather than just ventilating the dead space of the trachea and bronchi), making gas exchange more efficient.",
+        markScheme: ["(a) At rest: 14 × 500 = 7000 cm³ min⁻¹ (or 7 dm³ min⁻¹)","(a) Intense exercise: 38 × 1600 = 60 800 cm³ min⁻¹ (or 60.8 dm³ min⁻¹)","(b) Muscles respire faster / need more energy to contract","(b) So they need more O₂, or they produce more CO₂ (which lowers blood pH)","(b) Faster, deeper breathing takes in more O₂ or removes more CO₂; OR receptors detect the CO₂ / low pH and nerve impulses make the breathing muscles contract faster and harder","(c) More fresh air reaches the alveoli in each breath / less of it only fills the trachea and bronchi (dead space)"],
+        commonError: "Saying breathing speeds up because the blood runs low on oxygen. 'The muscles need more oxygen' is correct and earns a mark, but the main trigger is the rise in CO₂ (fall in blood pH), not low oxygen.",
         guideRef: "Inspired vs Expired Air & Experimental Tests",
         difficulty: "challenge",
         hints: [
@@ -714,7 +697,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 1,
             explanation: "Cilia normally sweep mucus (with trapped bacteria and particles) up and out of the airways. If cilia are damaged, mucus accumulates and pathogens are not removed, so they multiply and reach the lungs, causing infection. Cilia do not affect O₂ diffusion, the diaphragm, or cartilage.",
-            guideRef: "The Human Breathing System",
+            guideRef: "The Effects of Smoking",
             difficulty: "challenge",
             hints: [
               "What job do cilia normally do with the mucus layer?",
@@ -860,7 +843,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           },
           {
             id: "bio-gas-respiration-bm2-08",
-            question: "Hydrogencarbonate indicator is orange-red in equilibrium with atmospheric air. After a respiring organism is sealed in a tube with the indicator for 30 minutes, the colour most likely changes to:",
+            question: "Hydrogencarbonate indicator is orange-red in equilibrium with atmospheric air. After a small respiring animal is sealed in a tube with the indicator for 30 minutes, the colour most likely changes to:",
             options: [
               "Purple (more alkaline)",
               "Yellow (more acidic)",
@@ -869,7 +852,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 1,
             explanation: "Respiration releases CO₂, which dissolves to form a weak acid (carbonic acid), lowering the pH. Hydrogencarbonate indicator turns from orange-red toward yellow as CO₂ increases (more acidic). It turns purple/magenta only when CO₂ is removed (more alkaline), e.g. by active photosynthesis.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "Respiration produces carbon dioxide.",
@@ -1055,7 +1038,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           },
           {
             id: "bio-gas-respiration-bm3-09",
-            question: "One mole of glucose releases about 2870 kJ when respired aerobically but only about 150 kJ when respired anaerobically by yeast. Approximately what percentage of the aerobic energy yield is released anaerobically?",
+            question: "One mole of glucose releases about 2870 kJ when respired aerobically but only about 150 kJ when respired anaerobically by human muscle. Approximately what percentage of the aerobic energy yield is released anaerobically?",
             options: ["About 0.5%", "About 5%", "About 20%", "About 50%"],
             answerIndex: 1,
             explanation: "Percentage = (150 / 2870) × 100 ≈ 5.2%, i.e. about 5%. This shows anaerobic respiration releases only a small fraction of the energy available, because glucose is only partially broken down.",
@@ -1071,7 +1054,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           },
           {
             id: "bio-gas-respiration-bm3-10",
-            question: "Aerobic respiration of one glucose molecule makes 6 CO₂, while anaerobic fermentation of one glucose makes only 2 CO₂. A sealed flask of respiring yeast switches from aerobic to anaerobic respiration when the oxygen runs out. For the SAME number of glucose molecules used after the switch, the volume of CO₂ produced per second will:",
+            question: "Aerobic respiration of one glucose molecule makes 6 CO₂, while anaerobic fermentation of one glucose makes only 2 CO₂. A sealed flask of respiring yeast switches from aerobic to anaerobic respiration when the oxygen runs out. If the yeast went on using glucose at the SAME rate after the switch, the volume of CO₂ produced per second would:",
             options: [
               "Stay exactly the same, because glucose is the same",
               "Fall, because each glucose now yields fewer CO₂ molecules",
@@ -1079,7 +1062,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Stop completely, because no oxygen means no CO₂",
             ],
             answerIndex: 1,
-            explanation: "Per glucose, aerobic respiration gives 6 CO₂ but fermentation gives only 2 CO₂. So for the same number of glucose molecules consumed, the CO₂ yield drops to one third. CO₂ is still produced (so it does not stop), but per glucose the amount is lower. (Reaction speed can differ separately, but per-glucose CO₂ definitely falls.)",
+            explanation: "Per glucose, aerobic respiration gives 6 CO₂ but fermentation gives only 2 CO₂. So if the same number of glucose molecules is used each second, the CO₂ made each second drops to one third. CO₂ is still produced (so it does not stop). In real life yeast uses glucose faster once the oxygen has gone, which is why the question fixes the rate.",
             guideRef: "Anaerobic Respiration — Humans & Yeast",
             difficulty: "challenge",
             hints: [
@@ -1117,7 +1100,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "The oxygen stored in muscles before exercise",
               "The extra oxygen needed after exercise to break down lactic acid",
               "The oxygen lost in expired air during exercise",
-              "The oxygen used to make glucose after exercise",
+              "The oxygen used up by the muscles during exercise",
             ],
             answerIndex: 1,
             explanation: "Oxygen debt is the extra oxygen consumed after exercise to oxidise (or reconvert) the lactic acid that built up during anaerobic respiration. It is why breathing stays elevated for a while after exercise stops.",
@@ -1169,7 +1152,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 1,
             explanation: "Gases diffuse in and out of the leaf through stomata, small pores controlled by guard cells, usually most numerous on the lower epidermis. The waxy cuticle is largely impermeable; xylem carries water, not gases for exchange.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "core",
             hints: [
               "Which structures are pores in the leaf surface?",
@@ -1188,7 +1171,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 1,
             explanation: "In bright light, the rate of photosynthesis exceeds the rate of respiration, so the leaf produces more O₂ (and uses more CO₂) than respiration consumes/produces — giving a NET release of O₂. Respiration still occurs continuously; it does not stop in the light.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "core",
             hints: [
               "Does respiration ever stop in living cells?",
@@ -1207,7 +1190,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 1,
             explanation: "At the compensation point, the rate of photosynthesis exactly equals the rate of respiration, so the CO₂ produced by respiration is exactly used by photosynthesis — net CO₂ exchange is zero. In darkness only respiration occurs (net release of CO₂); in bright light photosynthesis dominates (net uptake of CO₂).",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "Net exchange is zero when two opposing rates are equal.",
@@ -1227,7 +1210,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 0,
             explanation: "Purple indicates lower CO₂ (more alkaline): in the light, photosynthesis exceeds respiration, so there is net CO₂ uptake. Yellow indicates higher CO₂ (more acidic): in the dark, only respiration occurs, releasing CO₂, so there is net CO₂ release.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "Recall: hydrogencarbonate indicator goes purple when CO₂ falls, yellow when CO₂ rises.",
@@ -1267,7 +1250,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             ],
             answerIndex: 1,
             explanation: "Photosynthesis makes 4 units O₂; respiration uses 6 units O₂. Net = 4 produced − 6 used = −2, i.e. the cell takes in 2 units of O₂ per minute (net uptake) from outside. In dim light, respiration outpaces photosynthesis, so the cell behaves like a net oxygen consumer.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "Net O₂ = O₂ produced by photosynthesis − O₂ used by respiration.",
@@ -1360,7 +1343,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             id: "bio-gas-respiration-bq1-05",
             question: "A model of the chest uses a bell jar with a rubber sheet stretched across the bottom, a Y-shaped glass tube through the top, and two balloons attached to the tube inside the jar. (a) State which body structure each part represents: the bell jar, the rubber sheet, and the balloons. (3 marks) (b) Describe what happens to the balloons when the rubber sheet is pulled down, and explain why. (3 marks) (c) Suggest ONE way in which this model is NOT an accurate representation of real breathing. (1 mark)",
             marks: 7,
-            modelAnswer: "(a) The bell jar represents the thorax / ribcage (the chest cavity wall). The rubber sheet represents the diaphragm. The balloons represent the lungs. (b) When the rubber sheet is pulled down, the volume inside the bell jar increases, so the pressure inside falls below atmospheric. Air rushes in through the glass tube and inflates the balloons (the balloons get bigger). This models inspiration. (c) Any one: the bell jar is rigid whereas the real ribcage moves (the model has no intercostal muscles / rib movement); the rubber sheet is pulled by hand rather than by muscle contraction; the balloons have thick walls unlike thin alveoli; there is no real gas exchange in the model.",
+            modelAnswer: "(a) The bell jar represents the thorax / ribcage (the chest cavity wall). The rubber sheet represents the diaphragm. The balloons represent the lungs. (b) When the rubber sheet is pulled down, the volume inside the bell jar increases, so the pressure inside falls below atmospheric. Air rushes in through the glass tube and inflates the balloons (the balloons get bigger). This models inspiration. (c) Any one: the bell jar is rigid whereas the real ribcage moves (the model has no ribs or intercostal muscles); there are no pleural membranes or fluid, so the balloons do not touch the sides of the jar; the rubber sheet is pulled by hand rather than by muscle contraction.",
             markScheme: [
               "(a) Bell jar = thorax / ribcage / chest cavity wall",
               "(a) Rubber sheet = diaphragm",
@@ -1368,7 +1351,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "(b) Volume inside the bell jar increases",
               "(b) Pressure inside falls below atmospheric pressure",
               "(b) Air rushes in through the tube and inflates the balloons (models inspiration)",
-              "(c) Any valid limitation: rigid jar / no rib movement / no intercostal muscles / pulled by hand / thick balloon walls / no real gas exchange",
+              "(c) Any valid limitation: rigid jar / no ribs or rib movement / no intercostal muscles / no pleural membranes or fluid / sheet pulled by hand (not: no alveoli, blood or gas exchange)",
             ],
             commonError: "Saying the balloons inflate because the rubber sheet 'pushes air in' — pulling the sheet DOWN lowers the pressure inside, and atmospheric pressure pushes air in.",
             guideRef: "Ventilation — Breathing In and Out",
@@ -1377,7 +1360,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Match each part to the body structure with the same role.",
               "Pulling the sheet down is like the diaphragm contracting — what does that do to volume?",
               "Volume up → pressure down → air moves which way?",
-              "For the limitation: think what the model leaves out (ribs, muscles, real gas exchange).",
+              "For the limitation: what moves in a real chest that cannot move in the model?",
             ],
           },
           {
@@ -1392,7 +1375,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Pathogens multiply / reach lungs → infections (e.g. bronchitis)",
             ],
             commonError: "Saying smoking 'stops oxygen reaching the lungs' — the link to infection is through damaged cilia and uncleared mucus, not blocked oxygen.",
-            guideRef: "The Human Breathing System",
+            guideRef: "The Effects of Smoking",
             difficulty: "core",
             hints: [
               "Which airway structure is damaged by smoke?",
@@ -1412,7 +1395,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Total air per minute = rate × tidal volume, so rate alone underestimates the increase",
             ],
             commonError: "Confusing tidal volume (one breath) with minute ventilation (one minute) — they are different quantities.",
-            guideRef: "Ventilation — Breathing In and Out",
+            guideRef: "Inspired vs Expired Air & Experimental Tests",
             difficulty: "core",
             hints: [
               "Tidal volume is about a single breath.",
@@ -1473,7 +1456,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Percentage increase = (8640 / 5760) × 100 = 150%",
             ],
             commonError: "Dividing by the recovery value instead of the original (resting) value when calculating percentage increase — always divide the change by the ORIGINAL value.",
-            guideRef: "Ventilation — Breathing In and Out",
+            guideRef: "Inspired vs Expired Air & Experimental Tests",
             difficulty: "challenge",
             hints: [
               "Minute ventilation = rate × tidal volume.",
@@ -1516,14 +1499,10 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           },
           {
             id: "bio-gas-respiration-bq2-02",
-            question: "List three adaptations of an alveolus for efficient gas exchange. (3 marks)",
+            question: "List three ways in which the alveoli are adapted for efficient gas exchange. (3 marks)",
             marks: 3,
             modelAnswer: "Any three of: a very large total surface area (about 70 m² from ~300–500 million alveoli); walls only one cell thick, giving a short diffusion distance; a moist lining so gases can dissolve; a rich blood supply (dense capillary network) that maintains a steep concentration gradient; good ventilation that constantly refreshes the air.",
-            markScheme: [
-              "Large surface area",
-              "Thin wall / one cell thick / short diffusion distance",
-              "Moist lining / rich blood supply / good ventilation (any of these for the third mark)",
-            ],
+            markScheme: ["1st adaptation: large total surface area / thin wall, one cell thick / moist lining / rich blood supply / good ventilation","2nd, different adaptation: large total surface area / thin wall, one cell thick / moist lining / rich blood supply / good ventilation","3rd, different adaptation: large total surface area / thin wall, one cell thick / moist lining / rich blood supply / good ventilation"],
             commonError: "Listing 'cilia' or 'cartilage' as alveolar adaptations — those belong to the airways, not the alveoli.",
             guideRef: "Alveoli — Adaptations for Gas Exchange",
             difficulty: "warmup",
@@ -1538,7 +1517,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Compare exhaled air with inhaled (atmospheric) air as a control",
               "Exhaled air turns limewater milky / cloudy faster or more",
               "Balanced equation: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O",
-              "Conclusion: exhaled air contains more CO₂ (from respiration)",
+              "Fair test: same volume of air / same time / same volume of limewater in both flasks (or states the conclusion: exhaled air contains more CO₂)",
             ],
             commonError: "Only describing the exhaled-air flask — without an inhaled-air control there is no valid comparison.",
             guideRef: "Inspired vs Expired Air & Experimental Tests",
@@ -1657,7 +1636,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Night: no photosynthesis, only respiration → net O₂ in / CO₂ out",
             ],
             commonError: "Stating that the leaf 'only respires at night and only photosynthesises in the day' — respiration happens continuously; it is the NET exchange that changes.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "core",
             hints: [
               "Which cells control the stomatal pores?",
@@ -1680,7 +1659,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "No net change in CO₂ / compensation point",
             ],
             commonError: "Forgetting that respiration continues in the light — in bright light the net CO₂ change is the DIFFERENCE between photosynthesis and respiration, not photosynthesis alone.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "Purple = low CO₂, yellow = high CO₂.",
@@ -1763,8 +1742,8 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             modelAnswer: "In human muscle, anaerobic respiration produces lactic acid (glucose → lactic acid). In yeast, anaerobic respiration (fermentation) produces ethanol and carbon dioxide (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂). A commercial use of the yeast process is brewing (making beer or wine, where ethanol is the desired product) or baking (where the CO₂ makes bread dough rise).",
             markScheme: [
               "Human muscle product: lactic acid",
-              "Yeast products: ethanol and carbon dioxide",
-              "Yeast equation C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (or word equation)",
+              "Yeast makes ethanol",
+              "Yeast makes carbon dioxide",
               "Commercial use: brewing / baking / biofuel (any one)",
             ],
             commonError: "Saying human muscle produces 'ethanol and CO₂' — that is the yeast product; human muscle makes lactic acid.",
@@ -1826,8 +1805,8 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "(a) Germinating peas respire aerobically and use up oxygen",
               "(a) Carbon dioxide produced is absorbed by the chemical / not replaced",
               "(a) Volume and pressure of gas in the flask decrease, drawing the drop toward the flask",
-              "(b) Controlled variable 1: temperature / mass or number of peas",
-              "(b) Controlled variable 2: volume of flask or apparatus / time allowed / same species or stage of germination",
+              "(b) First controlled variable: temperature / mass or number of peas / volume of the apparatus / time / same species or stage of germination",
+              "(b) A second, different one: temperature / mass or number of peas / volume of the apparatus / time / same species or stage of germination",
               "(c) Control: dead or boiled peas / glass beads of the same volume (drop should not move)",
             ],
             commonError: "Forgetting the role of the CO₂ absorber — without it, the CO₂ released would replace the oxygen used and the drop would not move.",
@@ -1844,14 +1823,14 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             id: "bio-gas-respiration-bq3-07",
             question: "Yeast is mixed with glucose solution in a flask and sealed under a layer of oil. Carbon dioxide is collected over 20 minutes. (a) Explain the purpose of the layer of oil. (2 marks) (b) Write the balanced symbol equation for the reaction occurring. (1 mark) (c) The flask produces 30 cm³ of CO₂ in 20 minutes. Calculate the mean rate of CO₂ production in cm³ per minute. (1 mark)",
             marks: 4,
-            modelAnswer: "(a) The layer of oil seals the surface of the liquid and prevents air (oxygen) from reaching the yeast. This keeps the conditions anaerobic, so the yeast carries out fermentation (rather than aerobic respiration), producing ethanol and CO₂. (b) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. (c) Mean rate = 30 cm³ ÷ 20 min = 1.5 cm³ min⁻¹.",
+            modelAnswer: "(a) The layer of oil seals the surface of the liquid and stops the oxygen in the air from reaching the yeast. This keeps the conditions anaerobic, so the yeast carries out fermentation (rather than aerobic respiration), producing ethanol and CO₂. (b) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. (c) Mean rate = 30 cm³ ÷ 20 min = 1.5 cm³ min⁻¹.",
             markScheme: [
-              "Oil prevents oxygen / air reaching the yeast",
-              "Keeps conditions anaerobic → fermentation occurs",
+              "Oil stops oxygen reaching the yeast / keeps oxygen out / prevents oxygen entering",
+              "So the yeast respires anaerobically / ferments",
               "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
               "Rate = 30 ÷ 20 = 1.5 cm³ min⁻¹",
             ],
-            commonError: "Saying the oil 'keeps the yeast warm' — its purpose is to exclude oxygen and keep conditions anaerobic.",
+            commonError: "Saying the oil 'keeps the yeast warm', or only that it 'keeps air out'. Say that it keeps OXYGEN out, so conditions stay anaerobic.",
             guideRef: "Anaerobic Respiration — Humans & Yeast",
             difficulty: "core",
             hints: [
@@ -1878,7 +1857,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             markScheme: [
               "2870 ÷ 118 = 24.3 ≈ 24 times more",
               "Anaerobic respiration works without oxygen",
-              "Allows survival/energy release when oxygen is scarce/absent (with example)",
+              "Allows survival / energy release when oxygen is scarce or absent",
             ],
             commonError: "Saying anaerobic respiration is 'better' — it yields far less energy; its advantage is only that it works without oxygen.",
             guideRef: "Anaerobic Respiration — Humans & Yeast",
@@ -1970,12 +1949,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             question: "Explain why both the breathing rate and the heart rate increase during exercise. (4 marks)",
             marks: 4,
             modelAnswer: "During exercise the muscles respire faster and so need more oxygen and glucose and produce more carbon dioxide. Breathing rate increases so that more oxygen is taken into the blood at the lungs and more carbon dioxide is removed from the blood. Heart rate increases so that blood is pumped around the body faster, delivering the extra oxygen and glucose to the working muscles more quickly and carrying the extra carbon dioxide away to the lungs. The rise in blood carbon dioxide (and fall in pH) is detected by receptors, which trigger these increases.",
-            markScheme: [
-              "Muscles respire faster / need more oxygen / produce more CO₂",
-              "Faster breathing takes in more O₂ and removes more CO₂ at the lungs",
-              "Faster heart rate delivers O₂/glucose to muscles and removes CO₂ more quickly",
-              "Rise in CO₂ / fall in pH detected and triggers the increases",
-            ],
+            markScheme: ["Muscles respire faster / need to release more energy","So they need more oxygen (or glucose) / produce more CO₂ (or: the rise in CO₂ / fall in blood pH is detected and triggers the increases)","Faster breathing takes in more O₂ / removes more CO₂ at the lungs","Faster heart rate delivers O₂ or glucose to the muscles / carries CO₂ away more quickly"],
             commonError: "Explaining only the breathing change and not linking the heart rate to faster transport of oxygen and removal of CO₂.",
             guideRef: "Inspired vs Expired Air & Experimental Tests",
             difficulty: "core",
@@ -1990,7 +1964,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
             id: "bio-gas-respiration-bq4-03",
             question: "Describe how rising carbon dioxide levels in the blood lead to an increase in breathing rate. (3 marks)",
             marks: 3,
-            modelAnswer: "When muscles respire more during exercise, they release more carbon dioxide into the blood. The carbon dioxide dissolves in the blood plasma to form a weak acid, which lowers the blood pH. Chemoreceptors (in the brain and in the walls of major arteries) detect this rise in CO₂ / fall in pH. They send nerve impulses to the diaphragm and intercostal muscles, causing them to contract more frequently and more strongly, so the breathing rate and depth increase. This removes the excess CO₂ and restores normal blood pH.",
+            modelAnswer: "When muscles respire more during exercise, they release more carbon dioxide into the blood. The carbon dioxide dissolves in the blood plasma to form a weak acid, which lowers the blood pH. Chemoreceptors (in the brain and in the walls of major arteries) detect this rise in CO₂ / fall in pH. The brain then sends nerve impulses to the diaphragm and intercostal muscles, causing them to contract more frequently and more strongly, so the breathing rate and depth increase. This removes the excess CO₂ and restores normal blood pH.",
             markScheme: [
               "CO₂ dissolves in blood / forms acid / lowers blood pH",
               "Chemoreceptors detect the rise in CO₂ / fall in pH",
@@ -2051,7 +2025,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Higher ventilation supplies O₂ and removes CO₂ to meet demand",
             ],
             commonError: "Forgetting to multiply rate by tidal volume — minute ventilation is NOT just the breathing rate.",
-            guideRef: "Ventilation — Breathing In and Out",
+            guideRef: "Inspired vs Expired Air & Experimental Tests",
             difficulty: "core",
             hints: [
               "Minute ventilation = breathing rate × tidal volume.",
@@ -2079,10 +2053,10 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Pores are stomata",
               "Controlled by guard cells",
               "Lower surface is cooler / more shaded / less direct sunlight",
-              "Reduces water loss / transpiration while still allowing gas exchange",
+              "So less water is lost / less transpiration",
             ],
             commonError: "Saying stomata are on the underside 'to catch more light' — light is captured by the upper surface; the lower position reduces water loss.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "core",
             hints: [
               "What are the leaf pores called and what controls them?",
@@ -2102,7 +2076,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "In bright light: photosynthesis > respiration → net uptake of CO₂",
             ],
             commonError: "Forgetting that respiration continues at all light intensities — the NET exchange is the balance between photosynthesis and respiration.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "In the dark, which process happens and what does it do to CO₂?",
@@ -2145,7 +2119,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "Limitation: bubbles vary in size / some O₂ dissolves / not pure O₂ (any one)",
             ],
             commonError: "Saying the bubbles are carbon dioxide — in the light the gas given off in excess is oxygen from photosynthesis.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "core",
             hints: [
               "In bright light, which gas does a plant produce in excess?",
@@ -2156,7 +2130,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
           },
           {
             id: "bio-gas-respiration-bq4-10",
-            question: "In an experiment, a small animal and a germinating plant are sealed together in a closed, illuminated container with sensors. Over several hours the oxygen and carbon dioxide levels stay almost constant. (a) Explain how the activities of the animal and the plant could keep these gas levels almost constant. (3 marks) (b) Predict and explain what would happen to the gas levels if the container were moved into complete darkness. (3 marks)",
+            question: "In an experiment, a small animal and a leafy green plant are sealed together in a closed, illuminated container with sensors. Over several hours the oxygen and carbon dioxide levels stay almost constant. (a) Explain how the activities of the animal and the plant could keep these gas levels almost constant. (3 marks) (b) Predict and explain what would happen to the gas levels if the container were moved into complete darkness. (3 marks)",
             marks: 6,
             modelAnswer: "(a) The animal respires, using up oxygen and releasing carbon dioxide. In the light, the plant photosynthesises, using up carbon dioxide and releasing oxygen (the plant also respires, but in bright light photosynthesis dominates). If the rate at which the plant produces oxygen and uses carbon dioxide roughly matches the rate at which the animal uses oxygen and produces carbon dioxide, then the two processes balance: oxygen and carbon dioxide are recycled between the organisms and their levels stay almost constant. (b) In complete darkness the plant can no longer photosynthesise, so it stops producing oxygen and using carbon dioxide; however, both the plant and the animal continue to respire. Therefore oxygen is used up (its level falls) and carbon dioxide is released (its level rises) by both organisms, with nothing to replace the oxygen or remove the carbon dioxide.",
             markScheme: [
@@ -2168,7 +2142,7 @@ A tube with no plant acts as a control, showing the colour change is caused by t
               "O₂ level falls and CO₂ level rises",
             ],
             commonError: "Forgetting that the plant respires too — in the dark BOTH organisms use oxygen and release carbon dioxide.",
-            guideRef: "Inspired vs Expired Air & Experimental Tests",
+            guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
             difficulty: "challenge",
             hints: [
               "What gases does the animal use and produce?",

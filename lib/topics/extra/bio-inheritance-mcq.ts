@@ -282,7 +282,7 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-inheritance-bm2-14",
     question:
-      "Meiosis consists of two consecutive divisions (meiosis I and meiosis II). Which structures are separated during each division?",
+      "Extension (beyond 4BI1): Meiosis consists of two consecutive divisions (meiosis I and meiosis II). Which structures are separated during each division?",
     options: [
       "Sister chromatids separate in meiosis I, then homologous pairs separate in meiosis II",
       "Homologous pairs separate in meiosis I, then sister chromatids separate in meiosis II",
@@ -333,7 +333,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Adult height shows a smooth, unbroken range of values with no distinct categories, because it is polygenic (controlled by many genes) and influenced by environmental factors such as nutrition. A common error is confusing height with discrete genetic traits like blood group or tongue rolling, which show discontinuous variation.",
+      "Adult height shows a smooth, unbroken range of values with no distinct categories, because it is polygenic (controlled by many genes) and influenced by environmental factors such as nutrition. A common error is confusing height with traits like blood group or tongue rolling, which fall into separate categories (discontinuous variation).",
     difficulty: "warmup",
     hints: [
       "Continuous variation can take any measurement value along a smooth scale.",
@@ -588,7 +588,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "The cross Cc × Cc produces four equally likely genotypes: CC, Cc, Cc, and cc. Because we already know the child is unaffected, cc is ruled out, leaving three equally likely outcomes (CC, Cc, Cc) of which 2 are carriers — so the probability is 2/3 (67%). A classic higher-tier trap is choosing 1/2 (50%) without excluding the cc square.",
+      "The cross Cc × Cc produces four equally likely genotypes: CC, Cc, Cc, and cc. Because we already know the child is unaffected, cc is ruled out, leaving three equally likely outcomes (CC, Cc, Cc) of which 2 are carriers — so the probability is 2/3 (67%). A classic trap is choosing 1/2 (50%) without excluding the cc square.",
     difficulty: "challenge",
     hints: [
       "Draw the Punnett square for Cc × Cc: you get CC, Cc, Cc, and cc.",
@@ -710,7 +710,7 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-inheritance-bm4-14",
     question:
-      "Why are X-linked recessive conditions such as haemophilia and red-green colour blindness far more common in males than in females?",
+      "Extension (beyond 4BI1): Why are X-linked recessive conditions such as haemophilia and red-green colour blindness far more common in males than in females?",
     options: [
       "Males inherit their X chromosome from their father, who always passes on mutated alleles",
       "The Y chromosome is much larger than the X and holds extra copies of recessive disease alleles",
@@ -752,7 +752,7 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-inheritance-bm4-16",
     question:
-      "Red-green colour blindness is X-linked recessive (X^N = normal vision, X^n = colour blind). A colour-blind man (X^n Y) and a carrier woman (X^N X^n) have children. What percentage of their DAUGHTERS are expected to be colour blind?",
+      "Extension (beyond 4BI1): Red-green colour blindness is X-linked recessive (X^N = normal vision, X^n = colour blind). A colour-blind man (X^n Y) and a carrier woman (X^N X^n) have children. What percentage of their DAUGHTERS are expected to be colour blind?",
     options: [
       "0%",
       "25%",
@@ -825,13 +825,13 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Adaptive features are inherited characteristics that increase an organism's chances of surviving and reproducing in its particular environment. A frequent misconception is calling them acquired habits, which implies traits developed during an organism's lifetime rather than inherited through genes.",
+      "Adaptive features (also called adaptations) are inherited characteristics that increase an organism's chances of surviving and reproducing in its particular environment. A frequent misconception is calling them acquired habits, which implies traits developed during an organism's lifetime rather than inherited through genes.",
     difficulty: "core",
     hints: [
       "These traits are inherited and specifically suit the organism to its environment.",
       "Eliminate terms describing laboratory genetic modification or non-inherited behaviours.",
     ],
-    strategy: "Match inherited survival traits to the exact curriculum term",
+    strategy: "Match inherited survival traits to the correct biological term",
     guideRef: "Natural Selection, Evolution and Selective Breeding",
   },
   {
@@ -1092,7 +1092,7 @@ const paper5Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm5-12",
     question:
-      "Dolly the sheep (1996) was the first mammal cloned by nuclear transfer. Which statement accurately outlines how the cloned embryo was produced?",
+      "Dolly the sheep (1996) was cloned by nuclear transfer. Which statement accurately outlines how the cloned embryo was produced?",
     options: [
       "A sperm nucleus and egg nucleus from the same sheep were sealed with DNA ligase",
       "A haploid egg was split with a restriction enzyme and cultured on sterile agar",
@@ -1143,7 +1143,7 @@ const paper5Questions: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "The major biological trade-off of cloning is very low genetic variation: because every plant has identical alleles, none may possess resistance if a new pathogen or environmental change strikes, risking loss of the entire population. Students sometimes wrongly claim clones are haploid, whereas clones retain the normal diploid chromosome set.",
+      "The major biological trade-off of cloning is very low genetic variation: because every plant has identical alleles, none may possess resistance if a new pathogen or environmental change strikes, risking loss of the entire population. Students sometimes wrongly claim clones are haploid, whereas a clone has the same number of chromosomes as its parent plant (three sets, not two, in most of the bananas we eat).",
     difficulty: "core",
     hints: [
       "If one plant is susceptible to a new fungal disease, what will be true of all its clones?",
@@ -1306,7 +1306,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-02",
     question:
-      "Which pair of processes occurring during meiosis both directly generate new genetic combinations in gametes?",
+      "Extension (beyond 4BI1): Which pair of processes occurring during meiosis both directly generate new genetic combinations in gametes?",
     options: [
       "Crossing over in prophase I and independent assortment in metaphase I",
       "DNA duplication before mitosis and cell splitting during tissue repair",
@@ -1411,7 +1411,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-07",
     question:
-      "Haemophilia is an X-linked recessive condition (X^H = normal clotting, X^h = haemophilia). An affected father (X^h Y) and a homozygous unaffected mother (X^H X^H) have children. What are the expected genotypes and phenotypes of all their children?",
+      "Extension (beyond 4BI1): Haemophilia is an X-linked recessive condition (X^H = normal clotting, X^h = haemophilia). An affected father (X^h Y) and a homozygous unaffected mother (X^H X^H) have children. What are the expected genotypes and phenotypes of all their children?",
     options: [
       "All daughters are unaffected carriers (X^H X^h), and all sons are unaffected (X^H Y)",
       "All sons have haemophilia (X^h Y), and all daughters are homozygous normal (X^H X^H)",
@@ -1432,7 +1432,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-08",
     question:
-      "When writing genotypes for X-linked traits such as colour blindness or haemophilia, why must alleles always be written attached to the X chromosome (e.g. X^H X^h and X^h Y) rather than as bare letters?",
+      "Extension (beyond 4BI1): When writing genotypes for X-linked traits such as colour blindness or haemophilia, why must alleles always be written attached to the X chromosome (e.g. X^H X^h and X^h Y) rather than as bare letters?",
     options: [
       "Bare letters are reserved exclusively for codominant blood groups and never for recessive traits",
       "Attaching alleles to the X preserves the fact that males carry only one copy while females carry two",
@@ -1453,7 +1453,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-inheritance-bm6-09",
     question:
-      "In a family pedigree showing a rare inherited disorder, nearly all affected individuals are male, and unaffected carrier females pass the condition to about half of their sons. Which inheritance pattern does this most strongly suggest?",
+      "Extension (beyond 4BI1): In a family pedigree showing a rare inherited disorder, nearly all affected individuals are male, and unaffected carrier females pass the condition to about half of their sons. Which inheritance pattern does this most strongly suggest?",
     options: [
       "Autosomal dominant inheritance",
       "Environmental continuous variation",

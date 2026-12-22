@@ -13,27 +13,27 @@ export const bioMolecules: Topic = {
   guide: [
     {
       heading: "Elements in Biological Molecules",
-      body: `All biological molecules are organic — they contain **carbon**. But different classes differ in which other elements they contain.
+      body: `Carbohydrates, lipids, proteins and DNA are all organic — they contain **carbon**. (Water is just as vital, but it contains no carbon, so it is inorganic.) The classes differ in which other elements they contain.
 
-**Carbohydrates** contain only carbon (C), hydrogen (H), and oxygen (O). The hydrogen and oxygen are always in a 2:1 ratio, just like in water — hence the name *carbo-hydrate* (watered carbon).
+**Carbohydrates** contain only carbon (C), hydrogen (H), and oxygen (O). In common carbohydrates such as glucose, sucrose and starch, the hydrogen and oxygen are in a 2:1 ratio, just like in water — hence the name *carbo-hydrate* (watered carbon).
 
 **Fats and oils (lipids)** also contain only C, H, and O. The proportions differ from carbohydrates: fats are much richer in hydrogen relative to oxygen, which is why they release more than twice as much energy per gram when respired.
 
 **Proteins** contain C, H, O, and also **nitrogen (N)**. Most proteins also contain sulfur (S), which forms bridges between protein chains that hold 3-D shape steady.
 
-A useful memory trick: "CHON" covers everything in proteins, and carbohydrates / lipids simply drop the N.`,
+A useful memory trick: "CHON" gives the four elements found in every protein (most contain sulfur too), and carbohydrates / lipids simply drop the N.`,
       keyPoints: [
         "Carbohydrates: C, H, O only (H:O ratio 2:1).",
         "Fats/lipids: C, H, O only (H-rich, O-poor compared with carbohydrates).",
         "Proteins: C, H, O, N (also commonly S).",
-        "All biological molecules are carbon-based (organic).",
+        "Carbohydrates, lipids, proteins and DNA are all carbon-based (organic); water is not.",
         "Nitrogen is the key element that distinguishes proteins from the other two classes.",
       ],
       discovery: {
         problem: "A molecule contains only carbon, hydrogen, and oxygen. Is it definitely a carbohydrate? Try to think of a reason it might not be.",
         idea: "No — fats also contain only C, H, and O. The ratio of H to O distinguishes them: carbohydrates have a 2:1 H:O ratio (like water), while fats have far more H relative to O. You need to test for the class of molecule (e.g. with food tests), not just list the elements.",
       },
-      whyItWorks: "Carbohydrates are literally 'hydrated carbons' — their empirical formula (CH₂O)ₙ shows the 2:1 H:O ratio in every unit. Fats have the same three elements but a very different arrangement, with long hydrocarbon chains that are almost all C–H bonds, making them far less oxidised and therefore more energy-dense.",
+      whyItWorks: "'Carbohydrate' means 'hydrated carbon' because simple sugars such as glucose have the general formula (CH₂O)ₙ, with the same 2:1 H:O ratio as water (there are no real water molecules inside). Joining sugars takes out H₂O, so sucrose and starch keep the 2:1 ratio. Fats have the same three elements but a very different arrangement, with long hydrocarbon chains that are almost all C–H bonds, making them far less oxidised and therefore more energy-dense.",
       strategies: ["List elements first, then consider ratios and proportions."],
     },
 
@@ -73,10 +73,10 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- Glucose 1 -->
   <rect x="10" y="70" width="80" height="40" rx="8" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="50" y="95" text-anchor="middle" font-size="12" fill="#38bdf8" font-family="sans-serif">Glucose</text>
+  <text x="50" y="88" text-anchor="middle" font-size="12" fill="#38bdf8" font-family="sans-serif">Glucose</text>
   <!-- Glucose 2 -->
   <rect x="120" y="70" width="80" height="40" rx="8" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="160" y="95" text-anchor="middle" font-size="12" fill="#38bdf8" font-family="sans-serif">Glucose</text>
+  <text x="160" y="88" text-anchor="middle" font-size="12" fill="#38bdf8" font-family="sans-serif">Glucose</text>
   <!-- Arrow -->
   <line x1="210" y1="90" x2="240" y2="90" stroke="#fbbf24" stroke-width="2" marker-end="url(#arr)"/>
   <defs>
@@ -88,18 +88,18 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
   <rect x="248" y="60" width="60" height="30" rx="6" fill="none" stroke="#34d399" stroke-width="2"/>
   <text x="278" y="80" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">Maltose</text>
   <!-- Water released -->
-  <text x="278" y="115" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">+ H2O</text>
+  <text x="278" y="115" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">+ H₂O</text>
   <text x="278" y="130" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">released</text>
   <!-- OH label on G1 -->
-  <text x="88" y="108" text-anchor="start" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH</text>
+  <text x="86" y="105" text-anchor="end" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH</text>
   <!-- H label on G2 -->
-  <text x="110" y="108" text-anchor="end" font-size="10" fill="#b7bce0" font-family="sans-serif">H–</text>
+  <text x="124" y="105" text-anchor="start" font-size="10" fill="#b7bce0" font-family="sans-serif">H–</text>
   <!-- Bond arrow between molecules -->
   <path d="M90,90 Q106,90 120,90" stroke="#a78bfa" stroke-width="1.5" fill="none" stroke-dasharray="4,2"/>
   <!-- Title -->
   <text x="160" y="20" text-anchor="middle" font-size="13" fill="#eef0ff" font-family="sans-serif" font-weight="bold">Condensation Reaction</text>
-  <text x="160" y="38" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH + H– → glycosidic bond + H2O</text>
-  <text x="160" y="175" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Hydrolysis is the reverse: add H2O to break the bond</text>
+  <text x="160" y="38" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH + H– → glycosidic bond + H₂O</text>
+  <text x="160" y="175" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Hydrolysis is the reverse: add H₂O to break the bond</text>
 </svg>`,
         },
         {
@@ -108,13 +108,13 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- Glycerol -->
   <rect x="8" y="30" width="60" height="130" rx="8" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <text x="38" y="100" text-anchor="middle" font-size="11" fill="#a78bfa" font-family="sans-serif">Glycerol</text>
+  <text x="38" y="45" text-anchor="middle" font-size="11" fill="#a78bfa" font-family="sans-serif">Glycerol</text>
   <!-- Three OH groups -->
   <text x="38" y="58" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH</text>
   <text x="38" y="100" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH</text>
   <text x="38" y="142" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">–OH</text>
   <!-- Plus -->
-  <text x="78" y="100" font-size="18" fill="#fbbf24" font-family="sans-serif">+</text>
+  <text x="74" y="101" font-size="18" fill="#fbbf24" font-family="sans-serif">+</text>
   <!-- Fatty acids -->
   <rect x="90" y="30" width="80" height="30" rx="6" fill="none" stroke="#38bdf8" stroke-width="2"/>
   <text x="130" y="50" text-anchor="middle" font-size="10" fill="#38bdf8" font-family="sans-serif">Fatty acid 1</text>
@@ -134,7 +134,7 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
   <text x="245" y="85" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">Triglyceride</text>
   <text x="245" y="102" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">(fat / oil)</text>
   <!-- Water -->
-  <text x="245" y="148" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">+ 3 H2O</text>
+  <text x="245" y="148" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">+ 3 H₂O</text>
   <!-- Title -->
   <text x="160" y="18" text-anchor="middle" font-size="12" fill="#eef0ff" font-family="sans-serif" font-weight="bold">Triglyceride Formation</text>
   <text x="160" y="185" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Three ester bonds formed; three water molecules released</text>
@@ -143,7 +143,7 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
       ],
       discovery: {
         problem: "Cellulose and starch are both made from glucose — exactly the same monomer. Yet starch is digestible by humans and cellulose is not. What could possibly cause such a big difference in function from the same building block?",
-        idea: "The difference is the *type* of glycosidic bond. In starch, glucose units are joined by alpha (α) glycosidic bonds, creating a helical or branched shape that our digestive enzymes (amylase) can recognise and break. In cellulose, the bonds are beta (β) glycosidic bonds, producing straight, rigid chains that pack into tough fibres. Humans lack the enzyme (cellulase) to break β bonds, so cellulose passes through as dietary fibre.",
+        idea: "The difference is the *type* of glycosidic bond. In starch, glucose units are joined by alpha (α) glycosidic bonds, creating a helical or branched shape that our digestive enzymes (amylase) can recognise and break. In cellulose, the bonds are beta (β) glycosidic bonds, producing straight, rigid chains that pack into tough fibres. Humans lack the enzyme (cellulase) that breaks the β bonds in cellulose, so it passes through as dietary fibre.",
       },
       whyItWorks: "The alpha versus beta distinction changes the geometry of every junction in the chain. In the alpha form, the chain curls into a helix (compact, amylase-accessible). In the beta form, alternating glucose flips 180°, straightening the chain. Thousands of straight chains line up and form hydrogen bonds between chains, creating the strength of plant cell walls.",
       thinkDeeper: "Glycogen is more branched than starch. Why might an animal benefit from a more branched energy store than a plant? Think about the speed of glucose release when bursting into activity.",
@@ -161,7 +161,7 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
 - **High latent heat of vaporisation**: Evaporating water (sweating, transpiration) removes a large amount of heat, providing effective cooling.
 - **Cohesion**: Hydrogen bonds between water molecules allow continuous water columns to be pulled up through xylem in plants (transpiration stream).
 - **Reactant**: Water is consumed in hydrolysis reactions (digestion) and produced in condensation reactions.
-- **Habitat**: Many organisms live in or on water; its maximum density at 4 °C means ice floats, insulating aquatic life in winter.`,
+- **Habitat**: Many organisms live in or on water. Ice is less dense than liquid water, so it floats and insulates the aquatic life below in winter (liquid water is densest at 4 °C, so the deepest water stays at about 4 °C).`,
       keyPoints: [
         "Water is a polar molecule, enabling hydrogen bonding and its special properties.",
         "Water is the universal biological solvent — metabolic reactions occur in aqueous solution.",
@@ -178,7 +178,7 @@ Starch and glycogen are **branched or coiled** so they are compact and insoluble
       body: `DNA (deoxyribonucleic acid) is the molecule that carries genetic information. Like proteins and polysaccharides, it is a **polymer** built from small repeating subunits called **nucleotides**.
 
 **The subunit: a nucleotide**
-Each nucleotide is made of three parts joined together: a **sugar** (deoxyribose), a **phosphate** group, and one of four **bases**. The four bases are **adenine (A)**, **thymine (T)**, **cytosine (C)**, and **guanine (G)**. Because DNA contains nitrogen-rich bases, it contains the elements C, H, O, N, and P (phosphorus).
+Each nucleotide is made of three parts joined together: a **sugar** (deoxyribose), a **phosphate** group, and one of four **bases**. The four bases are **adenine (A)**, **thymine (T)**, **cytosine (C)**, and **guanine (G)**. DNA contains the elements C, H, O, N and P: the nitrogen (N) is in the bases and the phosphorus (P) is in the phosphate groups.
 
 **The shape: a double helix**
 A DNA molecule is made of **two strands** wound around each other into a spiral — the famous **double helix**. The sugar and phosphate groups form the two "backbones" (like the sides of a twisted ladder), and the bases point inwards to form the "rungs".
@@ -244,7 +244,7 @@ The order of the bases along a strand is a code — a **gene** is a length of DN
       ],
       discovery: {
         problem: "In any sample of DNA, scientists found that the amount of adenine always equalled the amount of thymine, and the amount of cytosine always equalled the amount of guanine — no matter which organism the DNA came from. What could explain this exact 1:1 matching?",
-        idea: "Because the bases pair in a fixed, complementary way — A always bonds to T, and C always bonds to G — every adenine on one strand must have a thymine opposite it, and every cytosine must have a guanine opposite it. So the totals of A and T are forced to be equal, as are C and G. This pairing rule (discovered by Watson, Crick, Franklin and Wilkins) is the key to how DNA stores and copies information.",
+        idea: "Because the bases pair in a fixed, complementary way — A always bonds to T, and C always bonds to G — every adenine on one strand must have a thymine opposite it, and every cytosine must have a guanine opposite it. So the totals of A and T are forced to be equal, as are C and G. This pairing rule (worked out by Watson and Crick in 1953, using X-ray evidence from Franklin and Wilkins) is the key to how DNA stores and copies information.",
       },
       whyItWorks: "Complementary base pairing works because each base has a shape and bonding pattern that fits only its partner: A and T form two hydrogen bonds together, while C and G form three. A simply cannot bond stably with C or G. This 'shape-fit' is why the pairing is always A-T and C-G, and why each strand can act as a perfect template to rebuild the other when DNA is copied.",
       thinkDeeper: "If 30% of the bases in a WHOLE double-stranded DNA molecule are adenine, what percentage are guanine? (Hint: work out thymine first, then what's left for C and G, then split it.)",
@@ -253,7 +253,7 @@ The order of the bases along a strand is a code — a **gene** is a length of DN
 
     {
       heading: "Food Tests",
-      body: `Food tests are qualitative chemical tests that identify which class of biological molecule is present in a food sample. Each test has a specific **reagent**, **procedure**, and **positive result** (colour change).
+      body: `Food tests are qualitative tests that identify which class of biological molecule is present in a food sample. Each test has a specific **reagent**, **procedure**, and **positive result** (colour change).
 
 **1. Starch — Iodine solution test**
 Add a few drops of iodine solution (orange-brown) to the sample.
@@ -263,9 +263,9 @@ Add a few drops of iodine solution (orange-brown) to the sample.
 
 **2. Reducing sugars — Benedict's test**
 Add Benedict's solution (blue) to the sample and **heat in a water bath** at ~80 °C for 2–5 minutes.
-- Positive result: **brick-red / orange / yellow** precipitate (colour depends on sugar concentration).
+- Positive result: **green / yellow / orange / brick-red** precipitate (the more sugar, the nearer to brick-red).
 - Negative: stays blue.
-- Reducing sugars (glucose, maltose, fructose, galactose) donate electrons to Cu²⁺ in Benedict's reagent, reducing it to Cu⁺ (copper(I) oxide, Cu₂O), which is the brick-red precipitate.
+- Reducing sugars (glucose, fructose, galactose, maltose, lactose) donate electrons to Cu²⁺ in Benedict's reagent, reducing it to Cu⁺ (copper(I) oxide, Cu₂O), which is the brick-red precipitate.
 - **Semi-quantitative use**: the final colour depends on how much reducing sugar is present. As concentration rises, the colour passes through the sequence **blue → green → yellow → orange → brick-red**. A green result therefore means a *low* reducing-sugar concentration, while brick-red means a *high* concentration. This lets you rank samples by sugar content (an approximate, not exact, measure).
 - Note: sucrose is a **non-reducing** sugar — it must be hydrolysed to glucose + fructose first (boil with dilute HCl, cool, neutralise with sodium hydrogencarbonate, then apply Benedict's).
 
@@ -279,9 +279,9 @@ Add Biuret reagent (or NaOH then a few drops of CuSO₄ solution) to the sample.
 Shake the sample with **ethanol**, then pour the ethanol layer into cold water.
 - Positive result: **cloudy white emulsion** (milky appearance).
 - Negative: stays clear.
-- Fat dissolves in ethanol but is insoluble in water; when poured into water, fat re-precipitates as tiny droplets, forming a milky emulsion.
+- Fat dissolves in ethanol but is insoluble in water; when the mixture is poured into water, the fat comes out of solution as tiny droplets, forming a milky emulsion.
 
-**5. Vitamin C — DCPIP test**
+**5. Vitamin C — DCPIP test (extension: 4BI1 names only the glucose, starch, protein and fat tests)**
 Add the food sample (or fruit juice) drop by drop to a fixed volume of **DCPIP** (blue dye).
 - Positive result: DCPIP is **decolourised** (blue → colourless).
 - The more concentrated the vitamin C, the fewer drops are needed to decolourise the DCPIP.
@@ -313,16 +313,16 @@ Good experimental design requires:
   <text x="270" y="42" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif" font-weight="bold">Positive result</text>
   <!-- Row 1: Starch -->
   <text x="70" y="60" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Starch (iodine)</text>
-  <circle cx="145" cy="56" r="7" fill="#f97316"/>
+  <circle cx="145" cy="56" r="7" fill="#b45309"/>
   <text x="165" y="61" font-size="10" fill="#b7bce0" font-family="sans-serif">orange-brown</text>
   <circle cx="245" cy="56" r="7" fill="#1e3a5f"/>
   <text x="258" y="61" font-size="10" fill="#38bdf8" font-family="sans-serif">blue-black</text>
   <!-- Row 2: Red sugar -->
-  <text x="70" y="85" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Red. sugar (Ben.)</text>
+  <text x="70" y="85" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">Reducing sugar (Benedict's)</text>
   <circle cx="145" cy="81" r="7" fill="#3b82f6"/>
   <text x="165" y="86" font-size="10" fill="#b7bce0" font-family="sans-serif">blue</text>
-  <circle cx="245" cy="81" r="7" fill="#b45309"/>
-  <text x="258" y="86" font-size="10" fill="#fbbf24" font-family="sans-serif">brick-red</text>
+  <circle cx="245" cy="81" r="7" fill="#b3261e"/>
+  <text x="258" y="86" font-size="10" fill="#fb7185" font-family="sans-serif">brick-red</text>
   <!-- Row 3: Protein -->
   <text x="70" y="110" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Protein (Biuret)</text>
   <circle cx="145" cy="106" r="7" fill="#3b82f6"/>
@@ -332,7 +332,7 @@ Good experimental design requires:
   <!-- Row 4: Fat -->
   <text x="70" y="135" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Fat (ethanol)</text>
   <circle cx="145" cy="131" r="7" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
-  <text x="165" y="136" font-size="10" fill="#b7bce0" font-family="sans-serif">clear</text>
+  <text x="165" y="136" font-size="10" fill="#b7bce0" font-family="sans-serif">colourless</text>
   <circle cx="245" cy="131" r="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
   <text x="258" y="136" font-size="10" fill="#eef0ff" font-family="sans-serif">cloudy/white</text>
   <!-- Row 5: Vit C -->
@@ -353,7 +353,7 @@ Good experimental design requires:
       ],
       discovery: {
         problem: "A student tests a food sample with iodine solution and Benedict's solution. The iodine goes blue-black, but Benedict's stays blue after heating. She concludes 'there is starch but no sugar in this food.' Is her conclusion fully supported? What additional test could she do?",
-        idea: "Her conclusion is largely correct but incomplete. The blue-black iodine result confirms starch is present. Benedict's staying blue tells her there is no *reducing* sugar. However, *sucrose* (a non-reducing sugar) would also give a negative Benedict's test even if present. To test for sucrose, she should hydrolyse the sample by boiling with dilute hydrochloric acid, cooling, neutralising with sodium hydrogencarbonate solution, then re-testing with Benedict's. If it now turns brick-red, sucrose was present.",
+        idea: "Her conclusion is largely correct but incomplete. The blue-black iodine result confirms starch is present. Benedict's staying blue tells her there is no *reducing* sugar. However, *sucrose* (a non-reducing sugar) would also give a negative Benedict's test even if present. To test for sucrose, she should hydrolyse the sample by boiling with dilute hydrochloric acid, cooling, neutralising with sodium hydrogencarbonate solution, then re-testing with Benedict's. If it now turns brick-red, that suggests sucrose. (This food contains starch, and boiling with acid breaks starch down to glucose as well, so she should treat a starch-only sample in the same way and compare the two.)",
       },
       whyItWorks: "Sucrose is a *non-reducing* sugar because the anomeric carbons (the reactive ends) of its two glucose/fructose units are locked in the glycosidic bond — there is no free aldehyde or ketone group to donate electrons to Cu²⁺. Hydrolysis breaks the bond and frees these reactive groups, allowing reduction of Benedict's reagent.",
       strategies: ["When interpreting a negative result, ask: 'Which molecules would also give a negative result?' — a negative does not mean absent."],
@@ -428,7 +428,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
 
   learn: {
     keyFacts: [
-      "Carbohydrates contain C, H, O in the ratio (CH₂O)ₙ — a 2:1 ratio of H to O.",
+      "Carbohydrates contain C, H and O, with hydrogen and oxygen in a 2:1 ratio, as in water.",
       "Proteins contain C, H, O, and N (and usually S); their monomers are amino acids joined by peptide bonds.",
       "Lipids (fats/oils) contain C, H, O; they are made from glycerol + 3 fatty acids joined by ester bonds.",
       "Condensation reactions join monomers and release water; hydrolysis breaks polymers using water.",
@@ -444,13 +444,13 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
       "Benedict's test is semi-quantitative: colour runs blue → green → yellow → orange → brick-red as reducing-sugar concentration increases.",
     ],
     flashcards: [
-      { front: "What elements are found in carbohydrates?", back: "Carbon (C), Hydrogen (H), Oxygen (O) — in the ratio (CH₂O)ₙ." },
+      { front: "What elements are found in carbohydrates?", back: "Carbon (C), hydrogen (H) and oxygen (O) — with hydrogen and oxygen in a 2:1 ratio, as in water." },
       { front: "What extra element do proteins contain compared with carbohydrates and fats?", back: "Nitrogen (N) — and usually sulfur (S) as well." },
       { front: "What is the monomer of starch, glycogen, and cellulose?", back: "Glucose (C₆H₁₂O₆)." },
       { front: "What type of bond joins amino acids in a protein?", back: "Peptide bond (formed by condensation)." },
-      { front: "What three components make up a triglyceride?", back: "One glycerol molecule + three fatty acid molecules, joined by ester bonds." },
+      { front: "Which smaller molecules join to make a triglyceride (fat or oil), and how many of each?", back: "One glycerol molecule + three fatty acid molecules, joined by ester bonds." },
       { front: "Positive result: starch + iodine solution?", back: "Blue-black colour." },
-      { front: "Positive result: reducing sugar + Benedict's + heat?", back: "Brick-red (or orange/yellow) precipitate." },
+      { front: "Positive result: reducing sugar + Benedict's + heat?", back: "Brick-red precipitate (green, yellow or orange if there is less sugar)." },
       { front: "Positive result: protein + Biuret reagent?", back: "Purple / violet colour." },
       { front: "Positive result: fat + ethanol emulsion test?", back: "Cloudy white emulsion." },
       { front: "Positive result: vitamin C + DCPIP?", back: "DCPIP is decolourised (blue → colourless)." },
@@ -464,7 +464,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
       { front: "What is the colour sequence of Benedict's test as reducing-sugar concentration increases?", back: "Blue → green → yellow → orange → brick-red." },
     ],
     keyTerms: [
-      { term: "Carbohydrate", definition: "An organic molecule containing C, H, and O in the ratio (CH₂O)ₙ; includes sugars, starch, glycogen, and cellulose." },
+      { term: "Carbohydrate", definition: "An organic molecule containing C, H and O, with hydrogen and oxygen in a 2:1 ratio; includes sugars, starch, glycogen, and cellulose." },
       { term: "Monomer", definition: "A small molecule that is the repeating subunit of a polymer (e.g. glucose is the monomer of starch)." },
       { term: "Polymer", definition: "A large molecule made of many monomers joined by condensation reactions." },
       { term: "Condensation reaction", definition: "A chemical reaction that joins two molecules together and releases a water molecule." },
@@ -472,7 +472,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
       { term: "Peptide bond", definition: "The covalent bond formed between the amino group of one amino acid and the carboxyl group of another during condensation." },
       { term: "Glycosidic bond", definition: "The covalent bond formed between two monosaccharides in a condensation reaction; alpha type in starch/glycogen, beta type in cellulose." },
       { term: "Ester bond", definition: "The bond formed between glycerol and a fatty acid in a triglyceride during condensation." },
-      { term: "Reducing sugar", definition: "A sugar that can donate electrons to reduce copper(II) ions in Benedict's solution; includes glucose, fructose, maltose, and galactose." },
+      { term: "Reducing sugar", definition: "A sugar that can donate electrons to reduce copper(II) ions in Benedict's solution; includes glucose, fructose, galactose, maltose and lactose." },
       { term: "Benedict's test", definition: "A food test using blue Benedict's solution that turns brick-red on heating in the presence of a reducing sugar." },
       { term: "Biuret test", definition: "A food test that turns purple/violet in the presence of protein, due to Cu²⁺ ions coordinating with peptide bonds in alkaline conditions." },
       { term: "Ethanol emulsion test", definition: "A food test for lipids: fat dissolves in ethanol, then forms a cloudy white emulsion when the ethanol solution is poured into water." },
@@ -577,14 +577,14 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
     qa: [
       {
         id: "bio-molecules-qa-q01",
-        question: "A student wishes to find out whether a sample of cow's milk contains protein. Describe how she should carry out the Biuret test, including the expected result if protein is present. [4]",
+        question: "A student wishes to find out whether a sample of cow's milk contains protein. Describe how she should carry out the Biuret test, including the results she would expect if protein is present and if it is absent. [4]",
         marks: 4,
         modelAnswer: "The student should place a small volume of milk in a test tube. She adds an equal volume of Biuret reagent (or, alternatively, adds sodium hydroxide solution first and then a few drops of copper sulfate solution). She gently swirls the tube and observes the colour. If protein is present, the mixture turns purple or violet. A negative result (protein absent) would be a blue colour.",
         markScheme: [
-          "Adds Biuret reagent (or NaOH then CuSO₄ solution) to the milk sample.",
-          "Observation: positive result is purple / violet colour.",
-          "Negative result (no protein): blue colour remains.",
-          "Reference to swirling / mixing to ensure reaction occurs (accept any valid procedural point such as using a control).",
+          "Add Biuret reagent (or NaOH then CuSO₄ solution) to the milk sample.",
+          "Observation: positive result is purple / violet / lilac / mauve colour.",
+          "No protein: stays blue / blue colour remains.",
+          "Mix / shake / swirl gently (accept any valid procedural point, such as no heating or using a control).",
         ],
         commonError: "Many students write 'add iodine solution' — iodine tests for starch, not protein. Others forget to state the negative result colour (blue).",
         guideRef: "Food Tests",
@@ -599,14 +599,8 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
         id: "bio-molecules-qa-q02",
         question: "Explain why starch is a suitable molecule for energy storage in plants, while cellulose is suitable for forming cell walls. Refer to the structure of each molecule in your answer. [5]",
         marks: 5,
-        modelAnswer: "Starch is made from glucose monomers joined by alpha glycosidic bonds. This causes the chain to coil into a helix, and starch can also be branched (amylopectin). The coiled/branched structure is compact, so starch occupies little space. It is also insoluble in water, so it does not affect the water potential of the cell and does not dissolve away. When energy is needed, amylase can hydrolyse the alpha bonds to release glucose rapidly. Cellulose is also made from glucose, but the bonds are beta glycosidic bonds, which cause alternating glucose units to flip 180°. This produces long, straight, unbranched chains that can pack tightly together and form hydrogen bonds between neighbouring chains. The result is a strong, rigid fibre that provides structural support in the plant cell wall and resists stretching.",
-        markScheme: [
-          "Starch has alpha glycosidic bonds / alpha-1,4 or alpha-1,6 linkages.",
-          "Alpha bonds cause coiling / branching → compact molecule.",
-          "Starch is insoluble in water → does not lower water potential / stays in cell.",
-          "Cellulose has beta glycosidic bonds.",
-          "Beta bonds cause straight chains; neighbouring chains form hydrogen bonds → strong/rigid fibres for structural support.",
-        ],
+        modelAnswer: "Starch is made from glucose monomers joined by alpha glycosidic bonds. This causes the chain to coil into a helix, and starch can also be branched (amylopectin). The coiled/branched structure is compact, so starch occupies little space. It is also insoluble in water, so it does not affect the water potential of the cell and does not dissolve away. When energy is needed, enzymes can hydrolyse the alpha bonds to release glucose. Cellulose is also made from glucose, but the bonds are beta glycosidic bonds, which cause alternating glucose units to flip 180°. This produces long, straight, unbranched chains that can pack tightly together and form hydrogen bonds between neighbouring chains. The result is a strong, rigid fibre that provides structural support in the plant cell wall and resists stretching.",
+        markScheme: ["Starch: chains are coiled and/or branched (because of alpha glycosidic bonds).","Starch is therefore compact → a lot of glucose is stored in a small space.","Starch is insoluble in water → does not lower water potential / stays in cell.","Cellulose: chains are long and straight / unbranched (because of beta glycosidic bonds).","Hydrogen bonds between neighbouring cellulose chains → strong/rigid fibres for structural support."],
         commonError: "Students often state that starch and cellulose are 'different molecules' without explaining that the difference lies in the type of glycosidic bond between identical glucose monomers.",
         guideRef: "Linking Molecule Structure to Function",
         difficulty: "challenge",
@@ -635,8 +629,8 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
         marks: 5,
         modelAnswer: "(a) The stored juice has a lower concentration of vitamin C than the fresh juice. More drops were needed to decolourise the DCPIP, meaning each drop contained less vitamin C. This suggests that vitamin C is broken down or lost during storage. (b) Any one of: volume of DCPIP used; concentration of DCPIP; temperature; size/volume of each drop (e.g. using a calibrated pipette or dropper). (c) Vitamin C (ascorbic acid) is a reducing agent. It donates electrons to DCPIP, reducing it. DCPIP changes from blue (oxidised form) to colourless (reduced form) when it gains electrons from vitamin C.",
         markScheme: [
-          "(a) Stored juice has lower vitamin C concentration than fresh juice / more drops needed means less vitamin C per drop.",
-          "(a) Vitamin C is lost / broken down during storage (accept 'oxidised').",
+          "(a) Stored juice has a lower vitamin C concentration / less vitamin C than fresh juice.",
+          "(a) because it needed more drops (20 v 8) / each drop holds less vitamin C / vitamin C was lost or oxidised during storage.",
           "(b) Any valid controlled variable: volume of DCPIP / concentration of DCPIP / temperature / drop size (1 mark for any one).",
           "(c) Vitamin C is a reducing agent / donates electrons to DCPIP.",
           "(c) DCPIP is reduced and changes from blue to colourless.",
@@ -672,7 +666,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
               "Carbon, hydrogen, sulfur",
             ],
             answerIndex: 1,
-            explanation: "Carbohydrates contain only carbon, hydrogen, and oxygen, with the hydrogen and oxygen in a 2:1 ratio (CH₂O)ₙ. Nitrogen is found in proteins; sulfur in some proteins. The carbohydrates in this topic (sugars, starch, glycogen, cellulose) contain no N or S.",
+            explanation: "Carbohydrates contain only carbon, hydrogen, and oxygen, with the hydrogen and oxygen in a 2:1 ratio. Nitrogen is found in proteins; sulfur in some proteins. The carbohydrates in this topic (sugars, starch, glycogen, cellulose) contain no N or S.",
             difficulty: "warmup",
             guideRef: "Elements in Biological Molecules",
           },
@@ -803,13 +797,13 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             id: "bio-molecules-bm1-10",
             question: "A plant cell needs to store a large amount of glucose without affecting the cell's water balance. Storing it as starch rather than as free glucose is advantageous because:",
             options: [
-              "Starch releases more energy per gram than the equivalent mass of free glucose during aerobic respiration.",
+              "Starch releases more than twice as much energy per gram as free glucose during aerobic respiration.",
               "Starch is insoluble and compact, so it does not lower the cell's water potential or take up much space.",
               "Starch diffuses rapidly across the partially permeable cell membrane whenever neighbouring cells need fuel.",
               "Starch dissolves completely in the sap vacuole and raises the cell's internal solute concentration safely.",
             ],
             answerIndex: 1,
-            explanation: "Many dissolved glucose molecules would lower water potential and draw in water by osmosis, and would diffuse away. Converting them to one large, insoluble, compact starch molecule avoids both problems. Starch does not contain 'more' energy than the glucose it is made of — it simply stores it conveniently.",
+            explanation: "Many dissolved glucose molecules would lower water potential and draw in water by osmosis, and would diffuse away. Converting them to one large, insoluble, compact starch molecule avoids both problems. Gram for gram, starch and glucose release similar amounts of energy; starch simply stores it conveniently.",
             difficulty: "challenge",
             hints: [
               "Think about osmosis: many small dissolved molecules vs one large insoluble one.",
@@ -1063,16 +1057,16 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           },
           {
             id: "bio-molecules-bm3-06",
-            question: "A food sample is tested with Benedict's solution and stays blue after heating, but turns brick-red after it is boiled with dilute hydrochloric acid, cooled, neutralised, and re-tested. The sample contains:",
+            question: "A food sample stays orange-brown with iodine solution, and stays blue when heated with Benedict's solution. After it is boiled with dilute hydrochloric acid, cooled and neutralised, a second Benedict's test turns brick-red. The sample contains:",
             options: ["A reducing sugar only", "Sucrose (a non-reducing sugar)", "Starch", "Protein"],
             answerIndex: 1,
-            explanation: "Sucrose is a non-reducing sugar, so it gives a negative (blue) Benedict's result at first. Boiling with acid hydrolyses sucrose into glucose and fructose (reducing sugars), which then give the positive brick-red result. This sequence is diagnostic for sucrose.",
+            explanation: "Sucrose is a non-reducing sugar, so it gives a negative (blue) Benedict's result at first. Boiling with acid hydrolyses sucrose into glucose and fructose (reducing sugars), which then give the positive brick-red result. Hot acid breaks starch down to glucose too, but the negative iodine test rules starch out.",
             difficulty: "challenge",
             hints: [
               "The first Benedict's test was negative — so no reducing sugar at first.",
               "What does boiling with acid do to a sugar?",
               "Sucrose is non-reducing until it is hydrolysed into glucose + fructose.",
-              "A positive result only AFTER hydrolysis points to one specific sugar.",
+              "There is no starch, so a positive result only AFTER hydrolysis points to a non-reducing sugar.",
             ],
             guideRef: "Food Tests",
           },
@@ -1086,7 +1080,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
               "Neutralising the acid directly produces the purple colour needed to confirm a sugar.",
             ],
             answerIndex: 1,
-            explanation: "Benedict's reagent requires alkaline conditions to reduce Cu²⁺ to the brick-red Cu⁺. If acid remains, the test may not work and could give a false negative. Neutralising with sodium hydrogencarbonate restores suitable conditions.",
+            explanation: "Benedict's test needs alkaline conditions for the sugar to reduce Cu²⁺ to Cu⁺ (brick-red copper(I) oxide). If acid remains, the test may not work and could give a false negative. Neutralising with sodium hydrogencarbonate restores suitable conditions.",
             difficulty: "core",
             hints: [
               "Benedict's solution is alkaline — what would leftover acid do to it?",
@@ -1167,7 +1161,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             answerIndex: 1,
             explanation: "In DNA, adenine (A) always pairs with thymine (T), and cytosine (C) always pairs with guanine (G). This complementary base pairing holds the two strands together and underlies how genetic information is copied.",
             difficulty: "warmup",
-            guideRef: "Small Molecules Building Large Ones",
+            guideRef: "DNA — The Molecule of Inheritance",
           },
           {
             id: "bio-molecules-bm4-02",
@@ -1176,7 +1170,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             answerIndex: 1,
             explanation: "DNA is a double helix — two strands wound around each other in a spiral. The strands are held together by base pairing (A-T, C-G).",
             difficulty: "warmup",
-            guideRef: "Small Molecules Building Large Ones",
+            guideRef: "DNA — The Molecule of Inheritance",
           },
           {
             id: "bio-molecules-bm4-03",
@@ -1316,7 +1310,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
               "A→T, T→A, G→C, C→G…",
               "Remember DNA uses T, not U.",
             ],
-            guideRef: "Small Molecules Building Large Ones",
+            guideRef: "DNA — The Molecule of Inheritance",
           },
         ],
       },
@@ -1348,7 +1342,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             modelAnswer: "The monomer of starch is glucose. The monomers are joined by glycosidic bonds (formed by condensation).",
             markScheme: [
               "Monomer is glucose (1)",
-              "Glycosidic bond / condensation bond (1)",
+              "Glycosidic bond (1)",
             ],
             commonError: "Writing 'peptide bond' (that joins amino acids) or 'ester bond' (lipids) instead of glycosidic bond.",
             difficulty: "warmup",
@@ -1378,13 +1372,8 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             question: "Glucose can be stored as starch in plant cells. Explain two ways in which the properties of starch make it suitable for storing glucose. [4]",
             marks: 4,
             modelAnswer: "Starch is insoluble in water, so it does not dissolve and does not lower the water potential of the cell — therefore it does not cause water to enter the cell by osmosis, and it stays where it is stored. Starch is also compact: its glucose units are coiled (alpha glycosidic bonds) and branched, so a large amount of glucose can be packed into a small space. When glucose is needed, the starch can be hydrolysed back to glucose by enzymes.",
-            markScheme: [
-              "Insoluble (1)",
-              "Does not affect water potential / does not cause osmosis / does not dissolve away (1)",
-              "Compact / coiled / branched (1)",
-              "Can be hydrolysed back to glucose when needed (1)",
-            ],
-            commonError: "Saying starch 'has more energy' than glucose — it does not; it simply stores the same glucose conveniently. Forgetting the osmosis/water-potential link.",
+            markScheme: ["Insoluble / another correct property (1)","Why that helps: does not lower the water potential / no water enters by osmosis / does not dissolve away (1)","Compact because it is coiled or branched / easily hydrolysed by enzymes / a second correct property (1)","Why that helps: a lot of glucose fits into a small space / glucose is released when the cell needs it (1)"],
+            commonError: "Saying starch is used because it 'has more energy' than glucose — it simply stores the same glucose units conveniently. Forgetting the osmosis/water-potential link.",
             difficulty: "core",
             hints: [
               "Think about solubility and what dissolved sugar would do by osmosis.",
@@ -1399,12 +1388,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             question: "Compare the structure and function of glycogen and cellulose. [4]",
             marks: 4,
             modelAnswer: "Both glycogen and cellulose are polymers of glucose. Glycogen has alpha glycosidic bonds and is highly branched, making it compact with many free ends, so glucose can be released quickly; it is used as an energy store in animals. Cellulose has beta glycosidic bonds, which produce long, straight, unbranched chains that lie parallel and form hydrogen bonds between chains, creating strong fibres; it is used for structural support in plant cell walls. So glycogen suits storage while cellulose suits structure.",
-            markScheme: [
-              "Both are polymers of glucose (1)",
-              "Glycogen: branched / alpha bonds → compact, fast glucose release → energy store in animals (1)",
-              "Cellulose: straight chains / beta bonds → form fibres / hydrogen bonds between chains (1)",
-              "Cellulose used for structure / cell wall strength (1)",
-            ],
+            markScheme: ["Both are polymers of glucose (1)","Structure: glycogen is branched but cellulose chains are straight / glycogen has alpha bonds but cellulose has beta bonds (1)","Glycogen's function: energy store in animals / releases glucose quickly (1)","Cellulose's function: strengthens plant cell walls / forms strong fibres (1)"],
             commonError: "Treating glycogen and cellulose as completely different molecules instead of recognising both are glucose polymers differing in bond type and branching.",
             difficulty: "challenge",
             hints: [
@@ -1449,7 +1433,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             id: "bio-molecules-bq1-07",
             question: "Explain why humans can digest starch but cannot digest cellulose, even though both are made of glucose. [3]",
             marks: 3,
-            modelAnswer: "Starch is made of glucose joined by alpha glycosidic bonds, which the human enzyme amylase can break down (hydrolyse) into glucose. Cellulose is made of glucose joined by beta glycosidic bonds. Humans do not produce the enzyme cellulase needed to break beta bonds, so cellulose passes through the gut undigested as dietary fibre.",
+            modelAnswer: "Starch is made of glucose joined by alpha glycosidic bonds, which human enzymes can hydrolyse: amylase breaks starch into maltose, then maltase breaks maltose into glucose. Cellulose is made of glucose joined by beta glycosidic bonds. Humans do not produce the enzyme cellulase needed to break these beta bonds, so cellulose passes through the gut undigested as dietary fibre.",
             markScheme: [
               "Starch has alpha glycosidic bonds / cellulose has beta glycosidic bonds (1)",
               "Humans have amylase to break starch's alpha bonds (1)",
@@ -1468,9 +1452,9 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             id: "bio-molecules-bq1-08",
             question: "Name one reducing sugar and one storage polysaccharide, and state where in living organisms the storage polysaccharide is found. [3]",
             marks: 3,
-            modelAnswer: "A reducing sugar is glucose (accept fructose, maltose, or galactose). A storage polysaccharide is starch, found in plant cells (e.g. in chloroplasts/leaves and storage organs such as potatoes); glycogen is the equivalent in animals, found in the liver and muscles.",
+            modelAnswer: "A reducing sugar is glucose (accept fructose, galactose, maltose or lactose). A storage polysaccharide is starch, found in plant cells (e.g. in chloroplasts/leaves and storage organs such as potatoes); glycogen is the equivalent in animals, found in the liver and muscles.",
             markScheme: [
-              "Reducing sugar named: glucose / fructose / maltose / galactose (1)",
+              "Reducing sugar named: glucose / fructose / galactose / maltose / lactose (1)",
               "Storage polysaccharide named: starch / glycogen (1)",
               "Location correct for the polysaccharide named: starch in plants / glycogen in liver and muscle (1)",
             ],
@@ -1605,8 +1589,8 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             markScheme: [
               "Specific sequence of amino acids / primary structure determines folding (1)",
               "Folds into a precise 3-D shape (1)",
-              "Active site complementary to substrate / lock-and-key → specificity (1)",
-              "If shape changes (denaturation), substrate no longer fits / enzyme stops working (1)",
+              "Active site has a shape complementary to the substrate / lock-and-key (1)",
+              "Link to function: only that substrate fits, so the enzyme catalyses one specific reaction / if the shape changes (denaturation) the enzyme stops working (1)",
             ],
             commonError: "Describing what enzymes do without linking it back to the amino acid sequence and the resulting 3-D shape.",
             difficulty: "challenge",
@@ -1641,20 +1625,20 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           },
           {
             id: "bio-molecules-bq2-07",
-            question: "All amino acids share two functional groups. Name these two groups and state which element each contributes that helps make proteins distinctive. [3]",
+            question: "All amino acids share two functional groups. Name these two groups, then state which of them contains the element that makes proteins different from carbohydrates and lipids, and name that element. [3]",
             marks: 3,
             modelAnswer: "Every amino acid has an amino group (–NH₂) and a carboxyl group (–COOH). The amino group contains nitrogen, which is the element that makes proteins distinctive (carbohydrates and lipids lack nitrogen). The carboxyl group contains oxygen (and carbon). When two amino acids join, the amino group of one reacts with the carboxyl group of the other to form a peptide bond.",
             markScheme: [
               "Amino group / –NH₂ (1)",
               "Carboxyl group / –COOH (1)",
-              "Amino group provides nitrogen — the distinctive element of proteins (1)",
+              "The amino group contains nitrogen (1)",
             ],
             commonError: "Confusing the amino group with the carboxyl group, or not identifying nitrogen as coming from the amino group.",
             difficulty: "challenge",
             hints: [
               "An amino acid has two key groups at its ends.",
               "One group provides the nitrogen that proteins are known for.",
-              "Name both groups, then say which element each adds.",
+              "Name both groups, then decide which one contains nitrogen.",
             ],
             guideRef: "Elements in Biological Molecules",
           },
@@ -1725,13 +1709,13 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
         questions: [
           {
             id: "bio-molecules-bq3-01",
-            question: "Describe how you would test a food sample for starch, including the reagent used and the positive result. [3]",
+            question: "Describe how you would test a food sample for starch. Include the reagent, its colour at the start and the positive result. [3]",
             marks: 3,
             modelAnswer: "Place a small amount of the food sample in a dish or test tube. Add a few drops of iodine solution (which is orange-brown). If starch is present, the iodine solution turns blue-black. If no starch is present, the iodine stays orange-brown.",
             markScheme: [
               "Add iodine solution to the sample (1)",
               "Positive result: blue-black colour (1)",
-              "Negative / no starch: stays orange-brown (1)",
+              "Iodine solution is orange-brown at the start / stays orange-brown if there is no starch (1)",
             ],
             commonError: "Confusing the iodine test with Benedict's (heating, brick-red) — the iodine test needs no heating and gives blue-black.",
             difficulty: "warmup",
@@ -1739,13 +1723,13 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           },
           {
             id: "bio-molecules-bq3-02",
-            question: "Describe how you would carry out the Benedict's test for a reducing sugar, and state the positive result. [4]",
+            question: "Describe how you would carry out the Benedict's test for a reducing sugar, and state the results you would see with and without a reducing sugar. [4]",
             marks: 4,
-            modelAnswer: "Place a sample of the food solution in a test tube and add an equal volume of blue Benedict's solution. Heat the tube in a water bath at about 80 °C for a few minutes. If a reducing sugar is present, the solution forms a brick-red (or orange/yellow) precipitate. If no reducing sugar is present, the solution stays blue.",
+            modelAnswer: "Place a sample of the food solution in a test tube and add an equal volume of blue Benedict's solution. Heat the tube in a water bath at about 80 °C for a few minutes. If a reducing sugar is present, a brick-red precipitate forms (green, yellow or orange if there is less sugar). If no reducing sugar is present, the solution stays blue.",
             markScheme: [
               "Add Benedict's solution to the sample (1)",
               "Heat in a water bath / boil (1)",
-              "Positive: brick-red / orange / yellow precipitate (1)",
+              "Positive: brick-red / orange / yellow / green precipitate (1)",
               "Negative: stays blue (1)",
             ],
             commonError: "Forgetting the heating step — without heating, no colour change occurs and a false negative results.",
@@ -1765,8 +1749,8 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             markScheme: [
               "Add ethanol and shake to dissolve fat (1)",
               "Pour into (cold) water (1)",
-              "Positive result: cloudy white emulsion (1)",
-              "Explanation: fat insoluble in water forms tiny droplets / emulsion that scatters light (1)",
+              "Fat is soluble in ethanol but insoluble in water (1)",
+              "so it comes out as tiny droplets / an emulsion, which scatter light and look cloudy white (1)",
             ],
             commonError: "Saying a chemical reaction occurs — the test is physical: fat simply comes out of solution as droplets when ethanol meets water.",
             difficulty: "core",
@@ -1782,12 +1766,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             question: "A student tests a food and records: iodine → orange-brown; Benedict's (after heating) → brick-red; Biuret → blue. State which molecules are present and which are absent, giving a reason for each. [4]",
             marks: 4,
             modelAnswer: "Iodine stays orange-brown, so starch is absent (a blue-black colour would indicate starch). Benedict's turns brick-red, so a reducing sugar is present (this positive colour shows reducing sugar). Biuret stays blue, so protein is absent (a purple colour would indicate protein). Therefore the food contains a reducing sugar but no starch and no protein.",
-            markScheme: [
-              "Starch absent — iodine stayed orange-brown (1)",
-              "Reducing sugar present — Benedict's turned brick-red (1)",
-              "Protein absent — Biuret stayed blue (1)",
-              "Overall correct combined conclusion (1)",
-            ],
+            markScheme: ["Starch absent and protein absent (1)","because iodine is orange-brown and Biuret is blue (1)","Reducing sugar present (1)","because Benedict's is brick-red (1)"],
             commonError: "Stating molecules present/absent without justifying each with the matching colour result.",
             difficulty: "core",
             hints: [
@@ -1799,11 +1778,11 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           },
           {
             id: "bio-molecules-bq3-05",
-            question: "A food gives a negative Benedict's result, but after boiling with dilute hydrochloric acid, cooling, neutralising, and re-testing, it gives a brick-red result. Explain what these results show, and explain the purpose of the neutralising step. [4]",
+            question: "A food gives negative results with iodine solution and with Benedict's solution. After boiling with dilute hydrochloric acid, cooling and neutralising, it gives a brick-red result when it is re-tested with Benedict's. Explain what the Benedict's results show, and explain the purpose of the neutralising step. [4]",
             marks: 4,
-            modelAnswer: "The first negative (blue) result shows there is no reducing sugar in the food. The positive (brick-red) result only after boiling with acid shows that a non-reducing sugar — sucrose — was present: boiling with acid hydrolyses sucrose into glucose and fructose, which are reducing sugars and give the positive result. The neutralising step (e.g. adding sodium hydrogencarbonate) is needed because Benedict's solution works in alkaline conditions; if the acid were not neutralised, the test might not work and could give a false negative.",
+            modelAnswer: "The first negative (blue) Benedict's result shows there is no reducing sugar in the food. The positive (brick-red) result only after boiling with acid shows that a non-reducing sugar — sucrose — was present (the negative iodine test rules out starch, which acid also breaks down): boiling with acid hydrolyses sucrose into glucose and fructose, which are reducing sugars and give the positive result. The neutralising step (e.g. adding sodium hydrogencarbonate) is needed because Benedict's solution works in alkaline conditions; if the acid were not neutralised, the test might not work and could give a false negative.",
             markScheme: [
-              "First negative result: no reducing sugar present (1)",
+              "First Benedict's result is negative: no reducing sugar present (1)",
               "Positive only after hydrolysis: non-reducing sugar / sucrose present (1)",
               "Acid hydrolyses sucrose into reducing sugars (glucose + fructose) (1)",
               "Neutralise because Benedict's needs alkaline conditions / acid would give a false result (1)",
@@ -1900,10 +1879,10 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             id: "bio-molecules-bq3-10",
             question: "A student tests a dark-coloured fruit juice for reducing sugar using Benedict's solution and finds the colour change hard to judge. Suggest one problem this causes and one improvement she could make. [2]",
             marks: 2,
-            modelAnswer: "The dark colour of the juice can mask or interfere with the colour change of Benedict's solution, making it hard to tell whether a positive (brick-red) result has formed — this could lead to a wrong conclusion. One improvement is to dilute the juice (or filter/decolourise it) so the Benedict's colour change is clearer, and to include a colour control (a blank) for comparison.",
+            modelAnswer: "The dark colour of the juice can mask or interfere with the colour change of Benedict's solution, making it hard to tell whether a positive (brick-red) result has formed — this could lead to a wrong conclusion. One improvement is to dilute the juice (or decolourise it with activated charcoal) so the Benedict's colour change is clearer, and to include a colour control (a blank) for comparison.",
             markScheme: [
               "Problem: dark colour masks/interferes with the Benedict's colour change → hard to judge result (1)",
-              "Improvement: dilute / filter / decolourise the juice, or use a colour control/blank for comparison (1)",
+              "Improvement: dilute the juice / decolourise it (e.g. with activated charcoal) / compare with a colour control (blank) (1)",
             ],
             commonError: "Suggesting 'add more Benedict's' which does not solve the colour interference; the issue is the sample's own colour.",
             difficulty: "core",
@@ -1966,7 +1945,7 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             ],
             commonError: "Pairing adenine with cytosine or guanine — the correct pairs are A-T and C-G.",
             difficulty: "warmup",
-            guideRef: "Small Molecules Building Large Ones",
+            guideRef: "DNA — The Molecule of Inheritance",
           },
           {
             id: "bio-molecules-bq4-04",
@@ -1974,9 +1953,9 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
             marks: 3,
             modelAnswer: "The complementary strand is A–T–G–C–T–A. This is worked out using the base-pairing rules: adenine (A) always pairs with thymine (T), and cytosine (C) always pairs with guanine (G). So each base on the first strand is replaced by its partner: T→A, A→T, C→G, G→C, A→T, T→A.",
             markScheme: [
-              "Correct complementary sequence A–T–G–C–T–A (1)",
-              "Uses base-pairing rules A-T and C-G (1)",
-              "Each base replaced by its complementary partner (working shown) (1)",
+              "Correct complementary sequence A–T–G–C–T–A / ATGCTA (1)",
+              "Adenine (A) pairs with thymine (T) (1)",
+              "Cytosine (C) pairs with guanine (G) (1)",
             ],
             commonError: "Forgetting that DNA uses thymine (T), not uracil (U), or pairing bases incorrectly.",
             difficulty: "core",
@@ -1995,11 +1974,11 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
                 ],
               },
             ],
-            guideRef: "Small Molecules Building Large Ones",
+            guideRef: "DNA — The Molecule of Inheritance",
           },
           {
             id: "bio-molecules-bq4-05",
-            question: "Using examples from this topic, give one reaction in which water is used up and one in which water is released. [3]",
+            question: "Using examples from this topic, give one reaction in which water is used up and one in which water is released, and name the type of reaction in each case. [3]",
             marks: 3,
             modelAnswer: "Water is used up in hydrolysis: for example, during digestion a polymer such as starch is broken down into glucose by adding water to break the glycosidic bonds. Water is released in condensation: for example, when amino acids join to form a protein, or when glucose molecules join to form starch, a water molecule is released as each bond forms. So hydrolysis uses water and condensation releases it.",
             markScheme: [
@@ -2079,20 +2058,15 @@ The DCPIP test for vitamin C can be made **semi-quantitative**: add fruit juice 
           },
           {
             id: "bio-molecules-bq4-09",
-            question: "Glucose, an amino acid, and a fatty acid are three small molecules. For each, name the larger molecule (polymer or macromolecule) it can help to build, and name the bond formed. [4]",
-            marks: 4,
+            question: "Glucose, an amino acid, and a fatty acid are three small molecules. For each, name the larger molecule it can help to build, and name the bond formed. [6]",
+            marks: 6,
             modelAnswer: "Glucose builds polysaccharides such as starch, glycogen, or cellulose, with glucose units joined by glycosidic bonds. Amino acids build proteins (polypeptides), with amino acids joined by peptide bonds. Fatty acids (together with glycerol) build triglycerides (fats/oils), with fatty acids joined to glycerol by ester bonds.",
-            markScheme: [
-              "Glucose → starch/glycogen/cellulose, glycosidic bond (1)",
-              "Amino acid → protein/polypeptide, peptide bond (1)",
-              "Fatty acid → triglyceride/fat (with glycerol), ester bond (1)",
-              "All bonds correctly matched to the right molecule (1)",
-            ],
+            markScheme: ["Glucose → starch / glycogen / cellulose (accept maltose, sucrose or lactose) (1)","Glucose units are joined by glycosidic bonds (1)","Amino acid → protein / polypeptide (1)","Amino acids are joined by peptide bonds (1)","Fatty acid → triglyceride / fat / oil / lipid (with glycerol) (1)","Fatty acids are joined to glycerol by ester bonds (1)"],
             commonError: "Mixing up the bonds — glycosidic (sugars), peptide (proteins), ester (lipids).",
             difficulty: "core",
             hints: [
               "Each monomer builds a different class of large molecule.",
-              "Match each to its polymer/macromolecule.",
+              "Match each to the larger molecule it builds.",
               "Then name the specific bond: glycosidic, peptide, or ester.",
             ],
             guideRef: "Small Molecules Building Large Ones",

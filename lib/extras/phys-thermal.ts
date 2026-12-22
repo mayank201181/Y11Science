@@ -3,18 +3,18 @@ import type { TopicExtras } from "../types";
 export const extras: TopicExtras = {
   topicId: "phys-thermal",
   hook:
-    "Heat is not a substance — it is the invisible, chaotic jostling of trillions of atoms. Touch a metal spoon left in a hot pan and you feel billions of electrons transferring kinetic energy straight into your fingertips in a fraction of a second.",
+    "Heat is not a substance — it is the invisible, chaotic jostling of trillions of atoms. Stir a warm drink with a metal spoon and billions of electrons carry kinetic energy up the handle towards your fingertips.",
   didYouKnow: [
-    "Absolute zero (−273.15 °C) is the point at which particles theoretically stop vibrating entirely — it has never been reached in the universe, though laboratories have cooled gases to within a billionth of a degree of it.",
-    "The metal handrail on a staircase and the wooden bannister beside it are at exactly the same room temperature, yet the metal feels colder because it conducts heat away from your hand roughly 400 times faster than wood does.",
+    "Absolute zero (−273.15 °C) is the lowest possible temperature, where particles have the least kinetic energy they can have — it has never been reached in the universe, though laboratories have cooled gases to within a billionth of a degree of it.",
+    "The metal handrail on a staircase and the wooden bannister beside it are at exactly the same room temperature, yet the metal feels colder because metal is a far better conductor than wood, so it takes heat away from your hand much faster.",
     "The surface of the Sun reaches about 5,500 °C, yet the corona (its outer atmosphere) can exceed 1,000,000 °C — scientists still do not fully understand why the outer layer is hotter than the surface.",
     "Water has an unusually high specific heat capacity (4,200 J kg⁻¹ K⁻¹), which is why coastal cities have milder climates than inland cities at the same latitude — the sea acts as a giant thermal buffer.",
-    "A vacuum flask (Thermos) prevents heat loss by all three mechanisms: the vacuum blocks conduction and convection, and the silvered walls reflect infrared radiation back in.",
+    "A vacuum flask (Thermos) reduces heat loss by all three mechanisms: the vacuum blocks conduction and convection, and the silvered walls reflect infrared radiation back in.",
     "Thermal expansion causes the Eiffel Tower to grow by about 15 cm in summer compared to winter, which is why engineers leave expansion gaps in bridges and railway tracks.",
   ],
   experiments: [
     {
-      title: "Comparing Thermal Conductivity with Butter and Nails",
+      title: "Comparing Thermal Conductivity with Butter and Spoons",
       materials: [
         "A metal rod or long metal spoon",
         "A wooden stick or wooden spoon of similar length",
@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
         "Compare the two times and explain the difference in terms of conduction.",
       ],
       science:
-        "Metals contain free (delocalised) electrons that can carry kinetic energy rapidly along the rod through electron collisions — this makes metals excellent thermal conductors. Wood has no free electrons and its atoms are held in a rigid lattice where vibrations transfer energy slowly, making it a poor conductor (good insulator). The butter on the metal end melts significantly faster because thermal energy travels from the hot water end to the cool butter end much more quickly through the metal than through the wood.",
+        "Metals contain free (delocalised) electrons that can carry kinetic energy rapidly along the rod through electron collisions — this makes metals excellent thermal conductors. Wood has no free electrons, so energy can only pass along it slowly, by particles vibrating and colliding with their neighbours. This makes it a poor conductor (good insulator). The butter on the metal end melts significantly faster because thermal energy travels from the hot water end to the cool butter end much more quickly through the metal than through the wood.",
       safety:
         "Use hot tap water, not boiling water from a kettle. Take care not to burn fingers on the hot metal rod — use a cloth or oven glove to hold it. Ask an adult to supervise.",
     },

@@ -367,19 +367,19 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-reproduction-bm2-18",
     question:
-      "Anthers in hazel flowers hang outside on long flexible filaments, whereas anthers in buttercup flowers sit neatly inside the petals. What explains this contrast?",
+      "Anthers in grass flowers hang outside on long flexible filaments, whereas anthers in buttercup flowers sit neatly inside the petals. What explains this contrast?",
     options: [
-      "Hazel anthers must reach down into the soil, whereas buttercup anthers trap rainwater",
-      "Hazel anthers are part of the female carpel, whereas buttercup anthers are accessory petals",
-      "Hazel anthers shed light pollen into the wind, whereas buttercup anthers brush pollen onto insects",
-      "Hazel anthers protect sticky pollen from gusts, whereas buttercup anthers drop pollen into air currents",
+      "Grass anthers must reach down into the soil, whereas buttercup anthers trap rainwater",
+      "Grass anthers are part of the female carpel, whereas buttercup anthers are accessory petals",
+      "Grass anthers shed light pollen into the wind, whereas buttercup anthers brush pollen onto insects",
+      "Grass anthers protect sticky pollen from gusts, whereas buttercup anthers drop pollen into air currents",
     ],
     answerIndex: 2,
     explanation:
-      "Hazel is wind-pollinated, so its large anthers dangle outside on long filaments to shake tiny, light pollen freely into wind currents; buttercup is insect-pollinated, so its anthers are positioned inside the flower to brush sticky pollen onto visiting insects. Swapping the two adaptations is a classic error when reading plant comparisons quickly.",
+      "Grass is wind-pollinated, so its large anthers dangle outside on long filaments to shake tiny, light pollen freely into wind currents; buttercup is insect-pollinated, so its anthers are positioned inside the flower to brush sticky pollen onto visiting insects. Swapping the two adaptations is a classic error when reading plant comparisons quickly.",
     difficulty: "challenge",
     hints: [
-      "Identify which flower (hazel vs buttercup) is wind-pollinated and which is insect-pollinated.",
+      "Identify which flower (grass or buttercup) is wind-pollinated and which is insect-pollinated.",
       "Consider where an anther should sit to contact wind currents versus a nectar-seeking insect.",
     ],
     strategy: "Contrast stamen positioning in wind- vs insect-pollinated flowers",
@@ -698,7 +698,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "After ovulation, the empty follicle forms the corpus luteum, which secretes progesterone to maintain and thicken the endometrium in readiness for possible implantation. A frequent trap is picking oestrogen (which repairs the lining in days 6–13) or FSH (which comes from the pituitary to mature follicles).",
+      "After ovulation, the empty follicle forms the corpus luteum, which secretes progesterone to maintain the thickened endometrium, ready for possible implantation. A frequent trap is confusing progesterone with oestrogen (which repairs and thickens the lining in days 6–13) or with FSH (which comes from the pituitary to mature follicles).",
     difficulty: "core",
     hints: [
       "Recall which hormone maintains the lining in the second half of the cycle.",
@@ -731,7 +731,7 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-reproduction-bm4-15",
     question:
-      "As part of antenatal care, pregnant women are specifically advised to take sufficient folic acid. What is the key benefit of folic acid for the developing fetus?",
+      "Extension (beyond 4BI1): As part of antenatal care, pregnant women are specifically advised to take sufficient folic acid. What is the key benefit of folic acid for the developing fetus?",
     options: [
       "It reduces the risk of neural-tube and spinal-cord defects",
       "It provides structural mineral hardness for fetal bones and teeth",
@@ -743,7 +743,7 @@ const p4Extra: MCQ[] = [
       "Adequate folic acid during pregnancy reduces the risk of neural-tube and spinal-cord defects in the fetus. Students frequently mix up the three core antenatal nutrients: calcium is needed for bones and teeth, iron is needed for haemoglobin, and folic acid protects spinal-cord development.",
     difficulty: "core",
     hints: [
-      "Recall the three key antenatal nutrients listed in the course: iron, calcium, and folic acid.",
+      "Recall the three key antenatal nutrients listed in the guide: iron, calcium, and folic acid.",
       "Match calcium to bones/teeth and iron to haemoglobin — what remains for folic acid?",
     ],
     strategy: "Match each antenatal nutrient to its exact physiological role",
@@ -752,7 +752,7 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-reproduction-bm4-16",
     question:
-      "At the end of pregnancy, what hormonal change triggers labour and strong rhythmic contractions of the muscular uterine wall?",
+      "Extension (beyond 4BI1): At the end of pregnancy, what hormonal change triggers labour and strong rhythmic contractions of the muscular uterine wall?",
     options: [
       "FSH surges sharply while oestrogen drops suddenly to zero",
       "Progesterone rises sharply while pituitary LH halts uterine movement",
@@ -773,7 +773,7 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-reproduction-bm4-17",
     question:
-      "How does a vasectomy (male surgical sterilisation) act as a usually permanent method of contraception?",
+      "Extension (beyond 4BI1): How does a vasectomy (male surgical sterilisation) act as a usually permanent method of contraception?",
     options: [
       "Both testes are removed so testosterone and sperm can never be produced",
       "Both sperm ducts are cut and tied so sperm cannot travel to the urethra",
@@ -815,7 +815,7 @@ const p4Extra: MCQ[] = [
   {
     id: "bio-reproduction-bm4-19",
     question:
-      "Which statement accurately describes the effect of antiretroviral therapy (ART) in a person living with HIV?",
+      "Extension (beyond 4BI1): Which statement accurately describes the effect of antiretroviral therapy (ART) in a person living with HIV?",
     options: [
       "It permanently cures HIV within a few weeks by eliminating every retrovirus particle",
       "It acts as a preventive vaccine stopping HIV from ever infecting T-helper lymphocytes",
@@ -887,7 +887,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm5-02",
         question:
-          "Approximately how long does human gestation (pregnancy) normally last?",
+          "Extension (beyond 4BI1): Approximately how long does human gestation (pregnancy) normally last?",
         options: [
           "About 40 weeks (9 months)",
           "About 28 days (4 weeks)",
@@ -929,7 +929,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm5-04",
         question:
-          "How does the causative pathogen of the sexually transmitted infection gonorrhoea differ from that of HIV/AIDS?",
+          "Extension (beyond 4BI1): How does the causative pathogen of the sexually transmitted infection gonorrhoea differ from that of HIV/AIDS?",
         options: [
           "Gonorrhoea is caused by a retrovirus, whereas HIV/AIDS is caused by a bacterium",
           "Gonorrhoea is caused by a bacterium, whereas HIV/AIDS is caused by a retrovirus",
@@ -959,7 +959,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Oestrogen secreted by the ovaries triggers female secondary sexual characteristics at puberty: breast development, widening of the hips, pubic and underarm hair, growth of the ovaries and uterus, and the start of the menstrual cycle. Deepening voice and facial hair are testosterone-driven male traits, while uterine contractions and cervix dilation belong to labour.",
+          "Oestrogen secreted by the ovaries triggers the changes of female puberty: breast development, widening of the hips, pubic and underarm hair, growth of the ovaries and uterus, and the start of the menstrual cycle. Deepening voice and facial hair are testosterone-driven male traits, while uterine contractions and cervix dilation belong to labour.",
         difficulty: "core",
         hints: [
           "Separate female puberty traits from male puberty traits and from events of childbirth.",
@@ -971,7 +971,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm5-06",
         question:
-          "What normally happens immediately after the baby has been pushed out through the cervix and vagina during birth?",
+          "Extension (beyond 4BI1): What normally happens immediately after the baby has been pushed out through the cervix and vagina during birth?",
         options: [
           "The amniotic sac reforms around the cervix to begin a new menstrual cycle",
           "Progesterone surges rapidly to keep the placenta permanently attached to the uterus",
@@ -1185,13 +1185,13 @@ const extraPapers: Paper<MCQ>[] = [
           "Which structural feature of the placenta directly shortens the diffusion distance for oxygen and glucose passing from mother to fetus?",
         options: [
           "Large finger-like villi projecting deep into the uterine wall",
-          "Very thin walls separating maternal and fetal blood capillaries",
+          "Very thin walls separating the mother's blood from the fetus's blood",
           "A tough, waterproof amniotic membrane filled with shock-absorbing fluid",
           "Thick muscular bands contracting rhythmically along the umbilical cord",
         ],
         answerIndex: 1,
         explanation:
-          "Thin placental walls minimise the diffusion distance between maternal and fetal capillaries, increasing the rate of exchange. A classic exam slip is mixing up the three exchange adaptations: villi maximise surface area, thin walls shorten diffusion distance, and a rich blood supply on both sides maintains concentration gradients.",
+          "Thin placental walls minimise the diffusion distance between the mother's blood and the fetus's blood, increasing the rate of exchange. A classic exam slip is mixing up the three exchange adaptations: villi maximise surface area, thin walls shorten diffusion distance, and a rich blood supply on both sides maintains concentration gradients.",
         difficulty: "challenge",
         hints: [
           "Read the exact physical factor named in the question: 'diffusion distance'.",
@@ -1267,7 +1267,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm5-20",
         question:
-          "How does a diaphragm compare with a condom as a barrier method of contraception?",
+          "Extension (beyond 4BI1): How does a diaphragm compare with a condom as a barrier method of contraception?",
         options: [
           "A diaphragm stops ovulation using hormones, whereas a condom kills sperm chemically",
           "Both physically block sperm from reaching the egg, but only the condom reduces STI spread",
@@ -1317,7 +1317,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-02",
         question:
-          "During human labour, what structural change occurs at the cervix so the baby can leave the uterus?",
+          "Extension (beyond 4BI1): During human labour, what structural change occurs at the cervix so the baby can leave the uterus?",
         options: [
           "The cervix thickens with extra blood vessels to hold the fetus inside",
           "The cervix fuses with the umbilical cord to form the afterbirth",
@@ -1338,7 +1338,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-03",
         question:
-          "Which chemical method of contraception works by directly killing or immobilising sperm rather than altering menstrual hormones?",
+          "Extension (beyond 4BI1): Which chemical method of contraception works by directly killing or immobilising sperm rather than altering menstrual hormones?",
         options: [
           "Spermicides",
           "The oral contraceptive pill",
@@ -1359,7 +1359,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-04",
         question:
-          "Natural contraception such as the rhythm method (avoiding intercourse near ovulation) uses no artificial devices or hormones. What is its main drawback compared with hormonal or surgical methods?",
+          "Extension (beyond 4BI1): Natural contraception such as the rhythm method (avoiding intercourse near ovulation) uses no artificial devices or hormones. What is its main drawback compared with hormonal or surgical methods?",
         options: [
           "It permanently stops the ovaries from producing oestrogen and progesterone",
           "It blocks the urethra and interferes with normal excretion of urine",
@@ -1368,7 +1368,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "The rhythm method avoids intercourse around the estimated fertile window near ovulation; although it requires no artificial aids, it is less reliable than hormonal or surgical methods because ovulation dates can shift unexpectedly between cycles. Students sometimes confuse natural contraception with abstinence, which avoids intercourse altogether.",
+          "The rhythm method avoids intercourse around the estimated fertile window near ovulation; although it requires no artificial aids, it is less reliable than hormonal or surgical methods because ovulation dates can shift unexpectedly between cycles. Students sometimes confuse the rhythm method with abstinence, which avoids intercourse altogether and so is completely reliable.",
         difficulty: "core",
         hints: [
           "Ask whether every woman ovulates on the exact same day every single month.",
@@ -1410,7 +1410,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Testosterone from the testes stimulates male secondary sexual characteristics including deepening of the voice, facial and body hair, pubic hair, muscle development, testicular and penile growth, and sperm production. Any option listing hip widening, menstruation, ovaries, or endometrium mixes in female oestrogen-controlled traits.",
+          "Testosterone from the testes stimulates male secondary sexual characteristics: a deeper voice, facial, body and pubic hair, and more muscle. It also makes the testes and penis grow and starts sperm production. Any option listing hip widening, menstruation, ovaries, or endometrium mixes in female oestrogen-controlled traits.",
         difficulty: "core",
         hints: [
           "Scan each choice carefully to spot any female reproductive structures or processes.",
@@ -1422,7 +1422,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-07",
         question:
-          "Which public-health precaution specifically prevents the spread of HIV through medical blood transfusions?",
+          "Extension (beyond 4BI1): Which public-health precaution specifically prevents the spread of HIV through medical blood transfusions?",
         options: [
           "Screening all donated blood and blood products before transfusion",
           "Boiling donated blood samples to denature any retrovirus particles",
@@ -1443,7 +1443,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-08",
         question:
-          "An HIV-positive woman receives antiretroviral therapy (ART) throughout pregnancy. What is the main purpose of giving ART during pregnancy?",
+          "Extension (beyond 4BI1): An HIV-positive woman receives antiretroviral therapy (ART) throughout pregnancy. What is the main purpose of giving ART during pregnancy?",
         options: [
           "To trigger ovulation early so the baby is born before 40 weeks of gestation",
           "To stimulate maternal antibodies that cure HIV permanently inside the placenta",
@@ -1452,10 +1452,10 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "HIV can pass from an infected mother to her child during birth or breastfeeding; giving antiretroviral therapy (ART) during pregnancy suppresses HIV to undetectable levels, effectively preventing mother-to-child transmission. A common trap is thinking ART cures the mother permanently rather than suppressing viral replication.",
+          "HIV can pass from an infected mother to her child during pregnancy, birth or breastfeeding; giving antiretroviral therapy (ART) during pregnancy suppresses HIV to undetectable levels, effectively preventing mother-to-child transmission. A common trap is thinking ART cures the mother permanently rather than suppressing viral replication.",
         difficulty: "core",
         hints: [
-          "Remember that mother-to-child transfer during birth or breastfeeding is one route of HIV transmission.",
+          "Remember that mother-to-child transfer during pregnancy, birth or breastfeeding is one route of HIV transmission.",
           "Recall how ART prevents transmission without curing the virus.",
         ],
         strategy: "Connect ART in pregnancy to preventing mother-to-child HIV transmission",
@@ -1464,7 +1464,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-09",
         question:
-          "Why do health programmes advise people never to share needles or syringes when injecting medicines or drugs?",
+          "Extension (beyond 4BI1): Why do health programmes advise people never to share needles or syringes when injecting medicines or drugs?",
         options: [
           "Shared needles block T-helper lymphocytes from leaving the bone marrow",
           "Traces of infected blood inside a shared needle can transmit HIV directly",
@@ -1506,7 +1506,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-11",
         question:
-          "Why are pregnant women strongly advised to avoid alcohol and tobacco smoke throughout gestation?",
+          "Extension (beyond 4BI1): Why are pregnant women strongly advised to avoid alcohol and tobacco smoke throughout gestation?",
         options: [
           "Alcohol and smoke immediately trigger menopause and dissolve the corpus luteum",
           "They thicken the amniotic fluid so the umbilical cord can no longer bend",
@@ -1569,7 +1569,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "bio-reproduction-bm6-14",
         question:
-          "A woman chooses surgical sterilisation in which both of her oviducts are cut and tied. What is the biological effect of this operation?",
+          "Extension (beyond 4BI1): A woman chooses surgical sterilisation in which both of her oviducts are cut and tied. What is the biological effect of this operation?",
         options: [
           "Her ovaries stop secreting oestrogen and progesterone, ending puberty traits immediately",
           "Her menstrual cycle halts permanently because FSH can no longer leave the pituitary",

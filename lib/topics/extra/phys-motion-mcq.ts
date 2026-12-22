@@ -652,7 +652,7 @@ const p4Extra: MCQ[] = [
     options: ["29 m/s", "39 m/s", "800 m/s", "40 m/s"],
     answerIndex: 3,
     explanation:
-      "Time is not given, so apply v² = u² + 2as: v² = 10² + 2(3.0)(250) = 100 + 1500 = 1600, so v = √1600 = 40 m/s. Common traps are omitting the factor of 2 (√850 ≈ 29 m/s), ignoring u² = 100 (√1500 ≈ 39 m/s), or forgetting to take the square root.",
+      "Time is not given, so apply v² = u² + 2as: v² = 10² + 2(3.0)(250) = 100 + 1500 = 1600, so v = √1600 = 40 m/s. Common traps are omitting the factor of 2 (√850 ≈ 29 m/s), ignoring u² = 100 (√1500 ≈ 39 m/s), or halving 1600 instead of taking its square root (800 m/s).",
     guideRef: "Equations of Motion (SUVAT)",
     difficulty: "core",
     hints: [
@@ -672,7 +672,7 @@ const p4Extra: MCQ[] = [
     guideRef: "Solving Motion Problems",
     difficulty: "core",
     hints: [
-      "Rearrange 0 = u² + 2as to see how stopping distance s depends on u.",
+      "Rearrange 0 = u² + 2as to see how the braking distance s depends on u.",
       "Since s depends on u², what happens to s when u is multiplied by 2?",
     ],
     strategy: "Use proportional scaling from v² = u² + 2as: doubling u quadruples braking distance.",
@@ -871,7 +871,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "A double-interrupt (two-segment) card breaks the single light beam twice: the logger computes u from the first segment's blocking time, v from the second segment's blocking time, and uses the time interval between the two interruptions to calculate a = (v − u) / t. A single solid card can only give one speed, never an acceleration.",
+          "A double-interrupt (two-segment) card breaks the single light beam twice: the logger computes u from the first segment's blocking time, v from the second segment's blocking time, and uses the time interval between the two interruptions to calculate a = (v − u) / t. A single solid card gives only one speed, and on its own that is not enough to find an acceleration.",
         guideRef: "Measuring Speed, Acceleration and g",
         difficulty: "core",
         hints: [
@@ -887,7 +887,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["0.15 m/s²", "15 m/s²", "0.75 m/s²", "1.5 m/s²"],
         answerIndex: 3,
         explanation:
-          "An increase in strip length of 1.5 cm (0.015 m) over a 0.10 s strip represents a speed increase Δv = 0.015 / 0.10 = 0.15 m/s. Because consecutive strips are 0.10 s apart in time, acceleration a = Δv / Δt = 0.15 / 0.10 = 1.5 m/s². Classic traps are forgetting to divide by 0.10 s a second time (giving 0.15 m/s²) or failing to convert cm to m (giving 15 m/s²).",
+          "An increase in strip length of 1.5 cm (0.015 m) over a 0.10 s strip represents a speed increase Δv = 0.015 / 0.10 = 0.15 m/s. Because consecutive strips are 0.10 s apart in time, acceleration a = Δv / Δt = 0.15 / 0.10 = 1.5 m/s². Classic traps are forgetting to divide by 0.10 s a second time (giving 0.15 m/s²) or making that slip and also leaving the length in cm (1.5 / 0.10, giving 15 m/s²).",
         guideRef: "Measuring Speed, Acceleration and g",
         difficulty: "core",
         hints: [
@@ -954,19 +954,19 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "Which word equation correctly states the Edexcel IGCSE motion equation that does not include time?",
         options: [
-          "(final velocity)² = (initial velocity)² + acceleration × distance",
-          "(final velocity)² = (initial velocity)² + 2 × acceleration × distance",
-          "final velocity = initial velocity + 2 × acceleration × distance",
-          "(final velocity)² = (initial velocity)² − 2 × acceleration × time",
+          "(final speed)² = (initial speed)² + acceleration × distance moved",
+          "(final speed)² = (initial speed)² + (2 × acceleration × distance moved)",
+          "final speed = initial speed + (2 × acceleration × distance moved)",
+          "(final speed)² = (initial speed)² − (2 × acceleration × time taken)",
         ],
         answerIndex: 1,
         explanation:
-          "The Edexcel 4PH1 specification quotes v² = u² + 2as in words as: (final velocity)² = (initial velocity)² + 2 × acceleration × distance. Common errors are dropping the factor of 2, forgetting to square the velocities, or replacing distance with time.",
+          "The Edexcel 4PH1 specification gives v² = u² + 2as in words as: (final speed)² = (initial speed)² + (2 × acceleration × distance moved). Common errors are dropping the factor of 2, forgetting to square the speeds, or replacing distance with time.",
         guideRef: "Equations of Motion (SUVAT)",
         difficulty: "warmup",
         hints: [
           "Start from the symbol equation v² = u² + 2as.",
-          "Check that both velocities are squared and the factor of 2 multiplies acceleration and distance.",
+          "Check that both speeds are squared and the factor of 2 multiplies acceleration and distance.",
         ],
         strategy: "Translate v² = u² + 2as term by term into words.",
       },
@@ -1100,7 +1100,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-motion-bm5-20",
         question:
-          "A sprinter accelerates uniformly from rest for 4.0 s and covers 16 m during the first 2.0 s. How much distance does she cover during the NEXT 2.0 s (between t = 2.0 s and t = 4.0 s)?",
+          "A racing driver accelerates uniformly from rest for 4.0 s and covers 16 m during the first 2.0 s. How much distance does she cover during the NEXT 2.0 s (between t = 2.0 s and t = 4.0 s)?",
         options: ["16 m", "32 m", "48 m", "64 m"],
         answerIndex: 2,
         explanation:
@@ -1461,7 +1461,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "The time interval is Δt = 10.0 − 2.0 = 8.0 s. Acceleration = gradient = (18.0 − 6.0) / 8.0 = 12.0 / 8.0 = 1.5 m/s². Distance = area of the trapezium under the line = ((6.0 + 18.0) / 2) × 8.0 = 12.0 × 8.0 = 96 m. Common traps are finding only the upper triangle area (½ × 8.0 × 12.0 = 48 m), using a full rectangle (8.0 × 18.0 = 144 m), or dividing by t = 10.0 s instead of Δt = 8.0 s.",
+          "The time interval is Δt = 10.0 − 2.0 = 8.0 s. Acceleration = gradient = (18.0 − 6.0) / 8.0 = 12.0 / 8.0 = 1.5 m/s². Distance = area of the trapezium under the line = ((6.0 + 18.0) / 2) × 8.0 = 12.0 × 8.0 = 96 m. Common traps are finding only the upper triangle area (½ × 8.0 × 12.0 = 48 m), using a full rectangle (8.0 × 18.0 = 144 m), or treating the line as if it started at the origin (18.0 / 10.0 = 1.8 m/s² and ½ × 10.0 × 18.0 = 90 m).",
         guideRef: "Speed–Time and Velocity–Time Graphs",
         difficulty: "challenge",
         hints: [

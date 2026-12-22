@@ -180,7 +180,7 @@ const p1Extra: MCQ[] = [
       "Ask whether any radioactive nuclei enter or touch the strawberries during the process.",
     ],
     strategy: "Apply the irradiation rule: external beam leaves zero radioactive atoms",
-    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
   },
   {
     id: "phys-nuclear-bm1-20",
@@ -384,7 +384,7 @@ const p2Extra: MCQ[] = [
       "Where do all the rotated beams overlap, and where do they travel separately?",
     ],
     strategy: "Explain beam rotation through dose concentration at the intersection",
-    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
   },
   {
     id: "phys-nuclear-bm2-20",
@@ -592,7 +592,7 @@ const p3Extra: MCQ[] = [
       "Ask where the radioactive atoms are located after the worker walks out of the room.",
     ],
     strategy: "Distinguish persistent internal contamination from removable external irradiation",
-    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
   },
   {
     id: "phys-nuclear-bm3-20",
@@ -780,7 +780,7 @@ const p4Extra: MCQ[] = [
       "Compare alpha's harm outside dead skin with its high ionising power inside delicate lung tissue.",
     ],
     strategy: "Contrast external skin barrier with internal alpha contamination in lungs",
-    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+    guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
   },
   {
     id: "phys-nuclear-bm4-19",
@@ -835,7 +835,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Rotating the zinc-sulfide screen all the way around allowed Geiger and Marsden to count scintillations at every angle, discovering both large-angle deflections (> 90°) and the rare ~1 in 8 000 alpha particles bouncing almost straight back (~180°). Had the screen stayed fixed behind the foil, the decisive evidence for a dense central nucleus would have been missed.",
+          "Rotating the zinc-sulfide screen all the way around allowed Geiger and Marsden to count scintillations at every angle, discovering that about 1 in 8 000 alpha particles were deflected through large angles (> 90°), a very few of them almost straight back (~180°). Had the screen stayed fixed behind the foil, the decisive evidence for a dense central nucleus would have been missed.",
         difficulty: "warmup",
         hints: [
           "Recall the three main observations from the Geiger–Marsden experiment.",
@@ -1202,7 +1202,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Compare each remaining half-life against the 1-hour scan time: reject both 'far too short' and 'far too long'.",
         ],
         strategy: "Filter medical tracers by two criteria: gamma emission AND half-life of hours",
-        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
       },
       {
         id: "phys-nuclear-bm5-20",
@@ -1223,7 +1223,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Match 'radioactive atoms present on an object' to contamination, and 'external exposure only' to irradiation.",
         ],
         strategy: "Test whether radioactive atoms transferred physically to classify contamination",
-        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
       },
     ],
   },
@@ -1626,7 +1626,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Match tongs, lead screen and speed to the three core irradiation precautions (distance, shielding, time).",
         ],
         strategy: "Apply distance, shielding and time to external irradiation hazards",
-        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
       },
       {
         id: "phys-nuclear-bm6-20",
@@ -1647,7 +1647,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Next imagine both isotopes inside soft internal tissue: which one is intensely ionising right next to living cells?",
         ],
         strategy: "Flip the dominant hazard between external (gamma) and internal (alpha)",
-        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
       },
     ],
   },

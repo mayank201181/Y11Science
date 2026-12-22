@@ -14,7 +14,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "In chemistry, a pure substance consists of only one type of particle (a single element or a single compound). Orange juice contains water, sugars, citric acid and flavour compounds mixed together, so it is a mixture even if nothing artificial was added. A common trap is confusing the everyday meaning of 'pure' (unadulterated or natural) with the strict chemical definition.",
+      "In chemistry, a pure substance is a single element or a single compound, with nothing else mixed in. Orange juice contains water, sugars, citric acid and flavour compounds mixed together, so it is a mixture even if nothing artificial was added. A common trap is confusing the everyday meaning of 'pure' (unadulterated or natural) with the strict chemical definition.",
     guideRef: "Purity and Why It Matters",
     difficulty: "warmup",
     hints: [
@@ -302,7 +302,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-analysis-bm2-15",
     question:
-      "A mixture of colourless organic compounds is separated on fluorescent chromatography paper and then viewed under an ultraviolet (UV) lamp. How are the separated spots detected?",
+      "Extension (beyond 4CH1): A mixture of colourless organic compounds is separated on fluorescent chromatography paper and then viewed under an ultraviolet (UV) lamp. How are the separated spots detected?",
     options: [
       "The spots react with UV light to form bright purple ninhydrin complexes",
       "The UV lamp heats the paper until the spots melt into oily rings",
@@ -462,7 +462,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-analysis-bm3-13",
     question:
-      "Two colourless solutions, X and Y, both form a white precipitate that dissolves in excess NaOH(aq). When excess aqueous ammonia is added to fresh portions, X's white precipitate stays insoluble while Y's dissolves to give a colourless solution. Which cations are in X and Y?",
+      "Extension (beyond 4CH1): Two colourless solutions, X and Y, both form a white precipitate that dissolves in excess NaOH(aq). When excess aqueous ammonia is added to fresh portions, X's white precipitate stays insoluble while Y's dissolves to give a colourless solution. Which cations are in X and Y?",
     options: [
       "X contains Ca²⁺; Y contains Al³⁺",
       "X contains Al³⁺; Y contains Zn²⁺",
@@ -483,7 +483,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-analysis-bm3-14",
     question:
-      "A student has unlabelled solutions of aluminium nitrate and calcium nitrate. Adding a few drops of NaOH(aq) produces a white precipitate in both tubes. What is observed when EXCESS NaOH(aq) is added to each tube?",
+      "Extension (beyond 4CH1): A student has unlabelled solutions of aluminium nitrate and calcium nitrate. Adding a few drops of NaOH(aq) produces a white precipitate in both tubes. What is observed when EXCESS NaOH(aq) is added to each tube?",
     options: [
       "Both white precipitates dissolve completely to leave colourless solutions",
       "The calcium precipitate dissolves, while the aluminium precipitate stays insoluble",
@@ -546,7 +546,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-analysis-bm3-17",
     question:
-      "How does the blue precipitate formed by aqueous copper(II) ions behave when EXCESS NaOH(aq) is added compared with EXCESS NH₃(aq)?",
+      "Extension (beyond 4CH1): How does the blue precipitate formed by aqueous copper(II) ions behave when EXCESS NaOH(aq) is added compared with EXCESS NH₃(aq)?",
     options: [
       "It dissolves to a deep blue solution in excess NaOH(aq), but stays insoluble in excess NH₃(aq)",
       "It stays an insoluble blue precipitate in both excess NaOH(aq) and excess NH₃(aq)",
@@ -588,7 +588,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-analysis-bm3-19",
     question:
-      "A few drops of aqueous ammonia are added to aluminium nitrate solution, forming a white metal hydroxide precipitate. Which balanced ionic equation shows how this precipitate forms?",
+      "Extension (beyond 4CH1): A few drops of aqueous ammonia are added to aluminium nitrate solution, forming a white metal hydroxide precipitate. Which balanced ionic equation shows how this precipitate forms?",
     options: [
       "Al²⁺(aq) + 2OH⁻(aq) → Al(OH)₂(s)",
       "Al³⁺(aq) + OH⁻(aq) → AlOH(s)",
@@ -610,7 +610,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-analysis-bm3-20",
     question:
-      "Excess aqueous ammonia is added separately to four test tubes containing aqueous solutions of Cu²⁺, Fe²⁺, Fe³⁺ and Zn²⁺. How many of the four tubes end up containing a clear solution with NO remaining precipitate?",
+      "Extension (beyond 4CH1): Excess aqueous ammonia is added separately to four test tubes containing aqueous solutions of Cu²⁺, Fe²⁺, Fe³⁺ and Zn²⁺. How many of the four tubes end up containing a clear solution with NO remaining precipitate?",
     options: [
       "One (only Zn²⁺)",
       "Two (Cu²⁺ and Zn²⁺)",
@@ -676,7 +676,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-analysis-bm4-13",
     question:
-      "A colourless, choking acidic gas is tested with damp filter paper soaked in acidified potassium manganate(VII) solution. The paper turns from purple to colourless. Which gas is confirmed and how does it act?",
+      "Extension (beyond 4CH1): A colourless, choking acidic gas is tested with damp filter paper soaked in acidified potassium manganate(VII) solution. The paper turns from purple to colourless. Which gas is confirmed and how does it act?",
     options: [
       "Chlorine (Cl₂), acting as an oxidising agent that bleaches the paper",
       "Ammonia (NH₃), acting as an alkaline base that neutralises the acid",
@@ -718,7 +718,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-analysis-bm4-15",
     question:
-      "A student adds acidified silver nitrate to an unknown halide solution and cannot tell by eye whether the pale precipitate is white AgCl or cream AgBr. When dilute aqueous ammonia is added, the precipitate dissolves completely. Which halide ion is present?",
+      "Extension (beyond 4CH1): A student adds acidified silver nitrate to an unknown halide solution and cannot tell by eye whether the pale precipitate is white AgCl or cream AgBr. When dilute aqueous ammonia is added, the precipitate dissolves completely. Which halide ion is present?",
     options: [
       "Iodide (I⁻), because silver iodide dissolves rapidly in dilute ammonia",
       "Bromide (Br⁻), because silver bromide dissolves completely in dilute ammonia",
@@ -727,7 +727,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Silver halide solubility in ammonia provides a reliable follow-up test when colours look similar: AgCl dissolves in dilute ammonia, AgBr is only partially soluble in concentrated ammonia, and AgI is insoluble in ammonia. Complete dissolution in dilute ammonia therefore confirms chloride (Cl⁻). A common trap is thinking AgBr dissolves in dilute ammonia too.",
+      "Silver halide solubility in ammonia provides a reliable follow-up test when colours look similar: AgCl dissolves in dilute ammonia, AgBr dissolves only in concentrated ammonia, and AgI is insoluble in ammonia. Complete dissolution in dilute ammonia therefore confirms chloride (Cl⁻). A common trap is thinking AgBr dissolves in dilute ammonia too.",
     guideRef: "Identifying Anions",
     difficulty: "core",
     hints: [
@@ -802,7 +802,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-analysis-bm4-19",
     question:
-      "A student adds aluminium powder and NaOH(aq) directly to a solution of ammonium chloride, warms the mixture, and observes a gas turning damp red litmus blue. They conclude nitrate ions are present. Why is this conclusion invalid?",
+      "Extension (beyond 4CH1): A student adds aluminium powder and NaOH(aq) directly to a solution of ammonium chloride, warms the mixture, and observes a gas turning damp red litmus blue. They conclude nitrate ions are present. Why is this conclusion invalid?",
     options: [
       "Aluminium reacts with chloride ions to produce chlorine gas, which turns red litmus blue",
       "Ammonium chloride prevents aluminium from dissolving in sodium hydroxide solution",
@@ -823,7 +823,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-analysis-bm4-20",
     question:
-      "Three unlabelled gas jars contain ammonia (NH₃), chlorine (Cl₂) and sulfur dioxide (SO₂). Damp blue litmus paper and damp red litmus paper are placed in each jar. Which set of observations identifies NH₃, Cl₂ and SO₂ respectively?",
+      "Extension (beyond 4CH1): Three unlabelled gas jars contain ammonia (NH₃), chlorine (Cl₂) and sulfur dioxide (SO₂). Damp blue litmus paper and damp red litmus paper are placed in each jar. Which set of observations identifies NH₃, Cl₂ and SO₂ respectively?",
     options: [
       "NH₃ bleaches litmus; Cl₂ turns blue litmus red only; SO₂ turns red litmus blue",
       "NH₃ turns red litmus blue; Cl₂ bleaches litmus white; SO₂ turns blue litmus red without bleaching",
@@ -853,7 +853,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-01",
         question:
-          "Which list contains ONLY genuine advantages of instrumental methods of analysis compared with traditional wet test-tube chemical tests?",
+          "Extension (beyond 4CH1): Which list contains ONLY genuine advantages of instrumental methods of analysis compared with traditional wet test-tube chemical tests?",
         options: [
           "Lower equipment cost, larger sample volume required, and visual colour matching",
           "Greater sensitivity, faster analysis, higher accuracy, and smaller sample size needed",
@@ -874,7 +874,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-02",
         question:
-          "Which instrumental method of analysis is specifically used to identify isotopes of an element and measure relative atomic or molecular mass?",
+          "Extension (beyond 4CH1): Which instrumental method of analysis is specifically used to identify isotopes of an element and measure relative atomic or molecular mass?",
         options: [
           "Paper chromatography with ninhydrin spray",
           "Infrared (IR) absorption spectroscopy",
@@ -890,12 +890,12 @@ const extraPapers: Paper<MCQ>[] = [
           "Focus on the keywords 'isotopes' and 'relative atomic/molecular mass'.",
           "Which instrument's name directly refers to measuring mass?",
         ],
-        strategy: "Match each syllabus instrument name to its specific analytical job.",
+        strategy: "Match each instrument name to its specific analytical job.",
       },
       {
         id: "chem-analysis-bm5-03",
         question:
-          "Which instrumental method serves as a precise, quantitative electronic version of the traditional laboratory flame test for identifying and measuring metal ions?",
+          "Extension (beyond 4CH1): Which instrumental method serves as a precise, quantitative electronic version of the traditional laboratory flame test for identifying and measuring metal ions?",
         options: [
           "Atomic absorption or atomic emission spectroscopy",
           "Simple distillation with a side-arm thermometer",
@@ -916,7 +916,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-04",
         question:
-          "Instrumental methods are faster and more sensitive than test-tube reactions, yet simple chemical tests are still widely used for routine identification. What is the main reason for this trade-off?",
+          "Extension (beyond 4CH1): Instrumental methods are faster and more sensitive than test-tube reactions, yet simple chemical tests are still widely used for routine identification. What is the main reason for this trade-off?",
         options: [
           "Instrumental machines cannot identify metal cations or organic compounds accurately",
           "Instrumental results always have greater human colour-matching error than test tubes",
@@ -937,7 +937,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-05",
         question:
-          "A forensic scientist collects less than 1 mg of an unknown powder from a crime scene and needs to check for trace levels of a toxic substance. Why is an instrumental method preferred over test-tube chemical tests here?",
+          "Extension (beyond 4CH1): A forensic scientist collects less than 1 mg of an unknown powder from a crime scene and needs to check for trace levels of a toxic substance. Why is an instrumental method preferred over test-tube chemical tests here?",
         options: [
           "It requires only a tiny sample and is sensitive enough to detect trace concentrations",
           "It turns the powder into a large precipitate visible across a laboratory",
@@ -958,7 +958,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-06",
         question:
-          "In a school test-tube analysis, two students argue over whether a flame test looks orange-red or red-crimson. How do instrumental methods overcome this kind of analytical error?",
+          "Extension (beyond 4CH1): In a school test-tube analysis, two students argue over whether a flame test looks orange-red or red-crimson. How do instrumental methods overcome this kind of analytical error?",
         options: [
           "They use brighter Bunsen flames so students can judge colours faster by eye",
           "They add locating agents like ninhydrin to make all metal ions turn dark purple",
@@ -979,7 +979,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-07",
         question:
-          "A quality-control lab must rapidly separate and identify multiple organic components in dozens of liquid perfume samples automatically. Which instrumental combination from the syllabus is best suited to this work?",
+          "Extension (beyond 4CH1): A quality-control lab must rapidly separate and identify multiple organic components in dozens of liquid perfume samples automatically. Which instrumental combination is best suited to this work?",
         options: [
           "Simple filtration combined with visual limewater bubbling",
           "Chromatography linked to electronic detectors (such as GC or HPLC) and IR spectroscopy",
@@ -1142,7 +1142,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-15",
         question:
-          "Pure aspirin melts sharply at 136 °C. Quality control records the melting behaviour of four factory batches: Batch 1 melts at 135.5–136.0 °C; Batch 2 melts at 131–135 °C; Batch 3 melts sharply at 136.0 °C; Batch 4 melts at 128–134 °C. Which order ranks the batches from PUREST to LEAST PURE?",
+          "Pure aspirin melts sharply at 135 °C. Quality control records the melting behaviour of four factory batches: Batch 1 melts at 134.5–135.0 °C; Batch 2 melts at 130–134 °C; Batch 3 melts sharply at 135.0 °C; Batch 4 melts at 127–133 °C. Which order ranks the batches from PUREST to LEAST PURE?",
         options: [
           "Batch 4, Batch 2, Batch 1, Batch 3",
           "Batch 3, Batch 2, Batch 1, Batch 4",
@@ -1151,7 +1151,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Purity decreases as the melting range widens and drops further below 136 °C. Batch 3 melts sharply at 136.0 °C (purest), Batch 1 has a narrow 0.5 °C range near 136 °C, Batch 2 has a 4 °C depressed range (131–135 °C), and Batch 4 has the widest, most depressed 6 °C range (128–134 °C, least pure). A common trap is reversing the ranking from least pure to purest.",
+          "Purity decreases as the melting range widens and drops further below 135 °C. Batch 3 melts sharply at 135.0 °C (purest), Batch 1 has a narrow 0.5 °C range near 135 °C, Batch 2 has a 4 °C depressed range (130–134 °C), and Batch 4 has the widest, most depressed 6 °C range (127–133 °C, least pure). A common trap is reversing the ranking from least pure to purest.",
         guideRef: "Purity and Why It Matters",
         difficulty: "challenge",
         hints: [
@@ -1206,7 +1206,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm5-18",
         question:
-          "A water utility monitors drinking water continuously for trace copper(II) ions at concentrations far too low to form any visible blue precipitate with NaOH(aq) or colour a Bunsen flame. Which analytical method should they use, and why?",
+          "Extension (beyond 4CH1): A water utility monitors drinking water continuously for trace copper(II) ions at concentrations far too low to form any visible blue precipitate with NaOH(aq) or colour a Bunsen flame. Which analytical method should they use, and why?",
         options: [
           "Excess aqueous ammonia, because it amplifies trace copper ions into large solid crystals",
           "Paper chromatography with ninhydrin, because copper ions form dark purple spots on paper",
@@ -1277,7 +1277,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-01",
         question:
-          "A piece of dry blue cobalt(II) chloride paper is held at the mouth of a gently heated test tube and turns pink. What does this observation confirm?",
+          "Extension (beyond 4CH1): A piece of dry blue cobalt(II) chloride paper is held at the mouth of a gently heated test tube and turns pink. What does this observation confirm?",
         options: [
           "The gas emerging from the tube is pure oxygen gas",
           "The gas emerging from the tube is strongly acidic chlorine",
@@ -1340,7 +1340,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-04",
         question:
-          "A blue aqueous solution M gives a blue precipitate insoluble in excess NaOH(aq) and a blue-green flame test. Warming a portion with NaOH(aq) alone releases no gas, but warming a fresh portion with aluminium powder and NaOH(aq) releases a gas that turns damp red litmus blue. What is the solute in M?",
+          "Extension (beyond 4CH1): A blue aqueous solution M gives a blue precipitate insoluble in excess NaOH(aq) and a blue-green flame test. Warming a portion with NaOH(aq) alone releases no gas, but warming a fresh portion with aluminium powder and NaOH(aq) releases a gas that turns damp red litmus blue. What is the solute in M?",
         options: [
           "Copper(II) sulfate, CuSO₄",
           "Copper(II) nitrate, Cu(NO₃)₂",
@@ -1424,7 +1424,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-08",
         question:
-          "An aqueous solution of Salt T gives a white precipitate that dissolves in excess NaOH(aq), but a white precipitate that stays insoluble in excess NH₃(aq). A separate portion acidified with dilute HNO₃ gives a cream precipitate with AgNO₃(aq). Identify Salt T.",
+          "Extension (beyond 4CH1): An aqueous solution of Salt T gives a white precipitate that dissolves in excess NaOH(aq), but a white precipitate that stays insoluble in excess NH₃(aq). A separate portion acidified with dilute HNO₃ gives a cream precipitate with AgNO₃(aq). Identify Salt T.",
         options: [
           "Zinc bromide, ZnBr₂",
           "Aluminium bromide, AlBr₃",
@@ -1531,7 +1531,7 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "An aqueous solution is suspected to contain BOTH sodium carbonate and sodium sulfate. Which single-sample procedure reliably confirms BOTH anions without false positives?",
         options: [
-          "Add BaCl₂(aq) first for a white sulfate precipitate, then add dilute HCl to confirm carbonate",
+          "Add BaCl₂(aq) first and take any white precipitate as proof of sulfate, then add dilute HCl to confirm carbonate",
           "Add dilute H₂SO₄ first to confirm carbonate, then add BaCl₂(aq) to test the solution for sulfate",
           "Add AgNO₃(aq) first to precipitate carbonate, then bubble limewater through to confirm sulfate",
           "Add excess dilute HCl first to confirm and remove carbonate, then add BaCl₂(aq) to confirm sulfate",
@@ -1550,7 +1550,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-14",
         question:
-          "Acidified silver nitrate is added to two halide solutions, P and Q, giving similar pale precipitates. When concentrated aqueous ammonia is added, precipitate P partially dissolves while precipitate Q remains completely insoluble. Which anions are present in P and Q?",
+          "Extension (beyond 4CH1): Acidified silver nitrate is added to two halide solutions, P and Q, giving similar pale precipitates. When concentrated aqueous ammonia is added, precipitate P dissolves while precipitate Q does not. Which anions are present in P and Q?",
         options: [
           "P contains Br⁻; Q contains I⁻",
           "P contains I⁻; Q contains Br⁻",
@@ -1559,19 +1559,19 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Silver bromide (AgBr) is partially soluble in concentrated aqueous ammonia, whereas silver iodide (AgI) is insoluble even in concentrated ammonia (and AgCl dissolves easily even in dilute ammonia). Therefore P contains Br⁻ and Q contains I⁻. A common trap is swapping AgBr and AgI or assuming AgBr is completely insoluble in ammonia.",
+          "Silver iodide (AgI) is the only one of the three silver halides that stays undissolved in concentrated aqueous ammonia, so Q contains I⁻. Silver bromide (AgBr) does dissolve in concentrated ammonia, although it hardly dissolves in dilute ammonia, so P contains Br⁻. A common trap is swapping AgBr and AgI or assuming AgBr is completely insoluble in ammonia.",
         guideRef: "Identifying Anions",
         difficulty: "challenge",
         hints: [
           "Which silver halide is completely INSOLUBLE in ammonia of any concentration?",
-          "Which silver halide is partially soluble in concentrated ammonia?",
+          "Which silver halide dissolves in concentrated ammonia but hardly at all in dilute ammonia?",
         ],
-        strategy: "Use solubility in concentrated NH₃ (AgBr partially soluble vs AgI insoluble) to separate pale halide precipitates.",
+        strategy: "Use solubility in concentrated NH₃ (AgBr dissolves, AgI does not) to separate pale halide precipitates.",
       },
       {
         id: "chem-analysis-bm6-15",
         question:
-          "Aqueous sodium hydroxide is added dropwise and then in excess to four unlabelled solutions: FeCl₂, FeCl₃, ZnCl₂ and CaCl₂. Can NaOH(aq) alone uniquely identify all four solutions?",
+          "Extension (beyond 4CH1): Aqueous sodium hydroxide is added dropwise and then in excess to four unlabelled solutions: FeCl₂, FeCl₃, ZnCl₂ and CaCl₂. Can NaOH(aq) alone uniquely identify all four solutions?",
         options: [
           "No, because ZnCl₂ and CaCl₂ both give white precipitates insoluble in excess NaOH(aq)",
           "Yes, because each gives a distinct result: green insoluble, red-brown insoluble, white soluble in excess, and white insoluble",
@@ -1655,7 +1655,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-19",
         question:
-          "A choking gas released in a reaction turns damp blue litmus paper red and turns damp acidified potassium manganate(VII) paper from purple to colourless, but does NOT bleach litmus paper white. Which gas is present?",
+          "Extension (beyond 4CH1): A choking gas released in a reaction turns damp blue litmus paper red and turns damp acidified potassium manganate(VII) paper from purple to colourless, but does NOT bleach litmus paper white. Which gas is present?",
         options: [
           "Sulfur dioxide, SO₂",
           "Chlorine, Cl₂",
@@ -1676,7 +1676,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-analysis-bm6-20",
         question:
-          "A research chemist needs to measure the exact isotopic composition (relative abundances of ²⁴Mg, ²⁵Mg and ²⁶Mg) of a pure magnesium sample. Why must mass spectrometry be used instead of wet chemical tests?",
+          "Extension (beyond 4CH1): A research chemist needs to measure the exact isotopic composition (relative abundances of ²⁴Mg, ²⁵Mg and ²⁶Mg) of a pure magnesium sample. Why must mass spectrometry be used instead of wet chemical tests?",
         options: [
           "Magnesium isotopes have different ionic charges, so NaOH(aq) precipitates only ²⁴Mg",
           "Wet chemical tests destroy the atomic nuclei and convert ²⁵Mg into ²⁶Mg",

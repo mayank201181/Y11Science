@@ -39,7 +39,7 @@ Units for both: m/s (or km/h, cm/s, etc.). Always state units in answers.
   <path d="M 40 160 Q 120 60 200 100 Q 260 130 280 60" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-dasharray="6,3"/>
   <!-- displacement arrow -->
   <line x1="40" y1="160" x2="280" y2="60" stroke="#34d399" stroke-width="2.5"/>
-  <polygon points="280,60 268,68 274,55" fill="#34d399"/>
+  <polygon points="275.4,61.9 266.6,72 262,61" fill="#34d399"/>
   <!-- labels -->
   <circle cx="40" cy="160" r="5" fill="#fbbf24"/>
   <text x="14" y="178" fill="#b7bce0" font-size="12" font-family="sans-serif">Start</text>
@@ -65,10 +65,10 @@ Units for both: m/s (or km/h, cm/s, etc.). Always state units in answers.
 
       discovery: {
         problem: "A car drives 60 km east, then 60 km west, taking 2 hours total. What is its average speed? What is its average velocity? Are they the same?",
-        idea: "Average speed = total distance / time = 120 km / 2 h = 60 km/h. Average velocity = displacement / time = 0 / 2 h = 0 km/h. They differ because the car returned to its start — speed cannot be zero, but velocity can be when net displacement is zero.",
+        idea: "Average speed = total distance / time = 120 km / 2 h = 60 km/h. Average velocity = displacement / time = 0 / 2 h = 0 km/h. They differ because the car returned to its start: its average speed cannot be zero, because it has moved, but its average velocity is zero because its net displacement is zero.",
       },
 
-      whyItWorks: "Velocity must be a vector because Newton's second law (F = ma) involves forces which are vectors — to be consistent, the quantities derived from position must also carry direction information. Displacement is the vector version of distance, and velocity is displacement per unit time.",
+      whyItWorks: "Velocity is a vector because it is displacement (a vector) divided by time (a scalar), so it keeps the direction of the displacement. Speed is distance (a scalar) divided by time, so it has no direction.",
 
       strategies: ["Draw a number line or sketch and mark start/finish to identify displacement direction.", "Distinguish 'how far travelled' (distance) from 'how far from start' (displacement)."],
     },
@@ -106,7 +106,7 @@ Units: m/s² (metres per second squared).
         idea: "Taking the initial direction of motion as positive, final velocity = 0, so Δv = 0 − 15 = −15 m/s. Therefore a = −15 / 6 = −2.5 m/s². Negative — confirming deceleration. The sign tells us the acceleration opposes the motion.",
       },
 
-      whyItWorks: "The definition a = Δv / t is derived from Newton's second law F = ma. If a net force acts in the direction of motion, v increases (positive a); if the net force opposes motion, v decreases (negative a). Deceleration is not a separate physical quantity — it is just a negative acceleration.",
+      whyItWorks: "a = Δv / t is simply the definition of acceleration; it is not derived from any law. Newton's second law, F = ma, then tells you what causes an acceleration: if a net force acts in the direction of motion, v increases (positive a); if the net force opposes motion, v decreases (negative a). Deceleration is not a separate physical quantity — it is just a negative acceleration.",
 
       strategies: ["Always define a positive direction first, then assign signs to u and v.", "Unit analysis: (m/s) / s = m/s² confirms the formula structure."],
     },
@@ -140,16 +140,16 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
   <text x="12" y="100" fill="#b7bce0" font-size="12" font-family="sans-serif" text-anchor="middle" transform="rotate(-90,12,100)">Distance (m)</text>
   <!-- Stationary segment: flat from x=40 to x=80, y=150 -->
   <line x1="40" y1="150" x2="80" y2="150" stroke="#38bdf8" stroke-width="2.5"/>
-  <text x="55" y="144" fill="#38bdf8" font-size="10" font-family="sans-serif">Stationary</text>
+  <text x="44" y="164" fill="#38bdf8" font-size="10" font-family="sans-serif">Stationary</text>
   <!-- Constant speed: straight line from (80,150) to (140,110) -->
   <line x1="80" y1="150" x2="140" y2="110" stroke="#34d399" stroke-width="2.5"/>
-  <text x="95" y="125" fill="#34d399" font-size="10" font-family="sans-serif">Constant speed</text>
+  <text x="120" y="141" fill="#34d399" font-size="10" font-family="sans-serif">Constant speed</text>
   <!-- Accelerating: curve from (140,110) to (210,50) -->
-  <path d="M 140 110 Q 160 100 210 50" stroke="#fbbf24" stroke-width="2.5" fill="none"/>
-  <text x="148" y="80" fill="#fbbf24" font-size="10" font-family="sans-serif">Accelerating</text>
+  <path d="M 140 110 Q 185 80 210 50" stroke="#fbbf24" stroke-width="2.5" fill="none"/>
+  <text x="192" y="92" fill="#fbbf24" font-size="10" font-family="sans-serif">Accelerating</text>
   <!-- Decelerating: curve from (210,50) to (280,35) -->
-  <path d="M 210 50 Q 250 42 280 35" stroke="#fb7185" stroke-width="2.5" fill="none"/>
-  <text x="218" y="32" fill="#fb7185" font-size="10" font-family="sans-serif">Decelerating</text>
+  <path d="M 210 50 Q 231 25 280 25" stroke="#fb7185" stroke-width="2.5" fill="none"/>
+  <text x="238" y="47" fill="#fb7185" font-size="10" font-family="sans-serif">Decelerating</text>
   <!-- origin label -->
   <text x="32" y="184" fill="#b7bce0" font-size="10" font-family="sans-serif">O</text>
 </svg>`,
@@ -164,7 +164,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
         "Instantaneous speed at a point on a curve = gradient of the tangent at that point.",
       ],
 
-      thinkDeeper: "A distance–time graph can never have a gradient that is vertical (infinite) or negative — distance cannot decrease (you cannot un-travel a path). However, a displacement–time graph CAN have a negative gradient (object moving back toward the origin) and CAN show displacement returning to zero.",
+      thinkDeeper: "A distance–time graph can never be vertical, because that would mean an infinite speed. If the y-axis is the total distance travelled, the line cannot slope downwards either (you cannot un-travel a path). But many exam graphs plot the distance from a starting point: then a line sloping downwards means the object is coming back, and the size of its gradient is still its speed. A displacement–time graph can also have a negative gradient, and can return to zero.",
 
       strategies: ["Always identify the graph region first (flat / straight / curved increasing / curved decreasing) before calculating.", "For gradient calculations, use the largest triangle you can draw to reduce reading errors."],
     },
@@ -176,7 +176,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
 **Reading the graph:**
 - **Gradient = acceleration.** Positive gradient → acceleration; negative gradient → deceleration.
 - **Horizontal line** → constant speed (zero acceleration).
-- **Area under the graph = distance travelled.** For irregular shapes, break into triangles, rectangles, and trapezoids.
+- **Area under the graph = distance travelled.** For irregular shapes, break into triangles, rectangles, and trapeziums.
 
 **Calculating area:**
 - Rectangle: area = length × height = t × v (units: s × m/s = m ✓)
@@ -201,7 +201,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
   <text x="12" y="105" fill="#b7bce0" font-size="12" font-family="sans-serif" text-anchor="middle" transform="rotate(-90,12,105)">Speed (m/s)</text>
   <!-- Speed axis tick: v_max at y=55 -->
   <line x1="40" y1="55" x2="45" y2="55" stroke="#b7bce0" stroke-width="1"/>
-  <text x="8" y="59" fill="#b7bce0" font-size="10" font-family="sans-serif">v</text>
+  <text x="30" y="59" fill="#b7bce0" font-size="10" font-family="sans-serif">v</text>
   <!-- Time ticks: t1=135 (end of accel), t2=255 (end of const) -->
   <line x1="135" y1="175" x2="135" y2="180" stroke="#b7bce0" stroke-width="1"/>
   <text x="130" y="192" fill="#b7bce0" font-size="10" font-family="sans-serif">t1</text>
@@ -221,7 +221,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
   <text x="162" y="120" fill="#34d399" font-size="10" font-family="sans-serif">Area = dist</text>
   <text x="162" y="132" fill="#34d399" font-size="10" font-family="sans-serif">(rectangle)</text>
   <!-- Gradient annotation -->
-  <text x="60" y="90" fill="#fbbf24" font-size="10" font-family="sans-serif">gradient = a</text>
+  <text x="49" y="78" fill="#fbbf24" font-size="10" font-family="sans-serif">gradient = a</text>
   <!-- origin -->
   <text x="30" y="187" fill="#b7bce0" font-size="10" font-family="sans-serif">O</text>
 </svg>`,
@@ -253,7 +253,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
 - **a** = acceleration (m/s²)
 - **t** = time (s)
 
-**The three IGCSE equations of motion:**
+**Three equations of motion to know:**
 
 > v = u + at
 
@@ -261,7 +261,7 @@ For a curved graph, the **instantaneous speed** at a point is found by drawing a
 
 > v² = u² + 2as
 
-Edexcel 4PH1 quotes the last one in words: **(final speed)² = (initial speed)² + (2 × acceleration × distance moved).** A fourth, **s = ut + ½at²**, is also widely used (it follows by combining the first two), and Cambridge accepts it.
+Edexcel 4PH1 quotes the last one in words: **(final speed)² = (initial speed)² + (2 × acceleration × distance moved).** A fourth, **s = ut + ½at²**, is also widely used (it follows by combining the first two). The equation list you are given in the 4PH1 exam has a = (v − u)/t, which is the first equation rearranged, and v² = u² + 2as. The other two are not on it, but they are correct and you can use them.
 
 **Choosing the right equation.** List what you know and what you want, then pick the equation that contains exactly those quantities:
 - Missing **s** (distance not involved) → use **v = u + at**.
@@ -280,7 +280,7 @@ Edexcel 4PH1 quotes the last one in words: **(final speed)² = (initial speed)²
       keyPoints: [
         "SUVAT equations apply ONLY when acceleration is uniform (constant).",
         "v = u + at (no s); s = ((u + v)/2) × t (no a); v² = u² + 2as (no t).",
-        "s = ut + ½at² is the combined form, accepted by both boards.",
+        "s = ut + ½at² is the combined form. It is not on the 4PH1 equation list, but it is correct and you can use it.",
         "Edexcel states v² = u² + 2as in words: (final speed)² = (initial speed)² + (2 × acceleration × distance moved).",
         "Choose the equation that omits the quantity you neither know nor want.",
         "For an object starting from rest, u = 0, which simplifies every equation.",
@@ -374,8 +374,8 @@ As the object speeds up, drag increases until drag = weight. At this point the *
   <!-- Stage 2 -->
   <circle cx="160" cy="90" r="18" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="160" y="94" fill="#eef0ff" font-size="10" font-family="sans-serif" text-anchor="middle">ball</text>
-  <line x1="160" y1="108" x2="160" y2="155" stroke="#fb7185" stroke-width="2.5"/>
-  <polygon points="160,157 155,147 165,147" fill="#fb7185"/>
+  <line x1="160" y1="108" x2="160" y2="160" stroke="#fb7185" stroke-width="2.5"/>
+  <polygon points="160,162 155,152 165,152" fill="#fb7185"/>
   <text x="172" y="135" fill="#fb7185" font-size="10" font-family="sans-serif">W</text>
   <line x1="160" y1="72" x2="160" y2="32" stroke="#34d399" stroke-width="2"/>
   <polygon points="160,30 155,40 165,40" fill="#34d399"/>
@@ -384,11 +384,11 @@ As the object speeds up, drag increases until drag = weight. At this point the *
   <!-- Stage 3 -->
   <circle cx="264" cy="90" r="18" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="264" y="94" fill="#eef0ff" font-size="10" font-family="sans-serif" text-anchor="middle">ball</text>
-  <line x1="264" y1="108" x2="264" y2="150" stroke="#fb7185" stroke-width="2.5"/>
-  <polygon points="264,152 259,142 269,142" fill="#fb7185"/>
+  <line x1="264" y1="108" x2="264" y2="160" stroke="#fb7185" stroke-width="2.5"/>
+  <polygon points="264,162 259,152 269,152" fill="#fb7185"/>
   <text x="276" y="132" fill="#fb7185" font-size="10" font-family="sans-serif">W</text>
-  <line x1="264" y1="72" x2="264" y2="30" stroke="#34d399" stroke-width="2.5"/>
-  <polygon points="264,28 259,38 269,38" fill="#34d399"/>
+  <line x1="264" y1="72" x2="264" y2="20" stroke="#34d399" stroke-width="2.5"/>
+  <polygon points="264,18 259,28 269,28" fill="#34d399"/>
   <text x="274" y="50" fill="#34d399" font-size="10" font-family="sans-serif">F_d</text>
   <text x="264" y="185" fill="#b7bce0" font-size="10" font-family="sans-serif" text-anchor="middle">Terminal v</text>
 </svg>`,
@@ -441,7 +441,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
         "Multi-stage problems: find final velocity of each stage; it becomes the initial velocity of the next.",
         "Two-object problems: set up position equations for each, then solve s_A = s_B.",
         "Always check units and physical plausibility of your answer.",
-        "Area under a v–t graph requires correct identification of shape (triangle, rectangle, trapezoid).",
+        "Area under a v–t graph requires correct identification of shape (triangle, rectangle, trapezium).",
       ],
 
       strategies: ["Tabulate knowns/unknowns (UVAST table).", "Sketch the v–t graph even if it is not given — it reveals which formula to use.", "For area questions: shade the region, name the shape, calculate."],
@@ -477,11 +477,11 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
       { front: "What does the area under a velocity–time graph represent?", back: "The distance (or displacement) travelled." },
       { front: "What is the acceleration of free fall near Earth's surface?", back: "g = 10 m/s² (Edexcel 4PH1 standard value)." },
       { front: "What is terminal velocity?", back: "The constant maximum speed reached when drag (air resistance) equals weight, so the resultant force and acceleration are both zero." },
-      { front: "How does a curved distance–time graph getting steeper indicate?", back: "Increasing speed (acceleration)." },
+      { front: "What does a distance–time graph that curves and gets steeper show?", back: "Increasing speed (acceleration)." },
       { front: "What is deceleration?", back: "Negative acceleration — the object is slowing down. Acceleration and velocity point in opposite directions." },
       { front: "A flat (horizontal) line on a velocity–time graph means…?", back: "Constant speed (zero acceleration)." },
       { front: "Why does a parachutist slow down after opening a parachute?", back: "The open parachute greatly increases drag, making drag > weight, so resultant force acts upward (against motion), decelerating the parachutist to a new, lower terminal velocity." },
-      { front: "State the three IGCSE equations of motion (constant acceleration).", back: "v = u + at;  s = ((u + v)/2) × t;  v² = u² + 2as.  (Also s = ut + ½at².)" },
+      { front: "State three equations of motion for constant acceleration.", back: "v = u + at;  s = ((u + v)/2) × t;  v² = u² + 2as.  (Also s = ut + ½at².)" },
       { front: "When can you use the SUVAT equations of motion?", back: "Only when the acceleration is uniform (constant). They do not apply if a changes." },
       { front: "Which equation of motion has no time t in it?", back: "v² = u² + 2as — use it when time is neither given nor wanted." },
       { front: "How do you measure the acceleration of free fall g?", back: "Drop a ball from rest through a measured height h and time the fall t (electronically). Then g = 2h / t². Plotting h against t² gives a line of gradient ½g." },
@@ -533,17 +533,17 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
         question: "A car travels 240 m in 12 s. What is its average speed?",
         options: ["2880 m/s", "252 m/s", "20 m/s", "228 m/s"],
         answerIndex: 2,
-        explanation: "Average speed = distance / time = 240 / 12 = 20 m/s. The other options result from multiplying or adding instead of dividing.",
+        explanation: "Average speed = distance / time = 240 / 12 = 20 m/s. The other options result from multiplying, adding or subtracting instead of dividing.",
         difficulty: "warmup",
         guideRef: "Distance, Displacement, Speed and Velocity",
       },
       {
         id: "phys-motion-mcq-q03",
-        question: "A ball is thrown upward and reaches its highest point. At that instant, which statement is correct?",
+        question: "A ball is thrown vertically upward and reaches its highest point. At that instant, which statement is correct?",
         options: [
           "Both speed and acceleration are zero.",
           "Speed is zero but acceleration is approximately 10 m/s² downward.",
-          "Speed is zero and acceleration is zero.",
+          "Speed is zero but acceleration is approximately 10 m/s² upward.",
           "Speed is 10 m/s upward and acceleration is zero.",
         ],
         answerIndex: 1,
@@ -616,7 +616,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
         markScheme: [
           "a = (v − u) / t or correct substitution (1 mark)",
           "a = 2.0 m/s² with unit (1 mark)",
-          "Distance (accel phase) = ½ × 6 × 12 = 36 m / area of triangle method (1 mark)",
+          "Distance (accel phase) = ½ × 6 × 12 = 36 m / area of triangle method, or one trapezium for the whole graph, ½ × (10 + 16) × 12, which earns this mark and the next (1 mark)",
           "Distance (const. phase) = 12 × 10 = 120 m (1 mark)",
           "Total = 156 m with unit (1 mark)",
         ],
@@ -684,7 +684,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
           "a = 4.0 m/s² (1 mark)",
           "Phase 2: a = (0 − 20) / 4 (1 mark)",
           "a = −5.0 m/s² / deceleration = 5.0 m/s² (1 mark)",
-          "Phase 1 distance = ½ × 5 × 20 = 50 m (1 mark)",
+          "Phase 1 distance = ½ × 5 × 20 = 50 m, or one triangle for the whole graph, ½ × 9 × 20, which earns this mark and the next (1 mark)",
           "Phase 2 distance = ½ × 4 × 20 = 40 m (1 mark)",
           "Total = 90 m (1 mark)",
         ],
@@ -1237,7 +1237,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
           },
           {
             id: "phys-motion-bm4-06",
-            question: "A ball is dropped (g = 10 m/s²). On a velocity–time graph for its fall (ignoring air resistance), the line is:",
+            question: "A ball is dropped (g = 10 m/s²). On a velocity–time graph for its fall (taking downwards as positive and ignoring air resistance), the line is:",
             options: [
               "Horizontal",
               "A straight line through the origin with gradient 10 m/s²",
@@ -1298,7 +1298,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "Use v² = u² + 2as with v = 0.",
               "0 = 900 − 12s.",
             ],
-            strategy: "Use v² = u² + 2as for stopping distance",
+            strategy: "Use v² = u² + 2as for braking distance",
           },
           {
             id: "phys-motion-bm4-10",
@@ -1437,7 +1437,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "a = (15 − 0)/5.0 (1 mark)",
               "3.0 m/s² (1 mark)",
-              "correct equation s = ut + ½at² or average-speed method (1 mark)",
+              "correct equation: s = ut + ½at², or v² = u² + 2as, or average-speed method (1 mark)",
               "correct substitution (1 mark)",
               "37.5 m (accept 38 m) (1 mark)",
             ],
@@ -1477,8 +1477,8 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "a = (12 − 60)/16 (1 mark)",
               "−3.0 m/s² / deceleration 3.0 m/s² (1 mark)",
-              "average speed = (60 + 12)/2 = 36 m/s OR area method (1 mark)",
-              "distance = 36 × 16 (1 mark)",
+              "average speed = (60 + 12)/2 = 36 m/s OR area method OR v² = u² + 2as (1 mark)",
+              "distance = 36 × 16, or correct substitution in the equation used (1 mark)",
               "576 m (1 mark)",
             ],
             commonError: "Using only the final speed (12 m/s) or only the initial speed (60 m/s) instead of the average speed when finding the distance.",
@@ -1524,7 +1524,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
           },
           {
             id: "phys-motion-bq1-08",
-            question: "A sprinter accelerates uniformly from rest and covers 100 m in 12.5 s, finishing at her top speed.\n(a) Calculate her average speed over the 100 m. [2]\n(b) Assuming uniform acceleration from rest, show that her top speed at the finish is about 16 m/s. [2]\n(c) Calculate her acceleration. [2]",
+            question: "A track cyclist accelerates uniformly from rest and covers 100 m in 12.5 s, finishing at her top speed.\n(a) Calculate her average speed over the 100 m. [2]\n(b) Assuming uniform acceleration from rest, show that her top speed at the finish is about 16 m/s. [2]\n(c) Calculate her acceleration. [2]",
             marks: 6,
             modelAnswer: "(a) average speed = total distance / time = 100 / 12.5 = 8.0 m/s\n\n(b) For uniform acceleration from rest, average speed = (0 + v)/2 = v/2. So v = 2 × average speed = 2 × 8.0 = 16 m/s ✓\n\n(c) a = (v − u)/t = (16 − 0)/12.5 = 1.28 m/s² (≈ 1.3 m/s²)",
             markScheme: [
@@ -1565,7 +1565,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "uses v² = u² + 2as (1 mark)",
               "484 = 100 + 192a / correct substitution (1 mark)",
               "a = 2.0 m/s² (1 mark)",
-              "t = (v − u)/a = 12/2.0 (1 mark)",
+              "t = (v − u)/a = 12/2.0, or distance ÷ average speed = 96/16 (1 mark)",
               "t = 6.0 s (1 mark)",
             ],
             commonError: "Forgetting to square the velocities in v² = u² + 2as, or using 22 − 10 in place of 22² − 10².",
@@ -1599,7 +1599,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "therefore average velocity = 0 even while moving (1 mark)",
               "valid example, e.g. one complete lap / there-and-back journey (1 mark)",
             ],
-            commonError: "Confusing average velocity with average speed — speed cannot be zero for a moving object, but velocity can be if displacement is zero.",
+            commonError: "Confusing average velocity with average speed — average speed cannot be zero for an object that has moved, but average velocity can be if the overall displacement is zero.",
             guideRef: "Distance, Displacement, Speed and Velocity",
             difficulty: "core",
             hints: [
@@ -1673,7 +1673,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "a = (18 − 0)/6 = 3.0 m/s² (1 mark)",
               "unit/value correct for (a) (1 mark)",
-              "Phase 1 = ½ × 6 × 18 = 54 m (1 mark)",
+              "Phase 1 = ½ × 6 × 18 = 54 m, or one trapezium for the whole graph, ½ × (8 + 18) × 18, which earns this mark and the next two (1 mark)",
               "Phase 2 = 8 × 18 = 144 m (1 mark)",
               "Phase 3 = ½ × 4 × 18 = 36 m (1 mark)",
               "Total = 234 m (1 mark)",
@@ -1711,7 +1711,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "Phase 1: constant speed (1 mark)",
               "Phase 2: stationary / at rest (1 mark)",
-              "Phase 3: constant speed, faster than phase 1 (1 mark)",
+              "Phase 3: constant speed (saying it is faster than phase 1 is not needed) (1 mark)",
               "Phase 1 method: speed = 300 / 20 (1 mark)",
               "Phase 1 answer: 15 m/s (1 mark)",
               "Phase 3 method: speed = (600 − 300) / (50 − 35) or 300 / 15 (1 mark)",
@@ -1767,7 +1767,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "a = (20 − 8)/4 (1 mark)",
               "3.0 m/s² (1 mark)",
-              "Phase 1 = 8 × 5 = 40 m (1 mark)",
+              "Phase 1 = 8 × 5 = 40 m, or any other correct split of the area, e.g. 8 × 9 plus ½ × 4 × 12, which earns this mark and the next two (1 mark)",
               "Phase 2 area = (8 + 20)/2 × 4 / average speed method (1 mark)",
               "Phase 2 = 56 m (1 mark)",
               "Total = 96 m (1 mark)",
@@ -1803,7 +1803,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "Phase 1: a = 12/4 = 3.0 m/s² (1 mark)",
               "Phase 2: a = 18/6 = 3.0 m/s² (1 mark)",
               "states accelerations equal / same gradient (1 mark)",
-              "Phase 1 = ½ × 4 × 12 = 24 m (1 mark)",
+              "Phase 1 = ½ × 4 × 12 = 24 m, or one triangle for the whole graph, ½ × 10 × 30, which earns this mark and the next (1 mark)",
               "Phase 2 = (12 + 30)/2 × 6 = 126 m (1 mark)",
               "Total = 150 m (1 mark)",
             ],
@@ -1859,7 +1859,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "a = (0 − 20)/10 (1 mark)",
               "−2.0 m/s² / deceleration 2.0 m/s² (1 mark)",
-              "Phase 1 = 20 × 10 = 200 m (1 mark)",
+              "Phase 1 = 20 × 10 = 200 m, or one trapezium for the whole graph, ½ × (10 + 20) × 20, which earns this mark and the next (1 mark)",
               "Phase 2 = ½ × 10 × 20 = 100 m (1 mark)",
               "Total = 300 m (1 mark)",
               "average speed = 300/25 (1 mark)",
@@ -1888,7 +1888,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
           },
           {
             id: "phys-motion-bq2-10",
-            question: "Explain why the area under a velocity–time graph gives the distance travelled. Refer to a phase of constant velocity in your answer. [3]",
+            question: "Explain why the area under a velocity–time graph gives the distance travelled. Start with a phase of constant velocity, then say how the idea extends to changing velocity. [3]",
             marks: 3,
             modelAnswer: "For a phase of constant velocity, distance = velocity × time. On a velocity–time graph this phase is a horizontal line, and velocity × time is exactly the area of the rectangle between the line and the time axis. For changing velocity, the region can be split into thin strips (or standard shapes such as triangles and trapezia), each of which is velocity × small time = a small distance; adding the strip areas gives the total distance. So the area under the graph always represents the distance travelled.",
             markScheme: [
@@ -1920,9 +1920,9 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             modelAnswer: "(a) Free fall is motion under gravity alone, with no air resistance (the only force acting is weight).\n\n(b) g = 10 m/s² (10 N/kg).\n\n(c) In free fall every object accelerates at the same value g regardless of mass, because a larger weight is exactly matched by a larger mass (inertia), so the acceleration is the same. They therefore fall together and land at the same time.",
             markScheme: [
               "free fall = falling under gravity only / no air resistance (1 mark)",
-              "g = 10 m/s² with unit (1 mark)",
+              "g = 10 m/s² with unit (accept 9.8 or 9.81) (1 mark)",
               "all objects accelerate at the same g regardless of mass (1 mark)",
-              "larger weight balanced by larger mass/inertia (1 mark)",
+              "larger weight matched by larger mass/inertia, or same acceleration from rest over the same height so same time (1 mark)",
             ],
             commonError: "Stating that the heavier ball falls faster — without air resistance, mass does not affect the rate of fall.",
             guideRef: "Free Fall and Terminal Velocity",
@@ -1987,7 +1987,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "ball accelerates (downward) (1 mark)",
               "as speed increases, drag increases (1 mark)",
               "resultant force decreases so acceleration decreases (1 mark)",
-              "drag = weight → resultant = 0 → constant/terminal velocity (1 mark)",
+              "drag (or drag + upthrust) = weight → resultant = 0 → constant/terminal velocity (1 mark)",
             ],
             commonError: "Stating that the ball stops when the forces balance — it stops accelerating but keeps moving at terminal velocity.",
             guideRef: "Free Fall and Terminal Velocity",
@@ -2008,7 +2008,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "uses v = 0 at the top with a = −10 m/s² (1 mark)",
               "t = 2.4 s (1 mark)",
-              "uses v² = u² + 2as with v = 0 (1 mark)",
+              "uses v² = u² + 2as with v = 0, or another valid equation of motion (1 mark)",
               "0 = 576 − 20s / correct substitution (1 mark)",
               "s = 28.8 m (accept 29 m) (1 mark)",
               "total time = 4.8 s (1 mark)",
@@ -2036,7 +2036,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
           },
           {
             id: "phys-motion-bq3-06",
-            question: "(a) Sketch the shape of the velocity–time graph for a skydiver from the moment of jumping until just before the parachute opens, given that she reaches terminal velocity. [2]\n(b) Explain the shape of the graph in terms of forces. [3]",
+            question: "(a) Sketch (describe in words) the shape of the velocity–time graph for a skydiver from the moment of jumping until just before the parachute opens, given that she reaches terminal velocity. [2]\n(b) Explain the shape of the graph in terms of forces. [3]",
             marks: 5,
             modelAnswer: "(a) The graph starts at the origin and rises steeply, then the gradient gradually decreases (the curve bends over) until it becomes a horizontal line at the terminal velocity.\n\n(b) At first weight greatly exceeds drag, so the resultant force and hence the acceleration are large — the line is steep. As speed increases, drag increases, the resultant force falls, so the acceleration (gradient) decreases and the curve bends over. When drag equals weight the resultant force is zero, the acceleration is zero, and the velocity stays constant — a horizontal line at terminal velocity.",
             markScheme: [
@@ -2063,8 +2063,8 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             marks: 5,
             modelAnswer: "Time: s = ut + ½gt² → 80 = 0 + ½ × 10 × t² → 80 = 5t² → t² = 16 → t = 4.0 s\nSpeed on impact: v = u + gt = 0 + 10 × 4.0 = 40 m/s (or v² = 2 × 10 × 80 = 1600, v = 40 m/s)",
             markScheme: [
-              "uses s = ½gt² with s = 80 (1 mark)",
-              "80 = 5t² → t² = 16 (1 mark)",
+              "uses s = ½gt² with s = 80, or finds v first and then uses t = v/g (1 mark)",
+              "80 = 5t² → t² = 16, or t = 40/10 (1 mark)",
               "t = 4.0 s (1 mark)",
               "v = gt or v² = 2gs (1 mark)",
               "v = 40 m/s (1 mark)",
@@ -2119,8 +2119,8 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "45 = 5t² (1 mark)",
               "t = 3.0 s (1 mark)",
-              "uses v² = u² + 2gs with s = 20 m (1 mark)",
-              "v² = 400 (1 mark)",
+              "uses v² = u² + 2gs with s = 20 m, or finds the time to fall 20 m (2.0 s) (1 mark)",
+              "v² = 400, or v = 10 × 2.0 (1 mark)",
               "v = 20 m/s (1 mark)",
             ],
             commonError: "In (b) using the full 45 m instead of 20 m, or using the total fall time rather than the distance equation.",
@@ -2181,7 +2181,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "v = u + at / correct substitution (1 mark)",
               "20 m/s (1 mark)",
-              "s = ut + ½at² or average speed method (1 mark)",
+              "s = ut + ½at², or v² = u² + 2as, or average speed method (1 mark)",
               "80 m (1 mark)",
             ],
             commonError: "Forgetting to square the time in ½at² (using 8.0 instead of 64).",
@@ -2223,7 +2223,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "unit/value for stage 1 (1 mark)",
               "Stage 3: a = (0 − 30)/15 = −2.0 m/s² / deceleration 2.0 m/s² (1 mark)",
               "value for stage 3 (1 mark)",
-              "Stage 1 distance = ½ × 20 × 30 = 300 m (1 mark)",
+              "Stage 1 distance = ½ × 20 × 30 = 300 m, or one trapezium for the whole journey, ½ × (100 + 135) × 30, which earns this mark and the next two (1 mark)",
               "Stage 2 distance = 30 × 100 = 3000 m (1 mark)",
               "Stage 3 distance = ½ × 15 × 30 = 225 m (1 mark)",
               "Total = 3525 m (1 mark)",
@@ -2258,7 +2258,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "t = (0 − 28)/(−7.0) (1 mark)",
               "4.0 s (1 mark)",
-              "v² = u² + 2as with v = 0 / average-speed method (1 mark)",
+              "v² = u² + 2as with v = 0 / s = ut + ½at² / average-speed method (1 mark)",
               "0 = 784 − 14s / correct substitution (1 mark)",
               "56 m (1 mark)",
             ],
@@ -2291,12 +2291,12 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "s_X = 15t (1 mark)",
               "s_Y = 1.5t² (1 mark)",
               "sets 1.5t² = 15t (1 mark)",
-              "factorises / solves to t = 10 s (1 mark)",
-              "rejects t = 0 (start) (1 mark)",
+              "factorises, or divides both sides by t (allowed, because t is not 0 when they meet again) (1 mark)",
+              "t = 10 s as the catch-up time (1 mark)",
               "distance = 150 m (both cars) (1 mark)",
               "shows both equal / correct substitution (1 mark)",
             ],
-            commonError: "Dividing both sides by t and losing the t = 0 root, or solving 1.5t² = 15t as t = 15/1.5 = 10 by chance without correct algebra.",
+            commonError: "Making the speeds equal instead of the distances. 3.0t = 15 gives t = 5.0 s, when Y is only going as fast as X and is still 37.5 m behind it.",
             guideRef: "Solving Motion Problems",
             difficulty: "challenge",
             hints: [
@@ -2327,7 +2327,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "uses v² = u² + 2as (1 mark)",
               "576 = 36 + 180a / correct substitution (1 mark)",
               "a = 3.0 m/s² (1 mark)",
-              "t = (24 − 6.0)/3.0 (1 mark)",
+              "t = (24 − 6.0)/3.0, or distance ÷ average speed = 90/15 (1 mark)",
               "6.0 s (1 mark)",
             ],
             commonError: "Forgetting to square the speeds, e.g. writing 24 − 6 = 180a instead of 24² − 6² = 180a.",
@@ -2359,7 +2359,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
               "acceleration = (4.0 − 0)/5.0 = 0.80 m/s² (1 mark)",
               "deceleration = (0 − 4.0)/2.0 = 2.0 m/s² (1 mark)",
               "values/units correct (1 mark)",
-              "Stage 1 = ½ × 5.0 × 4.0 = 10 m (1 mark)",
+              "Stage 1 = ½ × 5.0 × 4.0 = 10 m, or one trapezium for the whole journey, ½ × (12 + 19) × 4.0, which earns this mark and the next two (1 mark)",
               "Stage 2 = 4.0 × 12 = 48 m (1 mark)",
               "Stage 3 = ½ × 2.0 × 4.0 = 4.0 m (1 mark)",
               "Total = 62 m (1 mark)",
@@ -2393,10 +2393,10 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             marks: 8,
             modelAnswer: "(a) Taking up as positive, v = 0 at the top. v² = u² + 2as → 0 = 30² + 2(−10)s → 0 = 900 − 20s → s = 45 m\n\n(b) Time to top: t = (0 − 30)/(−10) = 3.0 s. Total time of flight = 2 × 3.0 = 6.0 s\n\n(c) v = u + at = 30 + (−10)(4.0) = 30 − 40 = −10 m/s. The negative sign means it is moving downward at 10 m/s.",
             markScheme: [
-              "uses v² = u² + 2as with v = 0 (1 mark)",
-              "0 = 900 − 20s (1 mark)",
+              "uses v² = u² + 2as with v = 0, or another valid equation of motion (1 mark)",
+              "0 = 900 − 20s, or correct substitution in the equation used (1 mark)",
               "maximum height = 45 m (1 mark)",
-              "time to top = 3.0 s (1 mark)",
+              "time to top = 3.0 s, or 0 = 30t − 5t² for the whole flight (1 mark)",
               "total time = 6.0 s (1 mark)",
               "v = 30 + (−10)(4.0) (1 mark)",
               "v = −10 m/s (1 mark)",
@@ -2431,7 +2431,7 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             markScheme: [
               "a = (14 − 4)/5 (1 mark)",
               "2.0 m/s² (1 mark)",
-              "Phase 1 = (4 + 14)/2 × 5 = 45 m (1 mark)",
+              "Phase 1 = (4 + 14)/2 × 5 = 45 m, or any other correct split of the area, e.g. 4 × 20 plus ½ × (10 + 20) × 10, which earns this mark and the next two (1 mark)",
               "Phase 2 = 14 × 10 = 140 m (1 mark)",
               "Phase 3 = (14 + 4)/2 × 5 = 45 m (1 mark)",
               "Total = 230 m (1 mark)",
@@ -2467,10 +2467,10 @@ At t = 10 s: s_A = s_B = 200 m. Car A catches Car B after 10 s and 200 m.`,
             marks: 7,
             modelAnswer: "(a) v² = u² + 2as → 20² = 0 + 2a(50) → 400 = 100a → a = 4.0 m/s²\n\n(b) t = (v − u)/a = (20 − 0)/4.0 = 5.0 s\n\n(c) Distance in constant phase = 20 × 8.0 = 160 m. Total distance = 50 + 160 = 210 m",
             markScheme: [
-              "v² = u² + 2as → 400 = 100a (1 mark)",
+              "v² = u² + 2as → 400 = 100a, or another valid method, e.g. t = 50/10 = 5.0 s then a = 20/5.0 (1 mark)",
               "a = 4.0 m/s² (1 mark)",
               "method/unit correct for (a) (1 mark)",
-              "t = (20 − 0)/4.0 = 5.0 s (1 mark)",
+              "t = (20 − 0)/4.0 = 5.0 s, or distance ÷ average speed = 50/10 (1 mark)",
               "value/unit for time (1 mark)",
               "constant phase distance = 20 × 8.0 = 160 m (1 mark)",
               "total = 210 m (1 mark)",

@@ -131,7 +131,7 @@ const p1Extra: MCQ[] = [
   {
     id: "bio-ecology-bm1-17",
     question:
-      "A lake food web includes the chain pondweed → water flea → stickleback → perch. If a disease wipes out all the perch, what is the most likely immediate effect on sticklebacks and water fleas?",
+      "A lake food web includes the chain algae → water flea → stickleback → perch. If a disease wipes out all the perch, what is the most likely immediate effect on sticklebacks and water fleas?",
     options: [
       "Both stickleback and water flea populations increase rapidly",
       "Stickleback numbers fall, allowing water flea numbers to rise",
@@ -1500,15 +1500,15 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "Ladybirds are completely unable to detect aphids once temperatures exceed 15 °C",
           "Aphids immediately evolve genetic resistance to being eaten by ladybirds within hours",
-          "If every aphid were eaten, the ladybirds would starve and die out, leaving crops unprotected",
+          "As aphids become scarce, the ladybirds run short of food and their numbers fall, so a few aphids survive",
           "Ladybirds switch to digesting glasshouse glass instead of hunting remaining aphids",
         ],
         answerIndex: 2,
         explanation:
-          "Biological control is self-sustaining only while a small prey population remains to support the predator; if 100% of aphids were eliminated, the ladybird population would starve and die out, allowing any newly arriving aphids to explode unchecked. Students often wrongly view the persistence of a few pests as chemical resistance rather than normal predator-prey dynamics.",
+          "The fewer aphids there are, the less food the ladybirds find, so ladybird numbers fall and the last few aphids survive. This is useful: those few aphids keep some ladybirds alive. If every aphid were eaten, the ladybirds would starve and any aphids that arrived later would multiply unchecked. Students often wrongly view the persistence of a few pests as chemical resistance rather than normal predator-prey dynamics.",
         difficulty: "core",
         hints: [
-          "Think back to predator-prey relationships: what happens to predators when prey reaches zero?",
+          "Think back to predator-prey relationships: what happens to predators when their prey becomes scarce?",
           "Why does a self-sustaining predator population require a tiny surviving number of pests?",
         ],
         strategy: "Apply predator-prey balance to biological control",
@@ -1717,13 +1717,13 @@ const extraPapers: Paper<MCQ>[] = [
           "A freshwater fish farm discharges unfiltered effluent rich in fish faeces and uneaten high-protein pellets into a slow-moving river. Which downstream sequence of ecological effects is most likely?",
         options: [
           "River oxygen rises sharply as bacteria photosynthesise the faeces into fresh glucose",
-          "Decomposers multiply on waste and release nitrates, driving algal blooms and oxygen depletion that kills wild fish",
+          "Decomposers multiply on waste and release mineral ions, driving algal blooms and oxygen depletion that kills wild fish",
           "Wild river fish double in population because toxic ammonia strengthens gill membranes",
           "Submerged river weeds grow thicker under the cloudy waste and remove all bacteria",
         ],
         answerIndex: 1,
         explanation:
-          "Unfiltered fish-farm effluent adds organic waste and minerals: aerobic decomposer bacteria rapidly multiply on the waste (consuming dissolved oxygen directly) and release nitrates that trigger eutrophication (algal bloom → light blocked → submerged plants die → further bacterial O₂ depletion), causing wild river fish to suffocate. A common misconception is assuming extra organic waste simply feeds wild fish harmlessly.",
+          "Unfiltered fish-farm effluent adds organic waste and minerals: aerobic decomposer bacteria rapidly multiply on the waste (consuming dissolved oxygen directly) and release mineral ions (ammonium, which nitrifying bacteria turn into nitrate) that trigger eutrophication (algal bloom → light blocked → submerged plants die → further bacterial O₂ depletion), causing wild river fish to suffocate. A common misconception is assuming extra organic waste simply feeds wild fish harmlessly.",
         difficulty: "challenge",
         hints: [
           "Connect fish-farm waste removal (5.9B) with eutrophication and organic pollution.",

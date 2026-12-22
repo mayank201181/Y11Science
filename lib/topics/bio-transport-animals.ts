@@ -25,7 +25,7 @@ In a **double** circulatory system (mammals and birds), there are two separate l
 - **Pulmonary circulation**: right side of heart → lungs → left side of heart. Blood picks up O₂ and loses CO₂.
 - **Systemic circulation**: left side of heart → body organs → right side of heart. Blood delivers O₂ and nutrients, collects CO₂ and waste.
 
-Because the blood returns to the heart between the two circuits, the left ventricle can repressurize it before sending it to the body, maintaining a high pressure throughout the systemic circuit.`,
+Because the blood returns to the heart between the two circuits, the left ventricle can re-pressurise it before sending it to the body, maintaining a high pressure throughout the systemic circuit.`,
       discovery: {
         problem:
           "A fish pumps blood through its gills, then on to its body muscles. A human pumps blood through its lungs, then back to the heart before sending it to the body muscles. Why might the human design allow a more active lifestyle?",
@@ -45,39 +45,44 @@ Because the blood returns to the heart between the two circuits, the left ventri
         {
           caption: "The double circulatory system — pulmonary and systemic loops",
           svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Double circulatory system showing pulmonary and systemic circuits">
-  <!-- Heart -->
-  <rect x="130" y="80" width="60" height="50" rx="8" fill="#fb7185" stroke="#fbbf24" stroke-width="2"/>
-  <text x="160" y="100" text-anchor="middle" font-size="9" fill="#1e1b4b" font-weight="bold">RIGHT</text>
-  <text x="160" y="112" text-anchor="middle" font-size="9" fill="#1e1b4b">HEART</text>
-  <text x="160" y="124" text-anchor="middle" font-size="9" fill="#1e1b4b">LEFT</text>
+  <!-- Heart seen from the front: its right side is on the left of the page -->
+  <path d="M120,80 H160 V130 H120 A8,8 0 0 1 112,122 V88 A8,8 0 0 1 120,80 Z" fill="#93c5fd"/>
+  <path d="M160,80 H200 A8,8 0 0 1 208,88 V122 A8,8 0 0 1 200,130 H160 Z" fill="#fb7185"/>
+  <rect x="112" y="80" width="96" height="50" rx="8" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="160" y1="80" x2="160" y2="130" stroke="#fbbf24" stroke-width="3"/>
+  <text x="136" y="103" text-anchor="middle" font-size="10" fill="#1e1b4b" font-weight="bold">RIGHT</text>
+  <text x="136" y="115" text-anchor="middle" font-size="9" fill="#1e1b4b">side</text>
+  <text x="184" y="103" text-anchor="middle" font-size="10" fill="#1e1b4b" font-weight="bold">LEFT</text>
+  <text x="184" y="115" text-anchor="middle" font-size="9" fill="#1e1b4b">side</text>
+  <text x="215" y="108" font-size="10" fill="#fbbf24" font-weight="bold">HEART</text>
   <!-- Lungs box -->
-  <rect x="115" y="10" width="90" height="30" rx="6" fill="#38bdf8" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="105" y="10" width="110" height="30" rx="6" fill="#e2e8f0"/>
   <text x="160" y="29" text-anchor="middle" font-size="10" fill="#1e1b4b" font-weight="bold">LUNGS</text>
   <!-- Body box -->
-  <rect x="115" y="160" width="90" height="30" rx="6" fill="#34d399" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="105" y="160" width="110" height="30" rx="6" fill="#34d399"/>
   <text x="160" y="179" text-anchor="middle" font-size="10" fill="#1e1b4b" font-weight="bold">BODY</text>
   <!-- Right side to lungs (deoxygenated, blue) -->
-  <line x1="145" y1="80" x2="145" y2="40" stroke="#93c5fd" stroke-width="3" marker-end="url(#arrowB)"/>
+  <line x1="136" y1="80" x2="136" y2="47" stroke="#93c5fd" stroke-width="3" marker-end="url(#arrowB)"/>
   <!-- Lungs to left side (oxygenated, red) -->
-  <line x1="175" y1="40" x2="175" y2="80" stroke="#fb7185" stroke-width="3" marker-end="url(#arrowR)"/>
+  <line x1="184" y1="40" x2="184" y2="73" stroke="#fb7185" stroke-width="3" marker-end="url(#arrowR)"/>
   <!-- Left side to body (oxygenated, red) -->
-  <line x1="175" y1="130" x2="175" y2="160" stroke="#fb7185" stroke-width="3" marker-end="url(#arrowR)"/>
+  <line x1="184" y1="131" x2="184" y2="153" stroke="#fb7185" stroke-width="3" marker-end="url(#arrowR)"/>
   <!-- Body to right side (deoxygenated, blue) -->
-  <line x1="145" y1="160" x2="145" y2="130" stroke="#93c5fd" stroke-width="3" marker-end="url(#arrowB)"/>
+  <line x1="136" y1="160" x2="136" y2="138" stroke="#93c5fd" stroke-width="3" marker-end="url(#arrowB)"/>
   <!-- Labels -->
-  <text x="88" y="60" font-size="8" fill="#93c5fd">pulmonary</text>
-  <text x="88" y="70" font-size="8" fill="#93c5fd">artery</text>
-  <text x="195" y="60" font-size="8" fill="#fb7185">pulmonary</text>
-  <text x="195" y="70" font-size="8" fill="#fb7185">vein</text>
-  <text x="185" y="148" font-size="8" fill="#fb7185">aorta</text>
-  <text x="88" y="148" font-size="8" fill="#93c5fd">vena cava</text>
+  <text x="126" y="57" text-anchor="end" font-size="8" fill="#93c5fd">pulmonary</text>
+  <text x="126" y="67" text-anchor="end" font-size="8" fill="#93c5fd">artery</text>
+  <text x="194" y="57" font-size="8" fill="#fb7185">pulmonary</text>
+  <text x="194" y="67" font-size="8" fill="#fb7185">vein</text>
+  <text x="194" y="148" font-size="8" fill="#fb7185">aorta</text>
+  <text x="126" y="148" text-anchor="end" font-size="8" fill="#93c5fd">vena cava</text>
   <!-- Arrow defs -->
   <defs>
-    <marker id="arrowB" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
-      <path d="M0,0 L6,3 L0,6 Z" fill="#93c5fd"/>
+    <marker id="arrowB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#93c5fd"/>
     </marker>
-    <marker id="arrowR" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
-      <path d="M0,0 L6,3 L0,6 Z" fill="#fb7185"/>
+    <marker id="arrowR" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#fb7185"/>
     </marker>
   </defs>
   <!-- Legend -->
@@ -104,7 +109,7 @@ Because the blood returns to the heart between the two circuits, the left ventri
 **The septum** is the muscular wall dividing the right and left sides, preventing mixing of oxygenated and deoxygenated blood.
 
 **Valves prevent backflow:**
-- **Atrioventricular (AV) valves** (between atria and ventricles): right = tricuspid, left = bicuspid/mitral. They open when atria contract and close when ventricles contract.
+- **Atrioventricular (AV) valves** (between atria and ventricles): right = tricuspid, left = bicuspid/mitral. They are open while the ventricles are relaxed and filling (including when the atria contract), and are pushed shut when the ventricles contract.
 - **Semilunar valves** (at the base of pulmonary artery and aorta): open when ventricles contract; close when ventricles relax to prevent backflow from the arteries.
 
 **Wall thickness:** The left ventricle has a **much thicker muscular wall** than the right ventricle. It must generate higher pressure to pump blood around the entire systemic circuit (a much greater resistance and distance than the short pulmonary circuit).
@@ -119,7 +124,7 @@ Because the blood returns to the heart between the two circuits, the left ventri
       whyItWorks:
         "Cardiac muscle (myocardium) obeys Starling's law: the more it is stretched (filled), the stronger it contracts. Greater wall thickness means more contractile units (more muscle fibres working in parallel), allowing the left ventricle to generate systolic pressures around 120 mmHg compared to the right ventricle's ~25 mmHg.",
       thinkDeeper:
-        "If the septum had a hole (ventricular septal defect — a common congenital heart condition), oxygenated and deoxygenated blood would mix. How would this affect oxygen delivery to body tissues? Consider that the mixing reduces the average oxygen saturation of blood reaching the aorta.",
+        "If the septum had a hole (ventricular septal defect — a common congenital heart condition), oxygenated and deoxygenated blood would mix. How would this affect oxygen delivery to body tissues? Consider that the left ventricle contracts harder than the right, so some oxygenated blood is pushed through the hole and goes back to the lungs instead of out through the aorta.",
       strategies: [
         "Draw a diagram: sketch the heart from memory, label atria, ventricles, valves, and vessels before reading — then correct it.",
         "Left = systemic = thicker wall: associate 'L' with 'Long journey' and 'Large force'.",
@@ -135,51 +140,89 @@ Because the blood returns to the heart between the two circuits, the left ventri
       ],
       diagrams: [
         {
-          caption: "Cross-section of the heart showing chambers, valves and major vessels (schematic: in a real heart the pulmonary artery leaves the right ventricle and the aorta leaves the left ventricle)",
-          svg: `<svg viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of the heart labelled with chambers valves and vessels">
-  <!-- Outer heart shape -->
-  <ellipse cx="160" cy="130" rx="100" ry="85" fill="#7f1d1d" stroke="#fb7185" stroke-width="2"/>
+          caption: "Cross-section of the heart from the front (schematic). The heart's right side is on the left of the page. The pulmonary artery leaves the right ventricle and the aorta leaves the left ventricle. Valve flaps point the way the blood flows.",
+          svg: `<svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of the heart from the front, labelled with chambers, valves and vessels. The heart's right side is on the left of the page.">
+  <!-- Heart muscle: thin around the right ventricle, thick around the left ventricle -->
+  <path d="M94,72 H230 C240,72 245,78 248,90 C256,136 238,186 182,218 C136,210 92,184 80,142 C74,118 74,100 79,84 C82,75 86,72 94,72 Z" fill="#7f1d1d" stroke="#fda4af" stroke-width="1"/>
+  <!-- Right side (deoxygenated): vena cava, atrium, valve opening, ventricle, pulmonary artery -->
+  <rect x="92" y="38" width="14" height="46" fill="#93c5fd"/>
+  <rect x="86" y="80" width="38" height="40" rx="6" fill="#93c5fd"/>
+  <rect x="96" y="116" width="24" height="18" fill="#93c5fd"/>
+  <path d="M87,132 H145 V201 C120,194 94,172 87,132 Z" fill="#93c5fd"/>
+  <rect x="131" y="38" width="14" height="98" fill="#93c5fd"/>
+  <!-- Left side (oxygenated): pulmonary vein, atrium, valve opening, ventricle, aorta -->
+  <rect x="207" y="38" width="14" height="46" fill="#fb7185"/>
+  <rect x="192" y="80" width="42" height="40" rx="6" fill="#fb7185"/>
+  <rect x="200" y="116" width="24" height="18" fill="#fb7185"/>
+  <path d="M171,132 H224 C224,158 204,182 171,194 Z" fill="#fb7185"/>
+  <rect x="171" y="38" width="14" height="98" fill="#fb7185"/>
   <!-- Septum -->
-  <line x1="160" y1="60" x2="160" y2="200" stroke="#fbbf24" stroke-width="3"/>
-  <!-- Right atrium -->
-  <ellipse cx="115" cy="95" rx="38" ry="28" fill="#1e3a5f" stroke="#93c5fd" stroke-width="1.5"/>
-  <text x="115" y="92" text-anchor="middle" font-size="8" fill="#93c5fd" font-weight="bold">Right</text>
-  <text x="115" y="103" text-anchor="middle" font-size="8" fill="#93c5fd">Atrium</text>
-  <!-- Left atrium -->
-  <ellipse cx="205" cy="95" rx="38" ry="28" fill="#4c1d1d" stroke="#fb7185" stroke-width="1.5"/>
-  <text x="205" y="92" text-anchor="middle" font-size="8" fill="#fb7185" font-weight="bold">Left</text>
-  <text x="205" y="103" text-anchor="middle" font-size="8" fill="#fb7185">Atrium</text>
-  <!-- Right ventricle (thinner wall) -->
-  <ellipse cx="115" cy="163" rx="38" ry="30" fill="#1e3a5f" stroke="#93c5fd" stroke-width="1.5"/>
-  <text x="115" y="160" text-anchor="middle" font-size="8" fill="#93c5fd" font-weight="bold">Right</text>
-  <text x="115" y="171" text-anchor="middle" font-size="8" fill="#93c5fd">Ventricle</text>
-  <!-- Left ventricle (thick wall indicated by border) -->
-  <ellipse cx="205" cy="163" rx="38" ry="30" fill="#4c1d1d" stroke="#fb7185" stroke-width="4"/>
-  <text x="205" y="160" text-anchor="middle" font-size="8" fill="#fb7185" font-weight="bold">Left</text>
-  <text x="205" y="171" text-anchor="middle" font-size="8" fill="#fb7185">Ventricle</text>
-  <!-- Tricuspid valve indicator -->
-  <line x1="100" y1="125" x2="130" y2="125" stroke="#a78bfa" stroke-width="2" stroke-dasharray="3,2"/>
-  <!-- Bicuspid valve indicator -->
-  <line x1="190" y1="125" x2="220" y2="125" stroke="#a78bfa" stroke-width="2" stroke-dasharray="3,2"/>
-  <!-- Vena cava -->
-  <rect x="48" y="78" width="28" height="12" rx="3" fill="#93c5fd"/>
-  <text x="62" y="71" text-anchor="middle" font-size="7" fill="#93c5fd">vena cava</text>
-  <!-- Pulmonary artery -->
-  <rect x="78" y="44" width="50" height="12" rx="3" fill="#93c5fd"/>
-  <text x="103" y="40" text-anchor="middle" font-size="7" fill="#93c5fd">pulmonary artery</text>
-  <!-- Pulmonary vein -->
-  <rect x="192" y="44" width="50" height="12" rx="3" fill="#fb7185"/>
-  <text x="217" y="40" text-anchor="middle" font-size="7" fill="#fb7185">pulmonary vein</text>
-  <!-- Aorta -->
-  <rect x="244" y="78" width="28" height="12" rx="3" fill="#fb7185"/>
-  <text x="258" y="71" text-anchor="middle" font-size="7" fill="#fb7185">aorta</text>
-  <!-- Septum label -->
-  <text x="160" y="210" text-anchor="middle" font-size="8" fill="#fbbf24">septum</text>
-  <!-- Valve labels -->
-  <text x="115" y="122" text-anchor="middle" font-size="7" fill="#a78bfa">tricuspid</text>
-  <text x="205" y="122" text-anchor="middle" font-size="7" fill="#a78bfa">bicuspid</text>
-  <!-- Thick wall label -->
-  <text x="248" y="165" font-size="7" fill="#fbbf24">thick wall</text>
+  <line x1="158" y1="76" x2="158" y2="207" stroke="#fbbf24" stroke-width="3"/>
+  <line x1="158" y1="207" x2="150" y2="224" stroke="#fbbf24" stroke-width="1"/>
+  <text x="146" y="233" text-anchor="middle" font-size="8" fill="#fbbf24">septum</text>
+  <!-- Valve flaps point the way the blood flows -->
+  <path d="M96,121 L106,131 M120,121 L110,131 M200,121 L210,131 M224,121 L214,131 M131,131 L137,121 M145,131 L139,121 M171,131 L177,121 M185,131 L179,121" fill="none" stroke="#4c1d95" stroke-width="2"/>
+  <circle cx="90" cy="126" r="4.5" fill="#eef0ff"/>
+  <text x="90" y="128.5" text-anchor="middle" font-size="7" fill="#1e1b4b" font-weight="bold">1</text>
+  <circle cx="125.5" cy="126" r="4.5" fill="#eef0ff"/>
+  <text x="125.5" y="128.5" text-anchor="middle" font-size="7" fill="#1e1b4b" font-weight="bold">2</text>
+  <circle cx="230" cy="126" r="4.5" fill="#eef0ff"/>
+  <text x="230" y="128.5" text-anchor="middle" font-size="7" fill="#1e1b4b" font-weight="bold">3</text>
+  <circle cx="192.5" cy="126" r="4.5" fill="#eef0ff"/>
+  <text x="192.5" y="128.5" text-anchor="middle" font-size="7" fill="#1e1b4b" font-weight="bold">4</text>
+  <!-- Direction of blood flow -->
+  <line x1="99" y1="42" x2="99" y2="72" stroke="#1e1b4b" stroke-width="2" marker-end="url(#heartFlow)"/>
+  <line x1="138" y1="114" x2="138" y2="48" stroke="#1e1b4b" stroke-width="2" marker-end="url(#heartFlow)"/>
+  <line x1="178" y1="114" x2="178" y2="48" stroke="#1e1b4b" stroke-width="2" marker-end="url(#heartFlow)"/>
+  <line x1="214" y1="42" x2="214" y2="72" stroke="#1e1b4b" stroke-width="2" marker-end="url(#heartFlow)"/>
+  <defs>
+    <marker id="heartFlow" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#1e1b4b"/>
+    </marker>
+  </defs>
+  <!-- Vessel labels -->
+  <text x="99" y="11" text-anchor="middle" font-size="7" fill="#b7bce0">from body</text>
+  <text x="99" y="23" text-anchor="middle" font-size="8" fill="#93c5fd">vena</text>
+  <text x="99" y="33" text-anchor="middle" font-size="8" fill="#93c5fd">cava</text>
+  <text x="138" y="11" text-anchor="middle" font-size="7" fill="#b7bce0">to lungs</text>
+  <text x="138" y="23" text-anchor="middle" font-size="8" fill="#93c5fd">pulmonary</text>
+  <text x="138" y="33" text-anchor="middle" font-size="8" fill="#93c5fd">artery</text>
+  <text x="178" y="11" text-anchor="middle" font-size="7" fill="#b7bce0">to body</text>
+  <text x="178" y="33" text-anchor="middle" font-size="8" fill="#fb7185">aorta</text>
+  <text x="216" y="11" text-anchor="middle" font-size="7" fill="#b7bce0">from lungs</text>
+  <text x="218" y="23" text-anchor="middle" font-size="8" fill="#fb7185">pulmonary</text>
+  <text x="218" y="33" text-anchor="middle" font-size="8" fill="#fb7185">vein</text>
+  <!-- Chamber labels -->
+  <text x="105" y="97" text-anchor="middle" font-size="8" fill="#1e1b4b" font-weight="bold">Right</text>
+  <text x="105" y="107" text-anchor="middle" font-size="8" fill="#1e1b4b">atrium</text>
+  <text x="213" y="97" text-anchor="middle" font-size="8" fill="#1e1b4b" font-weight="bold">Left</text>
+  <text x="213" y="107" text-anchor="middle" font-size="8" fill="#1e1b4b">atrium</text>
+  <text x="122" y="154" text-anchor="middle" font-size="8" fill="#1e1b4b" font-weight="bold">Right</text>
+  <text x="122" y="164" text-anchor="middle" font-size="8" fill="#1e1b4b">ventricle</text>
+  <text x="195" y="154" text-anchor="middle" font-size="8" fill="#1e1b4b" font-weight="bold">Left</text>
+  <text x="195" y="164" text-anchor="middle" font-size="8" fill="#1e1b4b">ventricle</text>
+  <!-- Valve key and wall labels -->
+  <text x="6" y="92" font-size="8" fill="#c4b5fd">1 tricuspid</text>
+  <text x="13" y="102" font-size="8" fill="#c4b5fd">valve</text>
+  <text x="6" y="118" font-size="8" fill="#c4b5fd">2 pulmonary</text>
+  <text x="13" y="128" font-size="8" fill="#c4b5fd">semilunar</text>
+  <text x="13" y="138" font-size="8" fill="#c4b5fd">valve</text>
+  <text x="264" y="92" font-size="8" fill="#c4b5fd">3 bicuspid</text>
+  <text x="271" y="102" font-size="8" fill="#c4b5fd">(mitral)</text>
+  <text x="271" y="112" font-size="8" fill="#c4b5fd">valve</text>
+  <text x="264" y="128" font-size="8" fill="#c4b5fd">4 aortic</text>
+  <text x="271" y="138" font-size="8" fill="#c4b5fd">semilunar</text>
+  <text x="271" y="148" font-size="8" fill="#c4b5fd">valve</text>
+  <text x="6" y="168" font-size="8" fill="#fda4af">thinner wall</text>
+  <line x1="53" y1="165" x2="88" y2="157" stroke="#fda4af" stroke-width="1"/>
+  <text x="266" y="168" font-size="8" fill="#fda4af">much thicker</text>
+  <text x="266" y="178" font-size="8" fill="#fda4af">wall</text>
+  <line x1="263" y1="166" x2="228" y2="160" stroke="#fda4af" stroke-width="1"/>
+  <!-- Legend -->
+  <rect x="6" y="211" width="10" height="6" fill="#fb7185"/>
+  <text x="20" y="218" font-size="7" fill="#b7bce0">oxygenated</text>
+  <rect x="6" y="222" width="10" height="6" fill="#93c5fd"/>
+  <text x="20" y="229" font-size="7" fill="#b7bce0">deoxygenated</text>
 </svg>`,
         },
       ],
@@ -188,7 +231,9 @@ Because the blood returns to the heart between the two circuits, the left ventri
     // ── SECTION 3 ──────────────────────────────────────────────────────────
     {
       heading: "The Cardiac Cycle and Valve Function",
-      body: `The **cardiac cycle** is one complete heartbeat — about 0.8 s at rest (75 bpm).
+      body: `*(Edexcel 4BI1 Exam Note: for 2.65 you need to know what the atria, ventricles and valves do as blood passes through the heart. The SAN, the AVN and the conducting fibres are not named in the specification, so treat them as extension.)*
+
+The **cardiac cycle** is one complete heartbeat — about 0.8 s at rest (75 bpm).
 
 **Phases:**
 
@@ -202,7 +247,7 @@ Because the blood returns to the heart between the two circuits, the left ventri
 - **Lub** = AV valves snapping shut at the start of ventricular systole.
 - **Dub** = semilunar valves snapping shut at the end of ventricular systole.
 
-**Valves work passively — driven purely by pressure differences.** When the pressure in a chamber exceeds the pressure on the other side of a valve, it is forced open; when the pressure is lower, it is pushed shut. No muscular control is needed.
+**Valves work passively — driven purely by pressure differences.** When the pressure behind a valve (on the side the blood is coming from) is higher than the pressure in front of it, the valve is forced open; when the pressure in front becomes higher, it is pushed shut. No muscular control is needed.
 
 **Heart rate** is controlled by the sino-atrial node (SAN) — the pacemaker — in the right atrium wall. It sends electrical impulses that spread across both atria (causing atrial systole), reach the atrio-ventricular node (AVN), then travel down conducting fibres (bundle of His / Purkinje fibres) to trigger ventricular systole.`,
       keyPoints: [
@@ -223,7 +268,7 @@ Because the blood returns to the heart between the two circuits, the left ventri
 - Thick, muscular, elastic walls to withstand and smooth out the high-pressure surges from ventricular contraction.
 - Narrow lumen relative to wall thickness.
 - No valves — blood pressure keeps flow in one direction.
-- Elastic recoil maintains blood pressure between heartbeats (you feel this as a pulse).
+- Elastic recoil maintains blood pressure between heartbeats. (The pulse you feel is the wall stretching with each surge of blood and then recoiling.)
 
 **Veins** — carry blood TOWARDS the heart (mostly deoxygenated, except pulmonary vein).
 - Thin walls — blood is at low pressure after passing through capillaries.
@@ -268,33 +313,31 @@ Arterioles have a ring of muscle in their walls that can contract or relax to co
         {
           caption: "Cross-sections of artery, vein and capillary showing structural differences",
           svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-sections of artery vein and capillary comparing structure">
-  <!-- ARTERY -->
-  <circle cx="60" cy="100" r="46" fill="none" stroke="#fb7185" stroke-width="14"/>
-  <circle cx="60" cy="100" r="20" fill="#fb7185" fill-opacity="0.25" stroke="#fb7185" stroke-width="1"/>
-  <text x="60" y="172" text-anchor="middle" font-size="10" fill="#fb7185" font-weight="bold">Artery</text>
-  <text x="60" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">thick wall</text>
-  <text x="60" y="194" text-anchor="middle" font-size="8" fill="#b7bce0">narrow lumen</text>
-  <!-- VEIN -->
-  <circle cx="160" cy="100" r="50" fill="none" stroke="#93c5fd" stroke-width="6"/>
-  <circle cx="160" cy="100" r="40" fill="#93c5fd" fill-opacity="0.15" stroke="#93c5fd" stroke-width="1"/>
-  <!-- vein valves -->
-  <path d="M148,80 L160,94 L172,80" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <path d="M148,120 L160,106 L172,120" fill="none" stroke="#a78bfa" stroke-width="2"/>
+  <!-- ARTERY: thick wall (solid colour), small lumen -->
+  <circle cx="58" cy="94" r="42" fill="#fb7185"/>
+  <circle cx="58" cy="94" r="17" fill="#0f172a"/>
+  <text x="58" y="97" text-anchor="middle" font-size="8" fill="#eef0ff">lumen</text>
+  <text x="58" y="68" text-anchor="middle" font-size="8" fill="#1e1b4b" font-weight="bold">wall</text>
+  <text x="58" y="172" text-anchor="middle" font-size="10" fill="#fb7185" font-weight="bold">Artery</text>
+  <text x="58" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">thick wall</text>
+  <text x="58" y="194" text-anchor="middle" font-size="8" fill="#b7bce0">narrow lumen</text>
+  <!-- VEIN: thin wall, wide lumen, valve flaps -->
+  <circle cx="160" cy="94" r="42" fill="#93c5fd"/>
+  <circle cx="160" cy="94" r="36" fill="#0f172a"/>
+  <path d="M125,94 Q160,76 195,94 Q160,112 125,94 Z" fill="none" stroke="#a78bfa" stroke-width="2"/>
+  <text x="160" y="77" text-anchor="middle" font-size="8" fill="#eef0ff">lumen</text>
+  <text x="160" y="116" text-anchor="middle" font-size="7" fill="#c4b5fd">valve flaps</text>
   <text x="160" y="172" text-anchor="middle" font-size="10" fill="#93c5fd" font-weight="bold">Vein</text>
   <text x="160" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">thin wall, valves</text>
   <text x="160" y="194" text-anchor="middle" font-size="8" fill="#b7bce0">wide lumen</text>
-  <!-- CAPILLARY -->
-  <circle cx="260" cy="100" r="16" fill="none" stroke="#34d399" stroke-width="2"/>
-  <circle cx="260" cy="100" r="10" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="1"/>
-  <text x="260" y="172" text-anchor="middle" font-size="10" fill="#34d399" font-weight="bold">Capillary</text>
-  <text x="260" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">1-cell wall</text>
-  <text x="260" y="194" text-anchor="middle" font-size="8" fill="#b7bce0">tiny lumen</text>
+  <!-- CAPILLARY: wall one cell thick -->
+  <circle cx="262" cy="94" r="10" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+  <text x="262" y="172" text-anchor="middle" font-size="10" fill="#34d399" font-weight="bold">Capillary</text>
+  <text x="262" y="183" text-anchor="middle" font-size="8" fill="#b7bce0">1-cell wall</text>
+  <text x="262" y="194" text-anchor="middle" font-size="8" fill="#b7bce0">tiny lumen</text>
   <!-- Heading -->
   <text x="160" y="18" text-anchor="middle" font-size="11" fill="#eef0ff" font-weight="bold">Blood Vessel Cross-sections</text>
-  <!-- Wall thickness labels -->
-  <line x1="60" y1="54" x2="60" y2="80" stroke="#fb7185" stroke-width="1" stroke-dasharray="3,2"/>
-  <text x="60" y="49" text-anchor="middle" font-size="7" fill="#fb7185">thick</text>
-  <text x="60" y="58" text-anchor="middle" font-size="7" fill="#fb7185">wall</text>
+  <text x="160" y="31" text-anchor="middle" font-size="7" fill="#b7bce0">not to scale: a real capillary is far smaller than this</text>
 </svg>`,
         },
       ],
@@ -303,14 +346,14 @@ Arterioles have a ring of muscle in their walls that can contract or relax to co
     // ── SECTION 4b ─────────────────────────────────────────────────────────
     {
       heading: "Capillary Exchange (with Tissue Fluid Extension Context)",
-      body: `*(Edexcel 4BI1 Exam Note: Focus on single-cell-thick capillary walls giving a short diffusion distance in 2.68, plus named vessels — pulmonary, hepatic artery, hepatic portal vein, renal artery/vein in 2.69; detailed lymphatic/tissue-fluid drainage is extension only.)*
+      body: `*(Edexcel 4BI1 Exam Note: for 2.68, focus on single-cell-thick capillary walls giving a short diffusion distance. For 2.69, know the vessels to and from the heart and lungs (vena cava, pulmonary artery, pulmonary vein, aorta), the liver (hepatic artery: oxygenated blood from the aorta; hepatic portal vein: blood from the gut, carrying absorbed food; hepatic vein: blood leaving the liver) and the kidneys (renal artery in, renal vein out). Tissue fluid and lymph are extension only.)*
 
-Blood cells and most plasma proteins are too large to leave the capillaries, so how do substances actually reach the body cells? The answer is **tissue fluid** (also called interstitial fluid) — the watery liquid that bathes every cell.
+Red blood cells and most plasma proteins are too large to leave the capillaries, so how do substances actually reach the body cells? The answer is **tissue fluid** (also called interstitial fluid) — the watery liquid that bathes every cell.
 
 **How tissue fluid forms:**
 - At the **arterial end** of a capillary, the blood is still at relatively high pressure (from the heart). This pressure forces water and small dissolved molecules (glucose, amino acids, ions, O₂) out through the tiny gaps in the capillary wall. This process is called **pressure filtration** (ultrafiltration).
 - Red blood cells, platelets and large plasma proteins are too big to pass through the gaps, so they stay inside the capillary.
-- The fluid that leaks out is **tissue fluid**. It is essentially plasma without the cells and large proteins.
+- The fluid that leaks out is **tissue fluid**. It is essentially plasma without the large proteins (the red blood cells stay behind too).
 
 **Exchange with cells:**
 - Tissue fluid surrounds the body cells, so substances no longer have to diffuse from inside a vessel.
@@ -335,7 +378,7 @@ So tissue fluid is the vital "middle-man" between blood and cells: blood deliver
         "Tissue fluid surrounds body cells and is the medium through which exchange actually occurs.",
         "O₂ and glucose diffuse from tissue fluid into cells; CO₂ and wastes diffuse from cells into tissue fluid.",
         "Most tissue fluid returns to the blood at the venous end of the capillary; excess drains into lymph vessels as lymph.",
-        "Tissue fluid is essentially plasma minus blood cells and large plasma proteins.",
+        "Tissue fluid is essentially plasma minus the large plasma proteins; red blood cells stay in the capillary as well.",
       ],
       diagrams: [
         {
@@ -375,7 +418,9 @@ So tissue fluid is the vital "middle-man" between blood and cells: blood deliver
     // ── SECTION 5 ──────────────────────────────────────────────────────────
     {
       heading: "Blood Components and Functions",
-      body: `Blood is a **tissue** composed of cells suspended in a liquid called **plasma**.
+      body: `*(Edexcel 4BI1 Exam Note: the job of platelets in clotting (2.64B) and memory cells (2.63B) are tested in Paper 2 only. The names of clotting factors, calcium ions and vitamin K are extension.)*
+
+Blood is a **tissue** composed of cells suspended in a liquid called **plasma**.
 
 **Plasma (~55% of blood volume):**
 - Pale yellow liquid, mostly water.
@@ -399,11 +444,11 @@ So tissue fluid is the vital "middle-man" between blood and cells: blood deliver
 
 **Blood clotting — the sequence:**
 1. When a blood vessel is cut, **platelets** stick to the damaged wall and to each other, forming a temporary plug.
-2. Platelets and damaged tissue release **clotting factors** (e.g. thromboplastin). With the help of calcium ions and vitamin K, these catalyse the conversion of the soluble plasma protein **fibrinogen** into insoluble **fibrin**.
+2. Platelets and damaged tissue release **clotting factors** (e.g. thromboplastin). With the help of calcium ions, these start a chain of reactions that turns the soluble plasma protein **fibrinogen** into insoluble **fibrin**. (Vitamin K does its work earlier: the liver needs it to make some of the clotting factors.)
 3. Fibrin forms a mesh of threads across the wound that traps red blood cells and platelets, forming a **clot**.
 4. The clot dries to form a **scab**.
 
-**Why clotting matters:** it (a) prevents excessive blood loss, (b) stops pathogens entering through the wound, and (c) provides a scaffold under which new skin can grow. A clot forming inside an undamaged vessel (a **thrombosis**) is dangerous — if it blocks a coronary artery it causes a heart attack.`,
+**Why clotting matters:** it (a) prevents excessive blood loss, (b) stops pathogens entering through the wound, and (c) provides a scaffold under which new skin can grow. A clot forming inside a vessel that has not been cut (a **thrombosis**) is dangerous — if it blocks a coronary artery it causes a heart attack.`,
       thinkDeeper:
         "Haemoglobin carries O₂ cooperatively — the first O₂ binding makes subsequent bindings easier (sigmoidal dissociation curve). At the low O₂ partial pressure of actively respiring muscles, oxyhaemoglobin unloads O₂ rapidly. How might this cooperativity be advantageous compared to a simple linear binding relationship?",
       keyPoints: [
@@ -412,7 +457,7 @@ So tissue fluid is the vital "middle-man" between blood and cells: blood deliver
         "Phagocytes engulf pathogens (non-specific); lymphocytes produce antibodies (specific).",
         "Platelets initiate clotting: fibrinogen → fibrin mesh → scab.",
         "Clotting needs platelets, clotting factors, calcium ions and vitamin K; fibrin traps red blood cells.",
-        "Clotting prevents blood loss and stops pathogens entering; a clot in an intact vessel (thrombosis) is dangerous.",
+        "Clotting prevents blood loss and stops pathogens entering; a clot inside a vessel that has not been cut (thrombosis) is dangerous.",
         "CO₂ is mainly transported dissolved in plasma as hydrogencarbonate ions (HCO₃⁻).",
       ],
     },
@@ -420,7 +465,9 @@ So tissue fluid is the vital "middle-man" between blood and cells: blood deliver
     // ── SECTION 6 ──────────────────────────────────────────────────────────
     {
       heading: "Coronary Heart Disease and Exercise",
-      body: `**Coronary heart disease (CHD)** occurs when the coronary arteries (which supply the heart muscle) become narrowed by the build-up of **atherosclerotic plaques** (deposits of fatty material, mainly cholesterol and dead cells) inside the arterial wall. This reduces blood flow to the heart muscle (myocardium), reducing oxygen and glucose supply.
+      body: `*(Edexcel 4BI1 Exam Note: 2.66 asks how exercise and adrenaline change the heart rate, and 2.67 asks what raises the risk of coronary heart disease. Treatments (stents, bypass surgery, drugs) and the terms stroke volume and cardiac output are extension.)*
+
+**Coronary heart disease (CHD)** occurs when the coronary arteries (which supply the heart muscle) become narrowed by the build-up of **atherosclerotic plaques** (deposits of fatty material, mainly cholesterol and dead cells) inside the arterial wall. This reduces blood flow to the heart muscle (myocardium), reducing oxygen and glucose supply.
 
 **Two outcomes:**
 - **Angina** — when the heart works harder (e.g. during exercise), the narrowed arteries cannot deliver enough oxygenated blood, so the myocardium becomes short of oxygen (ischaemia). This causes chest pain that eases with rest.
@@ -452,7 +499,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
       strategies: [
         "Link the risk factor to the mechanism: smoking → CO reduces O₂ capacity AND damages walls → plaques form.",
         "Data questions: check axes carefully — heart rate vs time usually shows a lag after exercise starts and a gradual recovery.",
-        "For 'explain why heart rate increases during exercise' mention CO₂, chemoreceptors, the SAN, AND adrenaline for full marks.",
+        "For 'explain why heart rate increases during exercise' mention the extra CO₂, the chemoreceptors that detect it, the nerve impulses from the brain to the heart's pacemaker (SAN), AND adrenaline.",
         "Distinguish prevention (reduce risk before disease) from treatment (stents/bypass once arteries are blocked) — exam questions often ask for one specifically.",
       ],
       keyPoints: [
@@ -468,40 +515,32 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
         {
           caption: "Heart rate response to exercise and recovery — typical graph pattern",
           svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Graph showing heart rate increasing with exercise then recovering during rest">
-  <!-- Axes -->
-  <line x1="40" y1="160" x2="300" y2="160" stroke="#b7bce0" stroke-width="2"/>
-  <line x1="40" y1="20" x2="40" y2="160" stroke="#b7bce0" stroke-width="2"/>
+  <!-- Axes: 1.1 px per bpm, 60 bpm at y=164 -->
+  <line x1="40" y1="164" x2="300" y2="164" stroke="#b7bce0" stroke-width="2"/>
+  <line x1="40" y1="20" x2="40" y2="164" stroke="#b7bce0" stroke-width="2"/>
   <!-- Y axis label -->
-  <text x="14" y="95" font-size="9" fill="#b7bce0" transform="rotate(-90,14,95)">Heart rate (bpm)</text>
+  <text x="14" y="125" font-size="9" fill="#b7bce0" transform="rotate(-90,14,125)">Heart rate (bpm)</text>
   <!-- X axis label -->
-  <text x="165" y="178" text-anchor="middle" font-size="9" fill="#b7bce0">Time</text>
+  <text x="170" y="194" text-anchor="middle" font-size="9" fill="#b7bce0">Time</text>
   <!-- Y ticks -->
-  <text x="35" y="164" text-anchor="end" font-size="8" fill="#b7bce0">60</text>
-  <text x="35" y="120" text-anchor="end" font-size="8" fill="#b7bce0">100</text>
-  <text x="35" y="76" text-anchor="end" font-size="8" fill="#b7bce0">140</text>
-  <text x="35" y="32" text-anchor="end" font-size="8" fill="#b7bce0">180</text>
+  <text x="35" y="167" text-anchor="end" font-size="8" fill="#b7bce0">60</text>
+  <text x="35" y="123" text-anchor="end" font-size="8" fill="#b7bce0">100</text>
+  <text x="35" y="79" text-anchor="end" font-size="8" fill="#b7bce0">140</text>
+  <text x="35" y="35" text-anchor="end" font-size="8" fill="#b7bce0">180</text>
   <line x1="38" y1="120" x2="42" y2="120" stroke="#b7bce0" stroke-width="1"/>
   <line x1="38" y1="76" x2="42" y2="76" stroke="#b7bce0" stroke-width="1"/>
   <line x1="38" y1="32" x2="42" y2="32" stroke="#b7bce0" stroke-width="1"/>
   <!-- X regions -->
-  <line x1="130" y1="155" x2="130" y2="165" stroke="#b7bce0" stroke-width="1"/>
-  <line x1="210" y1="155" x2="210" y2="165" stroke="#b7bce0" stroke-width="1"/>
-  <text x="85" y="175" text-anchor="middle" font-size="8" fill="#34d399">Rest</text>
-  <text x="170" y="175" text-anchor="middle" font-size="8" fill="#fbbf24">Exercise</text>
-  <text x="255" y="175" text-anchor="middle" font-size="8" fill="#38bdf8">Recovery</text>
-  <!-- Heart rate curve: resting ~70bpm flat, rise during exercise, plateau ~160, recovery -->
-  <!-- resting: y=148 (70bpm) from x=40 to x=130 -->
-  <polyline points="40,148 130,148" fill="none" stroke="#fb7185" stroke-width="2.5"/>
-  <!-- rise: x=130 to x=170, y=148 to y=60 -->
-  <path d="M130,148 C145,148 155,65 170,60" fill="none" stroke="#fb7185" stroke-width="2.5"/>
-  <!-- plateau exercise: x=170 to x=210, y=60 -->
-  <polyline points="170,60 210,60" fill="none" stroke="#fb7185" stroke-width="2.5"/>
-  <!-- recovery: x=210 to x=290, y=60 back to y=148 -->
-  <path d="M210,60 C230,60 270,145 290,148" fill="none" stroke="#fb7185" stroke-width="2.5"/>
+  <line x1="130" y1="159" x2="130" y2="169" stroke="#b7bce0" stroke-width="1"/>
+  <line x1="210" y1="159" x2="210" y2="169" stroke="#b7bce0" stroke-width="1"/>
+  <text x="85" y="179" text-anchor="middle" font-size="8" fill="#34d399">Rest</text>
+  <text x="170" y="179" text-anchor="middle" font-size="8" fill="#fbbf24">Exercise</text>
+  <text x="255" y="179" text-anchor="middle" font-size="8" fill="#38bdf8">Recovery</text>
+  <!-- Heart rate curve: resting 70 bpm (y=153), rise, plateau 160 bpm (y=54), recovery to 70 bpm -->
+  <path d="M40,153 H130 C145,153 155,60 170,54 H210 C230,54 270,150 290,153" fill="none" stroke="#fb7185" stroke-width="2.5"/>
   <!-- annotations -->
-  <text x="168" y="50" font-size="8" fill="#fbbf24">~160 bpm</text>
-  <text x="43" y="142" font-size="8" fill="#34d399">~70 bpm</text>
-  <text x="292" y="142" font-size="8" fill="#38bdf8">recovery</text>
+  <text x="190" y="46" text-anchor="middle" font-size="8" fill="#fbbf24">~160 bpm</text>
+  <text x="46" y="147" font-size="8" fill="#34d399">~70 bpm</text>
 </svg>`,
         },
       ],
@@ -520,15 +559,15 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
       "Red blood cells have no nucleus; they carry O₂ bound to haemoglobin as oxyhaemoglobin.",
       "Phagocytes engulf pathogens; lymphocytes produce antibodies specific to antigens.",
       "CHD risk factors include high saturated fat diet, smoking, lack of exercise, stress, and genetic factors.",
-      "During exercise, rising CO₂ levels stimulate the SAN, increasing heart rate.",
+      "During exercise, chemoreceptors in the aorta and carotid arteries detect rising CO₂; nerve impulses from the brain then make the SAN (pacemaker) fire faster, increasing heart rate.",
       "Capillary walls are one cell thick, minimising diffusion distance for exchange of gases and nutrients.",
       "Veins have valves and a wide lumen; arteries have thick elastic walls and a narrow lumen.",
       "Vessel order in an organ: artery → arteriole → capillary → venule → vein.",
-      "Tissue fluid forms when blood pressure forces water and small solutes out of capillaries; it bathes cells and is where exchange happens.",
-      "Most tissue fluid returns to the blood; the excess drains into lymph vessels as lymph.",
+      "Extension (beyond 4BI1): tissue fluid forms when blood pressure forces water and small solutes out of capillaries; it bathes cells and is where exchange happens.",
+      "Extension (beyond 4BI1): most tissue fluid returns to the blood; the excess drains into lymph vessels as lymph.",
       "Blood clots when platelets and clotting factors convert soluble fibrinogen into insoluble fibrin, trapping red blood cells.",
       "Angina is chest pain from too little O₂ reaching heart muscle; a heart attack is a coronary artery blocked by a clot.",
-      "CHD treatments include stents (hold the artery open) and coronary bypass surgery (graft a vessel around the blockage).",
+      "Extension (beyond 4BI1): CHD treatments include stents (hold the artery open) and coronary bypass surgery (graft a vessel around the blockage).",
       "Adrenaline (a hormone) as well as nervous signals increases heart rate during exercise and stress.",
     ],
     flashcards: [
@@ -544,10 +583,10 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
       { front: "How does exercise affect heart rate, and what is the mechanism?", back: "Exercise increases CO₂ production. Chemoreceptors detect rising CO₂. The nervous system stimulates the SAN to fire faster, increasing heart rate to deliver more O₂ and remove CO₂." },
       { front: "What is the route of blood through the heart from body to lungs and back?", back: "Vena cava → right atrium → (tricuspid valve) → right ventricle → (semilunar valve) → pulmonary artery → lungs → pulmonary vein → left atrium → (bicuspid valve) → left ventricle → (semilunar valve) → aorta." },
       { front: "Give two structural features of red blood cells and explain how each aids function.", back: "1. Biconcave shape — increases surface area for O₂ diffusion. 2. No nucleus — maximises space for haemoglobin, increasing O₂ carrying capacity." },
-      { front: "What is tissue fluid and how is it formed?", back: "Tissue fluid is the liquid that bathes body cells. It forms when the high blood pressure at the arterial end of a capillary forces water and small solutes (glucose, O₂, ions) out through gaps in the capillary wall. Cells and large proteins stay in the blood. It is essentially plasma without cells and large proteins." },
+      { front: "What is tissue fluid and how is it formed?", back: "Tissue fluid is the liquid that bathes body cells. It forms when the high blood pressure at the arterial end of a capillary forces water and small solutes (glucose, O₂, ions) out through gaps in the capillary wall. Cells and large proteins stay in the blood. It is essentially plasma without the large proteins." },
       { front: "How does a substance get from the blood to a body cell?", back: "Blood delivers it to the capillary; pressure filtration forces it into the tissue fluid surrounding the cells; it then diffuses the short final distance from the tissue fluid into the cell. Wastes diffuse the opposite way." },
       { front: "What happens to tissue fluid after exchange?", back: "Most is drawn back into the blood at the venous end of the capillary (where pressure is low and osmosis pulls water back). The excess drains into lymph vessels as lymph and is returned to the blood near the heart, preventing swelling." },
-      { front: "Describe the steps of blood clotting.", back: "Platelets stick to the damaged vessel and clump together. Platelets and damaged tissue release clotting factors that (with calcium ions and vitamin K) convert soluble fibrinogen into insoluble fibrin. Fibrin forms a mesh that traps red blood cells, making a clot that dries into a scab." },
+      { front: "Describe the steps of blood clotting.", back: "Platelets stick to the damaged vessel and clump together. Platelets and damaged tissue release clotting factors that (with calcium ions) convert soluble fibrinogen into insoluble fibrin. Fibrin forms a mesh that traps red blood cells, making a clot that dries into a scab." },
       { front: "List the vessels blood passes through, in order, as it flows through an organ.", back: "Artery → arteriole → capillary → venule → vein. Arterioles have muscular walls that control how much blood enters each capillary bed." },
       { front: "What is the difference between angina and a heart attack?", back: "Angina is chest pain when narrowed coronary arteries cannot supply enough oxygenated blood to the working heart muscle (relieved by rest). A heart attack (myocardial infarction) is when a clot completely blocks a coronary artery, so a region of heart muscle dies from lack of oxygen." },
       { front: "Compare stents and coronary bypass surgery as treatments for CHD.", back: "A stent is a mesh tube widened inside the narrowed coronary artery to hold it open — minimally invasive, quick recovery, but plaques may re-form. A bypass grafts a healthy vessel around the blocked section — used for severe/multiple blockages, very effective but major surgery with a long recovery." },
@@ -564,7 +603,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
       { term: "Lymphocyte", definition: "A type of white blood cell that produces antibodies specific to antigens on pathogens, providing specific (adaptive) immune responses." },
       { term: "Atherosclerosis", definition: "The build-up of fatty plaques (atheromas) inside arterial walls, narrowing the lumen and reducing blood flow." },
       { term: "Coronary arteries", definition: "Arteries that branch from the aorta and supply the heart muscle (myocardium) with oxygenated blood and glucose." },
-      { term: "Stroke volume", definition: "The volume of blood pumped by the left ventricle in one contraction (typically 70 mL at rest in an adult)." },
+      { term: "Stroke volume", definition: "The volume of blood pumped by the left ventricle in one contraction (typically 70 cm³ at rest in an adult)." },
       { term: "Sino-atrial node (SAN)", definition: "The heart's natural pacemaker, located in the right atrium wall, which initiates each heartbeat by generating electrical impulses." },
       { term: "Tissue fluid", definition: "The watery fluid that bathes body cells, formed when blood pressure forces water and small solutes out of capillaries; the medium through which cells exchange substances with the blood." },
       { term: "Lymph", definition: "The excess tissue fluid that drains into lymph vessels and is eventually returned to the blood near the heart." },
@@ -741,7 +780,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           "Training increases stroke volume (volume per beat) due to stronger/larger heart / cardiac hypertrophy",
           "Lower resting heart rate in athletes because higher stroke volume maintains adequate cardiac output at lower rate",
           "Recovery time = time for CO₂ to fall / O₂ demand to return to resting level / SAN to reduce firing rate",
-          "Athletes recover faster because their cardiovascular system is more efficient at restoring normal blood gas levels",
+          "Athletes recover faster because their cardiovascular system is more efficient at restoring normal blood gas levels / they build up less lactic acid, so have a smaller oxygen debt to repay",
         ],
         commonError:
           "Students often say athletes' hearts 'beat stronger' without explaining stroke volume or cardiac output. The examiner wants a mechanistic explanation: stroke volume up → rate can be lower for same output.",
@@ -882,18 +921,18 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
             question: "A baby is born with a small hole in the septum between the two ventricles. Which consequence is most likely?",
             options: [
               "Deoxygenated blood is completely prevented from entering the pulmonary artery to reach the lungs",
-              "Some deoxygenated and oxygenated blood mix, lowering the oxygen saturation of blood pumped to the body",
+              "Oxygenated and deoxygenated blood mix, so less oxygen is delivered to the body's tissues",
               "The sinoatrial node stops working, so the heart can no longer generate its own electrical heartbeat",
               "The coronary arteries immediately collapse and become permanently blocked with fatty plaques",
             ],
             answerIndex: 1,
-            explanation: "A ventricular septal defect lets blood pass between the two ventricles, mixing oxygenated and deoxygenated blood. This lowers the average oxygen saturation of blood entering the aorta, so tissues receive less oxygen and the heart works harder to compensate.",
+            explanation: "A hole in the septum lets blood pass between the two ventricles, so oxygenated and deoxygenated blood mix. The left ventricle contracts harder than the right, so some oxygenated blood is pushed into the right ventricle and goes back to the lungs instead of out through the aorta. The tissues receive less oxygen and the heart works harder to compensate.",
             guideRef: "Structure of the Heart",
             difficulty: "challenge",
             hints: [
               "What is the normal job of the septum?",
               "If there is a gap, what can happen to the two types of blood?",
-              "Think about what reaches the aorta and how much oxygen it carries.",
+              "Think about how much oxygenated blood still leaves the heart in the aorta.",
             ],
           },
           {
@@ -958,7 +997,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm2-02",
-            question: "Which structure acts as the heart's pacemaker?",
+            question: "Extension (beyond 4BI1): Which structure acts as the heart's pacemaker?",
             options: ["Atrioventricular node", "Bundle of His", "Sino-atrial node (SAN)", "Semilunar valve"],
             answerIndex: 2,
             explanation: "The sino-atrial node (SAN), in the wall of the right atrium, generates the electrical impulses that initiate each heartbeat, setting the heart rate.",
@@ -1053,7 +1092,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm2-08",
-            question: "The electrical impulse from the SAN is briefly delayed at the atrioventricular node (AVN) before passing to the ventricles. What is the advantage of this delay?",
+            question: "Extension (beyond 4BI1): The electrical impulse from the SAN is briefly delayed at the atrioventricular node (AVN) before passing to the ventricles. What is the advantage of this delay?",
             options: [
               "It allows the atria to finish contracting and empty into the ventricles before the ventricles contract",
               "It keeps the semilunar valves forced shut so oxygenated blood stays inside the atria longer",
@@ -1072,7 +1111,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm2-09",
-            question: "An artificial pacemaker is fitted to a patient whose SAN fails to fire regularly. Which function does the device replace?",
+            question: "Extension (beyond 4BI1): An artificial pacemaker is fitted to a patient whose SAN fails to fire regularly. Which function does the device replace?",
             options: [
               "Pumping blood mechanically through the chambers",
               "Generating the regular electrical impulses that set the heart rate",
@@ -1149,7 +1188,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
               "To slow blood flow to single-file speed so capillary exchange can take place",
             ],
             answerIndex: 1,
-            explanation: "Arteries carry blood at high pressure straight from the ventricles. Thick, elastic walls resist bursting and recoil between beats, smoothing the pressure surges and maintaining flow (felt as a pulse).",
+            explanation: "Arteries carry blood at high pressure straight from the ventricles. Thick, elastic walls resist bursting. They stretch with each surge and recoil between beats (felt as a pulse), which smooths the pressure surges and maintains flow.",
             guideRef: "Blood Vessels: Structure and Function",
             difficulty: "warmup",
           },
@@ -1174,7 +1213,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm3-05",
-            question: "Tissue fluid is formed when:",
+            question: "Extension (beyond 4BI1): Tissue fluid is formed when:",
             options: [
               "Red blood cells leave the capillaries and enter the tissues",
               "Plasma is forced out of the capillaries through their thin walls at the arterial end",
@@ -1201,7 +1240,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
               "Fibrinogen and antibodies",
             ],
             answerIndex: 1,
-            explanation: "Respiring muscle cells use oxygen and glucose, so these diffuse from the blood into the cells down their concentration gradients. Carbon dioxide and urea are wastes that move the other way, out of the cells into the blood.",
+            explanation: "Respiring muscle cells use oxygen and glucose, so these diffuse from the blood into the cells down their concentration gradients. Carbon dioxide is a waste, so it moves the other way, out of the cells into the blood. Urea is made in the liver, not in muscle.",
             guideRef: "Blood Vessels: Structure and Function",
             difficulty: "core",
             hints: [
@@ -1250,7 +1289,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm3-09",
-            question: "Most tissue fluid drains back into the bloodstream. At the venous (vein) end of a capillary, water tends to move back IN. The best explanation is that:",
+            question: "Extension (beyond 4BI1): Most tissue fluid drains back into the bloodstream. At the venous (vein) end of a capillary, water tends to move back IN. The best explanation is that:",
             options: [
               "Blood pressure is much higher at the venous end than the arterial end, forcing tissue fluid across the wall",
               "Plasma proteins remain in the capillary, so the blood has a lower water potential, drawing water back in by osmosis",
@@ -1437,7 +1476,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bm4-10",
-            question: "A patient with severe narrowing of a coronary artery is treated by inserting a stent (a small mesh tube) into the artery. How does this reduce symptoms?",
+            question: "Extension (beyond 4BI1): A patient with severe narrowing of a coronary artery is treated by inserting a stent (a small mesh tube) into the artery. How does this reduce symptoms?",
             options: [
               "It releases enzymes that chemically dissolve all cholesterol in the bloodstream",
               "It widens and holds the artery open, restoring blood flow to the heart muscle",
@@ -1525,7 +1564,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
               "The coronary arteries branch from the aorta and supply the heart muscle (myocardium) itself with oxygenated blood and glucose for respiration. If a coronary artery becomes blocked (for example by a blood clot on a fatty plaque), the region of heart muscle it supplies is starved of oxygen and glucose. The muscle cells cannot respire aerobically, so they stop contracting and can die — this is a heart attack (myocardial infarction).",
             markScheme: [
               "Coronary arteries supply the heart muscle / myocardium (1)",
-              "with oxygenated blood and glucose for respiration (1)",
+              "with oxygen (oxygenated blood) and/or glucose, needed for respiration (1)",
               "Blockage starves that area of muscle of oxygen/glucose (1)",
               "Muscle cells stop respiring/contracting and may die / heart attack (1)",
             ],
@@ -1568,26 +1607,26 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
             question: "A baby is born with a hole in the septum between the two ventricles. Explain how this defect could reduce the oxygen supplied to the baby's body tissues. [4]",
             marks: 4,
             modelAnswer:
-              "Normally the septum keeps oxygenated blood in the left ventricle completely separate from deoxygenated blood in the right ventricle. With a hole in the septum, blood can pass between the two ventricles, so oxygenated and deoxygenated blood mix. The blood pumped out through the aorta therefore has a lower oxygen content / saturation than normal. As a result, less oxygen is delivered to the body tissues, and the heart may have to pump faster or harder to compensate.",
+              "Normally the septum keeps oxygenated blood in the left ventricle completely separate from deoxygenated blood in the right ventricle. With a hole in the septum, blood can pass between the two ventricles, so oxygenated and deoxygenated blood mix. The left ventricle contracts harder than the right, so some oxygenated blood is pushed through the hole into the right ventricle and goes back to the lungs instead of out through the aorta. The aorta therefore carries less oxygen to the body than normal. As a result, less oxygen is delivered to the body tissues, and the heart may have to pump faster or harder to compensate.",
             markScheme: [
               "Septum normally separates oxygenated and deoxygenated blood / prevents mixing (1)",
               "Hole allows blood to mix between the ventricles (1)",
-              "Blood leaving in the aorta has lower oxygen content/saturation (1)",
+              "The aorta carries less oxygen to the body: some oxygenated blood goes back to the lungs / blood leaving is less oxygenated (1)",
               "Less oxygen delivered to tissues / heart works harder to compensate (1)",
             ],
             commonError:
-              "Students sometimes claim the blood 'cannot reach the lungs' — it still can; the issue is mixing that lowers the oxygen content of blood pumped to the body.",
+              "Students sometimes claim the blood 'cannot reach the lungs' — it still can; the issue is mixing, so that less oxygen is pumped out to the body.",
             guideRef: "Structure of the Heart",
             difficulty: "challenge",
             hints: [
               "What is the normal job of the septum?",
               "If there is a hole, what happens to the two types of blood?",
-              "How does mixing affect the oxygen content of blood going to the body?",
+              "How does this change the amount of oxygen leaving the heart in the aorta?",
             ],
           },
           {
             id: "bio-transport-animals-bq1-07",
-            question: "Define stroke volume and explain why an athlete who has trained for years may have a larger stroke volume than an untrained person. [3]",
+            question: "Extension (beyond 4BI1): Define stroke volume and explain why an athlete who has trained for years may have a larger stroke volume than an untrained person. [3]",
             marks: 3,
             modelAnswer:
               "Stroke volume is the volume of blood pumped out of a ventricle in one contraction (one beat). Regular endurance training causes the heart muscle (especially the left ventricle) to grow stronger and slightly larger (cardiac hypertrophy). A stronger, larger ventricle can fill more fully and contract more powerfully, ejecting a greater volume of blood per beat, so the stroke volume is larger.",
@@ -1644,7 +1683,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq1-10",
-            question: "The left ventricle of an adult ejects a stroke volume of 70 cm³ each beat at a resting heart rate of 70 beats per minute. Calculate the cardiac output in dm³ per minute. [3]",
+            question: "Extension (beyond 4BI1): The left ventricle of an adult ejects a stroke volume of 70 cm³ each beat at a resting heart rate of 70 beats per minute. Calculate the cardiac output in dm³ per minute. [3]",
             marks: 3,
             modelAnswer:
               "Cardiac output = stroke volume × heart rate = 70 cm³ × 70 beats per minute = 4900 cm³ per minute. Converting to dm³: 4900 ÷ 1000 = 4.9 dm³ per minute.",
@@ -1696,7 +1735,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq2-02",
-            question: "Name the heart's pacemaker and state where it is located. [2]",
+            question: "Extension (beyond 4BI1): Name the heart's pacemaker and state where it is located. [2]",
             marks: 2,
             modelAnswer:
               "The pacemaker is the sino-atrial node (SAN). It is located in the wall of the right atrium.",
@@ -1803,7 +1842,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq2-07",
-            question: "Describe how an electrical impulse spreads through the heart to coordinate a single heartbeat, naming the structures involved. [4]",
+            question: "Extension (beyond 4BI1): Describe how an electrical impulse spreads through the heart to coordinate a single heartbeat, naming the structures involved. [4]",
             marks: 4,
             modelAnswer:
               "The sino-atrial node (SAN) in the right atrium wall generates an electrical impulse. This impulse spreads across both atria, causing them to contract (atrial systole). The impulse reaches the atrioventricular node (AVN), where it is briefly delayed. From the AVN it passes down the conducting fibres (bundle of His and Purkinje fibres) into the walls of the ventricles, causing them to contract from the bottom upwards (ventricular systole).",
@@ -1825,7 +1864,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq2-08",
-            question: "Explain the advantage of the short delay in the impulse at the atrioventricular node (AVN). [2]",
+            question: "Extension (beyond 4BI1): Explain the advantage of the short delay in the impulse at the atrioventricular node (AVN). [2]",
             marks: 2,
             modelAnswer:
               "The delay at the AVN allows time for the atria to finish contracting and to push all their blood into the ventricles before the ventricles begin to contract. This ensures the ventricles are filled as fully as possible, so each ventricular contraction ejects the maximum volume of blood, making the heart's pumping more efficient.",
@@ -1845,7 +1884,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq2-09",
-            question: "Some patients are fitted with an artificial pacemaker. Explain what an artificial pacemaker does and why it might be needed. [3]",
+            question: "Extension (beyond 4BI1): Some patients are fitted with an artificial pacemaker. Explain what an artificial pacemaker does and why it might be needed. [3]",
             marks: 3,
             modelAnswer:
               "An artificial pacemaker is an electronic device that produces regular electrical impulses to stimulate the heart to contract at a steady rate. It is needed when the heart's natural pacemaker, the SAN, is faulty and fails to produce regular impulses, so the heart beats too slowly or irregularly. By providing the electrical signals the SAN would normally generate, the device restores a normal, regular heart rate and ensures the heart pumps blood effectively.",
@@ -1954,7 +1993,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq3-04",
-            question: "Describe how tissue fluid is formed at the arterial end of a capillary. [3]",
+            question: "Extension (beyond 4BI1): Describe how tissue fluid is formed at the arterial end of a capillary. [3]",
             marks: 3,
             modelAnswer:
               "At the arterial end of a capillary the blood is still at relatively high pressure. This pressure forces water and small dissolved molecules (such as glucose, oxygen, amino acids and ions) out through the thin, permeable capillary wall into the spaces between the cells. Large molecules such as plasma proteins, and the blood cells, are too big to pass through and remain in the capillary. The fluid that leaves is called tissue fluid, and it bathes the surrounding cells.",
@@ -1991,7 +2030,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq3-06",
-            question: "Explain why some tissue fluid moves back into the capillary at the venous end. [3]",
+            question: "Extension (beyond 4BI1): Explain why some tissue fluid moves back into the capillary at the venous end. [3]",
             marks: 3,
             modelAnswer:
               "At the venous end of a capillary, the blood pressure has dropped because blood has passed through the narrow capillary. The plasma proteins that could not leave remain in the capillary, so the blood has a lower (more negative) water potential than the surrounding tissue fluid. Because blood pressure is now low and the water potential of the blood is lower than that of the tissue fluid, water moves back into the capillary by osmosis, returning much of the tissue fluid to the blood.",
@@ -2012,7 +2051,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq3-07",
-            question: "A person stands still for a very long time and their feet and ankles begin to swell. Using your knowledge of veins and tissue fluid, suggest an explanation. [4]",
+            question: "Extension (beyond 4BI1): A person stands still for a very long time and their feet and ankles begin to swell. Using your knowledge of veins and tissue fluid, suggest an explanation. [4]",
             marks: 4,
             modelAnswer:
               "When standing still, the skeletal muscles around the leg veins are not contracting, so they do not squeeze the veins to help push blood upward against gravity. Blood therefore pools in the low-pressure veins of the legs. This raises the pressure in the capillaries of the feet and ankles, so more tissue fluid is forced out than usual, and less is reabsorbed. The excess tissue fluid collects in the tissues, causing the swelling (oedema). Moving the legs would help the muscles squeeze the veins and return the blood.",
@@ -2058,9 +2097,9 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
             question: "State which substances pass from a respiring body cell into the blood, and which pass from the blood into the cell. [2]",
             marks: 2,
             modelAnswer:
-              "Carbon dioxide and other wastes such as urea (and heat) pass from the respiring cell into the blood. Oxygen and glucose (and other nutrients) pass from the blood into the cell.",
+              "Carbon dioxide, and some of the water made in respiration, pass from the respiring cell into the blood. Oxygen and glucose (and other nutrients) pass from the blood into the cell.",
             markScheme: [
-              "Into the blood: carbon dioxide / urea / waste (1)",
+              "Into the blood: carbon dioxide (allow water; urea alone does not score, as it is made in the liver) (1)",
               "Into the cell: oxygen and glucose / nutrients (1)",
             ],
             commonError:
@@ -2188,7 +2227,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
               "Platelets clump at the wound / release clotting chemicals (1)",
               "Fibrinogen (soluble) is converted to fibrin (insoluble) (1)",
               "Fibrin forms a mesh that traps red blood cells, forming a clot/scab (1)",
-              "Importance: prevents blood loss and entry of pathogens (1)",
+              "Importance: prevents blood loss / prevents pathogens entering (either one is enough) (1)",
             ],
             commonError:
               "Mixing up fibrinogen and fibrin: fibrinogen is the soluble form that is converted INTO the insoluble fibrin threads.",
@@ -2231,7 +2270,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
             markScheme: [
               "Carbon monoxide binds to haemoglobin, reducing oxygen-carrying capacity (1)",
               "Nicotine increases heart rate / raises blood pressure (narrows vessels) (1)",
-              "Chemicals damage artery walls / encourage plaque (atherosclerosis) (1)",
+              "Artery walls are damaged (by chemicals in the smoke or by raised blood pressure) / fatty plaques build up (1)",
               "Overall effect: heart works harder / less oxygen / increased CHD risk (1)",
             ],
             commonError:
@@ -2249,15 +2288,15 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
             question: "Explain why a person's heart rate increases during exercise, naming the structures and substances involved. [4]",
             marks: 4,
             modelAnswer:
-              "During exercise the muscles respire faster, using more oxygen and producing more carbon dioxide. The rise in blood carbon dioxide concentration is detected by chemoreceptors. The nervous system then sends impulses that stimulate the sino-atrial node (SAN) to fire more frequently. This increases the heart rate, so blood is pumped around the body faster, delivering more oxygen and glucose to the muscles and removing the extra carbon dioxide more quickly.",
+              "During exercise the muscles respire faster, using more oxygen and producing more carbon dioxide. The rise in blood carbon dioxide concentration is detected by chemoreceptors. The nervous system then sends impulses that stimulate the sino-atrial node (SAN) to fire more frequently. The hormone adrenaline, released from the adrenal glands, has the same effect. This increases the heart rate, so blood is pumped around the body faster, delivering more oxygen and glucose to the muscles and removing the extra carbon dioxide more quickly.",
             markScheme: [
               "Muscles respire faster / produce more carbon dioxide (use more oxygen) (1)",
               "Rising CO2 detected by (chemo)receptors (1)",
-              "SAN stimulated to fire faster / nervous signals to the SAN (1)",
+              "Nerve impulses make the heart's pacemaker (SAN) fire faster / adrenaline is released and speeds up the heart (1)",
               "Heart rate increases to deliver more oxygen/glucose and remove CO2 faster (1)",
             ],
             commonError:
-              "Forgetting to mention what is detected (carbon dioxide) or which structure controls heart rate (the SAN). Both are required for full marks.",
+              "Forgetting to mention what is detected (carbon dioxide) or what then makes the heart beat faster (nerve impulses to its pacemaker, the SAN, and the hormone adrenaline).",
             guideRef: "Coronary Heart Disease and Exercise",
             difficulty: "core",
             hints: [
@@ -2268,7 +2307,7 @@ After exercise stops, CO₂ levels fall and adrenaline is broken down, so the SA
           },
           {
             id: "bio-transport-animals-bq4-09",
-            question: "A trained athlete has a resting heart rate of 50 beats per minute and a stroke volume of 100 cm³. An untrained person has a resting heart rate of 75 beats per minute and a stroke volume of 70 cm³. Calculate each person's resting cardiac output and comment on what your answers show. [4]",
+            question: "Extension (beyond 4BI1): A trained athlete has a resting heart rate of 50 beats per minute and a stroke volume of 100 cm³. An untrained person has a resting heart rate of 75 beats per minute and a stroke volume of 70 cm³. Calculate each person's resting cardiac output and comment on what your answers show. [4]",
             marks: 4,
             modelAnswer:
               "Cardiac output = stroke volume × heart rate. For the athlete: 100 cm³ × 50 = 5000 cm³ per minute (5.0 dm³ per minute). For the untrained person: 70 cm³ × 75 = 5250 cm³ per minute (5.25 dm³ per minute). The two resting cardiac outputs are very similar (both around 5 dm³ per minute), which makes sense because at rest the body needs roughly the same amount of oxygen. The athlete achieves this with a much lower heart rate because each beat pumps a larger stroke volume (a stronger, larger heart), so the heart does not need to beat as often.",

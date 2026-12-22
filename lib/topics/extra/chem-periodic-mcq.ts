@@ -148,7 +148,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-periodic-bm1-18",
     question:
-      "Which balanced symbol equation correctly shows sodium reacting with oxygen in the air?",
+      "Which balanced symbol equation correctly shows sodium reacting with oxygen in the air to form sodium oxide?",
     options: [
       "2Na + O₂ → 2NaO",
       "4Na + O₂ → 2Na₂O",
@@ -157,7 +157,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Sodium forms Na⁺ and oxygen forms O²⁻, so sodium oxide has the formula Na₂O. Balancing with diatomic O₂ requires 4Na + O₂ → 2Na₂O (4 Na and 2 O on both sides). A common mistake is writing NaO by forgetting that oxide ions carry a 2− charge.",
+      "Sodium forms Na⁺ and oxygen forms O²⁻, so sodium oxide has the formula Na₂O. Balancing with diatomic O₂ requires 4Na + O₂ → 2Na₂O (4 Na and 2 O on both sides). A common mistake is writing NaO by forgetting that oxide ions carry a 2− charge. (Na₂O₂ is sodium peroxide, a different compound.)",
     guideRef: "Group I — The Alkali Metals",
     difficulty: "core",
     hints: [
@@ -169,7 +169,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-periodic-bm1-19",
     question:
-      "Hydrogen chloride gas is dissolved in water in beaker 1 and in methylbenzene (a non-aqueous solvent) in beaker 2. Why is only the solution in beaker 1 acidic?",
+      "Extension (beyond 4CH1): Hydrogen chloride gas is dissolved in water in beaker 1 and in methylbenzene (a non-aqueous solvent) in beaker 2. Why is only the solution in beaker 1 acidic?",
     options: [
       "Water reacts with chlorine atoms to make sodium hydroxide, whereas methylbenzene stays neutral",
       "Hydrogen chloride is insoluble in methylbenzene, so no molecules enter beaker 2 at all",
@@ -234,7 +234,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-periodic-bm2-12",
     question:
-      "Where in the periodic table are the transition elements located?",
+      "Extension (beyond 4CH1): Where in the periodic table are the transition elements located?",
     options: [
       "In the central block between Groups II and III, starting from Period 4 onwards",
       "In the vertical column on the far left of the table, from Period 2 onwards",
@@ -355,7 +355,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-periodic-bm2-18",
     question:
-      "In the Haber process, nitrogen reacts reversibly with hydrogen to manufacture ammonia (N₂ + 3H₂ ⇌ 2NH₃). Which transition metal acts as the catalyst, and what happens to its mass during the process?",
+      "Extension (beyond 4CH1): In the Haber process, nitrogen reacts reversibly with hydrogen to manufacture ammonia (N₂ + 3H₂ ⇌ 2NH₃). Which transition metal acts as the catalyst, and what happens to its mass during the process?",
     options: [
       "Vanadium(V) oxide, and its mass decreases steadily as ammonia forms",
       "Nickel, and its mass increases as hydrogen attaches permanently to it",
@@ -397,7 +397,7 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-periodic-bm2-20",
     question:
-      "Which statement accurately explains BOTH why transition metals show variable oxidation states and why their aqueous ions are often coloured?",
+      "Extension (beyond 4CH1): Which statement accurately explains BOTH why transition metals show variable oxidation states and why their aqueous ions are often coloured?",
     options: [
       "Electrons are shared covalently with water, and the ions reflect only ultraviolet light",
       "Outer electrons are gained from Group I atoms, and colour comes from dissolved oxygen gas",
@@ -543,7 +543,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-periodic-bm3-17",
     question:
-      "Across Period 3, the maximum oxidation state shown by the elements in their oxides (Na₂O, MgO, Al₂O₃, SiO₂, P₄O₁₀, SO₃, Cl₂O₇) follows a regular pattern. What is the oxidation state of chlorine in Cl₂O₇, and what is the trend?",
+      "Extension (beyond 4CH1): Across Period 3, the maximum oxidation state shown by the elements in their oxides (Na₂O, MgO, Al₂O₃, SiO₂, P₄O₁₀, SO₃, Cl₂O₇) follows a regular pattern. What is the oxidation state of chlorine in Cl₂O₇, and what is the trend?",
     options: [
       "+1; oxidation state stays constant at +1 across the period",
       "−1; oxidation state decreases from +1 at sodium to −1 at chlorine",
@@ -583,7 +583,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-periodic-bm3-19",
     question:
-      "Separate samples of MgO, Al₂O₃ and P₄O₁₀ are tested with dilute hydrochloric acid and with aqueous sodium hydroxide. Which description accurately matches the reactions of all three oxides?",
+      "Extension (beyond 4CH1): Separate samples of MgO, Al₂O₃ and P₄O₁₀ are tested with dilute hydrochloric acid and with aqueous sodium hydroxide. Which description accurately matches the reactions of all three oxides?",
     options: [
       "MgO reacts with alkali only; Al₂O₃ reacts with acid only; P₄O₁₀ reacts with both acid and alkali",
       "MgO reacts with acid only; Al₂O₃ reacts with both acid and alkali; P₄O₁₀ reacts with alkali (and dissolves in water to form H₃PO₄)",
@@ -647,7 +647,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-periodic-bm4-12",
     question:
-      "Which noble gas is used both as a protective shield gas during metal welding and as the filling inside double-glazed windows, and which property makes it suitable?",
+      "Which noble gas is used both as a protective shield gas during metal welding and as the filling inside double-glazed windows, and which property makes it a good shield gas?",
     options: [
       "Helium, because it glows red-orange when heated and reacts with steel",
       "Neon, because it forms a tough oxide barrier over hot metal surfaces",
@@ -656,7 +656,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Argon is used as a welding shield gas (preventing oxidation of the hot metal), inside light bulbs, and inside double-glazed windows, exploiting its chemical inertness due to its full outer shell (2,8,8). Students sometimes pick neon (used in discharge signs) or helium (used in balloons and cooling).",
+      "Argon is used as a welding shield gas, inside light bulbs, and inside double-glazed windows. It protects the hot metal from oxidation because it is chemically inert: its outer shell is full (2,8,8). (In double glazing it is chosen mainly because it lets less heat through than air.) Students sometimes pick neon (used in discharge signs) or helium (used in balloons and cooling).",
     guideRef: "Group 0 — The Noble Gases",
     difficulty: "warmup",
     hints: [
@@ -687,7 +687,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-periodic-bm4-14",
     question:
-      "Sulfuric acid (H₂SO₄) is manufactured industrially by the Contact process. Which transition-element compound is used as the catalyst in this process?",
+      "Extension (beyond 4CH1): Sulfuric acid (H₂SO₄) is manufactured industrially by the Contact process. Which transition-element compound is used as the catalyst in this process?",
     options: [
       "Manganese(IV) oxide (MnO₂)",
       "Iron(III) oxide (Fe₂O₃)",
@@ -721,7 +721,7 @@ const p4Extra: MCQ[] = [
     difficulty: "core",
     hints: [
       "Write down the Group VII reactivity order: Cl₂, Br₂, I₂.",
-      "Can a less reactive halogen ever displace a more reactive halide ion?",
+      "Can a less reactive halogen ever displace a more reactive halogen from its salt?",
     ],
   },
   {
@@ -749,12 +749,12 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-periodic-bm4-17",
     question:
-      "Which transition-metal compound speeds up the decomposition of hydrogen peroxide (2H₂O₂ → 2H₂O + O₂), and what is the oxidation state of the transition metal in it?",
+      "Which transition-metal compound is the usual laboratory catalyst for the decomposition of hydrogen peroxide (2H₂O₂ → 2H₂O + O₂), and what is the oxidation state of the transition metal in it?",
     options: [
       "Manganese(IV) oxide (MnO₂), in which manganese has an oxidation state of +4",
       "Vanadium(V) oxide (V₂O₅), in which vanadium has an oxidation state of +5",
       "Manganese(II) oxide (MnO), in which manganese has an oxidation state of +2",
-      "Copper(II) oxide (CuO), in which copper has an oxidation state of +2",
+      "Manganese(IV) oxide (MnO₂), in which manganese has an oxidation state of +2",
     ],
     answerIndex: 0,
     explanation:
@@ -1027,7 +1027,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-periodic-bm5-10",
         question:
-          "Chromium(III) sulfate forms a green solution (Cr³⁺), whereas magnesium sulfate forms a colourless solution (Mg²⁺). What explains this difference?",
+          "Extension (beyond 4CH1): Chromium(III) sulfate forms a green solution (Cr³⁺), whereas magnesium sulfate forms a colourless solution (Mg²⁺). What explains this difference?",
         options: [
           "Chromium is a transition metal whose ions absorb specific visible wavelengths, whereas magnesium is a Group II metal",
           "Chromium is a Group I metal that turns green in water, whereas magnesium is an unreactive noble gas",
@@ -1203,7 +1203,7 @@ const extraPapers: Paper<MCQ>[] = [
         guideRef: "Group 0 — The Noble Gases",
         difficulty: "challenge",
         hints: [
-          "Compare the proton numbers of Cl (17), Ar (18) and K (19) — do forming ions change protons?",
+          "Compare the proton numbers of Cl (17), Ar (18) and K (19) — does forming an ion change the number of protons?",
           "Why do K and Cl react while Ar does not, even though K⁺, Cl⁻ and Ar end up with the same 2,8,8 arrangement?",
         ],
         strategy: "Distinguish electron configuration from nuclear proton number",
@@ -1233,7 +1233,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-periodic-bm5-20",
         question:
-          "In Period 3 (Na to Ar), which pair of elements sits at the boundary between metals and non-metals, showing an amphoteric oxide and semiconductor electrical conductivity respectively?",
+          "Extension (beyond 4CH1): In Period 3 (Na to Ar), which pair of elements sits at the boundary between metals and non-metals, showing an amphoteric oxide and semiconductor electrical conductivity respectively?",
         options: [
           "Sodium (amphoteric oxide) and magnesium (semiconductor)",
           "Phosphorus (amphoteric oxide) and sulfur (semiconductor)",
@@ -1332,12 +1332,12 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Helium's chemical inertness (non-flammability) underpins all its uses, while its very low density gives lift in balloons/airships and its extremely low boiling point (−269 °C) makes liquid helium ideal for cooling superconducting magnets. Students sometimes confuse helium's properties with neon's red-orange glow.",
+          "Helium's chemical inertness (non-flammability) makes it safe in airships and breathing mixtures, its very low density gives lift, and its extremely low boiling point (−269 °C) makes liquid helium ideal for cooling superconducting magnets. Students sometimes confuse helium's properties with neon's red-orange glow.",
         guideRef: "Group 0 — The Noble Gases",
         difficulty: "core",
         hints: [
           "Think about why liquid helium can cool magnets to extreme cold without freezing easily.",
-          "What core chemical property do ALL noble-gas applications rely on?",
+          "What chemical property do most noble-gas uses rely on?",
         ],
       },
       {
@@ -1363,7 +1363,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-periodic-bm6-06",
         question:
-          "Moving across Period 2 from lithium to neon, how do the number of occupied electron shells and the atomic radius change?",
+          "Extension (beyond 4CH1): Moving across Period 2 from lithium to neon, how do the number of occupied electron shells and the atomic radius change?",
         options: [
           "Occupied shells increase from 1 to 8, while atomic radius increases steadily",
           "Occupied shells stay constant at 2, while atomic radius decreases due to stronger nuclear pull",
@@ -1399,7 +1399,7 @@ const extraPapers: Paper<MCQ>[] = [
           "You need a halogen MORE reactive than bromine so that it reacts with KBr but not with KCl.",
           "Check the colour of the bromine (Br₂) displaced when that halogen reacts with KBr.",
         ],
-        strategy: "Pick a reagent whose reactivity sits between or above the target halide",
+        strategy: "Pick a halogen that is more reactive than one of the two but not the other",
       },
       {
         id: "chem-periodic-bm6-08",
@@ -1444,7 +1444,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-periodic-bm6-10",
         question:
-          "Which statement correctly compares silicon dioxide (SiO₂) and chlorine(VII) oxide (Cl₂O₇) within the Period 3 oxide trend?",
+          "Extension (beyond 4CH1): Which statement correctly compares silicon dioxide (SiO₂) and chlorine(VII) oxide (Cl₂O₇) within the Period 3 oxide trend?",
         options: [
           "SiO₂ is strongly basic while Cl₂O₇ is amphoteric, showing basicity increases to the right",
           "Both SiO₂ and Cl₂O₇ are neutral oxides that never react with acids or bases",
@@ -1590,7 +1590,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-periodic-bm6-17",
         question:
-          "Under extreme laboratory conditions with fluorine, xenon can be forced to form XeF₂ and XeF₄. A student concludes that noble gases are therefore just as reactive as halogens. Which evaluation is correct?",
+          "With fluorine, the most reactive non-metal, and energy from light or heat, xenon can be made to form XeF₂ and XeF₄. A student concludes that noble gases are therefore just as reactive as halogens. Which evaluation is correct?",
         options: [
           "The student is correct, because xenon has 7 outer electrons like iodine and reacts readily at room temperature",
           "The student is wrong only because xenon is a transition element rather than a Group 0 noble gas",
@@ -1599,12 +1599,12 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Saying noble gases are chemically inert means they do not form bonds or ions under ordinary temperatures and pressures because of their full outer shells; forcing heavy xenon atoms to react under extreme conditions does not make them reactive like halogens. A common trap is assuming an exception under extreme conditions disproves the entire Group 0 pattern.",
+          "Saying noble gases are chemically inert means they do not normally form bonds or ions, because of their full outer shells. Making heavy xenon atoms react with fluorine in special conditions does not make them reactive like halogens. A common trap is thinking that one exception disproves the entire Group 0 pattern.",
         guideRef: "Group 0 — The Noble Gases",
         difficulty: "challenge",
         hints: [
           "Notice the phrase 'under normal/ordinary conditions' in the definition of noble-gas inertness.",
-          "Does forcing one heavy noble gas to react under extreme conditions make Group 0 behave like Group VII?",
+          "Does making one heavy noble gas react with fluorine make Group 0 behave like Group VII?",
         ],
       },
       {
@@ -1619,11 +1619,11 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "From 2H₂O₂ → O₂, moles of O₂ = 0.050 ÷ 2 = 0.025 mol, giving 0.025 × 24 000 = 600 cm³ of oxygen. Adding extra catalyst speeds up the reaction rate but does NOT change the total amount of product formed from 0.050 mol of H₂O₂. Both forgetting the 2 : 1 ratio (1200 cm³) and believing more catalyst yields more product are classic exam traps.",
+          "From 2H₂O₂ → 2H₂O + O₂, the H₂O₂ : O₂ ratio is 2 : 1, so moles of O₂ = 0.050 ÷ 2 = 0.025 mol, giving 0.025 × 24 000 = 600 cm³ of oxygen. Adding extra catalyst speeds up the reaction rate but does NOT change the total amount of product formed from 0.050 mol of H₂O₂. Both forgetting the 2 : 1 ratio (1200 cm³) and believing more catalyst yields more product are classic exam traps.",
         guideRef: "Transition Elements",
         difficulty: "challenge",
         hints: [
-          "Use the 2 : 1 ratio in 2H₂O₂ → O₂ to calculate moles of O₂, then multiply by 24 000 cm³/mol.",
+          "Use the 2 : 1 ratio of H₂O₂ to O₂ to calculate moles of O₂, then multiply by 24 000 cm³/mol.",
           "Does a catalyst increase the total yield of product, or only how fast that product forms?",
         ],
         strategy: "Separate reaction rate (catalyst effect) from total stoichiometry (moles of reactant)",

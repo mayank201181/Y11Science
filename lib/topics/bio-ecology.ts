@@ -29,7 +29,7 @@ export const bioEcology: Topic = {
       keyPoints: [
         "Population = one species; community = many species in one area.",
         "Habitat is the place; niche is the role.",
-        "Ecosystem = community + abiotic environment.",
+        "Ecosystem = a community interacting with its abiotic environment.",
         "Abiotic factors: light, temperature, pH, water, minerals.",
         "Biotic factors: competition, predation, parasitism, mutualism.",
       ],
@@ -62,7 +62,7 @@ export const bioEcology: Topic = {
   <text x="60" y="118" text-anchor="middle" font-size="11" fill="#eef0ff" font-family="sans-serif">Rabbit (TL2)</text>
 
   <rect x="220" y="100" width="80" height="26" rx="5" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="260" y="118" text-anchor="middle" font-size="11" fill="#eef0ff" font-family="sans-serif">Caterpillar (TL2)</text>
+  <text x="260" y="118" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">Caterpillar (TL2)</text>
 
   <rect x="20" y="40" width="80" height="26" rx="5" fill="#3b1f5e" stroke="#a78bfa" stroke-width="1.5"/>
   <text x="60" y="58" text-anchor="middle" font-size="11" fill="#eef0ff" font-family="sans-serif">Fox (TL3)</text>
@@ -113,7 +113,7 @@ export const bioEcology: Topic = {
       body:
         "The **Sun** is the principal energy source for almost all ecosystems. Producers capture a tiny fraction of sunlight during photosynthesis and store it as chemical energy (glucose, starch).\n\n" +
         "**Why is energy lost between trophic levels?**\n\n" +
-        "- **Respiration**: organisms use energy for metabolic processes (movement, growth, active transport, maintaining body temperature). This releases heat.\n" +
+        "- **Respiration**: organisms use energy for movement, active transport and maintaining body temperature. This releases heat. (Do not list growth: energy stored in new tissue is the part that IS passed on.)\n" +
         "- **Egestion**: undigested material (e.g. cellulose in faeces) is not absorbed and passes out.\n" +
         "- **Excretion**: nitrogenous waste (urea) contains chemical energy that is lost.\n" +
         "- **Movement and heat**: energy dissipated as heat to the surroundings.\n\n" +
@@ -128,19 +128,19 @@ export const bioEcology: Topic = {
           svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pyramid of energy showing four trophic levels with decreasing energy values">
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- TL1 producer base -->
-  <polygon points="40,175 280,175 245,145 75,145" fill="#166534" stroke="#34d399" stroke-width="1.5"/>
-  <text x="160" y="164" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Producers  10 000 kJ/m2/yr</text>
+  <polygon points="20,175 300,175 300,145 20,145" fill="#166534" stroke="#34d399" stroke-width="1.5"/>
+  <text x="160" y="164" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Producers  10 000 kJ/m²/yr</text>
   <!-- TL2 -->
-  <polygon points="75,145 245,145 215,115 105,115" fill="#1e4d7a" stroke="#38bdf8" stroke-width="1.5"/>
+  <polygon points="55,145 265,145 265,115 55,115" fill="#1e4d7a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="160" y="134" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Primary consumers  1 000 kJ</text>
   <!-- TL3 -->
-  <polygon points="105,115 215,115 190,85 130,85" fill="#3b1f5e" stroke="#a78bfa" stroke-width="1.5"/>
+  <polygon points="88,115 232,115 232,85 88,85" fill="#3b1f5e" stroke="#a78bfa" stroke-width="1.5"/>
   <text x="160" y="104" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Secondary consumers  100 kJ</text>
   <!-- TL4 -->
-  <polygon points="130,85 190,85 172,55 148,55" fill="#7c2d12" stroke="#fb7185" stroke-width="1.5"/>
+  <polygon points="122,85 198,85 198,55 122,55" fill="#7c2d12" stroke="#fb7185" stroke-width="1.5"/>
   <text x="160" y="74" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Tertiary  10 kJ</text>
 
-  <text x="160" y="20" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Pyramid of Energy (always a true pyramid)</text>
+  <text x="160" y="20" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Pyramid of energy: always upright (bars not drawn to scale)</text>
   <text x="160" y="195" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">~90% energy lost at each level (respiration, egestion, heat)</text>
 </svg>`,
         },
@@ -153,7 +153,7 @@ export const bioEcology: Topic = {
         "Pyramids of numbers can be irregular; pyramids of biomass can be inverted in sea ecosystems.",
       ],
       whyItWorks:
-        "Energy cannot be recycled like matter. Every time ATP is hydrolysed to do cellular work, the free energy is converted to heat (second law of thermodynamics). " +
+        "Energy cannot be recycled like matter. Every time an organism uses energy from respiration, some of it is given out as heat, and in the end all of it is. " +
         "Heat dissipates into the environment and cannot be recaptured by organisms. " +
         "This unidirectional loss is why energy must continuously enter ecosystems from the Sun.",
       thinkDeeper:
@@ -166,7 +166,7 @@ export const bioEcology: Topic = {
     {
       heading: "The Carbon, Nitrogen & Water Cycles",
       body:
-        "Energy flows *through* an ecosystem and is then lost, but **matter is recycled**. Atoms of carbon and nitrogen, and molecules of water, pass repeatedly between living organisms (the biotic part) and the air, water and soil (the abiotic part). You must know three cycles.\n\n" +
+        "Energy flows *through* an ecosystem and is then lost, but **matter is recycled**. Atoms of carbon and nitrogen, and molecules of water, pass repeatedly between living organisms (the biotic part) and the air, water and soil (the abiotic part). Edexcel 4BI1 names two of these cycles: the **carbon cycle** (4.10) and the **nitrogen cycle** (4.11B, separate Biology only). The **water cycle** is not listed on its own, but you need it to explain the effects of deforestation (4.18B).\n\n" +
         "**The Carbon Cycle**\n\n" +
         "Carbon is the backbone of all organic molecules. It moves between the atmosphere (as CO₂), living organisms, and the ground.\n\n" +
         "- **Photosynthesis**: producers absorb CO₂ and water, using light energy to make glucose. CO₂ is removed from the atmosphere.\n" +
@@ -174,7 +174,7 @@ export const bioEcology: Topic = {
         "- **Combustion**: burning fossil fuels and wood releases CO₂ rapidly.\n" +
         "- **Decomposition**: bacteria and fungi break down dead organisms, releasing CO₂ through their respiration.\n" +
         "- **Fossilisation**: ancient organisms that were not fully decomposed became coal, oil, and natural gas — carbon locked away for millions of years.\n\n" +
-        "**The Nitrogen Cycle** (qualitative)\n\n" +
+        "**The Nitrogen Cycle** (learn what each group of bacteria does; you do not need their Latin names)\n\n" +
         "Nitrogen makes up 78% of air but most organisms cannot use N₂ gas directly.\n\n" +
         "- **Nitrogen fixation**: nitrogen-fixing bacteria (e.g. *Rhizobium* in root nodules of legumes, free-living *Azotobacter*) convert N₂ → ammonium ions (NH₄⁺).\n" +
         "- **Nitrification**: nitrifying bacteria convert NH₄⁺ → nitrite → nitrate (NO₃⁻). Plants absorb nitrate.\n" +
@@ -182,7 +182,7 @@ export const bioEcology: Topic = {
         "- **Decomposition/Ammonification**: decomposers break down dead organic matter and excretory products → ammonium ions.\n" +
         "- **Denitrification**: denitrifying bacteria in waterlogged (anaerobic) soil convert nitrate → N₂, returning nitrogen to the air. This *reduces* soil fertility.\n\n" +
         "**Lightning** can also fix nitrogen — it provides enough energy to combine N₂ and O₂ into oxides of nitrogen, which dissolve in rain and reach the soil as nitrate.\n\n" +
-        "Remember the four groups of bacteria: **nitrogen-fixing** (N₂ → ammonium), **nitrifying** (ammonium → nitrate), **denitrifying** (nitrate → N₂), and **decomposers / putrefying** bacteria (dead matter → ammonium). Only nitrogen-fixing and decomposer bacteria *increase* the supply of usable nitrogen to plants; denitrifying bacteria remove it.\n\n" +
+        "Remember the four groups of bacteria: **nitrogen-fixing** (N₂ → ammonium), **nitrifying** (ammonium → nitrate), **denitrifying** (nitrate → N₂), and **decomposers / putrefying** bacteria (dead matter → ammonium). Nitrogen-fixing and decomposer bacteria *add* usable nitrogen (ammonium) to the soil, and nitrifying bacteria turn it into nitrate, the form plants absorb. Denitrifying bacteria do the opposite: they *remove* nitrate from the soil.\n\n" +
         "**The Water Cycle**\n\n" +
         "Water continually cycles between the seas, the air, the land and living organisms:\n\n" +
         "- **Evaporation**: heat from the Sun turns liquid water in oceans, lakes and rivers into water vapour. **Transpiration** from plant leaves adds further water vapour to the air.\n" +
@@ -196,60 +196,61 @@ export const bioEcology: Topic = {
           svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Carbon cycle diagram showing CO2 in atmosphere, photosynthesis, respiration, combustion, decomposition and fossil fuels">
   <rect width="320" height="200" fill="#0f172a"/>
 
-  <!-- Atmosphere box -->
-  <rect x="100" y="8" width="120" height="28" rx="6" fill="#164e63" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="160" y="27" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">CO2 in Atmosphere</text>
+  <!-- Carbon dioxide in the air -->
+  <rect x="12" y="8" width="296" height="26" rx="6" fill="#164e63" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="160" y="25" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Carbon dioxide (CO₂) in the air</text>
 
-  <!-- Plants -->
-  <rect x="16" y="80" width="80" height="28" rx="6" fill="#166534" stroke="#34d399" stroke-width="1.5"/>
-  <text x="56" y="99" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Plants/Algae</text>
+  <!-- Plants and algae -->
+  <rect x="12" y="84" width="88" height="28" rx="6" fill="#166534" stroke="#34d399" stroke-width="1.5"/>
+  <text x="56" y="102" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Plants, algae</text>
 
   <!-- Animals -->
-  <rect x="120" y="80" width="80" height="28" rx="6" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="160" y="99" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Animals</text>
+  <rect x="134" y="84" width="60" height="28" rx="6" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="164" y="102" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Animals</text>
 
-  <!-- Decomposers -->
-  <rect x="50" y="152" width="90" height="28" rx="6" fill="#3b2a0a" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="95" y="171" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Decomposers</text>
+  <!-- Dead matter and the decomposers that feed on it -->
+  <rect x="12" y="150" width="202" height="28" rx="6" fill="#3b2a0a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="113" y="168" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Dead matter, waste + decomposers</text>
 
   <!-- Fossil fuels -->
-  <rect x="220" y="152" width="84" height="28" rx="6" fill="#1c1917" stroke="#fb7185" stroke-width="1.5"/>
-  <text x="262" y="171" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Fossil Fuels</text>
+  <rect x="246" y="150" width="62" height="28" rx="6" fill="#1c1917" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="277" y="168" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Fossil fuels</text>
 
-  <!-- Arrows -->
-  <!-- photosynthesis: atmosphere -> plants -->
-  <line x1="120" y1="28" x2="70" y2="80" stroke="#34d399" stroke-width="1.5" marker-end="url(#ca)"/>
-  <text x="72" y="58" font-size="8" fill="#34d399" font-family="sans-serif">photosyn.</text>
+  <!-- photosynthesis: air -> plants -->
+  <line x1="24" y1="34" x2="24" y2="84" stroke="#34d399" stroke-width="1.5" marker-end="url(#ca)"/>
+  <text x="29" y="50" font-size="8" fill="#34d399" font-family="sans-serif">photosynthesis</text>
 
-  <!-- respiration: plants -> atmosphere -->
-  <line x1="80" y1="80" x2="120" y2="36" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#cb)"/>
-  <text x="56" y="56" font-size="8" fill="#38bdf8" font-family="sans-serif">resp.</text>
+  <!-- respiration: plants -> air -->
+  <line x1="90" y1="84" x2="90" y2="34" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#cb)"/>
+  <text x="86" y="72" text-anchor="end" font-size="8" fill="#38bdf8" font-family="sans-serif">respiration</text>
 
-  <!-- eating: plants -> animals -->
-  <line x1="96" y1="94" x2="120" y2="94" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#cc)"/>
-  <text x="97" y="88" font-size="8" fill="#a78bfa" font-family="sans-serif">eating</text>
+  <!-- feeding: plants -> animals -->
+  <line x1="100" y1="98" x2="134" y2="98" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#cc)"/>
+  <text x="116" y="92" text-anchor="middle" font-size="8" fill="#a78bfa" font-family="sans-serif">feeding</text>
 
-  <!-- respiration: animals -> atmosphere -->
-  <line x1="180" y1="80" x2="190" y2="36" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#cb)"/>
-  <text x="186" y="60" font-size="8" fill="#38bdf8" font-family="sans-serif">resp.</text>
+  <!-- respiration: animals -> air -->
+  <line x1="172" y1="84" x2="172" y2="34" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#cb)"/>
+  <text x="168" y="62" text-anchor="end" font-size="8" fill="#38bdf8" font-family="sans-serif">respiration</text>
 
-  <!-- death: animals -> decomposers -->
-  <line x1="150" y1="108" x2="120" y2="152" stroke="#fbbf24" stroke-width="1" marker-end="url(#cd)"/>
-  <!-- death: plants -> decomposers -->
-  <line x1="60" y1="108" x2="80" y2="152" stroke="#fbbf24" stroke-width="1" marker-end="url(#cd)"/>
-  <text x="52" y="140" font-size="8" fill="#fbbf24" font-family="sans-serif">death</text>
+  <!-- death: plants -> dead matter -->
+  <line x1="56" y1="112" x2="56" y2="150" stroke="#fbbf24" stroke-width="1" marker-end="url(#cd)"/>
+  <text x="61" y="134" font-size="8" fill="#fbbf24" font-family="sans-serif">death</text>
+  <!-- death and waste: animals -> dead matter -->
+  <line x1="164" y1="112" x2="164" y2="150" stroke="#fbbf24" stroke-width="1" marker-end="url(#cd)"/>
+  <text x="159" y="134" text-anchor="end" font-size="8" fill="#fbbf24" font-family="sans-serif">death, waste</text>
 
-  <!-- decomposers -> atmosphere -->
-  <line x1="110" y1="152" x2="148" y2="36" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#cd)"/>
-  <text x="115" y="108" font-size="8" fill="#fbbf24" font-family="sans-serif">decomp. resp.</text>
+  <!-- respiration of decomposers -> air -->
+  <line x1="205" y1="150" x2="205" y2="34" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#cb)"/>
+  <text x="210" y="82" font-size="8" fill="#38bdf8" font-family="sans-serif">respiration of</text>
+  <text x="210" y="92" font-size="8" fill="#38bdf8" font-family="sans-serif">decomposers</text>
 
-  <!-- combustion: fossil -> atmosphere -->
-  <line x1="248" y1="152" x2="220" y2="36" stroke="#fb7185" stroke-width="1.5" marker-end="url(#ce)"/>
-  <text x="238" y="100" font-size="8" fill="#fb7185" font-family="sans-serif">combustion</text>
+  <!-- combustion: fossil fuels -> air -->
+  <line x1="290" y1="150" x2="290" y2="34" stroke="#fb7185" stroke-width="1.5" marker-end="url(#ce)"/>
+  <text x="285" y="120" text-anchor="end" font-size="8" fill="#fb7185" font-family="sans-serif">combustion</text>
 
-  <!-- fossilisation: decomposers -> fossil -->
-  <line x1="140" y1="166" x2="220" y2="166" stroke="#fb7185" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#ce)"/>
-  <text x="148" y="180" font-size="8" fill="#fb7185" font-family="sans-serif">fossilisation</text>
+  <!-- fossilisation: dead matter that is not fully decomposed -> fossil fuels -->
+  <line x1="214" y1="164" x2="246" y2="164" stroke="#fb7185" stroke-width="1" stroke-dasharray="3 2" marker-end="url(#ce)"/>
+  <text x="230" y="192" text-anchor="middle" font-size="8" fill="#fb7185" font-family="sans-serif">fossilisation (buried, not fully decomposed)</text>
 
   <defs>
     <marker id="ca" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#34d399"/></marker>
@@ -277,16 +278,16 @@ export const bioEcology: Topic = {
   <text x="160" y="50" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Cloud</text>
   <!-- evaporation arrow -->
   <line x1="70" y1="158" x2="120" y2="64" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#wa)"/>
-  <text x="62" y="120" font-size="8" fill="#38bdf8" font-family="sans-serif">evaporation</text>
+  <text x="40" y="120" font-size="8" fill="#38bdf8" font-family="sans-serif">evaporation</text>
   <!-- transpiration arrow -->
   <line x1="247" y1="132" x2="200" y2="60" stroke="#34d399" stroke-width="1.5" marker-end="url(#wb)"/>
-  <text x="232" y="110" font-size="8" fill="#34d399" font-family="sans-serif">transpiration</text>
+  <text x="238" y="110" font-size="8" fill="#34d399" font-family="sans-serif">transpiration</text>
   <!-- condensation label -->
   <text x="160" y="20" text-anchor="middle" font-size="8" fill="#cbd5e1" font-family="sans-serif">vapour rises, cools, condenses</text>
   <!-- precipitation -->
   <line x1="140" y1="66" x2="120" y2="150" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="2 3" marker-end="url(#wc)"/>
   <line x1="170" y1="66" x2="180" y2="150" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="2 3" marker-end="url(#wc)"/>
-  <text x="120" y="100" font-size="8" fill="#7dd3fc" font-family="sans-serif">precipitation</text>
+  <text x="130" y="132" font-size="8" fill="#7dd3fc" font-family="sans-serif">precipitation</text>
   <!-- run-off -->
   <line x1="210" y1="172" x2="170" y2="172" stroke="#b7bce0" stroke-width="1.5" marker-end="url(#wd)"/>
   <text x="184" y="166" font-size="8" fill="#b7bce0" font-family="sans-serif">run-off</text>
@@ -326,7 +327,7 @@ export const bioEcology: Topic = {
         "- **Disease**: spreads fastest in dense populations and kills more individuals as the population grows.\n" +
         "- **Competition**: members of the same species (intraspecific) and of different species (interspecific) compete for food, water, light, space and mates. The more crowded the population, the more intense the competition.\n\n" +
         "These factors become more limiting as a population grows larger — they are **density-dependent**. Abiotic factors such as temperature, drought or flood are **density-independent**.\n\n" +
-        "**The sigmoid (S-shaped) growth curve**\n\n" +
+        "**The sigmoid (S-shaped) growth curve** (extra: growth curves are not on the 4BI1 specification)\n\n" +
         "When a few organisms colonise a new area with plentiful resources, the population grows in a characteristic S-shape with three phases:\n\n" +
         "1. **Lag phase**: numbers grow slowly. Organisms are few, and adjusting to the new conditions before reproducing.\n" +
         "2. **Log (exponential) phase**: numbers grow rapidly. Resources are abundant, there is little competition or disease, so the growth rate accelerates.\n" +
@@ -349,7 +350,7 @@ export const bioEcology: Topic = {
   <path d="M40,168 C90,166 95,160 120,140 C150,116 170,70 210,56 C250,50 280,50 300,50" fill="none" stroke="#34d399" stroke-width="2"/>
   <!-- phase labels -->
   <text x="70" y="150" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">lag</text>
-  <text x="150" y="120" text-anchor="middle" font-size="8" fill="#a78bfa" font-family="sans-serif">log</text>
+  <text x="174" y="118" text-anchor="middle" font-size="8" fill="#a78bfa" font-family="sans-serif">log</text>
   <text x="255" y="68" text-anchor="middle" font-size="8" fill="#34d399" font-family="sans-serif">stationary</text>
 </svg>`,
         },
@@ -391,20 +392,21 @@ export const bioEcology: Topic = {
           caption: "Belt transect: quadrats placed at intervals along a line up a rocky shore",
           svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Belt transect diagram showing a tape measure running up a shore with quadrats placed at regular intervals">
   <rect width="320" height="200" fill="#0f172a"/>
-  <!-- gradient ground from sea (left) to land (right) -->
-  <rect x="0" y="120" width="320" height="80" fill="#164e63"/>
-  <rect x="120" y="110" width="200" height="90" fill="#3b2a0a"/>
-  <text x="40" y="160" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">sea</text>
-  <text x="280" y="160" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">land</text>
+  <!-- the shore seen from above: sea on the left, top of the shore on the right -->
+  <rect x="0" y="48" width="30" height="152" fill="#164e63"/>
+  <rect x="30" y="48" width="290" height="152" fill="#3b2a0a"/>
+  <text x="15" y="152" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">sea</text>
+  <text x="53" y="152" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">low shore</text>
+  <text x="289" y="152" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">top of shore</text>
   <!-- transect line -->
-  <line x1="20" y1="100" x2="300" y2="100" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="160" y="32" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">transect line (tape measure)</text>
-  <!-- quadrats at intervals -->
+  <line x1="30" y1="99" x2="316" y2="99" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="160" y="32" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">transect line (tape measure), seen from above</text>
+  <!-- quadrats at equal intervals -->
   <rect x="40" y="86" width="26" height="26" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <rect x="120" y="86" width="26" height="26" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <rect x="200" y="86" width="26" height="26" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <rect x="270" y="86" width="26" height="26" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <text x="160" y="190" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">A quadrat is sampled at each marked interval to show how species change along the gradient</text>
+  <rect x="280" y="86" width="26" height="26" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <text x="175" y="184" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">A quadrat at each equal interval shows how the species change up the shore</text>
 </svg>`,
         },
       ],
@@ -431,25 +433,7 @@ export const bioEcology: Topic = {
     {
       heading: "Human Impact on the Environment",
       body:
-        "Human activities increasingly disrupt natural ecosystems.\n\n" +
-        "**Deforestation**\n\n" +
-        "Clearing forests reduces biodiversity, disrupts the water cycle (less transpiration → less rain), and releases large amounts of CO₂ (burning timber, loss of carbon sink).\n\n" +
-        "**Water and Air Pollution**\n\n" +
-        "- Untreated sewage and industrial effluents contaminate rivers and lakes.\n" +
-        "- Sulfur dioxide and nitrogen oxides (from burning fossil fuels) dissolve in rain, forming **acid rain** that damages soils, freshwater life, and building materials.\n\n" +
-        "**Eutrophication** — the key sequence:\n\n" +
-        "1. Farmers apply **fertilisers** (nitrates/phosphates) to fields.\n" +
-        "2. Rain washes excess minerals into rivers/lakes — **leaching/run-off**.\n" +
-        "3. Minerals boost growth of **algae and cyanobacteria — algal bloom** forms on the surface.\n" +
-        "4. Algae block **light** — submerged water plants cannot photosynthesise and **die**.\n" +
-        "5. Bacteria **decompose** the dead plant matter, reproducing rapidly and using up dissolved **oxygen**.\n" +
-        "6. Other aerobic organisms (fish, invertebrates) **suffocate** and die — **deoxygenation**.\n\n" +
-        "**Plastic Pollution**\n\n" +
-        "Plastics persist for hundreds of years. Micro-plastics enter food chains (ingested by fish, birds, marine mammals) and are found even in deep ocean sediments.\n\n" +
-        "**Enhanced Greenhouse Effect and Climate Change**\n\n" +
-        "CO₂, methane, and water vapour are **greenhouse gases** — they absorb outgoing infrared radiation and re-radiate it, warming the Earth's surface (natural greenhouse effect). " +
-        "Human activities (burning fossil fuels, deforestation, rice paddies, cattle farming) have increased these gases, **enhancing** the effect and causing average global temperatures to rise. " +
-        "Consequences include more extreme weather, rising sea levels, and shifts in species distributions.",
+        "Human activities increasingly disrupt natural ecosystems.\n\n**Deforestation** (4.18B: separate Biology only)\n\nClearing forests reduces biodiversity, disrupts the water cycle (less transpiration → less rain), and releases large amounts of CO₂ (burning timber, loss of carbon sink).\n\n**Water and Air Pollution**\n\n- Untreated sewage and industrial effluents contaminate rivers and lakes.\n- Sulfur dioxide and nitrogen oxides (from burning fossil fuels) dissolve in rain, forming **acid rain** that damages soils, freshwater life, and building materials.\n\n**Eutrophication** — the key sequence:\n\n1. Farmers apply **fertilisers** (nitrates/phosphates) to fields.\n2. Rain washes excess minerals into rivers/lakes — **leaching/run-off**.\n3. Minerals boost growth of **algae and cyanobacteria — algal bloom** forms on the surface.\n4. Algae block **light** — submerged water plants cannot photosynthesise and **die**.\n5. Bacteria **decompose** the dead plant matter, reproducing rapidly and using up dissolved **oxygen** as they respire aerobically.\n6. Other aerobic organisms (fish, invertebrates) **suffocate** and die — **deoxygenation**.\n\n**Plastic Pollution** (extra: not on the 4BI1 specification)\n\nPlastics persist for hundreds of years. Micro-plastics enter food chains (ingested by fish, birds, marine mammals) and are found even in deep ocean sediments.\n\n**Enhanced Greenhouse Effect and Climate Change**\n\nCO₂, methane, nitrous oxide, water vapour and CFCs are **greenhouse gases** — they absorb outgoing infrared radiation and re-radiate it, warming the Earth's surface (natural greenhouse effect). Human activities (burning fossil fuels, deforestation, rice paddies, cattle farming, nitrogen fertilisers, old fridges and aerosols) have increased most of these gases, **enhancing** the effect and causing average global temperatures to rise. Consequences include more extreme weather, rising sea levels, and shifts in species distributions.",
       diagrams: [
         {
           caption: "Eutrophication sequence: fertiliser run-off leads to deoxygenation and fish death",
@@ -508,7 +492,7 @@ export const bioEcology: Topic = {
         "Eutrophication sequence: fertiliser run-off → algal bloom → light blocked → plants die → decomposers increase → O₂ used up → fish die.",
         "Acid rain forms when SO₂ and NOₓ dissolve in rainwater.",
         "Greenhouse gases (CO₂, CH₄) trap infrared radiation, warming the Earth; human activity has enhanced this effect.",
-        "Micro-plastics bio-accumulate through food chains and are found globally.",
+        "Micro-plastics pass along food chains, can build up in animals' bodies, and are found globally.",
       ],
       discovery: {
         problem:
@@ -526,7 +510,7 @@ export const bioEcology: Topic = {
     {
       heading: "Conservation, Biotechnology & Genetic Modification",
       body:
-        "**Conservation and Sustainable Resource Use**\n\n" +
+        "**Conservation and Sustainable Resource Use** (extra: this part, down to Recycling, is not on the 4BI1 specification)\n\n" +
         "A **sustainable resource** is one that is produced as rapidly as it is removed, so it does not run out. **Sustainable development** means using resources to meet the needs of people today **without compromising the ability of future generations** to meet their own needs. Conservation also protects biodiversity, gene pools and ecosystem services. General approaches include nature reserves and protected areas, captive breeding and re-introduction of endangered species, seed banks, monitoring/protecting habitats, education, and reducing pollution and carbon emissions.\n\n" +
         "**Sustainable fishing** prevents fish stocks from collapsing (overfishing leaves too few breeding adults). Methods:\n\n" +
         "- **Quotas**: legal limits on the mass of fish that may be caught.\n" +
@@ -541,7 +525,7 @@ export const bioEcology: Topic = {
         "**Biotechnology — Traditional Uses**\n\n" +
         "- **Bread**: yeast respires sugars → CO₂ (causes bread to rise) and ethanol; **yoghurt**: *Lactobacillus* bacteria ferment lactose in milk → lactic acid, which sours and thickens the milk.\n" +
         "- **Alcoholic fermentation**: yeast converts glucose → ethanol + CO₂ (anaerobic).\n" +
-        "- **Biological washing powders**: contain enzymes (proteases, lipases, amylases) that break down protein, fat, and starch stains at low temperatures.\n" +
+        "- **Biological washing powders** (extra: not on 4BI1): contain enzymes (proteases, lipases, amylases) that break down protein, fat, and starch stains at low temperatures.\n" +
         "- **Industrial fermenters**: controlled vessels used to grow microorganisms (bacteria or fungi) at large scale to produce useful substances (e.g. enzymes, antibiotics, citric acid).\n\n" +
         "**Genetic Modification (GM)**\n\n" +
         "Genetic modification involves transferring a gene from one organism into another (often a different species) so the recipient expresses the new protein.\n\n" +
@@ -572,11 +556,11 @@ export const bioEcology: Topic = {
 - Growers actively control **limiting factors of photosynthesis** to maximise glucose → starch/protein synthesis and **crop yield**:
   - **Increased temperature (heaters / solar trapping):** gives molecules more kinetic energy so rubisco/photosynthetic enzymes collide more frequently up to their **optimum temperature** (avoiding denaturation above ~40 °C).
   - **Increased CO₂ concentration (burning paraffin/fuels or CO₂ cylinders):** removes the normal 0.04% atmospheric CO₂ bottleneck, boosting photosynthesis rate.
-  - **Artificial lighting & irrigation:** extends daylight hours in winter and supplies water + **NPK mineral fertilisers** (nitrate for amino acids/proteins, magnesium for chlorophyll, phosphate for DNA/ATP, potassium for enzymes, 5.3).
+  - **Artificial lighting & irrigation:** extends daylight hours in winter and supplies water + **mineral fertilisers** (5.3). **NPK** gives nitrogen (as nitrate, for amino acids/proteins), phosphorus (as phosphate, for DNA/ATP) and potassium (for enzymes). Magnesium, for chlorophyll, is not part of NPK and is added separately.
 
 **2. Pest Control: Chemical Pesticides vs Biological Control (Edexcel 5.4)**
 - **Pesticides (insecticides, herbicides, fungicides):** *Advantages:* fast-acting, can eradicate an entire pest outbreak immediately, easy to apply. *Disadvantages:* **non-specific** (kills pollinators like bees and natural predators), **bioaccumulation / biomagnification** up food chains, pests evolve **resistance**, and requires repeated costly spraying.
-- **Biological control** (introducing a natural predator, parasite, or pathogen — e.g. ladybirds or *Encarsia* wasps eating whitefly/aphids): *Advantages:* **species-specific**, **self-sustaining** (reproduces, no repeat chemical sprays), **no toxic residues or bioaccumulation**, no chemical resistance. *Disadvantages:* slower to act, reduces pest numbers rather than eradicating 100%, and risk that an introduced exotic predator becomes invasive if not tested.
+- **Biological control** (introducing a natural predator, parasite, or pathogen — e.g. ladybirds that eat aphids, or *Encarsia* wasps that lay their eggs in young whitefly and so kill them): *Advantages:* **species-specific**, **self-sustaining** (reproduces, no repeat chemical sprays), **no toxic residues or bioaccumulation**, no chemical resistance. *Disadvantages:* slower to act, reduces pest numbers rather than eradicating 100%, and risk that an introduced exotic predator becomes invasive if not tested.
 
 **3. Fish Farming Methods (Triple 5.9B — Six Mark-Scheme Pillars)**
 To farm large numbers of fish efficiently as a protein source, farmers control six factors:
@@ -589,7 +573,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
       diagrams: [
         {
           caption: "Edexcel 5.1–5.4 & 5.9B: Glasshouse yield optimisation vs the 6 pillars of commercial fish farming",
-          svg: `<svg viewBox="0 0 680 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Glasshouse and Fish Farming Edexcel summary"><rect x="4" y="4" width="672" height="197" rx="12" fill="#131735" stroke="#2c3366"/><rect x="18" y="18" width="305" height="168" rx="9" fill="#172b2a" stroke="#34d399"/><text x="170" y="39" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">GLASSHOUSE &amp; PEST CONTROL (5.1–5.4)</text><text x="30" y="63" fill="#e2e8f0" font-size="11">• Warmth: kinetic energy → optimum enzyme rate</text><text x="30" y="83" fill="#e2e8f0" font-size="11">• Extra CO₂ (paraffin burner): lifts 0.04% limit</text><text x="30" y="103" fill="#e2e8f0" font-size="11">• NPK fertiliser: NO₃⁻ → amino acids, Mg²⁺ → chloro</text><text x="30" y="127" fill="#fbbf24" font-size="10">• Pesticides: fast &amp; total, BUT bioaccumulate/non-spec</text><text x="30" y="146" fill="#38bdf8" font-size="10">• Bio control (ladybirds): specific &amp; self-sustaining</text><rect x="338" y="18" width="324" height="168" rx="9" fill="#182246" stroke="#38bdf8"/><text x="500" y="39" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="bold">FISH FARMING — 6 PILLARS (Triple 5.9B)</text><text x="350" y="61" fill="#e2e8f0" font-size="10.5">1. Water quality: aerate for O₂, monitor temp/pH</text><text x="350" y="80" fill="#e2e8f0" font-size="10.5">2. Intraspecific predation: sort cages by fish size</text><text x="350" y="99" fill="#e2e8f0" font-size="10.5">3. Interspecific predation: nets vs birds &amp; seals</text><text x="350" y="118" fill="#e2e8f0" font-size="10.5">4. Disease: antibiotics + cleaner wrasse (sea lice)</text><text x="350" y="137" fill="#e2e8f0" font-size="10.5">5. Waste removal: flush/filter toxic NH₃ &amp; faeces</text><text x="350" y="156" fill="#e2e8f0" font-size="10.5">6. Feed &amp; genetics: frequent high-protein + selective</text></svg>`
+          svg: `<svg viewBox="0 0 680 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Glasshouse and Fish Farming Edexcel summary"><rect x="4" y="4" width="672" height="197" rx="12" fill="#131735" stroke="#2c3366"/><rect x="18" y="18" width="305" height="168" rx="9" fill="#172b2a" stroke="#34d399"/><text x="170" y="39" text-anchor="middle" fill="#34d399" font-size="12" font-weight="bold">GLASSHOUSE &amp; PEST CONTROL (5.1–5.4)</text><text x="30" y="63" fill="#e2e8f0" font-size="11">• Warmth: kinetic energy → optimum enzyme rate</text><text x="30" y="83" fill="#e2e8f0" font-size="11">• Extra CO₂ (paraffin burner): lifts 0.04% limit</text><text x="30" y="103" fill="#e2e8f0" font-size="11">• Fertiliser: NO₃⁻ → amino acids, Mg²⁺ → chlorophyll</text><text x="30" y="127" fill="#fbbf24" font-size="10">• Pesticides: fast, BUT not specific, can bioaccumulate</text><text x="30" y="146" fill="#38bdf8" font-size="10">• Bio control (ladybirds): specific &amp; self-sustaining</text><rect x="338" y="18" width="324" height="168" rx="9" fill="#182246" stroke="#38bdf8"/><text x="500" y="39" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="bold">FISH FARMING — 6 PILLARS (Triple 5.9B)</text><text x="350" y="61" fill="#e2e8f0" font-size="10.5">1. Water quality: aerate for O₂, monitor temp/pH</text><text x="350" y="80" fill="#e2e8f0" font-size="10.5">2. Intraspecific predation: sort cages by fish size</text><text x="350" y="99" fill="#e2e8f0" font-size="10.5">3. Interspecific predation: nets vs birds &amp; seals</text><text x="350" y="118" fill="#e2e8f0" font-size="10.5">4. Disease: antibiotics + cleaner wrasse (sea lice)</text><text x="350" y="137" fill="#e2e8f0" font-size="10.5">5. Waste removal: flush/filter toxic NH₃ &amp; faeces</text><text x="350" y="156" fill="#e2e8f0" font-size="10.5">6. Feed little and often (protein); breed selectively</text></svg>`
         }
       ],
       keyPoints: [
@@ -635,7 +619,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
       { front: "Which type of pyramid is always a true pyramid shape?", back: "Pyramid of energy — energy can only decrease moving up trophic levels." },
       { front: "What do nitrogen-fixing bacteria convert N₂ gas into?", back: "Ammonium ions (NH₄⁺), which are then converted to nitrate by nitrifying bacteria for plant uptake." },
       { front: "What is the first step in eutrophication?", back: "Excess fertiliser (nitrates/phosphates) runs off farmland into water bodies." },
-      { front: "How is human insulin produced using GM bacteria?", back: "The human insulin gene is inserted into an E. coli plasmid using restriction and ligase enzymes; bacteria grown in fermenters produce and secrete insulin." },
+      { front: "How is human insulin produced using GM bacteria?", back: "The human insulin gene is inserted into an E. coli plasmid using restriction and ligase enzymes; bacteria grown in fermenters make human insulin, which is then extracted and purified." },
       { front: "What is the enhanced greenhouse effect?", back: "Human activities increasing concentrations of greenhouse gases (CO₂, CH₄), causing more infrared radiation to be absorbed and re-radiated, warming the Earth above natural levels." },
       { front: "What enzyme do biological washing powders contain to remove protein stains?", back: "Proteases (plus lipases for fats and amylases for starch)." },
       { front: "Name the two processes that add water vapour to the air in the water cycle.", back: "Evaporation (from seas, lakes, rivers) and transpiration (from plant leaves)." },
@@ -682,7 +666,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
         ],
         answerIndex: 1,
         explanation:
-          "An ecosystem includes both the living community (all species) AND the abiotic factors (light, temperature, minerals, water). ‘All individuals of one species in an area’ is a population; ‘All the different species living in one place’ is a community; ‘The physical location where an organism lives’ is a habitat.",
+          "An ecosystem is all the organisms in an area interacting with each other AND with the abiotic factors (light, temperature, minerals, water). ‘All individuals of one species in an area’ is a population; ‘All the different species living in one place’ is a community; ‘The physical location where an organism lives’ is a habitat.",
         guideRef: "Ecosystem Vocabulary",
         difficulty: "warmup",
       },
@@ -734,7 +718,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
         ],
         answerIndex: 1,
         explanation:
-          "Fish die because aerobic bacteria decomposing the dead plants consume dissolved oxygen, causing deoxygenation. The fertiliser itself is not directly toxic to fish at typical agricultural concentrations, and algae do not block gills.",
+          "Fish die because aerobic bacteria decomposing the dead plants consume dissolved oxygen, causing deoxygenation. In eutrophication the fish are not poisoned by the fertiliser, and it is not algae in their gills that kills them: they run out of oxygen.",
         guideRef: "Human Impact on the Environment",
         difficulty: "core",
         hints: [
@@ -828,12 +812,12 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
           "Sparrow (TL4): 2 000 × 0.1 = 200 kJ. " +
           "Hawk (TL5): 200 × 0.1 = 20 kJ.\n\n" +
           "(b) Any two from: energy is released as heat during respiration; energy is lost in undigested material (egestion/faeces); energy is lost in excretion (urine/nitrogenous waste); not all of the aphid is eaten by the ladybird (some parts are uneaten or die and pass to decomposers); energy used for movement is released by respiration and lost as heat.\n\n" +
-          "(c) Energy is always lost at each trophic level (as heat and in waste) and can never be gained. Therefore, the energy at each successive level must be less than the level below, giving an unchanging pyramid shape.",
+          "(c) Energy is always lost at each trophic level (as heat and in waste) and can never be gained. Therefore, the energy at each successive level must be less than the level below, so every bar is narrower than the one below it.",
         markScheme: [
           "(a) Working showing 10% (× 0.1) applied across 4 steps (20 000 → 2 000 → 200 → 20)",
           "(a) Correct final answer: 20 kJ",
-          "(b) Reason 1: heat lost during respiration / movement",
-          "(b) Reason 2: undigested material (egestion / faeces) / excretion (urine / nitrogenous waste)",
+          "(b) One reason: respiration, which releases heat / movement / undigested food lost in faeces (egestion) / excretion / parts of the aphid that are not eaten / aphids that die and decay",
+          "(b) A second, different reason: respiration, which releases heat / movement / undigested food lost in faeces (egestion) / excretion / parts of the aphid that are not eaten / aphids that die and decay",
           "(c) Energy is always lost (as heat / waste) at each trophic level",
           "(c) Energy cannot be gained / each successive level has less energy than the level below",
         ],
@@ -889,7 +873,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
           "Gene inserted into plasmid; ligase joins / seals the DNA (recombinant plasmid)",
           "Plasmid inserted into E. coli / bacteria",
           "Bacteria grown in fermenter (on large scale)",
-          "Insulin extracted / purified from fermentation medium",
+          "Insulin extracted / purified",
         ],
         commonError:
           "Confusing restriction enzymes (cut DNA) with ligase (joins DNA). Also, some students say the plasmid is inserted into the bacterium's chromosome — it remains as a separate plasmid.",
@@ -1380,7 +1364,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
           {
             id: "bio-ecology-bm3-06",
             question:
-              "A pond is sealed off so that no decomposers can act. Over time, what happens to the supply of mineral ions for plant growth?",
+              "Imagine a pond with no living decomposers. Over time, what happens to the supply of mineral ions for plant growth?",
             options: [
               "It increases because nothing uses the minerals",
               "It decreases because dead matter is not broken down to release minerals",
@@ -1529,7 +1513,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             ],
             answerIndex: 1,
             explanation:
-              "Bacteria decomposing the dead water plants respire aerobically and use up dissolved oxygen, so fish suffocate. The fertiliser itself is not directly toxic, and algae do not block gills.",
+              "Bacteria decomposing the dead water plants respire aerobically and use up dissolved oxygen, so fish suffocate. The fish are not poisoned by the fertiliser, and it is not algae in their gills that kills them: they run out of oxygen.",
             guideRef: "Human Impact on the Environment",
             difficulty: "core",
             hints: [
@@ -1607,19 +1591,19 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Why do micro-plastics pose a particular risk to top predators such as seabirds?",
             options: [
               "Plastics dissolve rapidly in seawater and release excess oxygen that poisons seabirds",
-              "Plastics are eaten low in the food chain and pass up to predators, accumulating along the way",
+              "Plastics are eaten low in the food chain and passed up to predators, and can build up in their bodies",
               "Plastics are digested into fat, increasing the energy available to top marine predators",
               "Plastics are absorbed only through plant roots and cannot pass into animal consumers",
             ],
             answerIndex: 1,
             explanation:
-              "Small organisms ingest micro-plastics, which then pass up the food chain. Because plastics persist and accumulate, top predators can end up with the highest amounts (bioaccumulation), harming them.",
+              "Small organisms ingest micro-plastics, which then pass up the food chain. Plastics cannot be digested, so a top predator takes in the plastic from all the prey it eats, and some of it can stay in its body and build up (bioaccumulation), harming it.",
             guideRef: "Human Impact on the Environment",
             difficulty: "challenge",
             hints: [
               "Where do plastics first enter the food chain?",
-              "Plastics are not broken down and do not leave the body easily.",
-              "Each predator concentrates what its prey contained.",
+              "Plastics cannot be digested, and some of the pieces stay in the body.",
+              "Each predator also takes in the plastic that was inside its prey.",
             ],
             strategy: "Trace the plastic from low trophic levels up to the predator.",
           },
@@ -1806,7 +1790,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Decomposers are essential to ecosystems but are rarely drawn in food chains. Explain their role and why they are usually left out. [3]",
             marks: 3,
             modelAnswer:
-              "Decomposers (bacteria and fungi) break down dead organic matter and waste, releasing mineral ions (such as nitrate) back into the soil for producers to reabsorb, recycling nutrients. They are usually left out of food chains because they feed on dead material from every trophic level rather than fitting neatly into a single linear position in the chain.",
+              "Decomposers (bacteria and fungi) break down dead organic matter and waste, releasing mineral ions (such as ammonium and phosphate) back into the soil for producers to reabsorb, recycling nutrients. They are usually left out of food chains because they feed on dead material from every trophic level rather than fitting neatly into a single linear position in the chain.",
             markScheme: [
               "Decomposers break down dead organisms / waste (1)",
               "Release mineral ions / nutrients back into the soil for producers / recycle nutrients (1)",
@@ -1828,12 +1812,12 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Two bird species in a wood both feed on the same insects in the same trees. Predict and explain the likely long-term outcome in terms of niches and competition. [4]",
             marks: 4,
             modelAnswer:
-              "The two species would be attempting to occupy the same niche, so they would compete intensely for the same food. Because no two species can occupy exactly the same niche indefinitely, one of three things tends to happen: the better-adapted species outcompetes the other, which declines or is excluded from that area; or natural selection favours individuals that use slightly different resources (e.g. feeding at different heights or times), so the niches diverge and the species partition the resource and coexist. Either way, the intense overlap cannot persist unchanged.",
+              "The two species would be attempting to occupy the same niche, so they would compete intensely for the same food. Because no two species can occupy exactly the same niche indefinitely, one of two things tends to happen: the better-adapted species outcompetes the other, which declines or is excluded from that area; or natural selection favours individuals that use slightly different resources (e.g. feeding at different heights or times), so the niches diverge and the species partition the resource and coexist. Either way, the intense overlap cannot persist unchanged.",
             markScheme: [
               "They occupy the same / overlapping niche so compete strongly for the same resource (1)",
               "No two species can occupy exactly the same niche indefinitely (1)",
-              "One species may be outcompeted / excluded / decline (1)",
-              "OR natural selection leads to resource partitioning / niche divergence so they coexist (1)",
+              "Predicts an outcome: one species is outcompeted, declines or is excluded / the two niches become different, so both can stay (1)",
+              "Explains that outcome: the better-adapted species gets more of the food, so it survives and breeds more / natural selection favours birds that use slightly different food, places or times (1)",
             ],
             commonError:
               "Concluding only that 'they share the food happily' — the principle is that identical niches lead to competitive exclusion or divergence.",
@@ -1844,7 +1828,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Intense competition has winners and losers.",
               "Alternatively, the species might change how they use the resource.",
             ],
-            strategy: "Give both possible outcomes (exclusion or divergence) for full marks.",
+            strategy: "Predict one outcome (exclusion or divergence), then explain how competition brings it about.",
           },
           {
             id: "bio-ecology-bq1-08",
@@ -1949,12 +1933,12 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Energy is lost as heat released during respiration (including heat from movement and, in mammals/birds, maintaining body temperature); in undigested material egested as faeces; and in nitrogenous waste removed by excretion (e.g. urea).",
             markScheme: [
-              "Heat from respiration / movement / maintaining body temperature (1)",
-              "Egestion / undigested material lost in faeces (1)",
-              "Excretion / nitrogenous waste / urea (1)",
+              "One way: respiration, which releases heat / movement / undigested material lost in faeces (egestion) / excretion, e.g. urea / parts that are not eaten / death and decay (1)",
+              "A second, different way: respiration, which releases heat / movement / undigested material lost in faeces (egestion) / excretion, e.g. urea / parts that are not eaten / death and decay (1)",
+              "A third, different way: respiration, which releases heat / movement / undigested material lost in faeces (egestion) / excretion, e.g. urea / parts that are not eaten / death and decay (1)",
             ],
             commonError:
-              "Writing 'energy is lost when organisms die' — the standard routes are respiration (heat), egestion and excretion.",
+              "Writing 'growth' or 'reproduction'. Energy stored in new tissue is not lost: it is the part that can be passed on to the next level.",
             guideRef: "Energy Flow & Pyramids",
             difficulty: "warmup",
           },
@@ -2038,10 +2022,10 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "A pyramid of energy shows the energy transferred per unit area per unit time. Because energy is lost at every trophic level (as heat in respiration, egestion and excretion) and can never be gained, each level always contains less energy than the one below, so the bars always decrease going up — a regular upright pyramid. A pyramid of numbers counts individuals regardless of their size, so a single large producer (e.g. one tree) can support thousands of small consumers; this makes the number bars irregular and sometimes wider higher up.",
             markScheme: [
-              "Pyramid of energy measures energy flow per area per time (1)",
-              "Energy is always lost at each level and cannot be gained, so energy always decreases upward (1)",
-              "Therefore energy pyramid is always a regular/upright pyramid (1)",
-              "Pyramid of numbers counts individuals regardless of size, so it can be irregular (e.g. one tree → many insects) (1)",
+              "Energy is lost at every trophic level: heat from respiration / egestion / excretion (1)",
+              "Energy cannot be gained, so each level always has less energy than the one below it (1)",
+              "A pyramid of numbers counts individuals, whatever their size (1)",
+              "So one large producer, e.g. one tree, can support thousands of small consumers / the bars can get wider going up (1)",
             ],
             commonError:
               "Saying numbers pyramids are 'always inverted'. They can be irregular in either direction; the key point is that they ignore organism size.",
@@ -2208,10 +2192,10 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             markScheme: [
               "Photosynthesis removes CO₂ (1)",
               "Carried out by producers / plants / algae (1)",
-              "Respiration and/or combustion return CO₂ (1)",
+              "One process that returns CO₂: respiration / combustion / decomposition (1)",
             ],
             commonError:
-              "Saying respiration removes CO₂ — respiration RELEASES it. Only photosynthesis removes CO₂ from the air.",
+              "Saying respiration removes CO₂ — respiration RELEASES it. In this cycle it is photosynthesis that takes CO₂ out of the air.",
             guideRef: "The Carbon, Nitrogen & Water Cycles",
             difficulty: "warmup",
           },
@@ -2265,7 +2249,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             markScheme: [
               "Nitrogen-fixing bacteria: convert N₂ gas to ammonium / nitrogen compounds (1)",
               "Nitrifying bacteria: convert ammonium → nitrite → nitrate (1)",
-              "Plants absorb nitrate / nitrate is the usable form (1)",
+              "Why it matters to plants: nitrate is the form they absorb / fixation makes nitrogen compounds they can use / denitrification lowers soil fertility (1)",
               "Denitrifying bacteria: convert nitrate → N₂ gas (in anaerobic soil) (1)",
             ],
             commonError:
@@ -2333,9 +2317,9 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Factors that increase a population include: more available food, fewer predators, more breeding sites/space, an absence of disease, or a suitable climate. Factors that decrease a population include: shortage of food, more predators, disease, competition, and unfavourable abiotic conditions (e.g. drought or extreme temperature).",
             markScheme: [
-              "Three valid increasing factors (more food, fewer predators, more space/breeding sites, no disease) (1)",
-              "Three valid decreasing factors (less food, more predators, disease, competition, harsh abiotic conditions) (1)",
-              "Factors correctly assigned to the right effect (1)",
+              "Two correct factors, each in the right list: more food / fewer predators / more space or breeding sites / no disease / shortage of food / more predators / disease / competition / drought or extreme temperature (1)",
+              "Four correct factors, each in the right list: more food / fewer predators / more space or breeding sites / no disease / shortage of food / more predators / disease / competition / drought or extreme temperature (1)",
+              "All six correct: three that increase the population and three that decrease it (1)",
             ],
             commonError:
               "Giving the same factor for both lists without explaining direction — be clear whether more or less of the factor is meant.",
@@ -2425,15 +2409,15 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "State two greenhouse gases and describe two human activities that increase their concentration. [4]",
             marks: 4,
             modelAnswer:
-              "Two greenhouse gases are carbon dioxide and methane. Burning fossil fuels (e.g. in power stations and vehicles) increases carbon dioxide. Deforestation increases carbon dioxide (less is removed by photosynthesis and burning timber releases it). Cattle farming and rice paddy fields increase methane. (Any two valid activities.)",
+              "Two greenhouse gases are carbon dioxide and methane (nitrous oxide, water vapour and CFCs are also right). Burning fossil fuels (e.g. in power stations and vehicles) increases carbon dioxide. Deforestation increases carbon dioxide (less is removed by photosynthesis and burning timber releases it). Cattle farming and rice paddy fields increase methane. (Any two valid activities.)",
             markScheme: [
-              "Two greenhouse gases named: carbon dioxide and methane (1)",
-              "Burning fossil fuels increases CO₂ (1)",
-              "Deforestation increases CO₂ (less photosynthesis / burning) (1)",
-              "Cattle / rice paddies increase methane (1) — any two activities credited",
+              "First greenhouse gas: carbon dioxide / methane / nitrous oxide / water vapour / CFCs (1)",
+              "Second, different greenhouse gas: carbon dioxide / methane / nitrous oxide / water vapour / CFCs (1)",
+              "First human activity and the gas it increases: burning fossil fuels increases CO₂ / deforestation increases CO₂ / cattle or rice paddies increase methane / nitrogen fertilisers increase nitrous oxide (1)",
+              "Second, different human activity and the gas it increases: burning fossil fuels increases CO₂ / deforestation increases CO₂ / cattle or rice paddies increase methane / nitrogen fertilisers increase nitrous oxide (1)",
             ],
             commonError:
-              "Naming oxygen or nitrogen as greenhouse gases — they are not. The main greenhouse gases are CO₂, methane and water vapour.",
+              "Naming oxygen or nitrogen as greenhouse gases — they are not. The five to know are CO₂, methane, nitrous oxide, water vapour and CFCs.",
             guideRef: "Human Impact on the Environment",
             difficulty: "warmup",
           },
@@ -2445,9 +2429,9 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Deforestation reduces biodiversity by destroying the habitats of many species. It increases atmospheric carbon dioxide, because fewer trees remove CO₂ by photosynthesis and burning timber releases stored carbon, enhancing the greenhouse effect. It also disrupts the water cycle (less transpiration leads to reduced rainfall) and can cause soil erosion and flooding, as tree roots no longer bind the soil.",
             markScheme: [
-              "Reduces biodiversity / destroys habitats (1)",
-              "Increases atmospheric CO₂ (less photosynthesis / burning timber) (1)",
-              "Disrupts water cycle / less rainfall, OR soil erosion / flooding (1)",
+              "One harmful effect: loss of habitats or biodiversity / more CO₂ in the air / less transpiration, so less rainfall / soil erosion / minerals leached from the soil / flooding (1)",
+              "A second, different effect: loss of habitats or biodiversity / more CO₂ in the air / less transpiration, so less rainfall / soil erosion / minerals leached from the soil / flooding (1)",
+              "A third, different effect: loss of habitats or biodiversity / more CO₂ in the air / less transpiration, so less rainfall / soil erosion / minerals leached from the soil / flooding (1)",
             ],
             commonError:
               "Only stating 'animals lose homes' — give the named consequences (biodiversity, CO₂, water cycle/erosion) for the marks.",
@@ -2491,8 +2475,8 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Earth re-emits energy as infrared radiation (1)",
               "Greenhouse gases absorb outgoing infrared and re-radiate some back to surface (1)",
               "Human activity raises greenhouse gas concentration, enhancing the effect / warming (1)",
-              "Consequence 1: rising sea levels / flooding (1)",
-              "Consequence 2: extreme weather / changed species distribution / extinctions (1)",
+              "One consequence: rising sea levels or flooding / melting ice / more extreme weather / changes in where species live / extinctions (1)",
+              "A second, different consequence: rising sea levels or flooding / melting ice / more extreme weather / changes in where species live / extinctions (1)",
             ],
             commonError:
               "Saying greenhouse gases 'trap the Sun's rays' or 'make a hole in the ozone' — they absorb OUTGOING infrared; ozone depletion is a separate issue.",
@@ -2510,7 +2494,7 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Acid rain damages forests and lakes far from where the polluting gases were released. Explain how acid rain forms and one effect on aquatic life. [4]",
             marks: 4,
             modelAnswer:
-              "Burning fossil fuels releases sulfur dioxide and oxides of nitrogen into the atmosphere. These gases dissolve in water vapour/rain to form sulfuric acid and nitric acid, producing acid rain, which can be carried long distances by wind before it falls. In lakes, the acid lowers the pH of the water; this can damage fish gills and the eggs and young of aquatic organisms, and release toxic aluminium ions from soils, killing fish and reducing biodiversity.",
+              "Burning fossil fuels releases sulfur dioxide and oxides of nitrogen into the atmosphere. These gases dissolve in the water droplets in clouds and rain to form sulfuric acid and nitric acid, producing acid rain, which can be carried long distances by wind before it falls. In lakes, the acid lowers the pH of the water; this can damage fish gills and the eggs and young of aquatic organisms, and release toxic aluminium ions from soils, killing fish and reducing biodiversity.",
             markScheme: [
               "Burning fossil fuels releases SO₂ and oxides of nitrogen (1)",
               "These dissolve in rain/water to form acids (sulfuric/nitric acid) (1)",
@@ -2533,12 +2517,12 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Explain why non-biodegradable plastics are a particular pollution problem, and describe how micro-plastics can affect a marine food chain. [4]",
             marks: 4,
             modelAnswer:
-              "Non-biodegradable plastics are not broken down by decomposers, so they persist in the environment for hundreds of years and accumulate, polluting land and oceans. Plastics break into tiny micro-plastics that small marine organisms ingest. These pass up the food chain as larger animals eat the smaller ones, and because plastics are not removed from the body they build up (bioaccumulate), reaching the highest concentrations in top predators such as seabirds and large fish, which can be harmed or killed.",
+              "Non-biodegradable plastics are not broken down by decomposers, so they persist in the environment for hundreds of years and accumulate, polluting land and oceans. Plastics break into tiny micro-plastics that small marine organisms ingest. These pass up the food chain as larger animals eat the smaller ones, and because plastics cannot be digested, some of them stay in the body and build up (bioaccumulate). Top predators such as seabirds and large fish take in the plastic from all the prey they eat, and can be harmed or killed.",
             markScheme: [
               "Plastics are non-biodegradable / not broken down by decomposers, so persist/accumulate (1)",
               "Micro-plastics are ingested by small organisms low in the food chain (1)",
-              "Passed up the food chain as organisms are eaten (1)",
-              "Bioaccumulate / concentrate in top predators, harming them (1)",
+              "They pass up the food chain as larger animals eat smaller ones (1)",
+              "Can build up in the body (bioaccumulate) / top predators take in plastic from many prey, which can harm them (1)",
             ],
             commonError:
               "Saying plastics 'decompose slowly' and release nutrients — the point is that they are NOT broken down and instead accumulate in food chains.",
@@ -2547,9 +2531,9 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             hints: [
               "Why don't decomposers remove plastic?",
               "Where do micro-plastics first enter the food chain?",
-              "Why do top predators end up with the most?",
+              "Why can a top predator take in so much plastic?",
             ],
-            strategy: "Link 'not broken down' to 'accumulates up the chain'.",
+            strategy: "Link 'not broken down' to 'passed along the chain and builds up'.",
           },
           {
             id: "bio-ecology-bq4-07",
@@ -2559,10 +2543,10 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Three conservation methods are: establishing nature reserves and protected areas; running captive-breeding programmes (e.g. in zoos) to increase numbers before releasing animals back into the wild; and storing seeds in seed banks to preserve plant genetic material. Captive breeding is effective because it allows endangered animals to reproduce safely away from predators and habitat loss, with breeding records used to pair unrelated individuals and maintain genetic variation, so a healthy population can be built up and reintroduced.",
             markScheme: [
-              "Method 1: nature reserves / protected areas",
-              "Method 2: captive-breeding programmes (e.g. zoos)",
-              "Method 3: seed banks / sustainable fishing or forestry / controlling pollution",
-              "Explanation of effectiveness: reproduces safely away from predators or habitat loss / maintains genetic variation / preserves plant genetic material for reintroduction",
+              "One method: nature reserves or protected areas / captive breeding / seed banks / sustainable fishing or forestry / controlling pollution / laws against hunting / education (1)",
+              "A second, different method: nature reserves or protected areas / captive breeding / seed banks / sustainable fishing or forestry / controlling pollution / laws against hunting / education (1)",
+              "A third, different method: nature reserves or protected areas / captive breeding / seed banks / sustainable fishing or forestry / controlling pollution / laws against hunting / education (1)",
+              "Explains why ONE of them works: habitat is left undisturbed / animals breed safely away from predators, hunters or habitat loss / genetic variation is maintained / seeds keep the species' genes so it can be grown again (1)",
             ],
             commonError:
               "Listing methods without an explanation. The question requires a reason WHY one method works for the final mark.",
@@ -2582,10 +2566,10 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Sustainable resource use means using a resource at a rate that allows it to be replaced naturally, so that present needs are met without preventing future generations from meeting their own needs. A forest can be harvested sustainably by replanting (or allowing natural regrowth of) a tree for each one felled, so the number of trees does not fall; by removing only mature trees and leaving younger ones to grow; by managing the rate of felling to match the rate of regrowth; and by protecting habitats and biodiversity within the forest while it is used.",
             markScheme: [
-              "Sustainable = use at a rate that allows replacement (1)",
+              "Sustainable = used at a rate that allows it to be replaced (1)",
               "Meets present needs without harming future generations' needs (1)",
-              "Replant a tree for each one felled / match felling to regrowth (1)",
-              "Selective felling of mature trees / protect biodiversity (1)",
+              "One way: replant a tree for each one felled / fell in rotation so that regrowth keeps up / fell only some mature trees (selective cutting) / coppice / leave protected areas (1)",
+              "A second, different way: replant a tree for each one felled / fell in rotation so that regrowth keeps up / fell only some mature trees (selective cutting) / coppice / leave protected areas (1)",
             ],
             commonError:
               "Defining sustainability as 'never using the resource'. It means using it at a renewable rate, not avoiding use entirely.",
@@ -2605,10 +2589,10 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
             modelAnswer:
               "Catch quotas could limit the number/mass of cod taken each year, preventing the population from being fished faster than it can reproduce. Increasing the net mesh size would let smaller, younger cod escape so they survive to breed and replace the population. Closed seasons or protected breeding areas during spawning would allow cod to reproduce undisturbed. Monitoring fish numbers and enforcing the rules ensures the measures actually work, so the population can grow back to a sustainable level.",
             markScheme: [
-              "Catch quotas limit numbers taken so population not over-exploited (1)",
-              "Larger mesh size lets young fish escape and survive to breed (1)",
-              "Closed seasons / protected breeding areas allow reproduction (1)",
-              "Each measure justified by linking to recovery/breeding (1)",
+              "First measure: catch quotas / larger net mesh / closed seasons / protected breeding areas / minimum landing size / fewer boats / fish farming to meet demand (1)",
+              "Second, different measure: catch quotas / larger net mesh / closed seasons / protected breeding areas / minimum landing size / fewer boats / fish farming to meet demand (1)",
+              "Third, different measure: catch quotas / larger net mesh / closed seasons / protected breeding areas / minimum landing size / fewer boats / fish farming to meet demand (1)",
+              "Every measure has a reason: fewer fish are caught than are born / young fish escape and live to breed / cod can spawn undisturbed (1)",
             ],
             commonError:
               "Listing measures without a reason. Each measure must be linked to letting cod breed/recover for full marks.",
@@ -2627,12 +2611,12 @@ To farm large numbers of fish efficiently as a protein source, farmers control s
               "Genetically modified (GM) crops can be made resistant to insect pests. Discuss one benefit and one concern of growing such GM crops. [4]",
             marks: 4,
             modelAnswer:
-              "A benefit is that pest-resistant GM crops (e.g. carrying the Bt toxin gene) are damaged less by insect pests, so yields are higher and farmers need to spray fewer chemical pesticides, reducing cost and pesticide pollution. A concern is the possible effect on biodiversity and non-target organisms: the toxin or the spread of the inserted gene to wild plants ('gene escape') could harm helpful insects or create resistant 'superweeds', and there are ethical worries about long-term effects and corporate control of seed supply.",
+              "A benefit is that pest-resistant GM crops (e.g. carrying the Bt toxin gene) are damaged less by insect pests, so yields are higher and farmers need to spray fewer chemical pesticides, reducing cost and pesticide pollution. A concern is the possible effect on biodiversity and non-target organisms: the toxin or the spread of the inserted gene to wild plants ('gene escape') could harm helpful insects or create resistant 'superweeds', and its long-term effects on health are not yet known.",
             markScheme: [
               "Benefit: higher yield / less crop damage from pests (1)",
               "Benefit detail: less pesticide use / less pollution / lower cost (1)",
-              "Concern: harm to biodiversity / non-target organisms / gene escape / superweeds (1)",
-              "Concern detail: unknown long-term/health effects OR ethical/corporate concerns (1)",
+              "Concern: harm to food webs or biodiversity / harm to non-target insects / genes spread to wild plants / the crop competes with wild plants / possible health risk (1)",
+              "Concern explained: pollen carries the inserted gene to wild plants, which may become superweeds / the toxin could also harm helpful insects / long-term effects on health are not yet known (1)",
             ],
             commonError:
               "Giving only benefits or only concerns. A 'discuss' question needs both sides for full marks.",

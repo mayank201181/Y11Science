@@ -16,7 +16,7 @@ export const chemMetals: Topic = {
     // ── Section 1 ──────────────────────────────────────────────────────────────
     {
       heading: "Physical Properties of Metals",
-      body: `Metals share a distinctive set of physical properties that arise from their giant metallic structure — a lattice of positive ions surrounded by a 'sea' of delocalised electrons.
+      body: `Metals share a distinctive set of physical properties that arise from their giant metallic structure — a lattice of positive ions surrounded by a 'sea' of delocalised electrons. *(Edexcel point 1.54C: Chemistry 4CH1 only, examined in Paper 2.)*
 
 **Appearance and lustre:** Most metals have a shiny surface when freshly cut, because free electrons reflect light well. Tarnishing (surface reactions with air) dulls this over time.
 
@@ -24,7 +24,7 @@ export const chemMetals: Topic = {
 
 **Malleability and ductility:** Layers of ions can slide over one another without breaking bonds, because the electron sea adapts to new positions. This allows metals to be hammered into sheets (malleability) or drawn into wires (ductility).
 
-**Density and melting points:** Most metals are dense (close-packed ionic lattice) and have high melting and boiling points because metallic bonds are strong — large amounts of energy are needed to break the lattice. Exceptions include sodium and potassium (low density, soft) and mercury (liquid at room temperature).
+**Density and melting points:** Most metals are dense (the positive ions are packed closely together) and have high melting and boiling points because metallic bonds are strong — large amounts of energy are needed to break the lattice. Exceptions include sodium and potassium (low density, soft) and mercury (liquid at room temperature).
 
 **Sonority:** Metals ring when struck — useful for bells and musical instruments.
 
@@ -34,7 +34,7 @@ export const chemMetals: Topic = {
 - The properties arise from the giant metallic lattice with delocalised electrons.`,
       keyPoints: [
         "Metals conduct electricity and heat because of delocalised electrons.",
-        "Malleability and ductility arise because ionic layers can slide over each other.",
+        "Malleability and ductility arise because layers of positive ions can slide over each other.",
         "Most metals have high melting points, high densities, and a shiny lustre.",
         "Mercury is exceptional — it is a liquid metal at room temperature.",
         "Sonority (ringing when struck) is a distinctive metal property.",
@@ -48,21 +48,21 @@ export const chemMetals: Topic = {
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- ions in a grid -->
   <circle cx="50" cy="50" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="50" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="50" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="120" cy="50" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="120" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="120" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="190" cy="50" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="190" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="190" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="260" cy="50" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="260" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="260" y="55" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="50" cy="120" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="50" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="50" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="120" cy="120" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="120" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="120" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="190" cy="120" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="190" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="190" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <circle cx="260" cy="120" r="20" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <text x="260" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M+</text>
+  <text x="260" y="125" text-anchor="middle" fill="#38bdf8" font-size="11">M⁺</text>
   <!-- delocalised electrons -->
   <circle cx="85" cy="85" r="4" fill="#fbbf24"/>
   <circle cx="155" cy="85" r="4" fill="#fbbf24"/>
@@ -71,13 +71,12 @@ export const chemMetals: Topic = {
   <circle cx="85" cy="155" r="4" fill="#fbbf24"/>
   <circle cx="155" cy="155" r="4" fill="#fbbf24"/>
   <circle cx="225" cy="155" r="4" fill="#fbbf24"/>
-  <circle cx="20" cy="85" r="4" fill="#fbbf24"/>
   <circle cx="20" cy="155" r="4" fill="#fbbf24"/>
   <!-- labels -->
   <rect x="5" y="168" width="160" height="18" fill="#0f172a"/>
-  <text x="8" y="181" fill="#fbbf24" font-size="11">Delocalised electrons (e-)</text>
+  <text x="8" y="181" fill="#fbbf24" font-size="11">Delocalised electrons (e⁻)</text>
   <rect x="175" y="168" width="140" height="18" fill="#0f172a"/>
-  <text x="178" y="181" fill="#38bdf8" font-size="11">Positive metal ions (M+)</text>
+  <text x="178" y="181" fill="#38bdf8" font-size="11">Positive metal ions (M⁺)</text>
 </svg>`,
         },
       ],
@@ -89,10 +88,10 @@ export const chemMetals: Topic = {
       body: `The reactivity series is an ordered list of metals from most reactive (top) to least reactive (bottom), with two non-metals (carbon and hydrogen) included as reference points.
 
 **Order (most to least reactive):**
-Potassium (K) > Sodium (Na) > Calcium (Ca) > Magnesium (Mg) > Aluminium (Al) > **(Carbon)** > Zinc (Zn) > Iron (Fe) > **(Hydrogen)** > Copper (Cu) > Silver (Ag) > Gold (Au)
+Potassium (K) > Sodium (Na) > Lithium (Li) > Calcium (Ca) > Magnesium (Mg) > Aluminium (Al) > **(Carbon)** > Zinc (Zn) > Iron (Fe) > **(Hydrogen)** > Copper (Cu) > Silver (Ag) > Gold (Au)
 
 **Reactions with cold water and steam** (with cold water the products are a metal hydroxide + hydrogen; with steam they are a metal oxide + hydrogen):
-- K, Na, Ca react with cold water to give a hydroxide and hydrogen:
+- K, Na, Li and Ca react with cold water to give a hydroxide and hydrogen:
   - 2K(s) + 2H₂O(l) → 2KOH(aq) + H₂(g) — most violent; the hydrogen often ignites with a lilac flame.
   - 2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g) — floats, fizzes, melts into a ball and skates across the surface.
   - Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g) — steady stream of bubbles; the solution turns milky.
@@ -105,20 +104,20 @@ Potassium (K) > Sodium (Na) > Calcium (Ca) > Magnesium (Mg) > Aluminium (Al) > *
 - e.g. Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g); Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g); Fe(s) + 2HCl(aq) → FeCl₂(aq) + H₂(g)
 - The higher up the series, the faster the fizzing and the larger the temperature rise (Mg fizzes faster than Zn, which fizzes faster than Fe).
 - Metals below hydrogen (Cu, Ag, Au) do NOT react with dilute acids.
-- K, Na and Ca react too violently (dangerously) to be tested safely with dilute acids.
+- K, Na and Li react too violently (dangerously) to be tested with dilute acids. Ca also reacts vigorously, so only very dilute hydrochloric acid is used; in dilute sulfuric acid the fizzing soon stops, because a layer of calcium sulfate coats the metal.
 
 **Reactions with oxygen — metal + oxygen → metal oxide:**
 - Most metals react with oxygen on heating to form metal oxides:
   - 2Mg(s) + O₂(g) → 2MgO(s) (brilliant white flame, white ash)
   - 4Na(s) + O₂(g) → 2Na₂O(s)
   - 2Cu(s) + O₂(g) → 2CuO(s) (copper turns black on heating but does not burst into flame)
-  - 4Fe(s) + 3O₂(g) → 2Fe₂O₃(s) (slow oxidation — the basis of rusting)
+  - 4Fe(s) + 3O₂(g) → 2Fe₂O₃(s) (iron wool glows and sparks when heated; rusting is different, because it is slow and also needs water)
 - Gold and platinum do not tarnish because they do not react with oxygen even when strongly heated.
 
 The more reactive the metal, the more vigorously it reacts and the more stable (harder to break down) its compounds are — which is exactly why the most reactive metals are the hardest to extract from their ores.`,
       keyPoints: [
-        "Order (most reactive first): K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
-        "K, Na, Ca react with cold water; Mg with steam; Zn and Fe with steam only.",
+        "Order (most reactive first): K, Na, Li, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
+        "K, Na, Li and Ca react with cold water; Mg reacts very slowly with cold water but vigorously with steam; Zn and Fe react with steam only.",
         "Metals above H in the series displace H₂ from dilute acids; metals below H do not react with dilute acids.",
         "Most metals form oxides on heating; gold and platinum are unreactive with oxygen.",
         "Reactivity can be deduced from observations: rate of reaction, vigour of fizzing, temperature change.",
@@ -127,7 +126,7 @@ The more reactive the metal, the more vigorously it reacts and the more stable (
         problem:
           "Three unknown metals X, Y and Z are tested. X fizzes slowly in dilute HCl but does not react with cold water. Y does not react with cold water, steam OR dilute HCl, but slowly turns black when heated in air. Z reacts vigorously with cold water, giving off a gas that pops. Arrange X, Y, Z in order of decreasing reactivity and suggest which known metals they might be.",
         idea:
-          "Take each metal to its slot in the series. Z reacts with COLD water, so it sits at the very top, above Ca (it behaves like Na or K). X reacts with dilute acid but NOT cold water, so it lies between Mg and H — it displaces hydrogen from the acid but is not reactive enough for cold water (it behaves like Zn or Fe). Y reacts with neither water nor acid, so it is below hydrogen; the fact that it still forms an oxide when heated in air (turning black) points to copper (2Cu + O₂ → 2CuO), not the totally inert Au. So the order of decreasing reactivity is Z > X > Y, for example Na > Fe > Cu. The key move: each test (cold water → acid → heating in air) probes a different band of the series, so the three observations together pin each metal down.",
+          "Take each metal to its slot in the series. Z reacts with COLD water, so it sits near the top, above Mg (it behaves like K, Na, Li or Ca). X reacts with dilute acid but NOT cold water, so it lies between Mg and H — it displaces hydrogen from the acid but is not reactive enough for cold water (it behaves like Zn or Fe). Y reacts with neither water nor acid, so it is below hydrogen; the fact that it still forms an oxide when heated in air (turning black) points to copper (2Cu + O₂ → 2CuO), not the totally inert Au. So the order of decreasing reactivity is Z > X > Y, for example Na > Fe > Cu. The key move: each test (cold water → acid → heating in air) probes a different band of the series, so the three observations together pin each metal down.",
       },
       whyItWorks:
         "Reactivity reflects how readily a metal atom loses electrons to form a positive ion (oxidation). Metals with low ionisation energies and large atomic radii (like K and Na) lose electrons easily, making them highly reactive. Gold, with its filled d-subshell and relativistic contraction, holds electrons very tightly — hence it is inert.",
@@ -137,60 +136,56 @@ The more reactive the metal, the more vigorously it reacts and the more stable (
       diagrams: [
         {
           caption: "Reactivity series ladder — from most reactive (top) to least reactive (bottom), with C and H as reference points",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Reactivity series ladder diagram">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Reactivity series ladder, most reactive at the top: potassium, sodium, lithium, calcium, magnesium, aluminium, (carbon), zinc, iron, (hydrogen), copper, silver, gold">
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- ladder rails -->
-  <line x1="80" y1="10" x2="80" y2="190" stroke="#475569" stroke-width="3"/>
-  <line x1="240" y1="10" x2="240" y2="190" stroke="#475569" stroke-width="3"/>
-  <!-- rungs and labels — 11 levels, spacing 16px -->
-  <!-- K -->
-  <line x1="80" y1="18" x2="240" y2="18" stroke="#fb7185" stroke-width="2"/>
-  <text x="45" y="22" fill="#fb7185" font-size="11" text-anchor="end">K</text>
-  <text x="255" y="22" fill="#b7bce0" font-size="10">Potassium</text>
-  <!-- Na -->
-  <line x1="80" y1="34" x2="240" y2="34" stroke="#fb7185" stroke-width="2"/>
-  <text x="45" y="38" fill="#fb7185" font-size="11" text-anchor="end">Na</text>
-  <text x="255" y="38" fill="#b7bce0" font-size="10">Sodium</text>
-  <!-- Ca -->
-  <line x1="80" y1="50" x2="240" y2="50" stroke="#fb7185" stroke-width="2"/>
-  <text x="45" y="54" fill="#fb7185" font-size="11" text-anchor="end">Ca</text>
-  <text x="255" y="54" fill="#b7bce0" font-size="10">Calcium</text>
-  <!-- Mg -->
-  <line x1="80" y1="66" x2="240" y2="66" stroke="#fbbf24" stroke-width="2"/>
-  <text x="45" y="70" fill="#fbbf24" font-size="11" text-anchor="end">Mg</text>
-  <text x="255" y="70" fill="#b7bce0" font-size="10">Magnesium</text>
-  <!-- Al -->
-  <line x1="80" y1="82" x2="240" y2="82" stroke="#fbbf24" stroke-width="2"/>
-  <text x="45" y="86" fill="#fbbf24" font-size="11" text-anchor="end">Al</text>
-  <text x="255" y="86" fill="#b7bce0" font-size="10">Aluminium</text>
-  <!-- C -->
-  <line x1="80" y1="98" x2="240" y2="98" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="45" y="102" fill="#a78bfa" font-size="11" text-anchor="end">(C)</text>
-  <text x="255" y="102" fill="#a78bfa" font-size="10">Carbon</text>
-  <!-- Zn -->
-  <line x1="80" y1="114" x2="240" y2="114" stroke="#34d399" stroke-width="2"/>
-  <text x="45" y="118" fill="#34d399" font-size="11" text-anchor="end">Zn</text>
-  <text x="255" y="118" fill="#b7bce0" font-size="10">Zinc</text>
-  <!-- Fe -->
-  <line x1="80" y1="130" x2="240" y2="130" stroke="#34d399" stroke-width="2"/>
-  <text x="45" y="134" fill="#34d399" font-size="11" text-anchor="end">Fe</text>
-  <text x="255" y="134" fill="#b7bce0" font-size="10">Iron</text>
-  <!-- H -->
-  <line x1="80" y1="146" x2="240" y2="146" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="45" y="150" fill="#a78bfa" font-size="11" text-anchor="end">(H)</text>
-  <text x="255" y="150" fill="#a78bfa" font-size="10">Hydrogen</text>
-  <!-- Cu -->
-  <line x1="80" y1="162" x2="240" y2="162" stroke="#38bdf8" stroke-width="2"/>
-  <text x="45" y="166" fill="#38bdf8" font-size="11" text-anchor="end">Cu</text>
-  <text x="255" y="166" fill="#b7bce0" font-size="10">Copper</text>
-  <!-- Ag, Au -->
-  <line x1="80" y1="178" x2="240" y2="178" stroke="#38bdf8" stroke-width="2"/>
-  <text x="45" y="182" fill="#38bdf8" font-size="11" text-anchor="end">Ag/Au</text>
-  <text x="255" y="182" fill="#b7bce0" font-size="10">Silver/Gold</text>
-  <!-- arrow -->
-  <text x="13" y="15" fill="#fb7185" font-size="9">Most</text>
-  <text x="8" y="190" fill="#38bdf8" font-size="9">Least</text>
-  <line x1="20" y1="18" x2="20" y2="182" stroke="#475569" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="115" y1="5" x2="115" y2="195" stroke="#475569" stroke-width="3"/>
+  <line x1="235" y1="5" x2="235" y2="195" stroke="#475569" stroke-width="3"/>
+  <!-- 13 rungs, 14.5 apart; carbon and hydrogen are dashed because they are not metals -->
+  <line x1="115" y1="13" x2="235" y2="13" stroke="#fb7185" stroke-width="2"/>
+  <text x="104" y="16.5" fill="#fb7185" font-size="10" text-anchor="end">K</text>
+  <text x="246" y="16.5" fill="#b7bce0" font-size="10">Potassium</text>
+  <line x1="115" y1="27.5" x2="235" y2="27.5" stroke="#fb7185" stroke-width="2"/>
+  <text x="104" y="31" fill="#fb7185" font-size="10" text-anchor="end">Na</text>
+  <text x="246" y="31" fill="#b7bce0" font-size="10">Sodium</text>
+  <line x1="115" y1="42" x2="235" y2="42" stroke="#fb7185" stroke-width="2"/>
+  <text x="104" y="45.5" fill="#fb7185" font-size="10" text-anchor="end">Li</text>
+  <text x="246" y="45.5" fill="#b7bce0" font-size="10">Lithium</text>
+  <line x1="115" y1="56.5" x2="235" y2="56.5" stroke="#fb7185" stroke-width="2"/>
+  <text x="104" y="60" fill="#fb7185" font-size="10" text-anchor="end">Ca</text>
+  <text x="246" y="60" fill="#b7bce0" font-size="10">Calcium</text>
+  <line x1="115" y1="71" x2="235" y2="71" stroke="#fbbf24" stroke-width="2"/>
+  <text x="104" y="74.5" fill="#fbbf24" font-size="10" text-anchor="end">Mg</text>
+  <text x="246" y="74.5" fill="#b7bce0" font-size="10">Magnesium</text>
+  <line x1="115" y1="85.5" x2="235" y2="85.5" stroke="#fbbf24" stroke-width="2"/>
+  <text x="104" y="89" fill="#fbbf24" font-size="10" text-anchor="end">Al</text>
+  <text x="246" y="89" fill="#b7bce0" font-size="10">Aluminium</text>
+  <line x1="115" y1="100" x2="235" y2="100" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="104" y="103.5" fill="#a78bfa" font-size="10" text-anchor="end">(C)</text>
+  <text x="246" y="103.5" fill="#a78bfa" font-size="10">Carbon</text>
+  <line x1="115" y1="114.5" x2="235" y2="114.5" stroke="#34d399" stroke-width="2"/>
+  <text x="104" y="118" fill="#34d399" font-size="10" text-anchor="end">Zn</text>
+  <text x="246" y="118" fill="#b7bce0" font-size="10">Zinc</text>
+  <line x1="115" y1="129" x2="235" y2="129" stroke="#34d399" stroke-width="2"/>
+  <text x="104" y="132.5" fill="#34d399" font-size="10" text-anchor="end">Fe</text>
+  <text x="246" y="132.5" fill="#b7bce0" font-size="10">Iron</text>
+  <line x1="115" y1="143.5" x2="235" y2="143.5" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="104" y="147" fill="#a78bfa" font-size="10" text-anchor="end">(H)</text>
+  <text x="246" y="147" fill="#a78bfa" font-size="10">Hydrogen</text>
+  <line x1="115" y1="158" x2="235" y2="158" stroke="#38bdf8" stroke-width="2"/>
+  <text x="104" y="161.5" fill="#38bdf8" font-size="10" text-anchor="end">Cu</text>
+  <text x="246" y="161.5" fill="#b7bce0" font-size="10">Copper</text>
+  <line x1="115" y1="172.5" x2="235" y2="172.5" stroke="#38bdf8" stroke-width="2"/>
+  <text x="104" y="176" fill="#38bdf8" font-size="10" text-anchor="end">Ag</text>
+  <text x="246" y="176" fill="#b7bce0" font-size="10">Silver</text>
+  <line x1="115" y1="187" x2="235" y2="187" stroke="#38bdf8" stroke-width="2"/>
+  <text x="104" y="190.5" fill="#38bdf8" font-size="10" text-anchor="end">Au</text>
+  <text x="246" y="190.5" fill="#b7bce0" font-size="10">Gold</text>
+  <!-- direction arrow: points towards more reactive -->
+  <text x="36" y="16" fill="#fb7185" font-size="9" text-anchor="middle">Most reactive</text>
+  <line x1="36" y1="180" x2="36" y2="32" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="36,23 32,33 40,33" fill="#94a3b8"/>
+  <text x="36" y="193" fill="#38bdf8" font-size="9" text-anchor="middle">Least reactive</text>
 </svg>`,
         },
       ],
@@ -232,7 +227,7 @@ Carbon and hydrogen are included in the reactivity series as reference points be
         problem:
           "You add iron filings to copper sulfate solution and separately add copper to iron sulfate solution. Predict what you will observe in each case, and explain which reactions will occur.",
         idea:
-          "Iron is above copper in the reactivity series, so iron will displace copper: Fe + CuSO₄ → FeSO₄ + Cu. You observe: blue solution decolourises (Cu²⁺ ions removed), iron filings become coated with reddish copper, solution warms up. In the reverse experiment, copper is below iron, so copper cannot displace iron from iron sulfate — no reaction occurs.",
+          "Iron is above copper in the reactivity series, so iron will displace copper: Fe + CuSO₄ → FeSO₄ + Cu. You observe: the blue solution fades to pale green (Cu²⁺ ions are replaced by Fe²⁺ ions), iron filings become coated with reddish copper, solution warms up. In the reverse experiment, copper is below iron, so copper cannot displace iron from iron sulfate — no reaction occurs.",
       },
       whyItWorks:
         "Displacement is a competition for electrons. The metal with the lower reduction potential (higher reactivity) has a stronger thermodynamic drive to be oxidised. The overall cell potential (E°cell = E°cathode − E°anode) is positive for a spontaneous displacement, and the more reactive metal always gives the positive overall value when it acts as the anode.",
@@ -242,10 +237,10 @@ Carbon and hydrogen are included in the reactivity series as reference points be
     // ── Section 4 ──────────────────────────────────────────────────────────────
     {
       heading: "Extraction of Metals",
-      body: `How a metal is extracted from its ore depends on its position in the reactivity series — specifically whether it is above or below carbon.
+      body: `How a metal is extracted from its ore depends on its position in the reactivity series — specifically whether it is above or below carbon. *(Edexcel points 2.22C–2.24C: Chemistry 4CH1 only, examined in Paper 2. You must be able to explain this link, using iron and aluminium as the examples. The details of each process below are background: you do not have to memorise them, because an exam question gives you the information it wants you to use.)*
 
 **Very reactive metals — electrolysis:**
-Metals above carbon (K, Na, Ca, Mg, Al) form very stable oxides or chlorides that carbon cannot reduce at economically viable temperatures. They are extracted by **electrolysis** of their molten compounds.
+Metals above carbon (K, Na, Li, Ca, Mg, Al) form very stable oxides or chlorides that carbon cannot reduce at economically viable temperatures. They are extracted by **electrolysis** of their molten compounds.
 
 *Aluminium (from bauxite ore, mainly Al₂O₃):*
 - Aluminium oxide has a very high melting point (~2072 °C) so it is dissolved in molten cryolite (Na₃AlF₆), which lets the cell run at ~970 °C.
@@ -270,7 +265,7 @@ Copper, silver, and gold are sometimes found as native (uncombined) elements or 
       keyPoints: [
         "Metals above carbon in the reactivity series are extracted by electrolysis of their molten compounds.",
         "Aluminium is extracted from molten aluminium oxide (dissolved in cryolite) by electrolysis.",
-        "Cryolite lowers the melting point of Al₂O₃ from ~2072 °C to ~970 °C, saving energy.",
+        "Al₂O₃ is dissolved in molten cryolite: the mixture melts at ~970 °C instead of ~2072 °C, saving energy.",
         "Iron is extracted in the blast furnace: CO reduces Fe₂O₃; limestone removes silica as slag.",
         "The graphite anodes in the aluminium cell are consumed by oxygen and need periodic replacement.",
       ],
@@ -331,7 +326,7 @@ Rust forms ONLY when BOTH water AND oxygen are present simultaneously. Salt wate
     {
       heading: "Alloys, Uses of Metals, and Recycling",
       body: `**What is an alloy?**
-An alloy is a mixture of a metal with one or more other elements (metals or non-metals) that changes its properties. Alloys are NOT compounds — their composition can vary.
+An alloy is a mixture of a metal with one or more other elements (metals or non-metals) that changes its properties. Alloys are NOT compounds — their composition can vary. *(Edexcel points 2.25C–2.27C, uses of metals and alloys: Chemistry 4CH1 only, examined in Paper 2.)*
 
 **Why alloys are harder than pure metals:**
 In a pure metal, layers of same-sized ions can slide easily over one another (this is why pure metals are soft and malleable). When atoms of different sizes are introduced (forming an alloy), they distort the regular lattice, preventing layers from sliding. The metal becomes harder and stronger.
@@ -357,7 +352,7 @@ In a pure metal, layers of same-sized ions can slide easily over one another (th
 - Does not react with water → water pipes, roofing.
 
 *Iron and steel:*
-- Pure iron is soft and rusts easily, so it is almost always converted into steel (an alloy of iron + carbon) which is much harder and stronger.
+- Pure iron is soft, so it is almost always converted into steel (an alloy of iron + carbon), which is much harder and stronger. Ordinary steel still rusts, so it needs protecting.
 - Strong and cheap → girders and reinforcing bars in buildings and bridges, car bodies, ships, railway lines.
 - Mild steel (low carbon, ~0.25%) is easily shaped → car body panels, nails, wire.
 - High-carbon steel (up to ~1.5%) is very hard but brittle → cutting tools, chisels, drill bits.
@@ -377,60 +372,52 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
       diagrams: [
         {
           caption: "Pure metal vs alloy — different-sized atoms in an alloy disrupt layer sliding, making it harder",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram comparing pure metal lattice with alloy lattice showing different sized atoms">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Left: a pure metal, with identical atoms in regular layers that slide easily, so it is soft and malleable. Right: an alloy, with some larger and some smaller atoms that distort the layers so they cannot slide easily, making it harder and stronger">
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- Pure metal left panel -->
-  <rect x="5" y="5" width="145" height="185" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
-  <text x="77" y="20" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">Pure Metal</text>
-  <!-- Row 1 -->
-  <circle cx="30" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="62" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="94" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="126" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Row 2 -->
+  <rect x="5" y="5" width="145" height="173" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="77" y="20" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">Pure metal</text>
+  <circle cx="30" cy="41" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="62" cy="41" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="94" cy="41" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="126" cy="41" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
   <circle cx="30" cy="75" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
   <circle cx="62" cy="75" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
   <circle cx="94" cy="75" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
   <circle cx="126" cy="75" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Row 3 -->
-  <circle cx="30" cy="110" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="62" cy="110" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="94" cy="110" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="126" cy="110" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- sliding arrow -->
-  <text x="77" y="138" text-anchor="middle" fill="#b7bce0" font-size="9">Layers slide easily</text>
-  <line x1="30" y1="148" x2="120" y2="148" stroke="#34d399" stroke-width="2" marker-end="url(#ar)"/>
-  <text x="77" y="175" text-anchor="middle" fill="#34d399" font-size="9">SOFT / MALLEABLE</text>
-
+  <circle cx="30" cy="109" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="62" cy="109" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="94" cy="109" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="126" cy="109" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <text x="77" y="142" text-anchor="middle" fill="#b7bce0" font-size="9">Layers slide easily</text>
+  <line x1="34" y1="152" x2="112" y2="152" stroke="#34d399" stroke-width="2"/>
+  <polygon points="122,152 111,147 111,157" fill="#34d399"/>
+  <text x="77" y="171" text-anchor="middle" fill="#34d399" font-size="9">SOFT / MALLEABLE</text>
   <!-- Alloy right panel -->
-  <rect x="170" y="5" width="145" height="185" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <rect x="170" y="5" width="145" height="173" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
   <text x="242" y="20" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">Alloy</text>
-  <!-- Row 1 -->
-  <circle cx="195" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="227" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="259" cy="40" r="21" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-width="2"/>
-  <circle cx="295" cy="40" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Row 2 -->
-  <circle cx="195" cy="80" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="232" cy="77" r="9" fill="#fb7185" fill-opacity="0.3" stroke="#fb7185" stroke-width="2"/>
-  <circle cx="259" cy="80" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="295" cy="80" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Row 3 -->
-  <circle cx="195" cy="113" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="227" cy="113" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="259" cy="113" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <circle cx="295" cy="113" r="21" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-width="2"/>
-  <!-- blocked arrow -->
-  <text x="242" y="138" text-anchor="middle" fill="#b7bce0" font-size="9">Layers CANNOT slide</text>
-  <line x1="195" y1="148" x2="280" y2="148" stroke="#fb7185" stroke-width="2"/>
-  <line x1="275" y1="143" x2="285" y2="153" stroke="#fb7185" stroke-width="2"/>
-  <line x1="275" y1="153" x2="285" y2="143" stroke="#fb7185" stroke-width="2"/>
-  <text x="242" y="175" text-anchor="middle" fill="#fb7185" font-size="9">HARD / STRONG</text>
+  <circle cx="189" cy="44" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="220" cy="42" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="254" cy="47" r="18" fill="#fbbf24" fill-opacity="0.25" stroke="#fbbf24" stroke-width="2"/>
+  <circle cx="289" cy="43" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="190" cy="76" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="218" cy="74" r="9" fill="#fb7185" fill-opacity="0.25" stroke="#fb7185" stroke-width="2"/>
+  <circle cx="244" cy="82" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="277" cy="78" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="189" cy="108" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="221" cy="107" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="251" cy="114" r="14" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="286" cy="112" r="18" fill="#fbbf24" fill-opacity="0.25" stroke="#fbbf24" stroke-width="2"/>
+  <text x="242" y="142" text-anchor="middle" fill="#b7bce0" font-size="9">Layers can't slide easily</text>
+  <line x1="199" y1="152" x2="280" y2="152" stroke="#fb7185" stroke-width="2"/>
+  <line x1="275" y1="147" x2="285" y2="157" stroke="#fb7185" stroke-width="2"/>
+  <line x1="275" y1="157" x2="285" y2="147" stroke="#fb7185" stroke-width="2"/>
+  <text x="242" y="171" text-anchor="middle" fill="#fb7185" font-size="9">HARD / STRONG</text>
   <!-- legend -->
-  <circle cx="185" cy="190" r="5" fill="#fbbf24" fill-opacity="0.4" stroke="#fbbf24" stroke-width="1"/>
-  <text x="193" y="194" fill="#fbbf24" font-size="8">Larger atom</text>
-  <circle cx="240" cy="190" r="4" fill="#fb7185" fill-opacity="0.4" stroke="#fb7185" stroke-width="1"/>
-  <text x="248" y="194" fill="#fb7185" font-size="8">Smaller atom</text>
+  <circle cx="185" cy="189" r="5" fill="#fbbf24" fill-opacity="0.4" stroke="#fbbf24" stroke-width="1"/>
+  <text x="194" y="192" fill="#fbbf24" font-size="8">Larger atom</text>
+  <circle cx="251" cy="189" r="4" fill="#fb7185" fill-opacity="0.4" stroke="#fb7185" stroke-width="1"/>
+  <text x="259" y="192" fill="#fb7185" font-size="8">Smaller atom</text>
 </svg>`,
         },
       ],
@@ -444,8 +431,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
   // ─── LEARN SMART ─────────────────────────────────────────────────────────────
   learn: {
     keyFacts: [
-      "Reactivity series order (most to least): K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
-      "K, Na, Ca react with cold water (metal + water → metal hydroxide + hydrogen, e.g. Ca + 2H₂O → Ca(OH)₂ + H₂); Mg reacts only very slowly with cold water but vigorously with steam (giving the oxide MgO).",
+      "Reactivity series order (most to least): K, Na, Li, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
+      "K, Na, Li and Ca react with cold water (metal + water → metal hydroxide + hydrogen, e.g. Ca + 2H₂O → Ca(OH)₂ + H₂); Mg reacts only very slowly with cold water but vigorously with steam (giving the oxide MgO).",
       "Metal + dilute acid → salt + hydrogen (only for metals above H); metal + oxygen → metal oxide.",
       "Rusting requires BOTH water AND oxygen — removing either prevents rusting.",
       "Aluminium is extracted by electrolysis of molten Al₂O₃ dissolved in cryolite.",
@@ -458,16 +445,16 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
     ],
     flashcards: [
       { front: "What two conditions are required for iron to rust?", back: "Water AND oxygen (both needed simultaneously)." },
-      { front: "Why is cryolite added in aluminium extraction?", back: "To lower the melting point of Al₂O₃ from ~2072 °C to ~970 °C, saving energy." },
+      { front: "Why is cryolite added in aluminium extraction?", back: "Al₂O₃ dissolves in molten cryolite, and the mixture melts at ~970 °C instead of ~2072 °C, so less energy is needed." },
       { front: "Why are alloys harder than pure metals?", back: "Differently sized atoms disrupt the regular lattice, preventing layers of ions from sliding over each other." },
       { front: "State the main reducing agent in the blast furnace.", back: "Carbon monoxide (CO), produced by C + CO₂ → 2CO." },
-      { front: "Which metals react with cold water?", back: "Potassium (K), Sodium (Na), and Calcium (Ca)." },
+      { front: "Which metals react with cold water?", back: "Potassium (K), sodium (Na), lithium (Li) and calcium (Ca). Magnesium reacts only very slowly." },
       { front: "Why can carbon reduce iron oxide but not aluminium oxide?", back: "Aluminium is above carbon in the reactivity series, so Al₂O₃ is too stable to be reduced by carbon." },
       { front: "What is sacrificial protection and give an example?", back: "Attaching a more reactive metal (e.g. zinc or magnesium) to iron so it corrodes preferentially, protecting the iron. Example: zinc blocks on a ship's hull." },
-      { front: "Give two properties of aluminium that make it suitable for aircraft frames.", back: "Low density (lightweight) and resistant to corrosion (due to protective Al₂O₃ layer)." },
-      { front: "What is displacement in chemistry?", back: "A more reactive metal pushes out a less reactive metal from its compound. E.g. Zn + CuSO₄ → ZnSO₄ + Cu." },
+      { front: "Give two properties of aluminium that make it suitable for aircraft frames.", back: "Low density (write 'low density', not 'light') and resistant to corrosion (due to its protective Al₂O₃ layer)." },
+      { front: "What is displacement in chemistry?", back: "A more reactive element takes the place of a less reactive element in a compound. E.g. with metals: Zn + CuSO₄ → ZnSO₄ + Cu. (Halogens do this too.)" },
       { front: "Write the ionic equation for zinc displacing copper from copper sulfate solution.", back: "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The SO₄²⁻ ions are spectator ions and cancel." },
-      { front: "Why is pure iron usually turned into steel before use?", back: "Pure iron is soft and rusts easily; adding carbon (forming steel) distorts the lattice, making it much harder and stronger." },
+      { front: "Why is pure iron usually turned into steel before use?", back: "Pure iron is too soft for most uses. Adding carbon (forming steel) distorts the lattice so the layers cannot slide easily, making it much harder and stronger. (Ordinary steel still rusts.)" },
       { front: "Give one barrier method and one sacrificial method of preventing rust.", back: "Barrier: painting/oiling/plastic-coating/tin-plating. Sacrificial: attaching a more reactive metal such as zinc or magnesium that corrodes instead of the iron." },
       { front: "What is the role of limestone in the blast furnace?", back: "CaCO₃ decomposes to CaO, which reacts with acidic silica impurities (SiO₂) to form slag (CaSiO₃), removing them from the iron." },
       { front: "Name the electrode reactions in aluminium electrolysis.", back: "Cathode: Al³⁺ + 3e⁻ → Al. Anode: 2O²⁻ → O₂ + 4e⁻." },
@@ -479,7 +466,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
       { term: "Electrolysis", definition: "The decomposition of an ionic compound (molten or in solution) by passing a direct electric current through it." },
       { term: "Reduction (in extraction)", definition: "The removal of oxygen from a metal oxide (or gain of electrons by metal ions) to produce the free metal." },
       { term: "Blast furnace", definition: "An industrial furnace in which iron ore is reduced by carbon monoxide at high temperature to extract iron." },
-      { term: "Cryolite", definition: "Sodium aluminium fluoride (Na₃AlF₆) added to molten aluminium oxide to lower its melting point during electrolytic extraction of aluminium." },
+      { term: "Cryolite", definition: "Sodium aluminium fluoride (Na₃AlF₆). Aluminium oxide is dissolved in molten cryolite, so that the electrolysis can be carried out at a much lower temperature (about 970 °C instead of about 2072 °C)." },
       { term: "Corrosion", definition: "The gradual destruction of a metal by chemical reaction with its environment (e.g. oxygen, water, acids)." },
       { term: "Rusting", definition: "The specific corrosion of iron (or steel) by water and oxygen to form hydrated iron(III) oxide, Fe₂O₃·xH₂O." },
       { term: "Sacrificial protection", definition: "A method of preventing rusting by attaching a more reactive metal (zinc or magnesium) to iron; the more reactive metal corrodes preferentially." },
@@ -539,7 +526,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         id: "chem-metals-mcq-q04",
         question: "Why is cryolite added to aluminium oxide in the industrial extraction of aluminium?",
         options: [
-          "To act as an electrolyte",
+          "To remove impurities from the bauxite",
           "To provide aluminium ions for electrolysis",
           "To lower the melting point of aluminium oxide",
           "To act as a reducing agent",
@@ -599,12 +586,12 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         modelAnswer:
           "Magnesium reacts vigorously with dilute sulfuric acid because it is above hydrogen in the reactivity series. The magnesium ribbon dissolves and bubbles of hydrogen gas are produced. The reaction mixture warms up. The balanced equation is: Mg(s) + H₂SO₄(aq) → MgSO₄(aq) + H₂(g).",
         markScheme: [
-          "Mg is above hydrogen in the reactivity series / Mg displaces hydrogen from acid",
+          "The mixture gets warm / temperature rises, OR magnesium displaces hydrogen because it is above hydrogen in the reactivity series (either one)",
           "Magnesium dissolves / the solid disappears",
           "Bubbles of (hydrogen) gas produced",
-          "Balanced equation: Mg + H₂SO₄ → MgSO₄ + H₂ with correct state symbols",
+          "Balanced equation: Mg + H₂SO₄ → MgSO₄ + H₂ (state symbols not required)",
         ],
-        commonError: "Students often forget state symbols or write MgSO₄ without balancing. Also, some say carbon dioxide is produced — bubbles here are hydrogen, not CO₂.",
+        commonError: "Saying that carbon dioxide is given off: the bubbles here are hydrogen, not CO₂. Another slip is to write only the equation and leave out the observations (fizzing, the magnesium disappearing, the mixture getting warm).",
         guideRef: "The Reactivity Series",
         difficulty: "core",
         hints: [
@@ -623,10 +610,10 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         markScheme: [
           "Aluminium is above carbon in the reactivity series",
           "Al₂O₃ is too stable / carbon cannot reduce Al₂O₃",
-          "Electrolysis of molten aluminium oxide / with cryolite to lower melting point",
-          "Cathode equation: Al³⁺ + 3e⁻ → Al",
+          "Equation for aluminium: Al³⁺ + 3e⁻ → Al (or overall: 2Al₂O₃ → 4Al + 3O₂)",
           "Iron is below carbon in the reactivity series",
-          "Reduction with carbon (CO): Fe₂O₃ + 3CO → 2Fe + 3CO₂ / balanced equation",
+          "So carbon (or carbon monoxide) can reduce iron oxide / remove its oxygen",
+          "Equation for iron: Fe₂O₃ + 3CO → 2Fe + 3CO₂ (or 2Fe₂O₃ + 3C → 4Fe + 3CO₂)",
         ],
         commonError: "Students often reverse the logic — saying iron requires electrolysis because it is 'more reactive'. Always check positions relative to carbon in the series.",
         guideRef: "Extraction of Metals",
@@ -655,11 +642,11 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         question: "A student investigates the reactivity of three metals P, Q, and R using the following results:\n- Metal P reacts slowly with dilute HCl to produce bubbles.\n- Metal Q does not react with dilute HCl or steam.\n- Metal R reacts vigorously with cold water, producing a gas that burns with a squeaky pop.\n(a) Identify the gas produced by R reacting with cold water. [1]\n(b) Arrange P, Q, and R in order of decreasing reactivity. Explain your reasoning. [3]\n(c) Which method of extraction would you use for metal Q? Explain why. [2]",
         marks: 6,
         modelAnswer:
-          "(a) Hydrogen gas (H₂). The squeaky pop test confirms hydrogen.\n\n(b) Order: R > P > Q (most to least reactive). R reacts with cold water — it must be at the top of the reactivity series (e.g. K, Na, or Ca). P reacts with dilute acid but not with cold water — it lies between Mg and H (e.g. Zn, Fe). Q does not react with acid or steam — it must be below hydrogen in the reactivity series (e.g. Cu, Ag, Au).\n\n(c) Metal Q is below carbon in the reactivity series (it is less reactive than hydrogen). However, since it does not react with dilute acids or steam, it is likely native (uncombined) or only requires simple heating/smelting for extraction. It could be extracted by simple heating or by reduction with carbon — electrolysis would not be needed, as Q is clearly unreactive. The simplest answer: Q can be extracted by reduction with carbon (or even found as the native metal), because it is well below carbon in the reactivity series.",
+          "(a) Hydrogen gas (H₂). The squeaky pop test confirms hydrogen.\n\n(b) Order: R > P > Q (most to least reactive). R reacts with cold water — it must be at the top of the reactivity series (e.g. K, Na, or Ca). P reacts only slowly with dilute acid — it is above hydrogen but well below R (e.g. Zn or Fe). Q does not react with acid or steam — it must be below hydrogen in the reactivity series (e.g. Cu, Ag, Au).\n\n(c) Q is below hydrogen, so it is also below carbon in the reactivity series. Carbon can therefore reduce its oxide, so Q can be extracted by heating its ore with carbon. (Q may even be found uncombined, as the native metal.) Electrolysis is not needed.",
         markScheme: [
           "(a) Hydrogen / H₂",
           "(b) R is most reactive — reacts with cold water, so above Mg in the series",
-          "(b) P is between Mg and H — reacts with acid but not cold water",
+          "(b) P is in the middle — it reacts (slowly) with dilute acid, so it is above hydrogen, but it is less reactive than R",
           "(b) Q is least reactive — below hydrogen, does not react with acid or steam",
           "(c) Q is below carbon in the reactivity series (very unreactive)",
           "(c) Extracted by reduction with carbon / simple smelting / found native — electrolysis not required",
@@ -669,7 +656,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
         difficulty: "challenge",
         hints: [
           "The squeaky pop test identifies a specific gas — which one?",
-          "Use each observation to place P, Q, and R into a section of the reactivity series (above Ca? between Ca and H? below H?).",
+          "Use each observation to place P, Q, and R into a section of the reactivity series (above Mg? between Mg and H? below H?).",
           "The extraction method depends on position relative to carbon (C) in the reactivity series, not just 'reactive' or 'unreactive'.",
           "A metal below hydrogen in the series is below carbon too — what does this mean for its extraction?",
         ],
@@ -815,7 +802,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "2Mg + 3O₂ → 2MgO₃",
             ],
             answerIndex: 1,
-            explanation: "Magnesium burns with a brilliant white flame to form magnesium oxide: 2Mg + O₂ → 2MgO. Two Mg combine with one O₂ molecule (2 O atoms) to give 2 MgO. Oxygen exists as O₂ molecules, and MgO₂/MgO₃ are not real magnesium products.",
+            explanation: "Magnesium burns with a brilliant white flame to form magnesium oxide: 2Mg + O₂ → 2MgO. Two Mg combine with one O₂ molecule (2 O atoms) to give 2 MgO. Oxygen exists as O₂ molecules, and burning magnesium does not form MgO₂ or MgO₃.",
             difficulty: "core",
             hints: [
               "Oxygen gas is diatomic — write it as O₂.",
@@ -1072,7 +1059,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "Found native, no extraction needed",
             ],
             answerIndex: 0,
-            explanation: "Metals above carbon (K, Na, Ca, Mg, Al) form oxides too stable for carbon to reduce, so they are extracted by electrolysis of their molten compounds. Carbon reduction works only for metals below carbon.",
+            explanation: "Metals above carbon (K, Na, Li, Ca, Mg, Al) form oxides too stable for carbon to reduce, so they are extracted by electrolysis of their molten compounds. Carbon reduction works only for metals below carbon.",
             difficulty: "warmup",
             guideRef: "Extraction of Metals",
           },
@@ -1233,7 +1220,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "Reduction with a more reactive metal such as gold",
             ],
             answerIndex: 1,
-            explanation: "Because zinc is BELOW carbon in the reactivity series, carbon can reduce zinc oxide: ZnO + C → Zn + CO (or with CO). Electrolysis is reserved for metals above carbon; zinc is reactive enough that it is not found native; gold is far less reactive than zinc.",
+            explanation: "Because zinc is BELOW carbon in the reactivity series, carbon can reduce zinc oxide: ZnO + C → Zn + CO (or with CO). Electrolysis is needed for metals above carbon; zinc is reactive enough that it is not found native; gold is far less reactive than zinc.",
             difficulty: "challenge",
             hints: [
               "The deciding factor is the metal's position relative to carbon.",
@@ -1446,8 +1433,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             markScheme: [
               "(a) Delocalised / free electrons present",
               "(a) Electrons move / flow to carry charge / current",
-              "(b) Layers of (positive) ions can slide / slip over each other",
-              "(b) Metallic bonding / electron sea is maintained as layers move",
+              "(b) Layers / rows of (positive) ions",
+              "(b) The layers can slide / slip over each other",
             ],
             commonError: "Saying the IONS move to carry the current. It is the delocalised electrons that move; the ions stay in place (they only vibrate).",
             guideRef: "Physical Properties of Metals",
@@ -1514,8 +1501,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "(a) 2Mg(s) + O₂(g) → 2MgO(s). A brilliant white flame is seen and a white solid (magnesium oxide) forms.\n(b) Mg(s) + H₂O(g) → MgO(s) + H₂(g). The gas produced is hydrogen.",
             markScheme: [
-              "(a) Correct products MgO and balanced: 2Mg + O₂ → 2MgO",
-              "(a) State symbols / observation of bright white flame (allow either for the second mark)",
+              "(a) Correct formulae for all three substances: Mg, O₂ and MgO",
+              "(a) Correctly balanced: 2Mg + O₂ → 2MgO (state symbols and observations not required)",
               "(b) Mg + H₂O → MgO + H₂ (balanced)",
               "(b) Gas named as hydrogen",
             ],
@@ -1530,15 +1517,15 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
           },
           {
             id: "chem-metals-bq1-05",
-            question: "A teacher tests three metals — sodium, iron and copper — by adding each to cold water and (separately) to dilute hydrochloric acid. Predict and explain what happens in each test, using the reactivity series. [6]",
+            question: "Use the reactivity series to predict and explain what would happen if sodium, iron and copper were each added to cold water and (separately) to dilute hydrochloric acid. (In a school laboratory, sodium is never actually added to acid.) [6]",
             marks: 6,
             modelAnswer:
-              "Sodium: reacts vigorously with COLD water (2Na + 2H₂O → 2NaOH + H₂), because it is very high in the reactivity series; it is too dangerous to add to dilute acid. \nIron: does NOT react noticeably with cold water (only with steam), but DOES react with dilute hydrochloric acid because iron is above hydrogen: Fe + 2HCl → FeCl₂ + H₂, giving bubbles of hydrogen. \nCopper: does NOT react with cold water and does NOT react with dilute acid, because copper is below hydrogen in the reactivity series. \nOverall the reactivity decreases sodium > iron > copper, which matches the strength of the reactions observed.",
+              "Sodium: reacts vigorously with COLD water (2Na + 2H₂O → 2NaOH + H₂), because it is very high in the reactivity series; it would react explosively with dilute acid, so this is never done in school. \nIron: does NOT react noticeably with cold water (only with steam), but DOES react with dilute hydrochloric acid because iron is above hydrogen: Fe + 2HCl → FeCl₂ + H₂, giving bubbles of hydrogen. \nCopper: does NOT react with cold water and does NOT react with dilute acid, because copper is below hydrogen in the reactivity series. \nOverall the reactivity decreases sodium > iron > copper, which matches the strength of the reactions observed.",
             markScheme: [
               "Sodium reacts vigorously with cold water (very reactive / above Ca)",
-              "Sodium too reactive/dangerous for acid OR equation 2Na + 2H₂O → 2NaOH + H₂",
+              "Sodium would react explosively with dilute acid / is far too dangerous to add to it (OR equation 2Na + 2H₂O → 2NaOH + H₂)",
               "Iron does not react with cold water but reacts with acid",
-              "Iron + HCl → FeCl₂ + H₂ (gives hydrogen, as iron is above hydrogen)",
+              "Iron is above hydrogen, so it displaces hydrogen from the acid / bubbles of hydrogen form (Fe + 2HCl → FeCl₂ + H₂)",
               "Copper does not react with cold water or dilute acid",
               "Copper is below hydrogen in the series (so no reaction with acid)",
             ],
@@ -1577,7 +1564,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             question: "State three physical properties that are typical of most metals, and for each give one everyday use that depends on that property. [6]",
             marks: 6,
             modelAnswer:
-              "1. Good electrical conductor → used for electrical wiring (e.g. copper wires). \n2. Good thermal (heat) conductor → used for saucepans/cooking pans. \n3. Malleable (can be hammered into shape) → used for car body panels / shaping into sheets. \n(Other acceptable pairs: ductile → drawn into wires; high melting point → structural use; high density/strength → construction; sonorous → bells.)",
+              "1. Good electrical conductor → used for electrical wiring (e.g. copper wires). \n2. Good thermal (heat) conductor → used for saucepans/cooking pans. \n3. Malleable (can be hammered into shape) → used for car body panels / shaping into sheets. \n(Other acceptable pairs: ductile → drawn into wires; high melting point → cooking pots and engine parts; strong → bridges and buildings; sonorous → bells.)",
             markScheme: [
               "Property: good electrical conductor / conducts electricity [1]",
               "Linked use: electrical wiring / copper wires / power cables [1]",
@@ -1653,8 +1640,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "The reactivity series is a list of metals arranged in order of their reactivity, from the most reactive at the top to the least reactive at the bottom (with carbon and hydrogen included as reference points). It is useful because it allows chemists to predict the behaviour of metals — for example whether a metal will react with water or acid, whether one metal will displace another from solution, and which extraction method (electrolysis or reduction with carbon) is suitable.",
             markScheme: [
               "A list of metals in order of reactivity (most reactive to least reactive)",
-              "Carbon and hydrogen included as reference points (allow this as a detail)",
-              "Useful to predict reactions / displacement / choice of extraction method (any one valid use)",
+              "One valid use, e.g. it predicts whether a metal reacts with water or with dilute acid",
+              "A second valid use, e.g. it predicts displacement reactions, or which extraction method is needed (reduction with carbon or electrolysis)",
             ],
             commonError: "Describing it only as a 'list of metals' without mentioning order of reactivity, or not giving a use.",
             guideRef: "The Reactivity Series",
@@ -1677,7 +1664,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
               "A displacement reaction occurs only if the added metal is MORE reactive than the metal in the salt. A more reactive metal will displace a less reactive metal from a solution of its salt; if the added metal is less reactive, no reaction occurs.",
             markScheme: [
               "More reactive metal displaces a less reactive metal",
-              "... from a solution of its salt / its compound (no reaction if added metal is less reactive)",
+              "No reaction if the added metal is less reactive (OR says that the less reactive metal is pushed out of its salt solution)",
             ],
             commonError: "Reversing the rule, or omitting that it must be from the salt/solution of the less reactive metal.",
             guideRef: "Displacement Reactions and Links to Extraction",
@@ -1692,10 +1679,10 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             markScheme: [
               "(a) Correct products MgSO₄ and Cu",
               "(a) Balanced with state symbols",
-              "(b) Blue colour fades / solution decolourises",
-              "(b) Reddish-brown copper deposit forms / temperature rises (any second valid observation)",
+              "(b) One correct observation: blue colour fades / red-brown solid forms / magnesium gets smaller / mixture gets warm",
+              "(b) A second, different one: blue colour fades / red-brown solid forms / magnesium gets smaller / mixture gets warm",
             ],
-            commonError: "Writing Mg₂SO₄ or MgSO₄ wrongly. Magnesium sulfate is MgSO₄ (Mg²⁺ with SO₄²⁻ in a 1:1 ratio).",
+            commonError: "Writing the wrong formula for magnesium sulfate, such as Mg₂SO₄. It is MgSO₄ (Mg²⁺ with SO₄²⁻ in a 1:1 ratio).",
             guideRef: "Displacement Reactions and Links to Extraction",
             difficulty: "core",
             hints: [
@@ -1791,7 +1778,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             question: "Explain why the more reactive metal in a displacement reaction is described as the 'reducing agent'. Use the reaction of zinc with copper(II) ions as an example. [4]",
             marks: 4,
             modelAnswer:
-              "In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc gives its electrons to the copper ions. Because zinc supplies the electrons that REDUCE the Cu²⁺ ions to copper (Cu²⁺ + 2e⁻ → Cu), zinc is the reducing agent. In doing so, zinc itself is oxidised (Zn → Zn²⁺ + 2e⁻). The more reactive a metal, the more readily it loses electrons, so the better a reducing agent it is.",
+              "In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc gives its electrons to the copper ions. Because zinc supplies the electrons that REDUCE the Cu²⁺ ions to copper (Cu²⁺ + 2e⁻ → Cu), zinc is the reducing agent (a reducing agent causes reduction by giving electrons to another substance). In doing so, zinc itself is oxidised (Zn → Zn²⁺ + 2e⁻). The more reactive a metal, the more readily it loses electrons, so the better a reducing agent it is.",
             markScheme: [
               "Zinc donates / loses electrons (Zn → Zn²⁺ + 2e⁻)",
               "These electrons reduce Cu²⁺ to Cu (Cu²⁺ + 2e⁻ → Cu)",
@@ -1836,10 +1823,10 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "(a) Fe(s) + 2AgNO₃(aq) → Fe(NO₃)₂(aq) + 2Ag(s).\n(b) Fe(s) + 2Ag⁺(aq) → Fe²⁺(aq) + 2Ag(s). (The nitrate ions, NO₃⁻, are spectators.)",
             markScheme: [
-              "(a) Correct products Fe(NO₃)₂ and Ag",
+              "(a) Correct products: Fe(NO₃)₂ / iron(II) nitrate, and Ag / silver",
               "(a) Balanced: Fe + 2AgNO₃ → Fe(NO₃)₂ + 2Ag",
               "(b) Ionic equation with Ag⁺: Fe + 2Ag⁺ → Fe²⁺ + 2Ag",
-              "(b) Charges balanced / electrons accounted for (2Ag⁺ for one Fe²⁺)",
+              "(b) 2Ag⁺ to each Fe²⁺ / charges balanced (total 2+ on each side)",
             ],
             commonError: "Forgetting the '2' in front of Ag⁺/AgNO₃. Each silver ion is 1+, so two are needed to balance the 2+ charge on Fe²⁺.",
             guideRef: "Displacement Reactions and Links to Extraction",
@@ -1868,9 +1855,9 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "Carbon is placed in the reactivity series as a reference point. A metal that is BELOW carbon (e.g. zinc, iron, copper) is less reactive than carbon, so carbon can reduce its oxide and the metal is extracted by reduction with carbon. A metal that is ABOVE carbon (e.g. aluminium, magnesium, sodium) is too reactive — its oxide is too stable for carbon to reduce — so it must be extracted by electrolysis of its molten compound.",
             markScheme: [
-              "Carbon used as a reference point in the series",
+              "Reason: carbon can only reduce the oxides of metals less reactive than itself / the oxides of more reactive metals are too stable",
               "Metals below carbon → extracted by reduction with carbon",
-              "Metals above carbon → extracted by electrolysis (oxide too stable for carbon)",
+              "Metals above carbon → extracted by electrolysis (of a molten compound)",
             ],
             commonError: "Linking the method to 'reactive vs unreactive' in general, rather than to position relative to CARBON specifically.",
             guideRef: "Displacement Reactions and Links to Extraction",
@@ -1927,7 +1914,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             hints: [
               "Positive ions go to the (negative) cathode and gain electrons.",
               "Negative oxide ions go to the anode and lose electrons.",
-              "Balance the electrons: O²⁻ → O₂ needs 4 electrons removed.",
+              "Two O²⁻ ions make one O₂ molecule, so 4 electrons are lost in total.",
             ],
           },
           {
@@ -2026,19 +2013,19 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             question: "Suggest two reasons why extracting aluminium by electrolysis is more expensive than extracting iron in the blast furnace. [4]",
             marks: 4,
             modelAnswer:
-              "1. Electrolysis requires a very large amount of electrical energy to keep the electrolyte molten and to drive the decomposition; electricity is expensive. 2. The aluminium oxide must first be melted (or dissolved in cryolite) at high temperature, which uses additional energy. (Also acceptable: the carbon anodes are continually burnt away and must be replaced, adding cost; iron is extracted using cheaper coke/air, and CO does the reducing without electricity.)",
+              "1. Electrolysis uses a very large amount of electrical energy to keep the electrolyte molten and to break down the aluminium oxide. Electricity is expensive, whereas the blast furnace is heated by burning cheaper coke. 2. The carbon anodes react with the oxygen produced and burn away, so they have to be replaced regularly, which adds to the cost. (Also acceptable: the ore, bauxite, has to be purified to give aluminium oxide before it can be electrolysed, which is an extra, costly stage.)",
             markScheme: [
-              "Electrolysis uses a lot of (expensive) electrical energy",
-              "Need to melt / heat the aluminium oxide (high temperature) — extra energy",
-              "Any valid second reason: anodes burn away and need replacing / iron uses cheap coke and air instead of electricity",
-              "Comparison made to the cheaper blast-furnace process",
+              "First reason, e.g. electrolysis uses a very large amount of electrical energy",
+              "First reason explained, e.g. electricity is expensive, but the blast furnace uses cheaper coke",
+              "A second, different reason, e.g. the carbon anodes burn away (or the bauxite has to be purified first)",
+              "Second reason explained, e.g. they have to be replaced regularly, which adds to the cost",
             ],
-            commonError: "Vague answers like 'aluminium is harder to get'. Examiners want specific cost reasons: electrical energy, high temperatures, anode replacement.",
+            commonError: "Vague answers like 'aluminium is harder to get'. Examiners want specific cost reasons: the electrical energy used, and replacing the carbon anodes.",
             guideRef: "Extraction of Metals",
             difficulty: "challenge",
             hints: [
               "Electrolysis needs a particular form of energy — what is it, and is it cheap?",
-              "Think about the temperatures and melting involved.",
+              "Think about what keeps the electrolyte molten and splits up the aluminium oxide.",
               "Compare with the blast furnace, which uses coke and air.",
               "Consider the carbon anodes that are consumed.",
             ],
@@ -2086,7 +2073,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             markScheme: [
               "These metals are unreactive / low in the reactivity series",
               "So they do not readily combine / can be found native (uncombined)",
-              "Need much less energy to extract than aluminium (which needs electrolysis)",
+              "Far less energy needed than for aluminium, which needs electrolysis",
             ],
             commonError: "Thinking 'precious' metals are hard to extract. They are precious partly because they are rare, but chemically they are easy to obtain because they are unreactive.",
             guideRef: "Extraction of Metals",
@@ -2144,11 +2131,11 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "Set up three boiling tubes, each with a clean iron nail. Tube 1: nail in air with a drying agent (e.g. anhydrous calcium chloride) to remove water — air but no water. Tube 2: nail in water that has been boiled (to remove dissolved oxygen) with a layer of oil on top to keep air out — water but no oxygen. Tube 3: nail in ordinary tap water open to the air — both water and oxygen present. Leave for about a week. Result: only the nail in tube 3 rusts; the nails in tubes 1 and 2 do not rust. This shows that BOTH water and oxygen must be present for rusting to occur.",
             markScheme: [
-              "Tube with drying agent — air but no water",
-              "Tube with boiled water + oil layer — water but no oxygen",
-              "Tube with tap water open to air — both present (control)",
-              "Only the tube with both water and oxygen rusts",
-              "Conclusion: both water and oxygen are needed",
+              "Tube 1: nail with a drying agent — air (oxygen) but no water",
+              "Tube 2: nail in boiled water — boiling removes the dissolved oxygen",
+              "Layer of oil on top of the boiled water — keeps air (oxygen) out",
+              "Tube 3: nail in ordinary water open to the air — both water and oxygen present (control)",
+              "Result: only the nail with both water and oxygen rusts; the other two do not",
             ],
             commonError: "Forgetting WHY the water is boiled (to remove dissolved oxygen) and why oil is added (to stop air re-dissolving). Both steps are needed to give 'water but no oxygen'.",
             guideRef: "Rusting of Iron and Prevention",
@@ -2191,7 +2178,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             markScheme: [
               "Zinc is more reactive than iron / above iron in the series",
               "Zinc is oxidised / corrodes preferentially (sacrificial protection)",
-              "Iron is protected even when exposed / does not rust while zinc remains",
+              "So the iron does not lose electrons / is not oxidised while zinc remains (electrons pass from the zinc to the iron)",
             ],
             commonError: "Saying the scratch is 'sealed' by zinc. The key point is sacrificial protection — zinc corrodes instead of iron because it is more reactive.",
             guideRef: "Rusting of Iron and Prevention",
@@ -2245,7 +2232,7 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             question: "Aluminium and copper are both used in everyday life because of their properties. (a) Give one use of aluminium and the property that makes it suitable. [2] (b) Give one use of copper and the property that makes it suitable. [2]",
             marks: 4,
             modelAnswer:
-              "(a) Aluminium: used for aircraft bodies because of its low density (lightweight) — or drink cans / overhead cables (low density and good conductor) / window frames (corrosion resistant). \n(b) Copper: used for electrical wiring because it is an excellent electrical conductor — or saucepan bases (good thermal conductor) / water pipes (malleable and does not react with water).",
+              "(a) Aluminium: used for aircraft bodies because of its low density — or drink cans / overhead cables (low density and good conductor) / window frames (corrosion resistant). \n(b) Copper: used for electrical wiring because it is an excellent electrical conductor — or saucepan bases (good thermal conductor) / water pipes (malleable and does not react with water).",
             markScheme: [
               "(a) Use of aluminium stated",
               "(a) Property correctly linked (low density / corrosion resistant / good conductor)",
@@ -2288,8 +2275,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             markScheme: [
               "(a) Chromium and nickel",
               "(b) Stainless steel resists corrosion / does not rust — suits cutlery (washed, hygienic)",
-              "(b) Ordinary steel is cheaper / stronger",
-              "(b) Car bodies can be painted / cost matters, so ordinary steel is used",
+              "(b) Ordinary steel: cheaper / strong / easily shaped into panels",
+              "(b) Painted / coated so that it does not rust, OR a second of: cheaper / strong / easily shaped",
             ],
             commonError: "Just saying 'stainless steel is better'. The answer must compare corrosion resistance with cost/strength to justify each choice.",
             guideRef: "Alloys, Uses of Metals, and Recycling",
@@ -2308,8 +2295,8 @@ Recycling metals uses far less energy than extracting them from ores. For alumin
             modelAnswer:
               "(a) Iron atoms are oxidised by losing electrons: Fe → Fe²⁺ + 2e⁻ (each iron atom loses two electrons to form an iron(II) ion). \n(b) Dissolved salt makes the water a better electrical conductor (a stronger electrolyte). Rusting is an electrochemical process involving the flow of ions and electrons, so improving the conductivity of the water speeds up the electron transfer and therefore the rate of rusting, even though the salt itself is not used up.",
             markScheme: [
-              "(a) Fe → Fe²⁺ + 2e⁻ / iron loses electrons",
-              "(a) Oxidation = loss of electrons (allow this for the second mark)",
+              "(a) Iron loses / atoms lose electrons",
+              "(a) Two electrons each, forming Fe²⁺ ions / Fe → Fe²⁺ + 2e⁻ (a correct half-equation alone scores both marks)",
               "(b) Salt water is a better conductor / stronger electrolyte",
               "(b) Rusting is electrochemical, so faster ion/electron flow speeds it up",
             ],

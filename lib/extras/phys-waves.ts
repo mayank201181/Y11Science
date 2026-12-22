@@ -3,7 +3,7 @@ import type { TopicExtras } from "../types";
 export const extras: TopicExtras = {
   topicId: "phys-waves",
   hook:
-    "Every time you see your own face in a mirror, use a microwave, or hear music across a room, you are witnessing waves — disturbances that move energy from place to place without moving matter. Waves literally built the universe as we know it, from the cosmic microwave background to the light reaching your eyes right now.",
+    "Every time you see your own face in a mirror, use a microwave, or hear music across a room, you are witnessing waves — disturbances that move energy from place to place without moving matter. Almost everything we know about the universe reaches us as waves, from the cosmic microwave background to the light reaching your eyes right now.",
   didYouKnow: [
     "Light travels at approximately 300,000 km/s in a vacuum — so fast that it circles the Earth about 7.5 times in one second, yet it still takes about 8 minutes to reach us from the Sun.",
     "All waves obey v = fλ (wave speed = frequency × wavelength). Doubling the frequency of a wave halves its wavelength, but its speed in the same medium stays the same.",
@@ -25,7 +25,7 @@ export const extras: TopicExtras = {
       steps: [
         "Stretch the Slinky along the floor to about 3–4 metres between you and a friend — measure this distance.",
         "For transverse waves: flick one end sharply sideways and watch a single pulse travel to your friend and back.",
-        "Record the journey in slow-motion video, then count the seconds for the pulse to travel the full length once.",
+        "Record the journey in slow-motion video, then find the real time for the pulse to travel the full length once: divide the playback time by the slow-motion factor (e.g. by 8 if the video plays 8 times slower).",
         "Calculate wave speed: divide the length of the Slinky by the time taken (v = distance / time).",
         "For longitudinal waves: push and pull the end repeatedly along its length to create compressions and rarefactions, and observe the difference in how the pulse looks.",
         "Try changing the tension by stretching further — observe whether the pulse travels faster.",
@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
     {
       title: "Ripple Tank Simulation with a Bowl of Water",
       materials: [
-        "A large, flat-bottomed baking tray or roasting tin",
+        "A large, flat-bottomed clear glass or clear plastic tray (the light must shine through it, so a metal tray or tin will not work)",
         "Water",
         "A pencil or finger",
         "A torch or phone torch",
@@ -46,7 +46,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Fill the tray with water to a depth of about 1 cm.",
-        "Place it on top of the white paper and shine the torch down through the water.",
+        "Stand it about 20 cm above the white paper (e.g. on two equal stacks of books) and shine the torch down through the water.",
         "Watch the shadow pattern on the paper — bright lines show wave crests, dark lines show troughs.",
         "Dip a finger or pencil tip into the centre once, then observe circular wave ripples radiating outward.",
         "Dip two pencil tips simultaneously side by side (about 3 cm apart) and watch for an interference pattern where the waves from each source cross.",

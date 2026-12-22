@@ -21,7 +21,7 @@ export const physNuclear: Topic = {
       diagrams: [
         {
           caption: "Rutherford scattering experiment — most particles pass through; a few are deflected",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Rutherford alpha-particle scattering diagram showing gold foil, nucleus and particle paths">\n  <!-- Gold foil -->\n  <rect x="148" y="20" width="8" height="160" fill="#fbbf24" opacity="0.5" rx="2"/>\n  <text x="160" y="105" font-size="9" fill="#fbbf24" font-family="sans-serif">Gold foil</text>\n  <!-- Nucleus -->\n  <circle cx="152" cy="100" r="5" fill="#fb7185"/>\n  <text x="162" y="90" font-size="9" fill="#fb7185" font-family="sans-serif">Nucleus</text>\n  <!-- Straight-through paths -->\n  <line x1="20" y1="60" x2="290" y2="60" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>\n  <line x1="20" y1="80" x2="290" y2="80" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>\n  <line x1="20" y1="120" x2="290" y2="120" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>\n  <line x1="20" y1="140" x2="290" y2="140" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>\n  <!-- Small deflection path -->\n  <polyline points="20,100 148,100 200,115 290,130" stroke="#34d399" stroke-width="1.5" fill="none" stroke-dasharray="4 2"/>\n  <!-- Large deflection path -->\n  <polyline points="20,98 148,100 130,60 80,30" stroke="#fbbf24" stroke-width="2" fill="none"/>\n  <!-- Back-scatter path -->\n  <polyline points="20,102 148,100 100,100 30,102" stroke="#fb7185" stroke-width="2" fill="none"/>\n  <!-- Source label -->\n  <text x="5" y="105" font-size="9" fill="#b7bce0" font-family="sans-serif">alpha source</text>\n  <!-- Legend -->\n  <line x1="200" y1="170" x2="220" y2="170" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>\n  <text x="223" y="174" font-size="8" fill="#b7bce0" font-family="sans-serif">undeflected</text>\n  <line x1="200" y1="182" x2="220" y2="182" stroke="#fbbf24" stroke-width="2"/>\n  <text x="223" y="186" font-size="8" fill="#b7bce0" font-family="sans-serif">large deflection / back-scatter</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Alpha particles fired at gold foil, enlarged to show one nucleus. Those far from the nucleus go straight through, one passing near it is deflected slightly, one passing very close is deflected through more than 90 degrees, and one aimed straight at the nucleus bounces almost straight back."><rect x="148" y="18" width="8" height="146" fill="#fbbf24" opacity="0.4" rx="2"/><text x="152" y="13" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">Gold foil</text><rect x="4" y="76" width="34" height="40" rx="4" fill="#a78bfa" opacity="0.8"/><text x="21" y="94" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">Alpha</text><text x="21" y="105" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">source</text><line x1="44" y1="34" x2="300" y2="34" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/><polygon points="305.0,34.0 299.8,37.0 299.8,31.0" fill="#38bdf8"/><line x1="44" y1="54" x2="300" y2="54" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/><polygon points="305.0,54.0 299.8,57.0 299.8,51.0" fill="#38bdf8"/><line x1="44" y1="138" x2="300" y2="138" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/><polygon points="305.0,138.0 299.8,141.0 299.8,135.0" fill="#38bdf8"/><line x1="44" y1="155" x2="300" y2="155" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/><polygon points="305.0,155.0 299.8,158.0 299.8,152.0" fill="#38bdf8"/><path d="M 44 111 L 140 111 Q 156 111 172 113 L 294 128.2" stroke="#34d399" stroke-width="1.5" fill="none" stroke-dasharray="4 2"/><polygon points="300.0,129.0 294.5,131.3 295.2,125.4" fill="#34d399"/><path d="M 44 89 L 136 89 Q 146 88 141 79 L 111 27" stroke="#fbbf24" stroke-width="2" fill="none"/><polygon points="108.4,22.5 113.6,25.5 108.4,28.5" fill="#fbbf24"/><path d="M 44 95 L 141 95 Q 147 97.5 141 100 L 52 103" stroke="#fb7185" stroke-width="2" fill="none"/><polygon points="45.0,103.3 50.1,100.1 50.3,106.1" fill="#fb7185"/><circle cx="152" cy="95" r="4" fill="#fb7185"/><text x="163" y="92" font-size="9" fill="#fb7185" font-family="sans-serif">Nucleus (positive)</text><text x="163" y="102" font-size="7" fill="#b7bce0" font-family="sans-serif">(not to scale)</text><line x1="14" y1="177" x2="32" y2="177" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 2"/><text x="36" y="180" font-size="8" fill="#b7bce0" font-family="sans-serif">straight through (most)</text><line x1="14" y1="190" x2="32" y2="190" stroke="#34d399" stroke-width="2" stroke-dasharray="4 2"/><text x="36" y="193" font-size="8" fill="#b7bce0" font-family="sans-serif">small deflection</text><line x1="158" y1="177" x2="176" y2="177" stroke="#fbbf24" stroke-width="2"/><text x="180" y="180" font-size="8" fill="#b7bce0" font-family="sans-serif">large deflection (over 90°)</text><line x1="158" y1="190" x2="176" y2="190" stroke="#fb7185" stroke-width="2"/><text x="180" y="193" font-size="8" fill="#b7bce0" font-family="sans-serif">bounces back (about 180°)</text></svg>',
         },
       ],
       keyPoints: [
@@ -55,22 +55,22 @@ export const physNuclear: Topic = {
       ],
       strategies: ["Read A and Z directly from nuclide notation; compute N = A − Z."],
       thinkDeeper:
-        "Most elements have several stable isotopes. Carbon has two stable isotopes (¹²C and ¹³C) and one radioactive isotope (¹⁴C). Why might adding more neutrons beyond a certain point make the nucleus unstable? (Hint: think about the balance between the nuclear strong force, which is very short range, and the repulsive electrostatic force between protons.)",
+        "Many elements have more than one stable isotope. Carbon has two stable isotopes (¹²C and ¹³C) and one naturally occurring radioactive isotope (¹⁴C). Why might adding more neutrons beyond a certain point make the nucleus unstable? (Hint: compare the numbers of protons and neutrons in ¹⁴C before and after beta-minus decay, when a neutron turns into a proton.)",
     },
 
     // ── Section 3 ──────────────────────────────────────────────────────────
     {
       heading: "Types of Nuclear Radiation",
       body:
-        "Unstable nuclei emit **ionising radiation** as they decay towards stability. There are three main types:\n\n**Alpha (α) radiation**\n- Nature: a helium nucleus — 2 protons + 2 neutrons (⁴₂He)\n- Charge: +2\n- Relative mass: 4\n- Range in air: a few centimetres\n- Stopped by: a sheet of **paper** (or a few cm of air)\n- Ionising ability: **very high** (strips electrons from many atoms per unit path)\n- Deflection in fields: deflected (positive) — same direction as protons\n\n**Beta (β) radiation**\n- Nature: a fast-moving **electron** emitted from the nucleus when a neutron converts to a proton\n- Charge: −1\n- Relative mass: ~1/2000 (negligible)\n- Range in air: up to about 1 m\n- Stopped by: a few mm of **aluminium** (or similar metal)\n- Ionising ability: **moderate**\n- Deflection in fields: deflected (negative) — opposite direction to alpha\n\n**Gamma (γ) radiation**\n- Nature: **electromagnetic wave** (very high frequency/short wavelength photon)\n- Charge: 0\n- Relative mass: 0\n- Range in air: effectively unlimited (intensity follows inverse-square law)\n- Greatly reduced (never completely stopped) by: several cm of **lead** or several metres of **concrete**\n- Ionising ability: **low**\n- Not deflected by electric or magnetic fields (no charge)\n\n**Background radiation** is the low-level ionising radiation present everywhere from natural and artificial sources:\n- **Radon gas** (from rocks/soil) — largest contributor in most countries (~50%); a radioactive gas that seeps from the ground and collects in buildings\n- **Rocks and building materials** (e.g., granite) — contain uranium, thorium and their decay products\n- **Cosmic rays** — high-energy particles from space; higher at altitude/in aircraft\n- **Food and drink** — small amounts of potassium-40 and carbon-14 taken in by all living things\n- **Medical** — X-rays and radiotherapy (the largest artificial source)\n- **Nuclear power/weapons fallout** — a very small fraction\n\nMost background radiation is **natural** (radon, rocks, cosmic rays, food); only a small part is **artificial** (mainly medical). When measuring a source you must first record the **background count rate** with no source present, then **subtract** it from every reading to obtain the **corrected count rate** — the count due to the source alone.\n\n**Detecting radiation:**\n\n- **Geiger–Müller (GM) tube** connected to a counter or ratemeter. Radiation entering the tube ionises the low-pressure gas inside; the freed charges trigger a brief pulse of current that the counter registers as a 'count'. The **count rate** (counts per second or per minute) measures how much radiation is arriving. A GM tube is the standard way to measure activity in IGCSE experiments.\n- **Photographic film** darkens (fogs) when exposed to ionising radiation. The amount of darkening indicates the dose received, so film is used in the **film badges** worn by radiation workers to monitor their cumulative exposure.\n- A **cloud chamber** or **spark counter** can also reveal the tracks of ionising particles.\n\n**Activity** is the number of nuclear decays per second, measured in **becquerel (Bq)**, where 1 Bq = 1 decay per second. In the lab we usually measure the related **count rate** on a GM tube; like activity, the count rate halves every half-life.",
+        "Unstable nuclei emit **ionising radiation** as they decay towards stability. There are three main types:\n\n**Alpha (α) radiation**\n- Nature: a helium nucleus — 2 protons + 2 neutrons (⁴₂He)\n- Charge: +2\n- Relative mass: 4\n- Range in air: a few centimetres\n- Stopped by: a sheet of **paper** (or a few cm of air)\n- Ionising ability: **very high** (strips electrons from many atoms per unit path)\n- Deflection in fields: deflected (positive) — same direction as protons\n\n**Beta (β) radiation**\n- Nature: a fast-moving **electron** emitted from the nucleus when a neutron converts to a proton\n- Charge: −1\n- Relative mass: ~1/2000 (negligible)\n- Range in air: up to about 1 m\n- Stopped by: a few mm of **aluminium** (or similar metal)\n- Ionising ability: **moderate**\n- Deflection in fields: deflected (negative) — opposite direction to alpha\n\n**Gamma (γ) radiation**\n- Nature: **electromagnetic wave** (very high frequency/short wavelength photon)\n- Charge: 0\n- Relative mass: 0\n- Range in air: effectively unlimited (intensity follows inverse-square law)\n- Greatly reduced (never completely stopped) by: several cm of **lead** or several metres of **concrete**\n- Ionising ability: **low**\n- Not deflected by electric or magnetic fields (no charge)\n\n**Background radiation** is the low-level ionising radiation present everywhere from natural and artificial sources:\n- **Radon gas** (from rocks/soil) — largest contributor in most countries (~50%); a radioactive gas that seeps from the ground and collects in buildings\n- **Rocks and building materials** (e.g., granite) — contain uranium, thorium and their decay products\n- **Cosmic rays** — high-energy particles from space; higher at altitude/in aircraft\n- **Food and drink** — small amounts of potassium-40 and carbon-14 taken in by all living things\n- **Medical** — X-rays and radiotherapy (the largest artificial source)\n- **Nuclear power/weapons fallout** — a very small fraction\n\nMost background radiation is **natural** (radon, rocks, cosmic rays, food); only a small part is **artificial** (mainly medical). When measuring a source you must first record the **background count rate** with no source present, then **subtract** it from every reading to obtain the **corrected count rate** — the count due to the source alone.\n\n**Detecting radiation:**\n\n- **Geiger–Müller (GM) tube** connected to a counter or ratemeter. Radiation entering the tube ionises the low-pressure gas inside; the freed charges trigger a brief pulse of current that the counter registers as a 'count'. The **count rate** (counts per second or per minute) measures how much radiation is arriving. A GM tube is the standard way to measure count rate in IGCSE experiments.\n- **Photographic film** darkens (fogs) when exposed to ionising radiation. The amount of darkening indicates the dose received, so film is used in the **film badges** worn by radiation workers to monitor their cumulative exposure.\n- A **cloud chamber** shows the tracks of ionising particles; a **spark counter** gives sparks when alpha radiation ionises the air inside it.\n\n**Activity** is the number of nuclear decays per second, measured in **becquerel (Bq)**, where 1 Bq = 1 decay per second. In the lab we usually measure the related **count rate** on a GM tube; like activity, the **corrected** count rate halves every half-life.",
       diagrams: [
         {
           caption: "Penetrating power of alpha, beta and gamma radiation through different materials",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Penetrating power diagram showing alpha stopped by paper, beta by aluminium, gamma partially absorbed by lead">\n  <!-- Source -->\n  <rect x="10" y="80" width="30" height="40" rx="4" fill="#a78bfa" opacity="0.8"/>\n  <text x="25" y="104" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">Source</text>\n  <!-- Paper barrier -->\n  <rect x="60" y="30" width="6" height="140" fill="#fbbf24" opacity="0.7" rx="1"/>\n  <text x="63" y="22" text-anchor="middle" font-size="8" fill="#fbbf24" font-family="sans-serif">Paper</text>\n  <!-- Aluminium barrier -->\n  <rect x="120" y="30" width="12" height="140" fill="#38bdf8" opacity="0.6" rx="1"/>\n  <text x="126" y="22" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Aluminium</text>\n  <!-- Lead barrier -->\n  <rect x="200" y="30" width="24" height="140" fill="#fb7185" opacity="0.5" rx="1"/>\n  <text x="212" y="22" text-anchor="middle" font-size="8" fill="#fb7185" font-family="sans-serif">Lead</text>\n  <!-- Alpha path — stopped at paper -->\n  <line x1="40" y1="90" x2="60" y2="90" stroke="#fbbf24" stroke-width="2"/>\n  <text x="43" y="85" font-size="8" fill="#fbbf24" font-family="sans-serif">alpha</text>\n  <circle cx="62" cy="90" r="3" fill="#fbbf24"/>\n  <!-- Beta path — stopped at aluminium -->\n  <line x1="40" y1="100" x2="66" y2="100" stroke="#34d399" stroke-width="2"/>\n  <line x1="66" y1="100" x2="120" y2="100" stroke="#34d399" stroke-width="2"/>\n  <text x="43" y="115" font-size="8" fill="#34d399" font-family="sans-serif">beta</text>\n  <circle cx="122" cy="100" r="3" fill="#34d399"/>\n  <!-- Gamma path — attenuated through all, exits reduced -->\n  <line x1="40" y1="110" x2="66" y2="110" stroke="#a78bfa" stroke-width="2"/>\n  <line x1="66" y1="110" x2="132" y2="110" stroke="#a78bfa" stroke-width="2"/>\n  <line x1="132" y1="110" x2="224" y2="110" stroke="#a78bfa" stroke-width="2"/>\n  <line x1="224" y1="110" x2="300" y2="110" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 2"/>\n  <text x="43" y="125" font-size="8" fill="#a78bfa" font-family="sans-serif">gamma</text>\n  <text x="255" y="106" font-size="8" fill="#a78bfa" font-family="sans-serif">reduced</text>\n  <!-- Labels bottom -->\n  <text x="63" y="185" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">stops alpha</text>\n  <text x="126" y="185" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">stops beta</text>\n  <text x="212" y="185" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">reduces gamma</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Penetrating power diagram showing alpha stopped by paper, beta by aluminium, gamma partially absorbed by lead">\n  <!-- Source -->\n  <rect x="10" y="80" width="30" height="40" rx="4" fill="#a78bfa" opacity="0.8"/>\n  <text x="25" y="104" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">Source</text>\n  <!-- Paper barrier -->\n  <rect x="60" y="30" width="6" height="140" fill="#fbbf24" opacity="0.7" rx="1"/>\n  <text x="63" y="22" text-anchor="middle" font-size="8" fill="#fbbf24" font-family="sans-serif">Paper</text>\n  <!-- Aluminium barrier -->\n  <rect x="120" y="30" width="12" height="140" fill="#38bdf8" opacity="0.6" rx="1"/>\n  <text x="126" y="22" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Aluminium</text>\n  <!-- Lead barrier -->\n  <rect x="200" y="30" width="24" height="140" fill="#fb7185" opacity="0.5" rx="1"/>\n  <text x="212" y="22" text-anchor="middle" font-size="8" fill="#fb7185" font-family="sans-serif">Lead</text>\n  <!-- Alpha path — stopped at paper -->\n  <line x1="40" y1="90" x2="60" y2="90" stroke="#fbbf24" stroke-width="2"/>\n  <text x="50" y="85" text-anchor="middle" font-size="7.5" fill="#fbbf24" font-family="sans-serif">alpha</text>\n  <circle cx="62" cy="90" r="3" fill="#fbbf24"/>\n  <!-- Beta path — stopped at aluminium -->\n  <line x1="40" y1="100" x2="66" y2="100" stroke="#34d399" stroke-width="2"/>\n  <line x1="66" y1="100" x2="120" y2="100" stroke="#34d399" stroke-width="2"/>\n  <text x="86" y="96" font-size="8" fill="#34d399" font-family="sans-serif">beta</text>\n  <circle cx="122" cy="100" r="3" fill="#34d399"/>\n  <!-- Gamma path — attenuated through all, exits reduced -->\n  <line x1="40" y1="110" x2="66" y2="110" stroke="#a78bfa" stroke-width="2"/>\n  <line x1="66" y1="110" x2="132" y2="110" stroke="#a78bfa" stroke-width="2"/>\n  <line x1="132" y1="110" x2="224" y2="110" stroke="#a78bfa" stroke-width="2"/>\n  <line x1="224" y1="110" x2="300" y2="110" stroke="#a78bfa" stroke-width="1" stroke-dasharray="4 2"/>\n  <text x="154" y="106" font-size="8" fill="#a78bfa" font-family="sans-serif">gamma</text>\n  <text x="255" y="106" font-size="8" fill="#a78bfa" font-family="sans-serif">reduced</text>\n  <!-- Labels bottom -->\n  <text x="63" y="185" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">stops alpha</text>\n  <text x="126" y="185" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">stops beta</text>\n  <text x="212" y="185" text-anchor="middle" font-size="7" fill="#b7bce0" font-family="sans-serif">reduces gamma</text>\n</svg>',
         },
         {
           caption: "Deflection of alpha and beta in a magnetic field (gamma undeflected)",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram showing alpha particles deflecting upward and beta particles deflecting downward in a magnetic field, gamma going straight">\n  <!-- Field region label -->\n  <rect x="100" y="10" width="120" height="180" fill="#38bdf8" opacity="0.07" rx="4"/>\n  <text x="160" y="25" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">Magnetic field (into page)</text>\n  <!-- Source -->\n  <rect x="60" y="90" width="30" height="30" rx="4" fill="#a78bfa" opacity="0.8"/>\n  <text x="75" y="108" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">Source</text>\n  <!-- Alpha path curves upward -->\n  <path d="M 90 105 Q 160 80 220 55" stroke="#fbbf24" stroke-width="2" fill="none"/>\n  <text x="230" y="52" font-size="9" fill="#fbbf24" font-family="sans-serif">alpha (+2)</text>\n  <!-- Beta path curves downward -->\n  <path d="M 90 105 Q 160 125 220 150" stroke="#34d399" stroke-width="2" fill="none"/>\n  <text x="230" y="154" font-size="9" fill="#34d399" font-family="sans-serif">beta (-1)</text>\n  <!-- Gamma straight -->\n  <line x1="90" y1="105" x2="270" y2="105" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 3"/>\n  <text x="272" y="109" font-size="9" fill="#a78bfa" font-family="sans-serif">gamma (0)</text>\n  <!-- x symbols for field into page -->\n  <text x="115" y="50" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="145" y="50" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="175" y="50" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="205" y="50" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="115" y="75" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="145" y="75" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="175" y="75" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n  <text x="205" y="75" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Alpha, beta and gamma radiation entering a magnetic field directed into the page. Alpha bends slightly upward, beta bends much more sharply downward, and gamma goes straight on."><rect x="100" y="10" width="120" height="182" fill="#38bdf8" opacity="0.07" rx="4"/><text x="160" y="25" text-anchor="middle" font-size="9" fill="#38bdf8" font-family="sans-serif">Magnetic field (into page)</text><rect x="54" y="90" width="36" height="30" rx="4" fill="#a78bfa" opacity="0.8"/><text x="72" y="108" text-anchor="middle" font-size="9" fill="#eef0ff" font-family="sans-serif">Source</text><text x="118" y="48" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="148" y="48" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="178" y="48" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="208" y="48" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="118" y="72" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="148" y="72" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="178" y="72" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="208" y="72" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="118" y="138" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="148" y="138" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="208" y="138" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="118" y="166" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="148" y="166" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><text x="208" y="166" text-anchor="middle" font-size="12" fill="#38bdf8" opacity="0.5" font-family="sans-serif">x</text><path d="M 90 105 L 100 105 Q 162 105 218 86" stroke="#fbbf24" stroke-width="2" fill="none"/><polygon points="224.0,84.0 220.0,88.5 218.1,82.8" fill="#fbbf24"/><text x="230" y="84" font-size="9" fill="#fbbf24" font-family="sans-serif">alpha (+2)</text><path d="M 90 105 L 100 105 A 80 80 0 0 1 180 184" stroke="#34d399" stroke-width="2" fill="none"/><polygon points="180.0,191.0 177.0,185.8 183.0,185.8" fill="#34d399"/><text x="172" y="187" text-anchor="end" font-size="9" fill="#34d399" font-family="sans-serif">beta (−1)</text><line x1="90" y1="105" x2="262" y2="105" stroke="#a78bfa" stroke-width="2" stroke-dasharray="5 3"/><polygon points="268.0,105.0 262.8,108.0 262.8,102.0" fill="#a78bfa"/><text x="272" y="108" font-size="9" fill="#a78bfa" font-family="sans-serif">gamma (0)</text></svg>',
         },
       ],
       keyPoints: [
@@ -107,7 +107,7 @@ export const physNuclear: Topic = {
       ],
       discovery: {
         problem:
-          "A nucleus of bismuth-214 (²¹⁴₈₃Bi) emits an alpha particle. Without looking anything up, determine the nucleon number, proton number and element symbol of the daughter nucleus.",
+          "A nucleus of bismuth-214 (²¹⁴₈₃Bi) emits an alpha particle. Using a periodic table only to find the symbol, determine the nucleon number, proton number and element symbol of the daughter nucleus.",
         idea:
           "Subtract the alpha (A=4, Z=2): new A = 214 − 4 = 210, new Z = 83 − 2 = 81. Element with Z=81 is thallium (Tl). So the daughter is ²¹⁰₈₁Tl. Check: 214 = 210 + 4 ✓; 83 = 81 + 2 ✓.",
       },
@@ -146,7 +146,7 @@ export const physNuclear: Topic = {
     {
       heading: "Uses, Dangers and Safety of Radioactivity",
       body:
-        "**Uses of radioactivity:**\n\n- **Medical tracers:** A gamma-emitting isotope (e.g., technetium-99m) is injected. Because it passes through tissue, a gamma camera outside the body can image organ function. The isotope must have a short half-life (hours) so radiation dose is minimised.\n- **Cancer treatment (radiotherapy):** A focused beam of gamma radiation (or beta emitters placed near the tumour) kills cancerous cells. Healthy tissue is protected by rotating the beam or directing it precisely.\n- **Sterilisation of medical equipment:** Gamma radiation kills bacteria and viruses without heating fragile instruments.\n- **Smoke detectors:** A small amount of americium-241 (alpha emitter) ionises air between two electrodes, creating a small current. Smoke particles disrupt the current, triggering the alarm. Alpha is used because it is safely absorbed by the detector casing and does not escape.\n- **Carbon dating:** Living organisms absorb carbon-14 (¹⁴C, t½ ≈ 5 700 yr) through photosynthesis and food. On death, uptake stops and ¹⁴C decays. Measuring the remaining ¹⁴C/¹²C ratio gives the age. Reliable up to ≈50 000 years.\n- **Rock dating (potassium-argon, uranium-lead):** Very long half-life isotopes (e.g., ²³⁸U, t½ = 4.5 × 10⁹ yr) allow the age of rocks to be determined over geological timescales.\n- **Thickness monitoring in industry:** Beta emitters are placed on one side of a metal sheet; detectors on the other. If count rate drops, the sheet is too thick; if it rises, too thin. The production line adjusts automatically.\n\n**Dangers of ionising radiation:**\n- Radiation can **ionise atoms in living cells**, damaging DNA.\n- At high doses: **radiation sickness**, cell death, organ failure, increased cancer risk.\n- **Alpha** is most dangerous if the source is **inside the body** (inhaled radon or ingested); **gamma** is most penetrating and dangerous externally.\n- Long-term low-dose exposure increases the **risk of cancer** and genetic mutation.\n\n**Safety precautions:**\n- Keep sources in **lead-lined containers** when not in use.\n- Use **long-handled tongs** (never hold sources directly).\n- **Minimise time** of exposure; **maximise distance** from source (intensity ∝ 1/d²).\n- Wear **film badges** or dosimeters to monitor cumulative dose.\n- Radioactive waste must be safely **stored or buried** in approved facilities.\n\n**Nuclear fission:** A heavy nucleus (e.g., ²³⁵U) absorbs a slow neutron, becomes unstable and **splits** into two smaller 'daughter' nuclei, releasing **2 or 3 fast neutrons** and a large amount of energy. A typical equation is:\n\n`²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n`\n\n(Check: A: 235 + 1 = 141 + 92 + 3 ✓; Z: 92 + 0 = 56 + 36 + 0 ✓.) The energy released comes from the loss of mass (E = mc²) and appears as kinetic energy of the fragments, which heats the reactor.\n\n**Chain reaction:** each released neutron can be absorbed by another ²³⁵U nucleus, causing further fissions. If on average more than one neutron from each fission goes on to cause another, the reaction grows rapidly. A **nuclear bomb** uses an uncontrolled chain reaction.\n\n**Nuclear reactor outline (controlled fission):**\n- **Fuel rods** of enriched uranium-235 (or plutonium-239) undergo fission.\n- A **moderator** (e.g. water or graphite) **slows** the fast neutrons so they are more readily absorbed and keep the chain reaction going.\n- **Control rods** (e.g. boron or cadmium) **absorb** surplus neutrons; lowering them slows the reaction, raising them speeds it up — keeping the rate steady (about one neutron per fission continuing).\n- A **coolant** carries away the heat, which boils water to steam; the steam turns a **turbine** and **generator** to produce electricity.\n- Thick **concrete shielding** absorbs the escaping radiation to protect workers.\n\n**Nuclear fusion in stars:** In the cores of stars, light nuclei **join** to form a heavier nucleus, releasing enormous energy (E = mc²). In the Sun, hydrogen nuclei fuse in stages to form helium; a representative fusion reaction is:\n\n`²₁H + ³₁H → ⁴₂He + ¹₀n`\n\n(deuterium + tritium → helium-4 + a neutron). Fusion requires **extremely high temperatures (>10⁷ K)** and pressures so the positively charged nuclei move fast enough to overcome their electrostatic repulsion and get close enough to fuse. Fusion (light nuclei joining) and fission (heavy nuclei splitting) both release energy because the products have **less mass** than the starting nuclei; the 'lost' mass becomes energy via E = mc².",
+        "**Uses of radioactivity:**\n\n- **Medical tracers:** A gamma-emitting isotope (e.g., technetium-99m) is injected. Because it passes through tissue, a gamma camera outside the body can image organ function. The isotope must have a short half-life (hours) so radiation dose is minimised.\n- **Cancer treatment (radiotherapy):** A focused beam of gamma radiation (or beta emitters placed near the tumour) kills cancerous cells. Healthy tissue is protected by rotating the beam or directing it precisely.\n- **Sterilisation of medical equipment:** Gamma radiation kills bacteria and viruses without heating fragile instruments.\n- **Smoke detectors:** A small amount of americium-241 (alpha emitter) ionises air between two electrodes, creating a small current. Smoke particles disrupt the current, triggering the alarm. Alpha is used because it is strongly ionising and is easily absorbed by smoke; it is also stopped by the detector casing, so it does not escape.\n- **Carbon dating:** Living organisms absorb carbon-14 (¹⁴C, t½ ≈ 5 700 yr) through photosynthesis and food. On death, uptake stops and ¹⁴C decays. Measuring the remaining ¹⁴C/¹²C ratio gives the age. Reliable up to ≈50 000 years.\n- **Rock dating (potassium-argon, uranium-lead):** Very long half-life isotopes (e.g., ²³⁸U, t½ = 4.5 × 10⁹ yr) allow the age of rocks to be determined over geological timescales.\n- **Thickness monitoring in industry:** Beta emitters are placed on one side of a thin sheet (such as paper or metal foil); detectors on the other. If count rate drops, the sheet is too thick; if it rises, too thin. The production line adjusts automatically.\n\n**Dangers of ionising radiation:**\n- Radiation can **ionise atoms in living cells**, damaging DNA.\n- At high doses: **radiation sickness**, cell death, organ failure, increased cancer risk.\n- **Alpha** is most dangerous if the source is **inside the body** (inhaled radon or ingested); **gamma** is most penetrating and dangerous externally.\n- Long-term low-dose exposure increases the **risk of cancer** and genetic mutation.\n\n**Safety precautions:**\n- Keep sources in **lead-lined containers** when not in use.\n- Use **long-handled tongs** (never hold sources directly).\n- **Minimise time** of exposure; **maximise distance** from source (intensity ∝ 1/d²).\n- Wear **film badges** or dosimeters to monitor cumulative dose.\n- Radioactive waste must be safely **stored or buried** in approved facilities.\n\n**Nuclear fission:** A heavy nucleus (e.g., ²³⁵U) absorbs a slow neutron, becomes unstable and **splits** into two smaller 'daughter' nuclei, releasing **2 or 3 fast neutrons** and a large amount of energy. A typical equation is:\n\n`²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n`\n\n(Check: A: 235 + 1 = 141 + 92 + 3 ✓; Z: 92 + 0 = 56 + 36 + 0 ✓.) The energy released comes from the loss of mass (E = mc²) and appears as kinetic energy of the fragments, which heats the reactor.\n\n**Chain reaction:** each released neutron can be absorbed by another ²³⁵U nucleus, causing further fissions. If on average more than one neutron from each fission goes on to cause another, the reaction grows rapidly. A **nuclear bomb** uses an uncontrolled chain reaction.\n\n**Nuclear reactor outline (controlled fission):**\n- **Fuel rods** contain uranium enriched in uranium-235 (or plutonium-239), and these nuclei undergo fission.\n- A **moderator** (e.g. water or graphite) **slows** the fast neutrons so they are more readily absorbed and keep the chain reaction going.\n- **Control rods** (e.g. boron or cadmium) **absorb** surplus neutrons; lowering them slows the reaction, raising them speeds it up — keeping the rate steady (about one neutron per fission continuing).\n- A **coolant** carries away the heat, which boils water to steam; the steam turns a **turbine** and **generator** to produce electricity.\n- Thick **concrete shielding** absorbs the escaping radiation to protect workers.\n\n**Nuclear fusion in stars:** In the cores of stars, light nuclei **join** to form a heavier nucleus, releasing enormous energy (E = mc²). In the Sun, hydrogen nuclei fuse in stages to form helium. A simple fusion equation to practise balancing, the one used in experimental fusion reactors on Earth, is:\n\n`²₁H + ³₁H → ⁴₂He + ¹₀n`\n\n(deuterium + tritium → helium-4 + a neutron). Fusion requires **extremely high temperatures (>10⁷ K)** and pressures so the positively charged nuclei move fast enough to overcome their electrostatic repulsion and get close enough to fuse. Fusion (light nuclei joining) and fission (heavy nuclei splitting) both release energy because the products have **less mass** than the starting nuclei; the 'lost' mass becomes energy via E = mc².",
       keyPoints: [
         "Gamma emitters (short t½) are used as medical tracers; beta emitters and gamma for radiotherapy.",
         "Alpha emitters in smoke detectors are safe because alpha cannot penetrate the casing.",
@@ -160,10 +160,10 @@ export const physNuclear: Topic = {
         "Match the half-life to the job: short t½ for medical tracers (low dose), very long t½ for dating rocks.",
       ],
       thinkDeeper:
-        "Why must a medical tracer have a short half-life but not too short? If t½ is too long, the patient receives an unnecessarily high cumulative dose. If t½ is too short, the isotope decays before imaging is complete. Technetium-99m (t½ = 6 hours) is ideal: it lasts long enough for a scan session but decays to near-zero within a day.",
+        "Why must a medical tracer have a short half-life but not too short? If t½ is too long, the patient receives an unnecessarily high cumulative dose. If t½ is too short, the isotope decays before imaging is complete. Technetium-99m (t½ = 6 hours) is ideal: it lasts long enough for a scan session but falls to about 1/16 of its starting activity within a day.",
     },
     {
-      heading: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+      heading: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
       discovery: {
         problem: "A crate of plastic surgical syringes is blasted with fierce gamma rays from cobalt-60 to kill bacteria — yet nurses immediately pick up and use the syringes with bare hands! Why aren't the syringes radioactive?",
         idea: "Shining gamma rays through sealed syringes is **irradiation** — energy passes through and kills microbes without leaving any radioactive atoms behind, just like switching off a torch leaves no light in a room! **Contamination** only happens if actual unstable radioactive atoms get onto or inside an object."
@@ -176,7 +176,7 @@ export const physNuclear: Topic = {
   - *Key fact:* Much harder to stop — the person continues being irradiated from within until the isotope **decays away** (short half-life helps) or is **excreted**.
   - *External vs Internal hazard:* **Alpha (α)** is relatively harmless outside the body (stopped by dead skin) but **extremely dangerous if inhaled/swallowed (internal contamination)** because it is intensely ionising inside soft tissue. **Gamma (γ)** is the main external irradiation hazard because it penetrates deep into the body.
 
-**2. Choosing Isotopes for Tracers vs Radiotherapy (Edexcel 7.13–7.14)**
+**2. Choosing Isotopes for Tracers vs Radiotherapy (Edexcel 7.14)**
 - **Medical tracers** (injected/swallowed to image organs with an external gamma camera): must emit **gamma (γ)** (passes out of the body to the detector and is weakly ionising, **never alpha**) with a **short half-life** (hours, e.g. Technetium-99m ~6 h — long enough to scan, decays quickly to minimise patient dose).
 - **Radiotherapy** (destroying cancerous tumours): multiple external **gamma beams** rotated around the patient intersect on the tumour, giving a lethal dose to cancer cells while sparing healthy surrounding tissue.`,
       keyPoints: [
@@ -184,7 +184,7 @@ export const physNuclear: Topic = {
         "Contamination = radioactive atoms get onto or inside an object/body; continues emitting radiation until decayed or excreted.",
         "Medical tracers require a gamma emitter (escapes body, low ionisation) with a short half-life (hours) to minimise patient dose."
       ],
-      whyItWorks: "Gamma rays are high-energy electromagnetic waves, not unstable nuclei. Absorbing a gamma photon ionises electrons in bacterial DNA (killing microbes on a scalpel), it does not turn stable carbon or steel nuclei unstable.",
+      whyItWorks: "Gamma rays are high-energy electromagnetic waves, not unstable nuclei. Absorbing a gamma photon ionises atoms in bacterial DNA by knocking electrons out (killing microbes on a scalpel); it does not turn stable carbon or iron nuclei unstable.",
       strategies: ["In compare questions, always write TWO sentences: define irradiation (exposure, object NOT radioactive) AND define contamination (radioactive atoms on/in object, stays hazardous)."]
     }
   ],
@@ -255,7 +255,7 @@ export const physNuclear: Topic = {
       },
       {
         front: "Why is americium-241 (an alpha emitter) used in smoke detectors rather than a gamma emitter?",
-        back: "Alpha cannot penetrate the casing of the detector, so it poses no external radiation hazard. Gamma would be far too penetrating and dangerous to the user.",
+        back: "Alpha is strongly ionising, so it makes enough ions in the air gap to carry a small current, and smoke easily absorbs it. It cannot penetrate the casing, so it is no hazard outside. Gamma is only weakly ionising, would pass straight through smoke and would escape through the casing.",
       },
       {
         front: "State two safety precautions when handling radioactive sources.",
@@ -463,7 +463,7 @@ export const physNuclear: Topic = {
         ],
         answerIndex: 1,
         explanation: "Irradiation exposes an object without transferring radioactive atoms; contamination deposits unstable nuclei on/in the body. An injected tracer must be gamma (penetrates out to the camera, low ionisation) with a short half-life (~hours) so patient dose drops quickly.",
-        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.13–7.16)",
+        guideRef: "Contamination vs Irradiation & Medical Applications (Edexcel 7.14–7.16)",
         difficulty: "core"
       }
   ],
@@ -502,15 +502,7 @@ export const physNuclear: Topic = {
         marks: 5,
         modelAnswer:
           "(a) ⁹⁰₃₈Sr → ⁹⁰₃₉Y + ⁰₋₁e\n\nCheck: A: 90 = 90 + 0 ✓; Z: 38 = 39 + (−1) ✓. Daughter nucleus is yttrium-90 (Y, Z = 39).\n\n(b) Number of half-lives n = 86.4 ÷ 28.8 = 3.\nFraction remaining = (1/2)³ = 1/8.\nNumber remaining = 2.0 × 10¹² × (1/8) = 2.5 × 10¹¹ atoms.",
-        markScheme: [
-          "(a) correct daughter symbol Y / yttrium",
-          "(a) correct A = 90 for daughter",
-          "(a) correct Z = 39 for daughter",
-          "(a) ⁰₋₁e written correctly for beta particle",
-          "(b) n = 86.4 / 28.8 = 3 half-lives",
-          "(b) fraction = (1/2)³ = 1/8",
-          "(b) N = 2.0 × 10¹² / 8 = 2.5 × 10¹¹ atoms (allow 2–3 sig figs)",
-        ],
+        markScheme: ["(a) daughter is yttrium-90: symbol Y with A = 90","(a) daughter has Z = 39","(a) beta particle written as ⁰₋₁e (or ⁰₋₁β)","(b) n = 86.4 / 28.8 = 3 half-lives, so halve three times / fraction remaining = (1/2)³ = 1/8","(b) N = 2.0 × 10¹² / 8 = 2.5 × 10¹¹ atoms (this answer alone also earns the mark above)"],
         commonError:
           "In part (a), students often write the daughter nucleus as ⁹⁰₃₈Sr (no change) — forgetting that Z increases by 1 in beta decay, giving a different element.",
         difficulty: "core",
@@ -545,7 +537,7 @@ export const physNuclear: Topic = {
       {
         id: "phys-nuclear-qa-q03",
         question:
-          "Compare alpha, beta and gamma radiation under the following headings: nature, relative charge, penetrating power (which material stops each), and ionising ability. Arrange your answer in a table or clearly structured paragraphs. [6 marks]",
+          "Compare alpha, beta and gamma radiation under the following headings: nature, relative charge, penetrating power (which material stops or greatly reduces each), and ionising ability. Arrange your answer in a table or clearly structured paragraphs. [6 marks]",
         marks: 6,
         modelAnswer:
           "Alpha (α): Nature — helium nucleus (2 protons + 2 neutrons); Charge — +2; Penetrating power — stopped by a thin sheet of paper or a few cm of air; Ionising ability — very high (most ionising).\n\nBeta (β): Nature — fast electron emitted from the nucleus; Charge — −1; Penetrating power — stopped by a few mm of aluminium; Ionising ability — moderate.\n\nGamma (γ): Nature — electromagnetic wave / high-frequency photon; Charge — 0; Penetrating power — only reduced (not fully stopped) by several cm of lead or metres of concrete; Ionising ability — low (least ionising).",
@@ -554,7 +546,7 @@ export const physNuclear: Topic = {
           "beta: (fast) electron / emitted from nucleus",
           "gamma: electromagnetic radiation / EM wave / photon",
           "charges: alpha +2, beta -1, gamma 0 (all three correct for 1 mark)",
-          "penetration: alpha — paper; beta — aluminium; gamma — lead (all three for 1 mark)",
+          "penetration: alpha — paper; beta — aluminium; gamma — thick lead or concrete (all three for 1 mark)",
           "ionising: alpha highest / most; gamma lowest / least (both correct for 1 mark)",
         ],
         commonError:
@@ -1240,10 +1232,10 @@ export const physNuclear: Topic = {
             modelAnswer:
               "An atom has a tiny, dense central nucleus containing protons and neutrons. Protons have a relative charge of +1 and neutrons have a relative charge of 0 (they are neutral). Electrons, which have a relative charge of -1, orbit the nucleus at a relatively large distance. Most of the atom is empty space, and almost all of its mass is concentrated in the nucleus.",
             markScheme: [
-              "nucleus is central, tiny and dense / contains most of the mass",
-              "nucleus contains protons (+1) and neutrons (0/neutral)",
+              "protons: relative charge +1, in the nucleus",
+              "neutrons: relative charge 0 (neutral), in the nucleus",
               "electrons (-1) orbit / surround the nucleus",
-              "most of the atom is empty space",
+              "any one feature: nucleus is tiny / dense / central / contains most of the mass / most of the atom is empty space",
             ],
             commonError:
               "Some students place electrons inside the nucleus or give the neutron a charge. Neutrons are neutral and electrons orbit outside the nucleus.",
@@ -1354,7 +1346,7 @@ export const physNuclear: Topic = {
             markScheme: [
               "(a) number of half-lives n = 12 / 3 = 4",
               "(a) count rate = 1280 / 16 = 80 counts/min",
-              "(b) fraction = (1/2) to power 4",
+              "(b) four halvings / (1/2) to power 4 / 1/16 given without working",
               "(b) fraction = 1/16",
             ],
             commonError:
@@ -1386,10 +1378,10 @@ export const physNuclear: Topic = {
             modelAnswer:
               "1. Use long-handled tongs to hold the source, increasing the distance from the body so the dose received is reduced. 2. Keep the time of handling as short as possible, so less radiation is received. 3. Point the source away from people and never towards the eyes, to avoid irradiating sensitive tissue. 4. Store the source in a lead-lined container when not in use, because lead absorbs the radiation and shields people nearby.",
             markScheme: [
-              "use tongs / maximise distance: dose decreases with distance",
-              "minimise time of exposure: less radiation received",
-              "point source away from people / body: avoid irradiating tissue",
-              "store in lead-lined box: lead shields / absorbs radiation",
+              "use tongs / maximise distance: dose decreases with distance (or another valid precaution with its reason)",
+              "minimise time of exposure: less radiation received (or another valid precaution with its reason)",
+              "point source away from people / body: avoid irradiating tissue (or another valid precaution with its reason)",
+              "store in lead-lined box: lead shields / absorbs radiation (or another valid precaution with its reason, e.g. wear gloves to avoid contamination)",
             ],
             commonError:
               "Some answers simply list precautions without explaining why each works. The question asks for a brief reason for each precaution.",
@@ -1433,7 +1425,7 @@ export const physNuclear: Topic = {
               "Step 1 (alpha decay): A falls by 4 to 218 minus 4 = 214; Z falls by 2 to 84 minus 2 = 82. The daughter has A 214, Z 82 (lead-214).\nStep 2 (beta-minus decay): A is unchanged at 214; Z increases by 1 to 82 plus 1 = 83. The final nuclide has nucleon number 214 and proton number 83 (bismuth-214).",
             markScheme: [
               "after alpha: A = 214 (218 minus 4)",
-              "after alpha: Z = 82 (84 minus 2)",
+              "after alpha: Z = 82 (84 minus 2), or shown in one step as 84 minus 2 plus 1",
               "after beta: A unchanged at 214",
               "after beta: Z = 83 (82 plus 1)",
             ],
@@ -1466,7 +1458,7 @@ export const physNuclear: Topic = {
             modelAnswer:
               "(a) The activity has fallen to one quarter, which is (1/2) to the power 2, so 2 half-lives have passed.\n(b) Age = number of half-lives times half-life = 2 times 5730 = 11 460 years.",
             markScheme: [
-              "(a) Recognises one quarter = (1/2) to the power 2 / two halvings",
+              "(a) Recognises one quarter = (1/2) to the power 2 / two halvings / 2 half-lives given without working",
               "(a) Number of half-lives = 2",
               "(b) Age = 2 times 5730",
               "(b) Age = 11 460 years (accept about 11 500 years)",
@@ -1505,11 +1497,11 @@ export const physNuclear: Topic = {
             modelAnswer:
               "The half-life is the time taken for half of the radioactive nuclei in a sample to decay. Equivalently, it is the time for the activity or count rate of the sample to fall to half its initial value.",
             markScheme: [
-              "time taken for half the (radioactive) nuclei to decay",
-              "or time for the activity / count rate to halve",
+              "time taken (accept: the time)",
+              "for half of the (undecayed) nuclei in a sample to decay / for the activity to halve / for the count rate to halve",
             ],
             commonError:
-              "Students sometimes say half-life is the time for the whole sample to decay, or for half the mass of the object to disappear. It is the time for half the radioactive nuclei (or the activity) to halve.",
+              "Students sometimes say half-life is the time for the whole sample to decay, or for half the mass of the object to disappear. It is the time for half the radioactive nuclei to decay (or for the activity to halve).",
             difficulty: "warmup",
             guideRef: "Half-Life",
           },
@@ -1536,8 +1528,8 @@ export const physNuclear: Topic = {
             modelAnswer:
               "Random means it is impossible to predict which particular nucleus will decay next or exactly when any given nucleus will decay; we can only describe the behaviour of large numbers of nuclei statistically. Spontaneous means the decay happens by itself and is not triggered or affected by external conditions such as temperature, pressure or chemical state.",
             markScheme: [
-              "random: cannot predict which nucleus decays / when a given nucleus decays",
-              "random: only statistical / average behaviour can be predicted",
+              "random: cannot predict which nucleus will decay next",
+              "random: cannot predict when a given nucleus will decay / only average behaviour of many nuclei can be predicted",
               "spontaneous: not affected by external conditions (temperature, pressure, chemistry)",
             ],
             commonError:
@@ -1705,8 +1697,8 @@ export const physNuclear: Topic = {
             modelAnswer:
               "(a) The count rate falls from 2000 to 1000 counts/min between 0 and 4 hours, so the half-life is 4 hours. This is confirmed by the fall from 1000 (at 4 h) to 500 (at 8 h), again a 4-hour interval.\n(b) From 0 to 12 hours, number of half-lives = 12 divided by 4 = 3. Count rate = 2000 times (1/2) cubed = 2000 divided by 8 = 250 counts/min.",
             markScheme: [
-              "(a) identify a halving: 2000 to 1000 takes 4 hours",
-              "(a) confirm with a second halving: 1000 to 500 also takes 4 hours",
+              "(a) identify a halving, e.g. 2000 to 1000 (or 1000 to 500)",
+              "(a) time for this = 4 hours",
               "(a) half-life = 4 hours",
               "(b) n = 12 / 4 = 3 half-lives",
               "(b) count rate = 2000 / 8 = 250 counts/min",
@@ -1870,9 +1862,9 @@ export const physNuclear: Topic = {
               "(a) Number of half-lives = 75 divided by 25 = 3. Fraction remaining = (1/2) cubed = 1/8. Nuclei remaining = 6.0 times 10 to power 8, divided by 8 = 7.5 times 10 to power 7.\n(b) Nuclei decayed = initial minus remaining = 6.0 times 10 to power 8, minus 7.5 times 10 to power 7 = 5.25 times 10 to power 8.",
             markScheme: [
               "(a) number of half-lives n = 75 / 25 = 3",
-              "(a) fraction remaining = (1/2) cubed = 1/8",
-              "(a) nuclei remaining = 6.0e8 / 8 = 7.5e7",
-              "(b) nuclei decayed = 6.0e8 minus 7.5e7 = 5.25e8",
+              "(a) fraction remaining = (1/2) cubed = 1/8 (or halves 6.0 × 10⁸ three times)",
+              "(a) nuclei remaining = 6.0 × 10⁸ / 8 = 7.5 × 10⁷",
+              "(b) nuclei decayed = 6.0 × 10⁸ minus 7.5 × 10⁷ = 5.25 × 10⁸",
             ],
             commonError:
               "In part (b) students sometimes give the number remaining instead of the number decayed. The number decayed is the initial number minus the number remaining.",
@@ -1890,8 +1882,8 @@ export const physNuclear: Topic = {
                 steps: [
                   "n = 75 / 25 = 3 half-lives",
                   "Fraction remaining = (1/2) cubed = 1/8",
-                  "Remaining = 6.0e8 / 8 = 7.5e7 nuclei",
-                  "Decayed = 6.0e8 minus 7.5e7 = 5.25e8 nuclei",
+                  "Remaining = 6.0 × 10⁸ / 8 = 7.5 × 10⁷ nuclei",
+                  "Decayed = 6.0 × 10⁸ minus 7.5 × 10⁷ = 5.25 × 10⁸ nuclei",
                 ],
               },
             ],
@@ -1927,7 +1919,7 @@ export const physNuclear: Topic = {
             markScheme: [
               "high-energy radiation (gamma) aimed at the tumour",
               "radiation kills / damages cancer cells",
-              "beam directed from several directions or rotated around the patient",
+              "one way of protecting healthy tissue: beam directed from several directions / rotated around the patient / narrow beam aimed or shaped precisely / healthy parts shielded",
               "tumour gets a high dose; surrounding healthy tissue gets a lower dose",
             ],
             commonError:
@@ -1948,10 +1940,10 @@ export const physNuclear: Topic = {
             modelAnswer:
               "(a) 8000 divided by 500 = 16 = 2 to the power 4, so 4 half-lives have passed in 36 days. Half-life = 36 divided by 4 = 9 days.\n(b) A further 12 days is not a whole number of half-lives, so work in half-lives. From the 36-day point (activity 500 Bq), 12 days = 12 divided by 9 = 4/3 half-lives. After 1 half-life (9 days) the activity is 250 Bq; the remaining 3 days is 1/3 of a half-life. Using activity equals 500 times (1/2) to the power (12/9): (1/2) to the power 1.333 = about 0.397, so activity = 500 times 0.397 = about 198 Bq (approximately 200 Bq).",
             markScheme: [
-              "(a) ratio 8000 / 500 = 16 = 2 to power 4, so n = 4 half-lives",
+              "(a) ratio 8000 / 500 = 16 = 2 to power 4 (or halves repeatedly: 8000, 4000, 2000, 1000, 500), so n = 4 half-lives",
               "(a) half-life = 36 / 4 = 9 days",
-              "(b) further 12 days = 12 / 9 = 1.33 half-lives from the 500 Bq point",
-              "(b) activity = 500 times (1/2) to power (12/9)",
+              "(b) further 12 days = 12 / 9 = 1.33 half-lives from the 500 Bq point (or 48 / 9 = 5.33 half-lives from the start)",
+              "(b) activity = 500 times (1/2) to power (12/9), or 8000 times (1/2) to power (48/9)",
               "(b) activity is about 198 to 200 Bq",
             ],
             commonError:
@@ -2017,9 +2009,9 @@ export const physNuclear: Topic = {
             modelAnswer:
               "Similarity: both fission and fusion release a large amount of energy from the nucleus (mass is converted to energy). Difference 1: fission is the splitting of a heavy nucleus, such as uranium-235, into two smaller nuclei, while fusion is the joining of two light nuclei, such as hydrogen nuclei, to form a heavier one. Difference 2: fission is triggered when a heavy nucleus absorbs a neutron and needs no extreme temperature, whereas fusion needs extremely high temperatures and pressures. Fusion needs very high temperatures because the positively charged nuclei repel each other strongly; only at very high temperatures do the nuclei move fast enough to overcome this electrostatic repulsion and get close enough for the strong nuclear force to fuse them.",
             markScheme: [
-              "similarity: both release (large amounts of) nuclear energy / from mass-energy conversion",
+              "similarity: both release (large amounts of) nuclear energy / mass is converted to energy / both change nuclei into different nuclei",
               "difference 1: fission splits a heavy nucleus; fusion joins light nuclei",
-              "difference 2: fission triggered by neutron absorption / no high temperature needed; fusion needs very high temperature",
+              "difference 2: fission triggered by neutron absorption / no high temperature needed; fusion needs very high temperature (or any other correct difference, e.g. fission products are radioactive but helium is not)",
               "high temperature gives nuclei enough speed / energy",
               "to overcome the electrostatic repulsion between positive nuclei and get close enough to fuse",
             ],
@@ -2077,7 +2069,7 @@ export const physNuclear: Topic = {
             question: "Describe the Geiger-Marsden (Rutherford) alpha-scattering experiment and state the three main observations.",
             marks: 4,
             modelAnswer:
-              "A beam of alpha particles from a radioactive source was directed at a very thin sheet of gold foil in a vacuum. A movable detector (a zinc-sulfide screen) was used to count the alpha particles arriving at different angles around the foil. The three main observations were: most alpha particles passed straight through the foil with little or no deflection; a small fraction were deflected through large angles (more than 90 degrees); and a very small fraction (about 1 in 8000) bounced almost straight back towards the source.",
+              "A beam of alpha particles from a radioactive source was directed at a very thin sheet of gold foil in a vacuum. A movable detector (a zinc-sulfide screen) was used to count the alpha particles arriving at different angles around the foil. The three main observations were: most alpha particles passed straight through the foil with little or no deflection; a small fraction (about 1 in 8000) were deflected through large angles (more than 90 degrees); and a very few of these bounced almost straight back towards the source.",
             markScheme: [
               "alpha particles fired at thin gold foil (in a vacuum)",
               "movable detector / screen counts particles at different angles",
@@ -2136,7 +2128,7 @@ export const physNuclear: Topic = {
             modelAnswer:
               "Find how many half-lives reduce 3200 MBq to 100 MBq. 3200 divided by 100 = 32 = 2 to the power 5, so 5 half-lives bring the activity to exactly 100 MBq. Time for 5 half-lives = 5 times 8 = 40 days. After 40 days the activity is 100 MBq; below that it can no longer be used. So it can be used for up to 40 days after delivery.",
             markScheme: [
-              "ratio 3200 / 100 = 32",
+              "ratio 3200 / 100 = 32 (or halves repeatedly: 3200, 1600, 800, 400, 200, 100)",
               "32 = 2 to power 5, so n = 5 half-lives",
               "time = 5 times 8 days = 40 days",
               "correct conclusion: usable for up to 40 days",
@@ -2192,7 +2184,7 @@ export const physNuclear: Topic = {
             modelAnswer:
               "Each alpha decay reduces A by 4 and Z by 2.\nAfter the first alpha: A = 239 minus 4 = 235; Z = 94 minus 2 = 92 (uranium-235).\nAfter the second alpha: A = 235 minus 4 = 231; Z = 92 minus 2 = 90 (thorium-231).\nSo the final nuclide has nucleon number 231 and proton number 90.",
             markScheme: [
-              "after first alpha: A = 235, Z = 92",
+              "after first alpha: A = 235, Z = 92 (or both decays in one step: A minus 8, Z minus 4)",
               "after second alpha: A = 231",
               "after second alpha: Z = 90",
               "correct final nuclide: nucleon number 231, proton number 90",
@@ -2229,7 +2221,7 @@ export const physNuclear: Topic = {
               "living organism takes in carbon-14, ratio stays constant while alive",
               "at death intake stops and carbon-14 decays (half-life about 5730 years)",
               "measure remaining carbon-14 and compare with living material to find number of half-lives / age",
-              "assumption: proportion of carbon-14 in the atmosphere has stayed roughly constant",
+              "assumption: proportion of carbon-14 in the atmosphere has stayed roughly constant (or another valid one, e.g. the bone has not been contaminated with other carbon)",
             ],
             commonError:
               "Students sometimes forget to state an assumption, or assume carbon-14 is taken in after death. Intake stops at death; the method assumes a constant atmospheric carbon-14 level.",
@@ -2250,7 +2242,7 @@ export const physNuclear: Topic = {
               "(a) Mass of original isotope remaining = 80 minus 75 = 5 g. Fraction remaining = 5 divided by 80 = 1/16 = (1/2) to the power 4, so 4 half-lives have passed.\n(b) Half-life = total time divided by number of half-lives = 36 divided by 4 = 9 hours.",
             markScheme: [
               "(a) Remaining original isotope = 80 minus 75 = 5 g",
-              "(a) Fraction remaining = 5 divided by 80 = 1/16",
+              "(a) Fraction remaining = 5 divided by 80 = 1/16 (or halves repeatedly: 80, 40, 20, 10, 5)",
               "(a) 1/16 = (1/2) to the power 4, so 4 half-lives have passed",
               "(b) Half-life = total time divided by number of half-lives = 36 divided by 4",
               "(b) Half-life = 9 hours",

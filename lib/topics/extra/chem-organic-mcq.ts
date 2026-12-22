@@ -277,7 +277,7 @@ const p2Extra: MCQ[] = [
     question:
       "Apart from catalytic cracking over hot silica/alumina, oil refineries also use steam cracking to break long-chain alkanes. What conditions are used in steam cracking?",
     options: [
-      "Low temperature around 35 °C with yeast and liquid water",
+      "Low temperature around 30 °C with yeast and liquid water",
       "Very high temperature mixed with steam, without a solid catalyst",
       "Moderate temperature around 150 °C with a nickel catalyst and steam",
       "Room temperature with ultraviolet light and concentrated phosphoric acid",
@@ -424,22 +424,22 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-organic-bm3-11",
     question:
-      "During the manufacture of ethanol by fermentation, the reaction mixture is maintained at about 35 °C rather than heated to 80 °C. Why is 80 °C unsuitable?",
+      "During the manufacture of ethanol by fermentation, the reaction mixture is maintained at about 30 °C rather than heated to 80 °C. Why is 80 °C unsuitable?",
     options: [
       "Glucose turns into solid carbon at 80 °C before any ethanol can be produced",
-      "Carbon dioxide dissolves permanently into ethanol above 35 °C and ruins purity",
+      "Carbon dioxide dissolves permanently into ethanol above 30 °C and ruins purity",
       "Phosphoric acid catalyst loses its acidity when warmed above body temperature",
       "The enzyme zymase in yeast denatures at high temperatures, stopping fermentation",
     ],
     answerIndex: 3,
     explanation:
-      "Fermentation relies on the enzyme zymase inside yeast, which works best around 30–37 °C; at 80 °C the enzyme denatures and the yeast is killed, halting ethanol production. A frequent error is confusing fermentation with the industrial hydration of ethene, which uses a phosphoric acid catalyst at 300 °C.",
+      "Fermentation relies on the enzyme zymase inside yeast, which works best at about 30 °C; at 80 °C the enzyme denatures and the yeast is killed, halting ethanol production. A frequent error is confusing fermentation with the industrial hydration of ethene, which uses a phosphoric acid catalyst at 300 °C.",
     difficulty: "warmup",
     hints: [
       "Remember that yeast is a living organism containing a biological catalyst (zymase).",
-      "What happens to enzymes when temperatures rise far above 37 °C?",
+      "What happens to enzymes when temperatures rise far above 40 °C?",
     ],
-    strategy: "Link fermentation's 30–37 °C optimum directly to yeast enzyme activity",
+    strategy: "Link fermentation's optimum of about 30 °C directly to yeast enzyme activity",
     guideRef: "Alcohols and Ethanol",
   },
   {
@@ -991,12 +991,12 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "They all have the same relative molecular mass and chain length",
           "They all condense at the same temperature in a fractionating column",
-          "They all have the same functional group (only C–C and C–H single bonds)",
+          "They all contain the same types of bond (only C–C and C–H single bonds)",
           "They all contain the same total number of carbon and hydrogen atoms",
         ],
         answerIndex: 2,
         explanation:
-          "In any homologous series, members share the same functional group (for alkanes, solely C–C and C–H single bonds), which gives them similar chemical properties even though increasing chain length causes physical properties like boiling point to change gradually. Students often conflate physical trends with chemical reactivity.",
+          "Members of a homologous series react alike because they have the same functional group. Alkanes have no functional group, but they all contain only C–C and C–H single bonds, so they react in the same ways, even though increasing chain length causes physical properties like boiling point to change gradually. Students often conflate physical trends with chemical reactivity.",
         difficulty: "core",
         hints: [
           "Recall the key defining traits of a homologous series.",
@@ -1283,7 +1283,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "Hydration of ethene, because it is fast, continuous, gives high purity and uses ethene from oil",
           "Fermentation of glucose, because it is fast, continuous and produces pure ethanol without distillation",
-          "Hydration of ethene, because it runs at 35 °C using renewable sugar cane and yeast enzymes",
+          "Hydration of ethene, because it runs at 30 °C using renewable sugar cane and yeast enzymes",
           "Fermentation of glucose, because it uses ethene from cracking and requires no agricultural land",
         ],
         answerIndex: 0,
@@ -1446,7 +1446,7 @@ const extraPapers: Paper<MCQ>[] = [
           "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂; nickel catalyst at 150 °C",
           "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O; conc. H₂SO₄ catalyst and gentle warming",
           "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + CO₂; phosphoric acid catalyst at 300 °C",
-          "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O; yeast enzymes at 35 °C without air",
+          "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O; yeast enzymes at 30 °C without air",
         ],
         answerIndex: 1,
         explanation:

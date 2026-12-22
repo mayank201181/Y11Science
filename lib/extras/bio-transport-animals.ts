@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   topicId: "bio-transport-animals",
 
   hook:
-    "Your heart will beat around 2.5 billion times over your lifetime without a single rest — and in those beats it will pump enough blood to fill roughly 1.5 million barrels. The circulatory system is the most reliable pump ever built.",
+    "Your heart will beat around 2.5 billion times over your lifetime without a single rest — and in those beats it will pump enough blood to fill more than 1 million barrels. The circulatory system is the most reliable pump ever built.",
 
   didYouKnow: [
     "Red blood cells have no nucleus — they expel it during development to make room for more haemoglobin. This means they cannot divide or repair themselves, so the body replaces about 2–3 million of them every second.",
@@ -44,15 +44,15 @@ export const extras: TopicExtras = {
       materials: [
         "A zip-lock plastic bag or a small sandwich bag",
         "Scissors",
-        "A rubber band",
-        "A drinking straw",
+        "A deep bowl of water",
+        "A towel for drips",
         "Water and a sink or bowl"
       ],
       steps: [
         "Fill the zip-lock bag about one-quarter full with water and seal it.",
         "Make a small cut — about 1 cm — in one corner of the bag.",
         "Hold the bag so the cut corner points downward over a sink. Squeeze the bag gently: water should flow out through the cut.",
-        "Now try squeezing from below the cut to push water upward through it — you will find far less (or no) water flows back through, because the flexible plastic flaps act like a one-way valve.",
+        "Now empty the bag, smooth the cut corner flat and push it a few centimetres down into the bowl of water. Look inside: far less (or no) water gets in, because the water outside presses the two layers of plastic together, so they act like a one-way valve.",
         "Repeat and observe how the pressure direction determines whether the 'valve' opens or closes.",
         "Discuss: how does this model the function of the semi-lunar valves in the heart and the valves in veins?"
       ],

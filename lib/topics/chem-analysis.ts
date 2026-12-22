@@ -8,7 +8,7 @@ export const chemAnalysis: Topic = {
   courseOrder: 27,
   icon: "🔎",
   blurb: "Separation techniques, purity tests, ion identification, gas tests and paper chromatography.",
-  intro: "Every measurement in chemistry depends on working with pure substances and reliable tests. In this topic you will master the separation techniques used to purify mixtures, learn how purity is assessed by sharp melting and boiling points, and build a systematic toolkit of chemical tests to identify cations, anions and gases. These are exactly the skills Edexcel International GCSE 4CH1 (which places strong emphasis on separation and purification) and Cambridge IGCSE 0620 Extended examiners probe — in the written papers (Edexcel Papers 1 and 2, which include practical-skills questions) and in Cambridge Paper 6 (Alternative to Practical).",
+  intro: "Much of chemistry depends on working with pure substances and reliable tests. In this topic you will master the separation techniques used to purify mixtures, learn how purity is assessed by sharp melting and boiling points, and build a systematic toolkit of chemical tests to identify cations, anions and gases. Your Edexcel International GCSE (4CH1) tests these skills in its two written papers, which include practical-skills questions; there is no separate practical exam. Anything marked \"Extension\" here is not in the 4CH1 specification (most of it is in Cambridge IGCSE 0620), so learn the unmarked parts first.",
 
   // ─────────────────────────────────────────────────────────────────────────────
   // GUIDE
@@ -17,7 +17,7 @@ export const chemAnalysis: Topic = {
     // ── SECTION 1 ──────────────────────────────────────────────────────────────
     {
       heading: "Purity and Why It Matters",
-      body: `A **pure substance** contains only one type of particle (element or compound). In everyday language "pure orange juice" means unadulterated; in chemistry it has a precise, testable meaning.
+      body: `A **pure substance** is a single element or a single compound, with nothing else mixed in. In everyday language "pure orange juice" means unadulterated; in chemistry it has a precise, testable meaning.
 
 **Criterion 1 — Sharp melting point.** A pure solid melts at a single fixed temperature. An impure solid begins to melt below that temperature and melts over a range of temperatures — it has a *depressed and broadened* melting range. The wider the range, the greater the impurity.
 
@@ -29,7 +29,7 @@ export const chemAnalysis: Topic = {
 - In industrial chemistry, impurities reduce reaction yield and can damage catalysts.
 - In analytical chemistry, you need a pure reference compound to calibrate measurements.
 
-The melting point is the most useful purity test because it is easy to measure precisely and a range of even 1–2 °C indicates significant impurity.`,
+For a solid, the melting point is the most useful purity test because it is easy to measure precisely: a melting range wider than about 2 °C points to significant impurity.`,
       keyPoints: [
         "A pure substance has a sharp, fixed melting point and boiling point.",
         "Impurities depress and broaden the melting point range.",
@@ -39,9 +39,9 @@ The melting point is the most useful purity test because it is easy to measure p
       ],
       discovery: {
         problem: "You have two samples of aspirin from different suppliers. Sample A melts at exactly 135 °C. Sample B starts melting at 128 °C and finishes at 134 °C. Which is purer, and what does the melting behaviour of Sample B tell you?",
-        idea: "Sample A is purer — it has a sharp, single melting point at the literature value (135 °C for aspirin). Sample B's broad, depressed melting range reveals the presence of impurities that lower the temperature at which melting begins and widen the transition. The degree of depression and breadth is proportional to the amount of impurity.",
+        idea: "Sample A is purer — it has a sharp, single melting point at the literature value (135 °C for aspirin). Sample B's broad, depressed melting range reveals the presence of impurities that lower the temperature at which melting begins and widen the transition. The more impurity there is, the lower and wider the melting range.",
       },
-      whyItWorks: "Impurities disrupt the regular crystal lattice of a solid, so less thermal energy is needed to break the lattice apart — hence the melting point is depressed. Different impurity molecules disrupt the lattice to different extents, so melting happens over a range rather than at one sharp temperature.",
+      whyItWorks: "Impurities disrupt the regular crystal lattice of a solid, so less thermal energy is needed to break the lattice apart — hence the melting point is depressed. The impurity collects in the first liquid that forms; as more of the solid melts, that liquid becomes more dilute and its melting temperature rises, so melting is spread over a range rather than happening at one sharp temperature.",
       strategies: ["Compare to a literature value", "Measure both onset and completion temperature"],
     },
 
@@ -56,73 +56,89 @@ The melting point is the most useful purity test because it is easy to measure p
 
 **Simple distillation** separates a *solvent from a dissolved solid* (e.g. water from salt solution) or separates two liquids with *very different boiling points* (>25 °C apart). The mixture is heated; the more volatile component boils, vapour passes through a condenser and is collected as the *distillate*.
 
-**Fractional distillation** separates a mixture of liquids with *close boiling points* (e.g. ethanol/water mixture, or crude oil fractions). A fractionating column above the flask provides many theoretical plates; vapours repeatedly condense and re-evaporate, enriching the vapour in the more volatile component. Used industrially to refine crude oil and produce pure ethanol.
+**Fractional distillation** separates a mixture of liquids with *close boiling points* (e.g. ethanol/water mixture, or crude oil fractions). A fractionating column above the flask provides many theoretical plates; vapours repeatedly condense and re-evaporate, enriching the vapour in the more volatile component. Used industrially to separate crude oil into fractions and to concentrate ethanol.
 
 **Paper chromatography** separates a mixture of *soluble substances* based on how strongly each component is attracted to the stationary phase (paper/cellulose) versus the mobile phase (solvent). It is used to identify food colourings, inks, amino acids, and plant pigments.`,
       diagrams: [
         {
           caption: "Filtration apparatus — separating an insoluble precipitate from a solution",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Filtration apparatus diagram">
-  <!-- Funnel stand -->
-  <rect x="148" y="10" width="24" height="6" rx="2" fill="#38bdf8"/>
-  <!-- Funnel body -->
-  <polygon points="90,16 230,16 170,110 150,110" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-  <!-- Filter paper inside funnel -->
-  <polygon points="100,20 220,20 168,106 152,106" fill="#fbbf24" fill-opacity="0.25" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4,3"/>
-  <!-- Funnel stem -->
-  <rect x="155" y="110" width="10" height="30" fill="#38bdf8"/>
-  <!-- Beaker outline -->
-  <path d="M120,145 L120,205 Q160,215 200,205 L200,145" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-  <line x1="120" y1="145" x2="200" y2="145" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Filtrate liquid in beaker -->
-  <path d="M122,180 Q160,192 198,180 L198,205 Q160,215 122,205 Z" fill="#34d399" fill-opacity="0.3"/>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Filtration apparatus: an open filter funnel holds a cone of filter paper with the solid residue at the bottom of the paper; the liquid filtrate drips into an open beaker">
+  <!-- Mixture poured in -->
+  <text x="160" y="14" font-size="11" fill="#b7bce0" font-family="sans-serif" text-anchor="middle">mixture poured in</text>
+  <line x1="160" y1="19" x2="160" y2="38" stroke="#b7bce0" stroke-width="1.5"/>
+  <polygon points="156,37 164,37 160,45" fill="#b7bce0"/>
+  <!-- Liquid mixture in the paper -->
+  <polygon points="125,54 195,54 160,102" fill="#38bdf8" fill-opacity="0.25"/>
+  <!-- Solid residue at the bottom of the paper cone -->
+  <polygon points="146,83 151,80 156,83 161,79 167,82 174,83 160,102" fill="#fbbf24" fill-opacity="0.9"/>
+  <!-- Filter paper (open cone) -->
+  <path d="M110,34 L160,102 L210,34" fill="none" stroke="#eef0ff" stroke-width="2" stroke-dasharray="5,3"/>
+  <!-- Funnel: open at the top, stem reaches into the beaker -->
+  <path d="M100,30 L154,106 L154,152" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M220,30 L166,106 L166,152" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Drips -->
+  <circle cx="160" cy="146" r="2" fill="#34d399"/>
+  <circle cx="160" cy="162" r="2" fill="#34d399"/>
+  <!-- Filtrate -->
+  <path d="M119,178 L201,178 L201,200 Q201,205 196,205 L124,205 Q119,205 119,200 Z" fill="#34d399" fill-opacity="0.4"/>
+  <!-- Beaker: open at the top -->
+  <path d="M118,138 L118,200 Q118,206 124,206 L196,206 Q202,206 202,200 L202,138" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
   <!-- Labels -->
-  <text x="58" y="60" font-size="11" fill="#b7bce0" font-family="sans-serif">Filter</text>
-  <text x="55" y="73" font-size="11" fill="#b7bce0" font-family="sans-serif">paper</text>
-  <line x1="88" y1="67" x2="105" y2="60" stroke="#b7bce0" stroke-width="1"/>
-  <text x="220" y="45" font-size="11" fill="#fbbf24" font-family="sans-serif">Residue</text>
-  <line x1="218" y1="50" x2="200" y2="62" stroke="#fbbf24" stroke-width="1"/>
-  <text x="207" y="195" font-size="11" fill="#34d399" font-family="sans-serif">Filtrate</text>
-  <line x1="206" y1="190" x2="198" y2="183" stroke="#34d399" stroke-width="1"/>
-  <text x="98" y="135" font-size="11" fill="#b7bce0" font-family="sans-serif">Funnel</text>
-  <text x="130" y="162" font-size="11" fill="#b7bce0" font-family="sans-serif">Beaker</text>
+  <text x="12" y="52" font-size="11" fill="#b7bce0" font-family="sans-serif">Filter funnel</text>
+  <line x1="78" y1="48" x2="112" y2="48" stroke="#b7bce0" stroke-width="1"/>
+  <text x="42" y="166" font-size="11" fill="#b7bce0" font-family="sans-serif">Beaker</text>
+  <line x1="80" y1="162" x2="116" y2="162" stroke="#b7bce0" stroke-width="1"/>
+  <text x="236" y="50" font-size="11" fill="#eef0ff" font-family="sans-serif">Filter paper</text>
+  <line x1="233" y1="46" x2="202" y2="46" stroke="#eef0ff" stroke-width="1"/>
+  <text x="222" y="92" font-size="11" fill="#fbbf24" font-family="sans-serif">Residue (solid)</text>
+  <line x1="219" y1="88" x2="168" y2="88" stroke="#fbbf24" stroke-width="1"/>
+  <text x="222" y="195" font-size="11" fill="#34d399" font-family="sans-serif">Filtrate (liquid)</text>
+  <line x1="219" y1="191" x2="192" y2="191" stroke="#34d399" stroke-width="1"/>
 </svg>`,
         },
         {
           caption: "Simple distillation apparatus — collecting a volatile solvent from solution",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" role="img" aria-label="Simple distillation apparatus diagram">
-  <!-- Round-bottomed flask -->
-  <circle cx="75" cy="150" r="38" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-  <rect x="68" y="112" width="14" height="22" rx="4" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-  <!-- Flame below flask -->
-  <path d="M55,190 Q65,175 75,185 Q85,175 95,190" fill="none" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
-  <path d="M60,193 Q75,178 90,193" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"/>
-  <!-- Side arm / delivery tube -->
-  <path d="M82,115 Q120,70 180,75" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
-  <!-- Condenser outer jacket -->
-  <rect x="178" y="58" width="22" height="80" rx="6" fill="none" stroke="#a78bfa" stroke-width="2.5"/>
-  <!-- Condenser inner tube -->
-  <rect x="185" y="62" width="8" height="72" rx="3" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <!-- Water in/out arrows -->
-  <text x="205" y="75" font-size="9" fill="#34d399" font-family="sans-serif">water</text>
-  <text x="205" y="86" font-size="9" fill="#34d399" font-family="sans-serif">out</text>
-  <text x="205" y="130" font-size="9" fill="#34d399" font-family="sans-serif">water</text>
-  <text x="205" y="141" font-size="9" fill="#34d399" font-family="sans-serif">in</text>
-  <!-- Delivery to conical flask -->
-  <path d="M189,138 Q215,155 230,148" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Conical flask -->
-  <path d="M225,148 L215,185 Q240,195 265,185 L255,148 Z" fill="none" stroke="#38bdf8" stroke-width="2"/>
-  <rect x="235" y="140" width="14" height="10" rx="3" fill="none" stroke="#38bdf8" stroke-width="2"/>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 226" role="img" aria-label="Simple distillation apparatus: heated flask with a thermometer bulb level with the side arm, a sloping condenser with cold water entering at the lower end and leaving at the upper end, and distillate collecting in an open flask">
+  <!-- Mixture in the flask -->
+  <path d="M32.1,154 A30,30 0 0 0 91.9,154 Z" fill="#38bdf8" fill-opacity="0.3"/>
+  <!-- Condenser jacket filled with cold water -->
+  <polygon points="109.7,89 210.7,132.7 201.1,154.7 100.1,111" fill="#38bdf8" fill-opacity="0.15" stroke="#a78bfa" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Inside of the tube that carries the vapour -->
+  <path d="M70,80 L235.2,151.5 Q243,155 243,163 L243,172 L233.5,172 L233.5,166 Q233.5,161 231.6,159.8 L70,89.9 Z" fill="#0f172a"/>
+  <path d="M70,80 L235.2,151.5 Q243,155 243,163 L243,172" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M70,89.9 L231.6,159.8 Q233.5,161 233.5,166 L233.5,172" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Flask: round bulb and neck -->
+  <path d="M54,58 L54,123.1 A30,30 0 1 0 70,123.1 L70,89.9" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="70" y1="58" x2="70" y2="80" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- Stopper and thermometer: bulb level with the side arm -->
+  <rect x="52" y="52" width="20" height="10" rx="2" fill="#b7bce0"/>
+  <line x1="62" y1="22" x2="62" y2="84" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="62" cy="85" r="3.4" fill="#fbbf24"/>
+  <!-- Heat -->
+  <path d="M62,187 Q71,198 62,207 Q53,198 62,187 Z" fill="#fb7185" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="62" y="221" font-size="11" fill="#fb7185" font-family="sans-serif" text-anchor="middle">heat</text>
+  <!-- Water out at the upper end -->
+  <line x1="121" y1="94" x2="121" y2="74" stroke="#34d399" stroke-width="2"/>
+  <polygon points="117,75 125,75 121,67" fill="#34d399"/>
+  <text x="121" y="60" font-size="10" fill="#34d399" font-family="sans-serif" text-anchor="middle">water out</text>
+  <!-- Cold water in at the lower end -->
+  <line x1="190" y1="180" x2="190" y2="160" stroke="#34d399" stroke-width="2"/>
+  <polygon points="186,161 194,161 190,151" fill="#34d399"/>
+  <text x="184" y="192" font-size="10" fill="#34d399" font-family="sans-serif" text-anchor="middle">cold water in</text>
+  <!-- Receiving flask: open at the top -->
+  <path d="M218,197 L259,197 L264,205 Q266,209 261,209 L216,209 Q211,209 213,205 Z" fill="#34d399" fill-opacity="0.4"/>
+  <path d="M229,164 L229,179 L213,205 Q211,209 216,209 L261,209 Q266,209 264,205 L248,179 L248,164" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <circle cx="238.3" cy="183" r="1.8" fill="#34d399"/>
   <!-- Labels -->
-  <text x="18" y="150" font-size="11" fill="#b7bce0" font-family="sans-serif">Flask</text>
-  <text x="18" y="162" font-size="11" fill="#b7bce0" font-family="sans-serif">(mixture)</text>
-  <!-- Thermometer: bulb level with the side arm -->
-  <line x1="75" y1="72" x2="75" y2="113" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="75" cy="116" r="3" fill="#fbbf24"/>
-  <text x="4" y="84" font-size="10" fill="#b7bce0" font-family="sans-serif">Thermometer</text>
-  <text x="172" y="50" font-size="11" fill="#a78bfa" font-family="sans-serif">Condenser</text>
-  <text x="228" y="200" font-size="11" fill="#34d399" font-family="sans-serif">Distillate</text>
-  <text x="42" y="200" font-size="11" fill="#fb7185" font-family="sans-serif">Heat</text>
+  <text x="72" y="32" font-size="11" fill="#fbbf24" font-family="sans-serif">Thermometer</text>
+  <text x="62" y="169" font-size="10" fill="#eef0ff" font-family="sans-serif" text-anchor="middle">mixture</text>
+  <text x="4" y="110" font-size="11" fill="#b7bce0" font-family="sans-serif">Flask</text>
+  <line x1="28" y1="113" x2="40" y2="129" stroke="#b7bce0" stroke-width="1"/>
+  <text x="96" y="137" font-size="10" fill="#b7bce0" font-family="sans-serif">side arm</text>
+  <line x1="100" y1="127" x2="85" y2="97" stroke="#b7bce0" stroke-width="1"/>
+  <text x="172" y="97" font-size="11" fill="#a78bfa" font-family="sans-serif">Condenser</text>
+  <line x1="186" y1="101" x2="180" y2="118" stroke="#a78bfa" stroke-width="1"/>
+  <text x="272" y="207" font-size="11" fill="#34d399" font-family="sans-serif">Distillate</text>
 </svg>`,
         },
       ],
@@ -151,9 +167,9 @@ Both distances are measured from the *original pencil baseline*. Rf values range
 **Key points for the exam:**
 - Always use a pencil for the baseline (ink would dissolve and run).
 - The solvent level must be BELOW the baseline to prevent the spots dissolving directly into the solvent.
-- Run a known reference alongside the unknown to confirm identity — same Rf in the same solvent = same substance.
+- Run a known reference alongside the unknown to help identify it: the same Rf in the same solvent means it is very likely the same substance (a match in a second solvent makes it more certain).
 
-**Locating agents** are needed when the separated spots are colourless (e.g. amino acids). Common locating agents:
+**Locating agents** *(extension: not in 4CH1)* are needed when the separated spots are colourless (e.g. amino acids). Common locating agents:
 - **Ninhydrin** — sprayed on, heated; gives purple/brown spots for amino acids.
 - **Ultraviolet (UV) lamp** — spots that absorb UV appear dark under UV light on a fluorescent paper.
 
@@ -163,41 +179,35 @@ Both distances are measured from the *original pencil baseline*. Rf values range
       diagrams: [
         {
           caption: "Paper chromatogram — two-component ink mixture with Rf values calculated",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Paper chromatogram showing Rf values for two spots">
-  <!-- Paper background -->
-  <rect x="90" y="10" width="140" height="195" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
-  <!-- Solvent front line -->
-  <line x1="90" y1="28" x2="230" y2="28" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="5,3"/>
-  <text x="234" y="32" font-size="10" fill="#fbbf24" font-family="sans-serif">Solvent front</text>
-  <!-- Spot B (high Rf) -->
-  <ellipse cx="160" cy="65" rx="8" ry="5" fill="#fb7185" fill-opacity="0.85"/>
-  <text x="234" y="69" font-size="10" fill="#fb7185" font-family="sans-serif">Spot B</text>
-  <!-- Spot A (lower Rf) -->
-  <ellipse cx="160" cy="118" rx="8" ry="5" fill="#34d399" fill-opacity="0.85"/>
-  <text x="234" y="122" font-size="10" fill="#34d399" font-family="sans-serif">Spot A</text>
-  <!-- Baseline -->
-  <line x1="90" y1="185" x2="230" y2="185" stroke="#a78bfa" stroke-width="1.5"/>
-  <text x="234" y="189" font-size="10" fill="#a78bfa" font-family="sans-serif">Baseline</text>
-  <!-- Solvent level (below baseline) -->
-  <line x1="90" y1="198" x2="230" y2="198" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,4"/>
-  <text x="234" y="202" font-size="10" fill="#38bdf8" font-family="sans-serif">Solvent</text>
-  <!-- Distance arrows left side -->
-  <!-- Arrow: baseline to spot A -->
-  <line x1="83" y1="185" x2="83" y2="118" stroke="#34d399" stroke-width="1.5" marker-end="url(#arr)"/>
-  <line x1="83" y1="185" x2="83" y2="185" stroke="#34d399" stroke-width="1.5"/>
-  <text x="40" y="157" font-size="9" fill="#34d399" font-family="sans-serif">d(A)=6.7</text>
-  <!-- Arrow: baseline to spot B -->
-  <line x1="73" y1="185" x2="73" y2="65" stroke="#fb7185" stroke-width="1.5"/>
-  <text x="25" y="130" font-size="9" fill="#fb7185" font-family="sans-serif">d(B)=12.0</text>
-  <!-- Arrow: baseline to solvent front -->
-  <line x1="63" y1="185" x2="63" y2="28" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="10" y="108" font-size="9" fill="#fbbf24" font-family="sans-serif">d(S)=15.7</text>
-  <!-- Rf annotations -->
-  <text x="92" y="92" font-size="9" fill="#fb7185" font-family="sans-serif">Rf(B)=0.76</text>
-  <text x="92" y="145" font-size="9" fill="#34d399" font-family="sans-serif">Rf(A)=0.43</text>
-  <!-- Original spot on baseline -->
-  <ellipse cx="160" cy="185" rx="5" ry="3" fill="#b7bce0"/>
-  <text x="155" y="210" font-size="9" fill="#b7bce0" font-family="sans-serif">original spot</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" role="img" aria-label="Paper chromatogram: the solvent front is 15.7 cm above the pencil baseline, spot A 6.7 cm and spot B 12.0 cm, giving Rf values of 0.43 and 0.76">
+  <!-- Paper -->
+  <rect x="96" y="10" width="146" height="196" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Solvent front -->
+  <line x1="96" y1="28" x2="242" y2="28" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="247" y="32" font-size="10" fill="#fbbf24" font-family="sans-serif">Solvent front</text>
+  <!-- Spot B -->
+  <ellipse cx="169" cy="65" rx="8" ry="5" fill="#fb7185" fill-opacity="0.85"/>
+  <text x="247" y="69" font-size="10" fill="#fb7185" font-family="sans-serif">Spot B</text>
+  <text x="169" y="84" font-size="9" fill="#fb7185" font-family="sans-serif" text-anchor="middle">Rf(B) = 12.0 ÷ 15.7 = 0.76</text>
+  <!-- Spot A -->
+  <ellipse cx="169" cy="118" rx="8" ry="5" fill="#34d399" fill-opacity="0.85"/>
+  <text x="247" y="122" font-size="10" fill="#34d399" font-family="sans-serif">Spot A</text>
+  <text x="169" y="137" font-size="9" fill="#34d399" font-family="sans-serif" text-anchor="middle">Rf(A) = 6.7 ÷ 15.7 = 0.43</text>
+  <!-- Pencil baseline with the original spot -->
+  <line x1="96" y1="185" x2="242" y2="185" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="247" y="184" font-size="10" fill="#a78bfa" font-family="sans-serif">Baseline</text>
+  <ellipse cx="169" cy="185" rx="5" ry="3" fill="#b7bce0"/>
+  <text x="169" y="178" font-size="9" fill="#b7bce0" font-family="sans-serif" text-anchor="middle">original spot</text>
+  <!-- Solvent level at the start: below the baseline -->
+  <line x1="96" y1="198" x2="242" y2="198" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <text x="247" y="202" font-size="10" fill="#38bdf8" font-family="sans-serif">Solvent level</text>
+  <!-- Distances, all measured up from the baseline -->
+  <path d="M86,28 L86,185 M82,28 L90,28 M82,185 L90,185" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="78" y="32" font-size="9" fill="#fbbf24" font-family="sans-serif" text-anchor="end">front 15.7 cm</text>
+  <path d="M72,65 L72,185 M68,65 L76,65 M68,185 L76,185" fill="none" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="64" y="69" font-size="9" fill="#fb7185" font-family="sans-serif" text-anchor="end">B 12.0 cm</text>
+  <path d="M58,118 L58,185 M54,118 L62,118 M54,185 L62,185" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <text x="50" y="122" font-size="9" fill="#34d399" font-family="sans-serif" text-anchor="end">A 6.7 cm</text>
 </svg>`,
         },
       ],
@@ -205,12 +215,12 @@ Both distances are measured from the *original pencil baseline*. Rf values range
         "Rf = distance moved by spot / distance moved by solvent front (measured from baseline).",
         "Rf is a constant for a given substance in a given solvent; used for identification.",
         "Pencil baseline; solvent level must be below the baseline.",
-        "Locating agents (e.g. ninhydrin, UV) reveal colourless spots.",
+        "Extension: locating agents (e.g. ninhydrin, UV) reveal colourless spots.",
         "A pure substance gives a single spot; a mixture gives multiple spots.",
       ],
       discovery: {
         problem: "A student runs a chromatogram of a dye mixture. The solvent front moves 12.0 cm. Spot X moves 4.8 cm and spot Y moves 9.6 cm. A reference dye (tartrazine, Rf = 0.40 in this solvent) is also run. Which spot, if any, is tartrazine?",
-        idea: "Rf(X) = 4.8/12.0 = 0.40. Rf(Y) = 9.6/12.0 = 0.80. Spot X has the same Rf as tartrazine (0.40), so spot X is tartrazine (assuming the same solvent and conditions). Spot Y is a different, more mobile dye.",
+        idea: "Rf(X) = 4.8/12.0 = 0.40. Rf(Y) = 9.6/12.0 = 0.80. Spot X has the same Rf as tartrazine (0.40), so spot X is very likely tartrazine (same solvent and conditions). Spot Y is a different, more mobile dye.",
       },
       whyItWorks: "Rf is determined by the equilibrium each molecule strikes between dissolving in the mobile phase (solvent, pulling it up) and adsorbing onto the stationary phase (paper, holding it back). A more polar molecule is more attracted to polar cellulose paper and so travels more slowly — giving a lower Rf in a non-polar solvent. The ratio cancels out the absolute distance, making Rf a reproducible, dimensionless constant for a given substance–solvent pair.",
       strategies: ["Always measure from pencil baseline", "Run a known reference alongside the unknown", "Rf = 0 means not dissolved; Rf = 1 means moves with solvent — check the solvent choice"],
@@ -219,7 +229,9 @@ Both distances are measured from the *original pencil baseline*. Rf values range
     // ── SECTION 4 ──────────────────────────────────────────────────────────────
     {
       heading: "Identifying Cations — NaOH, Ammonia and Flame Tests",
-      body: `Cation identification uses two solution reagents (NaOH(aq) and NH3(aq)) and the flame test.
+      body: `*(Edexcel 4CH1 Exam Note: learn the five flame colours, and sodium hydroxide solution with Cu²⁺, Fe²⁺, Fe³⁺ and NH₄⁺. Sodium hydroxide with Al³⁺, Zn²⁺ and Ca²⁺, and everything about aqueous ammonia, is extension: it is in Cambridge 0620, not in 4CH1.)*
+
+Cations are identified with sodium hydroxide solution, a flame test and, as extension, aqueous ammonia.
 
 **Aqueous sodium hydroxide (NaOH) test — precipitates formed:**
 
@@ -227,15 +239,15 @@ Both distances are measured from the *original pencil baseline*. Rf values range
 |-----|--------------------------|
 | Cu²⁺ | Blue precipitate; insoluble in excess |
 | Fe²⁺ | Green precipitate; insoluble in excess |
-| Fe³⁺ | Red-brown precipitate; insoluble in excess |
-| Al³⁺ | White precipitate; dissolves in excess NaOH |
-| Ca²⁺ | White precipitate; insoluble in excess |
-| Zn²⁺ | White precipitate; dissolves in excess NaOH |
-| NH₄⁺ | Ammonia gas produced on warming; turns damp red litmus blue |
+| Fe³⁺ | Brown (red-brown) precipitate; insoluble in excess |
+| NH₄⁺ | No precipitate; on warming, ammonia gas is given off, which turns damp red litmus blue |
+| Al³⁺ (extension) | White precipitate; dissolves in excess NaOH |
+| Zn²⁺ (extension) | White precipitate; dissolves in excess NaOH |
+| Ca²⁺ (extension) | White precipitate; insoluble in excess |
 
 The precipitates are metal hydroxides, e.g. Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s).
 
-**Aqueous ammonia (NH3) test** — produces similar hydroxide precipitates (ammonia is a weak base), but the key differences are:
+**Aqueous ammonia (NH3) test (extension)** — produces similar hydroxide precipitates (ammonia is a weak base), but the key differences are:
 - Cu²⁺: blue precipitate initially; dissolves in **excess** NH3 to give a deep **blue solution** (tetraamminecopper(II) complex).
 - Zn²⁺: white precipitate; dissolves in excess NH3 (colourless solution).
 - Al³⁺: white precipitate; does NOT dissolve in excess NH3.
@@ -251,20 +263,20 @@ The precipitates are metal hydroxides, e.g. Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)�
 
 *Technique*: clean a platinum/nichrome wire in HCl, dip in sample, hold in blue Bunsen flame, observe colour.`,
       keyPoints: [
-        "Cu²⁺ → blue precipitate with NaOH; dissolves in excess NH3 to give deep blue solution.",
+        "Cu²⁺ → blue precipitate with NaOH; insoluble in excess. (Extension: it dissolves in excess NH3 to give a deep blue solution.)",
         "Fe²⁺ → green precipitate; Fe³⁺ → red-brown precipitate; both insoluble in excess.",
-        "Al³⁺ and Zn²⁺ → white precipitate that dissolves in excess NaOH (amphoteric); Ca²⁺ → white precipitate that does NOT dissolve.",
+        "Extension: Al³⁺ and Zn²⁺ → white precipitate that dissolves in excess NaOH (amphoteric); Ca²⁺ → white precipitate that does NOT dissolve.",
         "Flame test: Li⁺ red, Na⁺ yellow, K⁺ lilac, Ca²⁺ orange-red, Cu²⁺ blue-green.",
         "NH4⁺ produces ammonia gas on warming with NaOH — no precipitate.",
       ],
-      thinkDeeper: "Why does Al(OH)3 dissolve in excess NaOH but Ca(OH)2 does not? Al(OH)3 is amphoteric — it acts as an acid toward the hydroxide ion, forming the aluminate ion [Al(OH)4]⁻. Ca(OH)2 is a simple ionic base and cannot accept further OH⁻ ions. Zn(OH)2 behaves like Al(OH)3 for the same reason — zinc is a transition-like metal with an amphoteric hydroxide.",
+      thinkDeeper: "(Extension) Why does Al(OH)3 dissolve in excess NaOH but Ca(OH)2 does not? Al(OH)3 is amphoteric — it acts as an acid toward the hydroxide ion, forming the aluminate ion [Al(OH)4]⁻. Ca(OH)2 is a simple ionic base and cannot accept further OH⁻ ions. Zn(OH)2 behaves like Al(OH)3 because it is amphoteric too.",
       strategies: ["Test with NaOH first to get the precipitate colour, then test with excess to check solubility", "Use the flame test only when a Group I/II or copper ion is suspected"],
     },
 
     // ── SECTION 5 ──────────────────────────────────────────────────────────────
     {
       heading: "Identifying Anions",
-      body: `**Carbonate (CO₃²⁻):** Add dilute acid (e.g. HCl or H₂SO₄). Effervescence — colourless, odourless gas produced. Bubble the gas through limewater: limewater turns **milky** (cloudy). This confirms CO₂.
+      body: `**Carbonate (CO₃²⁻):** Add dilute hydrochloric acid. Effervescence — colourless, odourless gas produced. Bubble the gas through limewater: limewater turns **milky** (cloudy). This confirms CO₂.
 Ionic equation: CO₃²⁻(aq) + 2H⁺(aq) → H₂O(l) + CO₂(g)
 
 **Sulfate (SO₄²⁻):** Acidify the solution with dilute HCl (to remove interfering ions such as carbonate or sulfite), then add barium nitrate solution or barium chloride solution. A **white precipitate** of barium sulfate (BaSO₄) forms immediately.
@@ -272,22 +284,22 @@ Ionic equation: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) (white precipitate)
 
 **Halides (Cl⁻, Br⁻, I⁻):** Acidify with dilute nitric acid (to remove interfering anions like carbonate), then add silver nitrate solution:
 - Cl⁻ → **white** precipitate of AgCl (soluble in dilute ammonia)
-- Br⁻ → **cream** precipitate of AgBr (partially soluble in concentrated ammonia)
+- Br⁻ → **cream** precipitate of AgBr (dissolves only in concentrated ammonia)
 - I⁻ → **yellow** precipitate of AgI (insoluble in ammonia)
 
-The solubility in ammonia is a useful extra test to distinguish the three.
+Extension (not in 4CH1): the ammonia results in brackets are an extra way to tell the three apart.
 
-**Nitrate (NO₃⁻):** Add aluminium powder and NaOH solution, then warm. Ammonia gas is produced (turns damp red litmus paper blue). This is because nitrate is reduced to ammonia by the aluminium in alkaline conditions.
+**Nitrate (NO₃⁻), extension: not in 4CH1.** Add aluminium powder and NaOH solution, then warm. Ammonia gas is produced (turns damp red litmus paper blue). This is because nitrate is reduced to ammonia by the aluminium in alkaline conditions.
 
 *Memory tip:* "CASH IN" — Carbonates → Acid gives CO₂; Sulfates → acidified BaCl₂ gives white ppt; Halides → acidified AgNO₃; Iodide → yellow, Nitrate → Al/NaOH gives NH₃.`,
       keyPoints: [
         "Carbonate: acid → CO2 gas → limewater turns milky.",
         "Sulfate: acidify with HCl, then add Ba²⁺ solution → white precipitate of BaSO4.",
         "Halides: acidify with HNO3, then AgNO3 → white (Cl⁻), cream (Br⁻), yellow (I⁻).",
-        "Nitrate: aluminium + NaOH(aq) → ammonia gas produced on warming.",
-        "Always acidify before adding barium or silver — carbonate/sulfite cause false positives.",
+        "Extension: nitrate + aluminium + NaOH(aq) → ammonia gas produced on warming.",
+        "Always acidify before adding barium or silver: the acid removes carbonate (and sulfite) ions, which would also form a precipitate.",
       ],
-      strategies: ["Acidify before testing sulfate or halide to remove false-positive interferents", "Use ammonia solubility to distinguish AgCl, AgBr, AgI"],
+      strategies: ["Acidify before testing sulfate or halide to remove false-positive interferents", "Extension: use ammonia solubility to distinguish AgCl, AgBr, AgI"],
     },
 
     // ── SECTION 6 ──────────────────────────────────────────────────────────────
@@ -302,7 +314,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
 | Carbon dioxide (CO₂) | Bubble through limewater [Ca(OH)₂(aq)] | Limewater turns milky (white ppt of CaCO₃) |
 | Ammonia (NH₃) | Hold damp red litmus paper near the mouth | Damp red litmus turns blue |
 | Chlorine (Cl₂) | Hold damp litmus paper near the mouth | Damp (blue) litmus bleached/turns white (may flash red first) |
-| Sulfur dioxide (SO₂) | Hold damp acidified potassium manganate(VII) paper near the mouth | Purple manganate(VII) decolourised (turns colourless) |
+| Sulfur dioxide (SO₂), extension | Hold damp acidified potassium manganate(VII) paper near the mouth | Purple manganate(VII) decolourised (turns colourless) |
 
 **Note on the gas set.** Edexcel 4CH1 examines the five core gases above the SO₂ line (H₂, O₂, CO₂, NH₃, Cl₂). **Sulfur dioxide (SO₂)** is the extra gas you need for Cambridge 0620 Extended — it is a colourless, choking acidic gas that turns damp acidified potassium manganate(VII) from purple to colourless (it acts as a reducing agent). It also turns damp blue litmus red because it is acidic.
 
@@ -311,7 +323,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
 - Chlorine has a distinctive sharp, choking smell (state this in a description question). It first turns blue litmus red (it is acidic), then bleaches it white — but in the exam "bleaches damp litmus" is the accepted answer.
 - Ammonia also has a sharp smell and is the only common alkaline gas; it turns universal indicator paper blue. It is also the only common gas that produces white smoke (NH₄Cl) when a glass rod dipped in concentrated hydrochloric acid is held near it.
 - Hydrogen burns with a 'squeaky pop' because hydrogen ignites rapidly — the pop is from the small explosion as it reacts with oxygen in the tube.
-- Water vapour can be confirmed in a gas using blue cobalt(II) chloride paper (turns pink) or white anhydrous copper(II) sulfate (turns blue).
+- Water can be detected with white anhydrous copper(II) sulfate, which turns blue (the 4CH1 test), or with blue cobalt(II) chloride paper, which turns pink. These chemical tests show only that water is present. The physical test for PURE water is that it boils at 100 °C (or freezes at 0 °C) at normal pressure.
 
 **Equation reminders:**
 - CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O  (milky)
@@ -326,13 +338,15 @@ The solubility in ammonia is a useful extra test to distinguish the three.
         "SO2 (Cambridge extension): damp acidified potassium manganate(VII) → purple to colourless.",
       ],
       whyItWorks: "Each gas test is based on a specific chemical reaction. The squeaky pop with H2 is a rapid combustion releasing energy. O2 relights a splint by sustaining combustion. CO2 reacts with Ca(OH)2 to form insoluble CaCO3. NH3 dissolves in water on the litmus to form NH4⁺ + OH⁻, making it alkaline. Cl2 reacts with water to form HClO (hypochlorous acid), a powerful oxidising bleach that destroys the dye in litmus paper. SO2 is a reducing agent: it reduces the purple manganate(VII) ion (oxidation state +7) to the almost colourless manganese(II) ion, so the colour is discharged.",
-      strategies: ["State both the test AND the observation — half-marks are common for incomplete answers", "Order of testing: smell (if safe), then litmus, then specific tests"],
+      strategies: ["State both the test AND the observation — each usually carries its own mark", "Order of testing: damp litmus first, then the specific test it points to (never sniff an unknown gas)"],
     },
 
     // ── SECTION 7 ──────────────────────────────────────────────────────────────
     {
       heading: "Instrumental Methods of Analysis",
-      body: `The "wet" chemical tests in this topic are cheap and work in any school lab, but modern analysis usually relies on **instrumental methods** — machines that detect and measure substances electronically. You are not expected to know how the machines work in detail, but you ARE expected to know **why instrumental methods are used in preference to test-tube methods**.
+      body: `*(Edexcel 4CH1 Exam Note: instrumental methods are not in the 4CH1 specification, so this whole section and its questions are extension only.)*
+
+The "wet" chemical tests in this topic are cheap and work in any school lab, but modern analysis usually relies on **instrumental methods** — machines that detect and measure substances electronically. This section explains **why instrumental methods are often used in preference to test-tube methods**.
 
 **Advantages of instrumental methods over chemical (test-tube) tests:**
 - **More sensitive** — they detect very small amounts of a substance (down to trace levels) that a chemical test would miss.
@@ -340,10 +354,11 @@ The solubility in ammonia is a useful extra test to distinguish the three.
 - **Faster** — many samples can be analysed quickly, often automatically.
 - **Need only a tiny sample** — useful in forensic, medical and environmental work where little material is available.
 
-**Examples you may meet (names only at IGCSE):**
+**Examples (names only):**
 - **Mass spectrometry** — identifies elements and isotopes and measures relative atomic/molecular mass; it is how the isotopic composition of an element is found.
 - **Atomic absorption / emission spectroscopy** — identifies and measures metal ions (a precise, instrumental version of the flame test).
-- **Infrared (IR) spectroscopy** and **chromatography linked to detectors (e.g. GC, HPLC)** — separate and identify the components of a mixture.
+- **Chromatography linked to detectors (e.g. GC, HPLC)** — separates the components of a mixture and measures each one.
+- **Infrared (IR) spectroscopy** — helps to identify a compound from the bonds it contains.
 
 **The trade-off:** instrumental methods are very powerful but the equipment is expensive, large and needs trained operators — which is why simple chemical tests are still taught and used for quick, routine identification.`,
       diagrams: [
@@ -368,14 +383,14 @@ The solubility in ammonia is a useful extra test to distinguish the three.
         },
       ],
       keyPoints: [
-        "Instrumental methods are more sensitive, more accurate, faster, and need only a small sample.",
+        "Extension (not in 4CH1): instrumental methods are more sensitive, more accurate, faster, and need only a small sample.",
         "Results are read electronically, removing human error in judging a colour.",
         "Mass spectrometry identifies isotopes and measures relative atomic/molecular mass.",
         "Drawbacks: equipment is expensive, large and needs trained operators.",
         "Simple chemical tests are still used for quick, cheap, routine identification.",
       ],
       thinkDeeper: "A flame test tells you copper is present from a blue-green colour judged by eye; an atomic emission spectrometer measures the exact wavelengths of light emitted and their intensity, so it can both identify the metal AND state precisely how much is present, even in a trace sample. The instrument is doing the same physics as the flame test — electrons dropping back to lower energy levels and emitting light — but measuring it quantitatively instead of by eye.",
-      strategies: ["For 'why use instrumental methods' questions, give a comparison word: more sensitive / more accurate / faster / smaller sample", "Name a method only if asked — mass spectrometry is the safest example to quote"],
+      strategies: ["Extension: for 'why use instrumental methods' questions, give a comparison word: more sensitive / more accurate / faster / smaller sample", "Name a method only if asked — mass spectrometry is the safest example to quote"],
     },
   ],
 
@@ -389,36 +404,36 @@ The solubility in ammonia is a useful extra test to distinguish the three.
       "Filtration separates insoluble solid (residue) from liquid (filtrate).",
       "Crystallisation gives pure solid crystals from solution by evaporation then slow cooling.",
       "Fractional distillation separates liquids with close boiling points using a fractionating column.",
-      "Cu²⁺ gives a blue precipitate with NaOH(aq) and a deep blue solution in excess NH3(aq).",
+      "Cu²⁺ gives a blue precipitate with NaOH(aq). (Extension: a deep blue solution in excess NH3(aq).)",
       "Fe²⁺ gives a green precipitate and Fe³⁺ gives a red-brown precipitate with NaOH(aq).",
-      "Al³⁺ and Zn²⁺ give white precipitates with NaOH that dissolve in excess; Ca²⁺ does not dissolve.",
+      "Extension (beyond 4CH1): Al³⁺ and Zn²⁺ give white precipitates with NaOH that dissolve in excess; the white Ca²⁺ precipitate does not.",
       "Flame test colours: Li⁺ red, Na⁺ yellow, K⁺ lilac, Ca²⁺ orange-red, Cu²⁺ blue-green.",
       "Sulfate test: acidify with HCl then add Ba²⁺ → white precipitate (BaSO4).",
       "Halide tests: acidify with HNO3 then AgNO3 → Cl⁻ white, Br⁻ cream, I⁻ yellow precipitate.",
-      "Gas tests: H2 squeaky pop; O2 relights splint; CO2 milky limewater; NH3 red litmus → blue; Cl2 bleaches litmus.",
+      "Gas tests: H2 gives a squeaky pop with a lit splint; O2 relights a glowing splint; CO2 milky limewater; NH3 red litmus → blue; Cl2 bleaches litmus.",
       "SO2 (Cambridge extension) decolourises damp acidified potassium manganate(VII) from purple to colourless.",
       "Test for water: anhydrous (white) copper(II) sulfate turns blue, or blue cobalt(II) chloride paper turns pink.",
-      "Instrumental methods (e.g. mass spectrometry) are more sensitive, more accurate, faster and need only a small sample than chemical tests.",
+      "Extension (beyond 4CH1): instrumental methods (e.g. mass spectrometry) are more sensitive, more accurate, faster and need only a small sample than chemical tests.",
     ],
     flashcards: [
       { front: "What observation confirms a pure substance at its melting point?", back: "It melts sharply at a single fixed temperature; no broadening of the melting range." },
       { front: "What does a broad, depressed melting range indicate?", back: "The presence of impurities — impurities disrupt the crystal lattice, lowering and broadening the melting point." },
       { front: "Give the formula for calculating Rf.", back: "Rf = distance moved by spot / distance moved by solvent front (both measured from the pencil baseline)." },
       { front: "Why must the solvent level be below the baseline in paper chromatography?", back: "If the baseline is submerged, the spots dissolve directly into the solvent instead of being carried up the paper." },
-      { front: "What colour precipitate does Cu²⁺ give with NaOH(aq)?", back: "Blue precipitate (copper(II) hydroxide). It does NOT dissolve in excess NaOH but dissolves in excess NH3 to give a deep blue solution." },
-      { front: "How do you distinguish Al³⁺ from Ca²⁺ using NaOH(aq)?", back: "Both give a white precipitate, but Al³⁺ dissolves in excess NaOH (forming aluminate); Ca²⁺ does NOT dissolve in excess." },
+      { front: "What colour precipitate does Cu²⁺ give with NaOH(aq)?", back: "Blue precipitate (copper(II) hydroxide). It does NOT dissolve in excess NaOH. (Extension: it does dissolve in excess NH3, giving a deep blue solution.)" },
+      { front: "Extension (beyond 4CH1): how do you distinguish Al³⁺ from Ca²⁺ using NaOH(aq)?", back: "Both give a white precipitate, but Al³⁺ dissolves in excess NaOH (forming aluminate); Ca²⁺ does NOT dissolve in excess." },
       { front: "What is the flame test colour for potassium?", back: "Lilac." },
       { front: "Describe the test and positive result for sulfate ions.", back: "Acidify with dilute HCl, then add barium chloride or barium nitrate solution. A white precipitate of BaSO4 forms immediately." },
-      { front: "How are Cl⁻, Br⁻, and I⁻ distinguished?", back: "Acidify with dilute HNO3, add silver nitrate solution: Cl⁻ → white precipitate; Br⁻ → cream; I⁻ → yellow. Also use solubility in ammonia to confirm." },
+      { front: "How are Cl⁻, Br⁻, and I⁻ distinguished?", back: "Acidify with dilute HNO3, add silver nitrate solution: Cl⁻ → white precipitate; Br⁻ → cream; I⁻ → yellow. (Extension: solubility in ammonia confirms it.)" },
       { front: "What gas is produced when a carbonate is added to acid?", back: "Carbon dioxide (CO2); confirmed by turning limewater milky." },
       { front: "What gas turns damp red litmus paper blue?", back: "Ammonia (NH3)." },
-      { front: "What is a locating agent in paper chromatography?", back: "A reagent used to reveal colourless spots, e.g. ninhydrin (gives purple with amino acids) or UV lamp (spots appear dark under UV)." },
+      { front: "Extension (beyond 4CH1): what is a locating agent in paper chromatography?", back: "A reagent used to reveal colourless spots, e.g. ninhydrin (gives purple with amino acids) or UV lamp (spots appear dark under UV)." },
       { front: "How do you test for water, and prove it is PURE water?", back: "Presence of water: anhydrous white copper(II) sulfate turns blue, OR blue cobalt(II) chloride paper turns pink. Purity: a sharp boiling point of exactly 100 °C (or freezing point 0 °C) at standard pressure — an impurity would raise the boiling point." },
       { front: "Test for sulfur dioxide gas (Cambridge extension)?", back: "Hold damp acidified potassium manganate(VII) paper in the gas — the purple colour is decolourised (turns colourless), because SO2 is a reducing agent." },
-      { front: "Give four reasons instrumental methods are preferred over chemical tests.", back: "They are more sensitive (detect trace amounts), more accurate (no human colour-matching error), faster, and need only a very small sample. Drawback: equipment is expensive and needs trained operators." },
+      { front: "Extension (beyond 4CH1): give four reasons instrumental methods are preferred over chemical tests.", back: "They are more sensitive (detect trace amounts), more accurate (no human colour-matching error), faster, and need only a very small sample. Drawback: equipment is expensive and needs trained operators." },
     ],
     keyTerms: [
-      { term: "Pure substance", definition: "A substance containing only one type of particle (element or compound), characterised by a sharp, fixed melting and boiling point." },
+      { term: "Pure substance", definition: "A single element or a single compound, not mixed with anything else; it has a sharp, fixed melting point and boiling point." },
       { term: "Melting point range", definition: "The temperature interval over which a solid melts; a wide range indicates impurity." },
       { term: "Filtration", definition: "The separation of an insoluble solid (residue) from a liquid (filtrate) using filter paper." },
       { term: "Crystallisation", definition: "A purification technique in which a solid is dissolved, the solvent partly evaporated, then the solution cooled to allow pure crystals to form." },
@@ -426,12 +441,12 @@ The solubility in ammonia is a useful extra test to distinguish the three.
       { term: "Fractional distillation", definition: "Separation of a mixture of liquids with similar boiling points using a fractionating column that provides many cycles of condensation and re-evaporation." },
       { term: "Paper chromatography", definition: "A technique for separating soluble substances based on their differential distribution between a mobile solvent phase and a stationary paper phase." },
       { term: "Rf value", definition: "Retardation factor; the ratio of the distance moved by a substance to the distance moved by the solvent front, measured from the pencil baseline. A characteristic constant for a given substance and solvent." },
-      { term: "Locating agent", definition: "A reagent (e.g. ninhydrin, UV light) used to reveal colourless separated spots on a chromatogram." },
+      { term: "Locating agent", definition: "(Extension, beyond 4CH1) A reagent such as ninhydrin, or UV light, used to reveal colourless separated spots on a chromatogram." },
       { term: "Precipitate", definition: "An insoluble solid formed when two solutions are mixed; used in ion identification tests." },
       { term: "Limewater", definition: "Aqueous calcium hydroxide, Ca(OH)2(aq); turns milky (white precipitate of CaCO3) in the presence of carbon dioxide gas." },
-      { term: "Amphoteric hydroxide", definition: "A metal hydroxide (e.g. Al(OH)3, Zn(OH)2) that dissolves in both excess acid and excess alkali, unlike basic hydroxides such as Ca(OH)2." },
-      { term: "Instrumental method", definition: "An analytical method using a machine (e.g. mass spectrometry, spectroscopy) to identify and measure substances electronically; more sensitive, accurate and faster than chemical tests and needs only a small sample." },
-      { term: "Mass spectrometry", definition: "An instrumental method that identifies isotopes and measures relative atomic or molecular mass; used to determine the isotopic composition of an element." },
+      { term: "Amphoteric hydroxide", definition: "(Extension, beyond 4CH1) A metal hydroxide (e.g. Al(OH)3, Zn(OH)2) that dissolves in both excess acid and excess alkali, unlike basic hydroxides such as Ca(OH)2." },
+      { term: "Instrumental method", definition: "(Extension, beyond 4CH1) An analytical method using a machine (e.g. mass spectrometry, spectroscopy) to identify and measure substances electronically; more sensitive, accurate and faster than chemical tests and needs only a small sample." },
+      { term: "Mass spectrometry", definition: "(Extension, beyond 4CH1) An instrumental method that identifies isotopes and measures relative atomic or molecular mass; used to determine the isotopic composition of an element." },
       { term: "Reducing agent (in gas tests)", definition: "A species that donates electrons and is itself oxidised; sulfur dioxide acts as one, decolourising purple acidified potassium manganate(VII)." },
     ],
   },
@@ -519,7 +534,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
     qa: [
       {
         id: "chem-analysis-qa-q01",
-        question: "A student performs a flame test on an unknown compound and observes a yellow flame. They then dissolve the compound in water and add a few drops of dilute nitric acid followed by silver nitrate solution. A white precipitate forms. (a) Identify the cation and the anion. (b) Name the compound. (c) Write an ionic equation for the reaction with silver nitrate solution. [5 marks]",
+        question: "A student performs a flame test on an unknown compound and observes a yellow flame. They then dissolve the compound in water and add a few drops of dilute nitric acid followed by silver nitrate solution. A white precipitate forms. (a) Identify the cation and the anion. (b) Name the compound. (c) Write an ionic equation, with state symbols, for the reaction with silver nitrate solution. [5 marks]",
         marks: 5,
         modelAnswer: "(a) Yellow flame → Na⁺ (sodium ion). White precipitate with acidified silver nitrate → Cl⁻ (chloride ion). (b) The compound is sodium chloride, NaCl. (c) Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
         markScheme: [
@@ -542,14 +557,14 @@ The solubility in ammonia is a useful extra test to distinguish the three.
       },
       {
         id: "chem-analysis-qa-q02",
-        question: "A mixture of two inks (A and B) is analysed by paper chromatography. The solvent front moves 12.6 cm from the baseline. Ink A produces one spot at 5.04 cm and Ink B produces one spot at 10.08 cm from the baseline. A reference dye (indigo, Rf = 0.80) is run alongside. (a) Calculate the Rf values for inks A and B. (2 marks) (b) Identify which ink, if either, contains indigo. Justify your answer. (2 marks) (c) The spots for A and B are colourless. State a locating agent you could use to reveal them, and describe the expected result. (2 marks)",
+        question: "A mixture of two inks (A and B) is analysed by paper chromatography. The solvent front moves 12.6 cm from the baseline. Ink A produces one spot at 5.04 cm and Ink B produces one spot at 10.08 cm from the baseline. A reference dye (indigo, Rf = 0.80) is run alongside. (a) Calculate the Rf values for inks A and B. (2 marks) (b) Identify which ink, if either, contains indigo. Justify your answer. (2 marks) (c) Extension (beyond 4CH1): in a different experiment the separated substances are amino acids, which are colourless. State a locating agent you could use to reveal the spots, and describe the expected result. (2 marks)",
         marks: 6,
-        modelAnswer: "(a) Rf(A) = 5.04 / 12.6 = 0.40. Rf(B) = 10.08 / 12.6 = 0.80. (b) Ink B contains indigo, as its Rf (0.80) matches that of the reference indigo dye (0.80) in the same solvent and conditions. Ink A has Rf = 0.40 so it is a different substance. (c) If the colourless compounds are amino acids, ninhydrin solution could be sprayed on the paper and then heated; the spots would appear as purple/brown marks. (Alternatively: view under UV light — spots appear dark against the fluorescent background.)",
+        modelAnswer: "(a) Rf(A) = 5.04 / 12.6 = 0.40. Rf(B) = 10.08 / 12.6 = 0.80. (b) Ink B contains indigo, because its Rf (0.80) matches that of the reference indigo dye (0.80) in the same solvent and conditions. Ink A has Rf = 0.40, so it is a different substance. (c) Spray the paper with ninhydrin solution and warm it; the amino acid spots show up purple/brown. (Alternatively, view fluorescent paper under UV light: spots that absorb UV look dark.)",
         markScheme: [
           "Rf(A) = 5.04 / 12.6 = 0.40 [1]",
           "Rf(B) = 10.08 / 12.6 = 0.80 [1]",
-          "Ink B identified as containing indigo [1]",
-          "Justified by matching Rf value (0.80) in the same solvent [1]",
+          "Ink B contains indigo [1]",
+          "Its Rf (0.80) matches the reference in the same solvent [1]",
           "Named a valid locating agent (ninhydrin / UV light) [1]",
           "Correct expected observation (purple/brown spots with ninhydrin; dark spots under UV) [1]",
         ],
@@ -560,7 +575,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           "Write out the Rf formula first: Rf = distance spot / distance solvent front.",
           "Both distances are measured from the same starting point — the pencil baseline.",
           "To confirm identity by chromatography, the Rf of the unknown must match the Rf of the reference in the same solvent.",
-          "A locating agent makes a colourless spot visible — think ninhydrin for organic molecules or UV for UV-absorbing compounds.",
+          "A locating agent makes a colourless spot visible — think ninhydrin for amino acids, or UV for substances that absorb UV.",
         ],
         strategy: "Calculate Rf values numerically before attempting the identification comparison.",
         solutions: [
@@ -584,16 +599,16 @@ The solubility in ammonia is a useful extra test to distinguish the three.
       },
       {
         id: "chem-analysis-qa-q03",
-        question: "An unknown white solid X is suspected to be either aluminium sulfate, Al2(SO4)3, or zinc chloride, ZnCl2. Describe a series of chemical tests that would distinguish between them, stating the reagents, procedure, and expected observations for each test. Explain how your results identify the compound. [6 marks]",
+        question: "Extension (telling Al³⁺ from Zn²⁺ is beyond 4CH1): An unknown white solid X is suspected to be either aluminium sulfate, Al2(SO4)3, or zinc chloride, ZnCl2. Describe a series of chemical tests that would distinguish between them, stating the reagents, procedure, and expected observations for each test. Explain how your results identify the compound. [6 marks]",
         marks: 6,
-        modelAnswer: "Test 1 — Anion test. Dissolve X in water. Acidify with dilute HCl, then add barium chloride solution. If a white precipitate forms immediately, sulfate (SO4²⁻) is confirmed → solid X is aluminium sulfate. If no precipitate, take a fresh portion of the solution, acidify it with dilute nitric acid and add silver nitrate solution: a white precipitate of AgCl confirms chloride (Cl⁻) → solid X is zinc chloride.\n\nTest 2 — Cation test (confirm). Dissolve X in water and add excess aqueous sodium hydroxide. Both Al³⁺ and Zn²⁺ give a white precipitate that dissolves in excess NaOH. To distinguish further, add excess aqueous ammonia: Al³⁺ precipitate does NOT dissolve in excess NH3; Zn²⁺ precipitate DOES dissolve. This confirms whether the cation is Al³⁺ or Zn²⁺. The two results together uniquely identify the compound.",
+        modelAnswer: "Test 1 — Anion test. Dissolve X in water. Acidify with dilute HCl, then add barium chloride solution. If a white precipitate forms immediately, sulfate (SO4²⁻) is confirmed → solid X is aluminium sulfate. If no precipitate, take a fresh portion of the solution, acidify it with dilute nitric acid and add silver nitrate solution: a white precipitate of AgCl confirms chloride (Cl⁻) → solid X is zinc chloride.\n\nTest 2 — Cation test (confirm). Dissolve X in water and add excess aqueous sodium hydroxide. Both Al³⁺ and Zn²⁺ give a white precipitate that dissolves in excess NaOH. To tell them apart, take a fresh portion and add aqueous ammonia, a few drops at first and then excess: the Al³⁺ precipitate does NOT dissolve in excess NH3; the Zn²⁺ precipitate DOES dissolve. This confirms whether the cation is Al³⁺ or Zn²⁺. The two results together uniquely identify the compound.",
         markScheme: [
           "Dissolve in water / prepare aqueous solution [1]",
           "Acidify with HCl then add Ba²⁺ solution: white precipitate confirms SO4²⁻ (aluminium sulfate) / no precipitate rules out sulfate [1]",
           "If no sulfate: acidify with HNO3 then add AgNO3: white precipitate confirms Cl⁻ (zinc chloride) [1]",
-          "Add excess NaOH: white precipitate in both cases [1]",
-          "Add excess NH3: dissolves for Zn²⁺ but not for Al³⁺ — distinguishes cations [1]",
-          "Correct conclusion linking all observations to identify the compound [1]",
+          "Cation test: NaOH(aq) or aqueous ammonia gives a white precipitate with both Al³⁺ and Zn²⁺ [1]",
+          "Excess aqueous ammonia (fresh portion): the precipitate dissolves for Zn²⁺ but not for Al³⁺ [1]",
+          "Sulfate and Al³⁺ → X is aluminium sulfate; chloride and Zn²⁺ → X is zinc chloride [1]",
         ],
         commonError: "Students often forget to acidify before the barium chloride test, allowing carbonate or other anions to give false positives. Also, they may not test cation AND anion — testing only one gives a less certain identification.",
         guideRef: "Identifying Anions",
@@ -639,7 +654,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             question: "Which technique separates an insoluble solid from a liquid?",
             options: ["Crystallisation", "Filtration", "Simple distillation", "Chromatography"],
             answerIndex: 1,
-            explanation: "Filtration traps an insoluble solid (the residue) on filter paper while the liquid (filtrate) passes through. Crystallisation and distillation recover dissolved solutes; chromatography separates soluble substances.",
+            explanation: "Filtration traps an insoluble solid (the residue) on filter paper while the liquid (filtrate) passes through. Crystallisation recovers a dissolved solid, simple distillation recovers the liquid (the solvent), and chromatography separates soluble substances.",
             guideRef: "Separation and Purification Techniques",
             difficulty: "warmup",
           },
@@ -857,7 +872,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bm2-05",
-            question: "Amino acids are colourless. Which method reveals their separated spots on a chromatogram?",
+            question: "Extension (beyond 4CH1): Amino acids are colourless. Which method reveals their separated spots on a chromatogram?",
             options: [
               "Heating the paper until it chars",
               "Spraying with ninhydrin and warming",
@@ -1021,7 +1036,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bm3-05",
-            question: "A white precipitate forms with NaOH(aq) and DISSOLVES in excess NaOH. Adding aqueous ammonia also gives a white precipitate that DISSOLVES in excess ammonia. Which ion is present?",
+            question: "Extension (beyond 4CH1): A white precipitate forms with NaOH(aq) and DISSOLVES in excess NaOH. Adding aqueous ammonia also gives a white precipitate that DISSOLVES in excess ammonia. Which ion is present?",
             options: ["Al³⁺", "Ca²⁺", "Zn²⁺", "Fe²⁺"],
             answerIndex: 2,
             explanation: "Zn²⁺ gives a white precipitate that dissolves in BOTH excess NaOH and excess ammonia. Al³⁺ dissolves in excess NaOH but NOT in excess ammonia; Ca²⁺ gives a white precipitate with NaOH that does not dissolve in excess (and no precipitate with ammonia); Fe²⁺ gives green, not white.",
@@ -1035,7 +1050,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bm3-06",
-            question: "Aqueous ammonia is added to a blue solution. A precipitate forms and then dissolves in excess to give a deep blue solution. Which ion is present?",
+            question: "Extension (beyond 4CH1): Aqueous ammonia is added to a blue solution. A precipitate forms and then dissolves in excess to give a deep blue solution. Which ion is present?",
             options: ["Fe²⁺", "Cu²⁺", "Zn²⁺", "Al³⁺"],
             answerIndex: 1,
             explanation: "Cu²⁺ forms a pale blue precipitate that dissolves in EXCESS ammonia to give a deep blue solution (the tetraamminecopper(II) complex). Zn²⁺ dissolves in excess ammonia but the solution is colourless; Al³⁺ does not dissolve in excess ammonia.",
@@ -1087,7 +1102,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bm3-09",
-            question: "Two colourless solutions both give a white precipitate with NaOH(aq) that is insoluble in excess. A flame test gives an orange-red colour for one and no clear colour for the other. Which two ions are present?",
+            question: "Extension (beyond 4CH1): Two colourless solutions both give a white precipitate with NaOH(aq) that is insoluble in excess. A flame test gives an orange-red colour for one and no clear colour for the other. Which two ions are present?",
             options: [
               "Ca²⁺ and Mg²⁺",
               "Zn²⁺ and Al³⁺",
@@ -1218,7 +1233,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bm4-07",
-            question: "How is the nitrate ion (NO₃⁻) tested for in solution?",
+            question: "Extension (beyond 4CH1): How is the nitrate ion (NO₃⁻) tested for in solution?",
             options: [
               "Add silver nitrate — white precipitate",
               "Add aluminium powder and NaOH(aq), warm — ammonia gas evolved",
@@ -1307,13 +1322,13 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             id: "chem-analysis-bq1-01",
             question: "Define what is meant by a 'pure substance' in chemistry, and state the two physical measurements used to test purity. [3 marks]",
             marks: 3,
-            modelAnswer: "A pure substance contains only one type of particle — a single element or a single compound, with nothing else mixed in. Purity is tested by measuring (1) the melting point — a pure solid melts sharply at one fixed temperature — and (2) the boiling point — a pure liquid boils at one fixed temperature at a given pressure.",
+            modelAnswer: "A pure substance is a single element or a single compound, with nothing else mixed in. Purity is tested by measuring (1) the melting point — a pure solid melts sharply at one fixed temperature — and (2) the boiling point — a pure liquid boils at one fixed temperature at a given pressure.",
             markScheme: [
-              "Pure substance = only one element / one compound (single type of particle) [1]",
+              "Pure substance = only one element or one compound, not mixed with anything else (accept 'one type of particle') [1]",
               "Melting point used to test purity (sharp/fixed for pure) [1]",
               "Boiling point used to test purity (sharp/fixed for pure) [1]",
             ],
-            commonError: "Using the everyday meaning of 'pure' (e.g. natural or unadulterated) rather than the chemical definition of one type of particle.",
+            commonError: "Using the everyday meaning of 'pure' (e.g. natural or unadulterated) rather than the chemical definition: one element or one compound, not mixed with anything else.",
             guideRef: "Purity and Why It Matters",
             difficulty: "warmup",
           },
@@ -1325,7 +1340,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             markScheme: [
               "Pour mixture through filter paper in a funnel [1]",
               "Solid trapped on the paper = residue [1]",
-              "Liquid passing through = filtrate [1]",
+              "Liquid that passes through = filtrate [1]",
             ],
             commonError: "Swapping the terms 'residue' and 'filtrate', or not naming both fractions.",
             guideRef: "Separation and Purification Techniques",
@@ -1360,7 +1375,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             markScheme: [
               "Heat to evaporate some solvent / form a saturated solution [1]",
               "Cool the solution (slowly) to crystallise [1]",
-              "Filter, wash with cold water and dry the crystals [1]",
+              "Filter and dry the crystals (optional: wash with a little cold water first) [1]",
               "Slow cooling gives larger, purer crystals / excludes impurities from lattice [1]",
               "Evaporating to dryness leaves impurities behind / can decompose the salt [1]",
             ],
@@ -1400,7 +1415,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             id: "chem-analysis-bq1-06",
             question: "Two solid samples of the same compound are claimed to be pure. Sample A melts at 80 °C exactly; sample B melts over 72–78 °C. (a) State which sample is purer and justify your answer. [2 marks] (b) Explain, in terms of the crystal lattice, why impurities affect the melting point in this way. [2 marks]",
             marks: 4,
-            modelAnswer: "(a) Sample A is purer because it melts sharply at a single fixed temperature (80 °C). Sample B melts over a depressed and broadened range (72–78 °C), which is the signature of impurity. (b) In a pure solid the particles are arranged in a regular, repeating crystal lattice held together by uniform forces, so they all break free at one temperature. Impurity particles disrupt this regular lattice, so less energy is needed for melting to begin (the melting point is depressed) and, because the disruption varies, melting occurs over a range rather than at a single sharp temperature.",
+            modelAnswer: "(a) Sample A is purer because it melts sharply at a single fixed temperature (80 °C). Sample B melts over a depressed and broadened range (72–78 °C), which is the signature of impurity. (b) In a pure solid the particles are arranged in a regular, repeating crystal lattice held together by uniform forces, so they all break free at one temperature. Impurity particles disrupt this regular lattice, so less energy is needed for melting to begin (the melting point is depressed) and melting is spread over a range rather than happening at a single sharp temperature, because the impurity collects in the first liquid that forms and is then diluted as more solid melts.",
             markScheme: [
               "Sample A is purer [1]",
               "Justification: A melts sharply at one temperature / B melts over a depressed, broad range [1]",
@@ -1426,9 +1441,9 @@ The solubility in ammonia is a useful extra test to distinguish the three.
               "Dissolve the salt in water / sand stays undissolved [1]",
               "Filter: sand = residue, salt solution = filtrate [1]",
               "Heat filtrate to evaporate some water / concentrate the solution [1]",
-              "Stop before dryness and cool to crystallise [1]",
+              "Stop heating before it is dry and leave it to cool so that crystals form [1]",
               "Filter / separate the crystals [1]",
-              "Wash with cold water and dry [1]",
+              "Dry the crystals, e.g. between filter papers or in a warm oven (a quick wash with cold water first is good practice) [1]",
             ],
             commonError: "Evaporating the solution to dryness, which leaves any dissolved impurities in the salt and gives a less pure product.",
             guideRef: "Separation and Purification Techniques",
@@ -1449,8 +1464,8 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             markScheme: [
               "Thermometer bulb level with the side-arm / outlet to condenser [1]",
               "So it reads the vapour (boiling) temperature of the distillate [1]",
-              "Condenser cools vapour so it condenses to liquid [1]",
-              "Cold water in the jacket (in at bottom, out at top) for efficient cooling [1]",
+              "The condenser cools the vapour (cold water flows through its jacket) [1]",
+              "so the vapour condenses / turns back into a liquid [1]",
               "Cobalt chloride blue to pink shows water present [1]",
               "Boiling at exactly 100 °C shows it is pure water [1]",
             ],
@@ -1558,8 +1573,8 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             markScheme: [
               "Same sheet/run = identical conditions (same solvent, paper, solvent-front distance) [1]",
               "Allows a direct/fair comparison of Rf values [1]",
-              "Pen B is (probably) the same ink as the note's ink (matching Rf) [1]",
-              "Limitation: different substances can share an Rf; confirm with a second solvent [1]",
+              "Pen B's ink is very likely the same as the note's ink, because the Rf values match [1]",
+              "Limitation: different inks can give the same Rf values in one solvent (so a second solvent is needed to be sure) [1]",
             ],
             commonError: "Stating that matching Rf values prove the inks are identical, ignoring that different substances can coincidentally have the same Rf in one solvent.",
             guideRef: "Paper Chromatography and Rf Values",
@@ -1573,7 +1588,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq2-04",
-            question: "A mixture of amino acids is separated by paper chromatography but the spots are colourless. (a) Explain why a locating agent is needed. [1 mark] (b) Describe how to use ninhydrin to reveal the spots and state the result. [2 marks] (c) The solvent front travelled 14.0 cm and one revealed spot is 5.6 cm from the baseline. Calculate its Rf value. [2 marks]",
+            question: "Extension (parts (a) and (b) are beyond 4CH1): A mixture of amino acids is separated by paper chromatography but the spots are colourless. (a) Explain why a locating agent is needed. [1 mark] (b) Describe how to use ninhydrin to reveal the spots and state the result. [2 marks] (c) The solvent front travelled 14.0 cm and one revealed spot is 5.6 cm from the baseline. Calculate its Rf value. [2 marks]",
             marks: 5,
             modelAnswer: "(a) The amino acids are colourless, so the separated spots cannot be seen on the paper; a locating agent is needed to make them visible. (b) Spray the dried chromatogram with ninhydrin solution and then warm it (e.g. in an oven or with a hair dryer); the amino-acid spots develop a purple/brown colour where they are located. (c) Rf = distance moved by spot ÷ distance moved by solvent front = 5.6 ÷ 14.0 = 0.40.",
             markScheme: [
@@ -1612,8 +1627,8 @@ The solubility in ammonia is a useful extra test to distinguish the three.
               "(a) Correct method / working shown: Rf = 7.5 / 12.5 [1]",
               "(a) Correct value: Rf = 0.60 [1]",
               "(b) Yes, could be substance X — matching Rf (0.60) in the same solvent / same Rf as X [1]",
-              "(c) The spot is NOT substance X / first match in solvent 1 was a coincidence [1]",
-              "(c) Identity should be confirmed in more than one solvent / two solvents for reliable identification [1]",
+              "(c) The spot is NOT substance X [1]",
+              "(c) The match in solvent 1 was a coincidence: one matching Rf does not prove identity (or: more than one solvent is needed) [1]",
             ],
             commonError: "Concluding the spot definitely IS substance X from a single-solvent match, when a different solvent can disprove it.",
             guideRef: "Paper Chromatography and Rf Values",
@@ -1644,8 +1659,8 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             markScheme: [
               "Pencil baseline near the bottom of the paper [1]",
               "Place a small spot of ink on the baseline and let it dry [1]",
-              "Solvent level below the baseline; stand paper in covered tank [1]",
-              "Allow solvent to rise, then mark the solvent front and dry [1]",
+              "Stand the paper in the solvent with the solvent level below the baseline (a lid is good practice) [1]",
+              "Leave it until the solvent has risen most of the way up the paper, then take it out and let it dry [1]",
               "Count spots = number of different dyes (one spot = pure, several = mixture) [1]",
             ],
             commonError: "Letting the solvent rise above the level of the baseline at the start, or using ink rather than pencil for the baseline.",
@@ -1730,12 +1745,12 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq2-10",
-            question: "A colourless mixture is separated by chromatography and viewed under a UV lamp; two dark spots appear. (a) Explain how the UV lamp acts as a locating agent here. [2 marks] (b) Suggest one advantage of using a UV lamp instead of a chemical locating agent such as ninhydrin. [1 mark]",
+            question: "Extension (beyond 4CH1): A colourless mixture is separated by chromatography and viewed under a UV lamp; two dark spots appear. (a) Explain how the UV lamp acts as a locating agent here. [2 marks] (b) Suggest one advantage of using a UV lamp instead of a chemical locating agent such as ninhydrin. [1 mark]",
             marks: 3,
             modelAnswer: "(a) The chromatography paper contains a fluorescent dye that glows under UV light. The separated spots absorb the UV light instead of fluorescing, so they appear as dark patches against the bright glowing background, revealing where the colourless substances are. (b) A UV lamp does not chemically react with or alter the substances, so the sample is not destroyed and can be recovered or tested further (and no spraying reagent is needed).",
             markScheme: [
               "Paper fluoresces under UV / spots absorb UV and appear dark [1]",
-              "Dark spots show the position of the colourless substances [1]",
+              "The dark spots mark where the colourless substances are [1]",
               "Advantage: non-destructive / does not chemically change the sample (or: no reagent needed) [1]",
             ],
             commonError: "Saying the spots glow brightly under UV; usually the background fluoresces and the spots appear dark by absorbing the UV.",
@@ -1772,7 +1787,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-02",
-            question: "A solution is divided into two portions. Aqueous sodium hydroxide is added to the first and aqueous ammonia to the second. Both give a pale blue precipitate, and with the second portion the precipitate dissolves in excess to give a deep blue solution. (a) Identify the cation. [1 mark] (b) Write the ionic equation for the reaction with hydroxide ions. [2 marks] (c) State what is seen when excess sodium hydroxide is added to the first portion. [1 mark]",
+            question: "Extension (the aqueous ammonia part is beyond 4CH1): A solution is divided into two portions. Aqueous sodium hydroxide is added to the first and aqueous ammonia to the second. Both give a pale blue precipitate, and with the second portion the precipitate dissolves in excess to give a deep blue solution. (a) Identify the cation. [1 mark] (b) Write the ionic equation, with state symbols, for the reaction with hydroxide ions. [2 marks] (c) State what is seen when excess sodium hydroxide is added to the first portion. [1 mark]",
             marks: 4,
             modelAnswer: "(a) The cation is copper(II), Cu²⁺. (b) Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s). (c) When excess sodium hydroxide is added to the first portion, the blue precipitate does NOT dissolve (it stays as a blue precipitate) — unlike with excess ammonia, where it would dissolve to a deep blue solution.",
             markScheme: [
@@ -1793,7 +1808,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-03",
-            question: "Explain why using aqueous sodium hydroxide alone to distinguish between solutions of zinc nitrate, calcium nitrate and aluminium nitrate is NOT fully possible, and state which additional reagent resolves the ambiguity. [4 marks]",
+            question: "Extension (beyond 4CH1): Explain why using aqueous sodium hydroxide alone to distinguish between solutions of zinc nitrate, calcium nitrate and aluminium nitrate is NOT fully possible, and state which additional reagent resolves the ambiguity. [4 marks]",
             marks: 4,
             modelAnswer: "All three of Zn²⁺, Ca²⁺ and Al³⁺ give a WHITE precipitate with sodium hydroxide, so the initial colour does not distinguish them. Testing solubility in EXCESS sodium hydroxide helps partly: Ca²⁺ stays as a white precipitate (insoluble in excess), so calcium can be identified; but BOTH Zn²⁺ and Al³⁺ dissolve in excess sodium hydroxide, so NaOH alone cannot tell zinc from aluminium. The additional reagent is aqueous ammonia: with excess ammonia the zinc precipitate dissolves (colourless solution) but the aluminium precipitate does NOT dissolve, distinguishing Zn²⁺ from Al³⁺.",
             markScheme: [
@@ -1820,11 +1835,11 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             modelAnswer: "Clean a piece of nichrome (or platinum) wire by dipping it in concentrated hydrochloric acid and holding it in the hot (blue) Bunsen flame until no colour is given to the flame. Dip the clean wire into the concentrated acid again and then into the solid sample (or its solution) so some sticks to the wire. Hold the wire at the edge of the blue Bunsen flame and observe the flame colour. The wire is cleaned with concentrated hydrochloric acid between samples to remove traces of previous ions — especially sodium, whose persistent yellow colour would otherwise mask or give a false flame-test result; the acid also forms volatile metal chlorides that vaporise readily in the flame.",
             markScheme: [
               "Clean wire in concentrated HCl and heat until no flame colour [1]",
-              "Dip wire in acid then in the sample; hold in the (blue) Bunsen flame [1]",
+              "Dip the clean wire in the sample and hold it in the blue (non-luminous) Bunsen flame [1]",
               "Cleaning removes traces of previous ions / contamination [1]",
-              "Especially sodium (persistent yellow) which would mask the true colour [1]",
+              "These would give their own colour and mask the true flame colour (e.g. sodium's persistent yellow) [1]",
             ],
-            commonError: "Not mentioning that sodium contamination in particular gives a persistent yellow flame that masks other colours.",
+            commonError: "Saying only that the wire is 'dirty'. Say what the contamination does: other ions left on the wire, such as sodium with its persistent yellow, mask the true flame colour.",
             guideRef: "Identifying Cations — NaOH, Ammonia and Flame Tests",
             difficulty: "core",
             hints: [
@@ -1836,7 +1851,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-05",
-            question: "Write balanced ionic equations, with state symbols, for the formation of the metal hydroxide precipitate from: (a) iron(II) ions, (b) iron(III) ions, (c) aluminium ions, reacting with hydroxide ions. [3 marks]",
+            question: "Write balanced ionic equations, with state symbols, for the formation of the metal hydroxide precipitate from: (a) iron(II) ions, (b) iron(III) ions, (c) aluminium ions (extension, beyond 4CH1), reacting with hydroxide ions. [3 marks]",
             marks: 3,
             modelAnswer: "(a) Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s). (b) Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s). (c) Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s).",
             markScheme: [
@@ -1855,13 +1870,13 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-06",
-            question: "A salt contains an ammonium ion. (a) Describe the test that confirms the ammonium ion, including reagent, condition and the positive result. [3 marks] (b) Write the equation for the reaction of ammonium ions with hydroxide ions to form ammonia gas. [2 marks]",
+            question: "A salt contains an ammonium ion. (a) Describe the test that confirms the ammonium ion, including reagent, condition and the positive result. [3 marks] (b) Write the ionic equation, with state symbols, for the reaction of ammonium ions with hydroxide ions to form ammonia gas. [2 marks]",
             marks: 5,
             modelAnswer: "(a) Add aqueous sodium hydroxide to the salt and warm the mixture gently. If ammonium ions are present, ammonia gas is given off, which is detected by holding a piece of damp red litmus paper at the mouth of the tube — it turns blue. (b) NH₄⁺(aq) + OH⁻(aq) → NH₃(g) + H₂O(l).",
             markScheme: [
               "Add sodium hydroxide / NaOH(aq) [1]",
-              "Warm the mixture; test gas with damp red litmus [1]",
-              "Damp red litmus turns blue (ammonia evolved) [1]",
+              "Warm the mixture [1]",
+              "The gas given off (ammonia) turns damp red litmus paper blue [1]",
               "Equation NH4⁺ + OH⁻ → NH3 + H2O (balanced) [1]",
               "Correct state symbols / NH3 as gas [1]",
             ],
@@ -1877,12 +1892,12 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-07",
-            question: "Two test tubes contain colourless solutions, one of magnesium chloride giving a white precipitate with NaOH and one of zinc chloride. Both give white precipitates with sodium hydroxide. Describe how adding EXCESS of each named reagent lets you decide which tube is zinc chloride. [4 marks]",
+            question: "Extension (beyond 4CH1): Two test tubes contain colourless solutions: one is magnesium chloride and the other is zinc chloride. Both give white precipitates with a few drops of sodium hydroxide solution. Describe how you could use more of the same reagent to find out which tube is zinc chloride. [4 marks]",
             marks: 4,
             modelAnswer: "Add aqueous sodium hydroxide to each: both form a white precipitate. Now add EXCESS sodium hydroxide to each: the zinc precipitate dissolves to give a colourless solution (zinc hydroxide is amphoteric), while the magnesium precipitate does NOT dissolve and stays white. The tube whose precipitate dissolves in excess sodium hydroxide is the zinc chloride. (Excess aqueous ammonia gives the same distinction: zinc hydroxide dissolves in excess ammonia, magnesium hydroxide does not.)",
             markScheme: [
-              "Both give a white precipitate with NaOH(aq) [1]",
-              "Add excess NaOH: zinc precipitate dissolves [1]",
+              "Add excess sodium hydroxide solution to each tube [1]",
+              "The zinc precipitate dissolves (to a colourless solution) [1]",
               "Magnesium precipitate does not dissolve / stays white [1]",
               "Tube whose precipitate dissolves in excess is zinc chloride [1]",
             ],
@@ -1899,14 +1914,14 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-08",
-            question: "A student finds a solution gives a green precipitate with sodium hydroxide that does not dissolve in excess. On standing in air, the precipitate slowly develops a red-brown colour. (a) Identify the original cation and explain the colour change. [3 marks] (b) State how aqueous ammonia would behave with this same cation. [1 mark]",
+            question: "A student finds a solution gives a green precipitate with sodium hydroxide that does not dissolve in excess. On standing in air, the precipitate slowly develops a red-brown colour. (a) Identify the original cation and explain the colour change. [3 marks] (b) Extension (beyond 4CH1): state how aqueous ammonia would behave with this same cation. [1 mark]",
             marks: 4,
             modelAnswer: "(a) The original cation is iron(II), Fe²⁺, which gives a green precipitate of Fe(OH)₂ that is insoluble in excess NaOH. On standing in air, oxygen oxidises the iron(II) to iron(III), so the precipitate turns red-brown as Fe(OH)₃ forms at the surface. (b) Aqueous ammonia would also give a green precipitate of iron(II) hydroxide, which does NOT dissolve in excess ammonia.",
             markScheme: [
               "Cation is Fe²⁺ / iron(II) (green precipitate) [1]",
-              "Green precipitate insoluble in excess NaOH [1]",
-              "Oxidised by oxygen in air to Fe³⁺ → red-brown Fe(OH)3 [1]",
-              "Ammonia also gives green precipitate, insoluble in excess [1]",
+              "The iron(II) hydroxide is oxidised by oxygen in the air [1]",
+              "Iron(III) hydroxide / Fe³⁺ forms, which is red-brown [1]",
+              "(b) Ammonia also gives a green precipitate (which does not dissolve in excess) [1]",
             ],
             commonError: "Identifying the ion as iron(III) because of the red-brown colour seen later; the ORIGINAL ion is iron(II) (green) that is then oxidised.",
             guideRef: "Identifying Cations — NaOH, Ammonia and Flame Tests",
@@ -1920,7 +1935,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-09",
-            question: "Explain why aluminium hydroxide dissolves in excess sodium hydroxide but calcium hydroxide does not. [2 marks]",
+            question: "Extension (beyond 4CH1): Explain why aluminium hydroxide dissolves in excess sodium hydroxide but calcium hydroxide does not. [2 marks]",
             marks: 2,
             modelAnswer: "Aluminium hydroxide, Al(OH)₃, is amphoteric: it can react as an acid towards excess hydroxide ions, forming the soluble aluminate ion (for example [Al(OH)₄]⁻), so the precipitate dissolves in excess sodium hydroxide. Calcium hydroxide is a simple basic hydroxide and cannot react further with hydroxide ions, so it remains an insoluble white precipitate in excess sodium hydroxide.",
             markScheme: [
@@ -1938,14 +1953,14 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq3-10",
-            question: "Solution Q gives a white precipitate with aqueous ammonia that does NOT dissolve in excess ammonia, but the same white precipitate DOES dissolve when excess sodium hydroxide is used instead. A flame test gives no characteristic colour. Identify the cation and justify each observation. [4 marks]",
+            question: "Extension (beyond 4CH1): Solution Q gives a white precipitate with aqueous ammonia that does NOT dissolve in excess ammonia, but the same white precipitate DOES dissolve when excess sodium hydroxide is used instead. A flame test gives no characteristic colour. Identify the cation and justify each observation. [4 marks]",
             marks: 4,
             modelAnswer: "The cation is aluminium, Al³⁺. With aqueous ammonia it forms a white precipitate of Al(OH)₃ that does NOT dissolve in excess ammonia (aluminium hydroxide is not soluble in ammonia). With sodium hydroxide it also forms a white Al(OH)₃ precipitate, but this DOES dissolve in excess NaOH because Al(OH)₃ is amphoteric and reacts with excess hydroxide to form the soluble aluminate ion. Aluminium does not give a characteristic flame colour, which is consistent with the 'no colour' flame-test result. (Zinc is ruled out because zinc dissolves in excess ammonia, which Al³⁺ does not.)",
             markScheme: [
               "Cation is Al³⁺ / aluminium [1]",
-              "White precipitate with ammonia that does NOT dissolve in excess ammonia [1]",
+              "White precipitate, Al(OH)3, does NOT dissolve in excess ammonia, which rules out zinc [1]",
               "Dissolves in excess NaOH because Al(OH)3 is amphoteric (forms aluminate) [1]",
-              "No flame colour is consistent with aluminium (and rules out Zn, which dissolves in excess ammonia) [1]",
+              "No flame colour is consistent with aluminium [1]",
             ],
             commonError: "Choosing zinc; zinc dissolves in EXCESS AMMONIA, but here the precipitate does not dissolve in excess ammonia, so it must be aluminium.",
             guideRef: "Identifying Cations — NaOH, Ammonia and Flame Tests",
@@ -2004,17 +2019,11 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq4-03",
-            question: "Describe how you would test a solution for: (a) sulfate ions, (b) chloride ions. For each, state the reagents (including any acid), the procedure and the positive observation. [5 marks]",
-            marks: 5,
+            question: "Describe how you would test a solution for: (a) sulfate ions, (b) chloride ions. For each, state the reagents (including any acid), the procedure and the positive observation. [6 marks]",
+            marks: 6,
             modelAnswer: "(a) Sulfate: first acidify the solution with a few drops of dilute hydrochloric acid (to remove carbonate/sulfite interference), then add barium chloride (or barium nitrate) solution. A white precipitate of barium sulfate forms — this confirms sulfate. (b) Chloride: first acidify the solution with a few drops of dilute nitric acid (to remove carbonate interference and to avoid adding chloride), then add silver nitrate solution. A white precipitate of silver chloride forms — this confirms chloride.",
-            markScheme: [
-              "Sulfate: acidify with dilute HCl first [1]",
-              "Add barium chloride/nitrate → white precipitate (barium sulfate) [1]",
-              "Chloride: acidify with dilute nitric acid first [1]",
-              "Add silver nitrate → white precipitate (silver chloride) [1]",
-              "Both 'first acidify' steps correctly justified / present [1]",
-            ],
-            commonError: "Using nitric acid for the sulfate test or hydrochloric acid for the chloride test; HCl would add chloride and give a false positive in the silver nitrate test.",
+            markScheme: ["Sulfate: add dilute hydrochloric acid (accept dilute nitric acid, not sulfuric acid) [1]","Sulfate: then add barium chloride (or barium nitrate) solution [1]","Sulfate: white precipitate (barium sulfate) [1]","Chloride: add dilute nitric acid (not hydrochloric acid) [1]","Chloride: then add silver nitrate solution [1]","Chloride: white precipitate (silver chloride) [1]"],
+            commonError: "Using sulfuric acid in the sulfate test (it adds sulfate ions) or hydrochloric acid in the chloride test (it adds chloride ions). Each gives a white precipitate even when the sample contains none of that ion.",
             guideRef: "Identifying Anions",
             difficulty: "core",
             hints: [
@@ -2047,13 +2056,13 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq4-05",
-            question: "Explain why a solution must be acidified before testing for sulfate ions with barium chloride, and before testing for halide ions with silver nitrate. [3 marks]",
+            question: "Explain why a solution must be acidified before testing for sulfate ions with barium chloride, and before testing for halide ions with silver nitrate, and why hydrochloric acid must not be used for the halide test. [3 marks]",
             marks: 3,
-            modelAnswer: "Acidifying removes anions that would otherwise give a false positive. Carbonate ions react with barium to give a white barium carbonate precipitate and with silver to give a precipitate too, so they must be removed first by reacting them away with the acid (releasing CO₂). For the sulfate test, acidifying with dilute hydrochloric acid removes carbonate (and sulfite) so that only sulfate produces the white precipitate with barium. For the halide test, acidifying with dilute nitric acid removes carbonate, and nitric acid is chosen because it adds neither chloride nor sulfate, which would interfere. So acidification ensures the white precipitate observed is genuinely due to the ion being tested.",
+            modelAnswer: "Acidifying removes anions that would otherwise give a false positive. Carbonate ions react with barium to give a white barium carbonate precipitate and with silver to give a precipitate too, so they must be removed first by reacting them away with the acid (releasing CO₂). For the sulfate test, acidifying with dilute hydrochloric acid removes carbonate (and sulfite) so that only sulfate produces the white precipitate with barium. For the halide test, acidifying with dilute nitric acid removes carbonate. Hydrochloric acid must not be used here, because its own chloride ions would give a white precipitate with silver nitrate. So the right acid ensures that the precipitate seen is genuinely due to the ion being tested.",
             markScheme: [
-              "Carbonate (and sulfite) would give false-positive white precipitates with barium/silver [1]",
-              "Acid removes these interfering ions (as CO2 / SO2) before the test [1]",
-              "Correct acid chosen so as not to add the test ion (HCl for sulfate; HNO3 for halide) [1]",
+              "Carbonate (or sulfite) ions would also form a precipitate with barium ions or silver ions [1]",
+              "The acid removes these ions (as CO2 or SO2) before the test [1]",
+              "Hydrochloric acid has its own chloride ions, which would give a white precipitate with silver nitrate [1]",
             ],
             commonError: "Saying acidification 'speeds up the reaction' rather than recognising it removes interfering carbonate/sulfite ions.",
             guideRef: "Identifying Anions",
@@ -2067,7 +2076,7 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq4-06",
-            question: "Describe the chemical test used to confirm the presence of nitrate ions (NO₃⁻) in a solution, including the reagents, the condition, and how the product is detected. [3 marks]",
+            question: "Extension (beyond 4CH1): Describe the chemical test used to confirm the presence of nitrate ions (NO₃⁻) in a solution, including the reagents, the condition, and how the product is detected. [3 marks]",
             marks: 3,
             modelAnswer: "Add aqueous sodium hydroxide to the solution, then add aluminium powder (or aluminium foil / Devarda's alloy) and warm the mixture gently. The aluminium reduces the nitrate ions in the alkaline solution to ammonia gas. Detect the ammonia by holding a piece of damp red litmus paper at the mouth of the tube — it turns blue, confirming nitrate.",
             markScheme: [
@@ -2087,14 +2096,14 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq4-07",
-            question: "An unknown white solid W is fully analysed. Test 1: a flame test gives a yellow colour. Test 2: the solid effervesces with dilute hydrochloric acid and the gas turns limewater milky. (a) Identify the cation and anion in W. [2 marks] (b) Name solid W. [1 mark] (c) Write a balanced symbol equation for the reaction of W with dilute hydrochloric acid. [3 marks]",
+            question: "An unknown white solid W is fully analysed. Test 1: a flame test gives a yellow colour. Test 2: the solid effervesces with dilute hydrochloric acid and the gas turns limewater milky. (a) Identify the cation and anion in W. [2 marks] (b) Name solid W. [1 mark] (c) Write a balanced symbol equation, with state symbols, for the reaction of W with dilute hydrochloric acid. [3 marks]",
             marks: 6,
             modelAnswer: "(a) Cation: sodium, Na⁺ (yellow flame). Anion: carbonate, CO₃²⁻ (effervescence giving a gas that turns limewater milky shows carbon dioxide, so a carbonate). (b) Solid W is sodium carbonate, Na₂CO₃. (c) Na₂CO₃(s) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g).",
             markScheme: [
               "Cation Na⁺ from yellow flame [1]",
               "Anion CO3²⁻ from effervescence + milky limewater [1]",
               "Named as sodium carbonate / Na2CO3 [1]",
-              "Correct formulae and products (NaCl, H2O, CO2) [1]",
+              "Correct formulae: Na2CO3 and HCl give NaCl, H2O and CO2 [1]",
               "Equation balanced (2HCl, 2NaCl) [1]",
               "State symbols correct [1]",
             ],
@@ -2124,13 +2133,13 @@ The solubility in ammonia is a useful extra test to distinguish the three.
             id: "chem-analysis-bq4-08",
             question: "A solution contains copper(II) sulfate. Describe two tests, one for the cation and one for the anion, that together confirm this identity. State reagents and observations for each. [5 marks]",
             marks: 5,
-            modelAnswer: "Cation test (Cu²⁺): add aqueous sodium hydroxide — a light blue precipitate of copper(II) hydroxide forms, which is insoluble in excess NaOH. (Confirm with aqueous ammonia: a blue precipitate that dissolves in excess to a deep blue solution.) This confirms copper(II) ions. Anion test (SO₄²⁻): take a fresh portion, acidify with dilute hydrochloric acid, then add barium chloride solution — a white precipitate of barium sulfate forms, confirming sulfate ions. The two results together confirm the salt is copper(II) sulfate.",
+            modelAnswer: "Cation test (Cu²⁺): add aqueous sodium hydroxide — a light blue precipitate of copper(II) hydroxide forms, which is insoluble in excess NaOH. (Or do a flame test: a blue-green flame also shows copper(II) ions.) This confirms copper(II) ions. Anion test (SO₄²⁻): take a fresh portion, acidify with dilute hydrochloric acid, then add barium chloride solution — a white precipitate of barium sulfate forms, confirming sulfate ions. The two results together confirm the salt is copper(II) sulfate.",
             markScheme: [
-              "Cation: add NaOH(aq) → blue precipitate (insoluble in excess) [1]",
-              "Confirms Cu²⁺ / (deep blue solution in excess ammonia) [1]",
-              "Anion: acidify with dilute HCl [1]",
-              "Add barium chloride → white precipitate [1]",
-              "White precipitate confirms sulfate (barium sulfate) [1]",
+              "Cation test: add sodium hydroxide solution (or do a flame test) [1]",
+              "Blue precipitate (or blue-green flame) shows Cu²⁺ [1]",
+              "Anion test: add dilute hydrochloric acid (accept dilute nitric acid) [1]",
+              "Then add barium chloride solution [1]",
+              "White precipitate (barium sulfate) shows sulfate ions [1]",
             ],
             commonError: "Forgetting to acidify before the barium chloride test, or testing only the cation and assuming the anion.",
             guideRef: "Identifying Anions",
@@ -2168,14 +2177,14 @@ The solubility in ammonia is a useful extra test to distinguish the three.
           },
           {
             id: "chem-analysis-bq4-10",
-            question: "An unknown salt X is investigated. Test 1: flame test → lilac. Test 2: warming with aqueous sodium hydroxide alone gives no gas, but when aluminium powder is then added and the mixture warmed again, a gas turns damp red litmus blue. Test 3: a separate portion, acidified with dilute nitric acid then treated with silver nitrate → yellow precipitate. (a) Deduce the cation, the gas in Test 2 and the ion it indicates, and the anion in Test 3. [3 marks] (b) Hence state what X contains and explain how Test 2 and Test 3 detect two DIFFERENT anions. [3 marks]",
+            question: "Extension (the nitrate test is beyond 4CH1): An unknown white solid X is investigated. Test 1: flame test → lilac. Test 2: warming with aqueous sodium hydroxide alone gives no gas, but when aluminium powder is then added and the mixture warmed again, a gas turns damp red litmus blue. Test 3: a separate portion, acidified with dilute nitric acid then treated with silver nitrate → yellow precipitate. (a) Deduce the cation, the gas in Test 2 and the ion it indicates, and the anion in Test 3. [3 marks] (b) Hence state what X contains and explain how Test 2 and Test 3 detect two DIFFERENT anions. [3 marks]",
             marks: 6,
             modelAnswer: "(a) Test 1 lilac flame → cation is potassium, K⁺. Test 2: no gas with NaOH alone rules out NH₄⁺; the gas formed only after aluminium is added turns damp red litmus blue, so it is ammonia, NH₃, which indicates nitrate, NO₃⁻ (nitrate is reduced to ammonia). Test 3 acidified silver nitrate giving a yellow precipitate → iodide, I⁻. (b) Two different anions are detected, so X cannot be a single simple salt: it is a mixture of potassium nitrate, KNO₃, and potassium iodide, KI. Test 2 detects nitrate by reducing it with aluminium in alkali to ammonia gas (a redox reaction), whereas Test 3 detects iodide by precipitating insoluble yellow silver iodide, AgI, with silver ions — two chemically different detection methods for two different anions.",
             markScheme: [
               "Cation K⁺ from lilac flame [1]",
               "Test 2 gas is ammonia (NH3), indicating nitrate (NO3⁻) [1]",
               "Test 3 yellow precipitate indicates iodide (I⁻) [1]",
-              "Recognise two different anions present → sample is a mixture (e.g. KI and KNO3) [1]",
+              "X contains two different anions, so it is a mixture (KNO3 and KI) [1]",
               "Test 2 detects nitrate by reduction to ammonia (redox) [1]",
               "Test 3 detects iodide by precipitation of silver iodide (different method) [1]",
             ],

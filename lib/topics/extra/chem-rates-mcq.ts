@@ -35,7 +35,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Manganese(IV) oxide (MnO₂) is the specific catalyst used for the decomposition of hydrogen peroxide into water and oxygen. A frequent trap is mixing up specification catalysts: iron is for the Haber process, vanadium(V) oxide is for the Contact process, and platinum/rhodium is used in car catalytic converters.",
+      "Manganese(IV) oxide (MnO₂) is the catalyst usually used for the decomposition of hydrogen peroxide into water and oxygen (4CH1 practical 3.16 compares it with other solids). A frequent trap is mixing up catalysts: iron is for the Haber process, vanadium(V) oxide is for the Contact process, and platinum/rhodium is used in car catalytic converters.",
     difficulty: "warmup",
     hints: [
       "Recall the four specific catalysts named in the study guide.",
@@ -68,7 +68,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-rates-bm1-14",
     question:
-      "An enzyme-catalysed fermentation speeds up steadily from 20 °C to 37 °C, but when heated to 60 °C the rate drops sharply to near zero. Why does this happen?",
+      "An enzyme-catalysed fermentation speeds up steadily from 20 °C to 30 °C, but when heated to 60 °C the rate drops sharply to near zero. Why does this happen?",
     options: [
       "At 60 °C the activation energy rises sharply so no collisions can succeed",
       "At 60 °C the reactant molecules slow down and stop colliding frequently",
@@ -266,7 +266,7 @@ const p2Extra: MCQ[] = [
       "The gas must have a darker colour than water so the meniscus is easy to read",
       "The gas must be much denser than air so it sinks into the water trough quickly",
       "The gas must react slowly with water to form an acidic indicator colour change",
-      "The gas must be insoluble or very slightly soluble in water so none dissolves",
+      "The gas must be insoluble or very slightly soluble in water so almost none dissolves",
     ],
     answerIndex: 3,
     explanation:
@@ -408,16 +408,16 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-rates-bm2-20",
     question:
-      "Experiment 1 reacts 2.0 g of marble chips with excess HCl at 20 °C, producing a final volume of 400 cm³ of CO₂. Experiment 2 reacts 1.0 g of identical marble chips with the same excess HCl at 40 °C. (Assume a 10 °C rise roughly doubles the rate.) How does Curve 2 compare with Curve 1?",
+      "Experiment 1 reacts 2.0 g of marble chips with excess HCl at 20 °C, producing a final volume of 480 cm³ of CO₂. Experiment 2 reacts 1.0 g of identical marble chips with the same excess HCl at 40 °C. (Assume a 10 °C rise roughly doubles the rate.) How does Curve 2 compare with Curve 1?",
     options: [
-      "Less steep at the start and levels off at 200 cm³ of CO₂",
-      "Steeper at the start and levels off at 400 cm³ of CO₂",
-      "Steeper at the start and levels off at 200 cm³ of CO₂",
-      "Same initial steepness and levels off at 200 cm³ of CO₂",
+      "Less steep at the start and levels off at 240 cm³ of CO₂",
+      "Steeper at the start and levels off at 480 cm³ of CO₂",
+      "Steeper at the start and levels off at 240 cm³ of CO₂",
+      "Same initial steepness and levels off at 240 cm³ of CO₂",
     ],
     answerIndex: 2,
     explanation:
-      "Raising the temperature from 20 °C to 40 °C speeds up the reaction strongly (even with half the marble surface area, a 20 °C rise roughly quadruples the rate per unit surface area, giving a steeper initial gradient), while halving the limiting marble mass from 2.0 g to 1.0 g halves the total CO₂ produced to 200 cm³. A common trap is assuming a steeper curve must reach the same or a higher plateau.",
+      "Raising the temperature from 20 °C to 40 °C speeds up the reaction strongly (even with half the marble surface area, a 20 °C rise roughly quadruples the rate per unit surface area, giving a steeper initial gradient), while halving the limiting marble mass from 2.0 g to 1.0 g halves the total CO₂ produced to 240 cm³. A common trap is assuming a steeper curve must reach the same or a higher plateau.",
     difficulty: "challenge",
     hints: [
       "Separate the two features of the graph: initial gradient (rate) and final plateau (amount of limiting reactant).",
@@ -1077,7 +1077,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-rates-bm5-11",
         question:
-          "Two experiments react excess magnesium ribbon with dilute sulfuric acid at 25 °C. Experiment 1 uses 50 cm³ of 0.80 mol/dm³ acid; Experiment 2 uses 25 cm³ of 0.80 mol/dm³ acid. How does Experiment 2's hydrogen volume-vs-time curve compare with Experiment 1's?",
+          "Two experiments each react the same length of magnesium ribbon (in excess) with dilute sulfuric acid at 25 °C. Experiment 1 uses 50 cm³ of 0.80 mol/dm³ acid; Experiment 2 uses 25 cm³ of 0.80 mol/dm³ acid. How does Experiment 2's hydrogen volume-vs-time curve compare with Experiment 1's?",
         options: [
           "Half as steep initially and levels off at half the final volume of hydrogen",
           "Same initial steepness and levels off at the same final volume of hydrogen",
@@ -1339,7 +1339,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-rates-bm6-03",
         question:
-          "Which row correctly matches all three reactions from the specification with their specific catalysts?",
+          "Which row correctly matches all three reactions with the catalysts usually used for them?",
         options: [
           "Haber: vanadium(V) oxide | Contact: iron | H₂O₂ decomposition: platinum",
           "Haber: iron | Contact: manganese(IV) oxide | H₂O₂ decomposition: vanadium(V) oxide",

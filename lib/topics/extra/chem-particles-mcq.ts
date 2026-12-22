@@ -366,12 +366,12 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-particles-bm2-18",
     question:
-      "During the freezing plateau on a cooling curve of pure paraffin wax, heat continues to flow out of the wax into the cooler room, yet the thermometer reading stays completely constant. Why does the temperature not fall during this stage?",
+      "During the freezing plateau on a cooling curve of pure stearic acid (a waxy solid), heat continues to flow out of the acid into the cooler room, yet the thermometer reading stays completely constant. Why does the temperature not fall during this stage?",
     options: [
-      "The thermometer bulb stops sensing temperature changes once wax coats the glass",
+      "The thermometer bulb stops sensing temperature changes once solid coats the glass",
       "Heat stops escaping to the cooler room until the entire sample has solidified",
       "Energy released as forces between particles re-form balances the heat lost to the room",
-      "The liquid wax particles gain kinetic energy at the exact rate heat leaves the tube",
+      "The liquid particles gain kinetic energy at the exact rate heat leaves the tube",
     ],
     answerIndex: 2,
     explanation:
@@ -568,7 +568,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "At 60 °C, both the water molecules and the dissolved KMnO₄ ions have greater average kinetic energy, so they move faster and diffuse through the water more rapidly than at 10 °C. Thinking that diffusion happens only in gases, or that stirring is required for colour to spread, are common exam misconceptions.",
+      "At 60 °C, both the water molecules and the dissolved ions from the KMnO₄ have greater average kinetic energy, so they move faster and diffuse through the water more rapidly than at 10 °C. Thinking that diffusion happens only in gases, or that stirring is required for colour to spread, are common exam misconceptions.",
     difficulty: "core",
     hints: [
       "How does raising temperature affect the kinetic energy and speed of particles in a liquid?",
@@ -1512,7 +1512,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-particles-bm6-11",
         question:
-          "Two white solid samples — pure benzoic acid (melting point 122 °C) and benzoic acid contaminated with a little salt — are heated steadily while recording temperature. Which observation identifies the pure sample?",
+          "Two white solid samples — pure benzoic acid (melting point 122 °C) and benzoic acid contaminated with a little of another organic acid — are heated steadily while recording temperature. Which observation identifies the pure sample?",
         options: [
           "It melts gradually between 114 °C and 120 °C along a sloped section of the curve",
           "It shows no flat section at all because pure solids always sublime when heated gently",
@@ -1578,13 +1578,13 @@ const extraPapers: Paper<MCQ>[] = [
           "In the standard diffusion tube, ammonia (NH₃, Mr = 17) and hydrogen chloride (HCl, Mr = 36.5) react to form a white ring nearer the HCl end. Suppose ammonia is replaced by methylamine gas (CH₃NH₂, Mr = 31), which also reacts with HCl to form a white solid ring. How does the ring's position change compared with the standard experiment?",
         options: [
           "It forms even closer to the HCl end because methylamine is heavier than ammonia",
-          "It forms closer to the methylamine end because HCl is now the lighter gas",
+          "It forms on the methylamine side of the centre because HCl is now the lighter gas",
           "It still forms slightly nearer the HCl end, but much closer to the centre of the tube than before",
           "It forms in the exact same position as before because the relative molecular mass of HCl did not change",
         ],
         answerIndex: 2,
         explanation:
-          "Methylamine (Mr = 31) is still lighter than HCl (Mr = 36.5), so methylamine still diffuses slightly faster and the ring still forms on the HCl side of the midpoint. However, because 31 is much closer to 36.5 than 17 is, methylamine diffuses significantly more slowly than ammonia did, shifting the ring much closer to the middle of the tube. Thinking the ring shifts closer to the methylamine end overlooks that 31 is still less than 36.5.",
+          "Methylamine (Mr = 31) is still lighter than HCl (Mr = 36.5), so methylamine still diffuses slightly faster and the ring still forms on the HCl side of the midpoint. However, because 31 is much closer to 36.5 than 17 is, methylamine diffuses significantly more slowly than ammonia did, shifting the ring much closer to the middle of the tube. Placing the ring on the methylamine side of the centre overlooks that 31 is still less than 36.5.",
         difficulty: "challenge",
         hints: [
           "First compare Mr(methylamine) = 31 with Mr(HCl) = 36.5: which gas is still slightly lighter?",

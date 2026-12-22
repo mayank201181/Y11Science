@@ -184,7 +184,7 @@ const p1Extra: MCQ[] = [
   {
     id: "bio-enzymes-bm1-20",
     question:
-      "Inside a cell, Reaction X is catalysed by Enzyme 1 and Reaction Y is catalysed by Enzyme 2. If the cell stops making Enzyme 2, what is the immediate effect on the two reactions?",
+      "Inside a cell, Reaction X is catalysed by Enzyme 1 and Reaction Y is catalysed by Enzyme 2. If a cell contains no Enzyme 2 at all, what is the effect on the two reactions?",
     options: [
       "Both reactions stop because Enzyme 1 needs Enzyme 2 to stay folded.",
       "Reaction X continues normally, whereas Reaction Y becomes extremely slow.",
@@ -950,7 +950,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Biological washing powders lose effectiveness in very hot water (denaturation), can trigger skin or respiratory allergies in sensitive users, and work less well in very hard water. Claiming they need boiling water or are used up after one reaction directly contradicts how enzymes behave.",
+          "Biological washing powders lose effectiveness in very hot water (denaturation), can trigger skin or respiratory allergies in sensitive users, and can damage wool and silk, which are made of protein. Claiming they need boiling water or are used up after one reaction directly contradicts how enzymes behave.",
         guideRef: "Uses of Enzymes",
         difficulty: "core",
         hints: [
@@ -1065,12 +1065,12 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "Nothing happens because the 1 cm³ of catalase was used up in the first reaction.",
           "Bubbling starts at half the speed because half the catalase molecules were consumed.",
-          "Bubbling starts again at a similar rate because the catalase was regenerated unchanged.",
+          "Bubbling starts again because the catalase was not used up in the first reaction.",
           "The mixture freezes because catalase absorbs all the kinetic energy from the peroxide.",
         ],
         answerIndex: 2,
         explanation:
-          "Enzymes are biological catalysts and are regenerated unchanged after every reaction cycle, so the same tiny volume of catalase immediately catalyses the fresh batch of hydrogen peroxide. Predicting no reaction or half speed reflects the common misconception that enzymes are used up.",
+          "Enzymes are biological catalysts and are regenerated unchanged after every reaction cycle, so the same tiny volume of catalase immediately catalyses the fresh batch of hydrogen peroxide. (It may fizz more gently this time, but only because the water left from the first batch dilutes the mixture.) Predicting no reaction, or a slower one because catalase was consumed, reflects the common misconception that enzymes are used up.",
         guideRef: "Common Misconceptions and Exam Technique",
         difficulty: "core",
         hints: [
@@ -1299,12 +1299,12 @@ const extraPapers: Paper<MCQ>[] = [
         options: [
           "The amylase was permanently denatured by the 0 °C ice bath before starch was added.",
           "Iodine solution stops reacting with starch properly at temperatures below 10 °C.",
-          "Molecules have very little kinetic energy at 0 °C, so collisions are extremely rare.",
+          "Molecules have less kinetic energy at 0 °C, so successful collisions are very rare.",
           "Starch changes into protein in cold water so amylase can no longer bind to it.",
         ],
         answerIndex: 2,
         explanation:
-          "At 0 °C, enzyme and substrate molecules have very little kinetic energy, so collisions with the active site are far too rare for noticeable digestion in 10 minutes. Claiming the enzyme was denatured at 0 °C is a classic misconception—low temperature slows enzymes reversibly without altering active sites.",
+          "At 0 °C, enzyme and substrate molecules have less kinetic energy, so successful collisions with the active site are too rare for noticeable digestion in 10 minutes. Claiming the enzyme was denatured at 0 °C is a classic misconception—low temperature slows enzymes reversibly without altering active sites.",
         guideRef: "Effect of Temperature on Enzyme Activity",
         difficulty: "core",
         hints: [
@@ -1381,16 +1381,16 @@ const extraPapers: Paper<MCQ>[] = [
           "They only digest stains made of pure glucose and ignore proteins.",
           "They react explosively with cold tap water inside washing machines.",
           "They turn soluble stain products back into larger insoluble stains.",
-          "They are less effective when used in very hard water.",
+          "They can damage wool and silk, because these fibres are made of protein.",
         ],
         answerIndex: 3,
         explanation:
-          "In addition to being denatured by very hot washes and causing allergies in some people, biological washing powders are less effective in very hard water. Claiming they only digest glucose forgets that they contain proteases and lipases for protein and fat stains.",
+          "In addition to being denatured by very hot washes and causing allergies in some people, biological washing powders can damage wool and silk: these fibres are proteins, so the protease digests them as well as the stain. Claiming they only digest glucose forgets that they contain proteases and lipases for protein and fat stains.",
         guideRef: "Uses of Enzymes",
         difficulty: "core",
         hints: [
           "Recall the three limitations of biological washing powders listed in the guide.",
-          "Which water quality issue lowers their cleaning performance?",
+          "Which natural fabrics are made of protein, just like the stains that protease digests?",
         ],
       },
       {

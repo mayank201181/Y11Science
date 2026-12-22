@@ -7,8 +7,8 @@ export const chemEnvironment: Topic = {
   courseYear: 11,
   courseOrder: 26,
   icon: "🌫️",
-  blurb: "Test for water purity, air composition, pollutants, greenhouse gases, and eutrophication.",
-  intro: "From the quality of drinking water to the composition of the atmosphere and the gases driving climate change, environmental chemistry shapes the world we live in. This topic equips you to test for water, explain why clean dry air is mostly nitrogen, identify the sources and effects of key pollutants, and critically evaluate strategies to protect our environment — essential knowledge for Edexcel IGCSE Chemistry (4CH1).",
+  blurb: "Tests for water, the gases in air, combustion and pollutants, acid rain, greenhouse gases and rusting.",
+  intro: "From the quality of drinking water to the composition of the atmosphere and the gases driving climate change, environmental chemistry shapes the world we live in. This topic equips you to test for water, know which gases make up clean dry air, identify the sources and effects of key pollutants, and evaluate strategies to protect our environment. Edexcel IGCSE Chemistry (4CH1) examines these parts: the tests for water and its purity, the gases in dry air and how to measure the percentage of oxygen, combustion, carbon monoxide, sulfur dioxide and oxides of nitrogen, acid rain, carbon dioxide as a greenhouse gas, and rusting. Water treatment, catalytic converters, photochemical smog, fertilisers, the carbon cycle and methane are not in the 4CH1 specification, so treat them here as background (the carbon cycle, greenhouse gases and eutrophication are examined in Biology, 4BI1).",
 
   guide: [
     {
@@ -23,43 +23,49 @@ export const chemEnvironment: Topic = {
 - Melting point: exactly 0 °C
 - Boiling point: exactly 100 °C at standard atmospheric pressure
 
-Any dissolved substance (salt, sugar, etc.) **depresses** the melting point and **elevates** the boiling point. So a sample boiling above 100 °C or melting below 0 °C is impure. This is a non-chemical purity test — no reagents needed, just accurate thermometry.`,
+A dissolved solid (salt, sugar, etc.) **depresses** the melting point and **elevates** the boiling point. So a sample boiling above 100 °C or melting below 0 °C is impure. This is a non-chemical purity test — no reagents needed, just accurate thermometry.`,
       diagrams: [
         {
           caption: "Colour changes in the two tests for water",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing colour changes in tests for water: anhydrous copper sulfate white to blue, cobalt chloride paper blue to pink">
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two tests for water: white anhydrous copper(II) sulfate turns blue, and dry blue cobalt(II) chloride paper turns pink. Purity test: pure water boils at 100 °C and melts at 0 °C; impure water boils above 100 °C and melts below 0 °C">
   <rect width="320" height="200" fill="#0f172a"/>
-  <!-- CuSO4 section -->
-  <rect x="10" y="30" width="70" height="60" rx="6" fill="#f1f5f9" stroke="#38bdf8" stroke-width="2"/>
-  <text x="45" y="68" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="bold">White</text>
-  <text x="45" y="82" text-anchor="middle" font-size="9" fill="#334155">CuSO4(anhydrous)</text>
-  <text x="90" y="65" text-anchor="middle" font-size="18" fill="#fbbf24">+H2O</text>
-  <polygon points="108,60 120,65 108,70" fill="#38bdf8"/>
-  <rect x="124" y="30" width="70" height="60" rx="6" fill="#3b82f6" stroke="#38bdf8" stroke-width="2"/>
-  <text x="159" y="68" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">Blue</text>
-  <text x="159" y="82" text-anchor="middle" font-size="9" fill="#bfdbfe">CuSO4.5H2O</text>
-  <text x="45" y="15" text-anchor="middle" font-size="10" fill="#b7bce0">Test 1: CuSO4 powder</text>
-  <!-- CoCl2 section -->
-  <rect x="10" y="120" width="70" height="60" rx="6" fill="#1e40af" stroke="#38bdf8" stroke-width="2"/>
-  <text x="45" y="155" text-anchor="middle" font-size="11" fill="#bfdbfe" font-weight="bold">Blue</text>
-  <text x="45" y="169" text-anchor="middle" font-size="9" fill="#93c5fd">CoCl2 paper (dry)</text>
-  <text x="90" y="155" text-anchor="middle" font-size="18" fill="#fbbf24">+H2O</text>
-  <polygon points="108,150 120,155 108,160" fill="#38bdf8"/>
-  <rect x="124" y="120" width="70" height="60" rx="6" fill="#ec4899" stroke="#fb7185" stroke-width="2"/>
-  <text x="159" y="155" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">Pink</text>
-  <text x="159" y="169" text-anchor="middle" font-size="9" fill="#fbcfe8">CoCl2 paper (wet)</text>
-  <text x="45" y="110" text-anchor="middle" font-size="10" fill="#b7bce0">Test 2: CoCl2 paper</text>
-  <!-- purity note -->
-  <rect x="210" y="20" width="100" height="160" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
-  <text x="260" y="38" text-anchor="middle" font-size="10" fill="#a78bfa" font-weight="bold">PURITY TEST</text>
-  <text x="260" y="56" text-anchor="middle" font-size="9" fill="#eef0ff">Pure water:</text>
-  <text x="260" y="72" text-anchor="middle" font-size="9" fill="#34d399">b.p. = 100 C</text>
-  <text x="260" y="88" text-anchor="middle" font-size="9" fill="#34d399">m.p. = 0 C</text>
-  <text x="260" y="108" text-anchor="middle" font-size="9" fill="#fb7185">Impure water:</text>
-  <text x="260" y="124" text-anchor="middle" font-size="9" fill="#fb7185">b.p. above 100 C</text>
-  <text x="260" y="140" text-anchor="middle" font-size="9" fill="#fb7185">m.p. below 0 C</text>
-  <text x="260" y="162" text-anchor="middle" font-size="8" fill="#b7bce0">(dissolved solutes</text>
-  <text x="260" y="174" text-anchor="middle" font-size="8" fill="#b7bce0">alter both values)</text>
+  <!-- Test 1 -->
+  <text x="10" y="18" text-anchor="start" font-size="10" fill="#b7bce0">Test 1: copper(II) sulfate</text>
+  <rect x="10" y="26" width="72" height="62" rx="6" fill="#f1f5f9" stroke="#38bdf8" stroke-width="2"/>
+  <text x="46" y="47" text-anchor="middle" font-size="12" fill="#0f172a" font-weight="bold">White</text>
+  <text x="46" y="63" text-anchor="middle" font-size="9" fill="#334155">anhydrous</text>
+  <text x="46" y="76" text-anchor="middle" font-size="9" fill="#334155">CuSO₄</text>
+  <text x="102" y="48" text-anchor="middle" font-size="10" fill="#fbbf24" font-weight="bold">+ H₂O</text>
+  <line x1="86" y1="57" x2="110" y2="57" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="118,57 110,61 110,53" fill="#fbbf24"/>
+  <rect x="122" y="26" width="72" height="62" rx="6" fill="#2563eb" stroke="#38bdf8" stroke-width="2"/>
+  <text x="158" y="47" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="bold">Blue</text>
+  <text x="158" y="63" text-anchor="middle" font-size="9" fill="#dbeafe">hydrated</text>
+  <text x="158" y="76" text-anchor="middle" font-size="9" fill="#dbeafe">CuSO₄·5H₂O</text>
+  <!-- Test 2 -->
+  <text x="10" y="112" text-anchor="start" font-size="10" fill="#b7bce0">Test 2: cobalt(II) chloride paper</text>
+  <rect x="10" y="120" width="72" height="62" rx="6" fill="#1e40af" stroke="#38bdf8" stroke-width="2"/>
+  <text x="46" y="141" text-anchor="middle" font-size="12" fill="#dbeafe" font-weight="bold">Blue</text>
+  <text x="46" y="157" text-anchor="middle" font-size="9" fill="#bfdbfe">dry CoCl₂</text>
+  <text x="46" y="170" text-anchor="middle" font-size="9" fill="#bfdbfe">paper</text>
+  <text x="102" y="142" text-anchor="middle" font-size="10" fill="#fbbf24" font-weight="bold">+ H₂O</text>
+  <line x1="86" y1="151" x2="110" y2="151" stroke="#fbbf24" stroke-width="2"/>
+  <polygon points="118,151 110,155 110,147" fill="#fbbf24"/>
+  <rect x="122" y="120" width="72" height="62" rx="6" fill="#db2777" stroke="#fb7185" stroke-width="2"/>
+  <text x="158" y="141" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="bold">Pink</text>
+  <text x="158" y="157" text-anchor="middle" font-size="9" fill="#fce7f3">wet CoCl₂</text>
+  <text x="158" y="170" text-anchor="middle" font-size="9" fill="#fce7f3">paper</text>
+  <!-- Purity -->
+  <rect x="206" y="20" width="106" height="162" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="259" y="40" text-anchor="middle" font-size="10" fill="#a78bfa" font-weight="bold">PURITY TEST</text>
+  <text x="259" y="60" text-anchor="middle" font-size="9" fill="#eef0ff">Pure water:</text>
+  <text x="259" y="75" text-anchor="middle" font-size="9" fill="#34d399">b.p. = 100 °C</text>
+  <text x="259" y="90" text-anchor="middle" font-size="9" fill="#34d399">m.p. = 0 °C</text>
+  <text x="259" y="112" text-anchor="middle" font-size="9" fill="#eef0ff">Impure water:</text>
+  <text x="259" y="127" text-anchor="middle" font-size="9" fill="#fb7185">b.p. above 100 °C</text>
+  <text x="259" y="142" text-anchor="middle" font-size="9" fill="#fb7185">m.p. below 0 °C</text>
+  <text x="259" y="161" text-anchor="middle" font-size="8" fill="#b7bce0">(dissolved solids</text>
+  <text x="259" y="172" text-anchor="middle" font-size="8" fill="#b7bce0">alter both values)</text>
 </svg>`,
         },
       ],
@@ -85,11 +91,11 @@ Any dissolved substance (salt, sugar, etc.) **depresses** the melting point and 
 
 **2. Chlorination:** A carefully controlled amount of chlorine (or a chlorine-releasing compound such as chloramine) is dissolved in the water. Chlorine kills harmful bacteria and other pathogens by oxidising key biochemicals. The dose must be sufficient to be effective but low enough to avoid taste problems and the formation of harmful by-products.
 
-Note: distillation can produce very pure water but is too energy-intensive for large-scale domestic supply. Filtration + chlorination is the practical solution.`,
+Note: distillation can produce very pure water, but it needs so much energy that it is used for large supplies only where fresh water is very scarce (for example in some Gulf countries). Where fresh water is available, filtration + chlorination is the practical solution.`,
       keyPoints: [
         "Filtration through sand/gravel beds removes suspended solids and some microorganisms.",
         "Chlorination kills harmful bacteria; chlorine is a powerful oxidising agent.",
-        "Distillation produces very pure water but is not used at large scale due to high energy cost.",
+        "Distillation produces very pure water but is rarely used for large supplies because of its high energy cost.",
         "Both steps together make water safe (potable) for drinking.",
         "Chlorine levels are carefully controlled to be effective without creating harmful by-products.",
       ],
@@ -113,7 +119,7 @@ Key points about these components:
 - **Argon** is the most abundant noble gas; completely inert.
 - **Carbon dioxide** is present in a small but crucial amount — it is a greenhouse gas and the substrate for photosynthesis.
 
-Note the distinction between 'clean dry air' and actual atmospheric air, which also contains variable amounts of water vapour (1–4%), and in polluted areas contains additional trace gases.`,
+Note the distinction between 'clean dry air' and actual atmospheric air, which also contains variable amounts of water vapour (from almost 0% up to about 4%), and in polluted areas contains additional trace gases.`,
       diagrams: [
         {
           caption: "Pie chart of clean dry air composition by volume",
@@ -151,12 +157,11 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
   <rect x="205" y="74" width="14" height="14" fill="#a78bfa" rx="2"/>
   <text x="224" y="86" font-size="11" fill="#eef0ff">Ar ~1%</text>
   <rect x="205" y="96" width="14" height="14" fill="#fbbf24" rx="2"/>
-  <text x="224" y="108" font-size="11" fill="#eef0ff">CO2 0.04%</text>
-  <!-- CO2 arrow pointing to edge of pie -->
-  <line x1="205" y1="103" x2="155" y2="28" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3,2"/>
-  <circle cx="155" cy="28" r="3" fill="#fbbf24"/>
-  <text x="110" y="185" text-anchor="middle" font-size="9" fill="#b7bce0">CO2 slice too small to show to scale</text>
-  <text x="110" y="107" text-anchor="middle" font-size="9" fill="#0f172a" font-weight="bold">Air</text>
+  <text x="224" y="108" font-size="11" fill="#eef0ff">CO2 ~0.04%</text>
+  <text x="224" y="121" font-size="9" fill="#b7bce0">(too thin to see)</text>
+  <text x="140" y="125" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="bold">N2 78%</text>
+  <text x="76" y="66" text-anchor="middle" font-size="11" fill="#0f172a" font-weight="bold">O2 21%</text>
+  <text x="110" y="195" text-anchor="middle" font-size="9" fill="#b7bce0">CO2 slice too small to show to scale</text>
 </svg>`,
         },
       ],
@@ -172,7 +177,7 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
 
     {
       heading: "Air Pollutants: Sources and Adverse Effects",
-      body: `Human activities release gases that alter the natural composition of air, causing harm to living things and the environment. The four main pollutants in IGCSE are:
+      body: `Human activities release gases that alter the natural composition of air, causing harm to living things and the environment. The four main pollutants are below (4CH1 names the first three: CO, SO₂ and NOₓ):
 
 **Carbon monoxide (CO)**
 - *Source:* Incomplete combustion of carbon-containing fuels (e.g. in car engines with insufficient oxygen, faulty gas boilers).
@@ -185,13 +190,13 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
 **Oxides of nitrogen (NOₓ — mainly NO and NO₂)**
 - *Source 1:* Car engines — high temperatures cause atmospheric N₂ and O₂ to react: N₂ + O₂ → 2NO, which further oxidises to NO₂.
 - *Source 2:* Lightning strikes provide the activation energy for the same reaction naturally.
-- *Effect:* Causes acid rain; contributes to photochemical smog (reacts with sunlight and unburnt hydrocarbons to form ground-level ozone and peroxyacyl nitrates — irritants harmful to lungs and crops).
+- *Effect:* Causes acid rain; contributes to photochemical smog (in sunlight they react with unburnt hydrocarbons to form ground-level ozone and peroxyacyl nitrates — irritants harmful to lungs and crops).
 
 **Particulates**
 - *Source:* Incomplete combustion (soot/carbon particles from diesel engines, burning wood), volcanic eruptions, dust.
 - *Effect:* Inhaled fine particles (PM2.5) lodge deep in lungs, causing respiratory disease and heart disease; block sunlight, reducing visibility; carry toxic compounds.
 
-**Catalytic converters** in car exhausts use platinum and rhodium catalysts to convert CO and NOₓ into harmless CO₂ and N₂:
+**Catalytic converters** in car exhausts use platinum and rhodium catalysts to convert CO and NOₓ into less harmful CO₂ and N₂ (CO₂ is not poisonous like CO, but it is a greenhouse gas):
 2CO + 2NO → 2CO₂ + N₂`,
       diagrams: [
         {
@@ -200,9 +205,9 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
   <rect width="320" height="200" fill="#0f172a"/>
   <!-- Header -->
   <rect x="5" y="5" width="310" height="22" rx="4" fill="#1e3a5f"/>
-  <text x="70" y="20" font-size="10" fill="#38bdf8" font-weight="bold">Pollutant</text>
-  <text x="155" y="20" font-size="10" fill="#38bdf8" font-weight="bold">Main Source</text>
-  <text x="240" y="20" font-size="10" fill="#38bdf8" font-weight="bold">Key Effect</text>
+  <text x="20" y="20" font-size="10" fill="#38bdf8" font-weight="bold">Pollutant</text>
+  <text x="120" y="20" font-size="10" fill="#38bdf8" font-weight="bold">Main Source</text>
+  <text x="230" y="20" font-size="10" fill="#38bdf8" font-weight="bold">Key Effect</text>
   <!-- CO row -->
   <rect x="5" y="30" width="310" height="34" rx="2" fill="#0f2a3d"/>
   <text x="20" y="47" font-size="10" fill="#fbbf24" font-weight="bold">CO</text>
@@ -236,15 +241,15 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
   <text x="230" y="158" font-size="9" fill="#fb7185">Lung/heart</text>
   <text x="230" y="170" font-size="9" fill="#fb7185">disease</text>
   <!-- divider lines -->
-  <line x1="110" y1="5" x2="110" y2="195" stroke="#334155" stroke-width="1"/>
-  <line x1="220" y1="5" x2="220" y2="195" stroke="#334155" stroke-width="1"/>
+  <line x1="110" y1="5" x2="110" y2="175" stroke="#334155" stroke-width="1"/>
+  <line x1="220" y1="5" x2="220" y2="175" stroke="#334155" stroke-width="1"/>
   <!-- catalytic converter note -->
   <text x="160" y="195" text-anchor="middle" font-size="8" fill="#34d399">Catalytic converter: 2CO + 2NO -> 2CO2 + N2</text>
 </svg>`,
         },
       ],
       keyPoints: [
-        "CO forms from incomplete combustion; it is toxic because it binds to haemoglobin.",
+        "CO forms from incomplete combustion; it is toxic because it binds to haemoglobin, so the blood can carry less oxygen.",
         "SO₂ comes from sulfur impurities in fossil fuels and causes acid rain and respiratory damage.",
         "NOₓ forms in car engines (high T causes N₂ + O₂ reaction); causes acid rain and photochemical smog.",
         "Particulates (soot, dust) cause respiratory and cardiovascular disease.",
@@ -252,11 +257,11 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
       ],
       discovery: {
         problem: "A city bans all petrol and diesel vehicles but still burns coal in power stations. Which air pollutants would decrease significantly, and which would remain a problem? Predict the effect on acid rain levels.",
-        idea: "NOₓ and CO from car engines would drop markedly (fewer high-temperature combustion events). Particulates would fall too. But SO₂ would remain high because coal combustion releases sulfur. Acid rain from SO₂ + H₂O + O₂ → H₂SO₄ would persist, so total acid rain impact might be only partially reduced.",
+        idea: "NOₓ and CO from car engines would drop markedly (fewer high-temperature combustion events). Particulates would fall too. But SO₂ would remain high because the sulfur in coal burns to form SO₂ (S + O₂ → SO₂). Acid rain made from this SO₂ (2SO₂ + O₂ + 2H₂O → 2H₂SO₄) would persist, so total acid rain impact might be only partially reduced.",
       },
       whyItWorks: "In car engines, peak combustion temperatures exceed 2000 °C. At these temperatures the activation energy for N₂ + O₂ → 2NO is overcome. At normal atmospheric temperatures this reaction is vanishingly slow — N₂ is very unreactive and the reaction is endothermic (about +180 kJ per mole of N₂), so NO only forms to a significant extent at very high temperatures.",
       strategies: ["Separate source from effect", "Match pollutant to combustion type"],
-      thinkDeeper: "Catalytic converters require the engine to reach operating temperature (~300 °C) before they work. During cold starts, the converter is inactive and pollutant emissions spike. Hybrid cars that use electric power at low speeds avoid this cold-start problem — another environmental argument for electrification.",
+      thinkDeeper: "A catalytic converter only works properly once the converter itself has warmed up to about 300 °C. Just after a cold start it is too cool, so pollutant emissions spike. Hybrid cars have the same problem whenever a cold engine cuts in, but fully electric cars have no exhaust at all — another environmental argument for electrification.",
     },
 
     {
@@ -277,16 +282,16 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
 - **Aquatic ecosystems:** lowers lake/river pH, killing fish and invertebrates (aluminium ions leached from soils at low pH are particularly toxic to fish).
 - **Forests:** acid soil leaches essential minerals (Mg²⁺, Ca²⁺), weakening trees; SO₂ also damages leaf surfaces directly.
 - **Buildings and statues:** limestone and marble (CaCO₃) are dissolved — CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂. Metals corrode faster.
-- **Human health:** SO₂ and NO₂ irritate airways, worsen asthma.
+- **Human health:** the gases that cause acid rain (SO₂ and NO₂) irritate the airways and worsen asthma. The rain itself does not do this.
 
 **Reducing acid rain:**
 - Use low-sulfur fuels; fit flue-gas desulfurisation (FGD) to power stations.
 - Use catalytic converters to reduce NOₓ from vehicles.
-- Add lime/limestone to affected lakes (neutralisation).`,
+- Treat the damage afterwards: add lime/limestone to affected lakes (neutralisation). This does not reduce the acid rain itself.`,
       keyPoints: [
         "Acid rain has pH below 5.6; it forms when SO₂ or NOₓ dissolve and oxidise in rain.",
         "SO₂ → SO₃ → H₂SO₄; NOₓ → HNO₃ — both yield strong acids in precipitation.",
-        "Acid rain kills aquatic life, damages forests, corrodes limestone buildings, and harms health.",
+        "Acid rain kills aquatic life, damages forests and corrodes limestone buildings; the gases that cause it also harm people's lungs.",
         "CaCO₃ (limestone) reacts with H₂SO₄, dissolving stone structures.",
         "Remedies include FGD at power stations, catalytic converters, and liming affected lakes.",
       ],
@@ -302,7 +307,7 @@ Note the distinction between 'clean dry air' and actual atmospheric air, which a
 3. Greenhouse gases (GHGs) absorb this outgoing IR and re-radiate it in all directions — including back to Earth's surface.
 4. This trapping of energy raises surface temperatures above what they would otherwise be.
 
-**Greenhouse gases (IGCSE scope):**
+**Two important greenhouse gases** (4CH1 names only carbon dioxide; methane is examined in Biology, 4BI1):
 - **Carbon dioxide (CO₂):** released by combustion of fossil fuels, deforestation (less CO₂ absorbed), cement production.
 - **Methane (CH₄):** released by decomposition of organic matter in landfill and wetlands, cattle digestion (enteric fermentation), rice paddies, leaks from natural gas infrastructure.
 
@@ -314,65 +319,59 @@ Increasing concentrations of GHGs since industrialisation trap more IR, raising 
 - Improve energy efficiency (better insulation, LED lighting, efficient engines).
 - Carbon capture and storage (CCS) — capturing CO₂ from power stations before it enters the atmosphere.
 - Reforestation — trees act as carbon sinks (absorb CO₂ by photosynthesis).
-- Reduce methane from agriculture (dietary changes for livestock, capture from landfill).
+- Reduce methane emissions (dietary changes for livestock; capturing the gas from landfill).
 - International agreements (e.g. Paris Agreement) to limit emissions.`,
       diagrams: [
         {
           caption: "The greenhouse effect: solar radiation in, infrared trapped by greenhouse gases",
-          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the greenhouse effect: sunlight enters atmosphere, Earth surface emits infrared, greenhouse gas molecules absorb and re-radiate infrared back to surface">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Space background -->
-  <rect x="0" y="0" width="320" height="90" fill="#0a0f1e"/>
-  <!-- Stars -->
-  <circle cx="20" cy="15" r="1" fill="#eef0ff"/>
-  <circle cx="80" cy="8" r="1" fill="#eef0ff"/>
-  <circle cx="150" cy="20" r="1" fill="#eef0ff"/>
-  <circle cx="230" cy="10" r="1" fill="#eef0ff"/>
-  <circle cx="300" cy="18" r="1" fill="#eef0ff"/>
-  <!-- Atmosphere layer -->
-  <rect x="0" y="90" width="320" height="40" rx="0" fill="#1e3a5f" opacity="0.7"/>
-  <text x="160" y="107" text-anchor="middle" font-size="9" fill="#93c5fd">A T M O S P H E R E</text>
-  <!-- GHG molecules -->
-  <ellipse cx="80" cy="110" rx="12" ry="8" fill="#34d399" opacity="0.7"/>
-  <text x="80" y="114" text-anchor="middle" font-size="7" fill="#0f172a" font-weight="bold">CO2</text>
-  <ellipse cx="160" cy="105" rx="11" ry="7" fill="#34d399" opacity="0.7"/>
-  <text x="160" y="109" text-anchor="middle" font-size="7" fill="#0f172a" font-weight="bold">CH4</text>
-  <ellipse cx="240" cy="112" rx="12" ry="8" fill="#34d399" opacity="0.7"/>
-  <text x="240" y="116" text-anchor="middle" font-size="7" fill="#0f172a" font-weight="bold">CO2</text>
-  <!-- Earth surface -->
-  <rect x="0" y="130" width="320" height="70" fill="#15803d"/>
-  <text x="160" y="170" text-anchor="middle" font-size="10" fill="#bbf7d0">Earth's Surface</text>
+          svg: `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The greenhouse effect: visible and UV radiation from the Sun passes through the atmosphere and warms the surface; the warm surface gives out infrared; greenhouse gases absorb it and re-emit it in all directions, some out to space and some back to the surface">
+  <rect width="320" height="200" fill="#0a0f1e"/>
+  <!-- Atmosphere and surface -->
+  <rect x="0" y="62" width="320" height="80" fill="#1e3a5f"/>
+  <rect x="0" y="142" width="320" height="58" fill="#166534"/>
+  <text x="8" y="16" text-anchor="start" font-size="9" fill="#b7bce0">Space</text>
+  <text x="8" y="74" text-anchor="start" font-size="9" fill="#93c5fd">Atmosphere</text>
   <!-- Sun -->
-  <circle cx="290" cy="30" r="20" fill="#fbbf24"/>
-  <text x="290" y="35" text-anchor="middle" font-size="8" fill="#0f172a" font-weight="bold">SUN</text>
-  <!-- Solar radiation arrows (yellow, short wavelength) -->
-  <line x1="265" y1="45" x2="200" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <polygon points="200,120 196,108 208,112" fill="#fbbf24"/>
-  <text x="215" y="85" font-size="7" fill="#fbbf24">Visible/UV</text>
-  <!-- IR from surface arrows (red, long wavelength) going up -->
-  <line x1="120" y1="130" x2="90" y2="90" stroke="#fb7185" stroke-width="2" stroke-dasharray="4,2"/>
-  <polygon points="90,90 88,102 96,98" fill="#fb7185"/>
-  <text x="55" y="85" font-size="7" fill="#fb7185">IR out</text>
-  <!-- IR re-radiated back down -->
-  <line x1="88" y1="118" x2="100" y2="130" stroke="#fb7185" stroke-width="2" stroke-dasharray="4,2"/>
-  <polygon points="100,130 96,118 104,122" fill="#fb7185"/>
-  <text x="15" y="130" font-size="7" fill="#fb7185">IR back</text>
-  <text x="15" y="140" font-size="7" fill="#fb7185">to surface</text>
-  <!-- Labels -->
-  <text x="160" y="195" text-anchor="middle" font-size="8" fill="#b7bce0">GHGs absorb outgoing IR and re-radiate — warming the surface</text>
+  <circle cx="296" cy="24" r="18" fill="#fbbf24"/>
+  <text x="296" y="27" text-anchor="middle" font-size="8" fill="#0f172a" font-weight="bold">SUN</text>
+  <!-- 1 sunlight reaches the surface -->
+  <line x1="284" y1="41" x2="248.8" y2="133.5" stroke="#fbbf24" stroke-width="2.5"/>
+  <polygon points="246,141 245.1,132.1 252.6,134.9" fill="#fbbf24"/>
+  <text x="272" y="44" text-anchor="end" font-size="9" fill="#fbbf24">1 visible + UV in</text>
+  <!-- 2 infrared given out by the surface, absorbed by a greenhouse gas -->
+  <line x1="184" y1="141" x2="152.4" y2="116.9" stroke="#fb7185" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="146,112 154.8,113.7 149.9,120" fill="#fb7185"/>
+  <text x="176" y="124" text-anchor="start" font-size="9" fill="#fb7185">2 infrared out</text>
+  <!-- 3 re-emitted in all directions -->
+  <line x1="124" y1="93" x2="107.1" y2="53.4" stroke="#fb7185" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="104,46 110.8,51.8 103.5,54.9" fill="#fb7185"/>
+  <line x1="120" y1="109" x2="91.8" y2="135.5" stroke="#fb7185" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="86,141 89.1,132.6 94.6,138.4" fill="#fb7185"/>
+  <text x="98" y="40" text-anchor="end" font-size="9" fill="#fb7185">3 some to space</text>
+  <text x="92" y="122" text-anchor="end" font-size="9" fill="#fb7185">3 some back</text>
+  <ellipse cx="133" cy="102" rx="15" ry="10" fill="#34d399"/>
+  <text x="133" y="105" text-anchor="middle" font-size="8" fill="#0f172a" font-weight="bold">CO₂</text>
+  <ellipse cx="196" cy="84" rx="15" ry="10" fill="#34d399"/>
+  <text x="196" y="87" text-anchor="middle" font-size="8" fill="#0f172a" font-weight="bold">CH₄</text>
+  <ellipse cx="40" cy="96" rx="15" ry="10" fill="#34d399"/>
+  <text x="40" y="99" text-anchor="middle" font-size="8" fill="#0f172a" font-weight="bold">CO₂</text>
+  <!-- Text -->
+  <text x="160" y="158" text-anchor="middle" font-size="10" fill="#dcfce7" font-weight="bold">Earth's warm surface</text>
+  <text x="160" y="174" text-anchor="middle" font-size="9" fill="#eef0ff">Greenhouse gases absorb infrared from the surface and</text>
+  <text x="160" y="186" text-anchor="middle" font-size="9" fill="#eef0ff">re-emit it in all directions, so the surface stays warmer</text>
 </svg>`,
         },
       ],
       keyPoints: [
         "The greenhouse effect traps outgoing infrared radiation, keeping Earth's surface warm.",
-        "CO₂ (from combustion/deforestation) and CH₄ (from landfill/cattle) are the key GHGs at IGCSE.",
+        "CO₂ (from combustion/deforestation) is the greenhouse gas named in 4CH1; CH₄ (from landfill/cattle) is another important one.",
         "Enhanced greenhouse effect is increasing global average temperatures (climate change).",
         "Effects include melting ice, rising seas, extreme weather, and ecosystem disruption.",
         "Strategies include renewables, energy efficiency, CCS, reforestation, and reduced agricultural methane.",
       ],
       discovery: {
         problem: "Venus has an atmosphere of ~96% CO₂ and a surface temperature of ~465 °C — hotter than Mercury despite being farther from the Sun. What does this tell you about the greenhouse effect? Use this to predict what would happen to Earth if CO₂ levels tripled.",
-        idea: "Venus is a real-world extreme greenhouse — its dense CO₂ atmosphere traps nearly all outgoing IR. This confirms that CO₂ concentration is the key variable driving surface temperature, independent of distance from the Sun. Tripling Earth's CO₂ would substantially increase IR trapping, raising global temperatures — the degree depends on feedback loops (water vapour, ice-albedo), but the direction is certain.",
+        idea: "Venus is a real-world extreme greenhouse — its dense CO₂ atmosphere traps nearly all outgoing IR. This shows that the amount of greenhouse gas in an atmosphere can matter even more than distance from the Sun (though distance still matters). Tripling Earth's CO₂ would substantially increase IR trapping, raising global temperatures — the degree depends on feedback loops (water vapour, ice-albedo), but the direction is certain.",
       },
       whyItWorks: "Greenhouse gases are molecules with bonds that vibrate at frequencies matching infrared wavelengths (e.g. O=C=O in CO₂, C-H in CH₄). When an IR photon is absorbed, the molecule vibrates and then re-emits radiation in a random direction — including back toward Earth. Monatomic gases like Ar and diatomic gases like N₂ and O₂ lack these IR-active vibrational modes and cannot absorb IR, so they are NOT greenhouse gases.",
       strategies: ["Cause-and-effect chain", "Compare to extreme case (Venus analogy)"],
@@ -392,7 +391,7 @@ When fertilisers are applied in excess or washed from fields by rain (leaching/r
 3. **Algae block sunlight**, preventing photosynthesis in submerged plants, which die.
 4. **Aerobic bacteria** decompose the dead plant matter, consuming dissolved oxygen.
 5. **Oxygen levels crash** (deoxygenation). Fish and other aquatic animals die from lack of oxygen.
-6. Further anaerobic decomposition produces methane and hydrogen sulfide — the water becomes foul-smelling and biologically dead.
+6. Further anaerobic decomposition produces methane (which has no smell) and hydrogen sulfide (which smells of rotten eggs) — the water becomes foul-smelling and biologically dead.
 
 **Prevention:**
 - Apply fertilisers at the right time and in the correct amounts.
@@ -405,7 +404,7 @@ When fertilisers are applied in excess or washed from fields by rain (leaching/r
         "Aerobic bacteria decompose dead matter, consuming dissolved oxygen and suffocating aquatic life.",
         "Prevention includes careful fertiliser management and buffer vegetation strips.",
       ],
-      whyItWorks: "Phosphorus is usually the limiting nutrient in freshwater lakes and rivers (nitrogen more often in coastal waters) — a small addition causes large growth responses in algae. Once the bloom dies, it represents an enormous organic input to the decomposer community. Decomposition is an aerobic process (aerobic respiration: organic matter + O₂ → CO₂ + H₂O), so oxygen demand spikes and dissolved O₂ rapidly approaches zero.",
+      whyItWorks: "Phosphorus is usually the limiting nutrient in freshwater lakes and rivers (nitrogen more often in coastal waters) — a small addition causes large growth responses in algae. Once the bloom dies, it represents an enormous organic input to the decomposer community. While oxygen lasts, decomposition is aerobic (aerobic respiration: organic matter + O₂ → CO₂ + H₂O), so oxygen demand spikes and dissolved O₂ rapidly approaches zero.",
       strategies: ["Sequence cause-and-effect chain", "Identify the limiting step"],
     },
 
@@ -425,7 +424,7 @@ Incomplete combustion also releases **less energy** per mole of fuel than comple
 
 **Finding the percentage of oxygen in air (Edexcel experiment):** Air is pushed back and forth over **heated copper** until no further change. Copper reacts with oxygen only:
 2Cu + O₂ → 2CuO (black copper(II) oxide)
-The oxygen is used up, so the trapped gas volume shrinks. Starting from 100 cm³, the volume falls to about 79 cm³ — showing oxygen is about **21%** of air. A similar result comes from rusting damp iron wool in a sealed tube of air, or from burning phosphorus over water: the water level rises by about one-fifth as the oxygen is consumed.`,
+The oxygen is used up, so the trapped gas volume shrinks. The apparatus must cool back to room temperature before the volume is read, because hot gas takes up more space. Starting from 100 cm³, the volume falls to about 79 cm³ — showing oxygen is about **21%** of air. A similar result comes from rusting damp iron wool in a sealed tube of air, or from burning phosphorus over water: the water level rises by about one-fifth as the oxygen is consumed.`,
       diagrams: [
         {
           caption: "Heated-copper experiment to measure the percentage of oxygen in air",
@@ -439,7 +438,7 @@ The oxygen is used up, so the trapped gas volume shrinks. Starting from 100 cm³
   <text x="60" y="52" text-anchor="middle" font-size="9" fill="#b7bce0">Start</text>
   <!-- Tube with copper -->
   <rect x="110" y="64" width="100" height="18" rx="3" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
-  <rect x="140" y="66" width="40" height="14" rx="2" fill="#b45309"/>
+  <rect x="134" y="66" width="52" height="14" rx="2" fill="#b45309"/>
   <text x="160" y="77" text-anchor="middle" font-size="8" fill="#fde68a">Cu (heated)</text>
   <!-- Flame -->
   <polygon points="155,96 160,82 165,96" fill="#fbbf24"/>
@@ -448,7 +447,7 @@ The oxygen is used up, so the trapped gas volume shrinks. Starting from 100 cm³
   <rect x="220" y="60" width="80" height="26" rx="4" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
   <rect x="220" y="60" width="63" height="26" rx="4" fill="#34d399" opacity="0.35"/>
   <text x="252" y="77" text-anchor="middle" font-size="10" fill="#eef0ff">79 cm3 gas</text>
-  <text x="262" y="52" text-anchor="middle" font-size="9" fill="#b7bce0">End</text>
+  <text x="262" y="52" text-anchor="middle" font-size="9" fill="#b7bce0">End (cooled)</text>
   <!-- Arrows -->
   <line x1="100" y1="73" x2="110" y2="73" stroke="#94a3b8" stroke-width="1.5"/>
   <polygon points="110,73 102,69 102,77" fill="#94a3b8"/>
@@ -495,48 +494,58 @@ The oxygen is used up, so the trapped gas volume shrinks. Starting from 100 cm³
 
 **Carbon stores (reservoirs):** the atmosphere (CO₂), living biomass (glucose, proteins, etc.), the oceans (dissolved CO₂ and carbonate ions), and rocks/fossil fuels (limestone CaCO₃, coal, oil, gas).
 
-**Why the balance matters:** for millennia, photosynthesis (removal) and respiration + natural combustion (addition) were roughly balanced, holding atmospheric CO₂ near 0.04%. Burning fossil fuels releases carbon locked away for millions of years much faster than photosynthesis and the oceans can remove it, while deforestation cuts the rate of removal. The net result is a rising CO₂ concentration — the chemical driver of the enhanced greenhouse effect.`,
+**Why the balance matters:** for millennia, photosynthesis (removal) and respiration + natural combustion (addition) were roughly balanced, holding atmospheric CO₂ near 0.028% (280 parts per million). Burning fossil fuels releases carbon locked away for millions of years much faster than photosynthesis and the oceans can remove it, while deforestation cuts the rate of removal. The net result is a rising CO₂ concentration (about 0.043% in 2026) — the chemical driver of the enhanced greenhouse effect.`,
       diagrams: [
         {
           caption: "The carbon cycle: photosynthesis removes CO₂; respiration, combustion, and decomposition return it",
-          svg: `<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the carbon cycle showing atmospheric carbon dioxide removed by photosynthesis into plants and animals, and returned by respiration, combustion of fuels, and decomposition">
+          svg: `<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The carbon cycle: photosynthesis takes carbon dioxide from the atmosphere into plants; carbon passes to animals when they feed; plants and animals die and become dead matter, some of which forms fossil fuels; respiration, decomposition and combustion return carbon dioxide to the atmosphere">
   <rect width="320" height="210" fill="#0f172a"/>
-  <!-- Atmosphere box -->
-  <rect x="90" y="10" width="140" height="34" rx="8" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="160" y="31" text-anchor="middle" font-size="11" fill="#bae6fd" font-weight="bold">Atmospheric CO2</text>
-  <!-- Plants box -->
-  <rect x="20" y="120" width="110" height="40" rx="8" fill="#14532d" stroke="#34d399" stroke-width="1.5"/>
-  <text x="75" y="138" text-anchor="middle" font-size="10" fill="#bbf7d0">Plants</text>
-  <text x="75" y="152" text-anchor="middle" font-size="8" fill="#86efac">(glucose, biomass)</text>
-  <!-- Animals box -->
-  <rect x="190" y="120" width="110" height="40" rx="8" fill="#7c2d12" stroke="#fb923c" stroke-width="1.5"/>
-  <text x="245" y="138" text-anchor="middle" font-size="10" fill="#fed7aa">Animals</text>
-  <text x="245" y="152" text-anchor="middle" font-size="8" fill="#fdba74">(eat plants)</text>
-  <!-- Fuels box -->
-  <rect x="105" y="175" width="110" height="28" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
-  <text x="160" y="193" text-anchor="middle" font-size="9" fill="#e2e8f0">Fossil fuels / dead matter</text>
-  <!-- Photosynthesis arrow (down into plants) -->
-  <line x1="110" y1="44" x2="80" y2="118" stroke="#34d399" stroke-width="2"/>
-  <polygon points="80,118 76,106 86,110" fill="#34d399"/>
-  <text x="60" y="86" font-size="8" fill="#34d399">photosynthesis</text>
-  <text x="64" y="96" font-size="8" fill="#34d399">(removes CO2)</text>
-  <!-- Respiration arrow (plants up) -->
-  <line x1="100" y1="120" x2="120" y2="46" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4,2"/>
-  <polygon points="120,46 112,52 122,56" fill="#fbbf24"/>
-  <text x="128" y="92" font-size="8" fill="#fbbf24">respiration</text>
-  <!-- Respiration arrow (animals up) -->
-  <line x1="232" y1="120" x2="205" y2="46" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4,2"/>
-  <polygon points="205,46 205,58 214,50" fill="#fbbf24"/>
-  <text x="214" y="92" font-size="8" fill="#fbbf24">respiration</text>
-  <!-- Plants eaten by animals -->
-  <line x1="130" y1="140" x2="190" y2="140" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="190,140 180,136 180,144" fill="#94a3b8"/>
-  <text x="160" y="135" text-anchor="middle" font-size="7" fill="#cbd5e1">feeding</text>
-  <!-- Combustion arrow (fuels up to atmosphere) -->
-  <line x1="170" y1="175" x2="165" y2="46" stroke="#fb7185" stroke-width="2"/>
-  <polygon points="165,46 160,57 170,57" fill="#fb7185"/>
-  <text x="172" y="120" font-size="8" fill="#fb7185">combustion /</text>
-  <text x="172" y="130" font-size="8" fill="#fb7185">decomposition</text>
+  <rect x="6" y="8" width="308" height="28" rx="8" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="160" y="26" text-anchor="middle" font-size="11" fill="#bae6fd" font-weight="bold">Carbon dioxide (CO₂) in the atmosphere</text>
+  <rect x="6" y="122" width="70" height="38" rx="7" fill="#14532d" stroke="#34d399" stroke-width="1.5"/>
+  <text x="41.0" y="139" text-anchor="middle" font-size="10" fill="#bbf7d0" font-weight="bold">Plants</text>
+  <text x="41.0" y="152" text-anchor="middle" font-size="8" fill="#86efac">(glucose)</text>
+  <rect x="106" y="122" width="60" height="38" rx="7" fill="#7c2d12" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="136.0" y="139" text-anchor="middle" font-size="10" fill="#fed7aa" font-weight="bold">Animals</text>
+  <text x="136.0" y="152" text-anchor="middle" font-size="8" fill="#fdba74">(eat plants)</text>
+  <rect x="190" y="122" width="54" height="38" rx="7" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="217.0" y="139" text-anchor="middle" font-size="10" fill="#e2e8f0" font-weight="bold">Dead</text>
+  <text x="217.0" y="152" text-anchor="middle" font-size="8" fill="#e2e8f0">matter</text>
+  <rect x="262" y="122" width="52" height="38" rx="7" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="288.0" y="139" text-anchor="middle" font-size="10" fill="#e2e8f0" font-weight="bold">Fossil</text>
+  <text x="288.0" y="152" text-anchor="middle" font-size="8" fill="#e2e8f0">fuels</text>
+  <!-- removes CO2 -->
+  <line x1="16" y1="37" x2="16" y2="113" stroke="#34d399" stroke-width="2.5"/>
+  <polygon points="16,121 12,113 20,113" fill="#34d399"/>
+  <text x="21" y="62" text-anchor="start" font-size="9" fill="#34d399">photo-</text>
+  <text x="21" y="73" text-anchor="start" font-size="9" fill="#34d399">synthesis</text>
+  <!-- returns CO2 -->
+  <line x1="66" y1="121" x2="66" y2="45" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="66,37 70,45 62,45" fill="#fbbf24"/>
+  <text x="71" y="92" text-anchor="start" font-size="9" fill="#fbbf24">respiration</text>
+  <line x1="136" y1="121" x2="136" y2="45" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="136,37 140,45 132,45" fill="#fbbf24"/>
+  <text x="141" y="68" text-anchor="start" font-size="9" fill="#fbbf24">respiration</text>
+  <line x1="212" y1="121" x2="212" y2="45" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="212,37 216,45 208,45" fill="#fbbf24"/>
+  <text x="217" y="92" text-anchor="start" font-size="9" fill="#fbbf24">decomposition</text>
+  <line x1="290" y1="121" x2="290" y2="45" stroke="#fb7185" stroke-width="2.5"/>
+  <polygon points="290,37 294,45 286,45" fill="#fb7185"/>
+  <text x="285" y="68" text-anchor="end" font-size="9" fill="#fb7185">combustion</text>
+  <!-- transfers between stores -->
+  <line x1="77" y1="141" x2="98" y2="141" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="105,141 98,144.5 98,137.5" fill="#94a3b8"/>
+  <text x="91" y="136" text-anchor="middle" font-size="8" fill="#cbd5e1">eaten</text>
+  <line x1="167" y1="141" x2="182" y2="141" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="189,141 182,144.5 182,137.5" fill="#94a3b8"/>
+  <text x="178" y="136" text-anchor="middle" font-size="8" fill="#cbd5e1">die</text>
+  <line x1="245" y1="141" x2="254" y2="141" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="261,141 254,144.5 254,137.5" fill="#94a3b8"/>
+  <polyline points="41,161 41,176 216,176 216,168" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="216,161 212.5,168 219.5,168" fill="#94a3b8"/>
+  <text x="128" y="172" text-anchor="middle" font-size="8" fill="#cbd5e1">plants die</text>
+  <text x="262" y="172" text-anchor="middle" font-size="8" fill="#cbd5e1">over millions of years</text>
+  <text x="160" y="198" text-anchor="middle" font-size="9" fill="#eef0ff">Green removes CO₂ from the air. Yellow and red put it back.</text>
 </svg>`,
         },
       ],
@@ -544,14 +553,14 @@ The oxygen is used up, so the trapped gas volume shrinks. Starting from 100 cm³
         "Photosynthesis removes CO₂: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; the oceans also absorb some CO₂.",
         "Respiration, combustion, and decomposition all return CO₂ to the atmosphere.",
         "Carbon is stored in the air, living biomass, the oceans, and rocks/fossil fuels.",
-        "Naturally, removal and addition are balanced, keeping CO₂ near 0.04%.",
+        "Before industry, removal and addition were balanced, keeping CO₂ near 0.028%. It is now about 0.043% and rising.",
         "Burning fossil fuels and deforestation unbalance the cycle, raising atmospheric CO₂.",
       ],
       discovery: {
         problem: "Coal, oil, and gas are called 'fossil fuels' and burning them raises CO₂ far faster than planting trees can lower it. Using the carbon cycle, explain why removing carbon by photosynthesis cannot keep pace with the carbon we release by combustion.",
-        idea: "Fossil fuels store carbon that photosynthesis removed from the air over millions of years. Combustion releases all of that carbon in decades, an enormous addition over a very short time. Photosynthesis works at a fixed, much slower rate (and deforestation reduces it further), so the removal side of the cycle cannot match the sudden, huge release — CO₂ accumulates in the atmosphere.",
+        idea: "Fossil fuels store carbon that photosynthesis removed from the air over millions of years. Combustion is releasing that carbon within a few centuries, an enormous addition over a very short time. Photosynthesis takes in a lot of CO₂, but respiration and decomposition soon return almost all of it, so very little is removed for good (and deforestation reduces this further). The removal side of the cycle cannot match the sudden, huge release, so CO₂ accumulates in the atmosphere.",
       },
-      whyItWorks: "The carbon cycle is a balance of opposing chemical processes. Photosynthesis and respiration are near-exact reverses of each other (6CO₂ + 6H₂O ⇌ C₆H₁₂O₆ + 6O₂), so in an undisturbed ecosystem the carbon taken in roughly equals the carbon given out. Combustion of fossil carbon adds a one-way flux that the photosynthesis–respiration loop never had to absorb, so the atmospheric store grows.",
+      whyItWorks: "The carbon cycle is a balance of opposing chemical processes. The overall equation for respiration (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O) is the reverse of the one for photosynthesis (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂), so in an undisturbed ecosystem the carbon taken in roughly equals the carbon given out. Combustion of fossil carbon adds a one-way flux that the photosynthesis–respiration loop never had to absorb, so the atmospheric store grows.",
       strategies: ["Sort each process as a source or a sink", "Compare the rates, not just the directions"],
     },
 
@@ -623,7 +632,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
         problem: "Two identical steel water tanks each have a block of metal bolted inside. Tank 1 has a block of copper; tank 2 has a block of zinc. After a year, the steel in tank 1 has rusted badly but the steel in tank 2 is untouched (the zinc block has shrunk). Explain the difference using reactivity.",
         idea: "Zinc is MORE reactive than iron, so it is oxidised in preference to the steel — sacrificial protection — and is itself eaten away (hence it shrank), saving the tank. Copper is LESS reactive than iron, so it offers no sacrificial protection; worse, the iron becomes the more reactive metal in contact and corrodes faster. Only a metal above iron in the reactivity series protects it sacrificially.",
       },
-      whyItWorks: "Rusting is an electrochemical (redox) process: iron loses electrons (Fe → Fe²⁺ then Fe³⁺) while oxygen and water are reduced. A more reactive metal like zinc loses electrons more readily, so it supplies the electrons instead, keeping the iron reduced (protected). A barrier simply denies the reaction its reactants (oxygen and water), which is why a scratch — letting them back in — defeats it.",
+      whyItWorks: "Rusting is an electrochemical (redox) process: iron loses electrons (Fe → Fe²⁺ then Fe³⁺) while oxygen is reduced (water is needed too). A more reactive metal like zinc loses electrons more readily, so it supplies the electrons instead, keeping the iron reduced (protected). A barrier simply denies the reaction its reactants (oxygen and water), which is why a scratch — letting them back in — defeats it.",
       strategies: ["Identify which essential factor a method removes", "Use the reactivity series to pick a sacrificial metal"],
       thinkDeeper: "Aluminium is more reactive than iron, yet aluminium objects do not corrode away. Why? Aluminium forms a thin, tough, unreactive oxide layer (Al₂O₃) that sticks to the surface and seals the metal — it is self-protecting. Rust, by contrast, is flaky and porous and does not protect the iron beneath, which is why iron keeps rusting while aluminium does not.",
     },
@@ -635,13 +644,13 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
       "Cobalt(II) chloride paper turns from blue (dry) to pink (wet) in the presence of water.",
       "Pure water has a melting point of 0 °C and a boiling point of 100 °C at standard pressure.",
       "Clean dry air is approximately 78% N₂, 21% O₂, 1% Ar, and 0.04% CO₂ by volume.",
-      "Carbon monoxide (CO) from incomplete combustion binds to haemoglobin, causing toxicity.",
+      "Carbon monoxide (CO) from incomplete combustion is poisonous: it binds to haemoglobin and reduces the blood's capacity to carry oxygen.",
       "Sulfur dioxide (SO₂) from fossil fuel combustion causes acid rain and respiratory damage.",
       "Oxides of nitrogen (NOₓ) form in car engines at high temperatures and cause acid rain and photochemical smog.",
       "Catalytic converters convert CO and NOₓ to CO₂ and N₂: 2CO + 2NO → 2CO₂ + N₂.",
-      "CO₂ and CH₄ are the main greenhouse gases covered at IGCSE; they absorb outgoing infrared radiation.",
+      "CO₂ (the one named in 4CH1) and CH₄ are important greenhouse gases; they absorb outgoing infrared radiation.",
       "Eutrophication results from excess nitrogen/phosphorus in waterways, leading to algal blooms, oxygen depletion, and death of aquatic life.",
-      "Acid rain forms when SO₂ or NOₓ dissolve in rainwater to form H₂SO₄ or HNO₃.",
+      "Acid rain forms when SO₂ or NOₓ react with oxygen and water in the air to form H₂SO₄ or HNO₃.",
       "Dissolved impurities raise the boiling point and lower the melting point of water.",
       "Complete combustion (plenty of O₂) gives CO₂ + H₂O; incomplete combustion (limited O₂) gives toxic CO and/or soot.",
       "Heated copper removes oxygen from air (2Cu + O₂ → 2CuO), shrinking the volume from 100 to about 79 cm³ — oxygen is ~21%.",
@@ -657,9 +666,9 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
       { front: "What are the approximate percentages of gases in clean dry air?", back: "N₂ ~78%, O₂ ~21%, Ar ~1%, CO₂ ~0.04%" },
       { front: "Why is carbon monoxide toxic?", back: "It binds very strongly to haemoglobin forming carboxyhaemoglobin, reducing the blood's capacity to transport oxygen." },
       { front: "What is the main source of sulfur dioxide in the atmosphere?", back: "Combustion of sulfur-containing fossil fuels (coal, oil) in power stations and industrial processes." },
-      { front: "How does acid rain form from NOₓ?", back: "N₂ + O₂ → 2NO (in engines/lightning) → 2NO₂ → 4HNO₃ dissolved in rain; or simplified: NOₓ dissolves and oxidises to nitric acid in the atmosphere." },
-      { front: "What does a catalytic converter do?", back: "It converts toxic CO and NOₓ to harmless CO₂ and N₂ using platinum/rhodium catalysts: 2CO + 2NO → 2CO₂ + N₂." },
-      { front: "Name the two greenhouse gases you must know for IGCSE.", back: "Carbon dioxide (CO₂) and methane (CH₄)." },
+      { front: "How does acid rain form from NOₓ?", back: "N₂ + O₂ → 2NO (in engines/lightning); then 2NO + O₂ → 2NO₂; then 4NO₂ + O₂ + 2H₂O → 4HNO₃ in rain. In words: oxides of nitrogen react with oxygen and water in the air to form nitric acid." },
+      { front: "What does a catalytic converter do?", back: "It converts toxic CO and NOₓ to less harmful CO₂ and N₂ using platinum/rhodium catalysts: 2CO + 2NO → 2CO₂ + N₂." },
+      { front: "Name two greenhouse gases that human activities add to the air.", back: "Carbon dioxide (CO₂, the one named in 4CH1) and methane (CH₄, examined in Biology)." },
       { front: "Why is N₂ not a greenhouse gas but CO₂ is?", back: "N₂ is diatomic and lacks IR-active vibrational modes; CO₂ has bending/stretching vibrations that absorb infrared radiation." },
       { front: "Describe the sequence of events in eutrophication.", back: "Excess nitrates/phosphates → algal bloom → blocked sunlight → submerged plants die → aerobic decomposition by bacteria → oxygen depletion → fish/invertebrates die." },
       { front: "What effect does acid rain have on limestone buildings?", back: "CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂; the limestone dissolves and the structure is damaged." },
@@ -676,7 +685,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
       { term: "Anhydrous", definition: "Without water; describes a substance from which water has been removed (e.g. anhydrous CuSO₄ is white)." },
       { term: "Potable water", definition: "Water that is safe for human consumption; produced by filtration and chlorination of reservoir water." },
       { term: "Chlorination", definition: "Addition of chlorine to water supplies to kill harmful bacteria and pathogens." },
-      { term: "Acid rain", definition: "Precipitation with pH below 5.6 caused by dissolution of SO₂ or NOₓ in rain, forming sulfuric or nitric acid." },
+      { term: "Acid rain", definition: "Precipitation with pH below 5.6 caused by SO₂ or NOₓ reacting with oxygen and water in the air, forming sulfuric or nitric acid." },
       { term: "Greenhouse gas", definition: "A gas that absorbs and re-radiates infrared radiation, contributing to warming of Earth's surface; CO₂ and CH₄ are key examples." },
       { term: "Greenhouse effect", definition: "The trapping of outgoing infrared radiation by greenhouse gases in the atmosphere, raising surface temperature." },
       { term: "Photochemical smog", definition: "A mixture of pollutants (ground-level ozone, peroxyacyl nitrates) formed when NOₓ and unburnt hydrocarbons react in sunlight." },
@@ -742,7 +751,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           "Dissolves ozone in the upper atmosphere",
         ],
         answerIndex: 1,
-        explanation: "CO has a very high affinity for haemoglobin, binding very strongly to form carboxyhaemoglobin, so the red blood cells can no longer carry oxygen. CO₂ (not CO) forms carbonic acid in rain; NOₓ + hydrocarbons cause smog; CO is not involved in ozone depletion at IGCSE.",
+        explanation: "CO has a very high affinity for haemoglobin, binding very strongly to form carboxyhaemoglobin, so the red blood cells can carry less oxygen. CO₂ (not CO) forms carbonic acid in rain; NOₓ + hydrocarbons cause smog; CO is not involved in ozone depletion at IGCSE.",
         guideRef: "Air Pollutants: Sources and Adverse Effects",
         difficulty: "core",
         hints: [
@@ -760,11 +769,11 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           "C + O₂ → CO₂",
         ],
         answerIndex: 1,
-        explanation: "In a catalytic converter, CO and NO react on the platinum/rhodium surface: 2CO + 2NO → 2CO₂ + N₂. This converts two pollutants (CO and NOₓ) into harmless CO₂ and N₂. ‘N₂ + O₂ → 2NO’ is the source reaction forming NO in engines. ‘SO₂ + H₂O → H₂SO₃’ and ‘C + O₂ → CO₂’ are unrelated.",
+        explanation: "In a catalytic converter, CO and NO react on the platinum/rhodium surface: 2CO + 2NO → 2CO₂ + N₂. This converts two pollutants (CO and NOₓ) into less harmful CO₂ and N₂. ‘N₂ + O₂ → 2NO’ is the source reaction forming NO in engines. ‘SO₂ + H₂O → H₂SO₃’ and ‘C + O₂ → CO₂’ are unrelated.",
         guideRef: "Air Pollutants: Sources and Adverse Effects",
         difficulty: "core",
         hints: [
-          "The converter reduces pollutants to harmless gases — what are the products of complete combustion and the main component of air?",
+          "The converter turns pollutants into less harmful gases — what are the products of complete combustion and the main component of air?",
         ],
       },
       {
@@ -795,9 +804,9 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
         markScheme: [
           "Test 1: anhydrous CuSO₄ / white to blue [1]",
           "Test 2: cobalt(II) chloride paper / blue to pink [1]",
-          "Purity test: measure boiling point [1]",
-          "Expected result for pure sample: boiling point = 100 °C (at standard pressure) [1]",
-          "Interpretation: above 100 °C indicates impurities / dissolved solutes [1]",
+          "Purity test: measure the boiling point (or the melting/freezing point) [1]",
+          "Expected result for a pure sample: boils at 100 °C at standard pressure (or melts/freezes at 0 °C) [1]",
+          "Interpretation: boiling above 100 °C (or melting below 0 °C) shows impurities / dissolved solutes [1]",
         ],
         commonError: "Many students confuse the two water tests — saying CuSO₄ turns pink (it turns blue) or saying cobalt chloride turns blue when wet (it starts blue and turns pink). Also, students often say 'filter the water' as a purity test, which only removes suspended solids, not dissolved impurities.",
         guideRef: "Testing for Water and Its Purity",
@@ -812,14 +821,14 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
         id: "chem-environment-qa-q02",
         question: "Explain, using balanced equations where appropriate, how sulfur dioxide released from a coal-fired power station contributes to acid rain, and describe TWO damaging effects of acid rain.",
         marks: 6,
-        modelAnswer: "Sulfur in coal burns to form sulfur dioxide: S + O₂ → SO₂. In the atmosphere, SO₂ is oxidised to SO₃: 2SO₂ + O₂ → 2SO₃. SO₃ dissolves in rain water to form sulfuric acid: SO₃ + H₂O → H₂SO₄. This acid rain has a pH below 5.6. Effect 1: Acid rain lowers the pH of lakes and rivers, killing fish and invertebrates because enzymes are denatured at low pH; aluminium ions (leached from soil) are also toxic to aquatic organisms. Effect 2: Acid rain dissolves limestone and marble buildings/statues because CaCO₃ reacts with H₂SO₄: CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂, eroding the structure.",
+        modelAnswer: "Sulfur in coal burns to form sulfur dioxide: S + O₂ → SO₂. In the atmosphere, SO₂ is oxidised to SO₃: 2SO₂ + O₂ → 2SO₃. SO₃ dissolves in rain water to form sulfuric acid: SO₃ + H₂O → H₂SO₄. This acid rain has a pH below 5.6. Effect 1: Acid rain lowers the pH of lakes and rivers, killing fish and invertebrates (below about pH 5 most fish eggs cannot hatch); aluminium ions (leached from soil) are also toxic to aquatic organisms. Effect 2: Acid rain dissolves limestone and marble buildings/statues because CaCO₃ reacts with H₂SO₄: CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂, eroding the structure.",
         markScheme: [
           "S + O₂ → SO₂ (balanced) [1]",
-          "SO₂ oxidised to SO₃ in atmosphere (2SO₂ + O₂ → 2SO₃) OR SO₂ dissolves directly; forms H₂SO₄/H₂SO₃ in rain [1]",
-          "Acid rain has pH below 5.6 / rain becomes acidic [1]",
-          "Effect 1: harms aquatic ecosystems / kills fish (accept: low pH damages fish / aluminium ions toxic) [1]",
-          "Effect 2: corrodes/dissolves limestone/marble buildings (accept: CaCO₃ + H₂SO₄ equation) [1]",
-          "Any third distinct effect (e.g. forest damage by leaching minerals from soil) [1]",
+          "SO₂ is oxidised to SO₃ in the atmosphere (2SO₂ + O₂ → 2SO₃), OR SO₂ dissolves directly in rainwater [1]",
+          "Names the acid formed: sulfuric acid, e.g. SO₃ + H₂O → H₂SO₄ (accept sulfurous acid, H₂SO₃) [1]",
+          "First effect, e.g. lakes and rivers become acidic and fish are killed (accept: aluminium ions washed from the soil are toxic to fish) [1]",
+          "Second, different effect, e.g. dissolves limestone/marble buildings (accept the CaCO₃ + H₂SO₄ equation), damages trees, corrodes metals [1]",
+          "The rain becomes acidic / its pH falls below 5.6 [1]",
         ],
         commonError: "Students often state SO₂ directly dissolves in water to form sulfuric acid. In reality, SO₂ forms the weaker H₂SO₃ (sulfurous acid) directly; atmospheric oxidation to SO₃ is needed for H₂SO₄. At IGCSE, either pathway is acceptable, but confusing the two oxides or acids loses marks.",
         guideRef: "Acid Rain: Formation and Effects",
@@ -838,7 +847,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Step 2: 2SO₂ + O₂ → 2SO₃ (oxidation in the atmosphere)",
               "Step 3: SO₃ + H₂O → H₂SO₄ (sulfuric acid in rain)",
               "Effect A: H₂SO₄(aq) + CaCO₃(s) → CaSO₄(s) + H₂O(l) + CO₂(g) — stone dissolves",
-              "Effect B: low pH kills aquatic organisms / denatured enzymes in fish",
+              "Effect B: low pH kills aquatic organisms / stops fish eggs hatching",
             ],
           },
         ],
@@ -1020,7 +1029,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             options: ["About 21%", "About 50%", "About 79%", "About 99%"],
             answerIndex: 2,
             explanation: "Heated copper removes the oxygen (2Cu + O₂ → 2CuO), about 21% of the air. The remaining gas is mostly nitrogen plus argon and CO₂, which together make up about 79% of the original volume, so roughly 79% remains.",
-            guideRef: "Composition of Clean Dry Air",
+            guideRef: "Combustion, Incomplete Combustion, and the Oxygen-Fraction Experiment",
             difficulty: "challenge",
             hints: [
               "Copper only removes one gas — which one?",
@@ -1061,7 +1070,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "It blocks the windpipe physically",
             ],
             answerIndex: 1,
-            explanation: "CO binds very strongly to haemoglobin forming carboxyhaemoglobin, so red blood cells can no longer carry oxygen around the body. It is colourless and odourless, making it especially dangerous.",
+            explanation: "CO binds very strongly to haemoglobin forming carboxyhaemoglobin, so the blood can carry less oxygen around the body. It is colourless and odourless, making it especially dangerous.",
             guideRef: "Air Pollutants: Sources and Adverse Effects",
             difficulty: "core",
             hints: [
@@ -1127,13 +1136,13 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "CO + NO → CO₂ + N",
             ],
             answerIndex: 1,
-            explanation: "A catalytic converter converts two pollutants at once: 2CO + 2NO → 2CO₂ + N₂. This is balanced (2 C, 2 N, 4 O on each side). ‘CO + NO → CO₂ + N’ is not balanced (single N atom is impossible here), and ‘N₂ + O₂ → 2NO’ is the engine reaction that produces NO.",
+            explanation: "A catalytic converter converts two pollutants at once: 2CO + 2NO → 2CO₂ + N₂. This is balanced (2 C, 2 N, 4 O on each side). ‘CO + NO → CO₂ + N’ does have equal numbers of atoms on each side, but it is still wrong because nitrogen gas is made of N₂ molecules, not single N atoms. ‘N₂ + O₂ → 2NO’ is the engine reaction that produces NO, and ‘2CO₂ → 2CO + O₂’ would make carbon monoxide.",
             guideRef: "Air Pollutants: Sources and Adverse Effects",
             difficulty: "core",
             hints: [
               "A converter removes two pollutants together — which two?",
-              "The products should be harmless: CO₂ and N₂.",
-              "Check the equation balances for C, N and O.",
+              "The products are less harmful: CO₂ and N₂.",
+              "Check that the equation balances, and that nitrogen gas is written as N₂ molecules.",
             ],
           },
           {
@@ -1227,7 +1236,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Oxygen and nitrogen",
             ],
             answerIndex: 1,
-            explanation: "Sulfur dioxide (→ sulfuric acid) and oxides of nitrogen (→ nitric acid) dissolve and oxidise in rain to make it strongly acidic. CO₂ and CH₄ are greenhouse gases; CO is toxic but is not the main acid-rain culprit.",
+            explanation: "Sulfur dioxide (→ sulfuric acid) and oxides of nitrogen (→ nitric acid) dissolve and oxidise in rain, making its pH much lower than that of normal rain (below 5.6). CO₂ and CH₄ are greenhouse gases; CO is toxic but is not the main acid-rain culprit.",
             guideRef: "Acid Rain: Formation and Effects",
             difficulty: "warmup",
           },
@@ -1299,7 +1308,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           },
           {
             id: "chem-environment-bm3-06",
-            question: "Which pair of gases are the main greenhouse gases studied at IGCSE?",
+            question: "Which pair of gases are both important greenhouse gases?",
             options: [
               "Carbon dioxide and methane",
               "Nitrogen and oxygen",
@@ -1307,7 +1316,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Argon and helium",
             ],
             answerIndex: 0,
-            explanation: "Carbon dioxide (CO₂) and methane (CH₄) are the two greenhouse gases required at IGCSE. N₂, O₂, Ar and He cannot absorb infrared effectively; SO₂ and CO are pollutants but not the key greenhouse gases studied.",
+            explanation: "Carbon dioxide (CO₂) and methane (CH₄) both absorb infrared radiation, and they are the two most important greenhouse gases released by human activity (4CH1 names only CO₂; methane is in the Biology course). N₂, O₂, Ar and He cannot absorb infrared effectively; SO₂ and CO are pollutants but not important greenhouse gases.",
             guideRef: "The Greenhouse Effect, Climate Change, and Strategies to Reduce Emissions",
             difficulty: "warmup",
           },
@@ -1403,7 +1412,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 1,
             explanation: "Rusting of iron requires both oxygen (from the air) and water. Removing either one prevents rusting. Salt is not required, but dissolved salt speeds rusting up.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "warmup",
           },
           {
@@ -1417,7 +1426,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 2,
             explanation: "Boiling removes dissolved oxygen and the oil layer stops air re-dissolving. With water present but oxygen absent, the nail does not rust — showing oxygen is required in addition to water. The oil is a physical barrier, not a reactant.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "core",
             hints: [
               "What does boiling the water remove?",
@@ -1436,7 +1445,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 0,
             explanation: "Galvanising coats iron with zinc. The zinc acts as a barrier and, because it is more reactive than iron, also provides sacrificial protection (it corrodes in preference to the iron). Painting and alloying are different methods.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "core",
             hints: [
               "Galvanising involves a specific metal coating.",
@@ -1455,7 +1464,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 1,
             explanation: "Zinc is more reactive than iron, so it corrodes (is oxidised) in preference to the steel — sacrificial protection. The zinc blocks are replaced periodically. There is no paint barrier and the metal is more (not less) reactive.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "core",
             hints: [
               "The zinc is deliberately allowed to corrode first.",
@@ -1474,7 +1483,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 2,
             explanation: "Painting (or greasing/plastic coating) keeps out oxygen and water as a barrier, but offers no protection if the layer is scratched. Magnesium and zinc give sacrificial protection because they are more reactive than iron.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "warmup",
           },
           {
@@ -1521,7 +1530,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 2,
             explanation: "Photosynthesis takes in CO₂: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Combustion, respiration and decomposition all RELEASE CO₂ back into the atmosphere.",
-            guideRef: "Composition of Clean Dry Air",
+            guideRef: "The Carbon Cycle",
             difficulty: "core",
             hints: [
               "Which process uses CO₂ as a raw material?",
@@ -1560,7 +1569,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             ],
             answerIndex: 1,
             explanation: "Incomplete combustion, with too little oxygen, produces carbon monoxide and unburnt carbon (soot/particulates) in addition to (or instead of) CO₂ and water. SO₂/NOₓ come from impurities or air at high temperature, not from incomplete combustion of a pure hydrocarbon.",
-            guideRef: "Air Pollutants: Sources and Adverse Effects",
+            guideRef: "Combustion, Incomplete Combustion, and the Oxygen-Fraction Experiment",
             difficulty: "challenge",
             hints: [
               "Incomplete combustion happens with too little oxygen.",
@@ -1634,7 +1643,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           },
           {
             id: "chem-environment-bq1-04",
-            question: "Distillation produces extremely pure water. Suggest why distillation is NOT used to treat large domestic water supplies.",
+            question: "Distillation produces extremely pure water. Suggest why distillation is not normally used to treat large domestic water supplies.",
             marks: 2,
             modelAnswer: "Distillation requires boiling large volumes of water, which uses a very large amount of energy and is therefore far too expensive and slow for the scale of a domestic supply. Filtration plus chlorination is much cheaper and fast enough to be practical.",
             markScheme: [
@@ -1682,9 +1691,9 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           },
           {
             id: "chem-environment-bq1-07",
-            question: "Anhydrous copper(II) sulfate reacts with water to form the hydrated salt. Write a balanced equation including state symbols, and state what would be seen if the hydrated salt is then heated strongly.",
+            question: "Anhydrous copper(II) sulfate reacts with water to form the hydrated salt. Write a balanced equation including state symbols, and state what would be seen if the hydrated salt is then heated gently.",
             marks: 4,
-            modelAnswer: "CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s). When the blue hydrated salt is heated strongly, the water is driven off and the solid turns back from blue to white (and water vapour/condensation is seen). The reaction is reversible.",
+            modelAnswer: "CuSO₄(s) + 5H₂O(l) → CuSO₄·5H₂O(s). When the blue hydrated salt is heated gently, the water is driven off and the solid turns back from blue to white (and water vapour/condensation is seen). The reaction is reversible.",
             markScheme: [
               "Correct formulae CuSO₄ and CuSO₄·5H₂O (and H₂O) [1]",
               "Balanced with 5H₂O [1]",
@@ -1725,9 +1734,9 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             marks: 3,
             modelAnswer: "Too little chlorine fails to kill all the harmful bacteria and pathogens, so the water remains unsafe and can spread disease. Too much chlorine gives the water an unpleasant taste/smell and can form harmful by-products, and excess chlorine is itself toxic. The dose is controlled to be just enough to sterilise the water safely.",
             markScheme: [
-              "Too little: bacteria/pathogens not killed / water unsafe [1]",
+              "Too little: harmful bacteria/pathogens are not killed [1]",
               "Too much: bad taste/smell / harmful by-products / chlorine is toxic [1]",
-              "Dose controlled to sterilise effectively without harm [1]",
+              "One further problem: the water is unsafe / can spread disease (too little), OR a second problem of too much from the list above [1]",
             ],
             commonError: "Only giving one side of the argument; the question requires both too little and too much.",
             guideRef: "Treatment of the Domestic Water Supply",
@@ -1750,7 +1759,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Main gas remaining is nitrogen [1]",
             ],
             commonError: "Subtracting nitrogen's 78% instead of oxygen's 21%, or forgetting that copper removes oxygen (not nitrogen).",
-            guideRef: "Composition of Clean Dry Air",
+            guideRef: "Combustion, Incomplete Combustion, and the Oxygen-Fraction Experiment",
             difficulty: "challenge",
             hints: [
               "Which gas does heated copper remove?",
@@ -1813,12 +1822,12 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             id: "chem-environment-bq2-03",
             question: "Describe how a catalytic converter reduces pollution from a car exhaust. Include a balanced equation and name a catalyst metal.",
             marks: 4,
-            modelAnswer: "A catalytic converter contains a catalyst such as platinum or rhodium on a large surface area. As exhaust gases pass over it, carbon monoxide and oxides of nitrogen react together to form harmless products: 2CO + 2NO → 2CO₂ + N₂. This removes two pollutants (toxic CO and acid-rain-causing NOₓ) at once.",
+            modelAnswer: "A catalytic converter contains a catalyst such as platinum or rhodium on a large surface area. As exhaust gases pass over it, carbon monoxide and oxides of nitrogen react together to form less harmful products: 2CO + 2NO → 2CO₂ + N₂. This removes two pollutants (toxic CO and acid-rain-causing NOₓ) at once.",
             markScheme: [
               "Catalyst named: platinum / rhodium / palladium [1]",
               "CO and NO(x) react on the catalyst surface [1]",
               "Balanced equation 2CO + 2NO → 2CO₂ + N₂ [1]",
-              "Products are harmless / less polluting (CO₂ and N₂) [1]",
+              "Products (CO₂ and N₂) are less harmful / not poisonous [1]",
             ],
             commonError: "Writing an unbalanced equation, or claiming the converter removes CO₂ (it produces CO₂, which is not its target pollutant).",
             guideRef: "Air Pollutants: Sources and Adverse Effects",
@@ -1876,13 +1885,13 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           },
           {
             id: "chem-environment-bq2-06",
-            question: "Compare the source of sulfur dioxide with the source of oxides of nitrogen in terms of where the sulfur/nitrogen atoms come from.",
+            question: "Compare how sulfur dioxide and oxides of nitrogen form when fuels are burned. In your answer, say where the sulfur atoms and the nitrogen atoms come from.",
             marks: 3,
             modelAnswer: "Sulfur dioxide forms from sulfur impurities that are already inside the fossil fuel; when the fuel burns, the sulfur is oxidised: S + O₂ → SO₂. Oxides of nitrogen do not come from the fuel — the nitrogen comes from the air drawn into the hot engine, where N₂ and O₂ combine: N₂ + O₂ → 2NO. So SO₂ comes from the fuel, but NOₓ comes from the nitrogen in the air.",
             markScheme: [
               "SO₂: sulfur is an impurity in the fuel [1]",
               "NOₓ: nitrogen comes from the air (not the fuel) [1]",
-              "NOₓ forms because of high temperature in the engine / S + O₂ → SO₂ shown [1]",
+              "How either gas forms: sulfur burns (S + O₂ → SO₂), or nitrogen reacts with oxygen at the high temperature in the engine (N₂ + O₂ → 2NO) [1]",
             ],
             commonError: "Thinking the nitrogen in NOₓ comes from the fuel — it comes from atmospheric N₂.",
             guideRef: "Air Pollutants: Sources and Adverse Effects",
@@ -1897,11 +1906,11 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             id: "chem-environment-bq2-07",
             question: "Carbon monoxide is described as a 'silent killer'. Explain why it is so dangerous, referring to its physical properties and its effect in the body.",
             marks: 3,
-            modelAnswer: "Carbon monoxide is colourless and has no smell, so people cannot detect it and may breathe it in without knowing. In the body it binds very strongly to haemoglobin, forming carboxyhaemoglobin, so the red blood cells can no longer carry oxygen. This deprives the tissues of oxygen and can cause unconsciousness and death.",
+            modelAnswer: "Carbon monoxide is colourless and has no smell, so people cannot detect it and may breathe it in without knowing. In the body it binds very strongly to haemoglobin, forming carboxyhaemoglobin, so the blood can carry much less oxygen. This deprives the tissues of oxygen and can cause unconsciousness and death.",
             markScheme: [
               "Colourless and odourless / cannot be detected [1]",
-              "Binds to haemoglobin (forms carboxyhaemoglobin) [1]",
-              "Reduces oxygen transport / tissues starved of oxygen [1]",
+              "Binds to haemoglobin (forms carboxyhaemoglobin), OR reduces the blood's capacity to carry oxygen [1]",
+              "Completes the link: haemoglobin with CO attached cannot carry oxygen, OR the body's tissues are starved of oxygen (unconsciousness / death) [1]",
             ],
             commonError: "Saying CO 'suffocates by filling the lungs' — the danger is its chemical binding to haemoglobin, not physical blocking.",
             guideRef: "Air Pollutants: Sources and Adverse Effects",
@@ -1916,7 +1925,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             id: "chem-environment-bq2-08",
             question: "A student claims: 'Banning all petrol and diesel cars would stop acid rain completely.' Evaluate this claim.",
             marks: 4,
-            modelAnswer: "Banning cars would reduce oxides of nitrogen (formed in hot engines), which are a cause of acid rain, and would also cut CO and particulates. However, it would not stop acid rain completely, because sulfur dioxide from burning sulfur-containing fossil fuels in power stations and industry would still be released. SO₂ dissolves to form sulfuric acid in rain. Therefore the claim is wrong: vehicle bans reduce but do not eliminate acid rain.",
+            modelAnswer: "Banning cars would reduce oxides of nitrogen (formed in hot engines), which are a cause of acid rain, and would also cut CO and particulates. However, it would not stop acid rain completely, because sulfur dioxide from burning sulfur-containing fossil fuels in power stations and industry would still be released. SO₂ is oxidised and dissolves to form sulfuric acid in rain. Therefore the claim is wrong: vehicle bans reduce but do not eliminate acid rain.",
             markScheme: [
               "Cars produce NOₓ which contributes to acid rain, so banning them helps [1]",
               "But SO₂ from power stations/industry still released [1]",
@@ -1936,7 +1945,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             id: "chem-environment-bq2-09",
             question: "Suggest three different measures that could reduce air pollution from road transport, briefly explaining how each works.",
             marks: 3,
-            modelAnswer: "1. Fit catalytic converters: they convert toxic CO and NOₓ into harmless CO₂ and N₂ (2CO + 2NO → 2CO₂ + N₂). 2. Use electric or hybrid vehicles: these avoid burning fuel (or burn less), reducing CO, NOₓ and particulate emissions. 3. Improve public transport / reduce car use: fewer vehicles on the road means less combustion and so fewer pollutants. (Accept: use low-sulfur fuels to reduce SO₂.)",
+            modelAnswer: "1. Fit catalytic converters: they convert toxic CO and NOₓ into less harmful CO₂ and N₂ (2CO + 2NO → 2CO₂ + N₂). 2. Use electric or hybrid vehicles: these avoid burning fuel (or burn less), reducing CO, NOₓ and particulate emissions. 3. Improve public transport / reduce car use: fewer vehicles on the road means less combustion and so fewer pollutants. (Accept: use low-sulfur fuels to reduce SO₂.)",
             markScheme: [
               "Catalytic converters convert CO/NOₓ to CO₂/N₂ [1]",
               "Electric/hybrid vehicles reduce or remove combustion emissions [1]",
@@ -1985,8 +1994,8 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             marks: 2,
             modelAnswer: "Sulfur dioxide (SO₂) produces sulfuric acid (H₂SO₄). Oxides of nitrogen (NOₓ) produce nitric acid (HNO₃).",
             markScheme: [
-              "SO₂ → sulfuric acid (H₂SO₄) [1]",
-              "Oxides of nitrogen (NOₓ) → nitric acid (HNO₃) [1]",
+              "SO₂ → sulfuric acid, H₂SO₄ (accept sulfurous acid, H₂SO₃) [1]",
+              "Oxides of nitrogen (NOₓ) → nitric acid, HNO₃ (accept nitrous acid, HNO₂) [1]",
             ],
             commonError: "Naming carbon dioxide (carbonic acid) — although CO₂ makes rain slightly acidic naturally, the gases responsible for harmful acid rain are SO₂ and NOₓ.",
             guideRef: "Acid Rain: Formation and Effects",
@@ -2028,8 +2037,8 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             modelAnswer: "1. It lowers the pH of lakes and rivers, killing fish and other aquatic organisms (and leaching toxic aluminium ions from soils). 2. It damages forests by washing essential mineral ions (such as magnesium and calcium) out of the soil and harming leaves. 3. It reacts with limestone and marble (CaCO₃) in buildings and statues, dissolving and eroding them, and it corrodes metals faster.",
             markScheme: [
               "Kills aquatic life / lowers lake and river pH [1]",
-              "Damages forests / leaches minerals from soil [1]",
-              "Dissolves limestone/marble buildings (CaCO₃) / corrodes metals [1]",
+              "Damages forests / leaches minerals from soil / corrodes metals [1]",
+              "Dissolves limestone/marble buildings (CaCO₃) / another correct effect not already credited [1]",
             ],
             commonError: "Giving vague answers like 'it is bad for the environment' without naming specific affected things.",
             guideRef: "Acid Rain: Formation and Effects",
@@ -2081,16 +2090,16 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
           },
           {
             id: "chem-environment-bq3-06",
-            question: "Name the two greenhouse gases required at IGCSE and give one human source of each.",
+            question: "Name two greenhouse gases that human activities release, and give one human source of each.",
             marks: 4,
             modelAnswer: "Carbon dioxide (CO₂): from the combustion of fossil fuels (and from deforestation). Methane (CH₄): from cattle/livestock digestion (or from rice paddies, or from decomposition of waste in landfill sites).",
             markScheme: [
-              "Carbon dioxide named [1]",
-              "Source of CO₂ (combustion of fossil fuels / deforestation) [1]",
-              "Methane named [1]",
-              "Source of CH₄ (cattle / rice paddies / landfill) [1]",
+              "Carbon dioxide named (or another correct greenhouse gas) [1]",
+              "Source of CO₂ (combustion of fossil fuels / deforestation), or of the other gas named [1]",
+              "Methane named (accept nitrous oxide, CFCs or water vapour) [1]",
+              "Source of CH₄ (cattle / rice paddies / landfill), or of the other gas named [1]",
             ],
-            commonError: "Listing pollutants such as SO₂ or CO as greenhouse gases — they are not the IGCSE greenhouse gases.",
+            commonError: "Listing pollutants such as SO₂ or CO as greenhouse gases — they are pollutants, but not important greenhouse gases.",
             guideRef: "The Greenhouse Effect, Climate Change, and Strategies to Reduce Emissions",
             difficulty: "warmup",
           },
@@ -2100,7 +2109,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             marks: 3,
             modelAnswer: "Way 1: When forests are cut down and burned, the carbon stored in the wood is released as carbon dioxide during combustion. Way 2: Removing the trees means there are fewer plants to take in carbon dioxide by photosynthesis, so less CO₂ is removed from the atmosphere. Both the increased release and the reduced removal raise atmospheric CO₂.",
             markScheme: [
-              "Burning the trees releases CO₂ (combustion) [1]",
+              "Burning the trees releases CO₂ (combustion) / trees left to decay release CO₂ [1]",
               "Fewer trees means less photosynthesis [1]",
               "So less CO₂ removed from the atmosphere [1]",
             ],
@@ -2183,15 +2192,15 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
         questions: [
           {
             id: "chem-environment-bq4-01",
-            question: "State the two substances needed for iron to rust, and name the substance formed.",
+            question: "State the two substances needed for iron to rust, and give the chemical name of rust.",
             marks: 2,
             modelAnswer: "Iron rusts when both oxygen (from the air) and water are present. The substance formed is rust, which is hydrated iron(III) oxide.",
             markScheme: [
               "Oxygen and water both needed [1]",
-              "Product is rust / hydrated iron(III) oxide [1]",
+              "Rust is hydrated iron(III) oxide (accept iron(III) oxide; 'rust' or 'iron oxide' alone is not enough) [1]",
             ],
             commonError: "Saying carbon dioxide is needed for rusting — only oxygen and water are required (salt speeds it up but is not essential).",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "warmup",
           },
           {
@@ -2206,7 +2215,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "C: no water (drying agent removes it) so no rust [1]",
             ],
             commonError: "Predicting that B or C rusts because 'water/air is there' — each tube deliberately removes one essential factor.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "core",
             hints: [
               "Rusting needs both water and oxygen.",
@@ -2220,13 +2229,13 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             marks: 4,
             modelAnswer: "Barrier methods work by keeping oxygen and water away from the iron, for example painting, greasing, or coating with plastic — but if the barrier is scratched, the iron underneath can rust. Sacrificial protection uses a more reactive metal (such as zinc or magnesium) attached to the iron; this metal is oxidised in preference to the iron, so the iron is protected even if the surface is scratched. For example, zinc blocks bolted to a ship's hull corrode instead of the steel.",
             markScheme: [
-              "Barrier method keeps out oxygen/water — example (paint/grease/plastic) [1]",
-              "Barrier fails if scratched [1]",
+              "Barrier method keeps oxygen and water away from the iron [1]",
+              "Example of a barrier (paint / oil or grease / plastic), OR says that a barrier fails if scratched [1]",
               "Sacrificial protection uses a more reactive metal [1]",
               "More reactive metal corrodes instead of iron — example (zinc/magnesium) [1]",
             ],
             commonError: "Describing galvanising as purely a barrier method — zinc also gives sacrificial protection because it is more reactive than iron.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "core",
             hints: [
               "One method physically blocks oxygen and water.",
@@ -2245,7 +2254,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Zinc corrodes/oxidises in preference to iron (even if scratched) [1]",
             ],
             commonError: "Giving only the barrier explanation and missing that galvanising also offers sacrificial protection.",
-            guideRef: "Treatment of the Domestic Water Supply",
+            guideRef: "Rusting of Iron and Its Prevention",
             difficulty: "core",
             hints: [
               "First think of the coating as a physical layer.",
@@ -2280,8 +2289,8 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
             marks: 2,
             modelAnswer: "1. Apply fertiliser carefully — in the correct amounts and at the right time — so less is washed away. 2. Leave buffer strips of vegetation between fields and waterways to absorb run-off (or use slow-release fertilisers). ",
             markScheme: [
-              "Apply correct amount / at correct time / avoid over-use [1]",
-              "Buffer strips of vegetation / slow-release fertiliser / avoid spreading near water [1]",
+              "One way, e.g. correct amount / correct time / not before heavy rain [1]",
+              "A second, different way, e.g. buffer strips of vegetation / slow-release fertiliser / not spreading near water (any two different correct ways score both marks) [1]",
             ],
             commonError: "Suggesting 'stop using fertiliser completely', which is impractical; the aim is careful management.",
             guideRef: "Fertilisers and Eutrophication",
@@ -2299,7 +2308,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Adding process 2: combustion / decomposition [1]",
             ],
             commonError: "Listing combustion as a process that removes CO₂ — combustion releases CO₂; only photosynthesis removes it here.",
-            guideRef: "Composition of Clean Dry Air",
+            guideRef: "The Carbon Cycle",
             difficulty: "core",
             hints: [
               "Which process uses CO₂ to make glucose?",
@@ -2319,7 +2328,7 @@ This is proved with three test tubes: a nail in tap water and air rusts; a nail 
               "Danger of soot: respiratory disease / lung damage [1]",
             ],
             commonError: "Saying incomplete combustion produces sulfur dioxide or nitrogen oxides — those come from impurities or air, not from a shortage of oxygen.",
-            guideRef: "Air Pollutants: Sources and Adverse Effects",
+            guideRef: "Combustion, Incomplete Combustion, and the Oxygen-Fraction Experiment",
             difficulty: "core",
             hints: [
               "What is in short supply during incomplete combustion?",

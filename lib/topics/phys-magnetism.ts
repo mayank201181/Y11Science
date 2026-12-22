@@ -21,6 +21,7 @@ export const physMagnetism: Topic = {
       body: `A **magnet** is an object that produces a magnetic field. Every magnet has two poles — a **north (N) pole** and a **south (S) pole**. The fundamental rule is: **like poles repel; unlike poles attract**. A single isolated magnetic pole does not exist — cutting a magnet in half always produces two complete magnets, each with an N and an S pole.
 
 **Magnetic field lines** (also called lines of force) are used to represent a magnetic field:
+
 - They run from N to S outside the magnet (and S to N inside).
 - The closer the field lines, the stronger the field.
 - Field lines never cross.
@@ -32,37 +33,31 @@ Around a **bar magnet** the field lines form closed loops, curving from the N po
       diagrams: [
         {
           caption: "Magnetic field lines around a bar magnet (N on left, S on right)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Magnetic field lines around a bar magnet">
-  <!-- magnet body -->
-  <rect x="90" y="85" width="60" height="30" rx="4" fill="#38bdf8" opacity="0.85"/>
-  <rect x="170" y="85" width="60" height="30" rx="4" fill="#fb7185" opacity="0.85"/>
-  <text x="120" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#eef0ff">N</text>
-  <text x="200" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#eef0ff">S</text>
-  <!-- field lines (approximate arcs) -->
-  <!-- outer top arc -->
-  <path d="M150,85 Q160,30 170,85" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- mid top arc -->
-  <path d="M130,85 Q160,15 190,85" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- wide top arc -->
-  <path d="M105,90 Q160,5 215,90" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- outer bottom arc -->
-  <path d="M150,115 Q160,170 170,115" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- mid bottom arc -->
-  <path d="M130,115 Q160,185 190,115" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- wide bottom arc -->
-  <path d="M105,110 Q160,195 215,110" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- left side lines -->
-  <line x1="90" y1="100" x2="40" y2="100" stroke="#34d399" stroke-width="1.5"/>
-  <path d="M40,100 Q20,100 40,80" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <path d="M40,100 Q20,100 40,120" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- right side lines -->
-  <line x1="230" y1="100" x2="280" y2="100" stroke="#34d399" stroke-width="1.5"/>
-  <path d="M280,100 Q300,100 280,80" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <path d="M280,100 Q300,100 280,120" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- direction arrows on top mid arc -->
-  <polygon points="163,45 158,55 168,55" fill="#34d399" transform="rotate(90,163,45)"/>
-  <!-- labels -->
-  <text x="160" y="195" text-anchor="middle" font-size="10" fill="#b7bce0">Field lines run N to S outside magnet</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Magnetic field lines around one bar magnet with its north pole on the left and south pole on the right: every arrow points away from N and in towards S, and the lines are closest together near the two poles">
+  <!-- field lines worked out from the real field of a bar magnet: they leave the N end and return to the S end -->
+  <g stroke="#34d399" stroke-width="1.5" fill="none">
+    <path d="M107.9,86.5 C105.3,84.7 96.8,80.2 92.3,75.9 C87.9,71.5 84.2,66 81.1,60.5 C77.9,55 75.4,49 73.6,43 C71.7,36.9 70.5,30.5 70,24.3 C69.5,18 70.5,8.4 70.5,5.2 M107.9,97.5 C105.3,99.3 96.8,103.8 92.3,108.1 C87.9,112.5 84.2,118 81.1,123.5 C77.9,129 75.4,135 73.6,141 C71.7,147.1 70.5,153.5 70,159.7 C69.5,166 70.5,175.6 70.5,178.8 M249.5,5.2 C249.5,8.4 250.5,18 250,24.3 C249.5,30.5 248.3,36.9 246.4,43 C244.6,49 242.1,55 238.9,60.5 C235.8,66 232.1,71.5 227.7,75.9 C223.2,80.2 214.7,84.7 212.1,86.5 M249.5,178.8 C249.5,175.6 250.5,166 250,159.7 C249.5,153.5 248.3,147.1 246.4,141 C244.6,135 242.1,129 238.9,123.5 C235.8,118 232.1,112.5 227.7,108.1 C223.2,103.8 214.7,99.3 212.1,97.5 M108,81 C107.6,78.2 105.1,69.8 105.6,64.3 C106,58.7 108.2,52.8 110.7,47.7 C113.2,42.6 116.8,37.7 120.8,33.6 C124.8,29.6 129.8,26 134.8,23.4 C139.9,20.8 145.7,18.9 151.3,18 C157,17.1 163,17.1 168.7,18 C174.3,18.9 180.1,20.8 185.2,23.4 C190.2,26 195.2,29.6 199.2,33.6 C203.2,37.7 206.8,42.6 209.3,47.7 C211.8,52.8 214,58.7 214.4,64.3 C214.9,69.8 212.4,78.2 212,81 M108,103 C107.6,105.8 105.1,114.2 105.6,119.7 C106,125.3 108.2,131.2 110.7,136.3 C113.2,141.4 116.8,146.3 120.8,150.4 C124.8,154.4 129.8,158 134.8,160.6 C139.9,163.2 145.7,165.1 151.3,166 C157,166.9 163,166.9 168.7,166 C174.3,165.1 180.1,163.2 185.2,160.6 C190.2,158 195.2,154.4 199.2,150.4 C203.2,146.3 206.8,141.4 209.3,136.3 C211.8,131.2 214,125.3 214.4,119.7 C214.9,114.2 212.4,105.8 212,103 M111.3,79 C113.5,76.6 119.4,68.7 124.3,64.7 C129.3,60.7 135.1,57.2 141,55 C147,52.9 153.7,51.7 160,51.7 C166.3,51.7 173,52.9 179,55 C184.9,57.2 190.7,60.7 195.7,64.7 C200.6,68.7 206.5,76.6 208.7,79 M111.3,105 C113.5,107.4 119.4,115.3 124.3,119.3 C129.3,123.3 135.1,126.8 141,129 C147,131.1 153.7,132.3 160,132.3 C166.3,132.3 173,131.1 179,129 C184.9,126.8 190.7,123.3 195.7,119.3 C200.6,115.3 206.5,107.4 208.7,105 M127.5,79 C129.7,78.4 135.9,76.1 140.2,75.1 C144.5,74.1 149,73.4 153.4,73.1 C157.8,72.7 162.2,72.7 166.6,73.1 C171,73.4 175.5,74.1 179.8,75.1 C184.1,76.1 190.3,78.4 192.5,79 M127.5,105 C129.7,105.6 135.9,107.9 140.2,108.9 C144.5,109.9 149,110.6 153.4,110.9 C157.8,111.3 162.2,111.3 166.6,110.9 C171,110.6 175.5,109.9 179.8,108.9 C184.1,107.9 190.3,105.6 192.5,105"/>
+    <path d="M108,92 H8 M312,92 H212"/>
+  </g>
+  <!-- arrowheads: out of N, into S -->
+  <polygon points="75.1,47.9 74.6,56.8 81.9,53.7" fill="#34d399"/>
+  <polygon points="75.1,136.1 81.9,130.3 74.6,127.2" fill="#34d399"/>
+  <polygon points="241.4,56 248.3,50.2 240.9,47.1" fill="#34d399"/>
+  <polygon points="241.4,128 240.9,136.9 248.3,133.8" fill="#34d399"/>
+  <polygon points="164.4,17.3 156.4,13.3 156.4,21.3" fill="#34d399"/>
+  <polygon points="164.4,166.7 156.4,162.7 156.4,170.7" fill="#34d399"/>
+  <polygon points="164.4,51.7 156.4,47.7 156.4,55.7" fill="#34d399"/>
+  <polygon points="164.4,132.3 156.4,128.3 156.4,136.3" fill="#34d399"/>
+  <polygon points="164.4,72.8 156.4,68.8 156.4,76.8" fill="#34d399"/>
+  <polygon points="164.4,111.2 156.4,107.2 156.4,115.2" fill="#34d399"/>
+  <polygon points="55.6,92 63.6,96 63.6,88" fill="#34d399"/>
+  <polygon points="255.6,92 263.6,96 263.6,88" fill="#34d399"/>
+  <!-- one bar magnet: left half N, right half S -->
+  <rect x="108" y="79" width="52" height="26" fill="#38bdf8"/>
+  <rect x="160" y="79" width="52" height="26" fill="#fb7185"/>
+  <text x="134" y="97" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">N</text>
+  <text x="186" y="97" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">S</text>
+  <text x="160" y="194" text-anchor="middle" font-size="10" fill="#b7bce0">Outside the magnet, field lines run from N to S</text>
 </svg>`,
         },
       ],
@@ -89,21 +84,25 @@ Around a **bar magnet** the field lines form closed loops, curving from the N po
     {
       heading: "Induced Magnetism, Permanent vs Temporary Magnets, and Electromagnets",
       body: `**Induced magnetism** occurs when a magnetic material (iron or steel) is placed in a magnetic field. The end of the material nearest the magnet's N pole becomes an S pole (attraction). When the external field is removed:
+
 - **Soft iron** quickly loses its magnetism — it is a **temporary magnet**. This makes it ideal for electromagnet cores.
 - **Steel** retains most of its magnetism — it is a **permanent magnet**.
 
 **Permanent magnets** are made from magnetically hard materials (steel, alnico, neodymium alloys). They maintain their magnetism without an external field.
 
-**Magnetising a material** (making a permanent magnet from steel) can be done by:
-- **Stroking** repeatedly in one direction with one pole of a permanent magnet (this aligns the domains).
-- Placing it inside a **solenoid** carrying a large direct current (single-stroke magnetising).
+**Magnetising a material** (making a permanent magnet from steel; extension, because 4PH1 does not list these methods) can be done by:
 
-**Demagnetising a magnet** (jumbling the domains back to random) can be done by:
+- **Stroking** repeatedly in one direction with one pole of a permanent magnet (this aligns the domains).
+- Placing it inside a **solenoid** carrying a large direct current.
+
+**Demagnetising a magnet** (jumbling the domains back to random; also extension) can be done by:
+
 - **Heating** it strongly (above its Curie temperature the thermal vibration destroys the alignment).
 - **Hammering** or dropping it repeatedly (the jolts knock the domains out of alignment).
 - Placing it inside a **solenoid carrying alternating current** and slowly withdrawing it (the steadily decreasing a.c. field leaves the domains randomly oriented).
 
 **The magnetic effect of a current.** A current-carrying conductor produces its own magnetic field — this is the basis of every electromagnet.
+
 - Around a **long straight wire** the field lines are **concentric circles** in planes at right angles to the wire, closer together (stronger) near the wire. The **right-hand grip rule** gives their direction: grip the wire with the right hand so the **thumb points along the conventional current**; the **curled fingers** then show the direction the field circulates.
 - A flat **circular coil** concentrates the field through its centre.
 
@@ -112,65 +111,73 @@ Around a **bar magnet** the field lines form closed loops, curving from the N po
 To find **which end of a solenoid is the N pole**, use the **end rule** (a right-hand grip rule for the coil): look at one end of the coil — if the conventional current flows **a**nticlockwise (trace the arrows of an **N**) it is a **N**orth pole; if it flows **clock**wise (trace an **S**) it is a **S**outh pole. Equivalently, grip the coil with the right hand so the curled fingers follow the current around the turns; the thumb then points out of the **N** pole.
 
 The strength of an electromagnet can be increased by:
+
 - Increasing the **current** in the coil.
 - Increasing the **number of turns** of wire.
 - Adding a **soft-iron core** (it becomes magnetised by induction, greatly amplifying the field).
 
 **Uses of electromagnets:**
+
 - **Relay**: a small control current switches an electromagnet that opens/closes a separate, high-current circuit — providing electrical isolation.
 - **Electric bell**: the electromagnet attracts the iron armature/striker; this breaks the circuit, the magnet switches off, the spring pulls the armature back, circuit is remade — cycle repeats producing ringing.
 - **Scrapyard (lifting) crane**: electromagnet lifts iron/steel scrap; switching off the current releases the load instantly.`,
       diagrams: [
         {
           caption: "Magnetic field of a solenoid (current out of page on top, into page on bottom — N pole at right)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Solenoid magnetic field diagram">
-  <!-- solenoid body -->
-  <rect x="80" y="80" width="160" height="40" rx="6" fill="none" stroke="#a78bfa" stroke-width="2"/>
-  <!-- coil turns -->
-  <line x1="100" y1="80" x2="100" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <line x1="120" y1="80" x2="120" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <line x1="140" y1="80" x2="140" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <line x1="160" y1="80" x2="160" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <line x1="180" y1="80" x2="180" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <line x1="200" y1="80" x2="200" y2="120" stroke="#fbbf24" stroke-width="2"/>
-  <!-- internal field lines -->
-  <line x1="85" y1="95" x2="235" y2="95" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3"/>
-  <line x1="85" y1="105" x2="235" y2="105" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3"/>
-  <!-- external field arcs right -->
-  <path d="M240,100 Q280,60 270,100" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <path d="M240,100 Q290,100 270,100" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <path d="M240,100 Q280,140 270,100" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- external field arcs left -->
-  <path d="M80,100 Q40,60 50,100" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <path d="M80,100 Q30,100 50,100" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <path d="M80,100 Q40,140 50,100" stroke="#34d399" stroke-width="1.5" fill="none"/>
-  <!-- pole labels -->
-  <text x="72" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#fb7185">S</text>
-  <text x="248" y="104" text-anchor="middle" font-size="12" font-weight="bold" fill="#38bdf8">N</text>
-  <!-- current symbols -->
-  <text x="110" y="75" text-anchor="middle" font-size="10" fill="#fbbf24">.</text>
-  <text x="110" y="132" text-anchor="middle" font-size="10" fill="#fbbf24">x</text>
-  <!-- label -->
-  <text x="160" y="165" text-anchor="middle" font-size="10" fill="#b7bce0">Solenoid: uniform field inside, dipole field outside</text>
-  <text x="160" y="178" text-anchor="middle" font-size="10" fill="#b7bce0">Current direction determines which end is N pole</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Magnetic field of a solenoid, shown with the coil cut lengthways: current comes out of the page along the top and goes into the page along the bottom, the field lines inside run straight from left to right, and outside they curve from the north pole on the right round to the south pole on the left">
+  <!-- field lines worked out from the real field of a solenoid: S to N inside, N to S outside -->
+  <g stroke="#34d399" stroke-width="1.5" fill="none">
+    <path d="M67.1,6.2 C67.2,9 66.8,17.4 67.5,22.8 C68.2,28.3 69.3,33.8 71,39.1 C72.7,44.4 74.8,49.6 77.6,54.4 C80.4,59.1 83.6,64 87.7,67.6 C91.7,71.2 96.8,74 102,75.9 C107.1,77.7 112.9,78 118.4,78.6 C123.9,79.2 129.5,79.2 135,79.4 C140.6,79.6 146.1,79.6 151.7,79.6 C157.2,79.7 162.8,79.7 168.3,79.6 C173.9,79.6 179.4,79.6 185,79.4 C190.5,79.2 196.1,79.2 201.6,78.6 C207.1,78 212.9,77.7 218,75.9 C223.2,74 228.3,71.2 232.3,67.6 C236.4,64 239.6,59.1 242.4,54.4 C245.2,49.6 247.3,44.4 249,39.1 C250.7,33.8 251.8,28.3 252.5,22.8 C253.2,17.4 252.8,9 252.9,6.2 M67,164 C67.1,161.3 67,153 67.7,147.6 C68.4,142.2 69.7,136.7 71.4,131.6 C73.2,126.4 75.4,121.3 78.2,116.6 C81,112 84.3,107.2 88.4,103.8 C92.5,100.3 97.6,97.7 102.7,95.9 C107.8,94.2 113.4,93.9 118.9,93.4 C124.3,92.8 129.8,92.8 135.3,92.6 C140.8,92.4 146.3,92.4 151.8,92.4 C157.3,92.3 162.7,92.3 168.2,92.4 C173.7,92.4 179.2,92.4 184.7,92.6 C190.2,92.8 195.7,92.8 201.1,93.4 C206.6,93.9 212.2,94.2 217.3,95.9 C222.4,97.7 227.5,100.3 231.6,103.8 C235.7,107.2 239,112 241.8,116.6 C244.6,121.3 246.8,126.4 248.6,131.6 C250.3,136.7 251.6,142.2 252.3,147.6 C253,153 252.9,161.3 253,164 M159.6,73.4 C162.4,73.3 170.7,73.3 176.2,73.1 C181.7,73 187.2,72.9 192.7,72.3 C198.2,71.8 204.4,71.9 209,70 C213.6,68.1 219.4,65 220.3,60.9 C221.2,56.9 217.1,50.3 214.5,45.5 C212,40.7 208.6,36.1 204.8,32.2 C201,28.3 196.5,24.8 191.9,22 C187.2,19.2 181.9,17 176.7,15.5 C171.4,14 165.8,13.3 160.4,13.2 C154.9,13.2 149.3,13.9 144,15.3 C138.8,16.7 133.5,18.9 128.8,21.6 C124.1,24.3 119.6,27.8 115.7,31.7 C111.9,35.5 108.5,40.1 105.8,44.8 C103.2,49.6 99.1,56.1 99.9,60.2 C100.6,64.4 105.8,67.8 110.3,69.8 C114.7,71.8 121.1,71.7 126.6,72.3 C132.1,72.8 137.6,72.9 143.1,73.1 C148.6,73.3 156.9,73.3 159.6,73.4 M159.6,98.6 C162.4,98.7 170.7,98.7 176.2,98.9 C181.7,99 187.2,99.1 192.7,99.7 C198.2,100.2 204.4,100.1 209,102 C213.6,103.9 219.4,107 220.3,111.1 C221.2,115.1 217.1,121.7 214.5,126.5 C212,131.3 208.6,135.9 204.8,139.8 C201,143.7 196.5,147.2 191.9,150 C187.2,152.8 181.9,155 176.7,156.5 C171.4,158 165.8,158.7 160.4,158.8 C154.9,158.8 149.3,158.1 144,156.7 C138.8,155.3 133.5,153.1 128.8,150.4 C124.1,147.7 119.6,144.2 115.7,140.3 C111.9,136.5 108.5,131.9 105.8,127.2 C103.2,122.4 99.1,115.9 99.9,111.8 C100.6,107.6 105.8,104.2 110.3,102.2 C114.7,100.2 121.1,100.3 126.6,99.7 C132.1,99.2 137.6,99.1 143.1,98.9 C148.6,98.7 156.9,98.7 159.6,98.6"/>
+    <path d="M8,86 H312"/>
+  </g>
+  <polygon points="137.4,79.4 131,76 130.8,82.5" fill="#34d399"/>
+  <polygon points="72.6,43.9 73.9,35.1 66.3,37.6" fill="#34d399"/>
+  <polygon points="250.2,35.6 243.9,41.9 251.5,44.4" fill="#34d399"/>
+  <polygon points="137.7,92.5 131.1,89.5 131.3,96" fill="#34d399"/>
+  <polygon points="73.1,126.8 66.7,133.1 74.2,135.7" fill="#34d399"/>
+  <polygon points="250,135.8 251.2,126.9 243.7,129.5" fill="#34d399"/>
+  <polygon points="189.3,72.6 182.6,69.7 182.9,76.2" fill="#34d399"/>
+  <polygon points="156,13.2 163.9,17.2 164,9.2" fill="#34d399"/>
+  <polygon points="189.3,99.4 182.9,95.8 182.6,102.3" fill="#34d399"/>
+  <polygon points="156,158.8 164,162.8 163.9,154.8" fill="#34d399"/>
+  <polygon points="163.6,86 157.1,82.8 157.1,89.2" fill="#34d399"/>
+  <polygon points="48.4,86 40.4,82 40.4,90" fill="#34d399"/>
+  <polygon points="282.4,86 274.4,82 274.4,90" fill="#34d399"/>
+  <!-- turns of wire cut through: dot = current out of the page, cross = current into the page -->
+  <g fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"><circle cx="111" cy="64" r="4.8"/><circle cx="111" cy="108" r="4.8"/><circle cx="123.2" cy="64" r="4.8"/><circle cx="123.2" cy="108" r="4.8"/><circle cx="135.5" cy="64" r="4.8"/><circle cx="135.5" cy="108" r="4.8"/><circle cx="147.8" cy="64" r="4.8"/><circle cx="147.8" cy="108" r="4.8"/><circle cx="160" cy="64" r="4.8"/><circle cx="160" cy="108" r="4.8"/><circle cx="172.2" cy="64" r="4.8"/><circle cx="172.2" cy="108" r="4.8"/><circle cx="184.5" cy="64" r="4.8"/><circle cx="184.5" cy="108" r="4.8"/><circle cx="196.8" cy="64" r="4.8"/><circle cx="196.8" cy="108" r="4.8"/><circle cx="209" cy="64" r="4.8"/><circle cx="209" cy="108" r="4.8"/></g>
+  <g fill="#fbbf24"><circle cx="111" cy="64" r="1.6"/><circle cx="123.2" cy="64" r="1.6"/><circle cx="135.5" cy="64" r="1.6"/><circle cx="147.8" cy="64" r="1.6"/><circle cx="160" cy="64" r="1.6"/><circle cx="172.2" cy="64" r="1.6"/><circle cx="184.5" cy="64" r="1.6"/><circle cx="196.8" cy="64" r="1.6"/><circle cx="209" cy="64" r="1.6"/></g>
+  <path d="M108.4,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M120.6,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M132.9,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M145.2,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M157.4,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M169.6,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M181.9,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M194.2,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2 M206.4,105.4 l5.2,5.2 m0,-5.2 l-5.2,5.2" stroke="#fbbf24" stroke-width="1.5" fill="none"/>
+  <!-- poles -->
+  <text x="84" y="79" text-anchor="middle" font-size="14" font-weight="bold" fill="#fb7185">S</text>
+  <text x="236" y="79" text-anchor="middle" font-size="14" font-weight="bold" fill="#38bdf8">N</text>
+  <!-- key -->
+  <g fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"><circle cx="34" cy="178" r="5"/><circle cx="184" cy="178" r="5"/></g>
+  <circle cx="34" cy="178" r="1.7" fill="#fbbf24"/>
+  <path d="M181.2,175.2 l5.6,5.6 M186.8,175.2 l-5.6,5.6" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="43" y="181.5" font-size="9.5" fill="#fbbf24">current out of the page</text>
+  <text x="193" y="181.5" font-size="9.5" fill="#fbbf24">current into the page</text>
+  <text x="160" y="196" text-anchor="middle" font-size="9.5" fill="#b7bce0">Coil cut lengthways: even field inside, bar-magnet field outside</text>
 </svg>`,
         },
         {
           caption: "Field around a long straight current-carrying wire — concentric circles (right-hand grip rule)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Concentric circular magnetic field lines around a straight current-carrying wire, current flowing out of the page">
-  <!-- wire cross-section (current out of page) -->
-  <circle cx="160" cy="100" r="10" fill="none" stroke="#fbbf24" stroke-width="2"/>
-  <circle cx="160" cy="100" r="3" fill="#fbbf24"/>
-  <text x="160" y="76" text-anchor="middle" font-size="10" fill="#fbbf24">current out of page</text>
-  <!-- concentric field circles -->
-  <circle cx="160" cy="100" r="28" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <circle cx="160" cy="100" r="48" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <circle cx="160" cy="100" r="68" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <!-- direction arrows (anticlockwise for current out of page) -->
-  <polygon points="188,100 180,94 180,106" fill="#34d399" transform="rotate(-90,188,100)"/>
-  <polygon points="208,100 200,94 200,106" fill="#34d399" transform="rotate(-90,208,100)"/>
-  <polygon points="228,100 220,94 220,106" fill="#34d399" transform="rotate(-90,228,100)"/>
-  <text x="160" y="190" text-anchor="middle" font-size="10" fill="#b7bce0">Field circles the wire; lines are denser (stronger) near the wire</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Magnetic field around a straight wire carrying current out of the page: circles centred on the wire, with arrows going anticlockwise, and wider and wider gaps between the circles further from the wire">
+  <text x="160" y="20" text-anchor="middle" font-size="10" fill="#fbbf24">Wire seen end-on: current out of the page, towards you</text>
+  <!-- wire: dot = current out of the page -->
+  <circle cx="160" cy="98" r="8" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <circle cx="160" cy="98" r="2.5" fill="#fbbf24"/>
+  <!-- field lines: the gaps widen because the field gets weaker further out -->
+  <g fill="none" stroke="#34d399" stroke-width="1.5">
+  <circle cx="160" cy="98" r="20"/>
+  <circle cx="160" cy="98" r="36"/>
+  <circle cx="160" cy="98" r="64.8"/>
+  </g>
+  <!-- anticlockwise arrows (right-hand grip: thumb towards you, fingers curl anticlockwise) -->
+  <polygon points="180,93.6 176,101.6 184,101.6" fill="#34d399"/><polygon points="140,102.4 144,94.4 136,94.4" fill="#34d399"/>
+  <polygon points="196,93.6 192,101.6 200,101.6" fill="#34d399"/><polygon points="124,102.4 128,94.4 120,94.4" fill="#34d399"/>
+  <polygon points="224.8,93.6 220.8,101.6 228.8,101.6" fill="#34d399"/><polygon points="95.2,102.4 99.2,94.4 91.2,94.4" fill="#34d399"/>
+  <text x="160" y="181" text-anchor="middle" font-size="10" fill="#b7bce0">Right-hand grip rule: the field goes anticlockwise.</text>
+  <text x="160" y="194" text-anchor="middle" font-size="10" fill="#b7bce0">Circles are closest near the wire, where the field is strongest.</text>
 </svg>`,
         },
       ],
@@ -180,7 +187,7 @@ The strength of an electromagnet can be increased by:
         "Solenoid end rule: anticlockwise current = N pole, clockwise current = S pole.",
         "Magnetise steel by stroking or with a d.c. solenoid; demagnetise by heating, hammering, or withdrawing from an a.c. solenoid.",
         "Electromagnet strength increases with greater current, more turns, or a soft-iron core.",
-        "The solenoid's field pattern is identical to that of a bar magnet.",
+        "Outside the coil, a solenoid's field pattern is like a bar magnet's; inside, the field is strong and nearly uniform.",
         "Relay: uses a small current to switch a larger current via electromagnetic attraction.",
         "Scrapyard crane: switching off the current releases the load — not possible with a permanent magnet.",
       ],
@@ -188,7 +195,7 @@ The strength of an electromagnet can be increased by:
         "Compare and contrast permanent vs temporary magnets using concrete examples.",
         "Straight wire: right-hand grip rule — thumb along the conventional current, curled fingers give the circular field direction.",
         "Solenoid: use the end rule — anticlockwise current (as you look at the end) = N pole, clockwise = S pole.",
-        "For an electromagnet device (bell, relay, breaker), always trace the 'make-and-break' cycle: current on → magnet attracts armature → action → contact breaks → spring resets → repeat.",
+        "Electromagnet device: current on → core magnetised → iron armature attracted → contacts move. Only a bell then repeats (contact breaks → spring returns → contact remade); a relay holds while its coil current flows; a circuit breaker stays off until reset.",
       ],
       whyItWorks:
         "A soft-iron core dramatically amplifies the solenoid's field because the iron's magnetic domains align with the applied field, adding their own strong field to that of the coil. The relative permeability of soft iron can be several thousand times that of air — the core 'concentrates' the field lines. When the current stops, the domains quickly return to random orientations (low coercivity), so the magnetism disappears.",
@@ -200,6 +207,7 @@ The strength of an electromagnet can be increased by:
       body: `When a current-carrying conductor is placed in a magnetic field, it experiences a **force** (the motor effect). This is the principle behind every electric motor.
 
 **Fleming's Left-Hand Rule (FLHR)** gives the direction of the force:
+
 - **First finger** → direction of the magnetic **F**ield (N to S)
 - **seCond finger** → direction of **C**onventional **C**urrent (+ to −)
 - **thuMb** → direction of the **M**otion (force/thrust)
@@ -207,6 +215,7 @@ The strength of an electromagnet can be increased by:
 Hold the three fingers mutually perpendicular.
 
 **Factors affecting the size of the force** (summarised by F = BIL — extension only: this equation is not on the 4PH1 equation list; the exam asks qualitatively how the force changes with field strength and current):
+
 - **Magnetic field strength** (extension: magnetic flux density B in tesla, T — not required for 4PH1): stronger field → larger force.
 - **Current I** (A): larger current → larger force.
 - **Length of conductor in the field** (and number of turns on a coil): more wire in the field → larger force.
@@ -214,60 +223,77 @@ Hold the three fingers mutually perpendicular.
 - The force is **maximum** when the conductor is perpendicular to the field.
 
 **The d.c. motor** uses the motor effect to produce continuous rotation:
+
 1. A rectangular **coil** carries current in a magnetic field; opposite sides experience forces in opposite directions → a **torque** (turning effect) rotates the coil.
+
 2. As the coil passes through the vertical (plane of the coil perpendicular to field), the **split-ring commutator** reverses the current direction in the coil. This ensures the torque always acts in the same rotational direction.
-3. **Brushes** (carbon) make sliding contact with the commutator rings, allowing current to flow to the rotating coil.
+
+3. **Brushes** (carbon) make sliding contact with the two halves of the split ring, allowing current to flow to the rotating coil.
 
 Without the commutator, the coil would oscillate back and forth instead of spinning continuously.`,
       diagrams: [
         {
           caption: "Fleming's Left-Hand Rule — force on a current-carrying conductor in a magnetic field",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Fleming left-hand rule diagram showing three mutually perpendicular fingers">
-  <!-- hand outline (stylised) -->
-  <!-- thumb pointing up (Motion) -->
-  <line x1="160" y1="160" x2="160" y2="80" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
-  <polygon points="160,72 154,88 166,88" fill="#fbbf24"/>
-  <text x="168" y="76" font-size="11" fill="#fbbf24">Motion (thuMb)</text>
-  <!-- first finger pointing right (Field) -->
-  <line x1="160" y1="120" x2="240" y2="120" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
-  <polygon points="248,120 232,114 232,126" fill="#38bdf8"/>
-  <text x="252" y="124" font-size="11" fill="#38bdf8">Field (1st)</text>
-  <!-- second finger pointing into page / lower-left (Current) -->
-  <line x1="160" y1="120" x2="100" y2="160" stroke="#fb7185" stroke-width="6" stroke-linecap="round"/>
-  <polygon points="93,165 107,154 114,168" fill="#fb7185"/>
-  <text x="18" y="165" font-size="11" fill="#fb7185">Current (2nd)</text>
-  <!-- origin dot -->
-  <circle cx="160" cy="120" r="5" fill="#eef0ff"/>
-  <!-- reminder label -->
-  <text x="160" y="195" text-anchor="middle" font-size="10" fill="#b7bce0">Three fingers mutually perpendicular</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Fleming left-hand rule: thumb pointing up shows the motion or force, first finger pointing right shows the field, second finger pointing out of the page towards you shows the current">
+  <!-- LEFT hand. Check: current towards you, field to the right, so the force is up -->
+  <!-- thumb: up -->
+  <line x1="160" y1="110" x2="160" y2="52" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="160,38 152,56 168,56" fill="#fbbf24"/>
+  <text x="174" y="46" font-size="11" fill="#fbbf24">thuMb: Motion (force)</text>
+  <!-- first finger: right -->
+  <line x1="160" y1="110" x2="222" y2="110" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="236,110 218,102 218,118" fill="#38bdf8"/>
+  <text x="174" y="133" font-size="11" fill="#38bdf8">First finger: Field (N to S)</text>
+  <!-- second finger: out of the page, drawn slanting down and to the left -->
+  <line x1="160" y1="110" x2="114" y2="141" stroke="#fb7185" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="102,149 112.5,132.4 121.4,145.6" fill="#fb7185"/>
+  <text x="14" y="164" font-size="11" fill="#fb7185">seCond finger: Current</text>
+  <text x="14" y="177" font-size="11" fill="#fb7185">(points towards you)</text>
+  <circle cx="160" cy="110" r="5" fill="#eef0ff"/>
+  <text x="160" y="195" text-anchor="middle" font-size="10" fill="#b7bce0">Left hand, all three at right angles to each other</text>
 </svg>`,
         },
         {
           caption: "Simple d.c. motor — coil in a field, fed through a split-ring commutator and brushes",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Simple direct current motor showing the magnet poles, current-carrying coil, split-ring commutator and carbon brushes">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 216" role="img" aria-label="Simple d.c. motor seen from the front. North pole on the left, south pole on the right, field from left to right. In the flat coil the current flows away from you along the right-hand side and towards you along the left-hand side, so the left side is pushed up and the right side is pushed down and the coil turns clockwise. The coil ends join the two halves of a split-ring commutator, touched by two brushes connected to a d.c. supply">
   <!-- magnet poles -->
-  <rect x="20" y="60" width="34" height="80" rx="4" fill="#38bdf8" opacity="0.85"/>
-  <rect x="266" y="60" width="34" height="80" rx="4" fill="#fb7185" opacity="0.85"/>
-  <text x="37" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#eef0ff">N</text>
-  <text x="283" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#eef0ff">S</text>
-  <!-- field lines left to right -->
-  <line x1="56" y1="80" x2="264" y2="80" stroke="#34d399" stroke-width="1" stroke-dasharray="4,3"/>
-  <line x1="56" y1="120" x2="264" y2="120" stroke="#34d399" stroke-width="1" stroke-dasharray="4,3"/>
-  <!-- coil (rectangle) -->
-  <rect x="120" y="70" width="80" height="60" rx="3" fill="none" stroke="#fbbf24" stroke-width="3"/>
-  <!-- force arrows on coil sides -->
-  <polygon points="120,62 114,74 126,74" fill="#eef0ff"/>
-  <polygon points="200,138 194,126 206,126" fill="#eef0ff"/>
-  <text x="108" y="60" font-size="9" fill="#eef0ff">F up</text>
-  <text x="206" y="148" font-size="9" fill="#eef0ff">F down</text>
-  <!-- commutator (split ring) -->
-  <path d="M150,150 a10,10 0 0,1 20,0" fill="none" stroke="#a78bfa" stroke-width="3"/>
-  <path d="M150,158 a10,10 0 0,0 20,0" fill="none" stroke="#a78bfa" stroke-width="3"/>
-  <text x="160" y="178" text-anchor="middle" font-size="9" fill="#a78bfa">split-ring commutator</text>
-  <!-- brushes -->
-  <line x1="145" y1="150" x2="135" y2="160" stroke="#b7bce0" stroke-width="3"/>
-  <line x1="175" y1="150" x2="185" y2="160" stroke="#b7bce0" stroke-width="3"/>
-  <text x="120" y="192" font-size="9" fill="#b7bce0">brushes + d.c. supply</text>
+  <rect x="12" y="50" width="40" height="70" rx="3" fill="#38bdf8"/>
+  <rect x="268" y="50" width="40" height="70" rx="3" fill="#fb7185"/>
+  <text x="32" y="90" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">N</text>
+  <text x="288" y="90" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">S</text>
+  <!-- field: N to S, left to right -->
+  <path d="M54,74 H266 M54,97 H266" stroke="#34d399" stroke-width="1.2" stroke-dasharray="4,3" fill="none"/>
+  <polygon points="83.8,74 76.8,70.5 76.8,77.5" fill="#34d399"/><polygon points="83.8,97 76.8,93.5 76.8,100.5" fill="#34d399"/><polygon points="253.8,74 246.8,70.5 246.8,77.5" fill="#34d399"/><polygon points="253.8,97 246.8,93.5 246.8,100.5" fill="#34d399"/>
+  <text x="67" y="66" text-anchor="middle" font-size="9" fill="#34d399">field</text>
+  <!-- coil: + supply, right brush, right half-ring, away from you along the right side, back towards you along the left side, left half-ring, left brush, - supply -->
+  <path d="M170,139 V112 H220 L196,58 H124 L100,112 H150 V139" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round"/>
+  <!-- current arrows -->
+  <polygon points="212.3,94.6 211.7,106.9 221.8,102.4" fill="#fbbf24"/><polygon points="153.9,58 164.9,63.5 164.9,52.5" fill="#fbbf24"/><polygon points="102.3,106.7 111.8,98.9 101.8,94.4" fill="#fbbf24"/>
+  <text x="160" y="50" text-anchor="middle" font-size="9" fill="#fbbf24">current</text>
+  <!-- forces from Fleming's left-hand rule: left side up, right side down -->
+  <line x1="112" y1="83" x2="112" y2="42.1" stroke="#eef0ff" stroke-width="2.5"/><polygon points="112,34 107.5,43 116.5,43" fill="#eef0ff"/>
+  <line x1="208" y1="87" x2="208" y2="131.9" stroke="#eef0ff" stroke-width="2.5"/><polygon points="208,140 212.5,131 203.5,131" fill="#eef0ff"/>
+  <text x="112" y="28" text-anchor="middle" font-size="9.5" fill="#eef0ff">force up</text>
+  <text x="216" y="137" font-size="9.5" fill="#eef0ff">force down</text>
+  <!-- split ring: two halves, gaps at top and bottom while the coil is flat -->
+  <path d="M157,135.4 A12,12 0 0,0 157,158.6" fill="none" stroke="#a78bfa" stroke-width="4"/>
+  <path d="M163,135.4 A12,12 0 0,1 163,158.6" fill="none" stroke="#a78bfa" stroke-width="4"/>
+  <!-- brushes, one on each half -->
+  <rect x="134" y="142.5" width="11.5" height="9" fill="#b7bce0"/>
+  <rect x="174.5" y="142.5" width="11.5" height="9" fill="#b7bce0"/>
+  <!-- d.c. supply -->
+  <path d="M134,147 H126 V196 H156 M186,147 H194 V196 H163" fill="none" stroke="#b7bce0" stroke-width="1.5"/>
+  <line x1="156" y1="191" x2="156" y2="201" stroke="#b7bce0" stroke-width="3.5"/>
+  <line x1="163" y1="187" x2="163" y2="205" stroke="#b7bce0" stroke-width="1.5"/>
+  <text x="149" y="190" text-anchor="middle" font-size="10" fill="#b7bce0">&#8722;</text>
+  <text x="171" y="190" text-anchor="middle" font-size="10" fill="#b7bce0">+</text>
+  <!-- labels -->
+  <text x="160" y="169" text-anchor="middle" font-size="8.5" fill="#a78bfa">split-ring</text>
+  <text x="160" y="178" text-anchor="middle" font-size="8.5" fill="#a78bfa">commutator</text>
+  <text x="121" y="150" text-anchor="end" font-size="9" fill="#b7bce0">brush</text>
+  <text x="199" y="153" font-size="9" fill="#b7bce0">brush</text>
+  <text x="199" y="199" font-size="9" fill="#b7bce0">d.c. supply</text>
+  <text x="160" y="12" text-anchor="middle" font-size="9.5" fill="#b7bce0">Seen from the front, this coil turns clockwise</text>
 </svg>`,
         },
       ],
@@ -295,29 +321,36 @@ Without the commutator, the coil would oscillate back and forth instead of spinn
     // ── SECTION 4 ──────────────────────────────────────────────
     {
       heading: "Electromagnetic Induction and the A.C. Generator",
-      body: `**Electromagnetic induction** is the production of an e.m.f. (and hence a current, if the circuit is complete) when there is a change in the magnetic flux through a conductor.
+      body: `**Electromagnetic induction** is the production of an e.m.f. (the 4PH1 specification says **a voltage is induced**), and so a current if the circuit is complete. It happens when a conductor moves through a magnetic field and cuts its field lines, or when the magnetic **flux** through a coil (the amount of field passing through it) changes.
 
 An e.m.f. is induced when:
-- A conductor **moves** relative to a magnetic field (or a magnetic field moves relative to a conductor).
+
+- A conductor **moves across** a magnetic field so that it cuts the field lines (or the field moves across the conductor). Moving along the lines induces nothing.
 - The **flux through a coil changes** (e.g. by changing the current in a nearby coil — mutual induction, used in transformers).
 
 **Factors affecting the size of the induced e.m.f.:**
+
 - **Speed** of relative movement: faster → larger e.m.f.
 - **Magnetic flux density B**: stronger field → larger e.m.f.
 - **Number of turns N** on the coil (for a coil rotating in a field or a solenoid).
 
-**Direction of the induced e.m.f.:** Given by **Lenz's Law**: the induced current always flows in a direction that **opposes the change causing it** (a consequence of energy conservation). For a straight conductor moving in a field, **Fleming's Right-Hand Rule** gives the direction: First finger = Field; seCond finger = induced Current; thuMb = Motion of conductor.
+**Direction of the induced e.m.f.** (extension: Lenz's Law and the right-hand rule are not in the 4PH1 specification): given by **Lenz's Law**: the induced current always flows in a direction that **opposes the change causing it** (a consequence of energy conservation). For a straight conductor moving in a field, **Fleming's Right-Hand Rule** gives the direction: First finger = Field; seCond finger = induced Current; thuMb = Motion of conductor.
 
 **The a.c. generator (alternator):**
+
 1. A rectangular coil rotates in a uniform magnetic field driven by a mechanical input.
+
 2. As the coil rotates, the rate of change of flux through it varies sinusoidally → the induced e.m.f. is sinusoidal (alternating).
+
 3. **Slip rings** (two separate rings, one connected to each end of the coil) and carbon brushes allow the coil to rotate freely while maintaining electrical contact — the output current alternates direction every half-turn.
+
 4. The e.m.f. is **maximum** when the coil sides cut field lines at right angles (coil plane parallel to field).
+
 5. The e.m.f. is **zero** when the coil sides move parallel to the field (coil plane perpendicular to field).
 
 *Key contrast with d.c. motor:* generator uses slip rings (produces a.c.); motor uses split-ring commutator (needs d.c. input). Mechanically the designs are very similar — a motor can act as a generator and vice versa.`,
       keyPoints: [
-        "An e.m.f. is induced whenever there is relative motion between a conductor and a magnetic field.",
+        "An e.m.f. is induced when a conductor cuts magnetic field lines, or when the field through a coil changes. Moving parallel to the field lines induces nothing.",
         "Lenz's Law: induced current opposes the change that caused it (energy conservation).",
         "Fleming's Right-Hand Rule: First finger = Field; seCond finger = induced Current; thuMb = Motion.",
         "The a.c. generator uses slip rings (not a commutator) so the output alternates.",
@@ -337,6 +370,7 @@ An e.m.f. is induced when:
       body: `A **transformer** transfers electrical energy between two circuits by **electromagnetic induction** (mutual induction). It works only with **alternating current**.
 
 **Construction:**
+
 - **Primary coil** (Np turns) connected to the input (primary) voltage Vp.
 - **Secondary coil** (Ns turns) connected to the output (secondary) voltage Vs.
 - Both wound on a **soft-iron core** which channels (concentrates) the magnetic flux from the primary to the secondary.
@@ -360,57 +394,47 @@ A steady d.c. current produces a constant (not changing) magnetic flux — no ch
 
 **The National Grid and high-voltage transmission:**
 Electrical power is transmitted from power stations to consumers via the National Grid. The chain of transformers and the power-loss reasoning are:
+
 1. The power station generates at a moderate voltage (e.g. 25 kV).
+
 2. A **step-up transformer** raises the voltage to very high values (132 kV–400 kV) for the transmission cables.
+
 3. **Step-down transformers** at substations reduce the voltage in stages for local distribution.
-4. A final step-down transformer brings it to a safe supply voltage (230 V) for homes and factories.
+
+4. A final step-down transformer brings it to the 230 V mains supply for homes (large factories take a higher voltage). 230 V is safer than the voltage on the grid, but it can still kill.
 
 The power lost as heat in the transmission cables is given by **P_loss = I²R**, where R is the cable resistance.
+
 - For a fixed power P = VI, raising the voltage V **reduces the current I** in the same ratio.
-- Because the loss depends on the **square** of the current (P_loss ∝ I²), even a modest reduction in current gives a very large reduction in wasted power. Halving the current cuts the heating loss to a quarter.
-- This is why power is transmitted at high voltage / low current, then stepped down to safe levels at the point of use.
+- Because the loss depends on the **square** of the current (P_loss ∝ I²), the wasted power falls by a bigger factor than the current does. Halving the current cuts the heating loss to a quarter.
+- This is why power is transmitted at high voltage / low current, then stepped down to safer levels at the point of use.
 
 **Example:** Transmitting 1 MW at 1000 V through 10 Ω of cable: I = 1 000 000 / 1000 = 1000 A; P_loss = 1000² × 10 = 10 MW — more than the actual power! Stepping up to 100 000 V: I = 10 A; P_loss = 10² × 10 = 1000 W. The saving is dramatic.`,
       diagrams: [
         {
           caption: "Transformer construction — primary and secondary coils on a shared soft-iron core",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Transformer diagram showing primary coil, secondary coil and soft-iron core">
-  <!-- iron core (rectangular loop) -->
-  <rect x="60" y="50" width="200" height="100" rx="8" fill="none" stroke="#a78bfa" stroke-width="3"/>
-  <!-- core fill hint -->
-  <rect x="65" y="55" width="190" height="90" rx="6" fill="#a78bfa" opacity="0.12"/>
-  <!-- primary coil (left side, vertical) -->
-  <rect x="50" y="70" width="40" height="60" rx="4" fill="none" stroke="#38bdf8" stroke-width="3"/>
-  <!-- coil turns represented by horizontal lines -->
-  <line x1="50" y1="80" x2="90" y2="80" stroke="#38bdf8" stroke-width="1.5"/>
-  <line x1="50" y1="90" x2="90" y2="90" stroke="#38bdf8" stroke-width="1.5"/>
-  <line x1="50" y1="100" x2="90" y2="100" stroke="#38bdf8" stroke-width="1.5"/>
-  <line x1="50" y1="110" x2="90" y2="110" stroke="#38bdf8" stroke-width="1.5"/>
-  <line x1="50" y1="120" x2="90" y2="120" stroke="#38bdf8" stroke-width="1.5"/>
-  <!-- secondary coil (right side, vertical) -->
-  <rect x="230" y="70" width="40" height="60" rx="4" fill="none" stroke="#34d399" stroke-width="3"/>
-  <line x1="230" y1="80" x2="270" y2="80" stroke="#34d399" stroke-width="1.5"/>
-  <line x1="230" y1="87" x2="270" y2="87" stroke="#34d399" stroke-width="1.5"/>
-  <line x1="230" y1="94" x2="270" y2="94" stroke="#34d399" stroke-width="1.5"/>
-  <line x1="230" y1="101" x2="270" y2="101" stroke="#34d399" stroke-width="1.5"/>
-  <line x1="230" y1="108" x2="270" y2="108" stroke="#34d399" stroke-width="1.5"/>
-  <line x1="230" y1="115" x2="270" y2="115" stroke="#34d399" stroke-width="1.5"/>
-  <line x1="230" y1="122" x2="270" y2="122" stroke="#34d399" stroke-width="1.5"/>
-  <!-- input leads -->
-  <line x1="30" y1="80" x2="50" y2="80" stroke="#38bdf8" stroke-width="2"/>
-  <line x1="30" y1="120" x2="50" y2="120" stroke="#38bdf8" stroke-width="2"/>
-  <text x="18" y="103" font-size="10" fill="#38bdf8">Vp</text>
-  <!-- output leads -->
-  <line x1="270" y1="80" x2="290" y2="80" stroke="#34d399" stroke-width="2"/>
-  <line x1="270" y1="120" x2="290" y2="120" stroke="#34d399" stroke-width="2"/>
-  <text x="292" y="103" font-size="10" fill="#34d399">Vs</text>
-  <!-- labels -->
-  <text x="70" y="145" text-anchor="middle" font-size="10" fill="#38bdf8">Primary</text>
-  <text x="70" y="156" text-anchor="middle" font-size="10" fill="#38bdf8">Np turns</text>
-  <text x="250" y="145" text-anchor="middle" font-size="10" fill="#34d399">Secondary</text>
-  <text x="250" y="156" text-anchor="middle" font-size="10" fill="#34d399">Ns turns</text>
-  <text x="160" y="170" text-anchor="middle" font-size="10" fill="#a78bfa">Soft-iron core</text>
-  <text x="160" y="183" text-anchor="middle" font-size="9" fill="#b7bce0">Vp/Vs = Np/Ns     VpIp = VsIs (ideal)</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Transformer: a primary coil and a secondary coil wound on opposite sides of one closed ring of soft iron. The two coils are not joined by any wire. This one has more turns on the secondary, so it is a step-up transformer">
+  <!-- soft-iron core: a closed ring with a hole through the middle -->
+  <path d="M92,22 H228 V122 H92 Z M118,44 V100 H202 V44 Z" fill="#a78bfa" fill-opacity="0.35" stroke="#a78bfa" stroke-width="1.5" fill-rule="evenodd"/>
+  <text x="160" y="39" text-anchor="middle" font-size="10" fill="#eef0ff">soft-iron core</text>
+  <!-- primary coil and its two leads -->
+  <path d="M88,52 L122,48 M88,63 L122,59 M88,74 L122,70 M88,85 L122,81 M88,96 L122,92" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M44,52 H88 M44,99 H92" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <!-- secondary coil and its two leads -->
+  <path d="M198,47.8 L232,50.2 M198,52.9 L232,55.3 M198,58 L232,60.4 M198,63.1 L232,65.5 M198,68.2 L232,70.6 M198,73.4 L232,75.8 M198,78.5 L232,80.9 M198,83.6 L232,86 M198,88.7 L232,91.1 M198,93.8 L232,96.2" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <path d="M276,50.2 H232 M276,99.2 H228" stroke="#34d399" stroke-width="2" fill="none"/>
+  <!-- labels, all clear of the core -->
+  <text x="24" y="69" text-anchor="middle" font-size="10" fill="#38bdf8">a.c. input</text>
+  <text x="24" y="82" text-anchor="middle" font-size="11" fill="#38bdf8">Vp</text>
+  <text x="297" y="69" text-anchor="middle" font-size="10" fill="#34d399">output</text>
+  <text x="297" y="82" text-anchor="middle" font-size="11" fill="#34d399">Vs</text>
+  <text x="92" y="138" text-anchor="middle" font-size="10" fill="#38bdf8">primary coil</text>
+  <text x="92" y="150" text-anchor="middle" font-size="10" fill="#38bdf8">Np turns</text>
+  <text x="228" y="138" text-anchor="middle" font-size="10" fill="#34d399">secondary coil</text>
+  <text x="228" y="150" text-anchor="middle" font-size="10" fill="#34d399">Ns turns</text>
+  <text x="160" y="168" text-anchor="middle" font-size="9.5" fill="#b7bce0">Drawn with more turns on the secondary: a step-up transformer</text>
+  <text x="92" y="187" text-anchor="middle" font-size="11" fill="#eef0ff">Vp / Vs = Np / Ns</text>
+  <text x="228" y="187" text-anchor="middle" font-size="11" fill="#eef0ff">VpIp = VsIs (if 100% efficient)</text>
 </svg>`,
         },
       ],
@@ -467,7 +491,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
       { front: "What is the ideal transformer power equation?", back: "Vp × Ip = Vs × Is (input power equals output power for an ideal transformer)." },
       { front: "What is the motor effect?", back: "The force experienced by a current-carrying conductor placed in a magnetic field. 4PH1 asks for its direction (left-hand rule) and how field strength and current change its size; F = BIL is extension only." },
       { front: "Why is soft iron used for electromagnet cores?", back: "Soft iron has high magnetic permeability (amplifies the field greatly) and low coercivity (easily demagnetised when the current stops)." },
-      { front: "What is electromagnetic induction?", back: "The production of an e.m.f. (and current, if the circuit is complete) when the magnetic flux through a conductor changes." },
+      { front: "What is electromagnetic induction?", back: "A voltage (e.m.f.) is induced in a conductor or coil when it moves through a magnetic field and cuts field lines, or when the magnetic field through it changes. A current flows if the circuit is complete." },
       { front: "Why is electrical power transmitted at high voltage?", back: "High voltage → low current for the same power (P = VI). Lower current → much less power wasted as heat in the cables (P_loss = I²R)." },
       { front: "What are slip rings used for in a generator?", back: "They allow the rotating coil to maintain electrical contact with the external circuit, enabling the alternating current to flow out without being rectified." },
       { front: "State two ways to increase the induced e.m.f. in a generator.", back: "Increase the speed of rotation; increase the magnetic flux density; increase the number of turns on the coil." },
@@ -483,16 +507,16 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
       { term: "Magnetic field", definition: "A region in which a magnetic material or current-carrying conductor experiences a force; represented by field lines from N to S." },
       { term: "Magnetic flux density (B)", definition: "A measure of the strength of a magnetic field, measured in tesla (T); used in the extension equation F = BIL (not required for 4PH1)." },
       { term: "Solenoid", definition: "A long coil of wire that produces a magnetic field like a bar magnet's when a current flows; the basis of an electromagnet." },
-      { term: "Right-hand grip rule", definition: "A rule for the field of a current: thumb points along the conventional current, the curled fingers show the direction the magnetic field circles the wire (or the current in a solenoid)." },
+      { term: "Right-hand grip rule", definition: "A rule for the field of a current. Straight wire: thumb along the conventional current, and the curled fingers show which way the field circles the wire. Solenoid: fingers curl with the current, and the thumb points to the N pole." },
       { term: "Neutral point", definition: "A point in a magnetic field where the fields from different sources cancel, so the resultant field is zero (e.g. between two like poles)." },
-      { term: "Induced magnetism", definition: "Temporary magnetism produced in a magnetic material when it is placed in an external magnetic field; the near end becomes the opposite (attracting) pole." },
+      { term: "Induced magnetism", definition: "Magnetism produced in a magnetic material when it is placed in a magnetic field; the near end becomes the opposite (attracting) pole. Soft iron soon loses it when the field is removed; steel keeps most of it." },
       { term: "Demagnetising", definition: "Removing a material's magnetism by jumbling its domains — done by heating, hammering, or withdrawing it from a solenoid carrying alternating current." },
       { term: "Fleming's Right-Hand Rule", definition: "The generator/dynamo rule: with the thumb (Motion), first finger (Field) and second finger (induced Current) mutually perpendicular, it gives the direction of the current induced in a moving conductor." },
       { term: "Permanent magnet", definition: "A magnet made from a magnetically hard material (e.g. steel) that retains its magnetism after the magnetising field is removed." },
       { term: "Electromagnet", definition: "A solenoid (often with a soft-iron core) that acts as a magnet only when a current flows through the coil." },
       { term: "Motor effect", definition: "The force experienced by a current-carrying conductor in a magnetic field, direction given by Fleming's Left-Hand Rule (extension equation F = BIL is not required for 4PH1)." },
       { term: "Split-ring commutator", definition: "A device in a d.c. motor that reverses the current through the rotating coil every half-turn, maintaining continuous rotation in one direction." },
-      { term: "Electromagnetic induction", definition: "The production of an e.m.f. in a conductor due to a change in the magnetic flux through it." },
+      { term: "Electromagnetic induction", definition: "The production of a voltage (e.m.f.) in a conductor or coil when it moves through a magnetic field and cuts field lines, or when the magnetic field through it changes." },
       { term: "Lenz's Law", definition: "The direction of an induced current is always such as to oppose the change in flux that caused it." },
       { term: "Slip rings", definition: "Rings in an a.c. generator that allow the rotating coil to remain in continuous electrical contact with the external circuit, producing an alternating output." },
       { term: "Transformer", definition: "An electrical device that uses mutual electromagnetic induction to change the voltage (and current) of an alternating supply, with the ratio Vp/Vs = Np/Ns." },
@@ -554,7 +578,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           "Replacing the slip rings with a split-ring commutator",
         ],
         answerIndex: 3,
-        explanation: "Replacing slip rings with a commutator converts the generator to d.c. but does not increase the peak e.m.f. — it merely rectifies the output. The other three changes all increase the rate of change of flux and therefore the induced e.m.f.",
+        explanation: "Replacing slip rings with a commutator converts the generator to d.c. but does not increase the peak e.m.f. — it merely rectifies the output. The other three changes all give a larger induced e.m.f.: faster rotation or a stronger magnet makes the flux change faster, and extra turns each add to the total.",
         difficulty: "core",
         guideRef: "Electromagnetic Induction and the A.C. Generator",
         hints: [
@@ -591,7 +615,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
     qa: [
       {
         id: "phys-magnetism-qa-q01",
-        question: "Extension (beyond 4PH1): A straight wire carries a current of 4.0 A. It lies perpendicular to a magnetic field of flux density 0.25 T. A length of 0.30 m of the wire is inside the field. (a) Calculate the force on the wire. (b) State what happens to the force if the current is doubled and the wire is turned so it is parallel to the field.",
+        question: "Extension (beyond 4PH1): A straight wire carries a current of 4.0 A. It lies perpendicular to a magnetic field of flux density 0.25 T. A length of 0.30 m of the wire is inside the field. (a) Calculate the force on the wire. (b) State, with a reason, what happens to the force if the current is doubled and the wire is turned so it is parallel to the field.",
         marks: 4,
         modelAnswer:
           "(a) F = BIL = 0.25 × 4.0 × 0.30 = 0.30 N, directed perpendicular to both field and current (direction given by Fleming's Left-Hand Rule). (b) When the wire is parallel to the field, F = BIL sin 0° = 0 N. The force is zero regardless of the current, because there is no component of current perpendicular to the field.",
@@ -624,13 +648,13 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
       },
       {
         id: "phys-magnetism-qa-q02",
-        question: "Describe how a relay uses an electromagnet to allow a small control current to switch a large current in a separate circuit. Include a description of what happens when the control current is switched on.",
+        question: "Describe how a relay uses an electromagnet to allow a small control current to switch a large current in a separate circuit. Include what happens when the control current is switched on and when it is switched off.",
         marks: 4,
         modelAnswer:
           "When a small control current flows through the relay's electromagnet coil, it magnetises the soft-iron core and creates a strong magnetic field. This field attracts the soft-iron armature (a pivoting metal strip), pulling it towards the electromagnet. The movement of the armature closes the contacts in the second (high-current) circuit, allowing the large current to flow. When the control current is switched off, the electromagnet demagnetises (soft iron loses its magnetism), the spring returns the armature to its original position, and the high-current circuit is broken.",
         markScheme: [
           "Control current in coil magnetises the electromagnet / attracts soft-iron armature",
-          "Armature pivots / moves towards the electromagnet",
+          "Armature is pulled towards the electromagnet / the armature pivots",
           "Contacts in the separate circuit close / high-current circuit is completed",
           "Switching off control current demagnetises core; spring returns armature; high-current circuit breaks",
         ],
@@ -655,7 +679,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           "I = 1250 A (with unit)",
           "P_loss = I²R / P_loss = 1250² × 4.0",
           "P_loss = 6.25 MW / 6 250 000 W (allow 6.3 MW)",
-          "At 25 kV, current would be 20 000 A / 20 kA",
+          "At 25 kV the current would be much larger / 16 times as big / 20 000 A",
           "Power loss would be enormous / exceed the generated power / cables would overheat — not practical",
         ],
         commonError: "Using P = VI to calculate cable power loss instead of P = I²R — V here is the voltage drop across the cables (not the transmission voltage).",
@@ -1146,7 +1170,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Torque is constant throughout the rotation",
             ],
             answerIndex: 0,
-            explanation: "Torque is greatest when the forces on the two sides act at the greatest perpendicular distance — this happens when the plane of the coil is parallel to the field (coil sides perpendicular to the field, cutting straight across it). When the plane is perpendicular to the field (dead-centre), the torque is zero.",
+            explanation: "Torque is greatest when the forces on the two sides act at the greatest perpendicular distance — this happens when the plane of the coil is parallel to the field (the two sides are then moving straight across the field lines). When the plane is perpendicular to the field (dead-centre), the torque is zero.",
             difficulty: "challenge",
             guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
             hints: [
@@ -1228,7 +1252,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Pausing the magnet halfway in",
             ],
             answerIndex: 3,
-            explanation: "Faster movement, a stronger magnet and more turns all increase the rate of change of flux and so the induced e.m.f. Pausing the magnet stops the flux changing, so the e.m.f. falls to zero.",
+            explanation: "Faster movement or a stronger magnet makes the flux change faster, and extra turns each add to the total, so all three increase the induced e.m.f. Pausing the magnet stops the flux changing, so the e.m.f. falls to zero.",
             difficulty: "core",
             guideRef: "Electromagnetic Induction and the A.C. Generator",
             hints: [
@@ -1239,7 +1263,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           },
           {
             id: "phys-magnetism-bm4-04",
-            question: "By Lenz's law, the direction of an induced current is always such that it:",
+            question: "Extension (beyond 4PH1): By Lenz's law, the direction of an induced current is always such that it:",
             options: [
               "reinforces the change in flux that caused it",
               "is at right angles to the magnetic field",
@@ -1389,8 +1413,8 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Place compass near the magnet and mark the needle ends with dots",
               "Move compass so its tail is on the previous dot; repeat to trace a line",
               "Add arrows showing direction (N to S outside the magnet)",
-              "Field lines run from N to S outside the magnet / have direction",
-              "Lines are closer where the field is stronger / never cross",
+              "First feature: run from N to S outside the magnet / never cross / closer together where the field is stronger / form closed loops",
+              "Second, different feature from: run from N to S outside the magnet / never cross / closer together where the field is stronger / form closed loops",
             ],
             commonError: "Forgetting to mark the direction (arrows) on the field lines, or drawing lines that cross.",
             guideRef: "Magnets, Poles and Magnetic Fields",
@@ -1406,14 +1430,14 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             question: "Explain the difference between a magnetically hard material and a magnetically soft material. Give one example of each and state a use for each that depends on this property.",
             marks: 6,
             modelAnswer:
-              "A magnetically hard material is difficult to magnetise but, once magnetised, retains its magnetism strongly; it is used for permanent magnets. An example is steel, used to make permanent bar magnets, compass needles and loudspeaker magnets. A magnetically soft material is easy to magnetise and easy to demagnetise — it loses its magnetism as soon as the magnetising field is removed. An example is soft iron, used as the core of an electromagnet (e.g. in a relay or electric bell) because it magnetises strongly when current flows and demagnetises when it stops.",
+              "A magnetically hard material is difficult to magnetise but, once magnetised, retains its magnetism strongly; it is used for permanent magnets. An example is steel, used to make permanent bar magnets and compass needles. A magnetically soft material is easy to magnetise and easy to demagnetise — it loses its magnetism as soon as the magnetising field is removed. An example is soft iron, used as the core of an electromagnet (e.g. in a relay or electric bell) because it magnetises strongly when current flows and demagnetises when it stops.",
             markScheme: [
               "Hard: hard to magnetise but retains magnetism / keeps magnetism when field removed",
-              "Hard example: steel (or alnico) — used for a permanent magnet / compass needle",
+              "Hard example: steel (accept alnico, neodymium alloy or ferrite)",
               "Soft: easily magnetised AND easily demagnetised / loses magnetism when field removed",
-              "Soft example: soft iron — used as an electromagnet core / relay / bell",
-              "Hard use depends on retaining magnetism",
-              "Soft use depends on switchable magnetism (on/off)",
+              "Soft example: soft iron / iron",
+              "Use of the hard material that needs it to KEEP its magnetism: permanent magnet / compass needle",
+              "Use of the soft material that needs its magnetism to switch on and off: electromagnet core / relay / electric bell / transformer core",
             ],
             commonError: "Saying soft iron 'cannot be magnetised' — it magnetises easily; the point is that it also loses the magnetism easily.",
             guideRef: "Induced Magnetism, Permanent vs Temporary Magnets, and Electromagnets",
@@ -1456,8 +1480,8 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Unlike poles: straight lines from N to S across the gap / parallel, evenly spaced / uniform",
               "Like poles: lines bow outward / curve away from each other",
               "Lines do not pass straight across between like poles",
-              "Neutral point = where the two fields cancel / resultant field is zero",
-              "Compass has no definite direction at the neutral point",
+              "Neutral point: the resultant magnetic field there is zero / there is no magnetic field at that point",
+              "Because the two equal and opposite fields cancel / it is midway between the two equal poles / a compass there has no definite direction",
             ],
             commonError: "Describing a neutral point as a place of maximum field — it is the opposite: the field is zero there.",
             guideRef: "Magnets, Poles and Magnetic Fields",
@@ -1480,7 +1504,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "End of the magnet attracts the middle of the other bar",
               "Bringing a non-magnet end to the magnet's middle gives little/no attraction → identifies which is the magnet (only repulsion / the neutral-middle test is conclusive)",
             ],
-            commonError: "Saying 'see which one attracts the other' — both bars attract (a magnet attracts unmagnetised steel), so plain attraction does not identify the magnet; you must use the neutral middle or test for repulsion.",
+            commonError: "Saying 'see which one attracts the other' — both bars attract (a magnet attracts unmagnetised steel), so plain attraction does not identify the magnet. Use the neutral middle: with only these two bars you can never see repulsion, because only one of them is a magnet.",
             guideRef: "Magnets, Poles and Magnetic Fields",
             difficulty: "challenge",
             hints: [
@@ -1518,7 +1542,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Magnetic materials (any three): iron, steel, nickel, cobalt. Non-magnetic materials (any two): copper, aluminium, brass, plastic, wood. A non-magnetic material is one that is not attracted to a magnet (and is not repelled by it either) — it is simply unaffected by a magnetic field and cannot itself be magnetised.",
             markScheme: [
               "Three magnetic materials from: iron / steel / nickel / cobalt",
-              "Two non-magnetic materials from: copper / aluminium / brass / plastic / wood",
+              "Any two non-magnetic materials, e.g. copper / aluminium / brass / plastic / wood / glass / paper",
               "Non-magnetic = not attracted to a magnet",
               "Not repelled either / unaffected by the field / cannot be magnetised",
             ],
@@ -1536,7 +1560,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Geographic North is a magnetic south pole",
               "Compass north (north-seeking) pole points to geographic North",
               "Unlike poles attract",
-              "So the attracting pole at geographic North is a magnetic south pole",
+              "The pole at geographic North must be a magnetic south pole, because it attracts the compass's north end",
             ],
             commonError: "Assuming the geographic North is a magnetic north pole — it must be a magnetic south for the compass's north end to be attracted to it.",
             guideRef: "Magnets, Poles and Magnetic Fields",
@@ -1552,12 +1576,12 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             question: "A horseshoe magnet has its two poles close together facing one another. Explain why the magnetic field in the gap between the poles is strong and nearly uniform, and give one practical reason this is useful.",
             marks: 4,
             modelAnswer:
-              "In a horseshoe magnet the north and south poles are brought close together and face each other across a small gap. This is like having two unlike poles close together: the field lines run straight across the gap from N to S, they are concentrated into a small region (so closely spaced → strong) and parallel and evenly spaced (→ uniform). A strong, uniform field is useful, for example, in a moving-coil meter or the field magnet of a motor, where a constant force on a current-carrying coil is needed for a steady, even response or torque.",
+              "In a horseshoe magnet the north and south poles are brought close together and face each other across a small gap. This is like having two unlike poles close together: the field lines run straight across the gap from N to S, they are concentrated into a small region (so closely spaced → strong) and parallel and evenly spaced (→ uniform). A strong, uniform field is useful, for example, in a simple motor or a motor-effect experiment: the force on a wire carrying a current is large, and it is the same wherever the wire is in the gap.",
             markScheme: [
               "Poles face each other across a small gap (unlike poles close together)",
               "Field lines run straight across from N to S, concentrated → strong (closely spaced)",
               "Parallel and evenly spaced → uniform",
-              "Useful application: e.g. motor / moving-coil meter needing a constant force / steady torque",
+              "Use, e.g. simple motor / motor-effect experiment: the force on a current-carrying wire is large and the same anywhere in the gap (accept any sensible use, e.g. loudspeaker, generator, meter)",
             ],
             commonError: "Confusing 'strong' with 'uniform' — the close spacing makes it strong; the parallel, even spacing makes it uniform.",
             guideRef: "Magnets, Poles and Magnetic Fields",
@@ -1583,7 +1607,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "The field around a long straight current-carrying wire consists of concentric circles centred on the wire, lying in planes at right angles to the wire. The field is strongest close to the wire (where the circles are most closely spaced) and gets weaker further away. The direction of the field is found using the right-hand grip rule: grip the wire with the right hand so the thumb points in the direction of the conventional current; the curled fingers then show the direction in which the field lines circle the wire.",
             markScheme: [
               "Field lines are concentric circles around the wire (in planes perpendicular to it)",
-              "Field is strongest near the wire / lines closer together near the wire",
+              "Field is strongest close to the wire / lines are more closely spaced near the wire",
               "Field weakens with distance from the wire",
               "Direction found by the right-hand grip rule (thumb = conventional current, fingers curl = field)",
             ],
@@ -1602,14 +1626,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             marks: 6,
             modelAnswer:
               "1. Increase the current in the coil: the magnetic field is proportional to the current, so more current gives a stronger field. 2. Increase the number of turns on the coil: the field depends on the ampere-turns (current × turns), so more turns over the same length increases the field. 3. Add (or use) a soft-iron core: the iron becomes magnetised by induction and its domains align with the coil's field, adding a much larger field of their own and concentrating the field lines, greatly strengthening the electromagnet.",
-            markScheme: [
-              "Increase current — field ∝ current",
-              "Increase number of turns — field depends on ampere-turns / more turns add their fields",
-              "Add a soft-iron core",
-              "Iron magnetises by induction / domains align and add to the field / concentrates field lines",
-              "Any correct reasoning linking each change to a stronger field (2 marks across explanations)",
-              "All three distinct factors given",
-            ],
+            markScheme: ["First way: increase the current in the coil (accept: raise the supply voltage so that the current is larger)","Why: a larger current produces a stronger magnetic field / field ∝ current","Second way: increase the number of turns / wind the turns closer together","Why: each turn adds its own field / more ampere-turns","Third way: add (or use) a soft-iron core","Why: the iron is magnetised by induction / its domains line up and add to the field / it concentrates the field lines"],
             commonError: "Listing 'use a longer wire' or 'higher voltage' vaguely — the factors are current, number of turns, and a soft-iron core.",
             guideRef: "Induced Magnetism, Permanent vs Temporary Magnets, and Electromagnets",
             difficulty: "core",
@@ -1644,15 +1661,15 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           },
           {
             id: "phys-magnetism-bq2-04",
-            question: "A solenoid is wound on a cardboard tube. Looking at the right-hand end, the conventional current flows clockwise around the coil. (a) State which pole is at the right-hand end. (b) State the rule you used. (c) State what happens to the poles if the current direction is reversed.",
+            question: "A solenoid is wound on a cardboard tube. Looking at the right-hand end, the conventional current flows clockwise around the coil. (a) State which pole is at the right-hand end. (b) Name the rule you used and say how it gives this pole. (c) State what happens to the poles if the current direction is reversed.",
             marks: 4,
             modelAnswer:
               "(a) The right-hand end is a south pole. (b) The end rule (clock rule): viewed from the end, a clockwise current traces an 'S' (south pole); an anticlockwise current traces an 'N' (north pole). (Equivalently the right-hand grip rule for a solenoid.) (c) If the current is reversed, the poles swap over: the right-hand end becomes a north pole and the left-hand end becomes a south pole.",
             markScheme: [
               "Right-hand end is a south pole",
               "Rule named: end rule / clock rule / right-hand grip rule for a solenoid",
-              "Clockwise (viewed from the end) = S / anticlockwise = N (correct reasoning)",
-              "Reversing the current swaps the poles (right end becomes north)",
+              "Clockwise (viewed from the end) = S / anticlockwise = N / right hand: fingers curl with the current and the thumb points to the N pole",
+              "The poles swap over / the right-hand end becomes a north pole",
             ],
             commonError: "Forgetting that the viewing end matters — clockwise as seen from one end is anticlockwise from the other.",
             guideRef: "Induced Magnetism, Permanent vs Temporary Magnets, and Electromagnets",
@@ -1718,7 +1735,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Wires repel",
               "Each wire produces a circular field (right-hand grip rule)",
               "Opposite currents → fields add between the wires (strong field between)",
-              "Each wire feels a motor-effect force pushing it away from the other → repulsion",
+              "Each wire feels a motor-effect force pushing it away from the other / each wire is pushed from the stronger field between them towards the weaker field outside",
             ],
             commonError: "Mixing up the cases: same-direction currents attract, opposite-direction currents repel.",
             guideRef: "Induced Magnetism, Permanent vs Temporary Magnets, and Electromagnets",
@@ -1735,13 +1752,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             marks: 5,
             modelAnswer:
               "Outside the solenoid the field lines emerge from one end (the north pole) and curve round to enter the other end (the south pole), exactly like the field of a bar magnet. Inside the solenoid the field lines are straight, close together, parallel to the axis, and point from the south end to the north end, giving a strong, nearly uniform field. The pattern matches a bar magnet because the aligned circular fields of each turn add together along the axis to produce a single overall N–S field. One difference: the solenoid's magnetism can be switched off (by stopping the current) and its poles reversed (by reversing the current), whereas a permanent bar magnet's field is always present and fixed.",
-            markScheme: [
-              "Outside: lines emerge from N end and enter S end (like a bar magnet)",
-              "Inside: straight, parallel, closely spaced lines → strong, nearly uniform field",
-              "Pattern matches bar magnet because the turns' fields add to a single N–S field",
-              "Difference: solenoid field is switchable (on/off)",
-              "And/or its poles can be reversed by reversing the current",
-            ],
+            markScheme: ["Outside: lines leave the N end and curve round to enter the S end","Inside: straight lines parallel to the axis","Inside, the lines are close together and evenly spaced / the field is strong and nearly uniform","Similar to a bar magnet because the fields of all the turns add up to one overall N–S field","One difference: the solenoid's field can be switched off / reversed / made stronger or weaker by changing the current, but a permanent magnet's field cannot"],
             commonError: "Forgetting the inside field — the strong, uniform internal field is a key feature of the solenoid.",
             guideRef: "Induced Magnetism, Permanent vs Temporary Magnets, and Electromagnets",
             difficulty: "core",
@@ -1759,9 +1770,9 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "(a) The circuit current flows through the electromagnet's coil. Under normal current the electromagnet is too weak to operate the switch. If the current becomes too large (e.g. a fault), the electromagnet becomes strong enough to attract a soft-iron catch/bolt. This releases a spring-loaded contact, which springs apart and breaks the circuit, stopping the current. (b) Advantage: a circuit breaker can be reset (switched back on) after the fault is cleared, whereas a fuse must be replaced. (It also operates faster than a fuse.)",
             markScheme: [
               "Circuit current flows through the electromagnet coil",
-              "Too-large current makes the electromagnet strong enough to attract a soft-iron catch/bolt",
-              "This releases a spring / trips the switch open, breaking the circuit",
-              "Current stops",
+              "A current that is too large makes the electromagnet much stronger / strong enough to work the switch",
+              "So it attracts a soft-iron catch / bolt / armature",
+              "This releases a spring / opens the switch, breaking the circuit so that the current stops",
               "Advantage: can be reset rather than replaced / operates faster than a fuse",
             ],
             commonError: "Describing a fuse (a wire that melts) instead of the electromagnetic tripping mechanism of a circuit breaker.",
@@ -1780,9 +1791,9 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             modelAnswer:
               "(a) Increase the current through the coil: the magnetic field strength is proportional to the current, so a stronger field grips the steel more firmly. Increase the number of turns on the coil (e.g. above 500): the field depends on the ampere-turns, so more turns at the same current give a stronger field. (A soft-iron core also concentrates the field.) (b) A permanent magnet would pick up the steel but could not release it on demand — there is no way to switch its magnetism off. The whole point of the crane is to lift the scrap, carry it, and then drop it where required by switching off the current; only an electromagnet allows this controlled release.",
             markScheme: [
-              "Increase the current — field ∝ current → stronger grip",
-              "Increase the number of turns — more ampere-turns → stronger field (or: soft-iron core concentrates field)",
-              "Correct explanation linking each change to a stronger field/force",
+              "First change: increase the current / increase the number of turns / add or enlarge the soft-iron core",
+              "Second, different change from: increase the current / increase the number of turns / add or enlarge the soft-iron core",
+              "Explains the changes: more current or more turns gives a stronger magnetic field / the iron core is magnetised and adds to the field → larger force on the steel",
               "Permanent magnet cannot be switched off",
               "Crane must release the load on demand → needs switchable (electro)magnet",
             ],
@@ -1810,8 +1821,8 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "(a) Using Fleming's Left-Hand Rule: First finger (Field) points vertically upward and seCond finger (Current) points due north, so the thuMb (Motion/force) points due east — the rod rolls due east. (b) Increase the current in the rod, or use a stronger magnet (stronger magnetic field). (c) Swapping the leads reverses the current direction, so the force reverses and the rod rolls due west.",
             markScheme: [
               "Rod rolls due east (correctly applying Fleming's Left-Hand Rule: field up, current north)",
-              "First way to increase force: increase the current",
-              "Second way to increase force: use a stronger magnet / stronger magnetic field (or increase length of rod in the field)",
+              "First way to increase the force: increase the current / use a stronger magnet (stronger field) / have a longer length of rod in the field",
+              "Second, different way from: increase the current / use a stronger magnet (stronger field) / have a longer length of rod in the field",
               "Swapping the supply leads reverses the force / makes the rod roll due west",
             ],
             commonError: "Using the right hand instead of the left hand (giving west instead of east), or stating that swapping the leads stops the rod from moving.",
@@ -1833,7 +1844,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "First finger = Field (N to S)",
               "Second finger = (conventional) Current",
               "Thumb = Motion / force",
-              "Fingers held mutually perpendicular",
+              "Thumb and two fingers held at right angles to each other / mutually perpendicular",
               "Force is directed upward (field north, current east → force up)",
             ],
             commonError: "Using the right hand (that is for induction/generators) or pointing the second finger along electron flow instead of conventional current.",
@@ -1853,8 +1864,8 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "The size of the motor-effect force increases when the current in the conductor is larger, when the magnetic field is stronger, or when a greater length of conductor lies inside the magnetic field. The force is greatest when the conductor is perpendicular (at 90°) to the magnetic field lines. As the conductor is turned from 90° towards 0°, the force steadily decreases because a smaller component of the current cuts across the field lines. When the conductor is parallel (at 0°) to the field lines, the force is zero.",
             markScheme: [
               "Larger current increases the force",
-              "Stronger magnetic field increases the force (and greater length of wire in the field)",
-              "Force is maximum when the conductor is perpendicular (90°) to the field lines",
+              "Stronger magnetic field increases the force (accept: a greater length of wire in the field)",
+              "Force is greatest / maximum when the conductor is perpendicular (90°) to the field lines",
               "Force decreases steadily as the angle decreases from 90° towards 0°",
               "Force is zero when the conductor is parallel (0°) to the field lines",
             ],
@@ -1941,10 +1952,10 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             modelAnswer:
               "(a) The magnetic field runs from left to right (N to S). By Fleming's Left-Hand Rule: on the left side (current into page), the force acts downward; on the right side (current out of page), the force acts upward. Together these opposite forces form a couple that turns the coil anticlockwise when viewed from the front. (b) (i) Reversing only the battery reverses the current on both sides, reversing both forces so the coil rotates clockwise. (ii) Reversing both the current and the magnetic field reverses each force twice, leaving the forces and the anticlockwise rotation direction unchanged.",
             markScheme: [
-              "Left side pushed downward AND right side pushed upward (via Fleming's Left-Hand Rule)",
+              "Force on the left side is downward AND force on the right side is upward (via Fleming's Left-Hand Rule)",
               "Coil rotates anticlockwise (when viewed from the front)",
               "(b)(i) Reversing battery alone reverses rotation to clockwise",
-              "(b)(ii) Reversing both battery and magnet poles leaves rotation direction unchanged (still anticlockwise)",
+              "(b)(ii) Reversing both leaves the direction of rotation unchanged / still anticlockwise",
             ],
             commonError: "Predicting that reversing both the current and the magnet poles will reverse the motor — doing both cancels out and leaves the direction unchanged.",
             guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
@@ -1957,15 +1968,15 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           },
           {
             id: "phys-magnetism-bq3-08",
-            question: "A beam of electrons travels horizontally from left to right through a vacuum tube. A magnetic field is applied pointing into the page. (a) State the direction of the conventional current associated with the moving electrons. (b) Use Fleming's Left-Hand Rule to find the direction of the force on the beam.",
+            question: "A beam of electrons travels horizontally from left to right through a vacuum tube. A magnetic field is applied pointing into the page. (a) State the direction of the conventional current associated with the moving electrons. (b) Use Fleming's Left-Hand Rule to find the direction of the force on the beam, saying which way each finger points.",
             marks: 4,
             modelAnswer:
               "(a) Electrons are negative, so the conventional current is in the opposite direction to the electron motion: the conventional current points from right to left. (b) Apply Fleming's Left-Hand Rule: first finger (Field) points into the page; second finger (Current) points to the left; the thumb (force) then points downward. So the electron beam is deflected downward.",
             markScheme: [
               "Conventional current is opposite to electron flow → points right to left",
-              "First finger into page (field), second finger to the left (current)",
-              "Apply Fleming's Left-Hand Rule",
-              "Force / deflection is downward",
+              "First finger (field) points into the page",
+              "Second finger (conventional current) points to the left",
+              "Force / deflection is downward (towards the bottom of the page)",
             ],
             commonError: "Using the electron direction as the current direction — conventional current is opposite to electron flow, which flips the force.",
             guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
@@ -1982,13 +1993,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             marks: 5,
             modelAnswer:
               "1. Increase the current in the coil: a larger current creates a stronger magnetic field around the wire, producing a larger motor-effect force on each side and greater turning effect. 2. Use a stronger magnet: a stronger external magnetic field increases the force on each current-carrying side of the coil. 3. Increase the number of turns on the coil: each turn experiences a force, so more turns multiply the total force and turning effect. (Adding a soft-iron core to concentrate the magnetic field also helps.) A larger turning effect makes the motor accelerate to a higher speed.",
-            markScheme: [
-              "Increase current → larger motor-effect force on the coil sides",
-              "Use a stronger magnet / stronger magnetic field → larger force on the coil sides",
-              "More turns on the coil → each turn adds force → larger total force/turning effect",
-              "Clear justification linking stronger interaction / force on both sides to larger turning effect",
-              "Greater turning effect → faster rotation",
-            ],
+            markScheme: ["Increase the current in the coil","Use a stronger magnet / stronger magnetic field","Increase the number of turns on the coil (accept a larger coil or adding a soft-iron core in place of any one of these three)","A larger current or a stronger field gives a larger force on each side of the coil","With more turns a force acts on every turn, so the total force is larger / larger forces on the sides give a larger turning effect"],
             commonError: "Listing 'higher voltage' alone without linking it to a larger current and hence a larger force.",
             guideRef: "The Motor Effect and Fleming's Left-Hand Rule",
             difficulty: "core",
@@ -2034,7 +2039,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             modelAnswer:
               "Electromagnetic induction is the production of an e.m.f. (and a current, if the circuit is complete) in a conductor when the magnetic flux through it changes. Three ways to increase the induced e.m.f.: move the magnet faster (greater rate of change of flux); use a stronger magnet (greater flux density); use a coil with more turns.",
             markScheme: [
-              "Induction = production of an e.m.f. when the magnetic flux (through the conductor) changes",
+              "Induction = an e.m.f. (voltage) is produced when the magnetic flux through a coil changes / when a conductor cuts magnetic field lines / when a conductor or coil moves through a magnetic field",
               "Move the magnet faster / faster relative motion",
               "Use a stronger magnet / greater flux density",
               "Use more turns on the coil",
@@ -2045,15 +2050,15 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           },
           {
             id: "phys-magnetism-bq4-02",
-            question: "A magnet is pushed into a coil connected to a galvanometer, then pulled out again. (a) Describe and explain, using Lenz's law, the deflections seen on the galvanometer. (b) State what is observed if the magnet is held still inside the coil, and why.",
+            question: "A magnet is pushed into a coil connected to a galvanometer, then pulled out again. (a) Describe and explain the deflections seen on the galvanometer, using Lenz's law (Lenz's law is extension, beyond 4PH1). (b) State what is observed if the magnet is held still inside the coil, and why.",
             marks: 5,
             modelAnswer:
               "(a) As the magnet is pushed in, the flux through the coil increases, so an e.m.f. is induced and the galvanometer deflects one way. By Lenz's law the induced current flows in the direction that opposes the increase — the coil end facing the magnet becomes the same pole as the approaching pole, repelling it. When the magnet is pulled out, the flux decreases, so the e.m.f. and current reverse, and the galvanometer deflects the opposite way; the coil now attracts the magnet, opposing its removal. (b) When the magnet is held still inside the coil, the galvanometer reads zero, because the flux is no longer changing and so no e.m.f. is induced.",
             markScheme: [
               "Pushing in: flux increases → e.m.f. induced → deflection one way",
               "Pulling out: flux decreases → e.m.f. reverses → deflection the opposite way",
-              "Lenz's law: induced current opposes the change (repels magnet entering / attracts it leaving)",
-              "Magnet held still → no deflection",
+              "Lenz's law: the induced current opposes the change / repels the magnet as it goes in and attracts it as it comes out",
+              "Magnet held still → no deflection / galvanometer reads zero",
               "Because the flux is not changing → no induced e.m.f.",
             ],
             commonError: "Thinking a stationary magnet inside the coil still gives a current — there must be a CHANGING flux for an e.m.f.",
@@ -2067,7 +2072,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           },
           {
             id: "phys-magnetism-bq4-03",
-            question: "Describe the structure and action of a simple a.c. generator (alternator). Explain how it produces an alternating output, and state the function of the slip rings.",
+            question: "Describe the structure and action of a simple a.c. generator (alternator). Explain how it produces an alternating output, saying when the e.m.f. is greatest and when it is zero, and state the function of the slip rings.",
             marks: 6,
             modelAnswer:
               "A simple a.c. generator has a coil of wire mounted on an axle so it can be rotated between the poles of a permanent magnet. The ends of the coil are connected to two slip rings, against which carbon brushes press to connect to the external circuit. When the coil is rotated (by a mechanical input), its sides cut through the magnetic field lines, so an e.m.f. is induced (electromagnetic induction). As the coil turns, the rate at which the sides cut field lines varies: it is greatest when the coil's plane is parallel to the field and zero when the plane is perpendicular to the field. Furthermore, each side moves up through the field during one half-turn and down through it during the next half-turn, so the induced e.m.f. reverses direction every half-turn — the output is alternating. The slip rings keep each end of the coil permanently connected to the same output terminal as the coil spins, so the alternating e.m.f. is delivered to the external circuit as a.c.",
@@ -2127,13 +2132,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             marks: 5,
             modelAnswer:
               "(a) For an ideal transformer VpIp = VsIs, so Ip = VsIs/Vp = (9.0 × 1.5)/230 = 13.5/230 = 0.0587 A ≈ 0.059 A. (b) Power delivered to the device = VsIs = 9.0 × 1.5 = 13.5 W. Because the transformer is ideal (100% efficient), the power drawn from the supply equals the output power = 13.5 W. (Check: VpIp = 230 × 0.0587 = 13.5 W.)",
-            markScheme: [
-              "VpIp = VsIs / Ip = VsIs/Vp",
-              "Ip = (9.0 × 1.5)/230 = 0.059 A (allow 0.0587 A)",
-              "Output power = VsIs = 9.0 × 1.5 = 13.5 W",
-              "Input power = output power for an ideal transformer",
-              "Power drawn from supply = 13.5 W",
-            ],
+            markScheme: ["VpIp = VsIs / Ip = VsIs/Vp","Substitution: Ip = (9.0 × 1.5)/230","Ip = 0.059 A (allow 0.0587 A)","Power delivered to the device = VsIs = 9.0 × 1.5 = 13.5 W","Power drawn from the supply = 13.5 W (the same as the output, because the transformer is ideal)"],
             commonError: "Computing the primary current as larger than the secondary current — in a step-down transformer the primary current is SMALLER than the secondary current.",
             guideRef: "Transformers and the National Grid",
             difficulty: "core",
@@ -2159,14 +2158,14 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
             question: "Explain why electrical energy is transmitted across the country at very high voltage. Use the equations P = VI and P_loss = I²R in your explanation, and state the role of transformers at each end of the transmission line.",
             marks: 6,
             modelAnswer:
-              "The power to be transmitted is fixed at P = VI. If the voltage V is made very high, then for the same power P the current I must be small (since I = P/V). The power wasted as heat in the transmission cables is P_loss = I²R, where R is the cable resistance. Because this loss depends on the square of the current, a small current means a very much smaller power loss, so transmitting at high voltage greatly reduces the energy wasted in the cables. A step-up transformer at the power-station end raises the generated voltage to a very high value (e.g. 132 kV–400 kV) for transmission, reducing the current. A step-down transformer near homes and factories then lowers the voltage again to a safe value (e.g. 230 V) for consumers to use.",
+              "The power to be transmitted is fixed at P = VI. If the voltage V is made very high, then for the same power P the current I must be small (since I = P/V). The power wasted as heat in the transmission cables is P_loss = I²R, where R is the cable resistance. Because this loss depends on the square of the current, a small current means a very much smaller power loss, so transmitting at high voltage greatly reduces the energy wasted in the cables. A step-up transformer at the power-station end raises the generated voltage to a very high value (e.g. 132 kV–400 kV) for transmission, reducing the current. A step-down transformer near homes and factories then lowers the voltage again to a safer value (e.g. 230 V) for consumers to use.",
             markScheme: [
               "Power transmitted P = VI; for fixed P, high V means small I",
               "Power loss in cables P_loss = I²R",
               "Loss depends on I² → smaller current gives much smaller loss",
               "So high-voltage transmission reduces wasted energy/heat in cables",
               "Step-up transformer at the power station raises voltage (lowers current)",
-              "Step-down transformer near consumers lowers voltage to a safe value",
+              "Step-down transformer near consumers lowers the voltage again (to a safer, usable value such as 230 V)",
             ],
             commonError: "Saying high voltage 'gives more power' — the power is the same; high voltage simply lowers the current and so the I²R loss.",
             guideRef: "Transformers and the National Grid",
@@ -2247,7 +2246,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
           },
           {
             id: "phys-magnetism-bq4-09",
-            question: "Compare Fleming's Left-Hand Rule and Fleming's Right-Hand Rule. State which rule applies to each of the motor effect and electromagnetic induction, and explain the difference in what is the 'cause' and what is the 'effect' in each case.",
+            question: "Extension (beyond 4PH1): Compare Fleming's Left-Hand Rule and Fleming's Right-Hand Rule. State which rule applies to each of the motor effect and electromagnetic induction, and explain the difference in what is the 'cause' and what is the 'effect' in each case.",
             marks: 5,
             modelAnswer:
               "Fleming's Left-Hand Rule applies to the motor effect: a current in a conductor placed in a magnetic field experiences a force. Here the current (driven by an external supply) is the cause, and the resulting force/motion is the effect — electrical energy is converted to kinetic energy. Fleming's Right-Hand Rule applies to electromagnetic induction (generators): a conductor is moved through a magnetic field and an e.m.f./current is induced. Here the motion is the cause, and the induced current is the effect — kinetic energy is converted to electrical energy. In both rules the first finger is the Field and the thumb is the Motion, but in the left hand the second finger is the supplied current (cause) whereas in the right hand it is the induced current (effect). Different hands are needed because the causal roles of current and motion are swapped between the two situations.",
@@ -2256,7 +2255,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
               "Right-Hand Rule → electromagnetic induction (induced e.m.f./current)",
               "Motor: current is the cause, motion/force is the effect (electrical → kinetic)",
               "Induction: motion is the cause, induced current is the effect (kinetic → electrical)",
-              "Different hand needed because the roles of current and motion are reversed",
+              "Comparison: in both rules first finger = field, second finger = current, thumb = motion / different hands are needed because the roles of current and motion are swapped",
             ],
             commonError: "Using the left hand for generators or the right hand for motors — the motor effect uses the LEFT hand, induction uses the RIGHT hand.",
             guideRef: "Electromagnetic Induction and the A.C. Generator",

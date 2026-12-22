@@ -27,46 +27,35 @@ After transfer each ion has a full outer shell — the same electron configurati
       diagrams: [
         {
           caption: "Dot-and-cross diagram for NaCl showing electron transfer",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagram for NaCl">
-  <!-- NaCl -->
-  <text x="10" y="18" font-size="11" fill="#b7bce0" font-family="sans-serif">NaCl</text>
-  <!-- Na atom -->
-  <circle cx="52" cy="80" r="28" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="52" cy="80" r="18" fill="none" stroke="#38bdf8" stroke-width="1"/>
-  <circle cx="52" cy="80" r="8" fill="none" stroke="#38bdf8" stroke-width="1"/>
-  <!-- Na outer electron (dot) -->
-  <circle cx="52" cy="62" r="3" fill="#fbbf24"/>
-  <text x="38" y="118" font-size="10" fill="#38bdf8" font-family="sans-serif">Na (2,8,1)</text>
-  <!-- arrow -->
-  <text x="84" y="84" font-size="18" fill="#34d399" font-family="sans-serif">→</text>
-  <!-- Na+ ion -->
-  <circle cx="120" cy="80" r="18" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="120" cy="80" r="8" fill="none" stroke="#38bdf8" stroke-width="1"/>
-  <text x="108" y="84" font-size="10" fill="#38bdf8" font-family="sans-serif">Na+</text>
-  <!-- Cl atom -->
-  <circle cx="200" cy="80" r="28" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
-  <circle cx="200" cy="80" r="18" fill="none" stroke="#a78bfa" stroke-width="1"/>
-  <circle cx="200" cy="80" r="8" fill="none" stroke="#a78bfa" stroke-width="1"/>
-  <!-- Cl outer electrons (7 crosses) -->
-  <text x="194" y="54" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="219" y="61" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="225" y="77" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="219" y="98" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="194" y="106" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="173" y="98" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="168" y="77" font-size="9" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="182" y="118" font-size="10" fill="#a78bfa" font-family="sans-serif">Cl (2,8,7)</text>
-  <!-- transferred dot on Cl -->
-  <circle cx="200" cy="54" r="3" fill="#fbbf24"/>
-  <!-- arrow -->
-  <text x="232" y="84" font-size="18" fill="#34d399" font-family="sans-serif">→</text>
-  <!-- Cl- ion -->
-  <circle cx="275" cy="80" r="22" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
-  <text x="263" y="84" font-size="10" fill="#a78bfa" font-family="sans-serif">Cl−</text>
-  <!-- labels -->
-  <text x="60" y="145" font-size="9" fill="#b7bce0" font-family="sans-serif">loses 1e−</text>
-  <text x="178" y="145" font-size="9" fill="#b7bce0" font-family="sans-serif">gains 1e−</text>
-  <text x="90" y="175" font-size="9" fill="#34d399" font-family="sans-serif">Strong electrostatic attraction between Na+ and Cl−</text>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagram for NaCl: one outer electron moves from sodium to chlorine, giving Na+ with an empty outer shell and Cl− with eight outer electrons">
+  <!-- before -->
+  <text x="10" y="14" font-size="10" fill="#b7bce0" font-family="sans-serif">NaCl: outer-shell electrons only</text>
+  <circle cx="80" cy="52" r="22" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="80" y="56" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">Na</text>
+  <circle cx="102" cy="52" r="3" fill="#fbbf24"/>
+  <text x="80" y="88" text-anchor="middle" font-size="8.5" fill="#38bdf8" font-family="sans-serif">Na atom: 2,8,1</text>
+  <circle cx="220" cy="52" r="22" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="220" y="56" text-anchor="middle" font-size="11" fill="#a78bfa" font-family="sans-serif">Cl</text>
+  <path d="M212.4,28 L217.6,33.2 M212.4,33.2 L217.6,28 M222.4,28 L227.6,33.2 M222.4,33.2 L227.6,28 M238.8,44.4 L244,49.6 M238.8,49.6 L244,44.4 M238.8,54.4 L244,59.6 M238.8,59.6 L244,54.4 M212.4,70.8 L217.6,76 M212.4,76 L217.6,70.8 M222.4,70.8 L227.6,76 M222.4,76 L227.6,70.8 M196,54.4 L201.2,59.6 M196,59.6 L201.2,54.4" stroke="#fb7185" stroke-width="1.5" fill="none"/>
+  <text x="220" y="88" text-anchor="middle" font-size="8.5" fill="#a78bfa" font-family="sans-serif">Cl atom: 2,8,7</text>
+  <!-- the electron moves from Na to Cl -->
+  <path d="M107,48 Q150,28 189,44" fill="none" stroke="#34d399" stroke-width="1.6"/>
+  <polygon points="195,47 186.5,47.2 189.7,40.2" fill="#34d399"/>
+  <text x="150" y="30" text-anchor="middle" font-size="8.5" fill="#34d399" font-family="sans-serif">1 electron moves</text>
+  <!-- after -->
+  <circle cx="80" cy="132" r="22" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="80" y="136" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">Na</text>
+  <path d="M54,106 h-5 v52 h5 M106,106 h5 v52 h-5" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="114" y="113" font-size="12" fill="#38bdf8" font-family="sans-serif">+</text>
+  <text x="80" y="171" text-anchor="middle" font-size="8" fill="#38bdf8" font-family="sans-serif">Na⁺ ion: 2,8 (outer shell now empty)</text>
+  <circle cx="220" cy="132" r="22" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="220" y="136" text-anchor="middle" font-size="11" fill="#a78bfa" font-family="sans-serif">Cl</text>
+  <path d="M212.4,108 L217.6,113.2 M212.4,113.2 L217.6,108 M222.4,108 L227.6,113.2 M222.4,113.2 L227.6,108 M238.8,124.4 L244,129.6 M238.8,129.6 L244,124.4 M238.8,134.4 L244,139.6 M238.8,139.6 L244,134.4 M212.4,150.8 L217.6,156 M212.4,156 L217.6,150.8 M222.4,150.8 L227.6,156 M222.4,156 L227.6,150.8 M196,134.4 L201.2,139.6 M196,139.6 L201.2,134.4" stroke="#fb7185" stroke-width="1.5" fill="none"/>
+  <circle cx="198.6" cy="127" r="3" fill="#fbbf24"/>
+  <path d="M194,106 h-5 v52 h5 M246,106 h5 v52 h-5" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="254" y="113" font-size="12" fill="#a78bfa" font-family="sans-serif">−</text>
+  <text x="220" y="171" text-anchor="middle" font-size="8" fill="#a78bfa" font-family="sans-serif">Cl⁻ ion: 2,8,8</text>
+  <text x="160" y="191" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">Strong electrostatic attraction between Na⁺ and Cl⁻</text>
 </svg>`,
         },
         {
@@ -112,25 +101,29 @@ After transfer each ion has a full outer shell — the same electron configurati
   <line x1="215" y1="68" x2="215" y2="96" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
   <line x1="60" y1="128" x2="60" y2="151" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
   <line x1="110" y1="124" x2="110" y2="147" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
-  <line x1="165" y1="128" x2="165" y2="147" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="165" y1="128" x2="165" y2="151" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
   <line x1="215" y1="124" x2="215" y2="147" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
-  <line x1="74" y1="110" x2="92" y2="110" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
-  <line x1="128" y1="110" x2="147" y2="110" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="78" y1="110" x2="96" y2="110" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="124" y1="110" x2="147" y2="110" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
   <line x1="183" y1="110" x2="201" y2="110" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="74" y1="165" x2="92" y2="165" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="128" y1="165" x2="151" y2="165" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="179" y1="165" x2="197" y2="165" stroke="#b7bce0" stroke-width="1" stroke-dasharray="3,2"/>
   <!-- annotation -->
   <text x="248" y="90" font-size="9" fill="#34d399" font-family="sans-serif">Many</text>
   <text x="244" y="102" font-size="9" fill="#34d399" font-family="sans-serif">electrostatic</text>
   <text x="244" y="114" font-size="9" fill="#34d399" font-family="sans-serif">attractions</text>
   <text x="244" y="126" font-size="9" fill="#34d399" font-family="sans-serif">hold lattice</text>
+  <text x="8" y="196" font-size="7.5" fill="#b7bce0" font-family="sans-serif">One layer shown: in 3-D each ion has 6 nearest neighbours of opposite charge</text>
 </svg>`,
         },
       ],
       keyPoints: [
-        "Ionic bonding is the transfer of electrons from a metal atom to a non-metal atom.",
-        "The resulting oppositely charged ions are held by strong electrostatic attraction.",
+        "Electrons are transferred from metal atoms to non-metal atoms, forming oppositely charged ions.",
+        "Ionic bonding is the strong electrostatic attraction between these oppositely charged ions.",
         "Each ion achieves a full outer shell (noble-gas configuration).",
         "The formula of an ionic compound is determined by balancing the total charges to zero.",
-        "Dot-and-cross diagrams show only outer-shell electrons; use dots for one element and crosses for the other.",
+        "Dot-and-cross diagrams usually show just the outer-shell electrons (draw every shell if the question asks for all the electrons); use dots for one element and crosses for the other, and give each ion its charge.",
       ],
       discovery: {
         problem: "Sodium (Group 1) reacts with chlorine (Group 7) to form NaCl. Before reading on: how many electrons must move, and in which direction, to leave both atoms with full outer shells?",
@@ -168,11 +161,11 @@ After transfer each ion has a full outer shell — the same electron configurati
 
     {
       heading: "Covalent Bonding & Simple Molecules",
-      body: `Covalent bonding occurs between **non-metal atoms** that **share pairs of electrons**. Each shared pair is a covalent bond. Sharing allows both atoms to achieve a full outer shell without fully gaining or losing electrons.
+      body: `Covalent bonding occurs between **non-metal atoms** that **share pairs of electrons**. Each shared pair is a covalent bond: the strong electrostatic attraction between the shared pair of electrons and the two nuclei holds the atoms together. Sharing allows both atoms to achieve a full outer shell without fully gaining or losing electrons.
 
 A **single bond** is one shared pair (2 electrons); a **double bond** is two shared pairs (4 electrons); a **triple bond** is three shared pairs (6 electrons). Hydrogen only ever needs **2** electrons for a full shell; every other atom here aims for **8** (a noble-gas octet). When drawing a dot-and-cross diagram, show only the **outer-shell** electrons, use **dots** for one atom and **crosses** for the other, and put each shared pair in the **overlap** between the two atoms.
 
-**The required worked examples (learn to draw every one):**
+**Worked examples (learn to draw every one):** Edexcel point 1.46 also covers the other halogens and hydrogen halides, and organic molecules with up to two carbon atoms (ethane C₂H₆, ethene C₂H₄ and ones containing halogen atoms, such as CH₃Cl), so practise those too.
 
 - **H₂**: one shared pair (single bond) between two hydrogen atoms — each H reaches its full shell of 2. No lone pairs.
 - **Cl₂**: one shared pair between the two Cl atoms (single bond); each Cl also keeps **three lone pairs**, giving each chlorine 8 outer electrons.
@@ -192,88 +185,66 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
       diagrams: [
         {
           caption: "Single bonds: H₂ (one shared pair), Cl₂ (one shared pair + 3 lone pairs each) and HCl (H shares with Cl)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for hydrogen, chlorine and hydrogen chloride molecules">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for hydrogen, chlorine and hydrogen chloride molecules, with the shared pair in the overlap of the two atoms">
   <!-- H2 -->
-  <text x="10" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">H2</text>
-  <circle cx="40" cy="55" r="16" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
-  <circle cx="78" cy="55" r="16" fill="none" stroke="#34d399" stroke-width="1.4"/>
-  <text x="34" y="40" font-size="9" fill="#fbbf24" font-family="sans-serif">H</text>
-  <text x="74" y="40" font-size="9" fill="#34d399" font-family="sans-serif">H</text>
-  <!-- shared pair in overlap: one dot + one cross -->
-  <circle cx="55" cy="55" r="2.6" fill="#fbbf24"/>
-  <text x="60" y="59" font-size="11" fill="#34d399" font-family="sans-serif">x</text>
-  <text x="20" y="85" font-size="8" fill="#b7bce0" font-family="sans-serif">1 shared pair (single bond)</text>
-
+  <text x="10" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">H₂</text>
+  <circle cx="48" cy="56" r="18" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="74" cy="56" r="18" fill="none" stroke="#34d399" stroke-width="1.4"/>
+  <text x="40" y="59.5" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif">H</text>
+  <text x="82" y="59.5" text-anchor="middle" font-size="10" fill="#34d399" font-family="sans-serif">H</text>
+  <circle cx="61" cy="51" r="2.6" fill="#fbbf24"/>
+  <path d="M58.4,58.4 L63.6,63.6 M58.4,63.6 L63.6,58.4" stroke="#34d399" stroke-width="1.5" fill="none"/>
+  <text x="10" y="96" font-size="8" fill="#b7bce0" font-family="sans-serif">1 shared pair (single bond)</text>
   <!-- Cl2 -->
-  <text x="140" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">Cl2</text>
-  <circle cx="175" cy="55" r="20" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
-  <circle cx="225" cy="55" r="20" fill="none" stroke="#fb7185" stroke-width="1.4"/>
-  <text x="162" y="40" font-size="9" fill="#a78bfa" font-family="sans-serif">Cl</text>
-  <text x="231" y="40" font-size="9" fill="#fb7185" font-family="sans-serif">Cl</text>
-  <!-- shared pair -->
-  <circle cx="194" cy="55" r="2.4" fill="#a78bfa"/>
-  <text x="200" y="59" font-size="10" fill="#fb7185" font-family="sans-serif">x</text>
-  <!-- left Cl 3 lone pairs (dots) -->
-  <circle cx="160" cy="42" r="2" fill="#a78bfa"/><circle cx="167" cy="38" r="2" fill="#a78bfa"/>
-  <circle cx="156" cy="55" r="2" fill="#a78bfa"/><circle cx="156" cy="62" r="2" fill="#a78bfa"/>
-  <circle cx="160" cy="69" r="2" fill="#a78bfa"/><circle cx="167" cy="72" r="2" fill="#a78bfa"/>
-  <!-- right Cl 3 lone pairs (crosses) -->
-  <text x="231" y="42" font-size="8" fill="#fb7185" font-family="sans-serif">x</text><text x="238" y="46" font-size="8" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="242" y="58" font-size="8" fill="#fb7185" font-family="sans-serif">x</text><text x="242" y="66" font-size="8" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="231" y="74" font-size="8" fill="#fb7185" font-family="sans-serif">x</text><text x="238" y="70" font-size="8" fill="#fb7185" font-family="sans-serif">x</text>
-  <text x="150" y="90" font-size="8" fill="#b7bce0" font-family="sans-serif">1 shared pair + 3 lone pairs on each Cl</text>
-
+  <text x="150" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">Cl₂</text>
+  <circle cx="188" cy="56" r="24" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
+  <circle cx="224" cy="56" r="24" fill="none" stroke="#fb7185" stroke-width="1.4"/>
+  <text x="186" y="59.5" text-anchor="middle" font-size="10" fill="#a78bfa" font-family="sans-serif">Cl</text>
+  <text x="226" y="59.5" text-anchor="middle" font-size="10" fill="#fb7185" font-family="sans-serif">Cl</text>
+  <circle cx="206" cy="51" r="2.6" fill="#a78bfa"/>
+  <path d="M203.4,58.4 L208.6,63.6 M203.4,63.6 L208.6,58.4" stroke="#fb7185" stroke-width="1.5" fill="none"/>
+  <circle cx="183.5" cy="37" r="2.3" fill="#a78bfa"/><circle cx="192.5" cy="37" r="2.3" fill="#a78bfa"/><circle cx="169" cy="51.5" r="2.3" fill="#a78bfa"/><circle cx="169" cy="60.5" r="2.3" fill="#a78bfa"/><circle cx="183.5" cy="75" r="2.3" fill="#a78bfa"/><circle cx="192.5" cy="75" r="2.3" fill="#a78bfa"/>
+  <path d="M217.2,34.7 L221.8,39.3 M217.2,39.3 L221.8,34.7 M226.2,34.7 L230.8,39.3 M226.2,39.3 L230.8,34.7 M240.7,49.2 L245.3,53.8 M240.7,53.8 L245.3,49.2 M240.7,58.2 L245.3,62.8 M240.7,62.8 L245.3,58.2 M217.2,72.7 L221.8,77.3 M217.2,77.3 L221.8,72.7 M226.2,72.7 L230.8,77.3 M226.2,77.3 L230.8,72.7" stroke="#fb7185" stroke-width="1.3" fill="none"/>
+  <text x="150" y="96" font-size="8" fill="#b7bce0" font-family="sans-serif">1 shared pair + 3 lone pairs on each Cl</text>
   <!-- HCl -->
-  <text x="10" y="125" font-size="11" fill="#b7bce0" font-family="sans-serif">HCl</text>
-  <circle cx="60" cy="155" r="16" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
-  <circle cx="110" cy="155" r="20" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
-  <text x="54" y="140" font-size="9" fill="#fbbf24" font-family="sans-serif">H</text>
-  <text x="116" y="140" font-size="9" fill="#a78bfa" font-family="sans-serif">Cl</text>
-  <!-- shared pair (dot from H + cross from Cl) -->
-  <circle cx="82" cy="155" r="2.6" fill="#fbbf24"/>
-  <text x="88" y="159" font-size="10" fill="#a78bfa" font-family="sans-serif">x</text>
-  <!-- Cl 3 lone pairs (crosses) -->
-  <text x="116" y="142" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text><text x="123" y="146" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text>
-  <text x="127" y="158" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text><text x="127" y="166" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text>
-  <text x="116" y="174" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text><text x="123" y="170" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text>
-  <text x="20" y="188" font-size="8" fill="#b7bce0" font-family="sans-serif">H reaches 2; Cl reaches 8 (share + 3 lone pairs)</text>
+  <text x="10" y="122" font-size="11" fill="#b7bce0" font-family="sans-serif">HCl</text>
+  <circle cx="58" cy="146" r="18" fill="none" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="90" cy="146" r="24" fill="none" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="50" y="149.5" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif">H</text>
+  <text x="92" y="149.5" text-anchor="middle" font-size="10" fill="#a78bfa" font-family="sans-serif">Cl</text>
+  <circle cx="71" cy="141" r="2.6" fill="#fbbf24"/>
+  <path d="M68.4,148.4 L73.6,153.6 M68.4,153.6 L73.6,148.4" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  <path d="M83.2,124.7 L87.8,129.3 M83.2,129.3 L87.8,124.7 M92.2,124.7 L96.8,129.3 M92.2,129.3 L96.8,124.7 M106.7,139.2 L111.3,143.8 M106.7,143.8 L111.3,139.2 M106.7,148.2 L111.3,152.8 M106.7,152.8 L111.3,148.2 M83.2,162.7 L87.8,167.3 M83.2,167.3 L87.8,162.7 M92.2,162.7 L96.8,167.3 M92.2,167.3 L96.8,162.7" stroke="#a78bfa" stroke-width="1.3" fill="none"/>
+  <text x="10" y="188" font-size="8" fill="#b7bce0" font-family="sans-serif">H reaches 2; Cl reaches 8 (1 shared pair + 3 lone pairs)</text>
 </svg>`,
         },
         {
           caption: "Multiple bonds: O₂ (double bond, two shared pairs) and N₂ (triple bond, three shared pairs)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for oxygen molecule double bond and nitrogen molecule triple bond">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Dot-and-cross diagrams for the oxygen molecule (double bond) and the nitrogen molecule (triple bond), with the shared pairs in the overlap">
   <!-- O2 -->
-  <text x="10" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">O2 (double bond)</text>
-  <circle cx="70" cy="80" r="24" fill="none" stroke="#fb7185" stroke-width="1.5"/>
-  <circle cx="135" cy="80" r="24" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="58" y="60" font-size="10" fill="#fb7185" font-family="sans-serif">O</text>
-  <text x="140" y="60" font-size="10" fill="#38bdf8" font-family="sans-serif">O</text>
-  <!-- two shared pairs in overlap -->
-  <circle cx="98" cy="73" r="2.6" fill="#fb7185"/><text x="104" y="77" font-size="10" fill="#38bdf8" font-family="sans-serif">x</text>
-  <circle cx="98" cy="89" r="2.6" fill="#fb7185"/><text x="104" y="93" font-size="10" fill="#38bdf8" font-family="sans-serif">x</text>
-  <!-- left O 2 lone pairs (dots) -->
-  <circle cx="54" cy="68" r="2.2" fill="#fb7185"/><circle cx="54" cy="76" r="2.2" fill="#fb7185"/>
-  <circle cx="54" cy="88" r="2.2" fill="#fb7185"/><circle cx="54" cy="96" r="2.2" fill="#fb7185"/>
-  <!-- right O 2 lone pairs (crosses) -->
-  <text x="148" y="72" font-size="8" fill="#38bdf8" font-family="sans-serif">x</text><text x="148" y="82" font-size="8" fill="#38bdf8" font-family="sans-serif">x</text>
-  <text x="148" y="92" font-size="8" fill="#38bdf8" font-family="sans-serif">x</text><text x="148" y="102" font-size="8" fill="#38bdf8" font-family="sans-serif">x</text>
-  <text x="20" y="125" font-size="8" fill="#b7bce0" font-family="sans-serif">2 shared pairs = double bond</text>
-
+  <text x="10" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">O₂ (double bond)</text>
+  <circle cx="54" cy="74" r="28" fill="none" stroke="#fb7185" stroke-width="1.5"/>
+  <circle cx="90" cy="74" r="28" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="44" y="78" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">O</text>
+  <text x="100" y="78" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">O</text>
+  <circle cx="68" cy="66" r="2.6" fill="#fb7185"/><circle cx="68" cy="82" r="2.6" fill="#fb7185"/>
+  <path d="M73.4,63.4 L78.6,68.6 M73.4,68.6 L78.6,63.4 M73.4,79.4 L78.6,84.6 M73.4,84.6 L78.6,79.4" stroke="#38bdf8" stroke-width="1.5" fill="none"/>
+  <circle cx="49.5" cy="52" r="2.3" fill="#fb7185"/><circle cx="58.5" cy="52" r="2.3" fill="#fb7185"/><circle cx="49.5" cy="96" r="2.3" fill="#fb7185"/><circle cx="58.5" cy="96" r="2.3" fill="#fb7185"/>
+  <path d="M83.2,49.7 L87.8,54.3 M83.2,54.3 L87.8,49.7 M92.2,49.7 L96.8,54.3 M92.2,54.3 L96.8,49.7 M83.2,93.7 L87.8,98.3 M83.2,98.3 L87.8,93.7 M92.2,93.7 L96.8,98.3 M92.2,98.3 L96.8,93.7" stroke="#38bdf8" stroke-width="1.3" fill="none"/>
+  <text x="10" y="122" font-size="8" fill="#b7bce0" font-family="sans-serif">2 shared pairs = double bond;</text>
+  <text x="10" y="133" font-size="8" fill="#b7bce0" font-family="sans-serif">2 lone pairs on each O</text>
   <!-- N2 -->
-  <text x="180" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">N2 (triple bond)</text>
-  <circle cx="230" cy="80" r="24" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <circle cx="295" cy="80" r="24" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
-  <text x="218" y="60" font-size="10" fill="#34d399" font-family="sans-serif">N</text>
-  <text x="300" y="60" font-size="10" fill="#a78bfa" font-family="sans-serif">N</text>
-  <!-- three shared pairs -->
-  <circle cx="258" cy="68" r="2.4" fill="#34d399"/><text x="263" y="72" font-size="9" fill="#a78bfa" font-family="sans-serif">x</text>
-  <circle cx="258" cy="80" r="2.4" fill="#34d399"/><text x="263" y="84" font-size="9" fill="#a78bfa" font-family="sans-serif">x</text>
-  <circle cx="258" cy="92" r="2.4" fill="#34d399"/><text x="263" y="96" font-size="9" fill="#a78bfa" font-family="sans-serif">x</text>
-  <!-- left N 1 lone pair (dots) -->
-  <circle cx="214" cy="76" r="2.2" fill="#34d399"/><circle cx="214" cy="84" r="2.2" fill="#34d399"/>
-  <!-- right N 1 lone pair (crosses) -->
-  <text x="308" y="78" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text><text x="308" y="88" font-size="8" fill="#a78bfa" font-family="sans-serif">x</text>
-  <text x="180" y="125" font-size="8" fill="#b7bce0" font-family="sans-serif">3 shared pairs = triple bond, 1 lone pair each</text>
+  <text x="172" y="16" font-size="11" fill="#b7bce0" font-family="sans-serif">N₂ (triple bond)</text>
+  <circle cx="215" cy="74" r="28" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <circle cx="249" cy="74" r="28" fill="none" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="207" y="78" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">N</text>
+  <text x="257" y="78" text-anchor="middle" font-size="11" fill="#a78bfa" font-family="sans-serif">N</text>
+  <circle cx="228" cy="63" r="2.6" fill="#34d399"/><circle cx="228" cy="74" r="2.6" fill="#34d399"/><circle cx="228" cy="85" r="2.6" fill="#34d399"/>
+  <path d="M233.4,60.4 L238.6,65.6 M233.4,65.6 L238.6,60.4 M233.4,71.4 L238.6,76.6 M233.4,76.6 L238.6,71.4 M233.4,82.4 L238.6,87.6 M233.4,87.6 L238.6,82.4" stroke="#a78bfa" stroke-width="1.5" fill="none"/>
+  <circle cx="193" cy="69.5" r="2.3" fill="#34d399"/><circle cx="193" cy="78.5" r="2.3" fill="#34d399"/>
+  <path d="M268.7,67.2 L273.3,71.8 M268.7,71.8 L273.3,67.2 M268.7,76.2 L273.3,80.8 M268.7,80.8 L273.3,76.2" stroke="#a78bfa" stroke-width="1.3" fill="none"/>
+  <text x="172" y="122" font-size="8" fill="#b7bce0" font-family="sans-serif">3 shared pairs = triple bond;</text>
+  <text x="172" y="133" font-size="8" fill="#b7bce0" font-family="sans-serif">1 lone pair on each N</text>
 </svg>`,
         },
         {
@@ -382,34 +353,34 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
         "Covalent bonds form between non-metal atoms by sharing one or more pairs of electrons.",
         "Each shared pair is one covalent bond; double or triple bonds involve 2 or 3 shared pairs.",
         "Hydrogen only needs 2 outer electrons; all other atoms here aim for an octet of 8.",
-        "Required dot-and-cross molecules: H₂, Cl₂, HCl, H₂O, NH₃, CH₄, O₂, CO₂ and N₂ — practise drawing each.",
+        "Dot-and-cross molecules to practise: H₂, Cl₂, HCl, H₂O, NH₃, CH₄, O₂, CO₂ and N₂, plus ethane, ethene and small organic molecules with halogen atoms (e.g. CH₃Cl).",
         "In a dot-and-cross diagram show only outer-shell electrons, use dots for one atom and crosses for the other, and place each shared pair in the overlap.",
         "Simple molecular substances have weak intermolecular forces, giving low melting/boiling points.",
         "Simple molecular substances do not conduct electricity — no free ions or electrons.",
         "Lone pairs are non-bonding electron pairs shown in dot-and-cross diagrams but do not form bonds.",
       ],
       discovery: {
-        problem: "Carbon dioxide is a gas at room temperature (it sublimes at −78 °C) even though each C=O bond is very strong. How can a molecule with strong bonds have such a low boiling point?",
-        idea: "Boiling point depends on the forces BETWEEN molecules (intermolecular forces), not on the strength of bonds WITHIN them. When CO₂ boils, the weak intermolecular forces between separate CO₂ molecules are overcome — the covalent C=O bonds stay intact. The molecules are small and non-polar overall, so intermolecular forces are very weak, giving a very low boiling point.",
+        problem: "Carbon dioxide is a gas at room temperature (it sublimes at −78 °C) even though each C=O bond is very strong. How can a substance with such strong bonds turn into a gas at such a low temperature?",
+        idea: "Boiling point depends on the forces BETWEEN molecules (intermolecular forces), not on the strength of bonds WITHIN them. When solid CO₂ sublimes, the weak intermolecular forces between separate CO₂ molecules are overcome — the covalent C=O bonds stay intact. The molecules are small and non-polar overall, so intermolecular forces are very weak and CO₂ turns into a gas at a very low temperature.",
       },
       whyItWorks: "Covalent bonds are localised between specific pairs of atoms — they have no 'excess' electrons available to carry charge. Because both atoms pull equally (or nearly equally) on the shared electrons, no full charges develop, so there are no ions to carry current either.",
-      strategies: ["Distinguish between breaking bonds within molecules vs. between molecules", "Count shared pairs = number of bonds"],
+      strategies: ["Distinguish the strong covalent bonds within molecules from the weak forces between molecules", "Count shared pairs = number of bonds"],
     },
 
     {
       heading: "Giant Covalent Structures",
-      body: `Some covalent substances do not form simple small molecules. Instead, each atom bonds covalently to many others in a continuous **giant covalent (macromolecular) lattice**. Breaking down the structure requires breaking many strong covalent bonds — hence very high melting points.
+      body: `Some covalent substances do not form simple small molecules. Instead, every atom is covalently bonded to its neighbours, and those to theirs, in one continuous **giant covalent (macromolecular) lattice**. Breaking down the structure requires breaking many strong covalent bonds — hence very high melting points.
 
 **Diamond (C)**
 - Each carbon atom is bonded to **4 others** by single covalent bonds in a tetrahedral arrangement.
 - No free electrons; no ions.
-- **Very hard** (all bonds must break to scratch it) → used in cutting tools and drill bits.
+- **Very hard** (many strong covalent bonds must be broken to scratch it) → used in cutting tools and drill bits.
 - **Very high melting point** (>3500 °C) — enormous number of strong C–C bonds.
 - **Does not conduct electricity** — no mobile electrons or ions.
 
 **Graphite (C)**
-- Each carbon atom is bonded to **3 others** in flat hexagonal layers; the fourth outer electron is **delocalised** between layers.
-- Layers are held together by weak intermolecular forces and can slide over each other.
+- Each carbon atom is bonded to **3 others** in flat hexagonal layers; the fourth outer electron is **delocalised** and free to move along the layer.
+- Only weak forces of attraction act between the layers, so they can slide over each other (don't call these 'intermolecular' forces: graphite has no molecules).
 - **Soft and slippery** → used as a lubricant and in pencil 'leads'.
 - **High melting point** — still a giant structure with many C–C bonds.
 - **Conducts electricity** — delocalised electrons are free to move along the layers.
@@ -436,6 +407,21 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
   <line x1="75" y1="90" x2="105" y2="60" stroke="#38bdf8" stroke-width="2"/>
   <line x1="75" y1="90" x2="45" y2="120" stroke="#38bdf8" stroke-width="2"/>
   <line x1="75" y1="90" x2="105" y2="120" stroke="#38bdf8" stroke-width="2"/>
+  <!-- bonds that carry on to more carbon atoms: 3 more on each outer atom -->
+  <line x1="40" y1="55" x2="28" y2="43" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="40" y1="65" x2="28" y2="77" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="50" y1="55" x2="62" y2="43" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="100" y1="55" x2="88" y2="43" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="110" y1="55" x2="122" y2="43" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="110" y1="65" x2="122" y2="77" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="40" y1="115" x2="28" y2="103" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="40" y1="125" x2="28" y2="137" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="50" y1="125" x2="62" y2="137" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="100" y1="125" x2="88" y2="137" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="110" y1="115" x2="122" y2="103" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <line x1="110" y1="125" x2="122" y2="137" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <text x="10" y="155" font-size="8" fill="#b7bce0" font-family="sans-serif">Dashed: bonds to more C atoms</text>
+  <text x="10" y="166" font-size="8" fill="#b7bce0" font-family="sans-serif">(giant 3-D tetrahedral network)</text>
   <!-- annotation -->
   <text x="10" y="178" font-size="8" fill="#b7bce0" font-family="sans-serif">Hard, high mp, no conduction</text>
 
@@ -450,8 +436,8 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
   <polygon points="195,45 210,35 225,45 225,65 210,75 195,65" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <polygon points="225,45 240,35 255,45 255,65 240,75 225,65" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <!-- Layer 2 (offset) -->
-  <polygon points="200,105 215,95 230,105 230,125 215,135 200,125" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>
-  <polygon points="230,105 245,95 260,105 260,125 245,135 230,125" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>
+  <polygon points="200,105 215,95 230,105 230,125 215,135 200,125" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <polygon points="230,105 245,95 260,105 260,125 245,135 230,125" fill="none" stroke="#34d399" stroke-width="1.5"/>
   <!-- Weak force arrows between layers -->
   <line x1="210" y1="78" x2="215" y2="93" stroke="#b7bce0" stroke-width="1" stroke-dasharray="2,2"/>
   <line x1="240" y1="78" x2="245" y2="93" stroke="#b7bce0" stroke-width="1" stroke-dasharray="2,2"/>
@@ -476,7 +462,7 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
 
     {
       heading: "Metallic Bonding",
-      body: `In a metal, atoms release their outer (valence) electrons into a shared **'sea' of delocalised electrons**. The remaining atoms become positive ions. The entire structure — positive ions held together by the mobile electron sea — is called a **metallic lattice**.
+      body: `In a metal, atoms release their outer (valence) electrons into a shared **'sea' of delocalised electrons**. The remaining atoms become positive ions. The entire structure — positive ions held together by the mobile electron sea — is called a **metallic lattice**. (Edexcel points 1.52C–1.54C: Chemistry 4CH1 only, examined in Paper 2.)
 
 **Properties explained by metallic bonding:**
 
@@ -503,7 +489,7 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
 
     {
       heading: "Structure, Bonding & Properties — Putting It Together",
-      body: `The four bonding types produce four distinct structures, each with its own signature set of properties. The table below is a quick reference — learn to derive it, not just memorise it.
+      body: `The three types of bonding (ionic, covalent and metallic) give four types of structure, each with its own signature set of properties. The table below is a quick reference — learn to derive it, not just memorise it.
 
 | Type | Particles | Forces broken on melting | mp/bp | Conducts solid? | Conducts liquid/aqueous? |
 |---|---|---|---|---|---|
@@ -521,8 +507,8 @@ A **single bond** is one shared pair (2 electrons); a **double bond** is two sha
 For melting/boiling point questions, always state **which forces must be overcome** and whether they are strong or weak.`,
       keyPoints: [
         "Simple molecular substances have low melting points because only weak intermolecular forces need to be overcome.",
-        "Giant structures (ionic, giant covalent, metallic) all have high melting points — many strong bonds must be broken.",
-        "Only metals and graphite conduct in the solid state — both have free, mobile electrons.",
+        "Giant structures (ionic, giant covalent and most metals) have high melting points — many strong bonds or attractions must be overcome.",
+        "Of the substances in this topic, only metals and graphite (including graphene, a single graphite layer) conduct in the solid state — they have free, mobile electrons.",
         "Ionic compounds only conduct when molten or dissolved — ions must be free to move.",
         "Exam answers must link structure → particles → mobility → property.",
       ],
@@ -540,7 +526,7 @@ For melting/boiling point questions, always state **which forces must be overcom
   - *Melting point:* **Very high** — huge thermal energy needed to break countless strong C–C covalent bonds throughout the lattice.
   - *Hardness:* **Extremely hard** (cutting tools/drills) — rigid 3D network with no layers to slide.
   - *Electrical conductivity:* **Does NOT conduct** — all 4 outer electrons per C are locked in localised covalent bonds (no mobile charge carriers).
-- **Graphite (Layered Giant Covalent Lattice):** Each carbon forms **3 strong covalent bonds** in flat hexagonal layers, leaving **1 delocalised electron per carbon** free to move along the layers. Weak forces act between layers.
+- **Graphite (Layered Giant Covalent Lattice):** Each carbon is covalently bonded to **3 other carbon atoms** in flat hexagonal layers, leaving **1 delocalised electron per carbon** free to move along the layers. Weak forces act between layers.
   - *Melting point:* **Very high** — melting still requires breaking the strong covalent bonds within the giant layers.
   - *Hardness:* **Soft and slippery** (lubricant, pencils) — weak forces between hexagonal layers let layers slide easily over one another.
   - *Electrical conductivity:* **Good conductor** (electrodes) — delocalised electrons move freely along the layers when a voltage is applied.
@@ -559,7 +545,7 @@ For melting/boiling point questions, always state **which forces must be overcom
         "Graphite conducts electricity (delocalised electrons travel along giant layers), whereas C₆₀ fullerene is a poor conductor because delocalised electrons cannot easily jump between separate C₆₀ cages.",
         "Both graphite (sliding layers) and C₆₀ fullerene (rolling spherical molecules with weak IMFs) are soft."
       ],
-      whyItWorks: "The #1 Edexcel mark-scheme trap on C₆₀ fullerene is writing 'C₆₀ has weak covalent bonds' — instantaneous zero marks! Always write: 'weak intermolecular forces of attraction BETWEEN C₆₀ molecules require little energy to overcome'.",
+      whyItWorks: "The #1 Edexcel mark-scheme trap on C₆₀ fullerene is writing 'C₆₀ has weak covalent bonds' — you lose the marks for the forces overcome and for the energy needed! Always write: 'weak intermolecular forces of attraction BETWEEN C₆₀ molecules require little energy to overcome'.",
       strategies: ["Classify C₆₀ as SIMPLE MOLECULAR first — every property (low MP, soft, poor bulk conductivity) follows immediately!"]
     }
   ],
@@ -568,9 +554,9 @@ For melting/boiling point questions, always state **which forces must be overcom
   learn: {
     keyFacts: [
       "C\u2086\u2080 fullerene is simple molecular (weak intermolecular forces between C\u2086\u2080 cages \u2192 lower MP and soft; electrons trapped on each cage \u2192 poor electrical conductor).",
-      "Ionic bonding = transfer of electrons from metal to non-metal; ions held by strong electrostatic attraction.",
-      "Covalent bonding = sharing of electron pairs between non-metal atoms.",
-      "Metallic bonding = positive ions in a sea of delocalised electrons.",
+      "Ionic bonding = the strong electrostatic attraction between oppositely charged ions (formed when electrons transfer from a metal to a non-metal).",
+      "Covalent bonding = the strong electrostatic attraction between a shared pair of electrons and the two nuclei of the bonded atoms.",
+      "Metallic bonding = the strong electrostatic attraction between positive metal ions and a sea of delocalised electrons.",
       "Giant ionic and metallic lattices have high melting points; simple molecules have low melting points.",
       "Ionic compounds conduct electricity when molten or dissolved in water (free ions), but not as a solid.",
       "Diamond: each C bonded to 4 others → very hard, does not conduct, very high melting point.",
@@ -579,18 +565,18 @@ For melting/boiling point questions, always state **which forces must be overcom
       "Graphite is soft because weak forces exist between layers, allowing them to slide.",
       "N₂ has a triple bond (3 shared pairs) — a very strong bond, which is why nitrogen gas is so unreactive.",
       "O₂ has a double bond (2 shared pairs); H₂, Cl₂ and HCl each have a single bond (1 shared pair).",
-      "In a dot-and-cross diagram only outer electrons are shown; dots for one atom, crosses for the other, shared pairs in the overlap.",
+      "In a dot-and-cross diagram outer electrons are enough unless the question asks for every shell; dots for one atom, crosses for the other, shared pairs in the overlap.",
     ],
     flashcards: [
       { front: "Why does C\u2086\u2080 fullerene have a lower melting point than graphite and fail to conduct electricity well?", back: "C\u2086\u2080 is simple molecular with weak intermolecular forces between C\u2086\u2080 molecules (low MP), and delocalised electrons cannot jump between separate C\u2086\u2080 cages." },
-      { front: "What is ionic bonding?", back: "Transfer of electrons from a metal atom to a non-metal atom, forming oppositely charged ions held by strong electrostatic attraction." },
+      { front: "What is ionic bonding?", back: "The strong electrostatic attraction between oppositely charged ions. The ions form when electrons transfer from metal atoms to non-metal atoms." },
       { front: "Why do ionic compounds have high melting points?", back: "Many strong electrostatic attractions between oppositely charged ions in the giant lattice must all be overcome — this requires a large amount of energy." },
       { front: "Why can ionic compounds conduct electricity when dissolved in water but not as a solid?", back: "In solution, the lattice breaks down to give free-moving ions that carry charge. In a solid, ions are fixed in position and cannot move." },
-      { front: "What is a covalent bond?", back: "A shared pair of electrons between two non-metal atoms, with each atom achieving a full outer shell." },
+      { front: "What is a covalent bond?", back: "The strong electrostatic attraction between a shared pair of electrons and the two nuclei of the bonded atoms." },
       { front: "Why do simple molecular substances have low boiling points?", back: "Only the weak intermolecular forces between molecules need to be overcome — the strong covalent bonds within each molecule remain intact." },
       { front: "Why does diamond not conduct electricity?", back: "All four outer electrons of each carbon are used in strong localised covalent bonds — there are no free electrons or ions to carry charge." },
       { front: "Why does graphite conduct electricity?", back: "Each carbon bonds to only 3 others, leaving one delocalised electron per carbon free to move through the layers and carry charge." },
-      { front: "Why is graphite soft?", back: "Graphite consists of hexagonal layers; only weak intermolecular forces act between layers, so layers can slide over each other easily." },
+      { front: "Why is graphite soft?", back: "Graphite consists of hexagonal layers; only weak forces of attraction act between the layers, so the layers can slide over each other easily." },
       { front: "What is metallic bonding?", back: "The attraction between a regular lattice of positive metal ions and a surrounding sea of delocalised electrons." },
       { front: "Why are metals malleable?", back: "Layers of positive ions can slide over each other without breaking bonds, because the delocalised electron sea simply reforms around new positions." },
       { front: "How many bonds does carbon form in diamond?", back: "4 (four single covalent bonds in a tetrahedral arrangement to four neighbouring carbon atoms)." },
@@ -599,7 +585,7 @@ For melting/boiling point questions, always state **which forces must be overcom
       { front: "How many shared pairs are in the bond in O₂?", back: "Two — O₂ has a double bond (two shared pairs of electrons), and each oxygen also has two lone pairs." },
     ],
     keyTerms: [
-      { term: "Buckminsterfullerene (C\u2086\u2080)", definition: "A simple molecular allotrope of carbon consisting of hollow 60-atom spherical cages held together by weak intermolecular forces." },
+      { term: "Buckminsterfullerene (C\u2086\u2080)", definition: "A simple molecular allotrope of carbon made of hollow spherical molecules of 60 atoms, with only weak intermolecular forces between one molecule and the next." },
       { term: "Ionic bonding", definition: "The electrostatic attraction between oppositely charged ions formed by electron transfer from a metal to a non-metal." },
       { term: "Covalent bonding", definition: "The strong attraction between two nuclei and a shared pair of electrons between non-metal atoms." },
       { term: "Metallic bonding", definition: "The attraction between a lattice of positive metal ions and a sea of delocalised (free) electrons." },
@@ -623,12 +609,12 @@ For melting/boiling point questions, always state **which forces must be overcom
         question: "Which statement best describes ionic bonding?",
         options: [
           "Sharing of electron pairs between two non-metal atoms",
-          "Transfer of electrons from a metal to a non-metal, forming oppositely charged ions",
+          "Strong electrostatic attraction between oppositely charged ions",
           "A sea of delocalised electrons surrounding positive metal ions",
           "Weak attractions between separate neutral molecules",
         ],
         answerIndex: 1,
-        explanation: "Ionic bonding involves the transfer of one or more electrons from a metal atom to a non-metal atom, producing a positive ion (metal) and a negative ion (non-metal) held together by electrostatic attraction. Sharing electrons is covalent bonding; the electron sea describes metallic bonding.",
+        explanation: "The ionic bond is the strong electrostatic attraction between oppositely charged ions. The ions form when one or more electrons are transferred from a metal atom (which becomes a positive ion) to a non-metal atom (which becomes a negative ion), but 'transfer of electrons' alone does not define the bond. Sharing electrons is covalent bonding; the electron sea describes metallic bonding.",
         difficulty: "warmup",
         guideRef: "Ionic Bonding",
       },
@@ -679,7 +665,7 @@ For melting/boiling point questions, always state **which forces must be overcom
         question: "Graphite conducts electricity. Which property of graphite is responsible for this?",
         options: [
           "It contains mobile positive and negative ions that move freely through the solid lattice",
-          "It has weak intermolecular forces between its flat hexagonal layers of bonded carbon atoms",
+          "It has only weak forces of attraction between its flat hexagonal layers of carbon atoms",
           "Each carbon atom forms only three bonds, leaving one electron delocalised per carbon",
           "Its carbon–carbon covalent bonds are longer and weaker than the bonds found in diamond",
         ],
@@ -732,7 +718,7 @@ For melting/boiling point questions, always state **which forces must be overcom
     qa: [
       {
         id: "chem-bonding-qa-q01",
-        question: "Draw a dot-and-cross diagram for a molecule of methane (CH₄) and explain why methane has a very low boiling point (−161 °C). [4 marks]",
+        question: "Draw a dot-and-cross diagram for a molecule of methane (CH₄), or describe it in words if you are typing, and explain why methane has a very low boiling point (−161 °C). [4 marks]",
         marks: 4,
         modelAnswer: "Dot-and-cross diagram: central C with 4 single bonds to 4 H atoms; each bond shown as one C-electron (cross) and one H-electron (dot) between the atoms; C has no lone pairs; each H has no lone pairs. Methane has a very low boiling point because it is a simple molecular substance. The covalent bonds within each CH₄ molecule are strong, but the intermolecular forces between separate CH₄ molecules are very weak. Very little energy is needed to overcome these weak intermolecular forces, so methane boils at a very low temperature.",
         markScheme: [
@@ -757,7 +743,7 @@ For melting/boiling point questions, always state **which forces must be overcom
         id: "chem-bonding-qa-q02",
         question: "Compare the electrical conductivity of (i) solid NaCl, (ii) molten NaCl, and (iii) graphite. Explain each answer in terms of structure and bonding. [6 marks]",
         marks: 6,
-        modelAnswer: "(i) Solid NaCl does NOT conduct electricity. Although it contains Na⁺ and Cl⁻ ions, these ions are held rigidly in fixed positions in the giant ionic lattice by strong electrostatic forces. They cannot move, so they cannot carry an electric current. (ii) Molten NaCl DOES conduct electricity. When heated until molten, the lattice breaks down and the Na⁺ and Cl⁻ ions become free to move throughout the liquid. These mobile ions act as charge carriers, allowing current to flow. (iii) Graphite DOES conduct electricity. In graphite, each carbon atom forms three covalent bonds to neighbours within a layer, leaving one electron per carbon atom delocalised — free to move throughout the layer. These mobile delocalised electrons act as charge carriers, carrying the current. This behaviour is similar to that of a metal.",
+        modelAnswer: "(i) Solid NaCl does NOT conduct electricity. Although it contains Na⁺ and Cl⁻ ions, these ions are held rigidly in fixed positions in the giant ionic lattice by strong electrostatic forces. They cannot move, so they cannot carry an electric current. (ii) Molten NaCl DOES conduct electricity. When heated until molten, the lattice breaks down and the Na⁺ and Cl⁻ ions become free to move throughout the liquid. These mobile ions act as charge carriers, allowing current to flow. (iii) Graphite DOES conduct electricity. In graphite, each carbon atom is covalently bonded to three other carbon atoms within a layer, leaving one electron per carbon atom delocalised — free to move throughout the layer. These mobile delocalised electrons act as charge carriers, carrying the current. This behaviour is similar to that of a metal.",
         markScheme: [
           "(i) Solid NaCl does not conduct",
           "Ions are fixed / cannot move in the solid lattice",
@@ -766,7 +752,7 @@ For melting/boiling point questions, always state **which forces must be overcom
           "(iii) Graphite does conduct",
           "Delocalised electrons free to move through the layers",
         ],
-        commonError: "A very common error is to say solid NaCl 'has no electrons' — it does have electrons, but they are all localised in ionic bonds. The issue is mobility, not existence of charge carriers.",
+        commonError: "A very common error is to say solid NaCl 'has no electrons' — it does have electrons, but they are all held in the shells of the individual ions. The issue is mobility, not existence of charge carriers.",
         guideRef: "Structure, Bonding & Properties — Putting It Together",
         difficulty: "challenge",
         hints: [
@@ -1052,7 +1038,7 @@ For melting/boiling point questions, always state **which forces must be overcom
               "It contains positive ions that repel current",
             ],
             answerIndex: 1,
-            explanation: "Carbon dioxide is a simple molecular substance. Its electrons are all held in localised covalent bonds and it has no ions, so there are no mobile charge carriers. Conduction requires free ions or free electrons, which CO₂ lacks.",
+            explanation: "Carbon dioxide is a simple molecular substance. Its outer electrons are all held in covalent bonds or lone pairs (none is delocalised) and it has no ions, so there are no mobile charge carriers. Conduction requires free ions or free electrons, which CO₂ lacks.",
             difficulty: "core",
             hints: [
               "Electrical conduction needs charged particles that are free to move.",
@@ -1208,7 +1194,7 @@ For melting/boiling point questions, always state **which forces must be overcom
               "Its atoms are arranged in a tetrahedral lattice",
             ],
             answerIndex: 1,
-            explanation: "Graphite is built from flat layers of hexagonal rings. Within a layer the covalent bonds are strong, but only weak intermolecular forces act between the layers, so the layers slide over one another easily — making graphite soft and slippery. The covalent bonds themselves are not weak.",
+            explanation: "Graphite is built from flat layers of hexagonal rings. Within a layer the covalent bonds are strong, but only weak forces of attraction act between the layers, so the layers slide over one another easily — making graphite soft and slippery. The covalent bonds themselves are not weak.",
             difficulty: "core",
             hints: [
               "Think about the shape of graphite's structure — it is made of layers.",
@@ -1279,7 +1265,7 @@ For melting/boiling point questions, always state **which forces must be overcom
               "Alternating layers are made of different elements, with conducting metal sheets separated by insulators",
             ],
             answerIndex: 1,
-            explanation: "Each carbon contributes one delocalised electron that moves freely within its layer, allowing conduction along the layers. Between layers there are only weak intermolecular forces and no continuous path of delocalised electrons, so conduction across the layers is poor. All the atoms are carbon; graphite contains no ions.",
+            explanation: "Each carbon contributes one delocalised electron that moves freely within its layer, allowing conduction along the layers. Between layers there are only weak forces of attraction and no continuous path of delocalised electrons, so conduction across the layers is poor. All the atoms are carbon; graphite contains no ions.",
             difficulty: "challenge",
             hints: [
               "The delocalised electrons are spread within each flat layer.",
@@ -1321,7 +1307,7 @@ For melting/boiling point questions, always state **which forces must be overcom
             question: "Metallic bonding is best described as:",
             options: [
               "Shared pairs of electrons between metal atoms",
-              "A lattice of positive metal ions in a sea of delocalised electrons",
+              "Attraction between positive metal ions and a sea of delocalised electrons",
               "Transfer of electrons from one metal to another",
               "Weak forces between separate metal molecules",
             ],
@@ -1333,9 +1319,9 @@ For melting/boiling point questions, always state **which forces must be overcom
           {
             id: "chem-bonding-bm4-02",
             question: "Which property of metals is directly explained by delocalised electrons?",
-            options: ["They are dense", "They conduct electricity", "They are shiny in colour only", "They are unreactive"],
+            options: ["They are dense", "They conduct electricity", "They are magnetic", "They are unreactive"],
             answerIndex: 1,
-            explanation: "Delocalised electrons are free to move through the lattice. When a voltage is applied they drift and carry charge, so metals conduct electricity (and also heat). Density, colour and reactivity are not explained simply by electron mobility.",
+            explanation: "Delocalised electrons are free to move through the lattice. When a voltage is applied they drift and carry charge, so metals conduct electricity (and also heat). Density, magnetism and reactivity are not explained simply by electron mobility.",
             difficulty: "warmup",
             guideRef: "Metallic Bonding",
           },
@@ -1430,10 +1416,10 @@ For melting/boiling point questions, always state **which forces must be overcom
             question: "Substance X melts at −7 °C, does not conduct electricity in any state, and is a liquid at room temperature. Which structure does X have?",
             options: ["Giant ionic", "Simple molecular", "Giant metallic", "Giant covalent"],
             answerIndex: 1,
-            explanation: "A very low melting point and no electrical conduction in any state are the hallmarks of a simple molecular substance: only weak intermolecular forces hold the molecules together, and there are no free ions or electrons. Giant structures all have high melting points; metals and ionic liquids conduct.",
+            explanation: "A very low melting point and no electrical conduction in any state are the hallmarks of a simple molecular substance: only weak intermolecular forces hold the molecules together, and there are no free ions or electrons. Giant structures nearly all have high melting points (mercury, a metal, is a rare exception, but it conducts), and metals and molten ionic compounds conduct.",
             difficulty: "challenge",
             hints: [
-              "A low melting point rules out all three giant structures.",
+              "A melting point this low makes a giant structure very unlikely (mercury, a metal, is a rare exception).",
               "No conduction in any state rules out ionic and metallic.",
               "Which structure is left for a low-melting, non-conducting liquid?",
             ],
@@ -1496,7 +1482,7 @@ For melting/boiling point questions, always state **which forces must be overcom
             modelAnswer: "An ionic bond is the strong electrostatic attraction between oppositely charged ions. These ions are formed when electrons are transferred from a metal atom to a non-metal atom.",
             markScheme: [
               "Strong electrostatic attraction / attraction between opposite charges",
-              "Between (positive and negative) ions / formed by transfer of electrons from metal to non-metal",
+              "Between oppositely charged (positive and negative) ions",
             ],
             commonError: "Writing 'attraction between atoms' instead of 'between ions', or omitting the word 'electrostatic'.",
             difficulty: "warmup",
@@ -1722,8 +1708,8 @@ For melting/boiling point questions, always state **which forces must be overcom
             marks: 2,
             modelAnswer: "Ionic compounds typically have high melting and boiling points. They also conduct electricity when molten or dissolved in water (but not when solid). Many are soluble in water and are brittle. (Any two correct properties.)",
             markScheme: [
-              "High melting point / high boiling point",
-              "Conducts when molten or aqueous / soluble in water / brittle (any second valid property)",
+              "One correct property: high melting or boiling point / brittle / soluble in water / conducts when molten or aqueous / does not conduct when solid",
+              "A second, different correct property: high melting or boiling point / brittle / soluble in water / conducts when molten or aqueous / does not conduct when solid",
             ],
             commonError: "Stating that ionic compounds conduct as solids — they do not, because the ions are fixed in place.",
             difficulty: "warmup",
@@ -1733,12 +1719,12 @@ For melting/boiling point questions, always state **which forces must be overcom
             id: "chem-bonding-bq2-02",
             question: "State the meaning of a covalent bond. [2 marks]",
             marks: 2,
-            modelAnswer: "A covalent bond is a shared pair of electrons between two atoms. It forms between non-metal atoms, and the shared electrons are attracted to the nuclei of both atoms.",
+            modelAnswer: "A covalent bond is the strong electrostatic attraction between a shared pair of electrons and the two nuclei of the bonded atoms. It usually forms between non-metal atoms.",
             markScheme: [
               "A shared pair of electrons",
-              "Between (two) non-metal atoms / attracted to both nuclei",
+              "(Electrostatic) attraction between that pair and both nuclei / the nuclei of the two atoms",
             ],
-            commonError: "Describing transfer of electrons (that is ionic). Covalent bonding is sharing.",
+            commonError: "Describing transfer of electrons (that is ionic), or writing only 'two non-metals share electrons'. The marks are for a shared PAIR of electrons and its attraction to both NUCLEI (not 'nucleus').",
             difficulty: "warmup",
             guideRef: "Covalent Bonding & Simple Molecules",
           },
@@ -1790,7 +1776,7 @@ For melting/boiling point questions, always state **which forces must be overcom
             markScheme: [
               "Methane is a simple molecular substance",
               "Weak intermolecular forces between molecules",
-              "Covalent bonds within molecules are not broken on boiling",
+              "Covalent bonds within molecules are not broken / only the intermolecular forces are overcome on boiling",
               "Little energy needed to overcome weak forces → low boiling point",
             ],
             commonError: "Saying 'the covalent bonds are weak'. The covalent bonds are strong; it is the forces between molecules that are weak and that break on boiling.",
@@ -1868,13 +1854,13 @@ For melting/boiling point questions, always state **which forces must be overcom
             id: "chem-bonding-bq2-09",
             question: "Simple molecular substances usually do not conduct electricity. Explain why, using carbon dioxide as an example. [3 marks]",
             marks: 3,
-            modelAnswer: "Carbon dioxide is a simple molecular substance. All of its electrons are held in localised covalent bonds within the molecules, and it contains no ions. Because there are no free-moving electrons and no free ions, there are no mobile charge carriers, so carbon dioxide cannot conduct electricity in any state.",
+            modelAnswer: "Carbon dioxide is a simple molecular substance. All of its outer electrons are held in covalent bonds or in lone pairs on the oxygen atoms (none is delocalised), and it contains no ions. Because there are no free-moving electrons and no free ions, there are no mobile charge carriers, so carbon dioxide cannot conduct electricity in any state.",
             markScheme: [
               "Electrons are held in covalent bonds / no delocalised electrons",
               "No ions / no charged particles free to move",
               "No mobile charge carriers → does not conduct",
             ],
-            commonError: "Saying CO₂ 'has no electrons'. It has electrons, but they are all fixed in covalent bonds and cannot move freely.",
+            commonError: "Saying CO₂ 'has no electrons'. It has electrons, but they are all held in covalent bonds, lone pairs or inner shells and cannot move freely through the substance.",
             difficulty: "core",
             hints: [
               "What carries charge in a conductor — what is required?",
@@ -1984,13 +1970,13 @@ For melting/boiling point questions, always state **which forces must be overcom
             id: "chem-bonding-bq3-05",
             question: "Explain why graphite is soft and can be used as a lubricant. [3 marks]",
             marks: 3,
-            modelAnswer: "Graphite is made of flat layers of carbon atoms arranged in hexagons. Within each layer the covalent bonds are strong, but only weak intermolecular forces hold the layers to one another. Because these forces are weak, the layers can slide over each other easily, making graphite soft and slippery, so it works as a lubricant.",
+            modelAnswer: "Graphite is made of flat layers of carbon atoms arranged in hexagons. Within each layer the covalent bonds are strong, but only weak forces of attraction act between the layers. Because these forces are weak, the layers can slide over each other easily, making graphite soft and slippery, so it works as a lubricant.",
             markScheme: [
               "Graphite is made of layers (of carbon atoms)",
-              "Only weak (intermolecular) forces between layers",
+              "Only weak forces of attraction between the layers (reject 'intermolecular')",
               "Layers can slide over each other → soft / lubricant",
             ],
-            commonError: "Saying the covalent bonds are weak. The bonds within layers are strong; it is the forces between layers that are weak.",
+            commonError: "Saying the covalent bonds are weak. The bonds within layers are strong; it is the forces between layers that are weak. Don't call those forces intermolecular either: graphite has no molecules, and Edexcel's June 2025 mark scheme refused the mark for it.",
             difficulty: "core",
             hints: [
               "Describe graphite's structure — it is built from layers.",
@@ -2024,10 +2010,10 @@ For melting/boiling point questions, always state **which forces must be overcom
             id: "chem-bonding-bq3-07",
             question: "Both diamond and graphite are giant covalent structures, but only graphite conducts electricity. Explain this difference. [4 marks]",
             marks: 4,
-            modelAnswer: "In diamond each carbon atom forms four covalent bonds to four other carbon atoms, so all four of its outer electrons are used in bonding and held in fixed positions. With no free electrons, diamond cannot conduct. In graphite each carbon forms only three covalent bonds, leaving one outer electron per carbon delocalised and free to move through the layers. These mobile delocalised electrons carry charge, so graphite conducts electricity.",
+            modelAnswer: "In diamond each carbon atom forms four covalent bonds to four other carbon atoms, so all four of its outer electrons are used in bonding and held in fixed positions. With no free electrons, diamond cannot conduct. In graphite each carbon is bonded to only three other carbon atoms, leaving one outer electron per carbon delocalised and free to move through the layers. These mobile delocalised electrons carry charge, so graphite conducts electricity.",
             markScheme: [
-              "Diamond: each carbon uses all 4 outer electrons in bonds / no free electrons",
-              "Diamond therefore cannot conduct",
+              "Diamond: each carbon is bonded to 4 others / all 4 outer electrons are used in bonds",
+              "So diamond has no delocalised (free) electrons to carry charge",
               "Graphite: each carbon bonds to only 3 others, leaving 1 delocalised electron",
               "Delocalised electrons free to move carry charge → graphite conducts",
             ],
@@ -2089,7 +2075,7 @@ For melting/boiling point questions, always state **which forces must be overcom
             id: "chem-bonding-bq3-10",
             question: "A teacher writes: 'Graphite is soft because its covalent bonds are weak.' Explain why this statement is wrong and give the correct reason graphite is soft. [3 marks]",
             marks: 3,
-            modelAnswer: "The statement is wrong because the covalent bonds within each layer of graphite are strong, not weak — that is why graphite still has a high melting point. The correct reason graphite is soft is that it is made of layers, and only weak intermolecular forces act between these layers. Because the forces between the layers are weak, the layers can slide over one another, making graphite soft.",
+            modelAnswer: "The statement is wrong because the covalent bonds within each layer of graphite are strong, not weak — that is why graphite still has a high melting point. The correct reason graphite is soft is that it is made of layers, and only weak forces of attraction act between these layers. Because the forces between the layers are weak, the layers can slide over one another, making graphite soft.",
             markScheme: [
               "Covalent bonds (within layers) are strong, not weak / shown by high melting point",
               "Graphite is made of layers held by weak forces between layers",
@@ -2130,8 +2116,8 @@ For melting/boiling point questions, always state **which forces must be overcom
             marks: 2,
             modelAnswer: "Metals conduct electricity (and heat) because of the delocalised electrons, and metals are malleable (can be hammered into shape) because layers of ions can slide. Most metals also have high melting points. (Any two correct properties.)",
             markScheme: [
-              "Conducts electricity / conducts heat",
-              "Malleable / ductile / high melting point (any second valid property)",
+              "One correct property: conducts electricity / conducts heat / malleable / ductile / high melting or boiling point",
+              "A second, different correct property: conducts electricity / conducts heat / malleable / ductile / high melting or boiling point",
             ],
             commonError: "Listing properties not linked to metallic bonding, such as colour.",
             difficulty: "warmup",
@@ -2219,10 +2205,10 @@ For melting/boiling point questions, always state **which forces must be overcom
             marks: 4,
             modelAnswer: "The substance is metallic (a metal). Conducting in the solid state shows it has delocalised electrons that are free to move even when solid, which is a feature of metallic bonding (ionic solids do not conduct). Conducting when molten is also consistent with mobile electrons. Being able to be bent into shape (malleable) shows that layers of ions can slide over one another, again characteristic of a metallic structure. Together these properties identify it as a giant metallic structure.",
             markScheme: [
-              "Identifies the structure as metallic",
+              "Identifies the bonding as metallic / the substance as a metal",
               "Conducts as a solid → delocalised electrons free to move (rules out ionic)",
               "Malleable / can be bent → layers of ions slide",
-              "Conclusion linked to evidence (giant metallic structure)",
+              "Structure is a giant metallic lattice / positive ions in a sea of delocalised electrons",
             ],
             commonError: "Choosing ionic because it conducts when molten. Ionic solids do NOT conduct; conducting as a solid plus malleability points to a metal.",
             difficulty: "challenge",
@@ -2237,16 +2223,16 @@ For melting/boiling point questions, always state **which forces must be overcom
           },
           {
             id: "chem-bonding-bq4-08",
-            question: "The table gives data for four substances. Substance A: melts at 801 °C, conducts only when molten or dissolved. Substance B: melts at −182 °C, never conducts. Substance C: melts at 1083 °C, conducts as a solid and is malleable. Substance D: melts at 3550 °C, does not conduct and is extremely hard. Identify the structure type of each substance and justify each choice. [6 marks]",
+            question: "Here are data for four substances. Substance A: melts at 801 °C, conducts only when molten or dissolved. Substance B: melts at −182 °C, never conducts. Substance C: melts at 1083 °C, conducts as a solid and is malleable. Substance D: melts at 3550 °C, does not conduct and is extremely hard. Identify the structure type of each substance and justify each choice. [6 marks]",
             marks: 6,
             modelAnswer: "Substance A is ionic: it has a high melting point and conducts only when molten or dissolved, which happens when its ions become free to move. Substance B is simple molecular: its very low melting point shows only weak intermolecular forces are present, and it never conducts because it has no ions or delocalised electrons. Substance C is metallic: it has a high melting point, conducts as a solid (delocalised electrons), and is malleable (sliding layers of ions). Substance D is giant covalent: it has an extremely high melting point and is very hard (many strong covalent bonds in a rigid network) and does not conduct, fitting a structure such as diamond or silicon(IV) oxide.",
             markScheme: [
-              "A = ionic, because it conducts only when molten/aqueous (ions free to move) and has a high melting point",
-              "B = simple molecular, because of the very low melting point (weak intermolecular forces) and no conduction",
+              "A = ionic, because it conducts only when molten or dissolved (ions free to move)",
+              "B = simple molecular, because of its very low melting point (weak intermolecular forces) / it never conducts",
               "C = metallic, because it conducts as a solid and is malleable",
               "C justification: delocalised electrons / sliding layers of ions",
-              "D = giant covalent, because of the extremely high melting point and great hardness",
-              "D justification: many strong covalent bonds in a rigid network, no mobile charges → no conduction",
+              "D = giant covalent, because of its extremely high melting point / great hardness",
+              "D justification: many strong covalent bonds in a rigid network / no mobile charges, so no conduction",
             ],
             commonError: "Mixing up A and C: only the metal (C) conducts as a solid, whereas the ionic compound (A) conducts only when molten or dissolved.",
             difficulty: "challenge",
@@ -2297,12 +2283,12 @@ For melting/boiling point questions, always state **which forces must be overcom
             id: "chem-bonding-bq4-10",
             question: "Summarise how the type of structure determines whether a substance conducts electricity, covering ionic, simple molecular, giant covalent (including graphite) and metallic structures. [6 marks]",
             marks: 6,
-            modelAnswer: "Whether a substance conducts depends on whether it has charged particles that are free to move. Ionic compounds do not conduct as solids because their ions are fixed in the lattice, but they conduct when molten or dissolved because the ions then become free to move. Simple molecular substances never conduct, because they have no ions and no delocalised electrons — there are no mobile charge carriers. Most giant covalent structures (such as diamond and silicon(IV) oxide) do not conduct because all their outer electrons are held in fixed covalent bonds; the exception is graphite, which conducts because each carbon has one delocalised electron free to move through its layers. Metals conduct in both the solid and molten states because they have a sea of delocalised electrons that are always free to move.",
+            modelAnswer: "Whether a substance conducts depends on whether it has charged particles that are free to move. Ionic compounds do not conduct as solids because their ions are fixed in the lattice, but they conduct when molten or dissolved because the ions then become free to move. Simple molecular substances never conduct, because they have no ions and no delocalised electrons — there are no mobile charge carriers. Most giant covalent structures (such as diamond and silicon(IV) oxide) do not conduct because they have no ions and no delocalised electrons; the exception is graphite, which conducts because each carbon has one delocalised electron free to move through its layers. Metals conduct in both the solid and molten states because they have a sea of delocalised electrons that are always free to move.",
             markScheme: [
               "Conduction depends on charged particles free to move",
               "Ionic: no conduction as solid (fixed ions); conducts when molten/aqueous (ions free)",
               "Simple molecular: never conducts (no ions or delocalised electrons)",
-              "Most giant covalent: no conduction (electrons fixed in covalent bonds)",
+              "Most giant covalent: no conduction (no ions or delocalised electrons)",
               "Graphite is the exception: one delocalised electron per carbon conducts",
               "Metallic: conducts as solid and molten (delocalised electrons always free to move)",
             ],

@@ -130,7 +130,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Metals that react with cold water (K, Na, Ca) form a metal hydroxide and hydrogen gas, whereas metals reacting with steam (such as Mg, Zn, and Fe) form a metal oxide and hydrogen gas (e.g. `Mg + H₂O(g) → MgO + H₂`). Students frequently reverse these two products or write `Mg(OH)₂` for the reaction of magnesium with steam.",
+      "Metals that react with cold water (K, Na, Li, Ca) form a metal hydroxide and hydrogen gas, whereas metals reacting with steam (such as Mg, Zn, and Fe) form a metal oxide and hydrogen gas (e.g. `Mg + H₂O(g) → MgO + H₂`). Students frequently reverse these two products or write `Mg(OH)₂` for the reaction of magnesium with steam.",
     difficulty: "core",
     hints: [
       "Compare `2Na + 2H₂O(l) → 2NaOH + H₂` with `Mg + H₂O(g) → MgO + H₂`.",
@@ -193,7 +193,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Potassium, sodium, and calcium sit at the top of the reactivity series and react dangerously violently with dilute acids, releasing intense heat and rapid bursts of flammable hydrogen gas that can spray corrosive acid. A common misconception is confusing this safety exclusion with unreactivity or with aluminium's protective oxide coating.",
+      "Potassium and sodium sit at the top of the reactivity series and react dangerously violently with dilute acids, releasing intense heat and rapid bursts of flammable hydrogen gas that can spray corrosive acid. A common misconception is confusing this safety exclusion with unreactivity or with aluminium's protective oxide coating.",
     difficulty: "challenge",
     hints: [
       "Consider how violently potassium and sodium already react with cold water alone.",
@@ -952,7 +952,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Metals reacting with steam produce a metal oxide and hydrogen gas; since zinc forms `Zn²⁺` ions, zinc oxide is `ZnO`, giving the balanced equation `Zn(s) + H₂O(g) → ZnO(s) + H₂(g)`. A classic exam trap is writing the hydroxide `Zn(OH)₂` (which would only apply to cold-water reactions of K, Na, Ca) or writing an incorrect formula like `Zn₂O`.",
+          "Metals reacting with steam produce a metal oxide and hydrogen gas; since zinc forms `Zn²⁺` ions, zinc oxide is `ZnO`, giving the balanced equation `Zn(s) + H₂O(g) → ZnO(s) + H₂(g)`. A classic exam trap is writing the hydroxide `Zn(OH)₂` (hydroxides form in cold-water reactions, such as those of K, Na, Li and Ca) or writing an incorrect formula like `Zn₂O`.",
         difficulty: "core",
         hints: [
           "Recall the rule: metal + steam → metal oxide + hydrogen.",
@@ -1363,7 +1363,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Result (3) places X above hydrogen (ruling out copper); result (1) places X below calcium (ruling out calcium); result (4) shows zinc displaces X, placing X below zinc (ruling out magnesium). Iron lies between zinc and hydrogen (`Zn > Fe > H`), reacts with steam and gently with dilute HCl, and matches all four clues.",
         difficulty: "challenge",
         hints: [
-          "Use each clue to eliminate metals on the ladder: K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
+          "Use each clue to eliminate metals on the ladder: K, Na, Li, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au.",
           "Fizzes in dilute HCl means above H; displaced by zinc means below Zn.",
         ],
         strategy: "Bracket the unknown metal using upper and lower reactivity boundaries",

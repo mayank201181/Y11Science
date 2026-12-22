@@ -1081,7 +1081,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["2.4 N", "12 N", "120 N", "60 N"],
         answerIndex: 3,
         explanation:
-          "In Δt = 0.20 s, the gas gains downward momentum Δp = 0.050 × 240 = 12 kg m/s. The downward force exerted on the gas is F = Δp / Δt = 12 / 0.20 = 60 N, and by Newton's third law the gas exerts an equal upward thrust of 60 N on the rocket. Common traps are stopping at Δp = 12 N or multiplying by 0.20 s (2.4 N) instead of dividing.",
+          "In Δt = 0.20 s, the gas gains downward momentum Δp = 0.050 × 240 = 12 kg m/s. The downward force exerted on the gas is F = Δp / Δt = 12 / 0.20 = 60 N, and by Newton's third law the gas exerts an equal upward thrust of 60 N on the rocket. Common traps are stopping at Δp = 12 kg m/s (and calling it 12 N) or multiplying by 0.20 s (2.4 N) instead of dividing.",
         difficulty: "challenge",
         hints: [
           "Calculate the momentum given to the exhaust gas every 0.20 s: Δp = m × v.",

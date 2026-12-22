@@ -50,31 +50,7 @@ Notice the equation is perfectly balanced: 6 carbon atoms, 12 hydrogen atoms, an
       diagrams: [
         {
           caption: "The balanced photosynthesis equation — atom count check",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Balanced photosynthesis equation with atom counts">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Reactants box -->
-  <rect x="8" y="30" width="120" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="68" y="52" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="monospace">Reactants</text>
-  <text x="68" y="70" text-anchor="middle" font-size="12" fill="#eef0ff" font-family="monospace">6CO2</text>
-  <text x="68" y="86" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">6C  12O</text>
-  <text x="68" y="100" text-anchor="middle" font-size="12" fill="#eef0ff" font-family="monospace">6H2O</text>
-  <text x="68" y="116" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">12H  6O</text>
-  <!-- Arrow -->
-  <text x="152" y="82" text-anchor="middle" font-size="13" fill="#fbbf24" font-family="sans-serif">light</text>
-  <text x="152" y="96" text-anchor="middle" font-size="22" fill="#34d399">&#8594;</text>
-  <text x="152" y="116" text-anchor="middle" font-size="10" fill="#a78bfa" font-family="sans-serif">chlorophyll</text>
-  <!-- Products box -->
-  <rect x="192" y="30" width="120" height="80" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
-  <text x="252" y="52" text-anchor="middle" font-size="11" fill="#34d399" font-family="monospace">Products</text>
-  <text x="252" y="70" text-anchor="middle" font-size="10.5" fill="#eef0ff" font-family="monospace">C6H12O6</text>
-  <text x="252" y="86" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">6C  12H  6O</text>
-  <text x="252" y="100" text-anchor="middle" font-size="12" fill="#eef0ff" font-family="monospace">6O2</text>
-  <text x="252" y="116" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="monospace">12O</text>
-  <!-- Totals -->
-  <text x="68" y="148" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif">Total: 6C  12H  18O</text>
-  <text x="252" y="148" text-anchor="middle" font-size="10" fill="#fbbf24" font-family="sans-serif">Total: 6C  12H  18O</text>
-  <text x="160" y="182" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">Atoms balanced on both sides</text>
-</svg>`,
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Balanced equation for photosynthesis with the atoms counted on each side: 6 carbon, 12 hydrogen and 18 oxygen atoms on the left and on the right"><rect width="320" height="200" fill="#0f172a"/><rect x="8" y="18" width="120" height="108" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/><text x="68" y="33" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">Reactants</text><text x="68" y="53" text-anchor="middle" font-size="14" fill="#eef0ff" font-family="sans-serif">6CO₂</text><text x="68" y="67" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">6 C and 12 O</text><text x="68" y="83" text-anchor="middle" font-size="13" fill="#eef0ff" font-family="sans-serif">+</text><text x="68" y="101" text-anchor="middle" font-size="14" fill="#eef0ff" font-family="sans-serif">6H₂O</text><text x="68" y="115" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">12 H and 6 O</text><text x="68" y="146" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif">Total: 6 C, 12 H, 18 O</text><rect x="192" y="18" width="120" height="108" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/><text x="252" y="33" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">Products</text><text x="252" y="53" text-anchor="middle" font-size="14" fill="#eef0ff" font-family="sans-serif">C₆H₁₂O₆</text><text x="252" y="67" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">6 C, 12 H and 6 O</text><text x="252" y="83" text-anchor="middle" font-size="13" fill="#eef0ff" font-family="sans-serif">+</text><text x="252" y="101" text-anchor="middle" font-size="14" fill="#eef0ff" font-family="sans-serif">6O₂</text><text x="252" y="115" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">12 O</text><text x="252" y="146" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif">Total: 6 C, 12 H, 18 O</text><text x="160" y="65" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif">light</text><line x1="134" y1="73" x2="180" y2="73" stroke="#34d399" stroke-width="2"/><polygon points="179,68.5 188,73 179,77.5" fill="#34d399"/><text x="160" y="88" text-anchor="middle" font-size="10" fill="#a78bfa" font-family="sans-serif">chlorophyll</text><text x="160" y="178" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">Same number of each atom on both sides: balanced</text></svg>`,
         },
       ],
     },
@@ -126,7 +102,7 @@ Chlorophyll is a green pigment found in **chloroplasts**, which are most abundan
           "You would put most chloroplasts near the top surface (palisade layer), add internal air spaces (spongy layer) so CO₂ diffuses quickly, cover the top with a transparent waterproof cuticle to let light in while blocking evaporation, and put adjustable pores (stomata) mainly on the underside — away from the hottest sunlight — so gas exchange can be tuned to conditions. This is exactly what real leaves do.",
       },
       whyItWorks:
-        "Diffusion rate depends on concentration gradient and distance (Fick's law). Air spaces in the spongy mesophyll maintain a steep CO₂ gradient right next to every cell, reducing the diffusion distance. Palisade cells stacked vertically let light penetrate deeply before being absorbed. Every structural feature is a solution to a physical constraint.",
+        "Diffusion rate depends on concentration gradient and distance (Fick's law). Gases diffuse thousands of times faster through air than through water, so the air spaces in the spongy mesophyll carry CO₂ quickly to the surface of every cell and leave only a very short distance to cross inside it. Photosynthesis keeps using the CO₂ up, which keeps the gradient steep. Palisade cells stand upright, side by side, so light crosses few cell walls before it reaches their chloroplasts. Every structural feature is a solution to a physical constraint.",
       strategies: ["draw a diagram", "function follows structure"],
       keyPoints: [
         "Waxy cuticle: transparent and waterproof — lets light in, reduces water loss.",
@@ -138,65 +114,7 @@ Chlorophyll is a green pigment found in **chloroplasts**, which are most abundan
       diagrams: [
         {
           caption: "Cross-section of a dicotyledonous leaf — labelled layers",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Labelled cross-section of a leaf showing all major layers">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Waxy cuticle -->
-  <rect x="30" y="18" width="180" height="8" rx="2" fill="#fbbf24" opacity="0.85"/>
-  <text x="218" y="26" font-size="9" fill="#fbbf24" font-family="sans-serif">Waxy cuticle</text>
-  <!-- Upper epidermis -->
-  <rect x="30" y="26" width="180" height="12" rx="0" fill="#1e40af" opacity="0.7"/>
-  <text x="218" y="36" font-size="9" fill="#38bdf8" font-family="sans-serif">Upper epidermis</text>
-  <!-- Palisade mesophyll -->
-  <rect x="30" y="38" width="180" height="38" fill="#14532d" opacity="0.85"/>
-  <!-- palisade cell outlines -->
-  <line x1="50" y1="38" x2="50" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <line x1="70" y1="38" x2="70" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <line x1="90" y1="38" x2="90" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <line x1="110" y1="38" x2="110" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <line x1="130" y1="38" x2="130" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <line x1="150" y1="38" x2="150" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <line x1="170" y1="38" x2="170" y2="76" stroke="#34d399" stroke-width="0.7"/>
-  <!-- chloroplast dots -->
-  <circle cx="42" cy="50" r="3" fill="#34d399"/>
-  <circle cx="60" cy="55" r="3" fill="#34d399"/>
-  <circle cx="80" cy="48" r="3" fill="#34d399"/>
-  <circle cx="100" cy="57" r="3" fill="#34d399"/>
-  <circle cx="120" cy="50" r="3" fill="#34d399"/>
-  <circle cx="140" cy="55" r="3" fill="#34d399"/>
-  <circle cx="160" cy="48" r="3" fill="#34d399"/>
-  <text x="218" y="57" font-size="9" fill="#34d399" font-family="sans-serif">Palisade</text>
-  <text x="218" y="67" font-size="9" fill="#34d399" font-family="sans-serif">mesophyll</text>
-  <!-- Spongy mesophyll -->
-  <rect x="30" y="76" width="180" height="44" fill="#065f46" opacity="0.6"/>
-  <!-- air space ellipses -->
-  <ellipse cx="55" cy="90" rx="10" ry="7" fill="#0f172a" opacity="0.7"/>
-  <ellipse cx="90" cy="98" rx="12" ry="6" fill="#0f172a" opacity="0.7"/>
-  <ellipse cx="130" cy="87" rx="9" ry="5" fill="#0f172a" opacity="0.7"/>
-  <ellipse cx="165" cy="102" rx="11" ry="6" fill="#0f172a" opacity="0.7"/>
-  <text x="218" y="97" font-size="9" fill="#34d399" font-family="sans-serif">Spongy mesophyll</text>
-  <text x="218" y="107" font-size="9" fill="#b7bce0" font-family="sans-serif">(air spaces)</text>
-  <!-- Vascular bundle -->
-  <rect x="75" y="93" width="20" height="14" rx="2" fill="#a78bfa" opacity="0.8"/>
-  <text x="97" y="103" font-size="8" fill="#a78bfa" font-family="sans-serif">vein</text>
-  <!-- Lower epidermis -->
-  <rect x="30" y="120" width="180" height="12" fill="#1e40af" opacity="0.6"/>
-  <text x="218" y="130" font-size="9" fill="#38bdf8" font-family="sans-serif">Lower epidermis</text>
-  <!-- Stomata -->
-  <ellipse cx="60" cy="126" rx="7" ry="4" fill="#0f172a"/>
-  <ellipse cx="110" cy="126" rx="7" ry="4" fill="#0f172a"/>
-  <text x="218" y="144" font-size="9" fill="#fbbf24" font-family="sans-serif">Stomata +</text>
-  <text x="218" y="154" font-size="9" fill="#fbbf24" font-family="sans-serif">guard cells</text>
-  <!-- Light arrows -->
-  <line x1="8" y1="10" x2="8" y2="45" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr)"/>
-  <line x1="18" y1="10" x2="18" y2="45" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="2" y="8" font-size="8" fill="#fbbf24" font-family="sans-serif">light</text>
-  <defs>
-    <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L6,3 z" fill="#fbbf24"/>
-    </marker>
-  </defs>
-  <text x="160" y="185" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Leaf cross-section (not to scale)</text>
-</svg>`,
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Section through a leaf. From the top: waxy cuticle, upper epidermis with no chloroplasts, tightly packed palisade mesophyll cells with many chloroplasts, spongy mesophyll cells with air spaces and a vein of xylem and phloem, then the lower epidermis with a stoma between two guard cells"><rect width="320" height="200" fill="#0f172a"/><text x="12" y="11" font-size="9" fill="#fbbf24" font-family="sans-serif">light</text><line x1="60" y1="3" x2="60" y2="16" stroke="#fbbf24" stroke-width="1.5"/><polygon points="56.5,15 63.5,15 60,21.5" fill="#fbbf24"/><line x1="112" y1="3" x2="112" y2="16" stroke="#fbbf24" stroke-width="1.5"/><polygon points="108.5,15 115.5,15 112,21.5" fill="#fbbf24"/><line x1="164" y1="3" x2="164" y2="16" stroke="#fbbf24" stroke-width="1.5"/><polygon points="160.5,15 167.5,15 164,21.5" fill="#fbbf24"/><rect x="12" y="23" width="200" height="4" fill="#fbbf24"/><rect x="12" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="37" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="62" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="87" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="112" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="137" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="162" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="187" y="27" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="12.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="16.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="26.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="16.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="26.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="16.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="26.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="21.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="32.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="36.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="46.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="36.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="46.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="36.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="46.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="41.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="52.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="56.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="66.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="56.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="66.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="56.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="66.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="61.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="72.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="76.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="86.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="76.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="86.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="76.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="86.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="81.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="92.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="96.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="106.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="96.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="106.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="96.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="106.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="101.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="112.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="116.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="126.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="116.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="126.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="116.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="126.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="121.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="132.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="136.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="146.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="136.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="146.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="136.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="146.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="141.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="152.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="156.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="166.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="156.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="166.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="156.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="166.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="161.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="172.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="176.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="186.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="176.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="186.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="176.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="186.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="181.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><rect x="192.6" y="39.6" width="18.8" height="37.8" rx="4" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="196.6" cy="45.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="206.4" cy="48.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="196.6" cy="55.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="206.4" cy="57.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="196.6" cy="64.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="206.4" cy="67.1" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="201.5" cy="72.6" rx="2.1" ry="3" fill="#34d399"/><ellipse cx="24" cy="87" rx="11" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(10 24 87)"/><ellipse cx="18.5" cy="85.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="28.9" cy="89" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="49" cy="86.5" rx="12" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-8 49 86.5)"/><ellipse cx="43.0" cy="85.0" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="54.4" cy="88.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="76" cy="88" rx="11.5" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(12 76 88)"/><ellipse cx="70.2" cy="86.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="81.2" cy="90" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="102" cy="86.5" rx="11.5" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-10 102 86.5)"/><ellipse cx="96.2" cy="85.0" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="107.2" cy="88.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="128" cy="88" rx="11.5" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(8 128 88)"/><ellipse cx="122.2" cy="86.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="133.2" cy="90" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="155" cy="86.5" rx="12" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-6 155 86.5)"/><ellipse cx="149.0" cy="85.0" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="160.4" cy="88.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="202" cy="84.5" rx="8" ry="5.6" fill="#14532d" stroke="#86efac" stroke-width="0.8"/><ellipse cx="198.0" cy="83.0" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="205.6" cy="86.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="36" cy="105" rx="12" ry="8" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-14 36 105)"/><ellipse cx="30.0" cy="103.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="41.4" cy="107" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="64" cy="106" rx="12" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(8 64 106)"/><ellipse cx="58.0" cy="104.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="69.4" cy="108" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="91" cy="106" rx="11.5" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-8 91 106)"/><ellipse cx="85.2" cy="104.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="96.2" cy="108" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="118" cy="106" rx="11.5" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(10 118 106)"/><ellipse cx="112.2" cy="104.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="123.2" cy="108" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="151" cy="105.5" rx="10.5" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-8 151 105.5)"/><ellipse cx="145.8" cy="104.0" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="155.7" cy="107.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="23" cy="123" rx="10" ry="7.5" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(8 23 123)"/><ellipse cx="18.0" cy="121.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="27.5" cy="125" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="50" cy="124" rx="12" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-6 50 124)"/><ellipse cx="44.0" cy="122.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="55.4" cy="126" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="77" cy="124" rx="11" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(10 77 124)"/><ellipse cx="71.5" cy="122.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="82.0" cy="126" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="103" cy="124" rx="11.5" ry="7" fill="#14532d" stroke="#86efac" stroke-width="0.8" transform="rotate(-6 103 124)"/><ellipse cx="97.2" cy="122.5" rx="2.6" ry="1.9" fill="#34d399"/><ellipse cx="108.2" cy="126" rx="2.6" ry="1.9" fill="#34d399"/><circle cx="184" cy="107" r="15" fill="#334155" stroke="#eef0ff" stroke-width="0.8"/><circle cx="177" cy="101" r="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.6"/><circle cx="184" cy="98.5" r="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.6"/><circle cx="191" cy="101" r="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.6"/><circle cx="180.5" cy="105.5" r="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.6"/><circle cx="187.5" cy="105.5" r="3" fill="#0f172a" stroke="#a78bfa" stroke-width="1.6"/><circle cx="176" cy="112.5" r="2.1" fill="#fb7185"/><circle cx="181" cy="114.5" r="2.1" fill="#fb7185"/><circle cx="186.5" cy="114.5" r="2.1" fill="#fb7185"/><circle cx="192" cy="112.5" r="2.1" fill="#fb7185"/><circle cx="184" cy="118.5" r="2.1" fill="#fb7185"/><rect x="12" y="132" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="37" y="132" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="62" y="132" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="87" y="132" width="25" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="112" y="132" width="16" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="160" y="132" width="26" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><rect x="186" y="132" width="26" height="12" rx="2" fill="#1e3a5f" stroke="#38bdf8" stroke-width="0.8"/><path d="M128,132 L137,132 Q143,138 137,144 L128,144 Z" fill="#166534" stroke="#fbbf24" stroke-width="1"/><path d="M160,132 L151,132 Q145,138 151,144 L160,144 Z" fill="#166534" stroke="#fbbf24" stroke-width="1"/><ellipse cx="132" cy="136" rx="1.8" ry="1.3" fill="#34d399"/><ellipse cx="134" cy="140.5" rx="1.8" ry="1.3" fill="#34d399"/><ellipse cx="156" cy="136" rx="1.8" ry="1.3" fill="#34d399"/><ellipse cx="154" cy="140.5" rx="1.8" ry="1.3" fill="#34d399"/><polyline points="208,25 222,17" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="208" cy="25" r="1.1" fill="#eef0ff"/><text x="225" y="20" font-size="9.5" fill="#fbbf24" font-family="sans-serif">waxy cuticle</text><polyline points="206,33 222,33" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="206" cy="33" r="1.1" fill="#eef0ff"/><text x="225" y="36" font-size="9.5" fill="#38bdf8" font-family="sans-serif">upper epidermis</text><polyline points="207,58 222,50" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="207" cy="58" r="1.1" fill="#eef0ff"/><text x="225" y="53" font-size="9.5" fill="#34d399" font-family="sans-serif">palisade mesophyll</text><polyline points="206,84 222,67" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="206" cy="84" r="1.1" fill="#eef0ff"/><text x="225" y="70" font-size="9.5" fill="#34d399" font-family="sans-serif">spongy mesophyll</text><polyline points="192,101 222,85" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="192" cy="101" r="1.1" fill="#eef0ff"/><text x="225" y="88" font-size="9.5" fill="#a78bfa" font-family="sans-serif">xylem</text><polyline points="193.5,112.5 222,102" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="193.5" cy="112.5" r="1.1" fill="#eef0ff"/><text x="225" y="105" font-size="9.5" fill="#fb7185" font-family="sans-serif">phloem</text><polyline points="206,122 222,119" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="206" cy="122" r="1.1" fill="#eef0ff"/><text x="225" y="122" font-size="9.5" fill="#eef0ff" font-family="sans-serif">air space</text><polyline points="206,138 222,136" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="206" cy="138" r="1.1" fill="#eef0ff"/><text x="225" y="139" font-size="9.5" fill="#38bdf8" font-family="sans-serif">lower epidermis</text><polyline points="156.5,143 222,154" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="156.5" cy="143" r="1.1" fill="#eef0ff"/><text x="225" y="157" font-size="9.5" fill="#fbbf24" font-family="sans-serif">guard cell</text><polyline points="144,141 222,171" fill="none" stroke="#b7bce0" stroke-width="0.7"/><circle cx="144" cy="141" r="1.1" fill="#eef0ff"/><text x="225" y="174" font-size="9.5" fill="#eef0ff" font-family="sans-serif">stoma (pore)</text><text x="98" y="186" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Section through a leaf (not to scale)</text></svg>`,
         },
       ],
     },
@@ -210,88 +128,42 @@ Chlorophyll is a green pigment found in **chloroplasts**, which are most abundan
 
 **2. Carbon dioxide concentration** — CO₂ is a reactant. Increasing [CO₂] raises the rate until another factor limits. Commercial greenhouses often pump in extra CO₂ to boost crop yields.
 
-**3. Temperature** — photosynthesis involves enzyme-controlled reactions. Increasing temperature increases kinetic energy and collision rate, raising the reaction rate. Above the enzyme's optimum temperature (~35–40 °C for most plants), the enzyme's active site is denatured and the rate falls sharply.
+**3. Temperature** — photosynthesis involves enzyme-controlled reactions. Increasing temperature increases kinetic energy and collision rate, raising the reaction rate. Above the optimum temperature (about 35–40 °C in the graphs here, but lower for many plants from cooler climates), the enzymes are denatured: their active sites change shape, so the rate falls sharply.
 
 **Interpreting rate graphs:**
 - A rising section means the named factor is limiting — changing it changes the rate.
 - A plateau means a different factor has become limiting — increasing the named factor no longer helps.
-- Multiple plateau heights at different CO₂ levels confirm CO₂ is still limiting even when light is high.
+- If the plateau is higher when there is more CO₂, then CO₂ was the limiting factor on the lower plateau.
 
 **Light intensity and distance — the inverse-square law:** in practicals (such as counting oxygen bubbles from pondweed at different distances from a lamp), light intensity is *not* proportional to distance. It is proportional to **1/distance²**, so doubling the distance reduces the intensity to one quarter. Always describe such results in terms of *intensity*, not raw distance.
 
 **The temperature graph has a different shape from the light and CO₂ graphs.** Light intensity and CO₂ concentration each give a line that rises and then **levels off into a plateau**. Temperature instead gives a curve that rises to a **peak at the optimum** (about 35–40 °C) and then **falls sharply** as the enzymes denature — the active site changes shape and can no longer bind the substrate. This rise-then-fall shape is the tell-tale sign that a graph is plotting temperature.`,
       discovery: {
         problem:
-          "A student increases light intensity on a plant in a sealed container with a fixed amount of CO₂. She notices the rate of photosynthesis rises then levels off. She then doubles the CO₂ concentration. The rate rises again, then plateaus at a higher value. What does this tell her about limiting factors, and what should she vary next?",
+          "A student increases light intensity on a plant in a sealed container with a fixed amount of CO₂. She notices the rate of photosynthesis rises then levels off. She then doubles the CO₂ concentration and repeats the experiment. This time the rate levels off at a higher value. What does this tell her about limiting factors, and what should she vary next?",
         idea:
-          "When light alone was increased, CO₂ became the limiting factor (plateau). Doubling CO₂ removed that limitation — light was again limiting. The new, higher plateau means either light has become insufficient again or temperature is now limiting. She should next increase temperature (in small steps up to ~35 °C) to see if the rate rises further.",
+          "On the first plateau more light made no difference, so light was not limiting. Doubling the CO₂ raised the plateau, so CO₂ was the limiting factor there. On the new, higher plateau more light still makes no difference, so the limiting factor is now temperature, or CO₂ again. She should next increase temperature (in small steps up to ~35 °C), keeping light and CO₂ the same, to see if the rate rises further.",
       },
       whyItWorks:
-        "Think of photosynthesis as a factory assembly line: the output rate is set by the slowest step. Once you speed up one step, a different step becomes the bottleneck. This 'law of the minimum' (Liebig's law) applies to any multi-step process — the overall rate cannot exceed the rate of the slowest reaction.",
+        "Think of photosynthesis as a factory assembly line: the output rate is set by the slowest step. Once you speed up one step, a different step becomes the bottleneck. Farmers use the same idea, called Liebig's 'law of the minimum': growth is set by the nutrient in shortest supply, not by the total amount of nutrients.",
       strategies: ["identify the plateau", "change one variable at a time"],
       thinkDeeper:
-        "In the real world, all three factors vary simultaneously — a sunny afternoon in a greenhouse has high light, warm temperatures, and potentially lower CO₂ (already consumed). Plants sense day length and temperature to time their stomatal opening, trading water loss against CO₂ gain. This is why C4 plants (like maize) that have an extra CO₂-concentrating mechanism outperform C3 plants in hot, bright conditions.",
+        "In the real world, all three factors vary simultaneously — a sunny afternoon in a greenhouse has high light, warm temperatures, and potentially lower CO₂ (already consumed). Plants open and close their stomata in response to light, CO₂ level and water supply, trading water loss against CO₂ gain. This is why C4 plants (like maize) that have an extra CO₂-concentrating mechanism outperform C3 plants in hot, bright conditions.",
       keyPoints: [
         "Three main limiting factors: light intensity, CO₂ concentration, and temperature.",
         "A plateau on a rate graph means a different factor has become limiting.",
         "Increasing temperature increases rate up to the optimum; above this, enzymes denature.",
         "CO₂ is a reactant — higher [CO₂] raises the rate until light or temperature limits.",
-        "Only one factor can be limiting at a time; identify it from which variable is being changed.",
+        "The limiting factor is the one in shortest supply. To find it, change one factor at a time: if the rate changes, that factor is limiting; if the rate stays the same, a different factor is.",
       ],
       diagrams: [
         {
           caption: "Rate of photosynthesis vs light intensity — limiting factor graph",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph showing rate of photosynthesis against light intensity with two CO2 concentration curves and plateaus">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Axes -->
-  <line x1="40" y1="170" x2="290" y2="170" stroke="#b7bce0" stroke-width="1.5"/>
-  <line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="1.5"/>
-  <!-- Axis labels -->
-  <text x="165" y="190" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Light intensity</text>
-  <text x="12" y="100" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Rate of photosynthesis</text>
-  <!-- Curve A: low CO2 — rises then plateaus low -->
-  <path d="M40,160 Q90,130 130,80 L290,80" stroke="#38bdf8" stroke-width="2" fill="none"/>
-  <text x="212" y="73" font-size="10" fill="#38bdf8" font-family="sans-serif">low [CO2]</text>
-  <!-- Curve B: high CO2 — rises then plateaus higher -->
-  <path d="M40,160 Q100,120 155,50 L290,50" stroke="#34d399" stroke-width="2" fill="none"/>
-  <text x="212" y="43" font-size="10" fill="#34d399" font-family="sans-serif">high [CO2]</text>
-  <!-- Plateau annotation A -->
-  <line x1="130" y1="80" x2="130" y2="80" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="135" y="95" font-size="9" fill="#fbbf24" font-family="sans-serif">plateau: CO2</text>
-  <text x="135" y="105" font-size="9" fill="#fbbf24" font-family="sans-serif">now limiting</text>
-  <!-- Plateau annotation B -->
-  <text x="160" y="62" font-size="9" fill="#fb7185" font-family="sans-serif">plateau: temp</text>
-  <text x="160" y="72" font-size="9" fill="#fb7185" font-family="sans-serif">now limiting</text>
-  <!-- Arrow on rising section -->
-  <text x="55" y="145" font-size="9" fill="#fbbf24" font-family="sans-serif">light</text>
-  <text x="52" y="155" font-size="9" fill="#fbbf24" font-family="sans-serif">limiting</text>
-  <text x="280" y="185" font-size="9" fill="#b7bce0" font-family="sans-serif" text-anchor="end">--></text>
-</svg>`,
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of rate of photosynthesis against light intensity at a low and a high carbon dioxide concentration. Both lines start at zero and rise together, then level off; the low carbon dioxide line levels off at a lower rate"><rect width="320" height="200" fill="#0f172a"/><line x1="44" y1="166" x2="302" y2="166" stroke="#b7bce0" stroke-width="1.5"/><line x1="44" y1="166" x2="44" y2="18" stroke="#b7bce0" stroke-width="1.5"/><path d="M44,166 L136,74 C150,60 164,50 190,50 L298,50" stroke="#34d399" stroke-width="3.4" fill="none"/><path d="M44,166 L84,126 C98,112 110,104 134,104 L298,104" stroke="#38bdf8" stroke-width="1.8" fill="none"/><text x="296" y="42" text-anchor="end" font-size="10" fill="#34d399" font-family="sans-serif">high CO₂ concentration</text><text x="296" y="97" text-anchor="end" font-size="10" fill="#38bdf8" font-family="sans-serif">low CO₂ concentration</text><text x="296" y="64" text-anchor="end" font-size="9" fill="#fb7185" font-family="sans-serif">plateau: another factor limits,</text><text x="296" y="75" text-anchor="end" font-size="9" fill="#fb7185" font-family="sans-serif">such as temperature</text><text x="296" y="118" text-anchor="end" font-size="9" fill="#fbbf24" font-family="sans-serif">plateau: CO₂ is limiting</text><text x="88" y="148" font-size="9" fill="#fbbf24" font-family="sans-serif">slope: light is limiting</text><text x="40" y="176" text-anchor="end" font-size="9" fill="#b7bce0" font-family="sans-serif">0</text><text x="173" y="184" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Light intensity</text><text x="24" y="92" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,24,92)">Rate of photosynthesis</text></svg>`,
         },
         {
           caption: "Rate of photosynthesis vs temperature — rises to an optimum, then falls as enzymes denature",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph showing rate of photosynthesis rising to an optimum temperature then falling sharply as enzymes denature">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Axes -->
-  <line x1="40" y1="170" x2="290" y2="170" stroke="#b7bce0" stroke-width="1.5"/>
-  <line x1="40" y1="170" x2="40" y2="20" stroke="#b7bce0" stroke-width="1.5"/>
-  <!-- Axis labels -->
-  <text x="165" y="190" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Temperature / °C</text>
-  <text x="12" y="100" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,100)">Rate of photosynthesis</text>
-  <!-- Curve: rise to optimum then sharp fall -->
-  <path d="M40,165 Q110,150 170,55 Q185,40 200,45 Q215,52 245,160" stroke="#34d399" stroke-width="2" fill="none"/>
-  <!-- optimum marker -->
-  <line x1="190" y1="42" x2="190" y2="170" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="190" y="184" text-anchor="middle" font-size="9" fill="#fbbf24" font-family="sans-serif">optimum ~35-40</text>
-  <!-- rising-section label -->
-  <text x="78" y="120" font-size="9" fill="#38bdf8" font-family="sans-serif">rate rises:</text>
-  <text x="70" y="131" font-size="9" fill="#38bdf8" font-family="sans-serif">more kinetic</text>
-  <text x="70" y="142" font-size="9" fill="#38bdf8" font-family="sans-serif">energy</text>
-  <!-- falling-section label -->
-  <text x="226" y="95" font-size="9" fill="#fb7185" font-family="sans-serif">rate falls:</text>
-  <text x="222" y="106" font-size="9" fill="#fb7185" font-family="sans-serif">enzymes</text>
-  <text x="222" y="117" font-size="9" fill="#fb7185" font-family="sans-serif">denatured</text>
-</svg>`,
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Graph of rate of photosynthesis against temperature. The rate rises to a peak at an optimum of about 35 to 40 degrees Celsius, then falls steeply as enzymes denature"><rect width="320" height="200" fill="#0f172a"/><line x1="44" y1="158" x2="302" y2="158" stroke="#b7bce0" stroke-width="1.5"/><line x1="44" y1="158" x2="44" y2="18" stroke="#b7bce0" stroke-width="1.5"/><line x1="44.0" y1="158" x2="44.0" y2="162" stroke="#b7bce0" stroke-width="1"/><text x="44.0" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">0</text><line x1="92.0" y1="158" x2="92.0" y2="162" stroke="#b7bce0" stroke-width="1"/><text x="92.0" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">10</text><line x1="140.0" y1="158" x2="140.0" y2="162" stroke="#b7bce0" stroke-width="1"/><text x="140.0" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">20</text><line x1="188.0" y1="158" x2="188.0" y2="162" stroke="#b7bce0" stroke-width="1"/><text x="188.0" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">30</text><line x1="236.0" y1="158" x2="236.0" y2="162" stroke="#b7bce0" stroke-width="1"/><text x="236.0" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">40</text><line x1="284.0" y1="158" x2="284.0" y2="162" stroke="#b7bce0" stroke-width="1"/><text x="284.0" y="172" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">50</text><line x1="221.6" y1="43" x2="221.6" y2="158" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,3"/><path d="M44,147 C100,139 150,110 188,68 C203,51 211,42 221.6,42 C237,42 246,70 256,104 C263,128 270,150 282,156" stroke="#34d399" stroke-width="2.2" fill="none"/><text x="221.6" y="32" text-anchor="middle" font-size="9.5" fill="#fbbf24" font-family="sans-serif">optimum, about 35–40 °C</text><text x="54" y="72" font-size="9" fill="#38bdf8" font-family="sans-serif">rate rises: more kinetic</text><text x="54" y="83" font-size="9" fill="#38bdf8" font-family="sans-serif">energy, so more frequent</text><text x="54" y="94" font-size="9" fill="#38bdf8" font-family="sans-serif">successful collisions</text><text x="262" y="84" font-size="9" fill="#fb7185" font-family="sans-serif">rate falls:</text><text x="262" y="95" font-size="9" fill="#fb7185" font-family="sans-serif">enzymes</text><text x="262" y="106" font-size="9" fill="#fb7185" font-family="sans-serif">denature</text><text x="173" y="187" text-anchor="middle" font-size="11" fill="#b7bce0" font-family="sans-serif">Temperature (°C)</text><text x="24" y="88" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,24,88)">Rate of photosynthesis</text></svg>`,
         },
       ],
     },
@@ -301,7 +173,7 @@ Chlorophyll is a green pigment found in **chloroplasts**, which are most abundan
       heading: "Experiments: Testing for Starch and Controlled Investigations",
       body: `**Starch test on a leaf (standard method):**
 
-1. **Destarch** the plant — keep it in the dark for 24–48 hours so existing starch is used up.
+1. **Destarch** the plant — keep it in the dark for 24–48 hours so existing starch is used up. Then set up the condition being tested and leave the plant in bright light for several hours.
 2. Pick the leaf and **kill** it by dipping briefly in boiling water (stops enzyme activity, softens the cell walls).
 3. **Decolourise** the leaf by placing it in hot ethanol — this removes the green chlorophyll so the iodine colour change can be seen clearly. (Ethanol is heated in a water bath — never directly over a flame as ethanol is flammable.)
 4. Rinse the leaf in cold water to soften it.
@@ -325,7 +197,7 @@ Chlorophyll is a green pigment found in **chloroplasts**, which are most abundan
       ],
       strategies: ["control variables", "use positive and negative controls"],
       whyItWorks:
-        "Iodine (I₂/KI solution) molecules fit into the helical coils of the starch polymer, forming a charge-transfer complex that absorbs visible light in the orange region — making the solution appear blue-black. Glucose and sucrose lack this helical structure and do not turn iodine blue-black. This is why we test for starch (the stored form) rather than glucose directly in leaf investigations.",
+        "Iodine (I₂/KI solution) molecules fit into the helical coils of the starch polymer, forming a charge-transfer complex that absorbs visible light in the orange region — making the solution appear blue-black. Glucose and sucrose lack this helical structure and do not turn iodine blue-black. We test for starch rather than glucose because a leaf soon uses its glucose or turns it into starch, so starch is the product that builds up in the leaf.",
     },
 
     // ── Section 6 ──────────────────────────────────────────────────────────
@@ -340,11 +212,11 @@ Chlorophyll is a green pigment found in **chloroplasts**, which are most abundan
 
 **Magnesium ions (Mg²⁺):**
 - Needed to make **chlorophyll** (magnesium is the central atom of the chlorophyll molecule).
-- **Deficiency symptom:** **yellowing of leaves** (chlorosis), because without chlorophyll the leaf cannot photosynthesise efficiently.
+- **Deficiency symptom:** **yellowing of leaves** (chlorosis), because the green chlorophyll cannot be made; the leaf then absorbs less light and photosynthesises less.
 
 **Distinguishing the two deficiencies:**
-- Magnesium deficiency causes yellowing that tends to start in older leaves and spreads uniformly.
-- Nitrate deficiency causes yellowing and also small, pale, stunted plants.
+- Magnesium deficiency causes yellowing between the veins (the veins stay green), starting in the older leaves.
+- Nitrate deficiency turns the older leaves yellow all over, and also gives small, pale, stunted plants.
 - In an exam, "yellow leaves + stunted growth" → nitrate deficiency; "yellow leaves alone" → possibly magnesium.
 
 Both ions are absorbed from soil solution by active transport — an energy-requiring process against the concentration gradient.`,
@@ -358,37 +230,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
       diagrams: [
         {
           caption: "Mineral ion deficiency symptoms compared",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Comparison of nitrate and magnesium deficiency symptoms in plants">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- Nitrate deficient plant (left) -->
-  <text x="80" y="18" text-anchor="middle" font-size="11" fill="#fb7185" font-family="sans-serif">NO3- deficient</text>
-  <!-- stem -->
-  <rect x="77" y="120" width="6" height="50" rx="2" fill="#4ade80" opacity="0.5"/>
-  <!-- small yellow leaves -->
-  <ellipse cx="68" cy="110" rx="14" ry="8" fill="#ca8a04" opacity="0.85"/>
-  <ellipse cx="92" cy="100" rx="12" ry="7" fill="#ca8a04" opacity="0.85"/>
-  <ellipse cx="63" cy="92" rx="10" ry="6" fill="#ca8a04" opacity="0.85"/>
-  <text x="80" y="180" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Stunted + yellow</text>
-  <text x="80" y="190" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">older leaves</text>
-  <!-- Magnesium deficient plant (right) -->
-  <text x="240" y="18" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif">Mg2+ deficient</text>
-  <!-- stem -->
-  <rect x="237" y="100" width="6" height="70" rx="2" fill="#4ade80" opacity="0.8"/>
-  <!-- taller plant, yellow older leaves, some green younger -->
-  <ellipse cx="222" cy="90" rx="16" ry="9" fill="#ca8a04" opacity="0.85"/>
-  <ellipse cx="254" cy="80" rx="16" ry="9" fill="#ca8a04" opacity="0.85"/>
-  <ellipse cx="222" cy="68" rx="15" ry="8" fill="#16a34a" opacity="0.8"/>
-  <ellipse cx="255" cy="60" rx="14" ry="8" fill="#16a34a" opacity="0.8"/>
-  <text x="240" y="180" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Normal height</text>
-  <text x="240" y="190" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Yellow older leaves</text>
-  <!-- divider -->
-  <line x1="160" y1="15" x2="160" y2="195" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/>
-  <!-- legend -->
-  <rect x="8" y="145" width="12" height="8" fill="#ca8a04"/>
-  <text x="22" y="153" font-size="9" fill="#b7bce0" font-family="sans-serif">chlorotic (yellow)</text>
-  <rect x="8" y="157" width="12" height="8" fill="#16a34a"/>
-  <text x="22" y="165" font-size="9" fill="#b7bce0" font-family="sans-serif">healthy green</text>
-</svg>`,
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Three plants. With all minerals the plant is tall and green. Without nitrate ions it is stunted, its older lower leaves are yellow all over and its young leaves are pale. Without magnesium ions it is near normal height and its older lower leaves are yellow between green veins"><rect width="320" height="200" fill="#0f172a"/><path d="M54,145 L54,40" stroke="#4ade80" stroke-width="3" fill="none"/><g transform="rotate(20 54 128)"><ellipse cx="39" cy="128" rx="15" ry="7" fill="#16a34a"/></g><g transform="rotate(-20 54 120)"><ellipse cx="69" cy="120" rx="15" ry="7" fill="#16a34a"/></g><g transform="rotate(20 54 98)"><ellipse cx="40" cy="98" rx="14" ry="6.5" fill="#16a34a"/></g><g transform="rotate(-20 54 90)"><ellipse cx="68" cy="90" rx="14" ry="6.5" fill="#16a34a"/></g><g transform="rotate(20 54 68)"><ellipse cx="42" cy="68" rx="12" ry="5.5" fill="#16a34a"/></g><g transform="rotate(-20 54 60)"><ellipse cx="66" cy="60" rx="12" ry="5.5" fill="#16a34a"/></g><g transform="rotate(45 54 42)"><ellipse cx="46" cy="42" rx="8" ry="4" fill="#16a34a"/></g><g transform="rotate(-45 54 42)"><ellipse cx="62" cy="42" rx="8" ry="4" fill="#16a34a"/></g><path d="M160,145 L160,96" stroke="#4ade80" stroke-width="3" fill="none"/><g transform="rotate(20 160 134)"><ellipse cx="149" cy="134" rx="11" ry="5" fill="#eab308"/></g><g transform="rotate(-20 160 128)"><ellipse cx="171" cy="128" rx="11" ry="5" fill="#eab308"/></g><g transform="rotate(20 160 115)"><ellipse cx="151" cy="115" rx="9" ry="4" fill="#86c57a"/></g><g transform="rotate(-20 160 110)"><ellipse cx="169" cy="110" rx="9" ry="4" fill="#86c57a"/></g><g transform="rotate(45 160 97)"><ellipse cx="154" cy="97" rx="6" ry="3" fill="#86c57a"/></g><g transform="rotate(-45 160 97)"><ellipse cx="166" cy="97" rx="6" ry="3" fill="#86c57a"/></g><path d="M266,145 L266,48" stroke="#4ade80" stroke-width="3" fill="none"/><g transform="rotate(20 266 128)"><ellipse cx="251" cy="128" rx="15" ry="7" fill="#eab308"/><line x1="266" y1="128" x2="237.5" y2="128" stroke="#15803d" stroke-width="1.3"/><line x1="257.8" y1="128" x2="253.8" y2="123.0" stroke="#15803d" stroke-width="1"/><line x1="257.8" y1="128" x2="253.8" y2="133.0" stroke="#15803d" stroke-width="1"/><line x1="251.0" y1="128" x2="247.0" y2="123.0" stroke="#15803d" stroke-width="1"/><line x1="251.0" y1="128" x2="247.0" y2="133.0" stroke="#15803d" stroke-width="1"/><line x1="245.0" y1="128" x2="241.0" y2="123.0" stroke="#15803d" stroke-width="1"/><line x1="245.0" y1="128" x2="241.0" y2="133.0" stroke="#15803d" stroke-width="1"/></g><g transform="rotate(-20 266 120)"><ellipse cx="281" cy="120" rx="15" ry="7" fill="#eab308"/><line x1="266" y1="120" x2="294.5" y2="120" stroke="#15803d" stroke-width="1.3"/><line x1="274.2" y1="120" x2="278.2" y2="115.0" stroke="#15803d" stroke-width="1"/><line x1="274.2" y1="120" x2="278.2" y2="125.0" stroke="#15803d" stroke-width="1"/><line x1="281.0" y1="120" x2="285.0" y2="115.0" stroke="#15803d" stroke-width="1"/><line x1="281.0" y1="120" x2="285.0" y2="125.0" stroke="#15803d" stroke-width="1"/><line x1="287.0" y1="120" x2="291.0" y2="115.0" stroke="#15803d" stroke-width="1"/><line x1="287.0" y1="120" x2="291.0" y2="125.0" stroke="#15803d" stroke-width="1"/></g><g transform="rotate(20 266 99)"><ellipse cx="252" cy="99" rx="14" ry="6.5" fill="#eab308"/><line x1="266" y1="99" x2="239.5" y2="99" stroke="#15803d" stroke-width="1.3"/><line x1="258.3" y1="99" x2="254.3" y2="94.3" stroke="#15803d" stroke-width="1"/><line x1="258.3" y1="99" x2="254.3" y2="103.7" stroke="#15803d" stroke-width="1"/><line x1="252.0" y1="99" x2="248.0" y2="94.3" stroke="#15803d" stroke-width="1"/><line x1="252.0" y1="99" x2="248.0" y2="103.7" stroke="#15803d" stroke-width="1"/><line x1="246.4" y1="99" x2="242.4" y2="94.3" stroke="#15803d" stroke-width="1"/><line x1="246.4" y1="99" x2="242.4" y2="103.7" stroke="#15803d" stroke-width="1"/></g><g transform="rotate(-20 266 91)"><ellipse cx="280" cy="91" rx="14" ry="6.5" fill="#eab308"/><line x1="266" y1="91" x2="292.5" y2="91" stroke="#15803d" stroke-width="1.3"/><line x1="273.7" y1="91" x2="277.7" y2="86.3" stroke="#15803d" stroke-width="1"/><line x1="273.7" y1="91" x2="277.7" y2="95.7" stroke="#15803d" stroke-width="1"/><line x1="280.0" y1="91" x2="284.0" y2="86.3" stroke="#15803d" stroke-width="1"/><line x1="280.0" y1="91" x2="284.0" y2="95.7" stroke="#15803d" stroke-width="1"/><line x1="285.6" y1="91" x2="289.6" y2="86.3" stroke="#15803d" stroke-width="1"/><line x1="285.6" y1="91" x2="289.6" y2="95.7" stroke="#15803d" stroke-width="1"/></g><g transform="rotate(20 266 71)"><ellipse cx="254" cy="71" rx="12" ry="5.5" fill="#16a34a"/></g><g transform="rotate(-20 266 63)"><ellipse cx="278" cy="63" rx="12" ry="5.5" fill="#16a34a"/></g><g transform="rotate(45 266 49)"><ellipse cx="258" cy="49" rx="8" ry="4" fill="#16a34a"/></g><g transform="rotate(-45 266 49)"><ellipse cx="274" cy="49" rx="8" ry="4" fill="#16a34a"/></g><line x1="8" y1="146" x2="312" y2="146" stroke="#a16207" stroke-width="2"/><line x1="107" y1="8" x2="107" y2="194" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/><line x1="213" y1="8" x2="213" y2="194" stroke="#334155" stroke-width="1" stroke-dasharray="4,3"/><text x="54" y="15" text-anchor="middle" font-size="9.5" fill="#34d399" font-family="sans-serif">all minerals</text><text x="160" y="15" text-anchor="middle" font-size="9.5" fill="#fb7185" font-family="sans-serif">no nitrate (NO₃⁻)</text><text x="266" y="15" text-anchor="middle" font-size="9.5" fill="#fbbf24" font-family="sans-serif">no magnesium (Mg²⁺)</text><text x="54" y="161" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">normal height</text><text x="54" y="173" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">green leaves</text><text x="160" y="161" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">stunted (small)</text><text x="160" y="173" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">older leaves yellow</text><text x="160" y="185" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">all over</text><text x="266" y="161" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">near-normal height</text><text x="266" y="173" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">older leaves yellow</text><text x="266" y="185" text-anchor="middle" font-size="9.5" fill="#eef0ff" font-family="sans-serif">between the veins</text></svg>`,
         },
       ],
     },
@@ -449,7 +291,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
       },
       {
         front: "Describe the starch test procedure for a leaf.",
-        back: "1) Destarch (darkness 24–48 h). 2) Kill in boiling water. 3) Decolourise in hot ethanol (water bath). 4) Rinse in water. 5) Apply iodine — blue-black = starch present.",
+        back: "1) Destarch (darkness 24–48 h), then give the plant several hours of bright light. 2) Kill in boiling water. 3) Decolourise in hot ethanol (water bath). 4) Rinse in water. 5) Apply iodine — blue-black = starch present.",
       },
       {
         front: "Why is ethanol heated in a water bath, not directly over a flame?",
@@ -553,7 +395,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
         ],
         answerIndex: 1,
         explanation:
-          "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ is correctly balanced: 6C, 12H, and 18O on each side. ‘CO₂ + H₂O → C₆H₁₂O₆ + O₂’ is unbalanced. ‘6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂’ uses 12H₂O which would give 12H₂ worth of hydrogen (i.e. 24H), but glucose only has 12H — so that equation is unbalanced. ‘6CO₂ + 6H₂O → C₆H₁₂O₆ + 12O₂’ has 12O₂ on the right giving 24 extra oxygens, which is unbalanced.",
+          "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ is correctly balanced: 6C, 12H, and 18O on each side. ‘CO₂ + H₂O → C₆H₁₂O₆ + O₂’ is unbalanced. ‘6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂’ uses 12H₂O which would give 12H₂ worth of hydrogen (i.e. 24H), but glucose only has 12H — so that equation is unbalanced. ‘6CO₂ + 6H₂O → C₆H₁₂O₆ + 12O₂’ has 30 O on the right (6 in C₆H₁₂O₆ and 24 in 12O₂) but only 18 O on the left, so it is unbalanced.",
         guideRef: "The Photosynthesis Equation",
         difficulty: "warmup",
       },
@@ -606,7 +448,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
         ],
         answerIndex: 2,
         explanation:
-          "Chlorophyll is required for photosynthesis. The white areas of a variegated leaf lack chlorophyll (they contain no functional chloroplasts) and cannot photosynthesize, so no starch is made there. Only the green areas, which contain chlorophyll, produce starch and turn blue-black with iodine.",
+          "Chlorophyll is required for photosynthesis. The white areas of a variegated leaf lack chlorophyll (they contain no functional chloroplasts) and cannot photosynthesise, so no starch is made there. Only the green areas, which contain chlorophyll, produce starch and turn blue-black with iodine.",
         guideRef: "Experiments: Testing for Starch and Controlled Investigations",
         difficulty: "warmup",
       },
@@ -683,7 +525,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
       {
         id: "bio-plant-nutrition-qa-q02",
         question:
-          "A student investigates the effect of light intensity on the rate of photosynthesis using an aquatic plant (Elodea). She counts the number of oxygen bubbles produced per minute at different distances from a lamp. Her results are: 80 cm = 10 bubbles/min; 40 cm = 22 bubbles/min; 20 cm = 40 bubbles/min; 10 cm = 40 bubbles/min.\n\n(a) State the relationship between light intensity and rate of photosynthesis shown in the first three results. [1]\n(b) Explain why the rate does not increase between 20 cm and 10 cm distance. [2]\n(c) Suggest TWO changes to the investigation that would allow the student to determine whether CO₂ concentration is the limiting factor at 10 cm distance. [2]",
+          "A student investigates the effect of light intensity on the rate of photosynthesis using an aquatic plant (Elodea). She counts the number of oxygen bubbles produced per minute at different distances from a lamp. Her results are: 80 cm = 10 bubbles/min; 40 cm = 22 bubbles/min; 20 cm = 40 bubbles/min; 10 cm = 40 bubbles/min.\n\n(a) State the relationship between light intensity and rate of photosynthesis shown in the first three results. [1]\n(b) Explain why the rate does not increase between 20 cm and 10 cm distance. [2]\n(c) Describe how the student could extend the investigation to find out whether CO₂ concentration is the limiting factor at 10 cm distance. [2]",
         marks: 5,
         modelAnswer:
           "(a) As light intensity increases (lamp moves closer), the rate of photosynthesis increases / there is a positive correlation between light intensity and rate of photosynthesis.\n\n(b) At 20 cm and 10 cm, the rate is the same (40 bubbles/min). The plant has reached a plateau: light intensity is no longer the limiting factor. Another factor — most likely CO₂ concentration or temperature — is now limiting the rate. Increasing light further has no effect.\n\n(c) 1. Add sodium hydrogencarbonate solution to the water surrounding the plant to increase the CO₂ concentration available to it. If the rate then increases at 10 cm, CO₂ was the limiting factor. 2. Keep the lamp at 10 cm distance (fixed light intensity) and compare bubble rates at different concentrations of sodium hydrogencarbonate — if rate rises with higher CO₂, this confirms CO₂ was limiting.",
@@ -723,17 +565,17 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
           "Compare the deficiency symptoms and causes of nitrate ion deficiency and magnesium ion deficiency in plants. [6]",
         marks: 6,
         modelAnswer:
-          "Both nitrate and magnesium ion deficiency cause yellowing (chlorosis) of leaves, but for different reasons and with different additional symptoms.\n\nNitrate ions (NO₃⁻) are needed to provide nitrogen for the synthesis of amino acids, which are assembled into proteins. Without nitrate, the plant cannot make enough protein for growth and enzyme production. Symptoms: yellowing of older leaves (nitrogen is mobilised to younger growing tissue) and stunted growth — the plant remains small because cell division and growth require proteins.\n\nMagnesium ions (Mg²⁺) are the central atom of the chlorophyll molecule. Without magnesium, chlorophyll cannot be synthesised. Symptoms: yellowing (chlorosis) of leaves, typically starting in older leaves. Unlike nitrate deficiency, growth may be less severely stunted because proteins can still be made (nitrogen from other sources may be available), but the plant cannot photosynthesize efficiently.\n\nKey distinction: nitrate deficiency causes both yellowing AND stunted growth; magnesium deficiency primarily causes yellowing. Both ions are absorbed by active transport from soil solution.",
+          "Both nitrate and magnesium ion deficiency cause yellowing (chlorosis) of leaves, but for different reasons and with different additional symptoms.\n\nNitrate ions (NO₃⁻) are needed to provide nitrogen for the synthesis of amino acids, which are assembled into proteins. Without nitrate, the plant cannot make enough protein for growth and enzyme production. Symptoms: yellowing of older leaves (nitrogen is mobilised to younger growing tissue) and stunted growth — the plant remains small because cell division and growth require proteins.\n\nMagnesium ions (Mg²⁺) are the central atom of the chlorophyll molecule. Without magnesium, chlorophyll cannot be synthesised. Symptoms: yellowing (chlorosis) of leaves, typically starting in older leaves. Unlike nitrate deficiency, growth may be less severely stunted because proteins can still be made (the plant is still absorbing nitrate), but with less chlorophyll it absorbs less light, so it photosynthesises less and makes less glucose.\n\nKey distinction: nitrate deficiency causes both yellowing AND stunted growth; magnesium deficiency primarily causes yellowing. Both ions are absorbed by active transport from soil solution.",
         markScheme: [
           "nitrate ions needed for amino acid / protein synthesis",
           "nitrate deficiency: stunted growth / small plant",
           "nitrate deficiency: yellowing / chlorosis of older leaves",
           "magnesium ions needed to make chlorophyll",
           "magnesium deficiency: yellowing / chlorosis of leaves",
-          "both ions absorbed by active transport from soil",
+          "comparison or consequence: growth is stunted much less without magnesium than without nitrate / less chlorophyll means less photosynthesis",
         ],
         commonError:
-          "Many students confuse the two deficiencies. Remember: No₃⁻ → No proteins → No growth (stunted). Mg²⁺ → No chlorophyll → No green colour (yellow).",
+          "Many students confuse the two deficiencies. Remember: no NO₃⁻ → no proteins → no growth (stunted). No Mg²⁺ → no chlorophyll → no green colour (yellow).",
         guideRef: "Mineral Nutrition: Nitrate and Magnesium Ions",
         difficulty: "core",
         hints: [
@@ -854,14 +696,14 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             question:
               "Why is starch, rather than glucose, used as the storage carbohydrate in plant cells?",
             options: [
-              "Starch contains more energy per molecule than glucose",
+              "Starch molecules are smaller than glucose molecules, so they pack more tightly",
               "Starch is insoluble, so it does not affect the water potential of the cell",
               "Starch can be transported in the phloem more easily than glucose",
               "Starch is the form that is used directly in respiration",
             ],
             answerIndex: 1,
             explanation:
-              "Starch is insoluble and osmotically inactive, so storing it does not draw water into the cell by osmosis or change its water potential. Glucose is soluble and would affect osmosis. Sucrose, not starch, is the transport sugar; glucose is the form used in respiration.",
+              "Starch is insoluble and osmotically inactive, so storing it does not draw water into the cell by osmosis or change its water potential. Glucose is soluble and would affect osmosis. Starch molecules are far bigger than glucose molecules, not smaller. Sucrose, not starch, is the transport sugar; glucose is the form used in respiration.",
             difficulty: "core",
             hints: [
               "Think about what dissolved glucose would do to the cell's water balance.",
@@ -1622,12 +1464,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             marks: 4,
             modelAnswer:
               "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.\nCarbon: left has 6 C (from 6CO₂); right has 6 C (in C₆H₁₂O₆) — balanced.\nHydrogen: left has 12 H (from 6H₂O); right has 12 H (in C₆H₁₂O₆) — balanced.",
-            markScheme: [
-              "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (fully correct and balanced)",
-              "carbon: 6 on left (6CO₂) and 6 on right (glucose)",
-              "hydrogen: 12 on left (6H₂O) and 12 on right (glucose)",
-              "states atoms are conserved / equal on both sides",
-            ],
+            markScheme: ["all four formulae correct, with C₆H₁₂O₆ on the right","correctly balanced: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂","carbon: 6 on left (6CO₂) and 6 on right (glucose)","hydrogen: 12 on left (6H₂O) and 12 on right (glucose)"],
             commonError:
               "Forgetting the coefficient 6 in front of CO₂, H₂O and O₂, or writing C₆H₁₂O₆ with the wrong subscripts.",
             difficulty: "core",
@@ -1677,12 +1514,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             marks: 4,
             modelAnswer:
               "1. Respiration — glucose is broken down to release energy for cell processes. 2. Converted to starch — an insoluble store that does not affect osmosis. 3. Converted to cellulose — to build cell walls for growth and support. 4. Converted to sucrose — a soluble sugar transported in the phloem to other parts of the plant. (Also accept: combined with nitrate to make amino acids/proteins; converted to fats/oils for storage in seeds.)",
-            markScheme: [
-              "respiration / released energy",
-              "starch for storage (insoluble)",
-              "cellulose for cell walls",
-              "sucrose for transport in phloem / amino acids with nitrate / fats and oils for storage",
-            ],
+            markScheme: ["respiration, to release energy","starch, an insoluble store","cellulose, for cell walls","sucrose, for transport in the phloem","combined with nitrate to make amino acids / proteins","fats and oils, stored in seeds"],
             commonError:
               "Giving 'making oxygen' or 'absorbed by roots' — oxygen is a by-product and glucose is not absorbed from soil.",
             difficulty: "core",
@@ -1780,7 +1612,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "Where does the oxygen gas released in photosynthesis come from?",
               "Water is split during the reaction.",
               "Track the labelled atoms from water to a product.",
-              "Glucose's atoms come from CO₂; the released O₂ comes from water.",
+              "The carbon and oxygen in glucose come from CO₂ (its hydrogen comes from water); the released O₂ comes from water.",
             ],
             strategy: "follow the labelled atoms",
             guideRef: "The Photosynthesis Equation",
@@ -1788,10 +1620,10 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
           {
             id: "bio-plant-nutrition-bq1-09",
             question:
-              "Photosynthesis and aerobic respiration are sometimes described as opposite processes. Compare them by giving their word equations and stating one further difference. [4]",
+              "Photosynthesis and aerobic respiration are sometimes described as opposite processes. Compare them by giving their word equations and stating two further differences. [4]",
             marks: 4,
             modelAnswer:
-              "Photosynthesis: carbon dioxide + water → glucose + oxygen (requires light energy and chlorophyll; stores energy in glucose). Aerobic respiration: glucose + oxygen → carbon dioxide + water (releases energy; occurs in all living cells, in the dark and light). A further difference: photosynthesis builds up glucose (anabolic/energy-storing) and only occurs in chlorophyll-containing cells in light, whereas respiration breaks glucose down (catabolic/energy-releasing) and occurs continuously in all cells.",
+              "Photosynthesis: carbon dioxide + water → glucose + oxygen (requires light energy and chlorophyll; stores energy in glucose). Aerobic respiration: glucose + oxygen → carbon dioxide + water (releases energy; occurs in all living cells, in the dark and light). Two further differences: (1) photosynthesis builds up glucose and stores energy in it, whereas respiration breaks glucose down and releases energy; (2) photosynthesis happens only in cells with chlorophyll, in the light, whereas respiration happens in all living cells all the time.",
             markScheme: [
               "photosynthesis: carbon dioxide + water → glucose + oxygen",
               "respiration: glucose + oxygen → carbon dioxide + water",
@@ -1814,12 +1646,12 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "Explain why the rate of photosynthesis in a sealed greenhouse might be highest in the morning and fall during a bright, still afternoon even though light is intense. [4]",
             marks: 4,
             modelAnswer:
-              "In the morning, after a night of respiration by plants (and possibly soil organisms), the CO₂ concentration in the sealed greenhouse is relatively high, and light is rising, so photosynthesis is rapid. As the day continues, the plants use up CO₂ faster than it is replaced (the greenhouse is sealed and still, with little fresh air), so CO₂ concentration falls. CO₂ becomes the limiting factor, so even though light is intense, the rate of photosynthesis falls. Adding CO₂ or ventilating would relieve this limitation.",
+              "In the morning, after a night of respiration by plants (and possibly soil organisms), the CO₂ concentration in the sealed greenhouse is relatively high, and light is rising, so photosynthesis is rapid. As the day continues, the plants use up CO₂ faster than it is replaced (the greenhouse is sealed and still, with little fresh air), so CO₂ concentration falls. CO₂ becomes the limiting factor, so even though light is intense, the rate of photosynthesis falls. Adding CO₂ or ventilating would relieve this limitation. (Also accept: the greenhouse may get hotter than the optimum temperature, so enzymes denature.)",
             markScheme: [
               "CO₂ is higher in the morning (built up overnight by respiration)",
               "plants use up CO₂ during the day faster than it is replaced",
               "CO₂ concentration falls / becomes the limiting factor",
-              "so rate falls despite intense light / adding CO₂ would help",
+              "so the rate falls even though light is plentiful (accept: it may also get hotter than the optimum temperature, so enzymes denature)",
             ],
             commonError:
               "Blaming the light for falling, when light is intense — the limiting factor here is the depleting CO₂.",
@@ -1850,11 +1682,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             marks: 3,
             modelAnswer:
               "Most photosynthesis occurs in the palisade mesophyll. Two adaptations: (1) the cells contain many chloroplasts (so they absorb a lot of light); (2) they are tightly packed in a column shape near the upper surface, so they receive the most light. (Also accept: positioned just below the transparent upper epidermis.)",
-            markScheme: [
-              "palisade mesophyll",
-              "many chloroplasts (to absorb light)",
-              "tightly packed / column-shaped / near the upper surface for maximum light",
-            ],
+            markScheme: ["palisade mesophyll","one feature: many chloroplasts to absorb light / tightly packed or column-shaped cells / near the upper surface, so they get the most light","a second, different feature: many chloroplasts / tightly packed or column-shaped cells / near the upper surface, just below the transparent epidermis"],
             commonError:
               "Naming the spongy mesophyll (which is mainly for gas exchange) instead of the palisade layer.",
             difficulty: "warmup",
@@ -1987,8 +1815,8 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "At this point (the compensation point), the rate of photosynthesis exactly equals the rate of respiration. The CO₂ released by respiration is exactly used up by photosynthesis, and the O₂ released by photosynthesis is exactly used by respiration, so there is no net exchange of either gas with the surroundings. This happens at low light intensities, for example at dawn or dusk.",
             markScheme: [
               "rate of photosynthesis equals rate of respiration",
-              "CO₂ from respiration used by photosynthesis (and O₂ from photosynthesis used by respiration)",
-              "occurs at low light / dawn or dusk (compensation point)",
+              "all the CO₂ released by respiration is used in photosynthesis",
+              "all the O₂ released by photosynthesis is used in respiration",
             ],
             commonError:
               "Saying the plant has 'stopped' all activity — in fact both processes are occurring at equal rates, so they cancel.",
@@ -2033,15 +1861,15 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             modelAnswer:
               "Xylem transports water and dissolved mineral ions from the roots up to the leaf (towards the leaf). Phloem transports dissolved sugars, mainly sucrose, made in the leaf away from the leaf to other parts of the plant (such as roots, growing points and storage organs). So xylem brings materials in for photosynthesis and phloem carries the products away.",
             markScheme: [
-              "xylem: water (and mineral ions) towards/into the leaf",
-              "phloem: sucrose/sugars away from the leaf",
-              "correct directions (xylem in, phloem out) / to the rest of the plant",
+              "xylem carries water (and mineral ions)",
+              "phloem carries sucrose / dissolved sugars (accept amino acids)",
+              "directions: xylem up from the roots to the leaf, phloem away from the leaf to other parts of the plant",
             ],
             commonError:
               "Swapping xylem and phloem, or saying phloem carries water (that is xylem).",
             difficulty: "core",
             hints: [
-              "Xylem and water both start with similar ideas — water and minerals.",
+              "Xylem brings in what the roots absorb: water and mineral ions.",
               "Phloem carries food (sucrose).",
               "Which way does each substance travel relative to the leaf?",
             ],
@@ -2202,8 +2030,8 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             markScheme: [
               "only the limiting factor controls the rate",
               "increasing a non-limiting factor has no effect",
-              "must raise the factor that is currently limiting",
-              "change one factor at a time / balance cost against extra yield",
+              "test by changing one factor at a time, keeping the others constant, and measuring growth or yield",
+              "compare the cost of raising each factor with the value of the extra yield",
             ],
             commonError:
               "Assuming 'more is always better' — increasing a factor that is not limiting wastes money without raising yield, and too much temperature denatures enzymes.",
@@ -2301,7 +2129,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "rising part of both: light is limiting",
               "plateau of X: CO₂ (0.04%) becomes limiting at high light",
               "Y plateaus higher because more CO₂ available (less limiting)",
-              "raising CO₂ lifts the plateau → CO₂ was limiting at high light",
+              "plateau of Y: another factor, such as temperature, is now limiting",
             ],
             commonError:
               "Saying the curves differ because of light — the only stated difference is CO₂, so CO₂ must explain the different plateau heights.",
@@ -2327,7 +2155,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "dependent variable: count bubbles per minute / measure volume of O₂ in fixed time",
               "control variable 1: temperature (use heat shield/water bath)",
               "control variable 2: CO₂ concentration (same NaHCO₃)",
-              "control variable 3: same plant/length/species (accept repeats for reliability)",
+              "control variable 3: same piece, length or species of plant (accept another valid control, such as the same lamp or counting time)",
             ],
             commonError:
               "Forgetting that the lamp heats the water — temperature must be controlled with a heat shield or water bath, or it becomes a second variable.",
@@ -2352,7 +2180,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "midday is hot/dry → high transpiration risk",
               "stomata close (partially) to conserve water",
               "less CO₂ enters → CO₂ becomes limiting → rate dips",
-              "afternoon: cooler, stomata reopen, CO₂ enters, rate recovers (accept high temp reducing enzyme activity)",
+              "temperature may rise above the optimum, so enzymes work less well (accept: when it is cooler the stomata reopen, so the rate recovers)",
             ],
             commonError:
               "Blaming a fall in light at midday — light is actually highest at midday; the dip is mainly due to stomatal closure cutting CO₂.",
@@ -2393,7 +2221,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
               "Putting the steps in the wrong order, or forgetting to decolourise — the green chlorophyll would mask the iodine colour.",
             difficulty: "core",
             hints: [
-              "First make the leaf safe to handle and stop reactions.",
+              "First kill the leaf, so that its reactions stop.",
               "Then remove the green colour with a solvent.",
               "What is added last to reveal starch?",
               "State both possible iodine results.",
@@ -2452,7 +2280,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             modelAnswer:
               "Take a destarched plant with a variegated leaf (green and white areas) and record (or draw) which parts are green and which are white. Leave the plant in bright light for several hours so photosynthesis can occur. Remove the leaf and test it for starch (boil in water, decolourise in hot ethanol, rinse, add iodine). Expected result: only the green areas (which contain chlorophyll) turn blue-black, showing they made starch, while the white areas (no chlorophyll) stay orange-brown. Because only the chlorophyll-containing parts produced starch, this shows chlorophyll is needed for photosynthesis.",
             markScheme: [
-              "destarch plant; record/draw green and white areas first",
+              "destarch the plant first (accept: draw or record which areas are green and which are white)",
               "leave in light, then test the leaf for starch",
               "green areas turn blue-black (starch); white areas stay orange-brown",
               "conclusion: chlorophyll is needed for photosynthesis",
@@ -2593,13 +2421,7 @@ Both ions are absorbed from soil solution by active transport — an energy-requ
             marks: 5,
             modelAnswer:
               "Seedling A (complete solution) is the control and should be healthy: green and growing well, because all the mineral ions it needs are present. Seedling B (no nitrate) cannot make enough amino acids and proteins, so it shows stunted/poor growth and yellowing (chlorosis), especially of the older leaves — it is clearly smaller and less healthy than A. Seedling C (no magnesium) cannot make enough chlorophyll, so its leaves turn yellow (chlorosis), but because it can still make proteins its growth is less stunted than B — it may be a fairly normal size but pale/yellow. Comparing each with A (which differs only by the missing ion) shows that the changes are caused by the absence of that specific mineral ion.",
-            markScheme: [
-              "A is the healthy control (green, growing well)",
-              "B (no nitrate): stunted/poor growth",
-              "B: yellowing/chlorosis (of older leaves)",
-              "C (no magnesium): yellowing/chlorosis of leaves",
-              "C: growth less stunted than B / comparison with A isolates the missing ion",
-            ],
+            markScheme: ["B (no nitrate): stunted / poor growth compared with A","B: because it cannot make enough amino acids / proteins for new cells","B: yellowing (chlorosis), mainly of the older leaves","C (no magnesium): yellow leaves (chlorosis)","C: because it cannot make enough chlorophyll","C: growth less stunted than B / nearer to the size of A"],
             commonError:
               "Giving the same symptoms for B and C — nitrate deficiency causes stunting plus yellowing, while magnesium deficiency mainly causes yellowing with less stunting.",
             hints: [

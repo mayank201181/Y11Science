@@ -302,8 +302,8 @@ function EnergyPyramid(): ReactElement {
   const levels = [
     { name: "Producer (TL1)", note: "plant / algae" },
     { name: "Primary consumer (TL2)", note: "herbivore" },
-    { name: "Secondary consumer (TL3)", note: "carnivore" },
-    { name: "Tertiary consumer (TL4)", note: "top carnivore" },
+    { name: "Secondary (TL3)", note: "carnivore" },
+    { name: "Tertiary (TL4)", note: "top carnivore" },
   ];
   const energies = levels.map((_, i) => producerKj * Math.pow(efficiency, i));
 
@@ -326,7 +326,7 @@ function EnergyPyramid(): ReactElement {
             const frac = Math.max(0.12, (Math.log10(energies[i] + 1) + 1) / (Math.log10(producerKj + 1) + 1));
             const w = maxBar * frac;
             const x = (W - w) / 2;
-            const y = 14 + i * (barH + gap);
+            const y = 14 + (levels.length - 1 - i) * (barH + gap); // producers at the base
             return (
               <g key={lv.name}>
                 <rect x={x} y={y} width={w} height={barH} rx="4" fill={colours[i]} fillOpacity="0.85" />
@@ -337,13 +337,16 @@ function EnergyPyramid(): ReactElement {
                   {fmt(energies[i])}
                 </text>
                 {i < levels.length - 1 && (
-                  <text x={W - 6} y={y + barH + gap / 2 + 4} fill="#b7bce0" fontSize="8" textAnchor="end">
-                    ↓ ×0.1
+                  <text x={W - 6} y={y - gap / 2 + 3} fill="#b7bce0" fontSize="8" textAnchor="end">
+                    ↑ ×0.1
                   </text>
                 )}
               </g>
             );
           })}
+          <text x={W / 2} y={173} fill="#b7bce0" fontSize="8" textAnchor="middle">
+            bars not drawn to scale
+          </text>
         </svg>
       </div>
 

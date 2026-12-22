@@ -119,7 +119,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Sand-and-gravel filtration traps undissolved suspended mud and larger microorganisms, while chlorination kills harmful bacteria. Neither stage removes dissolved mineral salts — that would require distillation, which is far too energy-intensive for large-scale domestic supply. A common misconception is assuming safe potable tap water is chemically pure water with zero dissolved solutes.",
+      "Sand-and-gravel filtration traps undissolved suspended mud and larger microorganisms, while chlorination kills harmful bacteria. Neither stage removes dissolved mineral salts — that would need distillation or reverse osmosis (which Singapore uses to make NEWater and desalinated water), and both use far more energy. A common misconception is assuming safe potable tap water is chemically pure water with zero dissolved solutes.",
     difficulty: "core",
     hints: [
       "Check each of the three impurities against filtration and chlorination one by one.",
@@ -136,15 +136,15 @@ const p1Extra: MCQ[] = [
       "Ordinary air contains no oxygen whenever clouds or mist are present in the sky",
       "Ordinary air loses all its argon whenever humidity rises above room temperature",
       "Ordinary air contains solid ice crystals that block all chemical gas detectors",
-      "Ordinary air contains variable water vapour (1–4%), which alters the other gas percentages",
+      "Ordinary air contains variable water vapour (up to about 4%), which alters the other gas percentages",
     ],
     answerIndex: 3,
     explanation:
-      "Real atmospheric air contains a variable proportion of water vapour (typically 1–4% depending on weather and location). Removing water vapour gives 'clean dry air', whose percentages (~78% N₂, ~21% O₂, ~1% Ar, ~0.04% CO₂) stay remarkably consistent worldwide. Students sometimes forget water vapour is excluded from the standard 78/21/1/0.04 figures.",
+      "Real atmospheric air contains a variable proportion of water vapour (from almost 0% in very cold, dry air to about 4% in hot, humid air). Removing water vapour gives 'clean dry air', whose percentages (~78% N₂, ~21% O₂, ~1% Ar, ~0.04% CO₂) stay remarkably consistent worldwide. Students sometimes forget water vapour is excluded from the standard 78/21/1/0.04 figures.",
     difficulty: "warmup",
     hints: [
       "Think about what 'dry' means when describing a sample of air.",
-      "Which gas in real weather varies noticeably from day to day between 1% and 4%?",
+      "Which gas in real weather varies noticeably from day to day, up to about 4% of the air?",
     ],
     strategy: "Contrast fixed clean dry air composition with variable atmospheric humidity",
     guideRef: "Composition of Clean Dry Air",
@@ -416,10 +416,10 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "At constant temperature and pressure, gas volumes are directly proportional to molar coefficients. From 2NO → 2CO₂ + 1N₂, 30 dm³ of NO produces 30 dm³ of CO₂ and 15 dm³ of N₂, giving a combined product volume of 30 + 15 = 45 dm³. Students frequently stop after calculating only N₂ (15 dm³) or only CO₂ (30 dm³), or add the reactant volumes (60 dm³) instead of the products.",
+      "At constant temperature and pressure, gas volumes are directly proportional to molar coefficients. The ratio NO : CO₂ : N₂ is 2 : 2 : 1, so 30 dm³ of NO produces 30 dm³ of CO₂ and 15 dm³ of N₂, giving a combined product volume of 30 + 15 = 45 dm³. Students frequently stop after calculating only N₂ (15 dm³) or only CO₂ (30 dm³), or add the reactant volumes (60 dm³) instead of the products.",
     difficulty: "challenge",
     hints: [
-      "Use the mole ratio from 2NO → 2CO₂ + 1N₂ to find the volume of CO₂ and the volume of N₂ separately.",
+      "Use the mole ratio NO : CO₂ : N₂ = 2 : 2 : 1 to find the volume of CO₂ and the volume of N₂ separately.",
       "Add both product volumes together — the question asks for the TOTAL volume of products.",
     ],
     strategy: "Apply gas volume ratios to each product, then sum V(CO₂) + V(N₂)",
@@ -443,7 +443,7 @@ const p3Extra: MCQ[] = [
       "Even in completely unpolluted air, atmospheric CO₂ dissolves slightly in rainwater to produce a weak acid (carbonic acid), giving a natural pH of about 5.6. Rain is only classified as acid rain when pollutants such as SO₂ and NOₓ drive its pH significantly below 5.6. Students often assume pure rainwater has pH 7.0 and wrongly blame nitrogen or oxygen.",
     difficulty: "warmup",
     hints: [
-      "Which trace non-metal oxide is always naturally present at ~0.04% in clean dry air?",
+      "Which non-metal oxide is always present in clean dry air, now at about 0.04%?",
       "Non-metal oxides dissolve in water to form acidic solutions — CO₂ gives weak acidity near pH 5.6.",
     ],
     strategy: "Distinguish natural weak acidity from dissolved CO₂ (pH ~5.6) from pollutant acid rain",
@@ -578,7 +578,7 @@ const p3Extra: MCQ[] = [
   {
     id: "chem-environment-bm3-18",
     question:
-      "Alongside burning fossil fuels and deforestation, which major industrial process named in the IGCSE syllabus directly releases large amounts of carbon dioxide into the atmosphere?",
+      "Alongside burning fossil fuels and deforestation, which major industrial process directly releases large amounts of carbon dioxide into the atmosphere?",
     options: [
       "Cement production, which involves heating limestone to decompose calcium carbonate",
       "Chlorination of reservoir water, which oxidises dissolved bacteria into carbon dioxide",
@@ -587,7 +587,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 0,
     explanation:
-      "Cement production is one of the major human sources of atmospheric CO₂ listed in the syllabus because heating limestone thermally decomposes calcium carbonate (CaCO₃ → CaO + CO₂). Students frequently remember fossil fuels and deforestation while overlooking cement manufacture as a distinct industrial CO₂ source.",
+      "Cement production is one of the major human sources of atmospheric CO₂ because heating limestone thermally decomposes calcium carbonate (CaCO₃ → CaO + CO₂). Students frequently remember fossil fuels and deforestation while overlooking cement manufacture as a distinct industrial CO₂ source.",
     difficulty: "core",
     hints: [
       "Recall the three main human sources of CO₂ listed under greenhouse gases in the guide.",
@@ -770,7 +770,7 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-environment-bm4-17",
     question:
-      "In the late stages of severe eutrophication, dissolved oxygen crashes to near zero and anaerobic bacteria decompose the remaining dead organic matter. Which gases make the biologically dead waterway foul-smelling?",
+      "In the late stages of severe eutrophication, dissolved oxygen crashes to near zero and anaerobic bacteria decompose the remaining dead organic matter. Which two gases does this anaerobic decomposition give off, one of which makes the water smell of rotten eggs?",
     options: [
       "Methane and hydrogen sulfide",
       "Nitrogen and pure argon gas",
@@ -1082,7 +1082,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Counting atoms in 2SO₂ + O₂ → 2SO₃ confirms 2 S and (4 + 2) = 6 O on the left matching 2 S and 6 O on the right. A frequent slip is picking SO₂ + O₂ → SO₃ without counting oxygen atoms (4 O on the left versus 3 O on the right).",
+          "Counting atoms in 2SO₂ + O₂ → 2SO₃ confirms 2 S and (4 + 2) = 6 O on the left matching 2 S and 6 O on the right. A frequent slip is picking SO₂ + O₂ → SO₃ without counting oxygen atoms (4 O on the left versus 3 O on the right). ‘SO₂ + H₂O → SO₃ + H₂’ also has equal numbers of atoms, but it is not what happens: the SO₂ is oxidised by oxygen from the air, not by water.",
         difficulty: "core",
         hints: [
           "Write down the number of sulfur and oxygen atoms on both sides of each equation.",
@@ -1115,7 +1115,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-environment-bm5-13",
         question:
-          "In addition to digestion in cattle and flooded rice paddies, which two sources named in the IGCSE syllabus release significant amounts of methane (CH₄) into the atmosphere?",
+          "In addition to digestion in cattle and flooded rice paddies, which two other sources release significant amounts of methane (CH₄) into the atmosphere?",
         options: [
           "Catalytic converters in cars and flue-gas desulfurisation units in power stations",
           "Decomposition of organic waste in landfill sites and leaks from natural gas infrastructure",
@@ -1483,7 +1483,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Rainwater collected downwind of a heavy industrial zone has a pH of 3.6, whereas unpolluted rainwater has a pH of 5.6. What does this reading show?",
         options: [
           "The industrial rain is less acidic than clean rain because lower pH means higher alkalinity",
-          "The industrial rain is strongly acidic acid rain caused by strong acids such as H₂SO₄ or HNO₃",
+          "The industrial rain is acid rain, far more acidic than clean rain because of acids such as H₂SO₄ or HNO₃",
           "The industrial rain is completely neutral because all rainwater below pH 7 is clean",
           "The industrial rain only contains dissolved carbon dioxide and zero sulfur or nitrogen oxides",
         ],
@@ -1648,7 +1648,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-environment-bm6-18",
         question:
-          "For thousands of years, atmospheric CO₂ remained fairly steady near 0.04%. Why has industrial-scale burning of coal, oil, and natural gas disrupted this long-term balance?",
+          "For thousands of years before the Industrial Revolution, atmospheric CO₂ stayed fairly steady near 0.028%. It is now about 0.043%. Why has industrial-scale burning of coal, oil, and natural gas disrupted this long-term balance?",
         options: [
           "Fossil fuels contain pure oxygen that destroys chlorophyll inside green forest leaves",
           "Burning fossil fuels stops oceans from holding any dissolved salts or carbonate ions",

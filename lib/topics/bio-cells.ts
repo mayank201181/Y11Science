@@ -28,7 +28,7 @@ Animal cells do NOT have a cell wall, chloroplasts, or a permanent large vacuole
   <!-- mitochondrion 1 -->
   <ellipse cx="220" cy="75" rx="22" ry="11" fill="#1a2e20" stroke="#34d399" stroke-width="1.8"/>
   <path d="M204 75 Q212 68 220 75 Q228 82 236 75" fill="none" stroke="#34d399" stroke-width="1.2"/>
-  <text x="200" y="64" font-size="8" fill="#34d399" font-family="sans-serif">Mitochondrion</text>
+  <text x="196" y="60" font-size="8" fill="#34d399" font-family="sans-serif">Mitochondrion</text>
   <!-- mitochondrion 2 -->
   <ellipse cx="85" cy="140" rx="18" ry="9" fill="#1a2e20" stroke="#34d399" stroke-width="1.5"/>
   <!-- ribosomes dots -->
@@ -37,11 +37,10 @@ Animal cells do NOT have a cell wall, chloroplasts, or a permanent large vacuole
   <circle cx="175" cy="130" r="3" fill="#fbbf24"/>
   <text x="202" y="130" font-size="8" fill="#fbbf24" font-family="sans-serif">Ribosomes</text>
   <!-- cell membrane label -->
-  <text x="258" y="100" font-size="8" fill="#38bdf8" font-family="sans-serif">Cell</text>
-  <text x="252" y="110" font-size="8" fill="#38bdf8" font-family="sans-serif">membrane</text>
-  <line x1="252" y1="104" x2="284" y2="115" stroke="#38bdf8" stroke-width="0.8"/>
+  <text x="262" y="190" font-size="8" fill="#38bdf8" font-family="sans-serif">Cell membrane</text>
+  <line x1="273" y1="182" x2="251" y2="158" stroke="#38bdf8" stroke-width="0.8"/>
   <!-- cytoplasm label -->
-  <text x="108" y="148" font-size="8" fill="#b7bce0" font-family="sans-serif">Cytoplasm</text>
+  <text x="136" y="42" font-size="8" fill="#b7bce0" font-family="sans-serif">Cytoplasm</text>
 </svg>`
         }
       ],
@@ -78,20 +77,21 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
   <!-- cell membrane -->
   <rect x="26" y="21" width="248" height="163" rx="10" fill="#1e2a3a" stroke="#38bdf8" stroke-width="1.5"/>
   <!-- vacuole -->
-  <rect x="70" y="55" width="155" height="105" rx="8" fill="#0f2233" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>
-  <text x="115" y="110" font-size="9" fill="#38bdf8" font-family="sans-serif">Sap vacuole</text>
+  <rect x="42" y="74" width="208" height="70" rx="8" fill="#0f2233" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 2"/>
+  <text x="122" y="112" font-size="9" fill="#38bdf8" font-family="sans-serif">Sap vacuole</text>
   <!-- nucleus -->
-  <ellipse cx="62" cy="42" rx="26" ry="20" fill="#2d1f4a" stroke="#a78bfa" stroke-width="2"/>
-  <text x="46" y="46" font-size="8" fill="#a78bfa" font-family="sans-serif">Nucleus</text>
+  <ellipse cx="62" cy="47" rx="26" ry="20" fill="#2d1f4a" stroke="#a78bfa" stroke-width="2"/>
+  <text x="47" y="50" font-size="8" fill="#a78bfa" font-family="sans-serif">Nucleus</text>
   <!-- chloroplast 1 -->
   <ellipse cx="240" cy="50" rx="20" ry="10" fill="#14532d" stroke="#34d399" stroke-width="1.8"/>
   <line x1="222" y1="50" x2="258" y2="50" stroke="#34d399" stroke-width="0.8"/>
   <!-- chloroplast 2 -->
   <ellipse cx="235" cy="160" rx="20" ry="10" fill="#14532d" stroke="#34d399" stroke-width="1.8"/>
-  <text x="218" y="40" font-size="8" fill="#34d399" font-family="sans-serif">Chloroplast</text>
+  <text x="220" y="36" font-size="8" fill="#34d399" font-family="sans-serif">Chloroplast</text>
   <!-- labels -->
-  <text x="24" y="12" font-size="8" fill="#fbbf24" font-family="sans-serif">Cell wall (cellulose)</text>
-  <text x="27" y="185" font-size="8" fill="#38bdf8" font-family="sans-serif">Cell membrane</text>
+  <text x="24" y="10" font-size="8" fill="#fbbf24" font-family="sans-serif">Cell wall (cellulose)</text>
+  <text x="62" y="204" font-size="8" fill="#38bdf8" font-family="sans-serif">Cell membrane</text>
+  <line x1="60" y1="200" x2="45" y2="184" stroke="#38bdf8" stroke-width="0.8"/>
 </svg>`
         }
       ],
@@ -124,9 +124,11 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
   <!-- capsule hint -->
   <ellipse cx="155" cy="100" rx="135" ry="88" fill="none" stroke="#fb7185" stroke-width="1" stroke-dasharray="5 3"/>
   <text x="6" y="20" font-size="8" fill="#fb7185" font-family="sans-serif">Capsule</text>
+  <line x1="37" y1="19" x2="65" y2="33" stroke="#fb7185" stroke-width="0.8"/>
   <!-- cell wall -->
   <ellipse cx="155" cy="100" rx="120" ry="76" fill="none" stroke="#fbbf24" stroke-width="3"/>
-  <text x="250" y="32" font-size="8" fill="#fbbf24" font-family="sans-serif">Cell wall (murein)</text>
+  <text x="248" y="196" font-size="8" fill="#fbbf24" font-family="sans-serif">Cell wall (murein)</text>
+  <line x1="262" y1="188" x2="237" y2="157" stroke="#fbbf24" stroke-width="0.8"/>
   <!-- cell body -->
   <ellipse cx="155" cy="100" rx="113" ry="70" fill="#1e2a3a" stroke="#38bdf8" stroke-width="1.5"/>
   <!-- circular DNA -->
@@ -144,9 +146,10 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
   <text x="182" y="135" font-size="8" fill="#fbbf24" font-family="sans-serif">Ribosomes</text>
   <!-- flagellum -->
   <path d="M275 100 Q295 80 305 60 Q310 45 300 35" fill="none" stroke="#b7bce0" stroke-width="1.8"/>
-  <text x="285" y="155" font-size="8" fill="#b7bce0" font-family="sans-serif">Flagellum</text>
+  <text x="268" y="28" font-size="8" fill="#b7bce0" font-family="sans-serif">Flagellum</text>
   <!-- cell membrane label -->
-  <text x="28" y="150" font-size="8" fill="#38bdf8" font-family="sans-serif">Cell membrane</text>
+  <text x="6" y="196" font-size="8" fill="#38bdf8" font-family="sans-serif">Cell membrane</text>
+  <line x1="48" y1="188" x2="82" y2="154" stroke="#38bdf8" stroke-width="0.8"/>
 </svg>`
         }
       ],
@@ -159,7 +162,7 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
       ],
       discovery: {
         problem: "A student says 'All cells have a nucleus.' Is this correct? Try to name a type of cell that disproves this claim.",
-        idea: "Bacteria disprove it — they have no membrane-bound nucleus. Additionally, mature red blood cells in mammals have lost their nucleus. The correct statement is: all EUKARYOTIC cells have a nucleus."
+        idea: "Bacteria disprove it — they have no membrane-bound nucleus. Additionally, mature red blood cells in mammals have lost their nucleus. The correct statement is: eukaryotic cells normally have a nucleus (mature red blood cells are an exception), but prokaryotic cells never do."
       },
       whyItWorks: "The distinction between prokaryote and eukaryote reflects fundamental evolutionary history. Mitochondria and chloroplasts are thought to have evolved from ancient bacteria engulfed by a host cell (endosymbiotic theory) — explaining why they have their own circular DNA and double membranes.",
       strategies: ["Pro vs Eu comparison table", "Remember: prokaryote = 'before nucleus'"]
@@ -181,7 +184,7 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
 
 **Red blood cell** — biconcave disc shape maximises surface area for oxygen diffusion; no nucleus (more space for haemoglobin); flexible membrane to squeeze through capillaries.
 
-**Sperm cell** — streamlined head with a pointed acrosome (contains enzymes to penetrate the egg); many mitochondria in the midpiece for energy; long flagellum for swimming.
+**Sperm cell** — streamlined head with an acrosome at its tip (contains enzymes to penetrate the egg); many mitochondria in the midpiece for energy; long flagellum for swimming.
 
 **Egg cell (ovum)** — large (stores nutrients as yolk for the developing embryo); cytoplasm contains many mitochondria to supply energy for the early cell divisions; jelly coat (zona pellucida) prevents more than one sperm entering.`,
       keyPoints: [
@@ -201,11 +204,11 @@ Not all plant cells have chloroplasts — root cells, for example, are undergrou
 
 **Organelle** → **Cell** → **Tissue** → **Organ** → **Organ System** → **Organism**
 
-- **Organelle**: a specialised structure within a cell (e.g. mitochondrion, chloroplast).
+- **Organelle**: a structure within a cell that carries out a specific function (e.g. mitochondrion, chloroplast).
 - **Cell**: the basic unit of life (e.g. a muscle cell, a nerve cell).
 - **Tissue**: a group of similar cells working together to perform a function (e.g. muscle tissue, xylem tissue).
-- **Organ**: a structure made of two or more different tissues that work together (e.g. the heart contains muscle tissue, epithelial tissue and connective tissue).
-- **Organ system**: a group of organs working together (e.g. the circulatory system: heart, blood vessels, blood).
+- **Organ**: a structure made of two or more different tissues that work together to perform a function (e.g. the heart contains muscle tissue, epithelial tissue and connective tissue).
+- **Organ system**: a group of organs working together to perform a function (e.g. the circulatory system: heart, blood vessels, blood).
 - **Organism**: the complete living individual (e.g. a human, a rose plant).
 
 In plants: leaf cells → mesophyll tissue → leaf (organ) → shoot system (organ system) → plant (organism).`,
@@ -295,7 +298,7 @@ For example, a ×10 eyepiece used with a ×40 objective gives a total magnificat
   <!-- base -->
   <rect x="70" y="190" width="160" height="16" rx="6" fill="#1e2a3a" stroke="#38bdf8" stroke-width="2"/>
   <!-- arm -->
-  <path d="M120 195 Q95 150 110 70" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <path d="M84 191 Q58 130 104 62" fill="none" stroke="#38bdf8" stroke-width="3"/>
   <!-- eyepiece -->
   <rect x="100" y="20" width="22" height="30" rx="4" fill="#2d1f4a" stroke="#a78bfa" stroke-width="2"/>
   <text x="126" y="32" font-size="8" fill="#a78bfa" font-family="sans-serif">Eyepiece (×10)</text>
@@ -310,10 +313,10 @@ For example, a ×10 eyepiece used with a ×40 objective gives a total magnificat
   <rect x="80" y="120" width="80" height="10" fill="#1e2a3a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="163" y="128" font-size="8" fill="#38bdf8" font-family="sans-serif">Stage + slide</text>
   <!-- focus knob -->
-  <circle cx="90" cy="150" r="11" fill="#1e2a3a" stroke="#fbbf24" stroke-width="2"/>
-  <text x="40" y="153" font-size="8" fill="#fbbf24" font-family="sans-serif">Focus</text>
+  <circle cx="75" cy="150" r="11" fill="#1e2a3a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="36" y="153" font-size="8" fill="#fbbf24" font-family="sans-serif">Focus</text>
   <!-- light source -->
-  <circle cx="120" cy="172" r="8" fill="#fde68a" stroke="#fbbf24" stroke-width="1.5"/>
+  <circle cx="111" cy="172" r="8" fill="#fde68a" stroke="#fbbf24" stroke-width="1.5"/>
   <text x="135" y="176" font-size="8" fill="#fbbf24" font-family="sans-serif">Light source</text>
 </svg>`
         }
@@ -356,7 +359,7 @@ For example, a ×10 eyepiece used with a ×40 objective gives a total magnificat
         "Medical uses include bone marrow transplants and potential treatments for diabetes and paralysis."
       ],
       discovery: {
-        problem: "Every cell in your body contains the same complete set of genes, yet a nerve cell looks nothing like a red blood cell. How can identical instructions produce such different cells?",
+        problem: "Nearly every cell in your body contains the same complete set of genes, yet a nerve cell looks nothing like a muscle cell. How can identical instructions produce such different cells?",
         idea: "Through differentiation: different genes are switched on in different cells. A cell only makes the proteins coded by its active genes, so each cell type builds the structures it needs and ignores the rest — same instruction book, different pages read."
       },
       thinkDeeper: "Embryonic stem cells can become any cell type, which makes them medically powerful but ethically controversial. Why might adult stem cells be preferred in some treatments even though they are less versatile? Consider where they come from and the issue of rejection.",
@@ -371,7 +374,7 @@ For example, a ×10 eyepiece used with a ×40 objective gives a total magnificat
       body: `**1. The Eight Characteristics of Living Organisms — MRS C GREN (Edexcel 1.1)**
 All living organisms share **eight** life processes (notice Edexcel adds **Control** of internal conditions to classic MRS GREN):
 - **M**ovement — action by an organism or part of an organism causing a change of position or place.
-- **R**espiration — chemical reactions in cells that break down nutrient molecules to release **ATP** energy.
+- **R**espiration — chemical reactions in cells that break down nutrient molecules to release energy in the form of **ATP**.
 - **S**ensitivity — ability to detect and respond to stimuli in the surroundings.
 - **C**ontrol — **homeostasis**: maintaining steady internal conditions (e.g. body temperature and water content).
 - **G**rowth & development — permanent increase in size and dry mass (cell number and/or cell size) and complexity.
@@ -387,7 +390,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
 
 **3. Prokaryotes & Non-Living Viruses (Edexcel 1.3–1.4)**
 - **Bacteria (Prokaryotes):** microscopic single-celled organisms with a peptidoglycan cell wall, cell membrane, cytoplasm, ribosomes, a single **circular chromosome of DNA** (no nucleus), and **plasmids**; no mitochondria. Named Edexcel examples: ***Lactobacillus bulgaricus*** (rod-shaped bacterium that ferments lactose to lactic acid in yoghurt production) and ***Pneumococcus*** (spherical bacterium causing pneumonia).
-- **Viruses (Non-living particles):** much smaller than bacteria; **no cellular structure** (no cytoplasm, membrane, or ribosomes) — only a **protein coat (capsid)** surrounding either **DNA or RNA**. Parasitic: reproduce only by hijacking living host cells. Named Edexcel examples: **Tobacco Mosaic Virus (TMV)** (prevents chloroplast formation, mottling leaves), **Influenza virus** (flu), and **HIV** (causes AIDS).`,
+- **Viruses (Non-living particles):** much smaller than bacteria; **no cellular structure** (no cytoplasm, cell membrane, or ribosomes) — only a **protein coat (capsid)** surrounding either **DNA or RNA**. Parasitic: reproduce only by hijacking living host cells. Named Edexcel examples: **Tobacco Mosaic Virus (TMV)** (prevents chloroplast formation, mottling leaves), **Influenza virus** (flu), and **HIV** (causes AIDS).`,
       diagrams: [
         {
           caption: "Edexcel 4BI1 classification summary: 4 Eukaryotic groups, Prokaryotes (Bacteria), and non-living Viruses",
@@ -403,7 +406,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
       ],
       whyItWorks: "Saprotrophic fungi cannot engulf solid food because their rigid chitin cell walls block phagocytosis; secreting hydrolytic enzymes outside the hyphae breaks polymers (starch, protein) into small soluble molecules (glucose, amino acids) that diffuse/transport across the membrane.",
       thinkDeeper: "Why are antibiotics completely ineffective against Tobacco Mosaic Virus or influenza? Antibiotics target bacterial machinery such as peptidoglycan cell wall synthesis or 70S bacterial ribosomes — viruses possess neither.",
-      strategies: ["Use MRS C GREN so you never forget 'Control of internal conditions'", "Memorise Edexcel's exact named organisms: Mucor, Amoeba, Chlorella, Plasmodium, Lactobacillus bulgaricus, Pneumococcus, TMV, HIV"]
+      strategies: ["Use MRS C GREN so you never forget 'Control of internal conditions'", "Memorise Edexcel's exact named organisms: Mucor, yeast, Amoeba, Chlorella, Plasmodium, Lactobacillus bulgaricus, Pneumococcus, TMV, influenza virus, HIV"]
     }
   ],
 
@@ -415,7 +418,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
       "All cells have a cell membrane, cytoplasm and ribosomes (animal, plant and bacterial).",
       "Plant cells additionally have a cellulose cell wall, chloroplasts and a permanent sap vacuole.",
       "Bacteria are prokaryotes — no membrane-bound nucleus, no mitochondria, no chloroplasts.",
-      "Bacterial DNA is a single circular chromosome; plasmids are extra circular DNA fragments.",
+      "Bacterial DNA is a single circular chromosome; plasmids are extra small circles of DNA.",
       "Magnification = Image size / Actual size (same units). 1 mm = 1000 µm.",
       "Specialised cells are adapted in structure to perform a particular function.",
       "Red blood cells are biconcave and anucleate — maximising haemoglobin content.",
@@ -476,7 +479,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
       { term: "Cytoplasm", definition: "The jelly-like fluid filling a cell where many chemical reactions occur and organelles are suspended." },
       { term: "Cell wall (bacterial)", definition: "Rigid outer layer of a bacterial cell made of murein (peptidoglycan), not cellulose." },
       { term: "Flagellum", definition: "A long whip-like structure on some cells (e.g. bacteria, sperm) that rotates or beats to move the cell." },
-      { term: "Eukaryote", definition: "An organism whose cells have a membrane-bound nucleus and membrane-bound organelles (animals, plants, fungi, protists)." },
+      { term: "Eukaryote", definition: "An organism whose cells have a membrane-bound nucleus and membrane-bound organelles (animals, plants, fungi, protoctists)." },
       { term: "Resolution", definition: "The smallest distance between two points that can still be seen as separate; limited by the wavelength used, not by magnification." },
       { term: "Total magnification", definition: "For a compound microscope, the eyepiece lens magnification multiplied by the objective lens magnification." },
       { term: "Stem cell", definition: "An unspecialised cell able to divide repeatedly and differentiate into specialised cell types (e.g. embryonic and adult stem cells)." },
@@ -590,7 +593,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
           "They contain chloroplasts and mitochondria but respire only anaerobically in living tissues",
         ],
         answerIndex: 1,
-        explanation: "Viruses lack cytoplasm, cell membranes, ribosomes, and independent metabolism; they consist solely of a protein capsid enclosing DNA or RNA and replicate only inside living host cells.",
+        explanation: "Viruses lack cytoplasm, cell membranes, ribosomes, and independent metabolism; they are little more than a protein coat around DNA or RNA, and they replicate only inside living host cells.",
         guideRef: "Characteristics (MRS C GREN) & Variety of Living Organisms",
         difficulty: "warmup"
       }
@@ -661,9 +664,9 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
         id: "bio-cells-qa-q03",
         question: "Explain how the structure of a sperm cell is adapted to its function of fertilising an egg cell. [4]",
         marks: 4,
-        modelAnswer: "The sperm cell has a streamlined, pointed head to reduce water resistance when swimming. The acrosome at the tip contains digestive enzymes that break down the egg cell's outer coat (zona pellucida) to allow entry. The midpiece is packed with mitochondria that carry out aerobic respiration to release ATP energy to power the beating of the flagellum. The long flagellum propels the sperm towards the egg.",
+        modelAnswer: "The sperm cell has a streamlined head to reduce water resistance when swimming. The acrosome at the tip contains digestive enzymes that break down the egg cell's outer coat (zona pellucida) to allow entry. The midpiece is packed with mitochondria that carry out aerobic respiration to release ATP energy to power the beating of the flagellum. The long flagellum propels the sperm towards the egg.",
         markScheme: [
-          "Streamlined/pointed head — reduces water resistance / aids swimming",
+          "Streamlined head — reduces water resistance / aids swimming; OR haploid nucleus — so the fertilised egg gets the full number of chromosomes",
           "Acrosome contains enzymes — to digest / break down egg cell coat / zona pellucida",
           "Many mitochondria (in midpiece) — for aerobic respiration / release of ATP energy",
           "Flagellum / tail — for propulsion / swimming to the egg"
@@ -687,8 +690,8 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
         markScheme: [
           "saprotrophic nutrition / secretes digestive enzymes extracellularly onto food",
           "digests large insoluble molecules into small soluble products that are absorbed",
-          "chitin cell wall (vs cellulose in plant)",
-          "no chloroplasts / multinucleate hyphae / stores glycogen"
+          "structural difference 1, any one of: chitin cell wall (plant wall is cellulose) / no chloroplasts / many nuclei in a hypha, not one per cell / glycogen granules, not starch",
+          "structural difference 2, a different one of: chitin cell wall (plant wall is cellulose) / no chloroplasts / many nuclei in a hypha, not one per cell / glycogen granules, not starch"
         ],
         commonError: "Saying fungi 'eat' or 'engulf' decaying matter — examiners require 'extracellular secretion of enzymes' and 'absorption of soluble products'.",
         guideRef: "Characteristics (MRS C GREN) & Variety of Living Organisms",
@@ -801,7 +804,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
           },
           {
             id: "bio-cells-bm1-07",
-            question: "A cell from deep inside the stem of a plant has no chloroplasts. Which statement best explains this?",
+            question: "A living cell from deep inside the stem of a plant has no chloroplasts. Which statement best explains this?",
             options: [
               "The cell is dead and has lost its organelles",
               "The cell does not receive light, so chloroplasts would serve no purpose",
@@ -810,7 +813,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             ],
             answerIndex: 1,
             explanation:
-              "Not all plant cells contain chloroplasts. Cells that are not exposed to light (e.g. root cells, internal stem cells) cannot photosynthesise, so chloroplasts would be of no use to them. Chloroplasts cannot turn into mitochondria.",
+              "Not all plant cells contain chloroplasts. Cells that are not exposed to light (e.g. root cells, cells deep inside a stem) cannot photosynthesise, so chloroplasts would be of no use to them. Chloroplasts cannot turn into mitochondria.",
             difficulty: "challenge",
             hints: [
               "Chloroplasts are the site of which process?",
@@ -1239,7 +1242,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             ],
             answerIndex: 1,
             explanation:
-              "Bacteria are living and made of cells, but they have no membrane-bound nucleus — their DNA is a free circular chromosome. (Mature mammalian red blood cells also lack a nucleus.) The correct statement is that all EUKARYOTIC cells have a nucleus.",
+              "Bacteria are living and made of cells, but they have no membrane-bound nucleus — their DNA is a free circular chromosome. (Mature mammalian red blood cells also lack a nucleus.) The correct statement is that eukaryotic cells normally have a nucleus, but prokaryotic cells never do.",
             difficulty: "challenge",
             hints: [
               "You need a living cell that lacks a nucleus.",
@@ -1269,7 +1272,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             ],
             answerIndex: 3,
             explanation:
-              "Chloroplasts are the site of photosynthesis. Ribosomes carry out protein synthesis, mitochondria carry out aerobic respiration, and the nucleus controls cell activities — none of the first three pairings is correct.",
+              "Chloroplasts are the site of photosynthesis. Ribosomes carry out protein synthesis, mitochondria carry out aerobic respiration, and the nucleus controls cell activities — so the other three pairings are all wrong.",
             difficulty: "warmup",
             guideRef: "Plant Cell Structure",
           },
@@ -1547,8 +1550,8 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "Aerobic respiration takes place inside the mitochondria, where glucose reacts with oxygen to release energy in the form of ATP. The folded inner membrane (cristae) provides a large surface area for the enzymes involved. A muscle cell needs a great deal of energy to contract, so it contains many mitochondria to release enough ATP to meet this high energy demand.",
             markScheme: [
-              "Mitochondria are the site of aerobic respiration / glucose + oxygen reaction releasing ATP energy [1]",
-              "Folded inner membrane / cristae gives large surface area (for respiration enzymes) [1]",
+              "Aerobic respiration (glucose reacting with oxygen) takes place inside the mitochondria [1]",
+              "This releases energy / makes ATP (also accept: the folded inner membrane, cristae, gives a large surface area for the enzymes) [1]",
               "Muscle cells need much energy to contract, so need many mitochondria to release enough ATP [1]",
             ],
             commonError:
@@ -1569,10 +1572,10 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "(a) Two structures found in both bacterial and plant cells: the cell wall and the ribosomes. (Both also have a cell membrane and cytoplasm.)\n(b) Two structures present in a plant cell but absent from the bacterial cell: a membrane-bound nucleus and chloroplasts (also acceptable: mitochondria or a permanent sap vacuole).",
             markScheme: [
-              "(a) Cell wall [1]",
-              "(a) Ribosomes / cell membrane / cytoplasm [1]",
-              "(b) Membrane-bound nucleus / nuclear envelope [1]",
-              "(b) Chloroplasts / mitochondria / permanent sap vacuole [1]",
+              "(a) Any one of: cell wall / cell membrane / cytoplasm / ribosomes [1]",
+              "(a) A second, different one of: cell wall / cell membrane / cytoplasm / ribosomes [1]",
+              "(b) Any one of: membrane-bound nucleus / chloroplasts / mitochondria / permanent sap vacuole [1]",
+              "(b) A second, different one of: membrane-bound nucleus / chloroplasts / mitochondria / permanent sap vacuole [1]",
             ],
             commonError:
               "Naming 'nucleus' for part (a) — bacteria have no membrane-bound nucleus, only free circular DNA.",
@@ -1612,7 +1615,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "Long hair-like extension increases surface area for absorption [1]",
               "Thin wall / membrane allows water to enter easily (by osmosis) [1]",
               "Mitochondria provide energy for active transport of mineral ions [1]",
-              "No chloroplasts as it is underground / receives no light [1]",
+              "Another correct feature, e.g. long, narrow shape reaches between soil particles / cell sap is concentrated, so water keeps entering by osmosis / no chloroplasts, as it is underground [1]",
             ],
             commonError:
               "Stating the root hair cell 'photosynthesises to make food' — it has no chloroplasts and is underground.",
@@ -1677,8 +1680,8 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             markScheme: [
               "Prokaryotic = no membrane-bound nucleus [1]",
               "Genetic material is a single circular chromosome / free DNA in cytoplasm [1]",
-              "Plasmids (small circular DNA) present [1]",
-              "Cell wall of murein (not cellulose) / no mitochondria / no chloroplasts [1]",
+              "Further feature 1, any one of: plasmids / cell wall of murein (peptidoglycan), not cellulose / no mitochondria / no chloroplasts / smaller (70S) ribosomes / flagellum / capsule [1]",
+              "Further feature 2, a different one of: plasmids / cell wall of murein (peptidoglycan), not cellulose / no mitochondria / no chloroplasts / smaller (70S) ribosomes / flagellum / capsule [1]",
             ],
             commonError:
               "Saying prokaryotes 'have no DNA' — they do have DNA, just not enclosed in a membrane-bound nucleus.",
@@ -1697,7 +1700,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             question: "CHALLENGE: A student writes: 'A xylem vessel is a cell, so it must be alive and contain a nucleus.' Evaluate this statement and explain how the structure of a xylem vessel suits its function. [5]",
             marks: 5,
             modelAnswer:
-              "The student is incorrect. A mature xylem vessel is a dead cell: during development it loses its cytoplasm and nucleus, so it is not alive and contains no nucleus. This is actually an advantage. The end walls (cross-walls) between the cells break down, so the vessels join to form a continuous hollow tube through which water can flow without obstruction. The walls are strengthened with lignin, which is waterproof and prevents the vessel from collapsing under the tension created as water is pulled up the plant. Together, these features make the xylem an efficient pathway for transporting water and dissolved mineral ions from the roots to the leaves.",
+              "The student is incorrect. A mature xylem vessel is a dead cell: during development it loses its cytoplasm and nucleus, so it is not alive and contains no nucleus. This is actually an advantage. The end walls (cross-walls) between the cells break down, so the cells join to form one continuous hollow tube through which water can flow without obstruction. The walls are strengthened with lignin, which is waterproof and prevents the vessel from collapsing under the tension created as water is pulled up the plant. Together, these features make the xylem an efficient pathway for transporting water and dissolved mineral ions from the roots to the leaves.",
             markScheme: [
               "Student is wrong — mature xylem vessels are dead [1]",
               "They lose cytoplasm and nucleus during development [1]",
@@ -1755,7 +1758,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "Tissue defined as a group of similar cells with a shared function [1]",
             ],
             commonError:
-              "Placing 'organelle' after 'cell', or defining a tissue as 'different cells working together' (that describes an organ).",
+              "Placing 'organelle' after 'cell', or defining a tissue as 'different tissues working together' (that describes an organ).",
             difficulty: "warmup",
             guideRef: "Levels of Organisation",
           },
@@ -1768,7 +1771,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             markScheme: [
               "Flagellum / tail — for swimming / propulsion towards the egg [1]",
               "Many mitochondria — release ATP energy for movement (aerobic respiration) [1]",
-              "Streamlined head — reduces resistance / aids swimming [1]",
+              "Streamlined head — reduces resistance / aids swimming; OR haploid nucleus — so the fertilised egg gets the full number of chromosomes [1]",
               "Acrosome contains enzymes — digest / break down egg coat to allow entry [1]",
             ],
             commonError:
@@ -1874,8 +1877,8 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "Water enters the cell by osmosis and collects in the permanent sap vacuole, which swells and pushes the cytoplasm and cell membrane outward against the cell wall. This builds up turgor pressure inside the cell, making it firm (turgid). The cell does not burst because it is surrounded by a strong, rigid cellulose cell wall, which resists the outward pressure and prevents the membrane from rupturing.",
             markScheme: [
               "Water enters by osmosis [1]",
-              "Vacuole swells / pushes membrane against the wall, raising turgor pressure [1]",
-              "Cell becomes firm / turgid [1]",
+              "Water collects in the vacuole, which swells [1]",
+              "This pushes the cell contents / membrane against the cell wall, raising the turgor pressure, which makes the cell firm [1]",
               "Rigid cellulose cell wall resists the pressure / stops the cell bursting [1]",
             ],
             commonError:
@@ -1931,10 +1934,10 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "In common: both a bacterial cell and an animal cell have a cell membrane and ribosomes (and cytoplasm). Differences: a bacterial cell has a cell wall (made of murein) whereas an animal cell has no cell wall; and a bacterial cell has no membrane-bound nucleus (its DNA is a free circular chromosome) whereas an animal cell has a membrane-bound nucleus. Bacterial cells also lack mitochondria.",
             markScheme: [
-              "In common: cell membrane [1]",
-              "In common: ribosomes / cytoplasm [1]",
-              "Difference: bacterium has a cell wall (murein) / animal cell has none [1]",
-              "Difference: bacterium has no membrane-bound nucleus (circular DNA) / animal cell has a nucleus [1]",
+              "In common, any one of: cell membrane / cytoplasm / ribosomes [1]",
+              "In common, a second, different one of: cell membrane / cytoplasm / ribosomes [1]",
+              "Difference 1, any one of: cell wall (bacterium only) / nucleus (animal cell only; the bacterium has free circular DNA) / mitochondria (animal cell only) / plasmids (bacterium only) [1]",
+              "Difference 2, a different one of: cell wall (bacterium only) / nucleus (animal cell only; the bacterium has free circular DNA) / mitochondria (animal cell only) / plasmids (bacterium only) [1]",
             ],
             commonError:
               "Listing 'nucleus' as a shared structure — bacteria have no membrane-bound nucleus.",
@@ -1958,9 +1961,9 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "(a) Convert image length: 30 mm = 30 000 µm [1]",
               "(a) Magnification = 30 000 / 3 [1]",
               "(a) Magnification = ×10 000 [1]",
-              "(b) Actual width = 200 / 10 000 = 0.02 mm [1]",
-              "(b) Convert: 0.02 mm × 1000 = 20 µm [1]",
-              "(b) Correct unit (µm) shown [1]",
+              "(b) Actual width = image size / magnification = 200 / 10 000 [1]",
+              "(b) = 0.02 mm (or converts first: 200 000 µm / 10 000) [1]",
+              "(b) = 20 µm [1]",
             ],
             commonError:
               "Forgetting to convert mm to µm in (a), giving ×10 instead of ×10 000; or not converting the final answer in (b) to µm.",
@@ -2025,7 +2028,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             markScheme: [
               "Many chloroplasts — to absorb light / carry out photosynthesis [1]",
               "Tall / column shape positioned near the upper surface of the leaf [1]",
-              "Arrangement maximises light absorption / rate of photosynthesis [1]",
+              "Arrangement maximises light absorption / rate of photosynthesis; OR another correct feature, e.g. a large surface area for taking in carbon dioxide [1]",
             ],
             commonError:
               "Saying palisade cells have 'no chloroplasts' or confusing them with spongy mesophyll (whose main role is gas exchange).",
@@ -2045,10 +2048,10 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "Shared: both a plant cell and a bacterial cell have a cell wall and ribosomes (and a cell membrane and cytoplasm). Differences: a plant cell has a membrane-bound nucleus whereas a bacterial cell has free circular DNA with no nucleus; and a plant cell has chloroplasts and mitochondria whereas a bacterial cell has neither. Also, the plant cell wall is cellulose while the bacterial wall is murein.",
             markScheme: [
-              "Shared: cell wall [1]",
-              "Shared: ribosomes / cell membrane / cytoplasm [1]",
-              "Difference: plant has membrane-bound nucleus / bacterium has free circular DNA [1]",
-              "Difference: plant has chloroplasts and mitochondria / bacterium has neither (or wall is cellulose vs murein) [1]",
+              "Shared, any one of: cell wall / cell membrane / cytoplasm / ribosomes [1]",
+              "Shared, a second, different one of: cell wall / cell membrane / cytoplasm / ribosomes [1]",
+              "Difference 1, any one of: nucleus (plant only; the bacterium has free circular DNA) / chloroplasts (plant only) / mitochondria (plant only) / large permanent vacuole (plant only) / wall material (cellulose in plant, murein in bacterium) [1]",
+              "Difference 2, a different one of: nucleus (plant only; the bacterium has free circular DNA) / chloroplasts (plant only) / mitochondria (plant only) / large permanent vacuole (plant only) / wall material (cellulose in plant, murein in bacterium) [1]",
             ],
             commonError:
               "Listing 'nucleus' as a shared structure, or forgetting that both have a cell wall (of different materials).",
@@ -2069,9 +2072,9 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "(a) Actual length = image size / magnification = 75 mm / 2500 = 0.03 mm. Convert: 0.03 mm × 1000 = 30 µm.\n(b) The cell is about 30 µm long, which is the size of a typical plant cell (tens of micrometres). A typical bacterium is only about 1–3 µm long, far smaller than this, so the cell is more likely to be a plant cell.",
             markScheme: [
-              "(a) Actual length = 75 / 2500 = 0.03 mm [1]",
-              "(a) Convert: 0.03 mm × 1000 = 30 µm [1]",
-              "(a) Correct unit (µm) [1]",
+              "(a) Actual length = image size / magnification = 75 / 2500 [1]",
+              "(a) = 0.03 mm (or converts first: 75 000 µm / 2500) [1]",
+              "(a) = 30 µm [1]",
               "(b) States 30 µm is typical of a plant cell (tens of µm) [1]",
               "(b) Bacteria are much smaller (~1–3 µm), so it is a plant cell [1]",
             ],
@@ -2213,13 +2216,13 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             question: "CHALLENGE: Plasmids are used by scientists to insert useful genes into bacteria so the bacteria make a desired protein (such as insulin).\n(a) Describe what a plasmid is. [1]\n(b) Explain why a bacterium is a convenient cell in which to do this, referring to its structure. [2]\n(c) Suggest why the bacterium's ribosomes are essential for producing the insulin protein. [2]",
             marks: 5,
             modelAnswer:
-              "(a) A plasmid is a small, circular piece of DNA found in bacteria, separate from the main chromosome.\n(b) A bacterium has its DNA, including plasmids, free in the cytoplasm and not enclosed in a nucleus, so a gene can be inserted into a plasmid relatively easily. Bacteria also reproduce very rapidly, so a large number of identical cells carrying the gene can be produced quickly.\n(c) Ribosomes are the site of protein synthesis. The inserted insulin gene is translated by the bacterial ribosomes, which build the insulin protein from amino acids, so without ribosomes the protein could not be made.",
+              "(a) A plasmid is a small, circular piece of DNA found in bacteria, separate from the main chromosome.\n(b) A bacterium has its DNA, including plasmids, free in the cytoplasm and not enclosed in a nucleus, so a gene can be inserted into a plasmid relatively easily. Bacteria also reproduce very rapidly, so a large number of identical cells carrying the gene can be produced quickly.\n(c) Ribosomes are the site of protein synthesis. The inserted insulin gene is copied into mRNA, and the bacterial ribosomes translate this mRNA to build the insulin protein from amino acids, so without ribosomes the protein could not be made.",
             markScheme: [
               "(a) Small circular piece of DNA, separate from the main chromosome [1]",
               "(b) DNA/plasmid is free in cytoplasm (no nucleus), so gene can be inserted easily [1]",
               "(b) Bacteria reproduce rapidly, giving many cells carrying the gene [1]",
               "(c) Ribosomes are the site of protein synthesis [1]",
-              "(c) They translate the inserted gene to build the insulin protein [1]",
+              "(c) They use the instructions from the inserted gene (carried by mRNA) to build the insulin protein [1]",
             ],
             commonError:
               "Confusing the plasmid (DNA carrying the instructions) with the ribosome (which builds the protein) — they have different roles.",
@@ -2227,8 +2230,8 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             hints: [
               "For (a): recall the definition of a plasmid.",
               "For (b): where is a bacterium's DNA, and how fast do bacteria reproduce?",
-              "For (c): which organelle reads genes and builds proteins?",
-              "Link the inserted gene to the ribosome that translates it.",
+              "For (c): which organelle builds proteins, using the instructions in a gene?",
+              "Link the inserted gene (copied into mRNA) to the ribosome that builds the protein.",
             ],
             strategy: "Gene (plasmid) → ribosome → protein chain of reasoning",
             guideRef: "Bacterial Cell Structure",
@@ -2264,10 +2267,10 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "All cells have a cell membrane, which is selectively permeable and controls the movement of substances into and out of the cell — essential for taking in nutrients and removing waste while keeping the cell's contents together. All cells also have ribosomes, which are the site of protein synthesis — essential because proteins (including enzymes) are needed for almost all of the cell's functions. (All cells also contain cytoplasm in which reactions occur.)",
             markScheme: [
-              "Cell membrane — present in all cells [1]",
-              "Cell membrane controls movement of substances in/out / keeps contents together [1]",
-              "Ribosomes — present in all cells [1]",
-              "Ribosomes carry out protein synthesis (proteins/enzymes essential for function) [1]",
+              "First structure, any one of: cell membrane / ribosomes / cytoplasm [1]",
+              "Why the first structure is essential: membrane controls what enters and leaves / ribosomes make proteins, including enzymes / cytoplasm is where chemical reactions take place [1]",
+              "Second structure, a different one of: cell membrane / ribosomes / cytoplasm [1]",
+              "Why the second structure is essential: membrane controls what enters and leaves / ribosomes make proteins, including enzymes / cytoplasm is where chemical reactions take place [1]",
             ],
             commonError:
               "Naming the nucleus or mitochondria as present in 'all cells' — bacteria have neither.",
@@ -2289,9 +2292,9 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             markScheme: [
               "(a) Convert scale bar: 25 mm = 25 000 µm [1]",
               "(a) Magnification = 25 000 / 5 = 5000 [1]",
-              "(b) Actual length = 10 / 5000 = 0.002 mm [1]",
-              "(b) Convert: 0.002 mm × 1000 = 2 µm [1]",
-              "(b) Correct unit (µm) [1]",
+              "(b) Actual length = image size / magnification = 10 / 5000 [1]",
+              "(b) = 0.002 mm (or converts first: 10 000 µm / 5000) [1]",
+              "(b) = 2 µm [1]",
             ],
             commonError:
               "In (a), dividing 25 by 5 without converting (giving 5 instead of 5000); in (b), not converting mm to µm.",
@@ -2325,16 +2328,16 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
           },
           {
             id: "bio-cells-bq4-04",
-            question: "CHALLENGE: A newly discovered single-celled organism has a cell wall, ribosomes, a cell membrane and a single circular loop of DNA lying free in the cytoplasm, but no mitochondria and no membrane-bound nucleus.\n(a) State whether this organism is a prokaryote or a eukaryote, and give two pieces of evidence from the description. [3]\n(b) Suggest where in this cell aerobic respiration is most likely to occur, given that it has no mitochondria. [2]",
+            question: "CHALLENGE: A newly discovered single-celled organism has a cell wall, ribosomes, a cell membrane and a single circular loop of DNA lying free in the cytoplasm, but no mitochondria and no membrane-bound nucleus.\n(a) State whether this organism is a prokaryote or a eukaryote, and give two pieces of evidence from the description. [3]\n(b) Suggest where in this cell aerobic respiration is most likely to occur, and explain why it happens there. [2]",
             marks: 5,
             modelAnswer:
               "(a) The organism is a prokaryote. The evidence is that it has no membrane-bound nucleus (its DNA is a single circular loop free in the cytoplasm) and it has no mitochondria — both are features of prokaryotic (bacterial) cells rather than eukaryotic cells.\n(b) As the cell has no mitochondria, aerobic respiration most likely takes place at the cell membrane (or on folds of the cell membrane), where the respiration enzymes can be located — this is how bacteria respire.",
             markScheme: [
               "(a) Prokaryote [1]",
-              "(a) Evidence: no membrane-bound nucleus / DNA is a free circular loop [1]",
-              "(a) Evidence: no mitochondria [1]",
+              "(a) Evidence 1, any one of: no membrane-bound nucleus / a single circular loop of DNA lying free in the cytoplasm / no mitochondria [1]",
+              "(a) Evidence 2, a different one of: no membrane-bound nucleus / a single circular loop of DNA lying free in the cytoplasm / no mitochondria [1]",
               "(b) Respiration occurs at the cell membrane / folds of the cell membrane [1]",
-              "(b) This is because there are no mitochondria to contain the respiration enzymes [1]",
+              "(b) The respiration enzymes are located on this membrane, as there are no mitochondria [1]",
             ],
             commonError:
               "Calling it a eukaryote because it 'has a cell wall' — plant and bacterial cells both have walls; the defining clue is the lack of a nucleus.",
@@ -2353,12 +2356,12 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             question: "Explain fully how the structure of a xylem vessel is adapted to transport water up a plant. [4]",
             marks: 4,
             modelAnswer:
-              "A xylem vessel is a dead cell that has lost its cytoplasm and nucleus, leaving a hollow space. The end walls between neighbouring cells break down so that the cells join end to end to form a long, continuous tube through which water can flow without obstruction. The walls are thickened and strengthened with lignin, which is waterproof and prevents the vessel from collapsing inwards under the tension created as water is pulled upwards. Together these adaptations make the xylem an efficient pathway for carrying water and dissolved mineral ions from the roots up to the leaves.",
+              "A xylem vessel is a dead cell that has lost its cytoplasm and nucleus, leaving a hollow space. The end walls between neighbouring cells break down so that the cells join end to end to form a long, continuous tube through which water can flow without obstruction. The walls are thickened and strengthened with lignin, which is waterproof (so the water stays in the tube) and prevents the vessel from collapsing inwards under the tension created as water is pulled upwards. Together these adaptations make the xylem an efficient pathway for carrying water and dissolved mineral ions from the roots up to the leaves.",
             markScheme: [
               "Dead, hollow cell with no cytoplasm/nucleus — provides a clear space for water [1]",
               "End walls broken down — forms a continuous tube / unobstructed flow [1]",
-              "Lignified walls — strength / prevent collapse / waterproof [1]",
-              "Adapted to carry water (and mineral ions) up to the leaves [1]",
+              "Walls thickened with lignin — strong / do not collapse inwards [1]",
+              "Lignin is waterproof, so water stays in the tube; OR another correct feature, e.g. pits let water pass sideways between vessels [1]",
             ],
             commonError:
               "Saying the xylem 'pumps' water — water is pulled up passively; xylem provides a strengthened, open pathway.",
@@ -2443,10 +2446,10 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             modelAnswer:
               "Firstly, the sperm cell is small and has a flagellum (tail) for swimming, whereas the egg cell is large and has no means of swimming. This is because the sperm must travel to reach the egg, while the egg is moved passively along the oviduct. Secondly, the egg cell contains a large store of nutrients (food reserves) in its cytoplasm to nourish the developing embryo after fertilisation, whereas the sperm cell carries very little food and instead has many mitochondria to power its swimming. These differences reflect their roles: the sperm is adapted for movement, the egg for supplying the early embryo.",
             markScheme: [
-              "Difference 1: sperm has a flagellum/tail for swimming, egg does not — sperm must travel to the egg [1]",
-              "Linked function for difference 1 correctly explained [1]",
-              "Difference 2: egg is large with stored nutrients, sperm is small with little food — egg nourishes the embryo [1]",
-              "Linked function for difference 2 correctly explained [1]",
+              "Difference 1, e.g. sperm has a flagellum (tail), egg has none (accept: sperm has an acrosome / many mitochondria in a midpiece) [1]",
+              "Function linked to difference 1, e.g. the sperm must travel / swim to the egg, which cannot move itself (accept: enzymes let the sperm into the egg / energy for swimming) [1]",
+              "Difference 2, e.g. egg is large with a store of nutrients, sperm is small with very little [1]",
+              "Function linked to difference 2, e.g. the store feeds the embryo after fertilisation [1]",
             ],
             commonError:
               "Listing differences without explaining the function, e.g. 'sperm has a tail, egg is big' with no reasoning.",
@@ -2488,9 +2491,9 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             question: "CHALLENGE: Mitochondria and chloroplasts both contain their own small circular DNA and are surrounded by a double membrane.\n(a) State one feature in this description that mitochondria and chloroplasts share with bacteria. [1]\n(b) Scientists use these similarities to support the endosymbiotic theory. State, in simple terms, what this theory proposes. [2]\n(c) Suggest why an animal cell contains mitochondria but no chloroplasts. [2]",
             marks: 5,
             modelAnswer:
-              "(a) They contain their own small circular DNA, just as bacteria have a circular chromosome (the double membrane is also acceptable).\n(b) The endosymbiotic theory proposes that mitochondria and chloroplasts evolved from ancient free-living bacteria that were taken inside (engulfed by) a larger host cell long ago, and then survived and reproduced inside it, eventually becoming permanent organelles.\n(c) An animal cell needs mitochondria to release energy by aerobic respiration, but it does not photosynthesise to make its own food (it obtains food by eating), so it has no need for chloroplasts and therefore does not contain them.",
+              "(a) They contain their own small circular DNA, just as bacteria have a circular chromosome. (The double membrane is evidence that one cell was taken inside another; a bacterial cell has a single cell membrane inside its wall.)\n(b) The endosymbiotic theory proposes that mitochondria and chloroplasts evolved from ancient free-living bacteria that were taken inside (engulfed by) a larger host cell long ago, and then survived and reproduced inside it, eventually becoming permanent organelles.\n(c) An animal cell needs mitochondria to release energy by aerobic respiration, but it does not photosynthesise to make its own food (it obtains food by eating), so it has no need for chloroplasts and therefore does not contain them.",
             markScheme: [
-              "(a) Their own circular DNA / double membrane (bacteria-like feature) [1]",
+              "(a) Their own (small) circular DNA [1]",
               "(b) Mitochondria/chloroplasts evolved from bacteria taken inside a host cell [1]",
               "(b) They survived/reproduced inside and became permanent organelles [1]",
               "(c) Animal cells respire so need mitochondria [1]",

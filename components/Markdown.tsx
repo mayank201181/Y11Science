@@ -2,12 +2,15 @@
 
 import React from "react";
 
-// Minimal markdown-lite: paragraphs, blank-line separated; "- " bullet lists;
-// **bold**, *italic*, `code`. No HTML injection — we build React nodes.
+// Markdown-lite for every piece of content text. No HTML injection: we build React nodes.
+//   blank line = new paragraph · a single line break is kept (worked examples, equations)
+//   "- " bullets and "1. " numbered lists, also straight after a lead-in line
+//   "| a | b |" tables · "### Heading" · **bold**, *italic*, `code`
 
 function inline(text: string, keyBase: string): React.ReactNode[] {
   const nodes: React.ReactNode[] = [];
-  const regex = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+  // **bold** may hold *italic*; a lone * with spaces round it (3 * 4) stays an asterisk.
+  const regex = /(\*\*(?:[^*]|\*(?!\*)[^*]*\*)+?\*\*|\*(?![\s*])[^*]+\*|`[^`]+`)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let i = 0;
@@ -15,7 +18,7 @@ function inline(text: string, keyBase: string): React.ReactNode[] {
     if (m.index > last) nodes.push(text.slice(last, m.index));
     const tok = m[0];
     const key = `${keyBase}-${i++}`;
-    if (tok.startsWith("**")) nodes.push(<strong key={key}>{tok.slice(2, -2)}</strong>);
+    if (tok.startsWith("**")) nodes.push(<strong key={key}>{inline(tok.slice(2, -2), key)}</strong>);
     else if (tok.startsWith("`")) nodes.push(<code key={key}>{tok.slice(1, -1)}</code>);
     else nodes.push(<em key={key}>{tok.slice(1, -1)}</em>);
     last = m.index + tok.length;
@@ -24,24 +27,90 @@ function inline(text: string, keyBase: string): React.ReactNode[] {
   return nodes;
 }
 
+type Kind = "ul" | "ol" | "table" | "h" | "p";
+interface Run {
+  kind: Kind;
+  lines: string[];
+  start: number;
+}
+
+const BULLET = /^\s*[-•]\s+/;
+const NUMBERED = /^\s*(\d+)[.)]\s+/;
+const HEADING = /^\s*#{2,4}\s+/;
+
+/** Split one block into runs, so "Lead-in:\n- a\n- b" becomes a paragraph and then a list. */
+function toRuns(block: string): Run[] {
+  const runs: Run[] = [];
+  for (const line of block.split("\n")) {
+    const num = line.match(NUMBERED);
+    const kind: Kind = /^\s*\|.*\|\s*$/.test(line) ? "table" : HEADING.test(line) ? "h" : BULLET.test(line) ? "ul" : num ? "ol" : "p";
+    const text = kind === "ul" ? line.replace(BULLET, "") : kind === "ol" ? line.replace(NUMBERED, "") : kind === "h" ? line.replace(HEADING, "") : line.trim();
+    const last = runs[runs.length - 1];
+    if (last && last.kind === kind && kind !== "h") last.lines.push(text);
+    else runs.push({ kind, lines: [text], start: num ? Number(num[1]) : 1 });
+  }
+  return runs;
+}
+
+const cells = (row: string) => row.replace(/^\s*\|/, "").replace(/\|\s*$/, "").split("|").map((c) => c.trim());
+
+function Table({ rows, id }: { rows: string[]; id: string }) {
+  const [head, ...body] = rows.filter((r) => !/^\s*\|(?:\s*:?-+:?\s*\|)+\s*$/.test(r)).map(cells);
+  return (
+    <div className="my-3 overflow-x-auto">
+      <table className="w-full min-w-max border-collapse text-left text-sm">
+        <thead>
+          <tr>
+            {head.map((c, i) => (
+              <th key={i} className="border border-black/15 bg-black/5 px-2.5 py-1.5 font-bold dark:border-white/20 dark:bg-white/10">
+                {inline(c, `${id}-h${i}`)}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {body.map((r, ri) => (
+            <tr key={ri}>
+              {r.map((c, ci) => (
+                <td key={ci} className="max-w-[18rem] border border-black/15 px-2.5 py-1.5 align-top whitespace-normal dark:border-white/20">
+                  {inline(c, `${id}-${ri}-${ci}`)}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export function Markdown({ text, className = "" }: { text: string; className?: string }) {
   const blocks = text.trim().split(/\n\s*\n/);
   return (
     <div className={`prose-lite ${className}`}>
-      {blocks.map((block, bi) => {
-        const lines = block.split("\n");
-        const isList = lines.every((l) => l.trim().startsWith("- "));
-        if (isList) {
-          return (
-            <ul key={bi}>
-              {lines.map((l, li) => (
-                <li key={li}>{inline(l.trim().slice(2), `${bi}-${li}`)}</li>
-              ))}
-            </ul>
-          );
-        }
-        return <p key={bi}>{inline(block.replace(/\n/g, " "), `${bi}`)}</p>;
-      })}
+      {blocks.map((block, bi) => (
+        <React.Fragment key={bi}>
+          {toRuns(block).map((run, ri) => {
+            const key = `${bi}-${ri}`;
+            if (run.kind === "table") return <Table key={key} id={key} rows={run.lines} />;
+            if (run.kind === "h") return <p key={key} className="font-bold">{inline(run.lines[0], key)}</p>;
+            if (run.kind === "ul" || run.kind === "ol") {
+              const items = run.lines.map((l, li) => <li key={li}>{inline(l, `${key}-${li}`)}</li>);
+              return run.kind === "ul" ? <ul key={key}>{items}</ul> : <ol key={key} start={run.start}>{items}</ol>;
+            }
+            return (
+              <p key={key}>
+                {run.lines.map((l, li) => (
+                  <React.Fragment key={li}>
+                    {li > 0 && <br />}
+                    {inline(l, `${key}-${li}`)}
+                  </React.Fragment>
+                ))}
+              </p>
+            );
+          })}
+        </React.Fragment>
+      ))}
     </div>
   );
 }

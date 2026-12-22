@@ -60,7 +60,7 @@ const p1Extra: MCQ[] = [
     guideRef: "The Nuclear Symbol and Calculations: Pulling It All Together",
     difficulty: "core",
     hints: [
-      "In ᴬ_Z X, the bottom number Z gives the proton number.",
+      "In a nuclear symbol, the bottom number is the proton number, Z.",
       "For a neutral atom, electrons equal protons, and neutrons = A − Z.",
       "Calculate 108 − 47 to find the neutron count.",
     ],
@@ -904,9 +904,9 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-atoms-bm5-05",
         question:
-          "Brass (copper and zinc) and steel (iron with carbon and other metals) are alloys whose metals are blended without being chemically combined in a fixed ratio. How are alloys classified?",
+          "Brass (copper and zinc) and steel (iron with a little carbon, and often other metals) are alloys: their elements are blended without being chemically combined in a fixed ratio. How are alloys classified?",
         options: [
-          "Mixtures, because the metals are physically combined in variable proportions",
+          "Mixtures, because their elements are mixed together in variable proportions",
           "Compounds, because melting metals together forms a new pure substance",
           "Elements, because all alloys consist entirely of metallic atoms",
           "Molecules, because different metal atoms bond in fixed whole-number ratios",
@@ -1334,7 +1334,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-atoms-bm6-06",
         question:
-          "Lithium has two naturally occurring isotopes, ⁶Li and ⁷Li, and its relative atomic mass on the Periodic Table is 6.9. Without doing algebra, what does this value immediately tell you?",
+          "Lithium has two naturally occurring isotopes, ⁶Li and ⁷Li, and its relative atomic mass is 6.9. Without doing algebra, what does this value immediately tell you?",
         options: [
           "⁷Li is by far the more abundant isotope, pulling Ar very close to 7",
           "⁶Li is by far the more abundant isotope, keeping Ar below 7",
@@ -1459,7 +1459,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["60%", "40%", "20%", "50%"],
         answerIndex: 1,
         explanation:
-          "Let ¹⁹¹Z = x% and ¹⁹³Z = (100 − x)%. Then (191x + 193(100 − x)) ÷ 100 = 192.2 → 191x + 19300 − 193x = 19220 → −2x = −80 → x = 40%. Because Ar = 192.2 lies above the 192.0 midpoint, ¹⁹³Z (60%) is more abundant and ¹⁹¹Z is 40%. Reporting 60% is the classic error of solving for the wrong isotope, while 20% ignores the 2-unit gap between 191 and 193.",
+          "Let ¹⁹¹Z = x% and ¹⁹³Z = (100 − x)%. Then (191x + 193(100 − x)) ÷ 100 = 192.2 → 191x + 19300 − 193x = 19220 → −2x = −80 → x = 40%. Because Ar = 192.2 lies above the 192.0 midpoint, ¹⁹³Z (60%) is more abundant and ¹⁹¹Z is 40%. Reporting 60% is the classic error of solving for the wrong isotope, while 20% comes from reading the 0.2 in 192.2 as a percentage.",
         guideRef: "Relative Atomic Mass from Isotopic Abundances",
         difficulty: "challenge",
         hints: [

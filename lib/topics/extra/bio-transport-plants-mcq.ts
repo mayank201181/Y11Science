@@ -90,7 +90,7 @@ const p1Extra: MCQ[] = [
       "How does arranging vascular bundles in a ring near the outer edge of a dicotyledonous stem benefit the plant mechanically?",
     options: [
       "It concentrates all weight at the centre to anchor the stem during pulling",
-      "It resists sideways bending stresses caused by wind and the shoot's gravity",
+      "It resists sideways bending stresses caused by wind and the shoot's weight",
       "It allows the outer stem to stretch flexibly without developing any lignin",
       "It shields the xylem from sunlight so water inside cannot evaporate sideways",
     ],
@@ -107,7 +107,7 @@ const p1Extra: MCQ[] = [
   {
     id: "bio-transport-plants-bm1-16",
     question:
-      "In a dicotyledonous root, what is the role of the endodermis surrounding the central vascular tissue?",
+      "Extension (beyond 4BI1): In a dicotyledonous root, what is the role of the endodermis surrounding the central vascular tissue?",
     options: [
       "It extends long root hairs into the soil to increase absorption area",
       "It carries out photosynthesis to supply glucose for active ion loading",
@@ -147,7 +147,7 @@ const p1Extra: MCQ[] = [
   {
     id: "bio-transport-plants-bm1-18",
     question:
-      "In early spring, before new leaves open, stored carbohydrates in a tree's roots are converted to sucrose and transported upward to developing leaf buds. Which row correctly identifies the source, sink, and tissue?",
+      "Extension (beyond 4BI1): In its second spring, before new leaves open, a sugar beet plant moves sucrose stored in its root upward to the developing leaf buds. Which row correctly identifies the source, sink, and tissue?",
     options: [
       "Source: roots; sink: developing buds; tissue: phloem",
       "Source: developing buds; sink: roots; tissue: phloem",
@@ -177,7 +177,7 @@ const p1Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Roots experience longitudinal pulling (tensile) forces when wind pulls on the above-ground shoot and as water is drawn upward; a central cable-like core of lignified xylem resists snapping under tension best. Confusing tension resistance (root centre) with bending resistance (stem outer ring) is a classic exam mix-up.",
+      "Roots experience longitudinal pulling (tensile) forces when wind pulls on the above-ground shoot; a central cable-like core of lignified xylem resists snapping under tension best. Confusing tension resistance (root centre) with bending resistance (stem outer ring) is a classic exam mix-up.",
     hints: [
       "Imagine pulling a rope straight out of the ground — where is the strongest place to put its steel core?",
       "Match tension stress to roots and bending stress to stems.",
@@ -274,7 +274,7 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-transport-plants-bm2-14",
     question:
-      "As water crosses the root cortex toward the xylem, how does the apoplast pathway differ from the symplast pathway?",
+      "Extension (beyond 4BI1): As water crosses the root cortex toward the xylem, how does the apoplast pathway differ from the symplast pathway?",
     options: [
       "Apoplast requires ATP from respiration, whereas symplast is completely passive",
       "Apoplast moves water through xylem vessels, whereas symplast uses phloem",
@@ -294,7 +294,7 @@ const p2Extra: MCQ[] = [
   {
     id: "bio-transport-plants-bm2-15",
     question:
-      "Why can water travelling across the root cortex via the apoplast pathway NOT continue through cell walls all the way into the xylem?",
+      "Extension (beyond 4BI1): Why can water travelling across the root cortex via the apoplast pathway NOT continue through cell walls all the way into the xylem?",
     options: [
       "Cortex cells near the xylem lack cellulose cell walls completely",
       "The Casparian strip in the endodermis blocks cell-wall flow, forcing water into cells",
@@ -421,7 +421,7 @@ const p3Extra: MCQ[] = [
   {
     id: "bio-transport-plants-bm3-11",
     question:
-      "In bright light, guard cells actively take up which mineral ions to lower their water potential and draw water in by osmosis?",
+      "Extension (beyond 4BI1): In bright light, guard cells actively take up which mineral ions to lower their water potential and draw water in by osmosis?",
     options: [
       "Nitrate ions",
       "Calcium ions",
@@ -605,7 +605,7 @@ const p3Extra: MCQ[] = [
       "During a severe midday drought, a plant's stomata close completely even though sunlight is bright. What is the immediate biological trade-off of closing the stomata?",
     options: [
       "Water loss stops, while carbon dioxide uptake rises rapidly through the cuticle",
-      "Water vapour loss is sharply cut, but carbon dioxide entry slows photosynthesis",
+      "Water vapour loss is sharply cut, but less carbon dioxide enters, so photosynthesis slows",
       "Water uptake by root hairs reverses, while transpiration speeds up through stems",
       "Mineral ion active transport stops, while glucose production doubles in leaves",
     ],
@@ -841,18 +841,18 @@ const paper5: Paper<MCQ> = {
     {
       id: "bio-transport-plants-bm5-01",
       question:
-        "Which row accurately compares transpiration and translocation in a flowering plant?",
+        "Which row accurately compares the transpiration stream and translocation in a flowering plant?",
       options: [
-        "Transpiration: sucrose upward, active; Translocation: water both ways, passive",
-        "Transpiration: water upward, passive; Translocation: sucrose both ways, active",
-        "Transpiration: water both ways, passive; Translocation: minerals upward, active",
-        "Transpiration: minerals upward, active; Translocation: sucrose downward only, passive",
+        "Transpiration stream: sucrose upward, active; Translocation: water both ways, passive",
+        "Transpiration stream: water upward, passive; Translocation: sucrose both ways, active",
+        "Transpiration stream: water both ways, passive; Translocation: minerals upward, active",
+        "Transpiration stream: minerals upward, active; Translocation: sucrose downward only, passive",
       ],
       answerIndex: 1,
       explanation:
-        "Transpiration is passive upward movement of water (and mineral ions) in dead xylem driven by evaporation, whereas translocation is movement of sucrose (and amino acids) both up and down living phloem requiring ATP for active loading. A classic exam error is claiming translocation goes downward only or that transpiration uses ATP.",
+        "The transpiration stream is the passive upward movement of water (and mineral ions) in dead xylem, driven by evaporation, whereas translocation is movement of sucrose (and amino acids) both up and down living phloem requiring ATP for active loading. A classic exam error is claiming translocation goes downward only or that transpiration uses ATP.",
       hints: [
-        "Use the cue: water + up + dead + passive = transpiration.",
+        "Use the cue: water + up + dead + passive = transpiration stream.",
         "Use the cue: sugar + either way + living + active loading = translocation.",
       ],
       difficulty: "warmup",
@@ -901,7 +901,7 @@ const paper5: Paper<MCQ> = {
     {
       id: "bio-transport-plants-bm5-04",
       question:
-        "Along the symplast pathway across a root cortex, water moves from one living cell's cytoplasm to the next through which fine connections?",
+        "Extension (beyond 4BI1): Along the symplast pathway across a root cortex, water moves from one living cell's cytoplasm to the next through which fine connections?",
       options: [
         "Stomatal pores",
         "Casparian strips",
@@ -921,7 +921,7 @@ const paper5: Paper<MCQ> = {
     {
       id: "bio-transport-plants-bm5-05",
       question:
-        "Which sequence correctly describes how guard cells open a stoma when sunlight illuminates a leaf?",
+        "Extension (beyond 4BI1): Which sequence correctly describes how guard cells open a stoma when sunlight illuminates a leaf?",
       options: [
         "Guard cells lose potassium → water enters by osmosis → cells become flaccid → pore opens",
         "Water enters by active transport → potassium leaves → cells shrink → pore opens",
@@ -982,7 +982,7 @@ const paper5: Paper<MCQ> = {
     {
       id: "bio-transport-plants-bm5-08",
       question:
-        "On a sunny summer afternoon, a potato plant is actively photosynthesising and growing new underground tubers. Which row correctly names a source and a sink for translocation?",
+        "Extension (beyond 4BI1): On a sunny summer afternoon, a potato plant is actively photosynthesising and growing new underground tubers. Which row correctly names a source and a sink for translocation?",
       options: [
         "Source: underground tubers; sink: mature green leaves",
         "Source: dead stem xylem; sink: waxy leaf cuticle",
@@ -1397,7 +1397,7 @@ const paper6: Paper<MCQ> = {
     {
       id: "bio-transport-plants-bm6-08",
       question:
-        "Why does water move faster across the outer root cortex via the apoplast pathway than via the symplast pathway?",
+        "Extension (beyond 4BI1): Why does water move faster across the outer root cortex via the apoplast pathway than via the symplast pathway?",
       options: [
         "Apoplast water is pushed rapidly by ATP-powered pumps in the cellulose cell walls",
         "Symplast water is blocked by the Casparian strip right at the root hair epidermis",
@@ -1602,7 +1602,7 @@ const paper6: Paper<MCQ> = {
     {
       id: "bio-transport-plants-bm6-18",
       question:
-        "In autumn, before shedding its leaves, a deciduous tree breaks down leaf proteins into amino acids and transports them down to the trunk and roots for winter storage. Which accurately describes this process?",
+        "Extension (beyond 4BI1): In autumn, before shedding its leaves, a deciduous tree breaks down leaf proteins into amino acids and transports them down to the trunk and roots for winter storage. Which accurately describes this process?",
       options: [
         "Translocation through living phloem with yellowing leaves acting as the source",
         "Transpiration through dead xylem with yellowing leaves acting as the sink",
@@ -1631,7 +1631,7 @@ const paper6: Paper<MCQ> = {
       ],
       answerIndex: 3,
       explanation:
-        "First find the volume displaced when the bubble moves 40 mm: Volume = π × r² × distance = 3.14 × (0.4)² × 40 = 3.14 × 0.16 × 40 = 20.096 mm³. Then Time = Volume ÷ Rate = 20.096 ÷ 2.512 = 8.0 minutes. Common traps are dividing raw distance 40 mm by volume rate 2.512 mm³ min⁻¹ (≈ 16.0), stopping at the volume 20.1 mm³, or mis-squaring 0.4.",
+        "First find the volume displaced when the bubble moves 40 mm: Volume = π × r² × distance = 3.14 × (0.4)² × 40 = 3.14 × 0.16 × 40 = 20.096 mm³. Then Time = Volume ÷ Rate = 20.096 ÷ 2.512 = 8.0 minutes. Common traps are dividing raw distance 40 mm by volume rate 2.512 mm³ min⁻¹ (15.9, close to 16.0), stopping at the volume 20.1 mm³, or mis-squaring 0.4.",
       hints: [
         "First calculate the volume of a 40 mm cylinder of water in the capillary: Volume = 3.14 × 0.4² × 40.",
         "Then rearrange Rate = Volume ÷ Time to find Time = Volume ÷ Rate.",

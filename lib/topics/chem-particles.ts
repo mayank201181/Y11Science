@@ -21,7 +21,7 @@ export const chemParticles: Topic = {
 
 **Gas** particles are widely separated, moving rapidly and randomly in all directions with negligible forces between them. Result: no fixed shape, no fixed volume (fills the container), and high compressibility because there is a lot of empty space between particles.
 
-- The density order solid > liquid >> gas arises because gases have far more space between particles.
+- The usual density order is solid > liquid >> gas. A gas is much less dense because there is far more space between its particles. (Water is an exception: ice is less dense than liquid water, so it floats.)
 - Compressibility of gases: you can squeeze a gas into a smaller volume because there is mostly empty space between particles.
 - Liquids and solids are almost incompressible because particles are already touching.`,
       diagrams: [
@@ -32,43 +32,65 @@ export const chemParticles: Topic = {
   <!-- SOLID -->
   <text x="53" y="18" text-anchor="middle" font-size="11" fill="#38bdf8" font-family="sans-serif">SOLID</text>
   <rect x="8" y="24" width="90" height="90" rx="4" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
-  <circle cx="26" cy="42" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="53" cy="42" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="80" cy="42" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="26" cy="69" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="53" cy="69" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="80" cy="69" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="26" cy="96" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="53" cy="96" r="8" fill="#38bdf8" opacity="0.85"/>
-  <circle cx="80" cy="96" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="57" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="57" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="57" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="57" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="57" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="73" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="73" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="73" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="73" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="73" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="89" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="89" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="89" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="89" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="89" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="21" cy="105" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="37" cy="105" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="53" cy="105" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="69" cy="105" r="8" fill="#38bdf8" opacity="0.85"/>
+  <circle cx="85" cy="105" r="8" fill="#38bdf8" opacity="0.85"/>
   <text x="53" y="128" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Regular lattice</text>
   <text x="53" y="140" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">vibrate in place</text>
   <!-- LIQUID -->
   <text x="160" y="18" text-anchor="middle" font-size="11" fill="#34d399" font-family="sans-serif">LIQUID</text>
   <rect x="115" y="24" width="90" height="90" rx="4" fill="none" stroke="#34d399" stroke-width="1.5"/>
-  <circle cx="130" cy="46" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="157" cy="36" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="182" cy="50" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="135" cy="72" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="162" cy="68" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="185" cy="78" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="128" cy="97" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="155" cy="95" r="8" fill="#34d399" opacity="0.85"/>
-  <circle cx="181" cy="100" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="123" cy="105" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="139" cy="105" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="155" cy="105" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="181" cy="105" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="197" cy="105" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="168" cy="95.7" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="189" cy="91.1" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="152.2" cy="89.2" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="123" cy="89" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="137.7" cy="82.6" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="165.2" cy="79.9" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="181" cy="77.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="197" cy="77.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="150.7" cy="73.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="123" cy="73" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="136.9" cy="65.1" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="170.8" cy="64.9" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="189" cy="63.4" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="156.3" cy="58.3" r="8" fill="#34d399" opacity="0.85"/>
+  <circle cx="123" cy="57" r="8" fill="#34d399" opacity="0.85"/>
   <text x="160" y="128" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Close, disordered</text>
   <text x="160" y="140" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">slide past each other</text>
   <!-- GAS -->
   <text x="267" y="18" text-anchor="middle" font-size="11" fill="#fbbf24" font-family="sans-serif">GAS</text>
   <rect x="222" y="24" width="90" height="90" rx="4" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
-  <circle cx="238" cy="40" r="7" fill="#fbbf24" opacity="0.85"/>
-  <circle cx="295" cy="55" r="7" fill="#fbbf24" opacity="0.85"/>
-  <circle cx="248" cy="88" r="7" fill="#fbbf24" opacity="0.85"/>
-  <circle cx="300" cy="100" r="7" fill="#fbbf24" opacity="0.85"/>
-  <circle cx="262" cy="60" r="7" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="238" cy="40" r="8" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="295" cy="55" r="8" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="248" cy="88" r="8" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="300" cy="100" r="8" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="262" cy="60" r="8" fill="#fbbf24" opacity="0.85"/>
   <text x="267" y="128" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">Widely separated</text>
   <text x="267" y="140" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">fast random motion</text>
   <!-- Legend -->
-  <text x="160" y="165" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Density: solid > liquid >> gas</text>
+  <text x="160" y="165" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Usual density: solid > liquid >> gas</text>
   <text x="160" y="180" text-anchor="middle" font-size="10" fill="#eef0ff" font-family="sans-serif">Compressibility: gas >> liquid ≈ solid</text>
 </svg>`,
         },
@@ -78,13 +100,13 @@ export const chemParticles: Topic = {
         "Liquids have a fixed volume but no fixed shape; particles slide past each other.",
         "Gases have no fixed shape or volume; particles move rapidly and are widely separated.",
         "Gases are compressible because there is a large amount of empty space between particles.",
-        "Density order: solid > liquid >> gas (gas particles are much more spread out).",
+        "Usual density order: solid > liquid >> gas (gas particles are much more spread out). Ice is an exception: it floats on water.",
       ],
       discovery: {
         problem: "A bicycle tyre can be pumped harder and harder without the tyre bursting immediately. Why can you add more and more air into the same volume, but you cannot do the same with water?",
         idea: "Gas particles are already far apart with large empty spaces between them, so they can be forced closer together (compressed). Water molecules are already touching their neighbours, so there is almost no space to reduce — the liquid is essentially incompressible.",
       },
-      whyItWorks: "The kinetic particle model treats particles as hard spheres with negligible volume compared to the space between them (especially in gases). Forces between gas particles are negligible at normal conditions, so the only thing resisting compression is the kinetic energy of the particles themselves — and you can overcome that by applying pressure.",
+      whyItWorks: "In a gas, the particles themselves take up very little of the volume compared with the empty space between them. Forces between gas particles are negligible at normal conditions, so all that resists compression is the particles colliding with the walls (the gas pressure) — and you can overcome that by pushing harder.",
     },
     {
       heading: "Changes of State",
@@ -104,17 +126,17 @@ The changes of state split neatly by their energy direction:
 - *Energy released (exothermic)*: freezing, condensation and deposition — forces between particles re-form, so energy is given **out** to the surroundings.
 
 **Energy and changes of state**
-During a change of state, energy is used to **break or weaken the forces between particles** (intermolecular forces), *not* to raise the temperature. This is why temperature stays constant during melting and boiling even though energy is being supplied. The energy supplied during melting is called the **latent heat of fusion**; during boiling it is the **latent heat of vaporisation**.
+When a substance melts or boils, the energy supplied is used to **break or weaken the forces between particles** (intermolecular forces, if the substance is made of molecules), *not* to raise the temperature. This is why temperature stays constant during melting and boiling even though energy is being supplied. The energy supplied during melting is called the **latent heat of fusion**; during boiling it is the **latent heat of vaporisation**.
 
 **Particle view**
 - Melting: vibrating solid particles gain enough energy to break free from lattice positions and slide past each other.
 - Boiling: surface and bulk liquid particles gain enough energy to overcome intermolecular forces completely and escape as gas.
 - Evaporation: only the fastest-moving surface particles have enough energy to escape; the slower ones stay behind, so the *average* kinetic energy of the remaining liquid falls → the liquid cools.`,
       keyPoints: [
-        "During a change of state, temperature remains constant because energy goes into breaking forces between particles, not raising KE.",
+        "While a pure substance melts or boils, its temperature stays constant because the energy goes into breaking forces between particles, not raising KE.",
         "Melting point and freezing point of a pure substance are the same temperature.",
         "Boiling occurs throughout the liquid at a fixed temperature; evaporation occurs only at the surface at any temperature.",
-        "Evaporation causes cooling because the higher-energy particles escape, leaving behind lower-energy (cooler) particles.",
+        "Evaporation causes cooling because the highest-energy particles escape, so the average kinetic energy (and the temperature) of the liquid left behind falls.",
         "Sublimation is solid → gas directly (e.g. iodine, dry ice); deposition is the reverse, gas → solid directly.",
         "Melting, boiling, evaporation and sublimation are endothermic (absorb energy); freezing, condensation and deposition are exothermic (release energy).",
       ],
@@ -146,7 +168,7 @@ A **pure substance** gives sharp, flat plateaus. An **impure substance** or mixt
   <!-- Axes -->
   <line x1="40" y1="170" x2="300" y2="170" stroke="#b7bce0" stroke-width="1.5"/>
   <line x1="40" y1="20" x2="40" y2="170" stroke="#b7bce0" stroke-width="1.5"/>
-  <text x="170" y="190" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Time (constant heating)</text>
+  <text x="170" y="182" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif">Time (constant heating)</text>
   <text x="12" y="95" text-anchor="middle" font-size="10" fill="#b7bce0" font-family="sans-serif" transform="rotate(-90,12,95)">Temperature</text>
   <!-- Curve segments -->
   <!-- Solid rising -->
@@ -161,9 +183,9 @@ A **pure substance** gives sharp, flat plateaus. An **impure substance** or mixt
   <line x1="255" y1="75" x2="295" y2="45" stroke="#fbbf24" stroke-width="2.5"/>
   <!-- Labels -->
   <text x="60" y="155" font-size="9" fill="#38bdf8" font-family="sans-serif">Solid</text>
-  <text x="90" y="118" font-size="9" fill="#a78bfa" font-family="sans-serif">Melting point (both S+L)</text>
-  <text x="140" y="105" font-size="9" fill="#34d399" font-family="sans-serif">Liquid</text>
-  <text x="190" y="68" font-size="9" fill="#fb7185" font-family="sans-serif">Boiling point (both L+G)</text>
+  <text x="84" y="138" font-size="9" fill="#a78bfa" font-family="sans-serif">Melting: solid + liquid</text>
+  <text x="162" y="112" font-size="9" fill="#34d399" font-family="sans-serif">Liquid</text>
+  <text x="189" y="88" font-size="9" fill="#fb7185" font-family="sans-serif">Boiling: liquid + gas</text>
   <text x="258" y="55" font-size="9" fill="#fbbf24" font-family="sans-serif">Gas</text>
   <!-- MP dashed line -->
   <line x1="40" y1="125" x2="80" y2="125" stroke="#a78bfa" stroke-width="1" stroke-dasharray="3,3"/>
@@ -172,7 +194,7 @@ A **pure substance** gives sharp, flat plateaus. An **impure substance** or mixt
   <line x1="40" y1="75" x2="185" y2="75" stroke="#fb7185" stroke-width="1" stroke-dasharray="3,3"/>
   <text x="36" y="79" text-anchor="end" font-size="8" fill="#fb7185" font-family="sans-serif">BP</text>
   <!-- Note -->
-  <text x="160" y="185" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">Flat plateaus = constant T during change of state</text>
+  <text x="170" y="195" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">Flat plateaus = constant T during change of state</text>
 </svg>`,
         },
       ],
@@ -198,7 +220,7 @@ Increasing temperature → particles move faster (higher kinetic energy) → the
 Decreasing temperature → slower particles → fewer, softer collisions → **pressure decreases**.
 
 **Temperature and gas volume (at constant pressure)**
-If pressure is kept constant and temperature rises, the gas must expand (volume increases) to maintain the same pressure — particles are hitting harder, so the container must get bigger to keep the hit-frequency and force per unit area constant.
+If pressure is kept constant and temperature rises, the gas must expand (volume increases) to maintain the same pressure — each hit is harder, so the gas must take up more space until each unit area of wall is hit less often and the force per unit area (the pressure) is back to its original value.
 
 **Pressure and gas volume (at constant temperature)**
 Increasing pressure on a fixed amount of gas compresses it → **volume decreases** (Boyle's law qualitatively: pressure and volume are inversely proportional at constant temperature).
@@ -219,7 +241,7 @@ All these effects are explained by the frequency and force of particle collision
         "Increasing temperature increases gas volume (at constant pressure) because the gas must expand to maintain pressure.",
         "Increasing pressure decreases gas volume (at constant temperature) — particles are forced closer together.",
         "All gas behaviour is explained by the frequency and force of particle collisions with the container walls.",
-        "At IGCSE, these relationships are qualitative (no calculations with PV = nRT required at IGCSE).",
+        "IGCSE Chemistry (4CH1) sets no gas-law calculations, but IGCSE Physics (4PH1) does: p₁V₁ = p₂V₂ and p₁/T₁ = p₂/T₂ (T in kelvin). PV = nRT is not needed for either.",
       ],
       strategies: ["particle collision model", "cause-and-effect reasoning"],
       whyItWorks: "Gas pressure arises because particles constantly bombard the container walls. Any factor that increases collision frequency or collision force (temperature) or reduces the area/volume over which those forces act (compression) will increase the measured pressure.",
@@ -232,13 +254,13 @@ Diffusion is evidence that particles are in **constant, random motion** — even
 
 **Classic demonstrations**
 - **Bromine gas** in air: a brown gas placed at the bottom of a gas jar and connected to a gas jar of air — the brown colour spreads upward as bromine molecules diffuse into the air.
-- **Potassium manganate(VII)** (potassium permanganate) crystals in water: a purple colour slowly spreads through the water as KMnO₄ ions diffuse.
+- **Potassium manganate(VII)** (potassium permanganate) crystals in water: a purple colour slowly spreads through the water as the purple manganate(VII) ions diffuse.
 
 **Factors affecting the rate of diffusion**
 
 1. **Relative molecular mass (Mr)**: lighter molecules diffuse faster. By Graham's law, rate ∝ 1/√Mr. At the same temperature, lighter molecules move faster on average, so they spread more quickly.
 2. **Temperature**: higher temperature → greater kinetic energy → faster particle motion → faster diffusion.
-3. **Concentration gradient**: steeper gradient → faster net movement (not specifically a rate-of-spread factor in IGCSE, but conceptually important).
+3. **Concentration gradient**: steeper gradient → faster net movement (IGCSE Biology 4BI1 names this factor too).
 
 **The ammonia–hydrochloric acid gas-tube experiment**
 A long glass tube has a pad of cotton wool soaked in concentrated aqueous ammonia (NH₃) at one end and a pad soaked in concentrated hydrochloric acid (HCl) at the other. Both substances release vapour that diffuses along the tube. When NH₃(g) and HCl(g) meet they react:
@@ -260,36 +282,36 @@ Brownian motion is powerful evidence for kinetic particle theory because it show
   <rect x="20" y="80" width="280" height="40" rx="8" fill="none" stroke="#b7bce0" stroke-width="2"/>
   <!-- NH3 cotton wool pad (left) -->
   <rect x="20" y="80" width="22" height="40" rx="4" fill="#34d399" opacity="0.7"/>
-  <text x="31" y="75" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">NH3</text>
+  <text x="31" y="75" text-anchor="middle" font-size="9" fill="#34d399" font-family="sans-serif">NH₃</text>
   <text x="31" y="135" text-anchor="middle" font-size="8" fill="#34d399" font-family="sans-serif">Mr=17</text>
   <!-- HCl cotton wool pad (right) -->
   <rect x="278" y="80" width="22" height="40" rx="4" fill="#fb7185" opacity="0.7"/>
   <text x="289" y="75" text-anchor="middle" font-size="9" fill="#fb7185" font-family="sans-serif">HCl</text>
   <text x="289" y="135" text-anchor="middle" font-size="8" fill="#fb7185" font-family="sans-serif">Mr=36.5</text>
   <!-- NH3 diffusion arrow (longer, going right) -->
-  <line x1="42" y1="100" x2="185" y2="100" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowG)"/>
+  <line x1="42" y1="100" x2="182" y2="100" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowG)"/>
   <!-- HCl diffusion arrow (shorter, going left) -->
-  <line x1="278" y1="100" x2="195" y2="100" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowR)"/>
+  <line x1="278" y1="100" x2="200" y2="100" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arrowR)"/>
   <!-- Arrowheads -->
   <defs>
     <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
       <path d="M0,0 L0,6 L8,3 z" fill="#34d399"/>
     </marker>
-    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="2" refY="3" orient="auto">
-      <path d="M8,0 L8,6 L0,3 z" fill="#fb7185"/>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#fb7185"/>
     </marker>
   </defs>
   <!-- White ring -->
   <rect x="186" y="82" width="10" height="36" rx="3" fill="#eef0ff" opacity="0.9"/>
-  <text x="191" y="72" text-anchor="middle" font-size="8" fill="#eef0ff" font-family="sans-serif">NH4Cl</text>
+  <text x="191" y="72" text-anchor="middle" font-size="8" fill="#eef0ff" font-family="sans-serif">NH₄Cl</text>
   <text x="191" y="62" text-anchor="middle" font-size="8" fill="#eef0ff" font-family="sans-serif">white ring</text>
   <!-- Distance labels -->
   <line x1="42" y1="148" x2="186" y2="148" stroke="#34d399" stroke-width="1"/>
-  <text x="114" y="160" text-anchor="middle" font-size="8" fill="#34d399" font-family="sans-serif">NH3 travels further</text>
+  <text x="114" y="160" text-anchor="middle" font-size="8" fill="#34d399" font-family="sans-serif">NH₃ travels further</text>
   <line x1="196" y1="148" x2="278" y2="148" stroke="#fb7185" stroke-width="1"/>
   <text x="237" y="160" text-anchor="middle" font-size="8" fill="#fb7185" font-family="sans-serif">HCl travels less</text>
   <!-- Caption -->
-  <text x="160" y="185" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">NH3 (Mr 17) diffuses faster than HCl (Mr 36.5)</text>
+  <text x="160" y="185" text-anchor="middle" font-size="9" fill="#b7bce0" font-family="sans-serif">NH₃ (Mr 17) diffuses faster than HCl (Mr 36.5)</text>
 </svg>`,
         },
       ],
@@ -301,9 +323,9 @@ Brownian motion is powerful evidence for kinetic particle theory because it show
         "Diffusion in liquids is much slower than in gases because particles are closer and have more collisions.",
         "Brownian motion (random jiggling of smoke/pollen specks) is evidence that the surrounding molecules are small, fast and in constant random motion.",
       ],
-      thinkDeeper: "Graham's law states that the rate of diffusion is inversely proportional to the square root of the molar mass: rate ∝ 1/√Mr. Using this, the ratio of diffusion speeds of NH₃ to HCl is √36.5/√17 ≈ 1.47. So NH₃ travels about 1.5× as far before they meet — which is consistent with where the ring actually appears. Can you use this to predict where the ring would form in a 60 cm tube?",
+      thinkDeeper: "Graham's law states that the rate of diffusion is inversely proportional to the square root of the molar mass: rate ∝ 1/√Mr. Using this, the ratio of diffusion speeds of NH₃ to HCl is √36.5/√17 ≈ 1.47. So this simple model says NH₃ travels about 1.5× as far before they meet. (In a real tube both gases also collide with air, so the measured ratio is often a little smaller.) Can you use the model to predict where the ring would form in a 60 cm tube?",
       discovery: {
-        problem: "Two gas jars are connected: one contains brown bromine gas and the other contains air. Both jars are sealed with a glass plate between them. When the plate is removed, what do you predict will happen, and why?",
+        problem: "Two gas jars are connected, one on top of the other: the lower jar contains brown bromine gas and the upper jar contains air. Both jars are sealed with a glass plate between them. When the plate is removed, what do you predict will happen, and why?",
         idea: "The brown colour gradually spreads upward into the air jar and fades in the bromine jar until both jars are uniformly pale brown. This happens because bromine molecules (and air molecules) are in constant random motion and diffuse down their respective concentration gradients until concentrations equalise.",
       },
       strategies: ["Mr comparison", "relative speed reasoning", "gradient direction"],
@@ -348,7 +370,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
       "Solid particles are in a regular lattice, vibrate in fixed positions, giving a definite shape and volume.",
       "Liquid particles are close but disordered, can slide past each other — definite volume but no fixed shape.",
       "Gas particles are widely separated, moving rapidly in all directions — no fixed shape or volume, high compressibility.",
-      "During a change of state, temperature stays constant because energy breaks intermolecular forces rather than raising kinetic energy.",
+      "While a pure substance melts or boils, temperature stays constant because the energy breaks forces between particles rather than raising kinetic energy.",
       "The boiling plateau on a heating curve is longer than the melting plateau because more energy is needed to fully separate particles.",
       "Evaporation cools the liquid because the fastest particles escape, lowering the average kinetic energy of those remaining.",
       "Sublimation is the direct change from solid to gas (e.g. iodine, dry ice); deposition is the reverse, gas to solid directly.",
@@ -381,7 +403,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
       { front: "State two pieces of evidence for particle motion in liquids and gases.", back: "1. Diffusion (e.g. bromine spreading through air, KMnO₄ in water). 2. Brownian motion (random jiggling of pollen grains in water, caused by molecular impacts)." },
     ],
     keyTerms: [
-      { term: "Kinetic particle theory", definition: "The model that describes matter as composed of particles in constant, random motion; the speed and energy of motion determines the state." },
+      { term: "Kinetic particle theory", definition: "The model that describes matter as composed of particles in constant, random motion; a substance's state depends on how much energy its particles have compared with the forces between them." },
       { term: "Diffusion", definition: "The net movement of particles from a region of higher concentration to a region of lower concentration due to random particle motion." },
       { term: "Melting point", definition: "The temperature at which a pure solid changes to a liquid; the same temperature as the freezing point." },
       { term: "Boiling point", definition: "The temperature at which a pure liquid changes to a gas throughout the bulk liquid at a given pressure." },
@@ -395,7 +417,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
       { term: "Saturated solution", definition: "A solution that contains the maximum amount of dissolved solute it can hold at a given temperature." },
       { term: "Latent heat", definition: "The energy absorbed or released during a change of state at constant temperature; used to break or form intermolecular forces." },
       { term: "Concentration gradient", definition: "The difference in concentration of a substance between two regions; particles diffuse from high to low concentration." },
-      { term: "Relative molecular mass (Mr)", definition: "The mass of one molecule of a substance relative to 1/12 the mass of a carbon-12 atom; determines how fast molecules move at a given temperature." },
+      { term: "Relative molecular mass (Mr)", definition: "The average mass of one molecule of a substance relative to 1/12 the mass of a carbon-12 atom; determines how fast molecules move at a given temperature." },
       { term: "Ammonium chloride", definition: "NH₄Cl; the white solid formed when ammonia gas and hydrogen chloride gas react: NH₃(g) + HCl(g) → NH₄Cl(s)." },
       { term: "Compressibility", definition: "The ability of a substance to be reduced in volume by applied pressure; gases are highly compressible, liquids and solids are not." },
       { term: "Intermolecular forces", definition: "Forces of attraction between molecules; broken during melting and boiling (requiring energy), and reformed during freezing and condensation (releasing energy)." },
@@ -494,13 +516,13 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
         id: "chem-particles-mcq-q06",
         question: "Why does evaporation cause the temperature of the remaining liquid to fall?",
         options: [
-          "Evaporation requires heat from the surroundings, cooling the environment",
+          "Evaporation gives out heat to the surroundings, so the liquid loses energy",
           "The fastest-moving particles escape, so the average kinetic energy of the remaining liquid decreases",
           "The liquid particles slow down when they reach the surface",
           "Condensation of water vapour above the liquid removes heat from the liquid",
         ],
         answerIndex: 1,
-        explanation: "Only the most energetic (fastest-moving) particles at the surface have enough kinetic energy to overcome intermolecular forces and escape. Losing these high-energy particles lowers the average kinetic energy of those remaining — temperature is proportional to average kinetic energy, so the liquid cools.",
+        explanation: "Only the most energetic (fastest-moving) particles at the surface have enough kinetic energy to overcome intermolecular forces and escape. Losing these high-energy particles lowers the average kinetic energy of those remaining — temperature is proportional to average kinetic energy, so the liquid cools. Evaporation takes energy in (it is endothermic); it does not give heat out.",
         guideRef: "Changes of State",
         difficulty: "core",
         hints: [
@@ -528,7 +550,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
         guideRef: "Changes of State",
         difficulty: "core",
         hints: [
-          "Structure your answer in three stages: solid → melting → liquid → boiling → gas.",
+          "Structure your answer in order: solid → melting → liquid → boiling → gas.",
           "At each plateau on the heating curve, ask yourself: where is the energy going?",
           "Use the phrase 'break/overcome intermolecular forces' rather than just 'melt'.",
           "Mention latent heat for each change of state.",
@@ -545,8 +567,8 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
           "(b) NH₃ has lower Mr (17) than HCl (36.5) / NH₃ molecules are lighter (1)",
           "(b) Lighter molecules move faster at same temperature / NH₃ diffuses faster (1)",
           "(b) NH₃ travels further / ring is closer to HCl end (1)",
-          "(c) Both gases diffuse faster at higher temperature (1)",
-          "(c) Ring appears at the same relative position (Mr ratio unchanged) / ring forms more quickly (1)",
+          "(c) Ring in (about) the same place, still nearer the HCl end (1)",
+          "(c) Both gases diffuse faster by the same factor / Mr values have not changed, so NH₃ is still the faster gas (1)",
         ],
         commonError: "Students often state 'NH₃ diffuses faster because it is a gas' — this is not the reason. The reason is the difference in relative molecular mass.",
         guideRef: "Diffusion",
@@ -1169,7 +1191,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
               "The gas particles attract each other more strongly, pulling the container outwards as it warms",
             ],
             answerIndex: 1,
-            explanation: "Heating makes particles move faster, so they would hit the walls harder and more often. To keep the pressure constant, the gas must expand (larger volume) so that the collision frequency per unit area is restored to its original value.",
+            explanation: "Heating makes particles move faster, so they would hit the walls harder and more often. To keep the pressure constant, the gas must expand (larger volume): the particles are then more spread out, so each unit area of wall is hit less often, which balances the harder hits.",
             guideRef: "The Effect of Temperature and Pressure on Gases",
             difficulty: "core",
             hints: [
@@ -1398,11 +1420,11 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             modelAnswer: "(a) First a rising slope: the solid naphthalene warms as its particles gain kinetic energy. Then a flat plateau at the melting point: the solid melts and the temperature stays constant while forces between particles are broken. Then a rising slope again: the liquid naphthalene warms as its particles gain kinetic energy. (If heated far enough, a second plateau would occur at the boiling point.)\n\n(b) An impure sample would melt over a range of temperatures rather than at one sharp temperature, so the plateau would be sloped/less flat and would occur at a lower temperature than for the pure solid.",
             markScheme: [
               "(a) Rising slope = solid warming / particles gaining kinetic energy (1)",
-              "(a) Flat plateau = melting at constant temperature (1)",
-              "(a) During plateau, forces between particles being broken / temperature constant (1)",
+              "(a) Then a flat section (plateau): temperature constant (1)",
+              "(a) During the flat section the solid melts / forces between particles are overcome (1)",
               "(a) Rising slope after = liquid warming (1)",
               "(b) Impure substance melts over a range of temperatures / plateau not sharp (1)",
-              "(b) Melting occurs at a lower temperature than for the pure substance (1)",
+              "(b) Melts at a lower temperature than the pure solid (1)",
             ],
             commonError: "For (b), students forget that impurity both lowers the melting point and spreads it over a range.",
             guideRef: "Heating and Cooling Curves",
@@ -1437,7 +1459,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
           },
           {
             id: "chem-particles-bq1-08",
-            question: "Define sublimation and give one example of a substance that sublimes. State what you would observe and explain, in terms of particles, why no liquid is seen. [3]",
+            question: "Define sublimation and give one example of a substance that sublimes. Explain, in terms of particles, why no liquid is seen. [3]",
             marks: 3,
             modelAnswer: "Sublimation is the change of state directly from solid to gas without passing through the liquid state. An example is solid iodine (or dry ice, solid carbon dioxide). On warming solid iodine you would see a purple gas form above the crystals with no liquid appearing. No liquid forms because the particles in the solid gain enough energy to break free completely from all the forces holding them in the lattice and escape directly as widely-spaced, fast-moving gas particles, skipping the liquid arrangement entirely.",
             markScheme: [
@@ -1461,10 +1483,10 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             marks: 9,
             modelAnswer: "(a) Starting at 250 °C the gas cools (falling slope). At 218 °C there is a flat section (plateau) where the gas condenses to liquid. The liquid then cools (falling slope). At 80 °C there is a second flat section where the liquid freezes to solid. Finally the solid cools towards room temperature (falling slope).\n\n(b) During each plateau a change of state is occurring (condensing, then freezing). As the particles come closer together, intermolecular forces reform and energy is released. This released energy balances the heat lost to the surroundings, so the temperature stays constant until the change of state is complete.\n\n(c) The plateau at 218 °C (condensation) would be longer. More energy is released when a gas condenses to a liquid (the particles must lose all the energy gained on vaporising) than when a liquid freezes, because vaporisation/condensation involves completely separating or rejoining particles. At constant cooling rate, releasing more energy takes more time, so the condensation plateau is longer.",
             markScheme: [
-              "(a) Falling slope (gas), plateau at 218 °C (condensing), falling slope (liquid), plateau at 80 °C (freezing), falling slope (solid) (1)",
-              "(a) Correct temperatures stated: 218 °C condensing and 80 °C freezing (1)",
-              "(a) Identify condensation at 218 °C (1)",
-              "(a) Identify freezing at 80 °C (1)",
+              "(a) Falling slopes as the gas, then the liquid, then the solid cools, with two flat sections between them (1)",
+              "(a) Flat sections at 218 °C and at 80 °C (1)",
+              "(a) Gas condenses to liquid at the first (218 °C) flat section (1)",
+              "(a) Liquid freezes to solid at the second (80 °C) flat section (1)",
               "(b) During plateau a change of state occurs / forces between particles reform (1)",
               "(b) Energy is released as forces form (1)",
               "(b) Released energy balances heat lost, so temperature constant (1)",
@@ -1492,7 +1514,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
               "(a) More frequent / harder collisions with walls (1)",
               "(a) Pressure increases (1)",
               "(b) Cooling → particles move more slowly (1)",
-              "(b) Fewer / gentler collisions with the walls (1)",
+              "(b) Particles collide with the walls less frequently / with less force (1)",
               "(b) Pressure decreases (1)",
               "(c) Flexible container can change volume (1)",
               "(c) Volume changes instead of pressure / pressure stays ~constant at atmospheric (1)",
@@ -1550,7 +1572,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
               "(a) Diffusion (1)",
               "(b) Particles are in constant random motion (1)",
               "(b) Net movement from high to low concentration / down the gradient (1)",
-              "(b) Continues until evenly distributed / uniform colour (1)",
+              "(b) Continues until evenly distributed / uniform colour / random motion mixes the water and dissolved particles, so no stirring is needed (1)",
             ],
             commonError: "Saying the colour spreads because the water is warm or because of convection — at the same temperature in still water the spreading is due to diffusion (random particle motion).",
             guideRef: "Diffusion",
@@ -1680,7 +1702,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             modelAnswer: "(a) Graham's law: rate ∝ 1/√Mr, so rate(X)/rate(O₂) = √(Mr(O₂)/Mr(X)). Therefore 1.4 = √(32/Mr(X)). Squaring: 1.96 = 32/Mr(X), so Mr(X) = 32/1.96 = 16.3 ≈ 16.\n\n(b) An Mr of about 16 suggests gas X is methane, CH₄ (Mr = 12 + 4 × 1 = 16). Methane is a common gas with this relative molecular mass, and it would diffuse faster than oxygen because it is lighter.",
             markScheme: [
               "(a) rate(X)/rate(O₂) = √(Mr(O₂)/Mr(X)); 1.4 = √(32/Mr(X)) (1)",
-              "(a) Square: 1.96 = 32/Mr(X) (1)",
+              "(a) Squaring gives 1.96 = 32/Mr(X) (1)",
               "(a) Mr(X) = 32/1.96 ≈ 16 (1)",
               "(b) Methane / CH₄ (1)",
               "(b) Reasoning: CH₄ has Mr = 16 and is lighter than O₂ so diffuses faster (1)",
@@ -1766,8 +1788,8 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             marks: 2,
             modelAnswer: "Boiling occurs throughout the whole (bulk) liquid and only at a fixed temperature, the boiling point. Evaporation occurs only at the surface of the liquid and can happen at any temperature below the boiling point.",
             markScheme: [
-              "Boiling: throughout the bulk liquid / at a fixed temperature (boiling point) (1)",
-              "Evaporation: at the surface only / at any temperature below the boiling point (1)",
+              "Where: boiling happens throughout the liquid, evaporation only at the surface (1)",
+              "Temperature: boiling only at the boiling point, evaporation at any temperature below it (1)",
             ],
             commonError: "Stating that evaporation only happens 'when it is hot' — evaporation occurs at any temperature, just faster when warmer.",
             guideRef: "Changes of State",
@@ -1830,13 +1852,13 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
           },
           {
             id: "chem-particles-bq3-05",
-            question: "A gas syringe contains a fixed mass of gas. The plunger is free to move, so the pressure of the gas stays equal to atmospheric pressure. The syringe is placed in a beaker of hot water.\n(a) State and explain what happens to the volume of the gas. [3]\n(b) State what would happen instead if the plunger were locked in place (volume fixed). [2]",
+            question: "A gas syringe contains a fixed mass of gas. The plunger is free to move, so the pressure of the gas stays equal to atmospheric pressure. The syringe is placed in a beaker of hot water.\n(a) State and explain what happens to the volume of the gas. [3]\n(b) State and explain what would happen instead if the plunger were locked in place (volume fixed). [2]",
             marks: 5,
-            modelAnswer: "(a) The volume of the gas increases. Heating increases the kinetic energy of the gas particles, so they move faster and hit the plunger more often and with greater force. Because the plunger is free to move and the pressure must stay equal to atmospheric, the gas pushes the plunger outward, increasing the volume until the collision frequency per unit area (and so the pressure) returns to the atmospheric value.\n\n(b) If the plunger were locked so the volume is fixed, the volume could not change, so instead the pressure of the gas would increase (the faster particles hit the fixed walls more often and harder).",
+            modelAnswer: "(a) The volume of the gas increases. Heating increases the kinetic energy of the gas particles, so they move faster and hit the plunger more often and with greater force. Because the plunger is free to move and the pressure must stay equal to atmospheric, the gas pushes the plunger outward, increasing the volume until the pressure returns to the atmospheric value. (Each unit area of wall is then hit less often, which balances the harder hits.)\n\n(b) If the plunger were locked so the volume is fixed, the volume could not change, so instead the pressure of the gas would increase (the faster particles hit the fixed walls more often and harder).",
             markScheme: [
               "(a) Volume increases (1)",
               "(a) Heating → particles move faster → hit plunger more often/harder (1)",
-              "(a) Plunger pushed out until pressure returns to atmospheric (1)",
+              "(a) Gas pushes the plunger outward until the pressure returns to atmospheric (1)",
               "(b) Volume fixed, so pressure increases instead (1)",
               "(b) Faster particles → more frequent/harder wall collisions → higher pressure (1)",
             ],
@@ -1923,7 +1945,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
               "(a) Use P₁V₁ = P₂V₂; V₂ = (120 × 250)/200 (1)",
               "(a) V₂ = 150 cm³ (1)",
               "(b) Higher pressure forces particles closer / reduces empty space → smaller volume (1)",
-              "(b) Large empty spaces between gas particles allow compression (1)",
+              "(b) Large empty spaces between gas particles allow compression / in the smaller volume the walls are hit more often, which balances the higher pressure (1)",
               "(c) At very high pressure, particle volume / forces between particles no longer negligible (1)",
             ],
             commonError: "Multiplying instead of dividing — as pressure increases the volume must decrease, so the answer must be smaller than 250 cm³.",
@@ -1960,8 +1982,8 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
               "(a) Gas expands until internal pressure balances the lower external pressure (1)",
               "(b) Rigid cylinder volume cannot change (1)",
               "(b) Number/speed/collisions of particles unchanged → internal pressure unchanged (1)",
-              "(c) Cooling → particles slower → fewer/gentler collisions → balloon shrinks (1)",
-              "(c) Volume decreases (1)",
+              "(c) Cooling → particles move more slowly → fewer / gentler collisions with the walls (1)",
+              "(c) Balloon shrinks / volume decreases (1)",
             ],
             commonError: "Saying the rigid cylinder's pressure changes with the outside air — its internal pressure depends on the gas inside (fixed amount, volume and temperature), not the external pressure.",
             guideRef: "The Effect of Temperature and Pressure on Gases",
@@ -2010,11 +2032,11 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
           },
           {
             id: "chem-particles-bq4-03",
-            question: "Sketch and label the heating curve obtained when a pure solid is heated steadily until it becomes a gas. Identify, on your description, the two plateaus and state what is happening to the particles during each. [4]",
+            question: "On paper, sketch and label the heating curve obtained when a pure solid is heated steadily until it becomes a gas. Then describe your curve here in words: give its shape, name the two plateaus, and state what is happening to the particles during each. [4]",
             marks: 4,
             modelAnswer: "The curve rises (solid warming), then is flat at the melting point (first plateau), then rises (liquid warming), then is flat at the boiling point (second plateau), then rises (gas warming). During the first plateau (melting), the particles are breaking free from their fixed positions in the lattice as the forces between them are weakened/broken; temperature is constant. During the second plateau (boiling), the remaining forces between particles are completely overcome so the particles separate fully into a gas; temperature is constant.",
             markScheme: [
-              "Correct overall shape: rise – plateau – rise – plateau – rise (1)",
+              "Curve rises, is flat, rises, is flat, then rises again (1)",
               "First plateau = melting point; second plateau = boiling point (1)",
               "During melting: particles break free from lattice / forces weakened, temperature constant (1)",
               "During boiling: forces completely overcome / particles fully separate, temperature constant (1)",
@@ -2056,8 +2078,8 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             modelAnswer: "(a) Sublimation.\n\n(b) The particles in the solid CO₂ gain enough energy to break free completely from the forces holding them in the lattice and escape directly as gas particles, without ever forming the close, disordered arrangement of a liquid — so no liquid is seen. (At atmospheric pressure CO₂ cannot exist as a liquid.)\n\n(c) The very cold CO₂ gas cools the surrounding air. This lowers the air temperature below the point at which the water vapour in the air condenses, so tiny droplets of liquid water form in the air — seen as a white mist.",
             markScheme: [
               "(a) Sublimation (1)",
-              "(b) Particles break free directly from solid to gas / no liquid arrangement formed (1)",
-              "(b) CO₂ goes straight from solid to gas (cannot be liquid at atmospheric pressure) (1)",
+              "(b) Particles gain enough energy to overcome completely the forces holding them in the solid (1)",
+              "(b) They escape straight into the gas, so a close, moving liquid arrangement never forms / CO₂ cannot be a liquid at atmospheric pressure (1)",
               "(c) Cold CO₂ gas cools the surrounding air (1)",
               "(c) Water vapour in the air condenses into tiny droplets → white mist (1)",
             ],
@@ -2121,9 +2143,9 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             marks: 4,
             modelAnswer: "In a solid the particles are held in fixed positions by forces of attraction; to melt the solid, energy must be supplied to weaken/break these forces so the particles can move past one another. To boil the liquid, even more energy must be supplied to completely overcome the remaining forces of attraction so the particles can separate fully into a gas. During each change of state, the energy supplied is used to overcome these forces between particles rather than to increase the kinetic energy of the particles. Because temperature depends on the average kinetic energy, and that is not increasing, the temperature stays constant until the change of state is complete.",
             markScheme: [
-              "Melting: energy supplied to weaken/break forces holding particles in the lattice (1)",
+              "Melting a solid: energy needed to weaken/break the forces that keep particles in fixed positions (1)",
               "Boiling: energy supplied to completely overcome forces so particles separate into a gas (1)",
-              "Energy goes into overcoming forces between particles, not into kinetic energy (1)",
+              "Energy is used to overcome forces between particles, not to increase kinetic energy (1)",
               "Temperature depends on average kinetic energy, so it stays constant during the change (1)",
             ],
             commonError: "Saying the energy 'makes the particles hotter' during melting/boiling — during the change of state the energy breaks forces and the temperature stays constant.",
@@ -2176,12 +2198,12 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
             id: "chem-particles-bq4-10",
             question: "CHALLENGE: A long horizontal tube has a cotton-wool pad soaked in concentrated ammonia (NH₃, Mr = 17) at the X end and a pad soaked in a different concentrated acid that releases hydrogen bromide gas (HBr, Mr = 81) at the Y end. The tube is 98 cm long and a white ring of ammonium bromide forms inside it.\n(a) Calculate the ratio of the diffusion rate of NH₃ to that of HBr. [2]\n(b) Calculate the distance from the X (ammonia) end at which the white ring forms. [2]\n(c) Compared with the standard NH₃/HCl experiment, state and explain whether the ring forms closer to or further from the acid end. [2]",
             marks: 6,
-            modelAnswer: "(a) By Graham's law, rate ∝ 1/√Mr. Rate(NH₃)/Rate(HBr) = √(Mr(HBr)/Mr(NH₃)) = √(81/17) = √4.76 = 2.18 (to 3 s.f.). NH₃ diffuses about 2.18 times as fast as HBr.\n\n(b) In the same time, distance ∝ rate, so NH₃ travels 2.18 times as far as HBr. Let HBr distance = d, NH₃ distance = 2.18d. Then 2.18d + d = 98 cm, so 3.18d = 98, d = 30.8 cm. NH₃ travels 2.18 × 30.8 = 67.2 cm. The ring forms about 67 cm from the X (ammonia) end.\n\n(c) The ring forms closer to the acid (Y) end than in the standard NH₃/HCl experiment. HBr (Mr = 81) is heavier than HCl (Mr = 36.5), so HBr diffuses more slowly relative to NH₃. NH₃ therefore travels an even greater fraction of the tube before meeting it, so the ring forms even nearer the acid end.",
+            modelAnswer: "(a) By Graham's law, rate ∝ 1/√Mr. Rate(NH₃)/Rate(HBr) = √(Mr(HBr)/Mr(NH₃)) = √(81/17) = √4.76 = 2.18 (to 3 s.f.). NH₃ diffuses about 2.18 times as fast as HBr.\n\n(b) In the same time, distance ∝ rate, so NH₃ travels 2.18 times as far as HBr. Let HBr distance = d, NH₃ distance = 2.18d. Then 2.18d + d = 98 cm, so 3.18d = 98, d = 30.8 cm. NH₃ travels 98 − 30.8 = 67.2 cm. The ring forms about 67 cm from the X (ammonia) end.\n\n(c) The ring forms closer to the acid (Y) end than in the standard NH₃/HCl experiment. HBr (Mr = 81) is heavier than HCl (Mr = 36.5), so HBr diffuses more slowly relative to NH₃. NH₃ therefore travels an even greater fraction of the tube before meeting it, so the ring forms even nearer the acid end.",
             markScheme: [
               "(a) Graham's law method: Rate(NH₃)/Rate(HBr) = √(Mr(HBr)/Mr(NH₃)) = √(81/17) = √4.76 (1)",
               "(a) Correct rate ratio: 2.18 (NH₃ diffuses 2.18 times as fast as HBr) (1)",
               "(b) Distance equation: 2.18d + d = 98 → 3.18d = 98 → d = 30.8 cm (1)",
-              "(b) NH₃ travels 2.18 × 30.8 = 67.2 cm (accept 67 cm) from the X end (1)",
+              "(b) NH₃ travels 98 − 30.8 = 67.2 cm (accept 67 cm) from the X end (1)",
               "(c) Ring forms closer to the acid (Y) end (accept nearer the acid end) (1)",
               "(c) HBr (Mr = 81) is heavier than HCl (Mr = 36.5), so HBr diffuses more slowly and NH₃ travels further (1)",
             ],
@@ -2202,7 +2224,7 @@ Dissolving is a *physical change*: no new substance is made, and the solute can 
                   "Rate(NH₃)/Rate(HBr) = √(Mr_HBr / Mr_NH₃) = √(81/17) = √4.76 = 2.18",
                   "Distance ∝ rate, so NH₃ distance = 2.18 × HBr distance",
                   "Let HBr distance = d: 2.18d + d = 98 ⇒ 3.18d = 98 ⇒ d = 30.8 cm",
-                  "NH₃ distance = 2.18 × 30.8 = 67.2 cm ≈ 67 cm from the X (ammonia) end",
+                  "NH₃ distance = 98 − 30.8 = 67.2 cm ≈ 67 cm from the X (ammonia) end",
                 ],
               },
             ],

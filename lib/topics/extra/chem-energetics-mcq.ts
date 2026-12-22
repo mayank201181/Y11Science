@@ -68,7 +68,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-energetics-bm1-14",
     question:
-      "A student carries out four separate reactions in identical polystyrene cups and records the starting and final temperatures:\nReaction W: 20 °C → 26 °C\nReaction X: 21 °C → 16 °C\nReaction Y: 19 °C → 31 °C\nReaction Z: 22 °C → 14 °C\nWhich row correctly identifies the reaction with the largest temperature drop and the most strongly exothermic reaction?",
+      "A student carries out four separate reactions in identical polystyrene cups, each with the same amount of reactants in the same volume of solution, and records the starting and final temperatures:\nReaction W: 20 °C → 26 °C\nReaction X: 21 °C → 16 °C\nReaction Y: 19 °C → 31 °C\nReaction Z: 22 °C → 14 °C\nWhich row correctly identifies the reaction with the largest temperature drop and the most strongly exothermic reaction?",
     options: [
       "Largest drop: Reaction X; most exothermic: Reaction Y",
       "Largest drop: Reaction Z; most exothermic: Reaction Y",
@@ -89,7 +89,7 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-energetics-bm1-15",
     question:
-      "On a standard energy level diagram (reaction pathway diagram), what do the vertical axis and the horizontal axis represent?",
+      "On a reaction profile (an energy level diagram with the curve drawn in), what do the vertical axis and the horizontal axis represent?",
     options: [
       "Vertical axis: temperature of surroundings; horizontal axis: time in seconds",
       "Vertical axis: progress of reaction; horizontal axis: chemical energy stored",
@@ -104,7 +104,7 @@ const p1Extra: MCQ[] = [
       "Picture a typical reaction profile with reactants on the left and products on the right.",
       "What quantity changes height between the reactant line, the peak, and the product line?",
     ],
-    strategy: "Recall standard axes of reaction pathway diagrams",
+    strategy: "Recall standard axes of reaction profiles",
     guideRef: "Energy Level Diagrams",
   },
   {
@@ -474,7 +474,7 @@ const p3Extra: MCQ[] = [
       "What must happen to the C–H and O=O bonds before new CO₂ and H₂O bonds can form?",
       "Think about the role of the activation energy peak on an exothermic diagram.",
     ],
-    strategy: "Distinguish thermodynamic favourability (ΔH) from kinetic barrier (Ea)",
+    strategy: "Separate the overall energy change (ΔH) from the energy barrier (Ea)",
     guideRef: "Energy Level Diagrams",
   },
   {
@@ -642,7 +642,7 @@ const p3Extra: MCQ[] = [
     difficulty: "challenge",
     hints: [
       "First classify CaCO₃ → CaO + CO₂ as exothermic or endothermic to decide where the products line belongs.",
-      "Second, check the exact starting point of the Ea arrow on any reaction pathway diagram.",
+      "Second, check the exact starting point of the Ea arrow on any reaction profile.",
     ],
     strategy: "Audit both product placement and arrow origin",
     guideRef: "Interpreting Energy Changes from Evidence",
@@ -845,10 +845,10 @@ const p4Extra: MCQ[] = [
     question:
       "Which row of four statements is completely consistent for an endothermic chemical reaction?",
     options: [
-      "Temperature rises | ΔH is positive | Products higher than reactants | Bonds broken > bonds formed",
-      "Temperature falls | ΔH is negative | Products lower than reactants | Bonds broken < bonds formed",
-      "Temperature falls | ΔH is positive | Products higher than reactants | Bonds broken > bonds formed",
-      "Temperature falls | ΔH is positive | Products lower than reactants | Bonds broken < bonds formed",
+      "Temperature rises | ΔH is positive | Products higher than reactants | Energy to break bonds > energy from making bonds",
+      "Temperature falls | ΔH is negative | Products lower than reactants | Energy to break bonds < energy from making bonds",
+      "Temperature falls | ΔH is positive | Products higher than reactants | Energy to break bonds > energy from making bonds",
+      "Temperature falls | ΔH is positive | Products lower than reactants | Energy to break bonds < energy from making bonds",
     ],
     answerIndex: 2,
     explanation:
@@ -875,7 +875,7 @@ const extraPapers: Paper<MCQ>[] = [
         question:
           "In the calorimetry equation q = m × c × ΔT, what are the standard units of q, m, c and ΔT when c = 4.2 is used?",
         options: [
-          "q in kJ, m in kg, c in kJ kg⁻¹ °C⁻¹, ΔT in °C",
+          "q in kJ, m in g, c in J g⁻¹ °C⁻¹, ΔT in °C",
           "q in J, m in cm³, c in J mol⁻¹ °C⁻¹, ΔT in °C",
           "q in J, m in g, c in J g⁻¹ °C⁻¹, ΔT in °C",
           "q in kJ mol⁻¹, m in g, c in J g⁻¹ °C⁻¹, ΔT in K",
@@ -1293,7 +1293,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Here total solution mass stays 100 g, while moles reacting double: what happens to q and ΔT?",
           "Molar ΔH is energy PER MOLE — does doubling concentration change the heat released per mole of water formed?",
         ],
-        strategy: "Distinguish extensive ΔT from intensive molar ΔH",
+        strategy: "Separate ΔT (depends on concentration) from molar ΔH (does not)",
         guideRef: "Calorimetry: Measuring Energy Changes (q = mcΔT)",
       },
     ],

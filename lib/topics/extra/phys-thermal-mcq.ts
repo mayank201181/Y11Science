@@ -533,7 +533,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-thermal-bm3-17",
     question:
-      "How much total thermal energy is required to melt 0.50 kg of ice at 0 °C and then warm the resulting water to 50 °C? (L_f = 3.34 × 10⁵ J/kg; c_water = 4200 J/(kg·°C))",
+      "Extension (beyond 4PH1): How much total thermal energy is required to melt 0.50 kg of ice at 0 °C and then warm the resulting water to 50 °C? (L_f = 3.34 × 10⁵ J/kg; c_water = 4200 J/(kg·°C))",
     options: ["1.05 × 10⁵ J", "1.67 × 10⁵ J", "2.72 × 10⁵ J", "4.39 × 10⁵ J"],
     answerIndex: 2,
     explanation:
@@ -550,7 +550,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-thermal-bm3-18",
     question:
-      "To measure the specific latent heat of fusion of ice, a student places an electrical heater in a funnel of melting ice and sets up a second identical funnel of ice with an unpowered heater beside it. What is the purpose of the second (control) funnel?",
+      "Extension (beyond 4PH1): To measure the specific latent heat of fusion of ice, a student places an electrical heater in a funnel of melting ice and sets up a second identical funnel of ice with an unpowered heater beside it. What is the purpose of the second (control) funnel?",
     options: [
       "To measure the mass of ice melted by heat from the room so it can be subtracted from the heated funnel's mass",
       "To double the total mass of melted water collected so that the balance reading has less percentage error",
@@ -589,7 +589,7 @@ const p3Extra: MCQ[] = [
   {
     id: "phys-thermal-bm3-20",
     question:
-      "For water, the specific latent heat of vaporisation (2.26 × 10⁶ J/kg) is nearly seven times larger than the specific latent heat of fusion (3.34 × 10⁵ J/kg). What is the best particle-level explanation for this difference?",
+      "Extension (beyond 4PH1): For water, the specific latent heat of vaporisation (2.26 × 10⁶ J/kg) is nearly seven times larger than the specific latent heat of fusion (3.34 × 10⁵ J/kg). What is the best particle-level explanation for this difference?",
     options: [
       "Water molecules have seven times as much mass in the gaseous state as they do in solid ice",
       "Boiling raises the temperature of the molecules much further than melting does during the change of state",
@@ -1106,7 +1106,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm5-15",
         question:
-          "A 500 W immersion heater is placed in water that is already boiling at 100 °C. After 452 s, assuming all electrical energy turns water into steam (L_v = 2.26 × 10⁶ J/kg), what mass of water has boiled away?",
+          "Extension (beyond 4PH1): A 500 W immersion heater is placed in water that is already boiling at 100 °C. After 452 s, assuming all electrical energy turns water into steam (L_v = 2.26 × 10⁶ J/kg), what mass of water has boiled away?",
         options: ["0.050 kg", "0.10 kg", "0.20 kg", "1.0 kg"],
         answerIndex: 1,
         explanation:
@@ -1427,7 +1427,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm6-10",
         question:
-          "A 0.50 kg block of ice at −10 °C is heated steadily by a constant-power heater until it has completely turned into steam at 110 °C. On the temperature–time graph, how does the horizontal plateau at 100 °C compare with the plateau at 0 °C?",
+          "Extension (beyond 4PH1): A 0.50 kg block of ice at −10 °C is heated steadily by a constant-power heater until it has completely turned into steam at 110 °C. On the temperature–time graph, how does the horizontal plateau at 100 °C compare with the plateau at 0 °C?",
         options: [
           "The boiling plateau at 100 °C is much longer because water's latent heat of vaporisation is far larger than its latent heat of fusion",
           "The melting plateau at 0 °C is much longer because solid ice has stronger bonds than liquid water",
@@ -1466,7 +1466,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-thermal-bm6-12",
         question:
-          "An electric heating element is immersed in water already boiling at 100 °C on a top-pan balance. In 100 s, the balance reading drops by 0.050 kg as steam escapes. Ignoring heat losses (L_v = 2.26 × 10⁶ J/kg), what is the power of the heater?",
+          "Extension (beyond 4PH1): An electric heating element is immersed in water already boiling at 100 °C on a top-pan balance. In 100 s, the balance reading drops by 0.050 kg as steam escapes. Ignoring heat losses (L_v = 2.26 × 10⁶ J/kg), what is the power of the heater?",
         options: ["113 W", "1130 W", "2260 W", "11 300 W"],
         answerIndex: 1,
         explanation:

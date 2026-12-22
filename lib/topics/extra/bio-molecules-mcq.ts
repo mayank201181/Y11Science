@@ -122,12 +122,12 @@ const p1Extra: MCQ[] = [
     options: [
       "Water has a high latent heat of vaporisation, so liquid water cannot freeze below 0 °C.",
       "Water dissolves oxygen only when solid, releasing warm gas into the deeper layers.",
-      "Water reaches its maximum density at 4 °C, so ice is less dense, floats, and insulates the water below.",
+      "Ice is less dense than liquid water (which is densest at 4 °C), so it floats and insulates the water below.",
       "Water forms strong peptide bonds at low temperatures that hold surface layers firmly apart.",
     ],
     answerIndex: 2,
     explanation:
-      "Liquid water is densest at 4 °C, so solid ice is less dense and floats on top, forming an insulating layer that prevents the whole lake from freezing solid. A common misconception is linking floating ice to latent heat of vaporisation, which involves evaporation rather than freezing density.",
+      "Ice is less dense than liquid water, so it floats on top, forming an insulating layer that helps to stop the whole lake freezing solid. Liquid water is densest at 4 °C, so the deepest water stays at about 4 °C. A common misconception is linking floating ice to latent heat of vaporisation, which involves evaporation rather than freezing density.",
     difficulty: "core",
     hints: [
       "For a solid to float on its own liquid, how must its density compare with the liquid's density?",
@@ -500,7 +500,7 @@ const p3Extra: MCQ[] = [
       "Maltose (a disaccharide) and fructose (a monosaccharide) are both reducing sugars, so both give a positive Benedict's result directly on heating. The most common trap is thinking sucrose is a reducing sugar — sucrose is non-reducing and stays blue unless hydrolysed with acid first.",
     difficulty: "core",
     hints: [
-      "List the reducing sugars taught in the guide: glucose, fructose, galactose, and maltose.",
+      "List the reducing sugars taught in the guide: glucose, fructose, galactose, maltose and lactose.",
       "Remember that sucrose is a non-reducing sugar, and polysaccharides like starch and cellulose are not reducing sugars.",
     ],
     guideRef: "Food Tests",
@@ -516,7 +516,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Distilled water contains no biological molecules, so it serves as a negative control: it confirms the Benedict's reagent is uncontaminated and provides a baseline blue colour for comparison. Students frequently confuse positive controls (known target solution) with negative controls (distilled water).",
+      "Distilled water contains no reducing sugar, so it serves as a negative control: it confirms the Benedict's reagent is uncontaminated and provides a baseline blue colour for comparison. Students frequently confuse positive controls (known target solution) with negative controls (distilled water).",
     difficulty: "core",
     hints: [
       "Does distilled water contain any reducing sugar?",
@@ -545,7 +545,7 @@ const p3Extra: MCQ[] = [
   },
   {
     id: "bio-molecules-bm3-19",
-    question: "A protein solution is completely hydrolysed by protease enzymes into separate free amino acids, and Biuret reagent is then added. What colour is observed and why?",
+    question: "A protein solution is completely hydrolysed into separate free amino acids, and Biuret reagent is then added. What colour is observed and why?",
     options: [
       "It stays blue, because Biuret requires intact peptide bonds to form the purple complex.",
       "It turns dark purple, because free amino acids contain more nitrogen than intact proteins.",
@@ -770,7 +770,7 @@ const p4Extra: MCQ[] = [
       "Humans lack the enzyme cellulase needed to break cellulose's beta glycosidic bonds, but bacteria living in the gut possess enzymes that can ferment some cellulose, releasing useful products. Neither stomach acid nor human amylase digests cellulose into absorbable glucose.",
     difficulty: "challenge",
     hints: [
-      "Can any enzyme made by human glands break beta glycosidic bonds?",
+      "Can any enzyme made by the human body break the beta glycosidic bonds in cellulose?",
       "Think about other living organisms residing inside the human gut that help break down plant material.",
     ],
     guideRef: "Linking Molecule Structure to Function",
@@ -1223,7 +1223,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Lipids are insoluble in water, so shaking the peanut with water first leaves the fat behind in the solid residue. You must shake the sample with ethanol FIRST to dissolve the fat, then pour the ethanol layer into cold water so tiny fat droplets precipitate as a cloudy emulsion.",
+          "Lipids are insoluble in water, so shaking the peanut with water first leaves the fat behind in the solid residue. You must shake the sample with ethanol FIRST to dissolve the fat, then pour the ethanol layer into cold water so the fat comes out as tiny droplets, giving a cloudy white emulsion.",
         difficulty: "core",
         hints: [
           "Does fat dissolve in water or in ethanol?",
@@ -1413,7 +1413,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "If the untreated sample already contains glucose or another reducing sugar, it would turn brick-red both before and after hydrolysis — so you could not tell whether sucrose was present. Confirming a blue negative result first proves the brick-red precipitate after acid hydrolysis came from a newly hydrolysed non-reducing sugar.",
+          "If the untreated sample already contains glucose or another reducing sugar, it would turn brick-red both before and after hydrolysis — so you could not tell whether sucrose was present. Confirming a blue negative result first shows that the brick-red precipitate came from something the acid broke down. That is sucrose, as long as an iodine test shows there is no starch (hot acid breaks starch down too).",
         difficulty: "challenge",
         hints: [
           "Suppose the food already contained glucose — what would happen after acid hydrolysis and Benedict's testing?",

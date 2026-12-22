@@ -45,7 +45,7 @@ export function MemoryPitfallsView({ topic }: { topic: Topic }) {
       <section className="card p-5">
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <span className="chip">
-            🧠 {vault.specCode} · {vault.specRefs}
+            🧠 {vault.specRefs}
           </span>
           <span className="text-xs text-ink-soft font-bold">
             {vault.mnemonics.length} Memory Hooks · {vault.pitfalls.length} Examiner Traps ·{" "}

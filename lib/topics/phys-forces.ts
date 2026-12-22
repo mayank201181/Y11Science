@@ -8,7 +8,7 @@ export const physForces: Topic = {
   courseOrder: 29,
   icon: "🧱",
   blurb: "Newton's laws, mass & weight, moments, pressure and momentum — the mechanics core of IGCSE Physics.",
-  intro: "Forces govern everything from a falling apple to a crashing car: they change shape, speed, and direction. In this topic you will master Newton's three laws, the turning effect of forces, pressure in fluids, circular motion, stopping distances, and the conservation of momentum (including F = Δp/Δt) — all calculation-heavy areas that carry major marks in Edexcel Papers 1P and 2P.",
+  intro: "Forces govern everything from a falling apple to a crashing car: they change shape, speed, and direction. In this topic you will master Newton's three laws, the turning effect of forces, pressure in fluids, circular motion, stopping distances, and the conservation of momentum (including F = Δp/Δt) — many of them calculation-heavy. In Edexcel 4PH1, momentum, moments and Newton's third law are tested only in Paper 2P; the rest can come up in both 1P and 2P. Circular motion is background: the specification itself only asks about orbits and orbital speed.",
 
   guide: [
     {
@@ -46,10 +46,10 @@ Forces are **vectors**: they have both **magnitude** (size, in newtons, N) and *
   <text x="168" y="48" fill="#34d399" font-size="11" font-family="sans-serif">N (normal)</text>
   <!-- Applied force right -->
   <line x1="210" y1="110" x2="265" y2="110" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="215" y="104" fill="#38bdf8" font-size="11" font-family="sans-serif">F (applied)</text>
+  <text x="215" y="98" fill="#38bdf8" font-size="11" font-family="sans-serif">F (applied)</text>
   <!-- Friction left -->
   <line x1="110" y1="110" x2="55" y2="110" stroke="#fbbf24" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="30" y="104" fill="#fbbf24" font-size="11" font-family="sans-serif">f (friction)</text>
+  <text x="30" y="98" fill="#fbbf24" font-size="11" font-family="sans-serif">f (friction)</text>
   <defs>
     <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
       <path d="M0,0 L0,6 L8,3 z" fill="#b7bce0"/>
@@ -107,13 +107,13 @@ where g is the **gravitational field strength** in N/kg (on Earth, g ≈ 10 N/kg
         idea: "Resultant = 8 − 5 = 3 N. With 2 kg: a = F/m = 3/2 = 1.5 m/s². With 4 kg: a = 3/4 = 0.75 m/s². Doubling mass halves acceleration — N2L confirmed.",
       },
       whyItWorks: "N2L emerges from the definition of momentum (p = mv). If mass is constant, F = Δ(mv)/Δt = m·(Δv/Δt) = ma. The law is a consequence of how momentum changes with time.",
-      thinkDeeper: "N3L seems to imply nothing can ever accelerate — if every force has an equal opposite, why do things move? The key: the paired forces act on DIFFERENT objects. Your foot pushes Earth backward; Earth pushes your foot forward. Only the net force on YOUR foot (one object) determines your acceleration.",
+      thinkDeeper: "N3L seems to imply nothing can ever accelerate — if every force has an equal opposite, why do things move? The key: the paired forces act on DIFFERENT objects. Your foot pushes Earth backward; Earth pushes your foot forward. Only the net force on YOU (one object) determines your acceleration.",
       strategies: ["draw a free-body diagram first", "identify which object each force acts on before applying N3L", "unit analysis: check N = kg × m/s²"],
     },
 
     {
       heading: "Hooke's Law and Force–Extension Graphs",
-      body: `When a spring (or elastic material) is stretched, the **extension** x is directly proportional to the applied force F, provided the **limit of proportionality** is not exceeded:
+      body: `When a spring (or a metal wire) is stretched, the **extension** x is directly proportional to the applied force F, provided the **limit of proportionality** is not exceeded:
 
 *F = kx*
 
@@ -122,7 +122,7 @@ Here k is the **spring constant** (stiffness), measured in N/m. A stiffer spring
 **Force–extension graph:**
 - Below the limit of proportionality: a straight line through the origin (gradient = k).
 - Beyond the limit of proportionality: the line curves and Hooke's law no longer applies. Slightly further on is the **elastic limit**, beyond which the spring no longer returns to its original length.
-- Area under the F–x graph = **elastic potential energy** stored = ½kx².
+- Area under the F–x graph = **elastic potential energy** stored (= ½kx² only while the line is straight).
 
 **Calculating k:** gradient of the linear section.
 
@@ -140,19 +140,19 @@ Here k is the **spring constant** (stiffness), measured in N/m. A stiffer spring
   <!-- Linear region: origin to limit of proportionality at (170, 80) -->
   <line x1="40" y1="170" x2="170" y2="80" stroke="#38bdf8" stroke-width="2.5"/>
   <!-- Curve beyond limit -->
-  <path d="M170,80 Q210,55 250,40 Q270,35 285,38" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <path d="M170,80 Q215,49 285,42" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
   <!-- Limit of proportionality marker -->
   <circle cx="170" cy="80" r="5" fill="#fb7185"/>
   <line x1="170" y1="80" x2="170" y2="170" stroke="#fb7185" stroke-width="1" stroke-dasharray="4,3"/>
-  <text x="175" y="68" fill="#fb7185" font-size="10" font-family="sans-serif">Limit of</text>
-  <text x="175" y="79" fill="#fb7185" font-size="10" font-family="sans-serif">proportionality</text>
+  <text x="180" y="96" fill="#fb7185" font-size="10" font-family="sans-serif">Limit of</text>
+  <text x="180" y="107" fill="#fb7185" font-size="10" font-family="sans-serif">proportionality</text>
   <!-- Gradient label -->
-  <text x="60" y="140" fill="#38bdf8" font-size="11" font-family="sans-serif">gradient = k</text>
+  <text x="100" y="146" fill="#38bdf8" font-size="11" font-family="sans-serif">gradient = k</text>
   <!-- Legend -->
-  <line x1="200" y1="155" x2="220" y2="155" stroke="#38bdf8" stroke-width="2"/>
-  <text x="224" y="159" fill="#38bdf8" font-size="10" font-family="sans-serif">Hooke's law</text>
-  <line x1="200" y1="168" x2="220" y2="168" stroke="#fbbf24" stroke-width="2"/>
-  <text x="224" y="172" fill="#fbbf24" font-size="10" font-family="sans-serif">beyond limit</text>
+  <line x1="200" y1="130" x2="220" y2="130" stroke="#38bdf8" stroke-width="2"/>
+  <text x="224" y="134" fill="#38bdf8" font-size="10" font-family="sans-serif">Hooke's law</text>
+  <line x1="200" y1="145" x2="220" y2="145" stroke="#fbbf24" stroke-width="2"/>
+  <text x="224" y="149" fill="#fbbf24" font-size="10" font-family="sans-serif">beyond limit</text>
 </svg>`,
         },
       ],
@@ -161,7 +161,7 @@ Here k is the **spring constant** (stiffness), measured in N/m. A stiffer spring
         "Hooke's law holds only up to the limit of proportionality.",
         "The F–x graph is a straight line through the origin in the Hooke's law region.",
         "Gradient of the linear section = spring constant k.",
-        "Elastic potential energy stored = area under the F–x graph = ½kx².",
+        "Elastic potential energy stored = area under the F–x graph (= ½kx² in the straight-line region).",
       ],
       whyItWorks: "At the molecular level, stretching a spring increases the separation of bonded atoms; the restoring force is proportional to displacement because the interatomic potential is approximately parabolic near the equilibrium separation. Once bonds are overstretched (limit of proportionality), this approximation breaks down.",
       strategies: ["read gradient carefully — rise/run in correct units (N and m)", "convert cm to m before calculating k"],
@@ -229,7 +229,7 @@ Moments are clockwise (CW) or anticlockwise (ACW). For a beam to be **balanced**
         idea: "Person's weight = 60 × 10 = 600 N; ACW moment = 600 × 1.5 = 900 N m. Friend's weight = 45 × 10 = 450 N. For balance: 450 × d = 900 → d = 2.0 m. The lighter person sits further from the pivot.",
       },
       whyItWorks: "The principle of moments follows from Newton's second law applied to rotation. When the net torque (rotational force) about any pivot is zero, the angular acceleration is zero — the beam does not rotate. It is not a separate law; it is N2L for rotation.",
-      thinkDeeper: "A racing car has a very wide wheelbase and a low centre of mass. Calculate the maximum angle of a slope before it tips: tipping occurs when the centre of mass passes directly over the outermost wheel. This is why formula cars almost never roll, but tall SUVs can.",
+      thinkDeeper: "A racing car has its left and right wheels set very wide apart and a low centre of mass. Imagine standing it sideways on a steeper and steeper slope: tipping occurs when the centre of mass passes directly over the outermost wheel. This is why formula cars almost never roll, but tall SUVs can.",
       strategies: ["always confirm the pivot point before calculating distances", "convert weights using W = mg before computing moments"],
     },
 
@@ -339,10 +339,10 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
   <circle cx="160" cy="30" r="8" fill="#38bdf8"/>
   <!-- Centripetal force toward centre (downward) -->
   <line x1="160" y1="40" x2="160" y2="90" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrc)"/>
-  <text x="166" y="68" fill="#fb7185" font-size="10" font-family="sans-serif">F (to centre)</text>
+  <text x="170" y="84" fill="#fb7185" font-size="10" font-family="sans-serif">F (to centre)</text>
   <!-- Velocity along the tangent (to the right) -->
   <line x1="170" y1="30" x2="245" y2="30" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrc)"/>
-  <text x="200" y="22" fill="#34d399" font-size="10" font-family="sans-serif">v (tangent)</text>
+  <text x="200" y="17" fill="#34d399" font-size="10" font-family="sans-serif">v (tangent)</text>
   <defs>
     <marker id="arrc" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
       <path d="M0,0 L0,6 L8,3 z" fill="#b7bce0"/>
@@ -362,7 +362,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
         problem: "A car drives around a roundabout at a steady 10 m/s. A passenger says 'we're going at constant speed, so there's no resultant force.' Why are they wrong?",
         idea: "Speed is constant but the direction keeps changing, so the velocity changes — the car is accelerating towards the centre. That acceleration needs a resultant (centripetal) force, supplied by friction between the tyres and the road.",
       },
-      thinkDeeper: "Why do you feel pushed outward on a fast bend? There is no real outward force — your body simply tries to continue in a straight line (inertia), while the door or seat pushes you inward to make you follow the curve. The 'outward push' you feel is the seat's inward force, not a force on the seat.",
+      thinkDeeper: "Why do you feel pushed outward on a fast bend? There is no real outward force on you — your body simply tries to continue in a straight line (inertia), while the door or seat pushes you inward to make you follow the curve. What feels like an outward push is really the door or seat pushing you inward.",
       strategies: ["constant speed in a circle still means accelerating — always look for the inward force", "name the real force that supplies the centripetal force"],
     },
 
@@ -538,8 +538,8 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
         marks: 6,
         modelAnswer: "(a) Hooke's law applies: F = kx, where k is the spring constant and x is the extension. (b) k = 40 N/m; x = F/k = 6/40 = 0.15 m (15 cm). (c) Beyond 8 N the spring has passed its limit of proportionality; extension is no longer proportional to force. If it has also passed its elastic limit, it is permanently deformed and will not return to its original length when the force is removed.",
         markScheme: [
-          "Hooke's law / F = kx stated",
-          "k identified as spring constant",
+          "Hooke's law named",
+          "Equation written: F = kx (or force = spring constant × extension)",
           "x = F/k or F = kx rearranged correctly",
           "x = 6/40 = 0.15 m (accept 15 cm)",
           "limit of proportionality exceeded",
@@ -567,8 +567,8 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           "Correct comparison: 18 N m ≠ 10 N m, so not balanced",
           "Net ACW moment = 8 N m identified",
           "10 × d = 8 used correctly",
-          "d = 0.8 m",
-          "Stated: to the right of the pivot",
+          "d = 8/10",
+          "d = 0.8 m from the pivot (accept without 'to the right')",
         ],
         commonError: "Forgetting to account for the existing 20 N weight's moment when placing the third weight — students often write 10 × d = 18 instead of 10 × d = 8.",
         guideRef: "Moments and Stability",
@@ -605,7 +605,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           "KE_before = ½ × 1200 × 15² = 135 000 J",
           "KE_after = ½ × 2000 × 9² = 81 000 J",
           "KE lost = 54 000 J",
-          "Conclusion: inelastic / kinetic energy converted to heat, sound, and deformation",
+          "Conclusion: the engineer is right, kinetic energy was lost (accept: inelastic collision / energy converted to heat, sound and deformation)",
         ],
         commonError: "Using v = 15/2 = 7.5 m/s instead of applying conservation of momentum — this only works if both masses are equal.",
         guideRef: "Momentum and Its Conservation",
@@ -805,7 +805,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             question: "A spring extends by 0.08 m when a force of 20 N is applied. What is its spring constant?",
             options: ["1.6 N/m", "160 N/m", "250 N/m", "2500 N/m"],
             answerIndex: 2,
-            explanation: "k = F/x = 20/0.08 = 250 N/m. Multiplying gives 1.6 (wrong). Forgetting to convert or misplacing the decimal gives 160 or 2500.",
+            explanation: "k = F/x = 20/0.08 = 250 N/m. Multiplying gives 1.6 (wrong). Slips with the decimal point give 160 or 2500; the extension is already in metres, so nothing needs converting.",
             guideRef: "Hooke's Law and Force–Extension Graphs",
             difficulty: "warmup",
           },
@@ -1282,7 +1282,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             modelAnswer: "(a) Resultant = 12 − 4.5 = 7.5 N forward. (b) a = F/m = 7.5/2.5 = 3.0 m/s². (c) The acceleration halves (to 1.5 m/s²). By F = ma with the same resultant force, acceleration is inversely proportional to mass, so doubling the mass halves the acceleration.",
             markScheme: [
               "Resultant = 12 − 4.5",
-              "7.5 N forward",
+              "7.5 N forward (accept 7.5 N on its own)",
               "a = F/m = 7.5/2.5",
               "a = 3.0 m/s²",
               "Acceleration halves / becomes 1.5 m/s²",
@@ -1316,7 +1316,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             modelAnswer: "(a) The student has confused mass with weight. Mass (kg) is the amount of matter; weight (N) is the gravitational force = mg. They are not numerically equal (except by coincidence) and have different units. (b) W = mg = 50 × 10 = 500 N. (c) Mass is unchanged at 50 kg (mass is the same everywhere). Weight = mg = 50 × 25 = 1250 N.",
             markScheme: [
               "Error: mass and weight confused / weight = mg not mass",
-              "Weight is a force in N; mass is in kg",
+              "Weight is a force in N; mass is in kg (accept: weight has to be worked out as mass × g)",
               "W = 50 × 10 = 500 N",
               "Mass on other planet still 50 kg",
               "Weight = 50 × 25 = 1250 N",
@@ -1349,7 +1349,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             modelAnswer: "(a) W = mg = 0.150 × 10 = 1.5 N. (b) The only force is the weight (1.5 N down). a = F/m = 1.5/0.150 = 10 m/s², directed downward. (This is g — every object in free fall has the same acceleration.) (c) There is no horizontal force acting (air resistance is negligible), so the resultant horizontal force is zero. By Newton's first law, with no resultant force the horizontal velocity does not change.",
             markScheme: [
               "W = mg = 0.150 × 10 = 1.5 N",
-              "a = F/m = 1.5/0.150",
+              "a = F/m = 1.5/0.150 (accept: gravity is the only force, so a = g)",
               "a = 10 m/s²",
               "Direction: downward",
               "No horizontal force acting (air resistance negligible)",
@@ -1418,7 +1418,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             markScheme: [
               "Engine/rocket pushes exhaust gases downward",
               "By N3L gases push rocket upward (equal and opposite)",
-              "Forces act on different objects",
+              "The two forces act on different objects (accept: thrust greater than weight gives an upward resultant force)",
               "No air needed / reaction is from the ejected gas",
             ],
             commonError: "Saying the rocket 'pushes against the air' — it works in a vacuum because the reaction is to expelling the exhaust gas.",
@@ -1508,9 +1508,9 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             marks: 6,
             modelAnswer: "Set up a trolley on a runway, attached over a pulley to a hanging mass that provides the pulling force; tilt the runway slightly to compensate for friction. Use light gates (or a ticker-timer / motion sensor) to measure the trolley's acceleration. Vary the pulling force by moving masses from the trolley to the hanger (so the total mass stays constant) and record the acceleration each time. Independent variable: resultant force. Dependent variable: acceleration. Control variable: total mass of the system (kept constant). Expected result: acceleration is directly proportional to the resultant force (a ∝ F), giving a straight line through the origin, in agreement with F = ma.",
             markScheme: [
-              "Method to apply/measure force (hanging mass over pulley)",
+              "Method to apply/measure force (e.g. hanging mass over pulley)",
               "Method to measure acceleration (light gates / ticker-timer / sensor)",
-              "Vary force by moving masses from trolley to hanger (mass constant)",
+              "Vary the force while keeping the total mass constant (e.g. move masses from trolley to hanger / pull a fixed-mass trolley with a newtonmeter or equally stretched elastic cords)",
               "Independent variable = (resultant) force",
               "Dependent variable = acceleration; control = total mass",
               "Expected: a ∝ F (straight line through origin) / F = ma",
@@ -1541,9 +1541,9 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             markScheme: [
               "Hooke's law: extension proportional to force",
               "Condition: up to the limit of proportionality",
-              "Convert 6.0 cm to 0.060 m",
-              "k = F/x = 9.0/0.060 = 150 N/m",
-              "Unit: N/m",
+              "Convert 6.0 cm to 0.060 m (accept working in N/cm)",
+              "k = F/x = 9.0/0.060 = 150 N/m (accept 1.5 N/cm)",
+              "Unit: N/m (accept N/cm)",
             ],
             commonError: "Forgetting to convert cm to m, giving k = 9.0/6.0 = 1.5 N/m (a factor of 100 out).",
             guideRef: "Hooke's Law and Force–Extension Graphs",
@@ -1561,7 +1561,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq2-02",
-            question: "A student loads a spring and records the extension. Up to a load of 10 N the graph of load against extension is a straight line through the origin; above 10 N it curves. (a) Name the point where the graph stops being straight. (b) State what F = kx tells you about the straight-line region. (c) Explain what has happened to the spring beyond this point.",
+            question: "A student loads a spring and records the extension. Up to a load of 10 N the graph of load against extension is a straight line through the origin; above 10 N it curves. (a) Name the point where the graph stops being straight. (b) State two things that F = kx tells you about the straight-line region of the graph. (c) Explain what has happened to the spring beyond this point.",
             marks: 5,
             modelAnswer: "(a) The limit of proportionality. (b) In the straight-line region the extension is directly proportional to the load (F = kx), and the gradient of the line equals the spring constant k. (c) Beyond the limit of proportionality the extension is no longer proportional to the load; if the load is increased further past the elastic limit the spring is permanently deformed and will not return to its original length when the load is removed.",
             markScheme: [
@@ -1620,7 +1620,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq2-04",
-            question: "A parachutist of mass 75 kg jumps from a helicopter and falls. (g = 10 N/kg) (a) Calculate her weight. (b) Describe and explain how the resultant force on her changes from the moment she jumps until she reaches terminal velocity, with the parachute still closed. (c) State the value of the air resistance at terminal velocity.",
+            question: "A parachutist of mass 75 kg jumps from a helicopter and falls. (g = 10 N/kg) (a) Calculate her weight. (b) Describe and explain how the resultant force on her, and her acceleration, change from the moment she jumps until she reaches terminal velocity, with the parachute still closed. (c) State the value of the air resistance at terminal velocity.",
             marks: 7,
             modelAnswer: "(a) W = mg = 75 × 10 = 750 N. (b) At the instant she jumps her speed is zero so air resistance is zero; the resultant force equals her weight (750 N down) and she accelerates. As she speeds up, air resistance increases, so the resultant (weight − air resistance) decreases and her acceleration decreases. Eventually air resistance grows until it equals her weight; the resultant force becomes zero and she falls at constant (terminal) velocity. (c) At terminal velocity the air resistance equals the weight = 750 N.",
             markScheme: [
@@ -1714,17 +1714,17 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq2-07",
-            question: "A 0.40 kg trolley moves at 3.0 m/s and is brought to rest by a constant frictional force in a distance of 1.8 m. (a) Calculate the trolley's deceleration. (b) Calculate the frictional force acting. (c) State one way the stopping distance would change if the trolley's speed were doubled, and justify it.",
+            question: "A 0.40 kg trolley moves at 3.0 m/s and is brought to rest by a constant frictional force in a distance of 1.8 m. (a) Calculate the trolley's deceleration. (b) Calculate the frictional force acting. (c) State how the stopping distance would change if the trolley's speed were doubled, and justify your answer.",
             marks: 7,
             modelAnswer: "(a) Use v² = u² + 2as with v = 0: 0 = 3.0² + 2a(1.8) → 0 = 9.0 + 3.6a → a = −9.0/3.6 = −2.5 m/s² (a deceleration of 2.5 m/s²). (b) F = ma = 0.40 × 2.5 = 1.0 N. (c) The stopping distance would increase to four times (about 7.2 m) for the same friction. Because v² = u² + 2as with the same deceleration, the distance s is proportional to u²; doubling the speed multiplies u² by 4, so the distance becomes 4 times larger.",
             markScheme: [
-              "Use v² = u² + 2as with v = 0",
+              "Use v² = u² + 2as with v = 0 (accept another valid method, e.g. average speed 1.5 m/s gives t = 1.2 s)",
               "0 = 9.0 + 3.6a → a = −2.5 m/s² (deceleration = 2.5 m/s²)",
-              "F = ma = 0.40 × 2.5",
+              "F = ma = 0.40 × 2.5 (accept: ½mv² ÷ distance = 1.8/1.8)",
               "F = 1.0 N",
               "Stopping distance increases to four times (7.2 m)",
-              "Distance is proportional to u² for the same deceleration",
-              "Doubling speed multiplies u² by 4",
+              "Distance is proportional to u² for the same deceleration (accept: F × d = ½mu² with the same friction)",
+              "Doubling speed multiplies u² by 4 (accept: kinetic energy becomes 4 times larger)",
             ],
             commonError: "Thinking doubling the speed doubles the stopping distance; for constant deceleration the distance scales with the square of the speed (×4).",
             guideRef: "Newton's Laws of Motion",
@@ -1882,8 +1882,8 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             markScheme: [
               "ACW moment = 12 × 0.30 = 3.6 N m",
               "8.0 × d = 3.6 (principle of moments)",
-              "d = 0.45 m",
-              "to the right of the pivot",
+              "d = 3.6/8.0",
+              "d = 0.45 m from the pivot (accept without 'to the right')",
               "Beam's weight acts at its centre (the pivot)",
               "Distance = 0, so no moment",
             ],
@@ -1920,8 +1920,8 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
               "Total clockwise moment = 300 + 225 = 525 N m",
               "F_B × 3.0 = 525",
               "F_B = 175 N",
-              "Vertical equilibrium: F_A + F_B = 450 N",
-              "F_A = 450 − 175 = 275 N",
+              "Vertical equilibrium: F_A + F_B = 450 N (accept moments about B: F_A × 3.0 = 825)",
+              "F_A = 275 N (from 450 − 175, or 825/3.0)",
             ],
             commonError: "Forgetting the moment of the plank's own weight, or measuring the child's distance from the wrong support.",
             guideRef: "Moments and Stability",
@@ -1971,7 +1971,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq3-05",
-            question: "A see-saw is 4.0 m long and pivoted at its centre. A 250 N child sits at the far left end. (a) Calculate the moment of this child about the pivot. (b) A 400 N adult sits on the right. How far from the pivot must the adult sit to balance the see-saw? (c) The 250 N child is now joined by a 150 N child sitting next to them (also at the far left end). State and explain whether the adult must move closer to or further from the pivot to rebalance.",
+            question: "A see-saw is 4.0 m long and pivoted at its centre. A 250 N child sits at the far left end. (a) Calculate the moment of this child about the pivot. (b) A 400 N adult sits on the right. How far from the pivot must the adult sit to balance the see-saw? (c) The 250 N child is now joined by a 150 N child sitting next to them (also at the far left end). Calculate the new moment on the left, then state and explain whether the adult must move closer to or further from the pivot to rebalance.",
             marks: 7,
             modelAnswer: "(a) The child is 2.0 m from the central pivot. Moment = 250 × 2.0 = 500 N m (anticlockwise). (b) 400 × d = 500 → d = 500/400 = 1.25 m from the pivot. (c) The total left-hand weight is now 250 + 150 = 400 N at 2.0 m, giving 400 × 2.0 = 800 N m. To balance, 400 × d = 800 → d = 2.0 m. The adult must move further from the pivot (from 1.25 m to 2.0 m) because the anticlockwise moment has increased.",
             markScheme: [
@@ -1980,7 +1980,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
               "400 × d = 500",
               "d = 1.25 m",
               "New left-hand moment = 400 × 2.0 = 800 N m",
-              "Adult must move further from the pivot (to 2.0 m)",
+              "Adult must move further from the pivot (accept without the new distance, 2.0 m)",
               "Explanation: anticlockwise moment has increased",
             ],
             commonError: "Using the full 4.0 m length instead of 2.0 m (the distance from the central pivot to the end).",
@@ -2080,13 +2080,13 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq3-08",
-            question: "(a) State two factors that affect the stability of an object. (b) Explain why a racing car is designed with a wide wheelbase and a low body. (c) A tall, narrow vase is more easily knocked over than a wide bowl of the same mass. Explain this in terms of the centre of mass and the base.",
+            question: "(a) State two factors that affect the stability of an object. (b) Explain why a racing car is designed with its wheels set wide apart and a low body. (c) A tall, narrow vase is more easily knocked over than a wide bowl of the same mass. Explain this in terms of the centre of mass and the base.",
             marks: 6,
-            modelAnswer: "(a) Two factors: the width of the base (a wider base is more stable) and the height of the centre of mass (a lower centre of mass is more stable). (b) A wide wheelbase gives a wide base area and a low body keeps the centre of mass low. This means the car can tilt a long way before the vertical line through its centre of mass passes outside its wheels, so it is very stable and unlikely to roll over. (c) The tall narrow vase has a high centre of mass and a small base, so only a small tilt moves the line of action of its weight outside the base, creating a toppling moment. The wide bowl has a low centre of mass and a large base, so it must be tilted much further before its weight acts outside the base; it is harder to topple.",
+            modelAnswer: "(a) Two factors: the width of the base (a wider base is more stable) and the height of the centre of mass (a lower centre of mass is more stable). (b) Setting the wheels wide apart gives a wide base area and a low body keeps the centre of mass low. This means the car can tilt a long way before the vertical line through its centre of mass passes outside its wheels, so it is very stable and unlikely to roll over. (c) The tall narrow vase has a high centre of mass and a small base, so only a small tilt moves the line of action of its weight outside the base, creating a toppling moment. The wide bowl has a low centre of mass and a large base, so it must be tilted much further before its weight acts outside the base; it is harder to topple.",
             markScheme: [
               "Factor 1: width of base (wider = more stable)",
               "Factor 2: height of centre of mass (lower = more stable)",
-              "Racing car: wide wheelbase = wide base",
+              "Racing car: wheels wide apart = wide base",
               "Low body = low centre of mass",
               "Vase: high centre of mass + small base topples with small tilt",
               "Topples when weight line passes outside the base",
@@ -2270,7 +2270,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq4-04",
-            question: "A measuring cylinder contains a liquid. The pressure at the bottom, due to the liquid alone, is 6800 Pa and the depth of liquid is 0.85 m. (g = 10 N/kg) (a) Calculate the density of the liquid. (b) Suggest, with a reason, what the liquid might be from this density. (c) State the new pressure at the bottom if the depth of the same liquid were doubled.",
+            question: "A measuring cylinder contains a liquid. The pressure at the bottom, due to the liquid alone, is 6800 Pa and the depth of liquid is 0.85 m. (g = 10 N/kg) (a) Calculate the density of the liquid. (b) Suggest, with a reason, what the liquid might be from this density. (c) State, with a reason, the new pressure at the bottom if the depth of the same liquid were doubled.",
             marks: 6,
             modelAnswer: "(a) ρ = p/(gh) = 6800/(10 × 0.85) = 6800/8.5 = 800 kg/m³. (b) A density of 800 kg/m³ is less than water (1000 kg/m³); the liquid could be oil (e.g. cooking/olive oil or paraffin), which typically has a density around 800–920 kg/m³ and floats on water. (c) Pressure is proportional to depth (p = ρgh), so doubling the depth doubles the pressure: 2 × 6800 = 13 600 Pa.",
             markScheme: [
@@ -2345,7 +2345,7 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
             markScheme: [
               "p = F/A = 90/0.0020",
               "p = 45 000 Pa",
-              "Pascal's principle: pressure transmitted equally through the fluid",
+              "Pascal's principle: pressure transmitted equally through the fluid (accept 45 000 Pa used for the output piston)",
               "Output force = p × A = 45 000 × 0.040",
               "Output force = 1800 N",
               "Assumption: fluid is incompressible / pressure transmitted undiminished",
@@ -2485,9 +2485,9 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
           },
           {
             id: "phys-forces-bq4-10",
-            question: "A flat-bottomed barge has a base area of 30 m² and floats in fresh water (ρ = 1000 kg/m³, g = 10 N/kg). When loaded, it sinks until its base is 1.2 m below the surface. (a) Calculate the water pressure on the base of the barge. (b) Calculate the upward force (upthrust) on the base from this pressure. (c) Hence estimate the total weight of the loaded barge, and state the assumption you made.",
+            question: "A flat-bottomed barge has a base area of 30 m² and floats in fresh water (ρ = 1000 kg/m³, g = 10 N/kg). When loaded, it sinks until its base is 1.2 m below the surface. (a) Calculate the water pressure on the base of the barge. (b) Calculate the upward force (upthrust) on the base from this pressure. (c) Hence estimate the total weight of the loaded barge, and state two assumptions you made.",
             marks: 8,
-            modelAnswer: "(a) p = ρgh = 1000 × 10 × 1.2 = 12 000 Pa. (b) Upward force on the base = p × A = 12 000 × 30 = 360 000 N. (c) For a floating barge the upthrust balances the weight, so the total weight ≈ 360 000 N (360 kN). Assumption: the barge floats in equilibrium, so the upward force on the base equals the weight (the sides are vertical, so horizontal pressures cancel and only the base contributes the net upward force).",
+            modelAnswer: "(a) p = ρgh = 1000 × 10 × 1.2 = 12 000 Pa. (b) Upward force on the base = p × A = 12 000 × 30 = 360 000 N. (c) For a floating barge the upthrust balances the weight, so the total weight ≈ 360 000 N (360 kN). Assumptions: the barge floats at rest in equilibrium, so the upward force on the base equals the weight; and the sides are vertical, so the pressures on them are horizontal and cancel, and only the base contributes the net upward force.",
             markScheme: [
               "p = ρgh = 1000 × 10 × 1.2",
               "p = 12 000 Pa",
@@ -2495,8 +2495,8 @@ If the available force is too small (e.g. not enough tyre grip on an icy bend), 
               "Upward force = 360 000 N",
               "For a floating barge, upthrust balances the weight",
               "Total weight = 360 000 N (360 kN)",
-              "Assumption: barge floats in equilibrium",
-              "Vertical sides mean horizontal pressures cancel so only the base contributes upward force",
+              "Assumption 1: the barge floats at rest (in equilibrium)",
+              "Assumption 2: the sides are vertical, so only the base contributes upward force (accept another valid one, e.g. still water of uniform density)",
             ],
             commonError: "Forgetting that for a floating object the upthrust equals the weight, or using the wrong depth for the pressure.",
             guideRef: "Pressure",

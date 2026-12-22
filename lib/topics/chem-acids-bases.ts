@@ -42,9 +42,9 @@ export const chemAcidsBases: Topic = {
       },
 
       whyItWorks:
-        "Brønsted–Lowry theory (which underpins IGCSE definitions) defines an acid as a proton donor. H⁺ is simply a proton. When HCl dissolves, the polar H–Cl bond breaks heterolytically and water molecules solvate the proton, forming H₃O⁺ (oxonium ion). At IGCSE we write this as H⁺(aq) for simplicity, but the real species is H₃O⁺. This is why acids only show acidic behaviour in aqueous solution.",
+        "Brønsted–Lowry theory (which underpins IGCSE definitions) defines an acid as a **proton donor** and a base as a **proton acceptor**. H⁺ is simply a proton. When HCl dissolves, the polar H–Cl bond breaks heterolytically and water molecules solvate the proton, forming H₃O⁺ (oxonium ion). At IGCSE we write this as H⁺(aq) for simplicity, but the real species is H₃O⁺. This is why acids only show acidic behaviour in aqueous solution.",
 
-      strategies: ["Identify the characteristic ion", "All-bases-soluble-subset rule"],
+      strategies: ["Identify the characteristic ion", "Alkalis are the soluble subset of bases"],
     },
 
     // ── Section 2 ──────────────────────────────────────
@@ -66,7 +66,7 @@ export const chemAcidsBases: Topic = {
       diagrams: [
         {
           caption: "The pH scale with universal indicator colours and example substances",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="pH scale showing colours from pH 0 to 14 with example substances">\n  <!-- Background -->\n  <rect width="320" height="200" fill="#0f172a" rx="8"/>\n  <!-- Scale bar segments -->\n  <!-- pH 0-1 deep red -->\n  <rect x="10" y="40" width="20" height="28" fill="#b91c1c" rx="2"/>\n  <!-- pH 2 red -->\n  <rect x="30" y="40" width="20" height="28" fill="#dc2626" rx="2"/>\n  <!-- pH 3 orange-red -->\n  <rect x="50" y="40" width="20" height="28" fill="#ea580c" rx="2"/>\n  <!-- pH 4 orange -->\n  <rect x="70" y="40" width="20" height="28" fill="#f97316" rx="2"/>\n  <!-- pH 5 yellow-orange -->\n  <rect x="90" y="40" width="20" height="28" fill="#eab308" rx="2"/>\n  <!-- pH 6 yellow -->\n  <rect x="110" y="40" width="20" height="28" fill="#facc15" rx="2"/>\n  <!-- pH 7 green -->\n  <rect x="130" y="40" width="20" height="28" fill="#22c55e" rx="2"/>\n  <!-- pH 8 blue-green -->\n  <rect x="150" y="40" width="20" height="28" fill="#10b981" rx="2"/>\n  <!-- pH 9 teal -->\n  <rect x="170" y="40" width="20" height="28" fill="#0ea5e9" rx="2"/>\n  <!-- pH 10 blue -->\n  <rect x="190" y="40" width="20" height="28" fill="#3b82f6" rx="2"/>\n  <!-- pH 11 blue -->\n  <rect x="210" y="40" width="20" height="28" fill="#6366f1" rx="2"/>\n  <!-- pH 12 indigo -->\n  <rect x="230" y="40" width="20" height="28" fill="#7c3aed" rx="2"/>\n  <!-- pH 13 violet -->\n  <rect x="250" y="40" width="20" height="28" fill="#9333ea" rx="2"/>\n  <!-- pH 14 deep violet -->\n  <rect x="270" y="40" width="20" height="28" fill="#6b21a8" rx="2"/>\n  <!-- pH numbers -->\n  <text x="20" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">0–1</text>\n  <text x="40" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">2</text>\n  <text x="60" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">3</text>\n  <text x="80" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">4</text>\n  <text x="100" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">5</text>\n  <text x="120" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">6</text>\n  <text x="140" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">7</text>\n  <text x="160" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">8</text>\n  <text x="180" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">9</text>\n  <text x="200" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">10</text>\n  <text x="220" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">11</text>\n  <text x="240" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">12</text>\n  <text x="260" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">13</text>\n  <text x="280" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">14</text>\n  <!-- Zone labels -->\n  <text x="70" y="25" font-size="9" fill="#fb7185" text-anchor="middle" font-family="sans-serif" font-weight="bold">ACIDIC</text>\n  <text x="140" y="25" font-size="9" fill="#34d399" text-anchor="middle" font-family="sans-serif" font-weight="bold">NEUTRAL</text>\n  <text x="220" y="25" font-size="9" fill="#38bdf8" text-anchor="middle" font-family="sans-serif" font-weight="bold">ALKALINE</text>\n  <!-- Example substances -->\n  <text x="20" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">HCl</text>\n  <text x="40" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">lemon</text>\n  <text x="120" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">rain</text>\n  <text x="140" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">water</text>\n  <text x="150" y="116" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">blood (7.4)</text>\n  <text x="215" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">NH3(aq)</text>\n  <text x="265" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">NaOH</text>\n  <!-- Arrows for ACIDIC / ALKALINE -->\n  <line x1="20" y1="30" x2="125" y2="30" stroke="#fb7185" stroke-width="1" marker-end="url(#arr)"/>\n  <line x1="260" y1="30" x2="155" y2="30" stroke="#38bdf8" stroke-width="1"/>\n  <!-- Indicator summary -->\n  <text x="10" y="130" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Litmus:</text>\n  <text x="55" y="130" font-size="8" fill="#fb7185" font-family="sans-serif">red (acid)</text>\n  <text x="115" y="130" font-size="8" fill="#b7bce0" font-family="sans-serif">purple (neutral)</text>\n  <text x="210" y="130" font-size="8" fill="#38bdf8" font-family="sans-serif">blue (alkali)</text>\n  <text x="10" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Methyl orange:</text>\n  <text x="90" y="148" font-size="8" fill="#fb7185" font-family="sans-serif">red (pH &lt;3)</text>\n  <text x="150" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif">orange(~4)</text>\n  <text x="210" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif">yellow (&gt;4.4)</text>\n  <text x="10" y="166" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Phenolphthalein:</text>\n  <text x="100" y="166" font-size="8" fill="#b7bce0" font-family="sans-serif">colourless (acid)</text>\n  <text x="200" y="166" font-size="8" fill="#f472b6" font-family="sans-serif">pink (alkali)</text>\n  <text x="10" y="184" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">UI:</text>\n  <text x="30" y="184" font-size="8" fill="#fb7185" font-family="sans-serif">red-orange(1-3)</text>\n  <text x="115" y="184" font-size="8" fill="#34d399" font-family="sans-serif">green(7)</text>\n  <text x="165" y="184" font-size="8" fill="#38bdf8" font-family="sans-serif">blue(8-10)</text>\n  <text x="230" y="184" font-size="8" fill="#a78bfa" font-family="sans-serif">purple(11-14)</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="pH scale showing colours from pH 0 to 14 with example substances">\n  <!-- Background -->\n  <rect width="320" height="200" fill="#0f172a" rx="8"/>\n  <!-- Scale bar segments -->\n  <!-- pH 0-1 deep red -->\n  <rect x="10" y="40" width="20" height="28" fill="#b91c1c" rx="2"/>\n  <!-- pH 2 red -->\n  <rect x="30" y="40" width="20" height="28" fill="#dc2626" rx="2"/>\n  <!-- pH 3 orange-red -->\n  <rect x="50" y="40" width="20" height="28" fill="#ea580c" rx="2"/>\n  <!-- pH 4 orange -->\n  <rect x="70" y="40" width="20" height="28" fill="#f97316" rx="2"/>\n  <!-- pH 5 yellow-orange -->\n  <rect x="90" y="40" width="20" height="28" fill="#eab308" rx="2"/>\n  <!-- pH 6 yellow -->\n  <rect x="110" y="40" width="20" height="28" fill="#facc15" rx="2"/>\n  <!-- pH 7 green -->\n  <rect x="130" y="40" width="20" height="28" fill="#22c55e" rx="2"/>\n  <!-- pH 8 blue-green -->\n  <rect x="150" y="40" width="20" height="28" fill="#10b981" rx="2"/>\n  <!-- pH 9 teal -->\n  <rect x="170" y="40" width="20" height="28" fill="#0ea5e9" rx="2"/>\n  <!-- pH 10 blue -->\n  <rect x="190" y="40" width="20" height="28" fill="#3b82f6" rx="2"/>\n  <!-- pH 11 blue -->\n  <rect x="210" y="40" width="20" height="28" fill="#6366f1" rx="2"/>\n  <!-- pH 12 indigo -->\n  <rect x="230" y="40" width="20" height="28" fill="#7c3aed" rx="2"/>\n  <!-- pH 13 violet -->\n  <rect x="250" y="40" width="20" height="28" fill="#9333ea" rx="2"/>\n  <!-- pH 14 deep violet -->\n  <rect x="270" y="40" width="20" height="28" fill="#6b21a8" rx="2"/>\n  <!-- pH numbers -->\n  <text x="20" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">0–1</text>\n  <text x="40" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">2</text>\n  <text x="60" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">3</text>\n  <text x="80" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">4</text>\n  <text x="100" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">5</text>\n  <text x="120" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">6</text>\n  <text x="140" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">7</text>\n  <text x="160" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">8</text>\n  <text x="180" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">9</text>\n  <text x="200" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">10</text>\n  <text x="220" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">11</text>\n  <text x="240" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">12</text>\n  <text x="260" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">13</text>\n  <text x="280" y="85" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">14</text>\n  <!-- Zone labels -->\n  <text x="70" y="25" font-size="9" fill="#fb7185" text-anchor="middle" font-family="sans-serif" font-weight="bold">ACIDIC</text>\n  <text x="140" y="25" font-size="9" fill="#34d399" text-anchor="middle" font-family="sans-serif" font-weight="bold">NEUTRAL</text>\n  <text x="220" y="25" font-size="9" fill="#38bdf8" text-anchor="middle" font-family="sans-serif" font-weight="bold">ALKALINE</text>\n  <!-- Example substances -->\n  <text x="20" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">HCl</text>\n  <text x="40" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">lemon</text>\n  <text x="120" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">rain</text>\n  <text x="140" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">water</text>\n  <text x="150" y="116" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">blood (7.4)</text>\n  <text x="215" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">NH3(aq)</text>\n  <text x="265" y="105" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">NaOH</text>\n  <!-- Arrows for ACIDIC / ALKALINE -->\n  <line x1="20" y1="30" x2="125" y2="30" stroke="#fb7185" stroke-width="1" marker-end="url(#arr)"/>\n  <line x1="260" y1="30" x2="155" y2="30" stroke="#38bdf8" stroke-width="1"/>\n  <!-- Indicator summary -->\n  <text x="10" y="130" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Litmus:</text>\n  <text x="55" y="130" font-size="8" fill="#fb7185" font-family="sans-serif">red (acid)</text>\n  <text x="115" y="130" font-size="8" fill="#b7bce0" font-family="sans-serif">purple (neutral)</text>\n  <text x="210" y="130" font-size="8" fill="#38bdf8" font-family="sans-serif">blue (alkali)</text>\n  <text x="10" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Methyl orange:</text>\n  <text x="90" y="148" font-size="8" fill="#fb7185" font-family="sans-serif">red (pH &lt;3)</text>\n  <text x="150" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif">orange(~4)</text>\n  <text x="210" y="148" font-size="8" fill="#fbbf24" font-family="sans-serif">yellow (&gt;4.4)</text>\n  <text x="10" y="166" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">Phenolphthalein:</text>\n  <text x="100" y="166" font-size="8" fill="#b7bce0" font-family="sans-serif">colourless (acid)</text>\n  <text x="200" y="166" font-size="8" fill="#f472b6" font-family="sans-serif">pink (alkali)</text>\n  <text x="10" y="184" font-size="8" fill="#fbbf24" font-family="sans-serif" font-weight="bold">UI:</text>\n  <text x="30" y="184" font-size="8" fill="#fb7185" font-family="sans-serif">red-orange(1-3)</text>\n  <text x="92" y="184" font-size="8" fill="#facc15" font-family="sans-serif">yellow(4-6)</text>\n  <text x="142" y="184" font-size="8" fill="#34d399" font-family="sans-serif">green(7)</text>\n  <text x="180" y="184" font-size="8" fill="#38bdf8" font-family="sans-serif">blue(8-10)</text>\n  <text x="226" y="184" font-size="8" fill="#a78bfa" font-family="sans-serif">purple(11-14)</text>\n</svg>',
         },
       ],
 
@@ -89,7 +89,7 @@ export const chemAcidsBases: Topic = {
     {
       heading: "Strong vs Weak Acids — and Concentration vs Strength",
       body:
-        "**Strength** describes the *degree of dissociation (ionisation)* of an acid in water — not how corrosive it is or how concentrated it is.\n\n" +
+        "*(Stretch: not required for Edexcel 4CH1)* **Strength** describes the *degree of dissociation (ionisation)* of an acid in water — not how corrosive it is or how concentrated it is.\n\n" +
         "- A **strong acid** is one that is fully (completely) dissociated into ions in aqueous solution: e.g. HCl, H₂SO₄, HNO₃.\n" +
         "  HCl → H⁺(aq) + Cl⁻(aq)  (one-way arrow: fully dissociated)\n\n" +
         "- A **weak acid** is only *partially* dissociated; an equilibrium exists between the undissociated molecules and the ions: e.g. ethanoic acid (CH₃COOH), carbonic acid (H₂CO₃).\n" +
@@ -131,7 +131,7 @@ export const chemAcidsBases: Topic = {
         "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)\n" +
         "Test for hydrogen: bring a lit splint to the mouth of the test tube — a squeaky pop confirms H₂.\n\n" +
         "**2. Acid + Base/Alkali → Salt + Water (neutralisation)**\n" +
-        "The ionic equation for any neutralisation: H⁺(aq) + OH⁻(aq) → H₂O(l)\n" +
+        "The ionic equation for any acid–alkali neutralisation: H⁺(aq) + OH⁻(aq) → H₂O(l)\n" +
         "NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)\n" +
         "CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)\n\n" +
         "**3. Acid + Carbonate → Salt + Water + Carbon Dioxide**\n" +
@@ -139,7 +139,7 @@ export const chemAcidsBases: Topic = {
         "CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)\n" +
         "Test for CO₂: bubble gas through limewater (Ca(OH)₂(aq)) — turns milky/cloudy.\n\n" +
         "**4. Acid + Ammonia → Ammonium Salt**\n" +
-        "Ammonia is a base; it neutralises acids to form an ammonium salt (and no other product — ammonia supplies its own NH₄⁺). These reactions are important industrially for making nitrogen fertilisers.\n" +
+        "Ammonia is a base; it neutralises acids to form an ammonium salt (and no other product — NH₃ simply accepts H⁺ from the acid to become NH₄⁺). These reactions are important industrially for making nitrogen fertilisers.\n" +
         "NH₃(aq) + HCl(aq) → NH₄Cl(aq)\n" +
         "2NH₃(aq) + H₂SO₄(aq) → (NH₄)₂SO₄(aq)  [ammonium sulfate fertiliser]\n" +
         "NH₃(aq) + HNO₃(aq) → NH₄NO₃(aq)  [ammonium nitrate fertiliser]\n\n" +
@@ -172,13 +172,13 @@ export const chemAcidsBases: Topic = {
         "**Basic oxides**: metal oxides that react with acids to form a salt and water.\n" +
         "Examples: CuO, MgO, Fe₂O₃, Na₂O.\n" +
         "CuO(s) + 2HCl(aq) → CuCl₂(aq) + H₂O(l)\n\n" +
-        "**Amphoteric oxides**: react with *both* acids and alkalis to form salts.\n" +
+        "**Amphoteric oxides** *(stretch: not required for Edexcel 4CH1)*: react with *both* acids and alkalis to form salts.\n" +
         "Examples: ZnO and Al₂O₃.\n" +
         "ZnO(s) + 2HCl(aq) → ZnCl₂(aq) + H₂O(l)  [reacts with acid]\n" +
         "ZnO(s) + 2NaOH(aq) → Na₂ZnO₂(aq) + H₂O(l)  [reacts with alkali]\n" +
         "Al₂O₃(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂O(l)\n" +
         "Al₂O₃(s) + 2NaOH(aq) → 2NaAlO₂(aq) + H₂O(l)\n\n" +
-        "**Neutral oxides**: react with neither acids nor alkalis.\n" +
+        "**Neutral oxides** *(stretch: not required for Edexcel 4CH1)*: react with neither acids nor alkalis.\n" +
         "Examples: CO, H₂O, NO.",
 
       keyPoints: [
@@ -201,22 +201,22 @@ export const chemAcidsBases: Topic = {
       body:
         "Choosing the right method depends on the **solubility** of the desired salt and the **nature of the base**.\n\n" +
         "**Method 1: Excess insoluble base/carbonate + acid (for soluble salts)**\n" +
-        "Use this when the salt is soluble and the base or carbonate is insoluble (e.g. CuSO₄ from CuO + H₂SO₄; MgCl₂ from Mg + HCl).\n" +
-        "Steps: (i) Add excess solid to acid until no more reacts. (ii) Filter to remove excess solid. (iii) Evaporate filtrate to crystallise salt. (iv) Filter crystals, dry in warm oven.\n" +
+        "Use this when the salt is soluble and the solid you add (base, carbonate or reactive metal) is insoluble (e.g. CuSO₄ from CuO + H₂SO₄; MgCl₂ from Mg + HCl).\n" +
+        "Steps: (i) Add excess solid to acid until no more reacts. (ii) Filter to remove excess solid. (iii) Heat the filtrate gently until crystals start to form, then leave it to cool and crystallise. (iv) Filter off the crystals and dry them between filter papers or in a warm oven.\n" +
         "The excess solid ensures all acid is used up, so no acid contaminates the product.\n\n" +
         "**Method 2: Titration (for soluble salts from soluble base/alkali)**\n" +
         "Use when both acid and alkali are soluble (e.g. NaCl from NaOH + HCl).\n" +
-        "Steps: (i) Titrate — add acid from burette to alkali + indicator until endpoint. (ii) Note exact volume. (iii) Repeat without indicator using exact volumes. (iv) Evaporate to crystallise.\n" +
+        "Steps: (i) Titrate — add acid from burette to alkali + indicator until endpoint. (ii) Note exact volume. (iii) Repeat without indicator using exact volumes. (iv) Heat to evaporate some of the water, leave to cool and crystallise, then filter off the crystals and dry them.\n" +
         "Indicator is omitted in the second run to prevent contamination of the pure salt.\n\n" +
         "**Method 3: Precipitation (for insoluble salts)**\n" +
         "Mix two solutions each containing one of the ions of the desired salt.\n" +
         "Example: BaSO₄ from BaCl₂(aq) + H₂SO₄(aq) → BaSO₄(s) + 2HCl(aq)\n" +
         "Example: PbI₂ from Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)\n" +
-        "Steps: Mix solutions → filter precipitate → wash with distilled water → dry.\n\n" +
+        "Steps: Mix solutions → filter precipitate → wash with distilled water → dry in a warm oven or between filter papers.\n\n" +
         "**Solubility rules (IGCSE)**:\n" +
         "- Nitrates: ALL soluble.\n" +
         "- Chlorides: all soluble EXCEPT AgCl, PbCl₂.\n" +
-        "- Sulfates: all soluble EXCEPT BaSO₄, PbSO₄, CaSO₄ (slightly insoluble).\n" +
+        "- Sulfates: all soluble EXCEPT BaSO₄, PbSO₄, CaSO₄ (only slightly soluble).\n" +
         "- Carbonates: INSOLUBLE except Na₂CO₃, K₂CO₃, (NH₄)₂CO₃.\n" +
         "- Hydroxides: INSOLUBLE except NaOH, KOH, Ca(OH)₂ (slightly soluble).\n" +
         "- Sodium, potassium, ammonium salts: ALL soluble.\n\n" +
@@ -230,18 +230,18 @@ export const chemAcidsBases: Topic = {
       diagrams: [
         {
           caption: "Filtration and crystallisation setup for preparing a soluble salt using excess insoluble base",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Laboratory filtration setup for salt preparation showing funnel with filter paper, beaker, and evaporating dish">\n  <rect width="320" height="200" fill="#0f172a" rx="8"/>\n  <!-- STEP 1: Mix acid and excess base -->\n  <text x="20" y="18" font-size="9" fill="#fbbf24" font-weight="bold" font-family="sans-serif">Step 1: React</text>\n  <!-- Beaker -->\n  <rect x="18" y="25" width="44" height="38" fill="none" stroke="#38bdf8" stroke-width="1.5" rx="2"/>\n  <!-- liquid -->\n  <rect x="20" y="35" width="40" height="26" fill="#0369a1" opacity="0.5" rx="1"/>\n  <!-- excess solid dots -->\n  <circle cx="28" cy="52" r="3" fill="#a78bfa"/>\n  <circle cx="38" cy="55" r="3" fill="#a78bfa"/>\n  <circle cx="48" cy="51" r="3" fill="#a78bfa"/>\n  <text x="40" y="73" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">acid + excess</text>\n  <text x="40" y="82" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">insoluble base</text>\n  <!-- Arrow -->\n  <line x1="68" y1="44" x2="84" y2="44" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#a)"/>\n  <defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs>\n  <!-- STEP 2: Filter -->\n  <text x="88" y="18" font-size="9" fill="#fbbf24" font-weight="bold" font-family="sans-serif">Step 2: Filter</text>\n  <!-- Funnel -->\n  <polygon points="88,25 118,25 110,65 96,65" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <!-- Filter paper -->\n  <ellipse cx="103" cy="30" rx="15" ry="4" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>\n  <text x="103" y="23" font-size="6.5" fill="#34d399" text-anchor="middle" font-family="sans-serif">filter paper</text>\n  <!-- solid residue -->\n  <rect x="97" y="52" width="12" height="8" fill="#a78bfa" rx="1" opacity="0.7"/>\n  <!-- Filtrate drip -->\n  <line x1="103" y1="65" x2="103" y2="80" stroke="#38bdf8" stroke-width="1.5"/>\n  <!-- Beaker below -->\n  <rect x="88" y="80" width="30" height="22" fill="none" stroke="#38bdf8" stroke-width="1.5" rx="1"/>\n  <rect x="90" y="82" width="26" height="18" fill="#0369a1" opacity="0.4" rx="1"/>\n  <text x="103" y="112" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">filtrate</text>\n  <text x="103" y="120" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">(salt solution)</text>\n  <!-- Arrow -->\n  <line x1="124" y1="90" x2="140" y2="90" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#a)"/>\n  <!-- STEP 3: Evaporate -->\n  <text x="144" y="18" font-size="9" fill="#fbbf24" font-weight="bold" font-family="sans-serif">Step 3: Evaporate</text>\n  <!-- Evaporating dish -->\n  <ellipse cx="168" cy="80" rx="22" ry="8" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <ellipse cx="168" cy="83" rx="20" ry="6" fill="#0369a1" opacity="0.4"/>\n  <!-- tripod and gauze hint -->\n  <line x1="150" y1="88" x2="145" y2="108" stroke="#b7bce0" stroke-width="1"/>\n  <line x1="186" y1="88" x2="191" y2="108" stroke="#b7bce0" stroke-width="1"/>\n  <line x1="145" y1="108" x2="191" y2="108" stroke="#b7bce0" stroke-width="1"/>\n  <!-- flame -->\n  <ellipse cx="168" cy="112" rx="8" ry="6" fill="#f97316" opacity="0.6"/>\n  <ellipse cx="168" cy="110" rx="4" ry="4" fill="#fbbf24" opacity="0.8"/>\n  <text x="168" y="125" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">heat to evaporate</text>\n  <text x="168" y="133" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">water; crystallise</text>\n  <!-- Arrow -->\n  <line x1="194" y1="80" x2="210" y2="80" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#a)"/>\n  <!-- STEP 4: Dry crystals -->\n  <text x="214" y="18" font-size="9" fill="#fbbf24" font-weight="bold" font-family="sans-serif">Step 4: Dry</text>\n  <!-- Crystals shape -->\n  <rect x="218" y="68" width="32" height="22" fill="none" stroke="#38bdf8" stroke-width="1.5" rx="3"/>\n  <text x="234" y="83" font-size="8" fill="#34d399" text-anchor="middle" font-family="sans-serif">crystals</text>\n  <text x="234" y="95" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">filter + oven</text>\n  <text x="234" y="103" font-size="7" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">dry at ~50 C</text>\n  <!-- Labels at bottom -->\n  <text x="160" y="155" font-size="8.5" fill="#fbbf24" font-weight="bold" text-anchor="middle" font-family="sans-serif">Method: Excess insoluble base/carbonate + acid</text>\n  <text x="160" y="167" font-size="8" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">Excess solid ensures all acid is consumed (no acid contamination)</text>\n  <text x="160" y="179" font-size="8" fill="#34d399" text-anchor="middle" font-family="sans-serif">Examples: CuO+H2SO4; MgCO3+HCl; Mg+H2SO4</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Four steps for making a soluble salt: react warm acid with excess insoluble solid, filter off the excess solid, heat the filtrate gently until crystals start to form, then leave to cool, filter and dry the crystals">\n  <rect width="320" height="200" fill="#0f172a" rx="8"/>\n  <defs><marker id="saltArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fbbf24"/></marker></defs>\n  <!-- STEP 1: react acid with excess solid -->\n  <text x="40" y="18" font-size="9" fill="#fbbf24" text-anchor="middle" font-family="sans-serif" font-weight="bold">1. React</text>\n  <path d="M20,38 L20,80 Q20,84 24,84 L56,84 Q60,84 60,80 L60,38" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <path d="M21,50 L59,50 L59,79 Q59,83 56,83 L24,83 Q21,83 21,79 Z" fill="#0369a1" opacity="0.5"/>\n  <circle cx="28" cy="79" r="3" fill="#a78bfa"/><circle cx="36" cy="79" r="3" fill="#a78bfa"/><circle cx="44" cy="79" r="3" fill="#a78bfa"/><circle cx="52" cy="79" r="3" fill="#a78bfa"/><circle cx="40" cy="74" r="3" fill="#a78bfa"/>\n  <text x="40" y="112" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">warm acid +</text>\n  <text x="40" y="121" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">excess solid</text>\n  <line x1="66" y1="62" x2="86" y2="62" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#saltArrow)"/>\n  <!-- STEP 2: filter -->\n  <text x="120" y="18" font-size="9" fill="#fbbf24" text-anchor="middle" font-family="sans-serif" font-weight="bold">2. Filter</text>\n  <path d="M100,34 L140,34 L123,58 L123,76 L117,76 L117,58 Z" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <path d="M104,36 L136,36 L120,57 Z" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>\n  <path d="M113,48 L127,48 L120,56 Z" fill="#a78bfa"/>\n  <text x="120" y="30" font-size="7" fill="#34d399" text-anchor="middle" font-family="sans-serif">filter paper</text>\n  <path d="M104,72 L104,96 Q104,100 108,100 L132,100 Q136,100 136,96 L136,72" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <path d="M105,84 L135,84 L135,95 Q135,99 132,99 L108,99 Q105,99 105,95 Z" fill="#0369a1" opacity="0.5"/>\n  <text x="120" y="112" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">filtrate =</text>\n  <text x="120" y="121" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">salt solution</text>\n  <line x1="144" y1="62" x2="164" y2="62" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#saltArrow)"/>\n  <!-- STEP 3: heat the filtrate -->\n  <text x="200" y="18" font-size="9" fill="#fbbf24" text-anchor="middle" font-family="sans-serif" font-weight="bold">3. Heat gently</text>\n  <path d="M182,46 L218,46 Q214,59 200,59 Q186,59 182,46 Z" fill="#0369a1" opacity="0.5"/>\n  <path d="M178,42 Q182,60 200,60 Q218,60 222,42" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <line x1="174" y1="63" x2="226" y2="63" stroke="#b7bce0" stroke-width="1.5" stroke-dasharray="2,1"/>\n  <line x1="177" y1="64" x2="172" y2="100" stroke="#b7bce0" stroke-width="1.2"/>\n  <line x1="223" y1="64" x2="228" y2="100" stroke="#b7bce0" stroke-width="1.2"/>\n  <path d="M200,68 Q207,77 204,84 L196,84 Q193,77 200,68 Z" fill="#f97316" opacity="0.85"/>\n  <path d="M200,74 Q203,79 202,84 L198,84 Q197,79 200,74 Z" fill="#fbbf24"/>\n  <rect x="197" y="85" width="6" height="12" fill="#94a3b8"/><rect x="190" y="97" width="20" height="3" fill="#94a3b8" rx="1"/>\n  <text x="200" y="112" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">until crystals</text>\n  <text x="200" y="121" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">start to form</text>\n  <line x1="232" y1="62" x2="250" y2="62" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#saltArrow)"/>\n  <!-- STEP 4: cool, filter, dry -->\n  <text x="280" y="18" font-size="9" fill="#fbbf24" text-anchor="middle" font-family="sans-serif" font-weight="bold">4. Cool and dry</text>\n  <ellipse cx="280" cy="72" rx="26" ry="9" fill="#e2e8f0" opacity="0.18" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>\n  <path d="M264,70 L270,62 L276,70 L270,76 Z" fill="#38bdf8"/><path d="M276,74 L282,66 L288,74 L282,80 Z" fill="#0ea5e9"/><path d="M285,68 L291,60 L297,68 L291,74 Z" fill="#38bdf8"/>\n  <text x="280" y="112" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">cool, filter, then dry</text>\n  <text x="280" y="121" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">in a warm oven</text>\n  <!-- Summary -->\n  <text x="160" y="146" font-size="8.5" fill="#fbbf24" text-anchor="middle" font-family="sans-serif" font-weight="bold">Method: excess insoluble base, carbonate or metal + acid</text>\n  <text x="160" y="161" font-size="8" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">Excess solid uses up all the acid, so no acid is left in the salt</text>\n  <text x="160" y="176" font-size="8" fill="#34d399" text-anchor="middle" font-family="sans-serif">Examples: CuO + H₂SO₄; MgCO₃ + HCl; Mg + H₂SO₄</text>\n</svg>',
         },
         {
           caption: "Titration method for preparing a soluble salt from a soluble base",
-          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Titration setup showing burette, conical flask, and steps for salt preparation">\n  <rect width="320" height="200" fill="#0f172a" rx="8"/>\n  <!-- Burette -->\n  <rect x="68" y="10" width="14" height="100" fill="none" stroke="#38bdf8" stroke-width="1.5" rx="2"/>\n  <!-- Acid in burette (partial fill) -->\n  <rect x="70" y="12" width="10" height="55" fill="#fb7185" opacity="0.4" rx="1"/>\n  <text x="75" y="8" font-size="7.5" fill="#b7bce0" text-anchor="middle" font-family="sans-serif">Burette</text>\n  <text x="55" y="50" font-size="7" fill="#fb7185" text-anchor="middle" font-family="sans-serif">acid</text>\n  <!-- Tap -->\n  <rect x="65" y="105" width="20" height="6" fill="#fbbf24" rx="2"/>\n  <!-- Drop -->\n  <ellipse cx="75" cy="116" rx="2.5" ry="3.5" fill="#fb7185" opacity="0.8"/>\n  <!-- Conical flask -->\n  <polygon points="55,120 95,120 110,165 40,165" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <rect x="42" y="140" width="66" height="23" fill="#38bdf8" opacity="0.2" rx="1"/>\n  <text x="75" y="155" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">alkali +</text>\n  <text x="75" y="164" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">indicator</text>\n  <!-- Indicator colour change arrow -->\n  <text x="120" y="130" font-size="7.5" fill="#b7bce0" font-family="sans-serif">endpoint:</text>\n  <text x="120" y="141" font-size="7.5" fill="#fbbf24" font-family="sans-serif">colour change</text>\n  <!-- Steps box -->\n  <rect x="140" y="10" width="170" height="175" fill="#1e293b" rx="6" stroke="#334155" stroke-width="1"/>\n  <text x="225" y="26" font-size="9" fill="#fbbf24" font-weight="bold" text-anchor="middle" font-family="sans-serif">Titration Steps</text>\n  <text x="148" y="42" font-size="8" fill="#34d399" font-family="sans-serif">1. Titrate with indicator</text>\n  <text x="148" y="54" font-size="7.5" fill="#b7bce0" font-family="sans-serif">   Add acid to alkali until endpoint</text>\n  <text x="148" y="66" font-size="7.5" fill="#b7bce0" font-family="sans-serif">   Record exact volume used</text>\n  <text x="148" y="82" font-size="8" fill="#34d399" font-family="sans-serif">2. Repeat without indicator</text>\n  <text x="148" y="94" font-size="7.5" fill="#b7bce0" font-family="sans-serif">   Use exact volumes from step 1</text>\n  <text x="148" y="106" font-size="7.5" fill="#b7bce0" font-family="sans-serif">   No indicator = pure product</text>\n  <text x="148" y="122" font-size="8" fill="#34d399" font-family="sans-serif">3. Evaporate to crystallise</text>\n  <text x="148" y="134" font-size="7.5" fill="#b7bce0" font-family="sans-serif">   Gently heat salt solution</text>\n  <text x="148" y="150" font-size="8" fill="#34d399" font-family="sans-serif">4. Filter and dry crystals</text>\n  <text x="148" y="166" font-size="7.5" fill="#b7bce0" font-family="sans-serif">   e.g. NaOH + HCl -> NaCl</text>\n  <text x="148" y="178" font-size="7.5" fill="#fb7185" font-family="sans-serif">   Use: soluble acid + soluble base</text>\n</svg>',
+          svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Titration setup: acid in a burette above a conical flask of alkali and indicator, with the steps for making a soluble salt">\n  <rect width="320" height="200" fill="#0f172a" rx="8"/>\n  <!-- Burette, filled with acid from the tap up to the level -->\n  <rect x="69" y="30" width="12" height="74" fill="#fb7185" opacity="0.45"/>\n  <path d="M68,10 L68,104 L82,104 L82,10" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <line x1="68" y1="30" x2="82" y2="30" stroke="#fb7185" stroke-width="1.2"/>\n  <line x1="77" y1="40" x2="82" y2="40" stroke="#b7bce0" stroke-width="0.8"/><line x1="77" y1="52" x2="82" y2="52" stroke="#b7bce0" stroke-width="0.8"/><line x1="77" y1="64" x2="82" y2="64" stroke="#b7bce0" stroke-width="0.8"/><line x1="77" y1="76" x2="82" y2="76" stroke="#b7bce0" stroke-width="0.8"/><line x1="77" y1="88" x2="82" y2="88" stroke="#b7bce0" stroke-width="0.8"/>\n  <!-- Tap and tip -->\n  <rect x="64" y="104" width="22" height="5" fill="#fbbf24" rx="2"/>\n  <path d="M72,109 L78,109 L76,119 L74,119 Z" fill="none" stroke="#38bdf8" stroke-width="1.2"/>\n  <ellipse cx="75" cy="126" rx="2" ry="3" fill="#fb7185"/>\n  <text x="62" y="20" font-size="7.5" fill="#b7bce0" text-anchor="end" font-family="sans-serif">burette</text>\n  <text x="62" y="62" font-size="7.5" fill="#fb7185" text-anchor="end" font-family="sans-serif">acid</text>\n  <!-- Conical flask -->\n  <path d="M53,154 L97,154 L108,171 L42,171 Z" fill="#f472b6" opacity="0.45"/>\n  <path d="M66,122 L66,134 L41,170 Q40,173 43,173 L107,173 Q110,173 109,170 L84,134 L84,122" fill="none" stroke="#38bdf8" stroke-width="1.5"/>\n  <text x="75" y="184" font-size="7.5" fill="#eef0ff" text-anchor="middle" font-family="sans-serif">alkali + indicator</text>\n  <text x="75" y="194" font-size="7" fill="#fbbf24" text-anchor="middle" font-family="sans-serif">end-point: the colour changes</text>\n  <!-- Steps box -->\n  <rect x="140" y="10" width="170" height="180" fill="#1e293b" rx="6" stroke="#334155" stroke-width="1"/>\n  <text x="225" y="26" font-size="9" fill="#fbbf24" text-anchor="middle" font-family="sans-serif" font-weight="bold">Titration Steps</text>\n  <text x="148" y="42" font-size="8" fill="#34d399" font-family="sans-serif">1. Titrate with indicator</text>\n  <text x="154" y="54" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Add acid to alkali until the end-point</text>\n  <text x="154" y="65" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Record the exact volume used</text>\n  <text x="148" y="82" font-size="8" fill="#34d399" font-family="sans-serif">2. Repeat without indicator</text>\n  <text x="154" y="94" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Use the exact volumes from step 1</text>\n  <text x="154" y="105" font-size="7.5" fill="#b7bce0" font-family="sans-serif">No indicator = pure product</text>\n  <text x="148" y="122" font-size="8" fill="#34d399" font-family="sans-serif">3. Heat gently, then leave to cool</text>\n  <text x="154" y="134" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Evaporate some water; crystals form</text>\n  <text x="148" y="151" font-size="8" fill="#34d399" font-family="sans-serif">4. Filter and dry the crystals</text>\n  <text x="154" y="168" font-size="7.5" fill="#b7bce0" font-family="sans-serif">e.g. NaOH + HCl → NaCl + H₂O</text>\n  <text x="154" y="180" font-size="7.5" fill="#fb7185" font-family="sans-serif">Use for: soluble acid + soluble base</text>\n</svg>',
         },
       ],
 
       keyPoints: [
-        "Soluble salts from insoluble base/carbonate: add excess solid to acid, filter, evaporate, crystallise.",
-        "Soluble salts from soluble base/alkali: titration method — titrate, repeat without indicator, evaporate.",
-        "Insoluble salts: precipitation — mix two solutions containing the required ions; filter, wash, dry.",
+        "Soluble salts from insoluble base/carbonate: add excess solid to acid, filter, heat until crystals start to form, cool, filter, dry.",
+        "Soluble salts from soluble base/alkali: titration method — titrate, repeat without indicator, evaporate some of the water, cool, filter, dry.",
+        "Insoluble salts: precipitation — mix two solutions containing the required ions; filter, wash with distilled water, dry in a warm oven.",
         "Solubility rules: all nitrates soluble; carbonates and most hydroxides insoluble (except Na⁺, K⁺, NH₄⁺).",
         "Gas tests: H₂ (squeaky pop), O₂ (relights glowing splint), CO₂ (milky limewater), NH₃ (red litmus blue), Cl₂ (bleaches litmus).",
       ],
@@ -259,11 +259,11 @@ export const chemAcidsBases: Topic = {
         "- Hydrated sodium carbonate (washing soda): Na₂CO₃·10H₂O.\n" +
         "- Hydrated magnesium sulfate (Epsom salts): MgSO₄·7H₂O.\n\n" +
         "**Heating drives the water off** (a reversible change). Heating blue hydrated copper(II) sulfate produces white anhydrous copper(II) sulfate and steam:\n" +
-        "CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l)\n" +
+        "CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(g)\n" +
         "(blue, hydrated) ⇌ (white, anhydrous) + water\n\n" +
         "Adding water back to the white anhydrous solid turns it blue again and releases heat — this colour change (white → blue) is the **chemical test for water**. (Anhydrous cobalt(II) chloride, which goes blue → pink with water, is the other water test.)\n\n" +
         "This is why, when preparing hydrated salt crystals, you must **not** evaporate the solution to complete dryness or heat the crystals too strongly: doing so removes the water of crystallisation and you lose the proper crystal form. Crystals are dried gently between filter papers or in a warm (low-temperature) oven.\n\n" +
-        "The formula of a hydrated salt can be found by experiment: weigh the hydrated salt, heat it strongly to constant mass to drive off all the water, then weigh the anhydrous salt. The mass loss is the mass of water, and from the moles of water and moles of anhydrous salt you find the ratio (the value of x in salt·xH₂O).",
+        "The formula of a hydrated salt can be found by experiment: weigh the hydrated salt, heat it to constant mass to drive off all the water (gently at first, and never so strongly that the salt itself breaks down), then weigh the anhydrous salt. The mass loss is the mass of water, and from the moles of water and moles of anhydrous salt you find the ratio (the value of x in salt·xH₂O).",
 
       keyPoints: [
         "Water of crystallisation = fixed water molecules built into a crystal; such salts are hydrated.",
@@ -313,7 +313,7 @@ export const chemAcidsBases: Topic = {
       { front: "How do you test for hydrogen gas?", back: "Bring a lit splint to the mouth of the test tube — a squeaky pop confirms H₂." },
       { front: "What is an amphoteric oxide? Give two examples.", back: "An oxide that reacts with BOTH acids and alkalis. Examples: ZnO and Al₂O₃." },
       { front: "What is the colour of universal indicator at pH 7?", back: "Green (neutral)." },
-      { front: "How do you prepare an insoluble salt?", back: "Precipitation: mix two solutions each containing one of the required ions; filter, wash, and dry the precipitate." },
+      { front: "How do you prepare an insoluble salt?", back: "Precipitation: mix two solutions each containing one of the required ions; filter, wash with distilled water, then dry the precipitate in a warm oven." },
       { front: "Which salts are always soluble?", back: "All nitrates; all sodium, potassium, and ammonium salts." },
       { front: "What is the test for CO₂?", back: "Bubble the gas through limewater (Ca(OH)₂(aq)); turns milky/cloudy if CO₂ is present." },
       { front: "Why must indicator be omitted in the second titration run?", back: "To avoid contaminating the pure salt product with coloured indicator dye." },
@@ -324,8 +324,8 @@ export const chemAcidsBases: Topic = {
     ],
 
     keyTerms: [
-      { term: "Acid", definition: "A substance that produces H⁺(aq) ions when dissolved in water." },
-      { term: "Base", definition: "A substance that neutralises an acid; includes metal oxides, hydroxides, and ammonia." },
+      { term: "Acid", definition: "A proton (H⁺) donor; it produces H⁺(aq) ions when dissolved in water." },
+      { term: "Base", definition: "A proton (H⁺) acceptor; it neutralises an acid. Includes metal oxides, hydroxides, and ammonia." },
       { term: "Alkali", definition: "A soluble base that produces OH⁻(aq) ions in solution." },
       { term: "Strong acid", definition: "An acid that is completely dissociated into ions in aqueous solution (e.g. HCl, H₂SO₄, HNO₃)." },
       { term: "Weak acid", definition: "An acid that is only partially dissociated; an equilibrium exists between molecules and ions (e.g. ethanoic acid)." },
@@ -410,7 +410,7 @@ export const chemAcidsBases: Topic = {
           "Sulfur trioxide (SO₃)",
         ],
         answerIndex: 2,
-        explanation: "Al₂O₃ reacts with both acids (e.g. HCl → AlCl₃ + H₂O) and alkalis (e.g. NaOH → NaAlO₂ + H₂O). CO₂ and SO₃ are acidic oxides; MgO is a basic oxide.",
+        explanation: "Al₂O₃ reacts with both acids (Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O) and alkalis (Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O). CO₂ and SO₃ are acidic oxides; MgO is a basic oxide.",
         difficulty: "core",
         hints: [
           "Amphoteric means reacting with BOTH acids AND alkalis.",
@@ -469,7 +469,7 @@ export const chemAcidsBases: Topic = {
           "(c) Only partially dissociated / ionised in solution [1]",
           "(c) Equilibrium between molecules and ions / mostly undissociated [1]",
         ],
-        commonError: "Confusing strength with concentration — stating that ethanoic acid has a higher pH because it is 'less concentrated'. Both solutions are 0.1 mol/dm³; the difference is the *degree of dissociation*.",
+        commonError: "Confusing strength with concentration — stating that ethanoic acid has a higher pH because it is 'less concentrated'. Both solutions are 0.1 mol/dm³; the difference is the degree of dissociation.",
         difficulty: "core",
         hints: [
           "Think about what fraction of HCl molecules actually become H⁺ ions versus the fraction for CH₃COOH.",
@@ -485,16 +485,16 @@ export const chemAcidsBases: Topic = {
         question: "A student wishes to prepare a pure dry sample of copper(II) sulfate crystals (CuSO₄·5H₂O) starting from copper(II) oxide (CuO) and dilute sulfuric acid. Describe in detail the procedure, including the role of using excess copper(II) oxide. Write the balanced equation for the reaction. [6 marks]",
         marks: 6,
         modelAnswer:
-          "Balanced equation: CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)\n\nProcedure:\n1. Warm the dilute sulfuric acid gently in a beaker.\n2. Add excess copper(II) oxide (black powder) to the acid in small portions, stirring until no more dissolves and a black residue remains. (Excess CuO ensures all the acid is neutralised — preventing acid contamination of the final salt.)\n3. Filter the hot mixture through filter paper in a funnel into a conical flask to remove the excess CuO.\n4. Heat the blue filtrate (CuSO₄ solution) gently on an evaporating dish over a water bath until crystals begin to form at the edges, then allow to cool to form blue crystals.\n5. Filter to collect the crystals, wash with a small amount of distilled water, then pat dry with filter paper and leave to dry in a warm oven (below 40 °C to avoid dehydration).",
+          "Balanced equation: CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l)\n\nProcedure:\n1. Warm the dilute sulfuric acid gently in a beaker.\n2. Add excess copper(II) oxide (black powder) to the acid in small portions, stirring until no more dissolves and a black residue remains. (Excess CuO ensures all the acid is neutralised — preventing acid contamination of the final salt.)\n3. Filter the hot mixture through filter paper in a funnel into a conical flask to remove the excess CuO.\n4. Heat the blue filtrate (CuSO₄ solution) gently on an evaporating dish over a water bath until crystals begin to form at the edges, then allow to cool to form blue crystals.\n5. Filter to collect the crystals, rinse them quickly with a little cold distilled water if needed, then pat dry with filter paper or leave in a warm oven (no hotter than about 50 °C, to keep the water of crystallisation).",
         markScheme: [
           "CuO(s) + H₂SO₄(aq) → CuSO₄(aq) + H₂O(l) correct and balanced [1]",
           "Add excess CuO to acid; stir until no more dissolves / black residue remains [1]",
           "Excess CuO ensures all acid reacts / prevents acid contamination of salt [1]",
           "Filter to remove excess CuO / residue [1]",
           "Evaporate/heat filtrate until crystals start to form / allow to cool to crystallise [1]",
-          "Filter crystals, wash with distilled water, dry (in oven at low temperature) [1]",
+          "Filter off the crystals and dry them between filter papers or in a warm (not hot) oven; washing them is not needed for this mark [1]",
         ],
-        commonError: "Adding the acid to the base rather than the base to the acid — while both work here, the question asks you to add excess base to acid. A common omission is not explaining WHY excess solid is used (to consume all the acid).",
+        commonError: "Using excess acid instead of excess copper(II) oxide: leftover acid cannot be filtered off, so it contaminates the salt. A common omission is not explaining WHY excess solid is used (to consume all the acid). Heating the filtrate to dryness is another: it leaves white anhydrous powder instead of blue crystals.",
         difficulty: "core",
         hints: [
           "This is the 'excess insoluble base + acid' method — which step guarantees no acid remains?",
@@ -606,7 +606,7 @@ export const chemAcidsBases: Topic = {
               "A weakly acidic solution such as ethanoic acid",
             ],
             answerIndex: 2,
-            explanation: "Methyl orange is yellow above pH 4.4 (i.e. in neutral and alkaline solutions), but red litmus turning blue specifically indicates an alkali (pH > 7). Only an alkaline solution satisfies both observations. An acid would turn methyl orange red and leave litmus red.",
+            explanation: "Methyl orange is yellow above pH 4.4 (i.e. in neutral and alkaline solutions), but red litmus turning blue specifically indicates an alkali (pH > 7). Only an alkaline solution satisfies both observations. An acid could not turn red litmus blue.",
             difficulty: "challenge",
             hints: [
               "Red litmus turning blue is a definite test — what does it prove?",
@@ -849,7 +849,7 @@ export const chemAcidsBases: Topic = {
             hints: [
               "Reacting with an acid suggests basic character; reacting with an alkali suggests acidic character.",
               "What do we call an oxide that does BOTH?",
-              "ZnO and Al₂O₃ are the two classic IGCSE examples.",
+              "ZnO and Al₂O₃ are the two classic examples.",
             ],
             guideRef: "Classification of Oxides",
           },
@@ -877,7 +877,7 @@ export const chemAcidsBases: Topic = {
             question: "Carbon monoxide (CO) reacts with neither acids nor alkalis. It is therefore classified as:",
             options: ["An acidic oxide", "A basic oxide", "A neutral oxide", "An amphoteric oxide"],
             answerIndex: 2,
-            explanation: "Neutral oxides react with neither acids nor alkalis. CO, H₂O and NO are the common IGCSE neutral oxides. (Note CO is a non-metal oxide but is NOT acidic.)",
+            explanation: "Neutral oxides react with neither acids nor alkalis. CO, H₂O and NO are the common neutral oxides. (Note CO is a non-metal oxide but is NOT acidic.)",
             difficulty: "warmup",
             guideRef: "Classification of Oxides",
           },
@@ -939,11 +939,11 @@ export const chemAcidsBases: Topic = {
             options: [
               "Mix two solutions → filter precipitate → wash → dry",
               "Titrate with indicator → repeat without indicator → evaporate",
-              "Add excess zinc carbonate to warm acid → filter off excess → evaporate filtrate to crystallise → dry",
+              "Add excess zinc carbonate to warm acid → filter → evaporate some water → cool → filter and dry crystals",
               "Add excess acid to zinc carbonate → evaporate to dryness immediately",
             ],
             answerIndex: 2,
-            explanation: "Zinc nitrate is soluble and zinc carbonate is insoluble, so the excess-insoluble-base method is used: add excess ZnCO₃ until no more reacts, filter off the excess solid, then evaporate the filtrate to the point of crystallisation and dry. Titration is for soluble bases; precipitation is for insoluble salts; evaporating to dryness can decompose the salt and retain impurities.",
+            explanation: "Zinc nitrate is soluble and zinc carbonate is insoluble, so the excess-insoluble-base method is used: add excess ZnCO₃ until no more reacts, filter off the excess solid, then heat the filtrate to evaporate some of the water, leave it to cool so that crystals form, filter them off and dry them. Titration is for soluble bases; precipitation is for insoluble salts; evaporating to dryness can decompose the salt and retain impurities.",
             difficulty: "core",
             hints: [
               "Is the base soluble or insoluble? That decides the method.",
@@ -992,7 +992,7 @@ export const chemAcidsBases: Topic = {
             answerIndex: 0,
             explanation: "Water of crystallisation is a fixed number of water molecules chemically combined within the crystal structure. CuSO₄·5H₂O contains five such water molecules per formula unit; heating drives them off to give white anhydrous CuSO₄.",
             difficulty: "warmup",
-            guideRef: "Preparing Salts and Gas Tests",
+            guideRef: "Water of Crystallisation: Hydrated and Anhydrous Salts",
           },
           {
             id: "chem-acids-bases-bm4-02",
@@ -1010,7 +1010,7 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bm4-03",
-            question: "When blue hydrated copper(II) sulfate is heated strongly, the colour change observed is:",
+            question: "When blue hydrated copper(II) sulfate is heated gently, the colour change observed is:",
             options: [
               "Blue to white",
               "White to blue",
@@ -1018,14 +1018,14 @@ export const chemAcidsBases: Topic = {
               "Blue to black",
             ],
             answerIndex: 0,
-            explanation: "Heating drives off the water of crystallisation: CuSO₄·5H₂O (blue) → CuSO₄ (white) + 5H₂O. Adding water reverses it (white → blue), which is why anhydrous copper(II) sulfate is used as a test for water.",
+            explanation: "Heating drives off the water of crystallisation: CuSO₄·5H₂O (blue) → CuSO₄ (white) + 5H₂O. (Overheating would break the white solid down and blacken it.) Adding water reverses it (white → blue), which is why anhydrous copper(II) sulfate is used as a test for water.",
             difficulty: "core",
             hints: [
               "Heating removes the water of crystallisation.",
               "Which form is blue — the hydrated or the anhydrous?",
               "The reverse change (adding water) is the classic test for water.",
             ],
-            guideRef: "Preparing Salts and Gas Tests",
+            guideRef: "Water of Crystallisation: Hydrated and Anhydrous Salts",
           },
           {
             id: "chem-acids-bases-bm4-04",
@@ -1128,7 +1128,7 @@ export const chemAcidsBases: Topic = {
             difficulty: "core",
             hints: [
               "Amphoteric oxides react with both acids and alkalis.",
-              "The two IGCSE examples are ZnO and Al₂O₃.",
+              "The two common examples are ZnO and Al₂O₃.",
               "Pick the one listed here.",
             ],
             guideRef: "Classification of Oxides",
@@ -1183,7 +1183,7 @@ export const chemAcidsBases: Topic = {
               "(b) Methyl orange — red (1)",
               "(c) Phenolphthalein — colourless (1)",
             ],
-            commonError: "Stating thymolphthalein is 'white' instead of colourless, or confusing methyl orange's acid colour (red) with its alkaline colour (yellow).",
+            commonError: "Stating phenolphthalein is 'white' instead of colourless, or confusing methyl orange's acid colour (red) with its alkaline colour (yellow).",
             difficulty: "warmup",
             guideRef: "The pH Scale and Indicators",
           },
@@ -1356,7 +1356,7 @@ export const chemAcidsBases: Topic = {
               "(a) The reversible arrow shows that the dissociation is incomplete and reaches an equilibrium: at any moment most of the ethanoic acid exists as undissociated molecules, with only a small proportion dissociated into CH₃COO⁻ and H⁺ ions. The forward and backward reactions occur at the same rate at equilibrium.\n\n(b) The ethanoic acid has a lower electrical conductivity than the hydrochloric acid. Conductivity depends on the concentration of free ions; HCl is fully dissociated, giving many ions, whereas ethanoic acid is only partially dissociated, giving far fewer ions even at the same concentration, so it conducts less well.",
             markScheme: [
               "(a) Dissociation is incomplete / reaches equilibrium (1)",
-              "(a) Mostly undissociated molecules, only a few ions present (1)",
+              "(a) Most of the acid is still undissociated molecules; only a small proportion is ions (1)",
               "(b) Ethanoic acid conducts less / lower conductivity (1)",
               "(b) Because fewer free ions (HCl fully dissociated, more ions) (1)",
             ],
@@ -1389,7 +1389,7 @@ export const chemAcidsBases: Topic = {
               "(a) Correct formulae Zn + H₂SO₄ → ZnSO₄ + H₂ (1)",
               "(a) Correct state symbols (1)",
               "(b) Correct formulae and balancing Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ (1)",
-              "(b) Correct state symbols (1)",
+              "(b) Correct state symbols; Na₂CO₃ may be (s) or (aq) (1)",
             ],
             commonError: "Forgetting the '2' in front of HCl in (b), or writing H₂ instead of H₂O for the carbonate reaction.",
             difficulty: "core",
@@ -1408,9 +1408,9 @@ export const chemAcidsBases: Topic = {
               "(a) Salt: copper(II) nitrate. Word equation: nitric acid + copper(II) oxide → copper(II) nitrate + water.\n\n(b) Salt: sodium sulfate. Word equation: sulfuric acid + sodium hydroxide → sodium sulfate + water.",
             markScheme: [
               "(a) Salt = copper(II) nitrate (1)",
-              "(a) Word equation correct (acid + base → salt + water) (1)",
+              "(a) Word equation: nitric acid + copper(II) oxide → copper(II) nitrate + water (1)",
               "(b) Salt = sodium sulfate (1)",
-              "(b) Word equation correct (1)",
+              "(b) Word equation: sulfuric acid + sodium hydroxide → sodium sulfate + water (1)",
             ],
             commonError: "Naming the wrong anion (e.g. 'copper nitrite' or 'sodium sulfite'). Nitric acid → nitrate; sulfuric acid → sulfate.",
             difficulty: "warmup",
@@ -1565,7 +1565,7 @@ export const chemAcidsBases: Topic = {
               "(a) Chlorine / Cl₂ (1)",
               "(b) Pale yellow-green colour / pungent smell (1)",
               "(c) Both are acidic so both turn blue litmus red (1)",
-              "(c) Only chlorine bleaches the litmus, distinguishing it (1)",
+              "(c) Only chlorine goes on to bleach the litmus; carbon dioxide does not (1)",
             ],
             commonError: "Assuming any gas that turns blue litmus red must be chlorine; the bleaching step is essential to rule out CO₂ and other acidic gases.",
             difficulty: "challenge",
@@ -1691,8 +1691,8 @@ export const chemAcidsBases: Topic = {
               "(a) Barium sulfate is insoluble and forms as a solid precipitate from mixing two solutions (1)",
               "(b) Correct balanced equation: BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl (1)",
               "(b) Correct state symbols: (aq), (aq), (s), (aq) with BaSO₄(s) as precipitate (1)",
-              "(c) Filter the mixture to collect the precipitate / residue (1)",
-              "(c) Wash the residue with distilled water and dry it (1)",
+              "(c) One correct step: filter off the precipitate, or wash it with distilled water, or dry it in a warm oven / between filter papers (1)",
+              "(c) A second, different step from these: filter / wash with distilled water / dry in a warm oven or between filter papers (1)",
             ],
             commonError: "Choosing titration or evaporation for an insoluble salt; or forgetting to wash the precipitate with distilled water to remove soluble impurities (NaCl).",
             difficulty: "core",
@@ -1733,7 +1733,7 @@ export const chemAcidsBases: Topic = {
               "Sodium hydroxide is soluble, so any excess added would simply dissolve in the solution and could not be removed by filtration; the product would be contaminated with leftover alkali. Therefore a titration is used to find the exact volume of acid that just neutralises a measured volume of the alkali. The titration is then repeated using these exact volumes but without indicator, so the resulting solution contains only the pure salt and water, which is then evaporated to crystallise the salt.",
             markScheme: [
               "Excess soluble base cannot be filtered out / would contaminate product (1)",
-              "Titration finds the exact neutralising volume (1)",
+              "Titration finds the exact volume of acid that neutralises the alkali (1)",
               "Repeat without indicator to obtain pure salt / then evaporate to crystallise (1)",
             ],
             commonError: "Thinking you can still 'filter off' excess NaOH — you cannot, because it is soluble; that is precisely why titration is required.",
@@ -1765,7 +1765,7 @@ export const chemAcidsBases: Topic = {
               "Mass of water = moles × 126.",
               "Or take the fraction 126/246 of the total mass.",
             ],
-            guideRef: "Preparing Salts and Gas Tests",
+            guideRef: "Water of Crystallisation: Hydrated and Anhydrous Salts",
             solutions: [
               {
                 label: "Mole method",
@@ -1838,7 +1838,7 @@ export const chemAcidsBases: Topic = {
               "(a) Correct formulae and balancing (1)",
               "(a) Correct state symbols, PbI₂ as (s) (1)",
               "(b) Yellow (1)",
-              "(c) Washing removes soluble impurities / KNO₃ to give a pure product (1)",
+              "(c) Removes the soluble potassium nitrate / soluble impurities, so the product is pure (1)",
             ],
             commonError: "Omitting the '2' before KI and KNO₃, or forgetting that PbI₂ is the solid (state symbol (s)).",
             difficulty: "challenge",
@@ -1898,7 +1898,7 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bq4-03",
-            question: "A 0.200 mol/dm³ solution of sodium hydroxide is titrated with hydrochloric acid. 25.0 cm³ of the alkali requires 20.0 cm³ of the acid for neutralisation (NaOH + HCl → NaCl + H₂O). (a) Calculate the concentration of the hydrochloric acid. [3] (b) Describe how you would obtain pure dry sodium chloride crystals from the neutralised solution. [2]",
+            question: "A 0.200 mol/dm³ solution of sodium hydroxide is titrated with hydrochloric acid. 25.0 cm³ of the alkali requires 20.0 cm³ of the acid for neutralisation (NaOH + HCl → NaCl + H₂O). (a) Calculate the concentration of the hydrochloric acid. [3] (b) This titrated solution still contains indicator. Describe how you would go on to make pure, dry sodium chloride crystals. [2]",
             marks: 5,
             modelAnswer:
               "(a) Moles of NaOH = 0.200 × (25.0 / 1000) = 0.00500 mol. Ratio NaOH:HCl = 1:1, so moles of HCl = 0.00500 mol. Concentration of HCl = 0.00500 / (20.0 / 1000) = 0.250 mol/dm³.\n\n(b) Repeat the titration using the same exact volumes but without indicator (so the salt is not contaminated), then evaporate the resulting solution gently to the point of crystallisation, allow it to cool and crystallise, and dry the crystals.",
@@ -1906,8 +1906,8 @@ export const chemAcidsBases: Topic = {
               "(a) Moles NaOH = 0.200 × 0.0250 = 0.00500 mol (1)",
               "(a) Moles HCl = 0.00500 mol (1:1 ratio) (1)",
               "(a) Concentration HCl = 0.00500 / 0.0200 = 0.250 mol/dm³ (1)",
-              "(b) Repeat without indicator / evaporate to crystallise then dry (1)",
-              "(b) Reason: avoid indicator contamination / obtain pure crystals (1)",
+              "(b) Repeat with the same volumes but no indicator, so that the salt is not contaminated (1)",
+              "(b) Evaporate to the point of crystallisation / heat until crystals form, leave to cool, then dry (1)",
             ],
             commonError: "Forgetting to convert cm³ to dm³, or not explaining why the final run omits the indicator.",
             difficulty: "challenge",
@@ -1932,7 +1932,7 @@ export const chemAcidsBases: Topic = {
           },
           {
             id: "chem-acids-bases-bq4-04",
-            question: "Explain, in terms of dissociation and ions, why equal concentrations of hydrochloric acid and ethanoic acid react with the SAME total mass of magnesium but the hydrochloric acid reacts faster. [4]",
+            question: "Explain, in terms of dissociation and ions, why equal volumes of hydrochloric acid and ethanoic acid of the same concentration react with the SAME total mass of magnesium, but the hydrochloric acid reacts faster. [4]",
             marks: 4,
             modelAnswer:
               "Both acids contain the same total number of acidic hydrogen atoms per mole, so given equal volumes and concentrations they can ultimately supply the same number of H⁺ ions and react with the same total mass of magnesium (the same number of moles of acid is available). However, hydrochloric acid is a strong acid and is fully dissociated, so at any instant it has a high concentration of H⁺ ions, giving a fast reaction. Ethanoic acid is a weak acid and only partially dissociated, so at any instant the H⁺ concentration is low and the reaction is slower; as H⁺ is used up, more ethanoic acid molecules dissociate to replace it, so the same total amount eventually reacts.",

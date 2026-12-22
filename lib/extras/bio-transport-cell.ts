@@ -3,11 +3,11 @@ import type { TopicExtras } from "../types";
 export const extras: TopicExtras = {
   topicId: "bio-transport-cell",
   hook:
-    "Without osmosis, a freshwater fish placed in the sea would shrivel and die within minutes — and a marine fish dropped into a river would burst. The same invisible water movement happening across cell membranes is keeping every cell in your body from meeting the same fate right now.",
+    "Because of osmosis, a freshwater fish put in the sea dehydrates even though it is surrounded by water — and a marine fish dropped into a river takes in too much water and swells up. The same invisible movement of water is happening across the membranes of every cell in your body right now.",
   didYouKnow: [
     "Water reaches the tops of the tallest trees with no pump — the giant sequoia can be over 80 m tall. Osmosis draws water into the root hair cells, and transpiration pull (evaporation from the leaves) then draws it up the xylem.",
-    "Red blood cells placed in pure water swell and burst (lyse) within seconds, because water floods in by osmosis down a massive concentration gradient — this is why IV drips must use saline solution, not pure water.",
-    "Active transport allows cells to move molecules against their concentration gradient, but it costs energy — about 30% of all the ATP your body makes is spent just running the sodium-potassium pumps in nerve and muscle cells.",
+    "Red blood cells placed in pure water swell and burst (lyse) within seconds, because water floods in by osmosis down a steep water potential gradient — this is why IV drips use a solution that is isotonic with blood, such as 0.9% saline, not pure water.",
+    "Active transport allows cells to move molecules against their concentration gradient, but it costs energy — a typical animal cell spends about 30% of its ATP just running its sodium-potassium pumps, and a busy nerve cell can spend about two-thirds.",
     "The pressure a solution exerts due to osmosis (osmotic pressure) can be enormous: a concentrated sugar solution can generate osmotic pressures exceeding 30 atmospheres — enough to push water up a 300 m column.",
     "Facilitated diffusion uses protein channels called aquaporins to move water across membranes up to a billion molecules per second per channel — much faster than simple diffusion through the lipid bilayer.",
     "Plant cell turgor pressure, created by osmosis, is what makes a fresh salad crisp; a wilted lettuce has lost turgor because water has left the cells.",
@@ -25,7 +25,7 @@ export const extras: TopicExtras = {
         "Weighing scales or a ruler to measure length",
       ],
       steps: [
-        "Cut 6 potato strips of identical size — approximately 5 cm long and 1 cm wide. Remove the skin.",
+        "Cut 6 potato strips of identical size — approximately 5 cm long and 1 cm wide. Remove the skin. Measure the length of each strip (and its mass, if you have scales) and write it down.",
         "Label three cups: 'Pure water', 'Weak salt' (1 teaspoon salt per 200 ml), 'Strong salt' (3 teaspoons salt per 200 ml).",
         "Place 2 strips in each cup, ensuring they are fully submerged.",
         "Leave for at least 30 minutes (1 hour gives clearer results).",
@@ -47,7 +47,7 @@ export const extras: TopicExtras = {
         "A dropper or teaspoon",
       ],
       steps: [
-        "Fill one glass with hot tap water and one with cold water. Let them settle for 30 seconds so there is no movement.",
+        "Put the same volume of water in each glass: hot tap water in one and cold water in the other. Let them settle for 30 seconds so the water is as still as possible.",
         "Carefully add one drop of food colouring to the centre of each glass — try not to stir.",
         "Observe both glasses without disturbing them for 2–3 minutes.",
         "Record which glass shows faster spreading of the colour and describe the pattern.",

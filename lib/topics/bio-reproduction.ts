@@ -15,14 +15,16 @@ export const bioReproduction: Topic = {
       heading: "Asexual vs Sexual Reproduction",
       body: `**Asexual reproduction** produces genetically identical offspring (clones) from a single parent, with no fusion of gametes. Examples include binary fission in bacteria, budding in yeast, runners in strawberries, and tubers in potatoes.
 
-**Sexual reproduction** involves the fusion of two gametes — one from each parent — to form a zygote. The offspring inherit a combination of genetic material from both parents, producing genetic variation.
+**Sexual reproduction** involves the fusion of two gametes, one male and one female, to form a zygote. The offspring inherit a combination of alleles from both gametes, producing genetic variation. The gametes usually come from two parents, but one plant can also reproduce sexually by pollinating itself.
+
+*(Edexcel 4BI1 Exam Note: to compare the two types, write about gametes, fertilisation and genetic variation. The June 2024 and June 2025 mark schemes gave no mark for "one parent" or "two parents" on its own.)*
 
 - Asexual advantages: rapid population growth; no need for a mate; all offspring can reproduce; well-adapted genotype preserved.
 - Asexual disadvantages: no genetic variation; entire population vulnerable to the same disease or environmental change.
 - Sexual advantages: genetic variation enables natural selection and adaptation; new combinations of alleles may give some offspring better survival.
 - Sexual disadvantages: slower; requires finding a mate; only half the population (females) can produce offspring.
 
-**Variation** arises in sexual reproduction because gametes are formed by meiosis (which shuffles alleles) and fertilisation combines alleles from two different individuals.`,
+**Variation** arises in sexual reproduction because gametes are formed by meiosis (which shuffles alleles) and fertilisation combines the alleles of two different gametes, usually from two different individuals.`,
       keyPoints: [
         "Asexual reproduction: one parent, no gametes, clones produced.",
         "Sexual reproduction: two gametes fuse; offspring show genetic variation.",
@@ -32,7 +34,7 @@ export const bioReproduction: Topic = {
       ],
       discovery: {
         problem: "A field of potato plants all catch the same blight disease and die. A strawberry patch nearby is unaffected. Both reproduce asexually. What does this tell you about the risk of asexual reproduction, and why might some potato varieties survive while others do not?",
-        idea: "Because asexual offspring are genetic clones, they share the same susceptibility to a pathogen. If the disease can infect one plant, it can infect all. Any resistant potato variety would arise only by rare mutation, not by sexual recombination — illustrating why genetic variation from sexual reproduction is so important for species survival.",
+        idea: "Because asexual offspring are genetic clones, they share the same susceptibility to a pathogen. If the disease can infect one plant of that variety, it can infect them all. The strawberries are safe because they are a different species. Another potato variety has different alleles, so it may be resistant. Within one clone, a resistance allele can only appear by rare mutation, so breeders make resistant varieties by sexual reproduction (crossing different potato plants). That is why genetic variation matters for survival.",
       },
       whyItWorks: "In sexual reproduction, meiosis independently assorts homologous chromosomes and crossing over shuffles alleles within chromosomes. Fertilisation then combines two unique sets of alleles. Mathematically, even with just 23 chromosome pairs in humans, meiosis alone can produce over 8 million different gamete types — explaining the enormous variation seen in sexually reproducing populations.",
       strategies: ["Compare and contrast", "Identify advantages/disadvantages for specific scenarios"],
@@ -77,54 +79,48 @@ Pollination is carried out by **insect** or **wind** vectors. The two flower typ
           caption: "Labelled cross-section of an insect-pollinated flower",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Cross-section of an insect-pollinated flower showing petal, sepal, anther, filament, stigma, style, ovary and ovule">
   <!-- stem -->
-  <rect x="152" y="170" width="16" height="45" fill="#34d399" rx="3"/>
-  <!-- receptacle -->
-  <ellipse cx="160" cy="170" rx="28" ry="10" fill="#34d399"/>
+  <rect x="153" y="174" width="14" height="30" fill="#34d399" rx="3"/>
   <!-- sepals -->
-  <ellipse cx="120" cy="158" rx="22" ry="9" fill="#34d399" transform="rotate(-25 120 158)"/>
-  <ellipse cx="200" cy="158" rx="22" ry="9" fill="#34d399" transform="rotate(25 200 158)"/>
-  <!-- petals -->
-  <ellipse cx="80" cy="115" rx="28" ry="12" fill="#fb7185" transform="rotate(-40 80 115)"/>
-  <ellipse cx="100" cy="80" rx="28" ry="12" fill="#fb7185" transform="rotate(-15 100 80)"/>
-  <ellipse cx="160" cy="65" rx="28" ry="12" fill="#fb7185"/>
-  <ellipse cx="220" cy="80" rx="28" ry="12" fill="#fb7185" transform="rotate(15 220 80)"/>
-  <ellipse cx="240" cy="115" rx="28" ry="12" fill="#fb7185" transform="rotate(40 240 115)"/>
-  <!-- ovary -->
-  <ellipse cx="160" cy="155" rx="22" ry="16" fill="#fbbf24" opacity="0.85"/>
-  <!-- ovule inside -->
-  <ellipse cx="160" cy="158" rx="9" ry="7" fill="#a78bfa"/>
-  <!-- style -->
-  <rect x="156" y="118" width="8" height="37" fill="#fbbf24" rx="2"/>
-  <!-- stigma -->
-  <ellipse cx="160" cy="115" rx="13" ry="6" fill="#fbbf24"/>
+  <path d="M138 172 C 118 182, 96 172, 84 150 C 104 150, 126 158, 142 168 Z" fill="#34d399"/>
+  <path d="M182 172 C 202 182, 224 172, 236 150 C 216 150, 194 158, 178 168 Z" fill="#34d399"/>
+  <!-- petals: joined to the base, tips above the stigma and anthers -->
+  <path d="M145 169 C 96 158, 56 110, 74 30 C 104 54, 134 110, 149 163 Z" fill="#fb7185"/>
+  <path d="M175 169 C 224 158, 264 110, 246 30 C 216 54, 186 110, 171 163 Z" fill="#fb7185"/>
+  <!-- receptacle -->
+  <ellipse cx="160" cy="173" rx="25" ry="8" fill="#34d399"/>
   <!-- filaments -->
-  <line x1="130" y1="150" x2="118" y2="112" stroke="#38bdf8" stroke-width="3"/>
-  <line x1="145" y1="148" x2="138" y2="112" stroke="#38bdf8" stroke-width="3"/>
-  <line x1="175" y1="148" x2="182" y2="112" stroke="#38bdf8" stroke-width="3"/>
-  <line x1="190" y1="150" x2="202" y2="112" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="142" y1="168" x2="133" y2="92" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="178" y1="168" x2="187" y2="92" stroke="#38bdf8" stroke-width="3"/>
   <!-- anthers -->
-  <rect x="111" y="107" width="14" height="8" fill="#38bdf8" rx="3"/>
-  <rect x="131" y="107" width="14" height="8" fill="#38bdf8" rx="3"/>
-  <rect x="175" y="107" width="14" height="8" fill="#38bdf8" rx="3"/>
-  <rect x="195" y="107" width="14" height="8" fill="#38bdf8" rx="3"/>
+  <rect x="124" y="83" width="18" height="10" fill="#38bdf8" rx="4"/>
+  <rect x="178" y="83" width="18" height="10" fill="#38bdf8" rx="4"/>
+  <!-- style, ovary, stigma -->
+  <rect x="157" y="72" width="6" height="62" fill="#fbbf24" rx="2"/>
+  <ellipse cx="160" cy="150" rx="16" ry="20" fill="#fbbf24"/>
+  <ellipse cx="160" cy="70" rx="12" ry="5" fill="#fbbf24"/>
+  <!-- ovule inside ovary -->
+  <ellipse cx="160" cy="153" rx="8" ry="10" fill="#7c3aed"/>
+  <!-- label lines: each ends in a dot on the part it names -->
+  <g stroke="#eef0ff" stroke-width="0.8" fill="#0f172a">
+    <line x1="57" y1="69" x2="84" y2="82"/><circle cx="84" cy="82" r="1.7"/>
+    <line x1="124" y1="30" x2="160" y2="98"/><circle cx="160" cy="98" r="1.7"/>
+    <line x1="182" y1="30" x2="166" y2="69"/><circle cx="166" cy="69" r="1.7"/>
+    <line x1="263" y1="72" x2="191" y2="88"/><circle cx="191" cy="88" r="1.7"/>
+    <line x1="263" y1="112" x2="183" y2="126"/><circle cx="183" cy="126" r="1.7"/>
+    <line x1="263" y1="181" x2="215" y2="165"/><circle cx="215" cy="165" r="1.7"/>
+    <line x1="57" y1="131" x2="148" y2="145"/><circle cx="148" cy="145" r="1.7"/>
+    <line x1="57" y1="181" x2="158" y2="156"/><circle cx="158" cy="156" r="1.7"/>
+  </g>
   <!-- labels -->
-  <text x="48" y="100" font-size="9" fill="#eef0ff" text-anchor="middle">Petal</text>
-  <line x1="65" y1="102" x2="82" y2="110" stroke="#eef0ff" stroke-width="0.8"/>
-  <text x="270" y="100" font-size="9" fill="#eef0ff" text-anchor="middle">Sepal</text>
-  <line x1="254" y1="102" x2="218" y2="148" stroke="#eef0ff" stroke-width="0.8"/>
-  <text x="270" y="115" font-size="9" fill="#38bdf8" text-anchor="start">Anther</text>
-  <line x1="268" y1="113" x2="210" y2="112" stroke="#38bdf8" stroke-width="0.8"/>
-  <text x="270" y="130" font-size="9" fill="#38bdf8" text-anchor="start">Filament</text>
-  <line x1="268" y1="128" x2="194" y2="128" stroke="#38bdf8" stroke-width="0.8"/>
-  <text x="185" y="88" font-size="9" fill="#fbbf24" text-anchor="start">Stigma</text>
-  <line x1="184" y1="90" x2="170" y2="114" stroke="#fbbf24" stroke-width="0.8"/>
-  <text x="270" y="148" font-size="9" fill="#fbbf24" text-anchor="start">Style</text>
-  <line x1="268" y1="146" x2="165" y2="135" stroke="#fbbf24" stroke-width="0.8"/>
-  <text x="50" y="160" font-size="9" fill="#fbbf24" text-anchor="middle">Ovary</text>
-  <line x1="68" y1="158" x2="138" y2="155" stroke="#fbbf24" stroke-width="0.8"/>
-  <text x="50" y="175" font-size="9" fill="#a78bfa" text-anchor="middle">Ovule</text>
-  <line x1="68" y1="173" x2="151" y2="160" stroke="#a78bfa" stroke-width="0.8"/>
-  <text x="160" y="215" font-size="8" fill="#b7bce0" text-anchor="middle">Insect-pollinated flower (e.g. buttercup)</text>
+  <text x="54" y="70" font-size="9" fill="#fb7185" text-anchor="end">Petal</text>
+  <text x="121" y="27" font-size="9" fill="#fbbf24" text-anchor="middle">Style</text>
+  <text x="185" y="27" font-size="9" fill="#fbbf24" text-anchor="middle">Stigma</text>
+  <text x="266" y="75" font-size="9" fill="#38bdf8">Anther</text>
+  <text x="266" y="115" font-size="9" fill="#38bdf8">Filament</text>
+  <text x="266" y="184" font-size="9" fill="#34d399">Sepal</text>
+  <text x="54" y="134" font-size="9" fill="#fbbf24" text-anchor="end">Ovary</text>
+  <text x="54" y="184" font-size="9" fill="#a78bfa" text-anchor="end">Ovule</text>
+  <text x="160" y="215" font-size="8" fill="#b7bce0" text-anchor="middle">Insect-pollinated flower (simplified: one ovule shown)</text>
 </svg>`,
         },
         {
@@ -132,7 +128,7 @@ Pollination is carried out by **insect** or **wind** vectors. The two flower typ
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram showing pollen grain on stigma, pollen tube growing through style to ovule containing egg cell">
   <!-- stigma surface -->
   <rect x="100" y="15" width="120" height="18" rx="8" fill="#fbbf24" opacity="0.85"/>
-  <text x="160" y="27" font-size="10" fill="#1e293b" text-anchor="middle" font-weight="bold">Stigma (sticky surface)</text>
+  <text x="226" y="30" font-size="9" fill="#fbbf24">Stigma (sticky)</text>
   <!-- pollen grain on stigma -->
   <circle cx="160" cy="14" r="10" fill="#a78bfa" stroke="#eef0ff" stroke-width="1.5"/>
   <text x="195" y="10" font-size="9" fill="#a78bfa">Pollen grain</text>
@@ -141,9 +137,9 @@ Pollination is carried out by **insect** or **wind** vectors. The two flower typ
   <rect x="148" y="33" width="24" height="80" fill="#fbbf24" opacity="0.6" rx="4"/>
   <text x="185" y="75" font-size="9" fill="#fbbf24">Style</text>
   <!-- pollen tube -->
-  <line x1="160" y1="24" x2="160" y2="113" stroke="#a78bfa" stroke-width="3"/>
+  <line x1="160" y1="24" x2="160" y2="140" stroke="#a78bfa" stroke-width="3"/>
   <text x="105" y="80" font-size="9" fill="#a78bfa" text-anchor="middle">Pollen tube</text>
-  <line x1="130" y1="78" x2="148" y2="78" stroke="#a78bfa" stroke-width="0.8"/>
+  <line x1="130" y1="78" x2="158" y2="78" stroke="#a78bfa" stroke-width="0.8"/>
   <!-- male nucleus arrow -->
   <circle cx="160" cy="65" r="5" fill="#fb7185"/>
   <text x="90" y="60" font-size="8" fill="#fb7185" text-anchor="middle">Male nucleus</text>
@@ -161,7 +157,7 @@ Pollination is carried out by **insect** or **wind** vectors. The two flower typ
   <text x="220" y="152" font-size="9" fill="#34d399">Egg cell</text>
   <line x1="215" y1="151" x2="169" y2="149" stroke="#34d399" stroke-width="0.8"/>
   <!-- fertilisation label -->
-  <text x="160" y="195" font-size="8" fill="#b7bce0" text-anchor="middle">Male nucleus fuses with egg cell -- fertilisation</text>
+  <text x="160" y="195" font-size="8" fill="#b7bce0" text-anchor="middle">Male nucleus fuses with egg cell nucleus = fertilisation</text>
 </svg>`,
         },
       ],
@@ -202,7 +198,7 @@ Pollination is carried out by **insect** or **wind** vectors. The two flower typ
           caption: "Insect-pollinated vs wind-pollinated flower adaptations — comparison",
           svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Side-by-side comparison of insect-pollinated and wind-pollinated flower features">
   <!-- dividing line -->
-  <line x1="160" y1="10" x2="160" y2="195" stroke="#b7bce0" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="160" y1="10" x2="160" y2="178" stroke="#b7bce0" stroke-width="1" stroke-dasharray="4,3"/>
   <!-- headers -->
   <text x="80" y="20" font-size="10" fill="#fb7185" text-anchor="middle" font-weight="bold">Insect-pollinated</text>
   <text x="240" y="20" font-size="10" fill="#38bdf8" text-anchor="middle" font-weight="bold">Wind-pollinated</text>
@@ -242,7 +238,7 @@ Pollination is carried out by **insect** or **wind** vectors. The two flower typ
       ],
       keyPoints: [
         "Insect-pollinated: bright petals, scent, nectar, sticky/spiky pollen, sticky stigma inside.",
-        "Wind-pollinated: no petals, no scent, no nectar, smooth light pollen in large amounts, feathery stigma outside.",
+        "Wind-pollinated: small dull petals or none, no scent, no nectar, smooth light pollen in large amounts, feathery stigma outside.",
         "Pollen quantity is vastly greater in wind-pollinated plants to compensate for random dispersal.",
         "Feathery stigma maximises surface area for catching airborne pollen grains.",
       ],
@@ -298,9 +294,9 @@ Key events (approximate days):
 - **Day 1–5**: Menstruation — uterine lining (endometrium) breaks down and is shed; blood loss occurs.
 - **Day 6–13**: Repair and thickening of uterine lining under the influence of oestrogen.
 - **Day 14**: Ovulation — one mature egg is released from an ovary (triggered by a surge in LH).
-- **Day 15–28**: Uterine lining maintained and thickened by progesterone (secreted by corpus luteum). If fertilisation does not occur, progesterone falls, lining breaks down, and menstruation begins again.
+- **Day 15–28**: The thick uterine lining is maintained by progesterone (secreted by the corpus luteum). If fertilisation does not occur, progesterone falls, lining breaks down, and menstruation begins again.
 
-**Hormonal control:**
+**Hormonal control** *(FSH and LH are specification point 3.10B, so they are tested in Paper 2 only)*:
 - **FSH** (follicle-stimulating hormone, from pituitary): stimulates maturation of follicles in the ovary; stimulates oestrogen secretion.
 - **LH** (luteinising hormone, from pituitary): surge on day ~13 triggers ovulation; stimulates corpus luteum to form and secrete progesterone.
 - **Oestrogen** (from ovary): repairs and thickens uterine lining; at high levels feeds back positively to trigger LH surge; inhibits FSH.
@@ -321,13 +317,15 @@ The placenta has:
 
 **Amniotic fluid** surrounds the fetus inside the amniotic sac (amnion). It cushions the fetus against mechanical shock/knocks, maintains a stable temperature, and allows the fetus to move and develop freely.
 
+*(Edexcel 4BI1 Exam Note: the next two parts, gestation with antenatal care and then birth, are extension. They are not in the 4BI1 specification.)*
+
 **Gestation and antenatal care:** Human pregnancy (gestation) lasts about **40 weeks (9 months)**, during which the fertilised egg develops into a fully formed fetus. A pregnant woman should look after the fetus through **antenatal care**: eating a balanced diet rich in iron (for haemoglobin), calcium (for bones and teeth) and folic acid (reduces the risk of neural-tube/spinal-cord defects), and avoiding alcohol and tobacco smoke, whose chemicals cross the placenta and harm fetal development.
 
 **Birth (labour):** At the end of pregnancy the level of progesterone falls, which (together with the hormone **oxytocin**) triggers labour. The muscular wall of the uterus contracts rhythmically and increasingly strongly; the **cervix dilates** (widens); the amniotic sac breaks ("waters break"); and the contractions push the baby out through the cervix and vagina. After the baby is delivered, the umbilical cord is cut and tied, and the placenta is expelled as the **afterbirth**.
 
 **Secondary sexual characteristics** appear at puberty, triggered by sex hormones:
-- Males (testosterone): deepening voice, facial/body hair, muscle development, pubic hair, testicular/penile growth, sperm production.
-- Females (oestrogen): breast development, widening of hips, pubic/underarm hair, beginning of menstrual cycle, growth of ovaries and uterus.`,
+- Males (testosterone): deepening voice, facial/body hair, pubic hair, muscle development. The testes and penis also grow and sperm production begins.
+- Females (oestrogen): breast development, widening of hips, pubic/underarm hair. The ovaries and uterus also grow and the menstrual cycle begins.`,
       diagrams: [
         {
           caption: "The 28-day menstrual cycle — hormone levels and uterine lining changes",
@@ -339,18 +337,18 @@ The placenta has:
   <text x="170" y="170" font-size="8" fill="#b7bce0" text-anchor="middle">Days of cycle</text>
   <!-- day markers -->
   <text x="35" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">1</text>
-  <text x="105" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">7</text>
-  <text x="168" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">14</text>
-  <text x="237" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">21</text>
+  <text x="95" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">7</text>
+  <text x="165" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">14</text>
+  <text x="235" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">21</text>
   <text x="305" y="163" font-size="7" fill="#b7bce0" text-anchor="middle">28</text>
   <!-- oestrogen curve (peaks day 12-13) -->
   <polyline points="35,145 60,140 90,120 125,60 145,50 165,70 185,105 210,100 240,105 270,110 305,140" fill="none" stroke="#fb7185" stroke-width="2"/>
-  <text x="145" y="44" font-size="8" fill="#fb7185">Oestrogen</text>
+  <text x="138" y="44" font-size="8" fill="#fb7185" text-anchor="end">Oestrogen</text>
   <!-- progesterone curve (peaks day 21) -->
   <polyline points="35,150 60,150 90,149 125,148 165,145 185,105 210,75 240,65 265,85 290,130 305,148" fill="none" stroke="#a78bfa" stroke-width="2"/>
   <text x="230" y="58" font-size="8" fill="#a78bfa">Progesterone</text>
   <!-- ovulation line -->
-  <line x1="168" y1="15" x2="168" y2="155" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="165" y1="15" x2="165" y2="155" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4,2"/>
   <text x="172" y="25" font-size="7.5" fill="#fbbf24">Ovulation</text>
   <text x="172" y="34" font-size="7.5" fill="#fbbf24">(day 14)</text>
   <!-- menstruation bar -->
@@ -368,15 +366,15 @@ The placenta has:
         "Oestrogen: thickens uterine lining. Progesterone: maintains it.",
         "Placenta exchanges oxygen and nutrients to fetus; CO2 and urea from fetus; maternal and fetal blood do not mix.",
         "Umbilical cord connects the fetus to the placenta; amniotic fluid cushions and protects the fetus.",
-        "Gestation lasts about 40 weeks; at birth progesterone falls, oxytocin and uterine contractions push the baby out as the cervix dilates.",
+        "Extension (beyond 4BI1): gestation lasts about 40 weeks; at birth progesterone falls, and oxytocin and uterine contractions push the baby out as the cervix dilates.",
       ],
       thinkDeeper: "If a woman's progesterone level remains high (e.g. due to pregnancy), the menstrual cycle stops. Explain in terms of hormone feedback why this happens, naming which hormones are inhibited and what consequence this has for the ovaries.",
       discovery: {
         problem: "A student says: 'The mother's blood flows into the fetus through the placenta.' Identify what is wrong with this statement and explain the actual mechanism of exchange.",
-        idea: "The mother's blood does NOT flow into the fetus. Maternal and fetal blood circulations are separate. Exchange occurs by diffusion (e.g. O2, CO2) and active transport (e.g. glucose, amino acids) across the thin walls of placental villi — the concentration gradient drives diffusion, and a rich blood supply on both sides maintains the gradient.",
+        idea: "The mother's blood does NOT flow into the fetus. Maternal and fetal blood circulations are separate. Exchange occurs by diffusion (e.g. O2, CO2 and glucose) and active transport (e.g. amino acids) across the thin walls of placental villi — the concentration gradient drives diffusion, and a rich blood supply on both sides maintains the gradient.",
       },
       strategies: ["Correct the misconception", "Apply diffusion principles"],
-      whyItWorks: "The placenta's villi create an enormous surface area (estimated 12–14 m2 at term) and are extremely thin (a few micrometres). This maximises the rate of diffusion according to Fick's law: rate of diffusion is proportional to (surface area x concentration difference) / diffusion distance. Keeping maternal and fetal blood separate prevents immune rejection of the fetus (which has different antigens).",
+      whyItWorks: "The placenta's villi create an enormous surface area (estimated 12–14 m2 at term) and are extremely thin (a few micrometres). This maximises the rate of diffusion according to Fick's law: rate of diffusion is proportional to (surface area x concentration difference) / diffusion distance. Keeping maternal and fetal blood separate helps to prevent immune rejection of the fetus (which has different antigens).",
     },
     {
       heading: "Sex Hormones and Sexually Transmitted Infections",
@@ -387,24 +385,24 @@ The placenta has:
 - **FSH** (pituitary): follicle-stimulating hormone — matures follicles in ovary, stimulates oestrogen.
 - **LH** (pituitary): luteinising hormone — triggers ovulation and corpus luteum formation.
 
-**Use of hormones in fertility and contraception (Edexcel):**
+**Use of hormones in fertility and contraception (extension, beyond 4BI1, but good practice in applying what you know about these hormones):**
 Because FSH, LH, oestrogen and progesterone control the menstrual cycle, they can be used artificially to *increase* or *decrease* fertility.
 - **To treat infertility / fertility drugs**: a woman who does not produce enough FSH may be given **FSH (and LH)** as a "fertility drug" to stimulate follicles to mature and trigger ovulation. The same hormones are used in **IVF (in-vitro fertilisation)**: FSH/LH stimulate the ovaries to mature several eggs, which are collected and fertilised by sperm outside the body; one or more resulting embryos are then placed in the uterus.
 - **To reduce fertility (hormonal contraception)**: the **contraceptive pill** contains oestrogen and/or progesterone. High levels inhibit FSH from the pituitary, so no follicle matures, and suppress the LH surge, so **ovulation does not occur** — without an egg, fertilisation cannot happen.
 
-**Methods of contraception:** ways of preventing pregnancy fall into groups:
-- **Natural**: avoiding intercourse near ovulation (rhythm method); abstinence. No artificial aids but less reliable.
+**Methods of contraception (extension, beyond 4BI1):** ways of preventing pregnancy fall into groups:
+- **Natural**: avoiding intercourse near ovulation (rhythm method) needs no artificial aids but is less reliable. Abstinence (no intercourse at all) is completely reliable.
 - **Barrier**: condom or diaphragm physically stop sperm reaching the egg. The **condom also reduces the spread of STIs** by blocking exchange of body fluids.
 - **Chemical**: spermicides kill or immobilise sperm; the contraceptive pill, implant or injection use hormones to prevent ovulation (as above).
 - **Surgical (sterilisation)**: cutting and tying the **sperm ducts** (vasectomy) or the **oviducts** so gametes cannot meet — usually permanent.
 
-**Sexually transmitted infections (STIs):**
+**Sexually transmitted infections, STIs (extension, beyond 4BI1):**
 
 STIs are infections spread mainly through sexual contact (exchange of body fluids or skin-to-skin contact).
 
 **HIV/AIDS:**
 - **Causative agent**: HIV (Human Immunodeficiency Virus) — a retrovirus.
-- **Mode of transmission**: unprotected sexual intercourse (vaginal/anal); sharing contaminated needles (IV drug use); transfusion of infected blood; mother to child (during birth or breastfeeding).
+- **Mode of transmission**: unprotected sexual intercourse (vaginal/anal); sharing contaminated needles (IV drug use); transfusion of infected blood; mother to child (during pregnancy, birth or breastfeeding).
 - **Effect on body**: HIV infects and destroys T-helper lymphocytes (white blood cells), progressively destroying the immune system. AIDS (Acquired Immune Deficiency Syndrome) is the late stage where immunity is so compromised that opportunistic infections (e.g. pneumonia, tuberculosis) and some cancers become life-threatening.
 - **Prevention**:
   - Use of condoms during sexual intercourse
@@ -415,18 +413,18 @@ STIs are infections spread mainly through sexual contact (exchange of body fluid
 
 HIV does NOT spread through casual contact (handshakes, hugging, sharing food, insect bites, toilet seats).
 
-Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS is the key example required. The condom is important because it is the only common method of contraception that *also* protects against the spread of STIs.`,
+Other STIs exist too (e.g. the bacterial infection **gonorrhoea**). The 4BI1 specification names only HIV, as the virus that causes AIDS (point 1.4). The condom is important because it is the only common method of contraception that *also* protects against the spread of STIs.`,
       keyPoints: [
         "Testosterone: male secondary sexual characteristics and sperm production.",
         "Oestrogen and progesterone regulate the menstrual cycle and pregnancy.",
         "FSH and LH are pituitary hormones controlling ovarian function.",
         "Fertility: FSH/LH given as fertility drugs or in IVF stimulate egg maturation/ovulation.",
-        "Contraception: natural, barrier (condom — also stops STIs), chemical/hormonal (pill stops ovulation), surgical (sterilisation).",
+        "Extension (beyond 4BI1): contraception: natural, barrier (condom — also reduces the spread of STIs), chemical/hormonal (pill stops ovulation), surgical (sterilisation).",
         "HIV destroys T-helper lymphocytes, causing AIDS when immunity fails severely.",
-        "HIV transmission: unprotected sex, shared needles, infected blood, mother to child — prevented by condoms, screening, ART.",
+        "Extension (beyond 4BI1): HIV transmission: unprotected sex, shared needles, infected blood, mother to child — prevented by condoms, screening, ART.",
       ],
       discovery: {
-        problem: "The contraceptive pill and a fertility drug can both contain hormones, yet one prevents pregnancy and the other helps cause it. Both act on the ovary. How can hormones produce opposite effects, and which hormone is being supplied in each case?",
+        problem: "The contraceptive pill and a fertility drug can both contain hormones, yet one prevents pregnancy and the other helps cause it. Both change what the ovary does. How can hormones produce opposite effects, and which hormone is being supplied in each case?",
         idea: "It depends on which hormone is given and what it does in the feedback loop. The pill supplies oestrogen/progesterone, whose high levels inhibit FSH from the pituitary — without FSH no follicle matures, so ovulation is blocked. A fertility drug supplies FSH (and LH) directly, overriding the shortage and stimulating follicles to mature and ovulate. So the same gland (ovary) is pushed in opposite directions depending on whether you raise the ovarian hormones (to switch FSH off) or the pituitary hormones (to switch the ovary on).",
       },
       strategies: ["Know transmission routes to deduce prevention strategies", "Link hormone to target organ and effect"],
@@ -439,16 +437,16 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
       "Meiosis produces haploid gametes (sperm and egg, each with 23 chromosomes in humans); fertilisation restores 46.",
       "Pollination = pollen transfer to stigma; fertilisation = gamete fusion inside ovule.",
       "Insect-pollinated flowers: bright petals, scent, nectar, sticky pollen, sticky stigma inside.",
-      "Wind-pollinated flowers: no petals/scent/nectar, light smooth pollen in large amounts, feathery hanging stigma.",
+      "Wind-pollinated flowers: small dull petals or none, no scent or nectar, light smooth pollen in large amounts, feathery hanging stigma.",
       "Germination requires water, oxygen, and suitable temperature (not light).",
       "Ovulation occurs on day ~14 of the menstrual cycle, triggered by an LH surge.",
       "The placenta exchanges substances between mother and fetus; their blood supplies do not mix.",
       "HIV destroys T-helper lymphocytes, eventually causing AIDS.",
       "Testosterone drives male secondary sexual characteristics; oestrogen drives female.",
       "Seeds are dispersed by wind, animals (hooks or being eaten), water, or explosive pods to reduce competition.",
-      "Gestation lasts about 40 weeks; at birth a fall in progesterone with oxytocin triggers uterine contractions and the cervix dilates.",
+      "Extension (beyond 4BI1): gestation lasts about 40 weeks; at birth a fall in progesterone with oxytocin triggers uterine contractions and the cervix dilates.",
       "Fertility drugs and IVF use FSH/LH to stimulate egg maturation and ovulation; the contraceptive pill uses oestrogen/progesterone to stop ovulation.",
-      "Contraception methods: natural, barrier (condom also blocks STIs), chemical/hormonal, and surgical (sterilisation).",
+      "Extension (beyond 4BI1): contraception methods: natural, barrier (condom also reduces the spread of STIs), chemical/hormonal, and surgical (sterilisation).",
     ],
     flashcards: [
       { front: "What is pollination?", back: "The transfer of pollen from an anther to a stigma of the same species." },
@@ -459,14 +457,14 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
       { front: "What triggers ovulation?", back: "A surge in LH (luteinising hormone) on around day 13–14." },
       { front: "What is the role of the placenta?", back: "Exchanges substances between mother and fetus: O2, glucose, antibodies to fetus; CO2 and urea from fetus. Blood supplies do not mix." },
       { front: "What does progesterone do?", back: "Maintains the thickened uterine lining; inhibits FSH and LH to prevent further ovulation." },
-      { front: "How is HIV transmitted?", back: "Unprotected sexual intercourse; sharing contaminated needles; infected blood transfusions; mother to child (birth/breastfeeding)." },
+      { front: "Extension (beyond 4BI1): How is HIV transmitted?", back: "Unprotected sexual intercourse; sharing contaminated needles; infected blood transfusions; mother to child (pregnancy, birth or breastfeeding)." },
       { front: "Why does HIV lead to AIDS?", back: "HIV destroys T-helper lymphocytes, crippling the immune system so opportunistic infections become life-threatening." },
       { front: "What is an advantage of sexual over asexual reproduction?", back: "Produces genetic variation, enabling natural selection and adaptation to changing environments." },
       { front: "What sperm adaptation provides energy for swimming?", back: "Many mitochondria in the midpiece provide ATP via aerobic respiration." },
       { front: "Name four methods of seed dispersal.", back: "Wind (winged/parachute seeds), animal (hooks or being eaten), water (floating fruits), and self/explosive (pods that split)." },
-      { front: "How long is human gestation, and what happens at birth?", back: "About 40 weeks (9 months). At birth progesterone falls and oxytocin causes the uterus wall to contract; the cervix dilates and the baby is pushed out; the placenta is delivered as the afterbirth." },
+      { front: "Extension (beyond 4BI1): How long is human gestation, and what happens at birth?", back: "About 40 weeks (9 months). At birth progesterone falls and oxytocin causes the uterus wall to contract; the cervix dilates and the baby is pushed out; the placenta is delivered as the afterbirth." },
       { front: "How are FSH and LH used as fertility treatment?", back: "Given as fertility drugs (or in IVF) to stimulate follicles/eggs to mature and trigger ovulation when a woman does not produce enough FSH herself." },
-      { front: "Which contraceptive method also protects against STIs, and why?", back: "The condom — it is a barrier that stops the exchange of body fluids, blocking infections such as HIV as well as preventing sperm reaching the egg." },
+      { front: "Extension (beyond 4BI1): Which contraceptive method also protects against STIs, and why?", back: "The condom — it is a barrier that stops the exchange of body fluids, blocking infections such as HIV as well as preventing sperm reaching the egg." },
       { front: "What is the function of the umbilical cord?", back: "It connects the fetus to the placenta and contains blood vessels carrying the fetus's blood to and from the placenta." },
     ],
     keyTerms: [
@@ -605,10 +603,10 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
         modelAnswer: "The placenta is an organ embedded in the uterine wall that connects the mother's and fetus's blood supplies while keeping them separate. Oxygen, glucose, amino acids, water, minerals, vitamins, and maternal antibodies pass from mother to fetus. Carbon dioxide and urea (metabolic waste) pass from fetus to mother. Exchange occurs by diffusion and active transport across the placental membranes. The placenta is adapted for efficient exchange: it has a very large surface area (formed by many finger-like villi), thin walls to minimise the diffusion distance, and a rich blood supply on both sides to maintain steep concentration gradients.",
         markScheme: [
           "Maternal and fetal blood do not mix",
-          "O2 and glucose (and/or amino acids/antibodies) pass from mother to fetus",
+          "Oxygen / glucose / amino acids / antibodies pass from mother to fetus (any one or more)",
           "CO2 and urea pass from fetus to mother",
           "Large surface area (villi) maximises rate of exchange",
-          "Thin walls reduce diffusion distance / exchange by diffusion",
+          "Thin walls → short diffusion distance (allow: rich blood supply keeps the concentration gradient steep / exchange by diffusion or active transport)",
         ],
         commonError: "A very common error is stating that 'the mother's blood flows into the fetus' — the two circulations are always separate; only dissolved substances cross the placental membranes.",
         guideRef: "The Menstrual Cycle, Pregnancy and the Placenta",
@@ -626,14 +624,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
         question: "Compare the features of a wind-pollinated flower with an insect-pollinated flower, explaining in each case how the feature is an adaptation for its pollination method. [6 marks]",
         marks: 6,
         modelAnswer: "Wind-pollinated flowers have small or absent petals (no need to attract insects — wind is non-selective). They produce no nectar or scent (no insect reward required). Their pollen grains are tiny, light, and smooth, produced in vast quantities — this increases the chance that some land on a stigma by chance in moving air. Their anthers hang on long filaments outside the flower, where they are caught by air currents and shed pollen freely. Their stigmas are large, feathery, and hang outside the flower — the large surface area maximises the chance of trapping airborne pollen.\n\nInsect-pollinated flowers have large, brightly coloured petals to attract insects visually. They produce scent and nectar to attract and reward insects. Their pollen is sticky or spiky in small quantities — it clings to the insect's body during feeding. Their stigmas are sticky and inside the flower — pollen is deposited directly by the visiting insect.",
-        markScheme: [
-          "Wind: small/no petals — no need to attract insects (1)",
-          "Wind: pollen light, smooth, large quantity — carried by air currents / compensates for random dispersal (1)",
-          "Wind: anthers/stigma hanging outside — exposed to air movement (1)",
-          "Wind: feathery stigma — large surface area to catch airborne pollen (1)",
-          "Insect: large coloured petals / scent / nectar — attract insects (1)",
-          "Insect: sticky/spiky pollen — adheres to insect body for transport (1)",
-        ],
+        markScheme: ["Wind: small, dull or no petals / no scent or nectar — no need to attract insects (1)","Wind: pollen light, smooth, large quantity — carried by air currents / compensates for random dispersal (1)","Wind: anthers hang outside on long filaments — pollen is shed into moving air (1)","Wind: feathery stigma outside the flower — large surface area to catch airborne pollen (1)","Insect: large coloured petals / scent / nectar — attract insects (1)","Insect: sticky/spiky pollen — adheres to insect body for transport (1)","Insect: anthers / sticky stigma inside the flower — visiting insect brushes against them (1) (any six of these seven points)"],
         commonError: "Students often list features without explaining why each feature is an adaptation — the examiner expects a functional reason for each feature.",
         guideRef: "Insect- vs Wind-Pollinated Flowers",
         difficulty: "core",
@@ -799,7 +790,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
               "What does taking a cutting produce genetically?",
               "If the parent lacks resistance, what about every clone?",
               "Variation is needed for some individuals to survive a new disease.",
-              "No new alleles can appear in a single generation of clones.",
+              "A resistance allele could only appear by a rare mutation.",
             ],
             strategy: "Link 'clone = identical alleles' to shared susceptibility.",
           },
@@ -1073,7 +1064,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
               "To carry the full set of diploid female chromosomes safely",
             ],
             answerIndex: 1,
-            explanation: "The acrosome at the head of the sperm contains digestive enzymes that break down the jelly coat around the egg, allowing the sperm to reach and fuse with the egg membrane so its nucleus can enter. Energy comes from mitochondria in the midpiece; sperm carry male (not female) chromosomes and have little food store.",
+            explanation: "The acrosome at the head of the sperm contains digestive enzymes that break down the jelly coat around the egg, allowing the sperm to reach and fuse with the egg membrane so its nucleus can enter. Energy comes from mitochondria in the midpiece; a sperm carries one haploid set of 23 chromosomes in its nucleus and has almost no food store.",
             guideRef: "Human Reproductive Systems",
             difficulty: "core",
             hints: [
@@ -1271,7 +1262,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bm4-07",
-            question: "Which of the following is good ante-natal (during pregnancy) care advice?",
+            question: "Extension (beyond 4BI1): Which of the following is good ante-natal (during pregnancy) care advice?",
             options: [
               "Drinking alcohol regularly during pregnancy to relax the uterus and improve blood flow",
               "Smoking cigarettes daily to reduce the baby's birth weight and make delivery much easier",
@@ -1290,7 +1281,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bm4-08",
-            question: "Which method of birth control works by preventing sperm from reaching the egg as a physical barrier AND helps prevent the spread of STIs?",
+            question: "Extension (beyond 4BI1): Which method of birth control works by preventing sperm from reaching the egg as a physical barrier AND helps prevent the spread of STIs?",
             options: [
               "Contraceptive (oral) pill",
               "Condom",
@@ -1298,7 +1289,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
               "Sterilisation by cutting the sperm ducts",
             ],
             answerIndex: 1,
-            explanation: "A condom is a physical barrier that stops sperm reaching the egg and also reduces the exchange of body fluids, so it helps prevent the spread of sexually transmitted infections such as HIV. The pill is a hormonal method, an IUD is implanted in the uterus, and sterilisation is surgical — none of these protect against STIs.",
+            explanation: "A condom is a physical barrier that stops sperm reaching the egg and also reduces the exchange of body fluids, so it helps prevent the spread of sexually transmitted infections such as HIV. The pill is a hormonal method, an IUD is a device placed inside the uterus, and sterilisation is surgical — none of these protect against STIs.",
             guideRef: "Sex Hormones and Sexually Transmitted Infections",
             difficulty: "core",
             hints: [
@@ -1330,7 +1321,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bm4-10",
-            question: "Which statement about HIV transmission is correct?",
+            question: "Extension (beyond 4BI1): Which statement about HIV transmission is correct?",
             options: [
               "HIV is commonly caught through casual skin contact such as shaking hands or hugging an infected person",
               "HIV can be passed on through unprotected sex, sharing needles, infected blood, and from mother to child",
@@ -1338,7 +1329,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
               "HIV is easily spread by sharing unwashed cups, food, cutlery or toilet seats with an infected person",
             ],
             answerIndex: 1,
-            explanation: "HIV is transmitted through the exchange of body fluids: unprotected sexual intercourse, sharing contaminated needles, transfusion of infected blood, and from mother to child during birth or breastfeeding. It is NOT spread by casual contact such as handshakes, sharing food, or insect bites.",
+            explanation: "HIV is transmitted through the exchange of body fluids: unprotected sexual intercourse, sharing contaminated needles, transfusion of infected blood, and from mother to child during pregnancy, birth or breastfeeding. It is NOT spread by casual contact such as handshakes, sharing food, or insect bites.",
             guideRef: "Sex Hormones and Sexually Transmitted Infections",
             difficulty: "core",
             hints: [
@@ -1360,19 +1351,15 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             id: "bio-reproduction-bq1-01",
             question: "State two differences between asexual and sexual reproduction. [2 marks]",
             marks: 2,
-            modelAnswer: "Asexual reproduction involves only one parent, whereas sexual reproduction involves two parents (gametes from each). Asexual reproduction produces genetically identical offspring (clones) with no variation, whereas sexual reproduction produces offspring with genetic variation. Asexual reproduction does not involve the fusion of gametes; sexual reproduction does.",
-            markScheme: [
-              "Asexual: one parent / sexual: two parents (gametes from two)",
-              "Asexual: identical offspring / clones / no variation — sexual: genetic variation",
-              "Asexual: no gamete fusion / sexual: fusion of gametes (any two clear differences)",
-            ],
-            commonError: "Listing the same idea twice in different words (e.g. 'clones' and 'identical') counts as only one difference.",
+            modelAnswer: "In asexual reproduction no gametes fuse: one parent cell divides. In sexual reproduction a male and a female gamete fuse (fertilisation). Asexual reproduction produces genetically identical offspring (clones), whereas sexual reproduction produces offspring with genetic variation. Asexual reproduction is also usually faster. (Don't rely on 'one parent' against 'two parents': a self-pollinating plant reproduces sexually on its own.)",
+            markScheme: ["Asexual: no gametes / no fertilisation / only one parent cell; sexual: gametes fuse","Asexual: offspring genetically identical / clones; sexual: offspring show genetic variation","Any other correct difference, e.g. asexual uses only mitosis, sexual needs meiosis / asexual is faster ('one parent' or 'two parents' on its own does not score)"],
+            commonError: "Listing the same idea twice in different words (e.g. 'clones' and 'identical') counts as only one difference. 'One parent' against 'two parents' earned no mark in the June 2024 and June 2025 papers.",
             guideRef: "Asexual vs Sexual Reproduction",
             difficulty: "warmup",
           },
           {
             id: "bio-reproduction-bq1-02",
-            question: "Name the parts labelled in the male part (stamen) and the female part (carpel) of a flower, and give the function of the anther and the stigma. [4 marks]",
+            question: "Name the parts that make up the male part (stamen) and the female part (carpel) of a flower, and give the function of the anther and the stigma. [4 marks]",
             marks: 4,
             modelAnswer: "The stamen (male part) is made of the anther and the filament. The carpel (female part) is made of the stigma, the style and the ovary (containing ovules). The anther produces and releases pollen grains (containing the male gametes). The stigma is a sticky surface that receives/catches pollen grains during pollination.",
             markScheme: [
@@ -1408,16 +1395,11 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq1-04",
-            question: "A farmer grows a field of one variety of wheat by sowing seed all taken from a single original plant by asexual propagation. Suggest one advantage and one disadvantage of this approach. [4 marks]",
+            question: "A farmer fills a field with one variety of potato, using tubers that all come from one original plant (asexual reproduction). Explain one advantage and one disadvantage of this for the farmer. [4 marks]",
             marks: 4,
             modelAnswer: "Advantage: all the plants are genetically identical clones, so they all share the desirable characteristics of the original plant (for example high yield or good taste), giving a uniform, predictable crop that can be produced quickly without needing pollination. Disadvantage: because the plants are all genetically identical, they have no genetic variation, so if a new disease or pest appears that the variety cannot resist, the entire crop could be destroyed.",
-            markScheme: [
-              "Advantage: offspring identical / clones, so keep desirable features / uniform crop / predictable / fast (1)",
-              "Explanation of that advantage linked to the farmer (1)",
-              "Disadvantage: no genetic variation (1)",
-              "Explanation: whole crop vulnerable to one disease/pest/environmental change (1)",
-            ],
-            commonError: "Stating advantages or disadvantages without explaining them — each mark needs the reason, not just the word 'clones' or 'no variation'.",
+            markScheme: ["Advantage: plants are genetically identical / clones, or produced quickly / without pollination (1)","How that helps the farmer: every plant keeps the good features, e.g. high yield or taste / crop is uniform and predictable / more plants sooner (1)","Disadvantage: no genetic variation (1)","How that harms the farmer: whole crop vulnerable to one disease / pest / environmental change (1)"],
+            commonError: "Stating an advantage or a disadvantage without explaining it — half the marks are for the reason, not for the word 'clones' or 'no variation'.",
             guideRef: "Asexual vs Sexual Reproduction",
             difficulty: "core",
             hints: [
@@ -1451,7 +1433,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq1-06",
-            question: "A flower has tiny green petals, no scent, no nectar, anthers hanging outside on long filaments, and a large feathery stigma. Identify how this flower is pollinated and explain three features that support your answer. [4 marks]",
+            question: "A flower has tiny green petals, no scent, no nectar, anthers hanging outside on long filaments, and a large feathery stigma. Identify how this flower is pollinated, and explain how its petals, its anthers and its stigma each support your answer. [4 marks]",
             marks: 4,
             modelAnswer: "This flower is wind-pollinated. (1) The tiny green petals with no scent and no nectar show it does not need to attract insects, because wind, not insects, carries its pollen. (2) The anthers hang outside on long filaments so they are exposed to air currents and can shed pollen freely into the wind. (3) The large, feathery stigma hangs outside the flower and has a large surface area to catch pollen grains drifting in the air.",
             markScheme: [
@@ -1498,18 +1480,12 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             question: "Describe the sequence of events in the fertilisation of a flowering plant, from a pollen grain landing on the stigma to the formation of a zygote. [5 marks]",
             marks: 5,
             modelAnswer: "A pollen grain lands on the stigma of a flower of the same species (pollination). The pollen grain germinates and grows a pollen tube down through the style towards the ovary. The pollen tube grows until it reaches an ovule, entering through a small opening. The male gamete nucleus travels down the pollen tube into the ovule. Inside the ovule, the male nucleus fuses with the female gamete (egg cell). This fusion is fertilisation and produces a diploid zygote, which then develops into an embryo.",
-            markScheme: [
-              "Pollen grain lands on the stigma (same species) / pollination",
-              "Pollen grain germinates and grows a pollen tube",
-              "Pollen tube grows down through the style to the ovary/ovule",
-              "Male (gamete) nucleus travels down the pollen tube to the ovule",
-              "Male nucleus fuses with the egg cell / female gamete → zygote (fertilisation)",
-            ],
+            markScheme: ["Pollen grain germinates / grows a pollen tube","Pollen tube grows down through the style (towards the ovary)","Pollen tube enters the ovule (through a small opening, the micropyle)","Male (gamete) nucleus travels down the pollen tube","Male nucleus fuses with the egg cell / female gamete → zygote (fertilisation)"],
             commonError: "Saying 'the pollen fertilises the egg' — it is the male NUCLEUS that travels down the tube and fuses with the egg, not the whole pollen grain.",
             guideRef: "Sexual Reproduction in Flowering Plants",
             difficulty: "challenge",
             hints: [
-              "Begin with pollination on the stigma.",
+              "What does the pollen grain do once it has landed on the stigma?",
               "What grows from the pollen grain, and where does it grow?",
               "What actually travels down the tube?",
               "Name the two nuclei that fuse and the product.",
@@ -1602,14 +1578,14 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq2-03",
-            question: "Describe how you would set up an investigation to show that water is needed for germination, including how you would make it a fair test. [4 marks]",
+            question: "Describe how you would set up an investigation to show that water is needed for germination, including how you would make it a fair test and the result you would expect. [4 marks]",
             marks: 4,
             modelAnswer: "Set up two boiling tubes, each with the same number of the same type of seeds on cotton wool. To one tube add water so the cotton wool is damp (the variable being tested); leave the other tube dry with no water. Keep all other conditions the same in both tubes — same temperature, same access to air/oxygen, same light and same seeds — so only the presence of water differs. Leave both for several days and compare. The seeds with water should germinate while the dry seeds do not, showing water is needed.",
             markScheme: [
               "Two sets of the same seeds; one with water, one without (independent variable = water)",
               "Keep other variables the same: temperature / oxygen / light / number and type of seeds (control variables, any two)",
               "Leave for a few days and observe / count germinated seeds",
-              "Expected result: watered seeds germinate, dry ones do not → water needed",
+              "Watered seeds germinate but dry ones do not, so water is needed",
             ],
             commonError: "Changing more than one variable (e.g. also varying temperature), which means the result cannot be attributed to water alone.",
             guideRef: "Sexual Reproduction in Flowering Plants",
@@ -1797,8 +1773,8 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             marks: 2,
             modelAnswer: "A sperm cell has a long tail (flagellum) that beats so it can swim towards the egg. It has many mitochondria in the midpiece, which release energy (ATP) by aerobic respiration to power this movement. (It also has an acrosome containing enzymes to penetrate the egg, and a streamlined head to move easily through fluid.)",
             markScheme: [
-              "Tail / flagellum → for swimming / movement to the egg",
-              "Many mitochondria → release energy for movement (or acrosome with enzymes to penetrate egg / streamlined head)",
+              "First adaptation with its function, any one of: tail (flagellum) → swims to the egg; many mitochondria → release energy for movement; acrosome → enzymes to penetrate the egg; streamlined head → moves easily through fluid; haploid nucleus → zygote has 46 chromosomes",
+              "Second adaptation with its function, a different one of: tail (flagellum) → swims to the egg; many mitochondria → release energy for movement; acrosome → enzymes to penetrate the egg; streamlined head → moves easily through fluid; haploid nucleus → zygote has 46 chromosomes",
             ],
             commonError: "Naming a structure (e.g. 'a tail') without saying what it does — each adaptation needs its function.",
             guideRef: "Human Reproductive Systems",
@@ -1831,7 +1807,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             modelAnswer: "Sperm are made in the testes. They pass along the sperm duct (vas deferens), where fluids from glands such as the prostate and seminal vesicles are added to form semen. The semen passes through the urethra and is released from the penis into the vagina during intercourse. The sperm then swim up through the cervix and uterus and into the oviduct, where one sperm may fertilise the egg.",
             markScheme: [
               "Made in the testes",
-              "Travel along the sperm duct (vas deferens); fluid added to form semen",
+              "Travel along the sperm duct (vas deferens)",
               "Through the urethra / penis → into the vagina",
               "Swim through cervix and uterus into the oviduct (where fertilisation occurs)",
             ],
@@ -1848,14 +1824,10 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq3-05",
-            question: "Explain two ways in which an egg cell is adapted to its function. [3 marks]",
-            marks: 3,
+            question: "Explain two ways in which an egg cell is adapted to its function. [4 marks]",
+            marks: 4,
             modelAnswer: "The egg cell contains a large store of food (nutrients/yolk) in its cytoplasm, which provides energy and materials to nourish the embryo in the days before it implants and gains nutrients from the mother. It has a jelly coat surrounding the cell membrane, which changes (hardens) after one sperm has entered to stop any more sperm fusing with it, preventing polyspermy and keeping the correct chromosome number. (It is also large and non-motile, as it does not need to move itself.)",
-            markScheme: [
-              "Food/nutrient store in cytoplasm → nourishes the early embryo",
-              "Jelly coat → hardens after fertilisation to prevent more sperm entering (polyspermy)",
-              "Clear link of each feature to its function (any two adaptations explained)",
-            ],
+            markScheme: ["First adaptation, e.g. large food store (yolk) in the cytoplasm / jelly coat / haploid nucleus","How it helps, e.g. food store nourishes the early embryo until it implants / jelly coat hardens after one sperm enters, so no more can get in / haploid nucleus (23) gives a zygote with 46 chromosomes","A second, different adaptation, e.g. large food store (yolk) in the cytoplasm / jelly coat / haploid nucleus","How the second one helps, e.g. food store nourishes the early embryo until it implants / jelly coat hardens after one sperm enters, so no more can get in / haploid nucleus (23) gives a zygote with 46 chromosomes"],
             commonError: "Saying the egg has 'lots of food' without explaining it supports the embryo, or naming the jelly coat without its role.",
             guideRef: "Human Reproductive Systems",
             difficulty: "core",
@@ -1871,12 +1843,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             question: "Describe what happens to the zygote from fertilisation in the oviduct to implantation in the uterus. [4 marks]",
             marks: 4,
             modelAnswer: "After fertilisation in the oviduct, the zygote begins to divide by mitosis, forming first two cells, then four, and so on, becoming a ball of cells called an embryo. As it divides, the embryo is moved along the oviduct towards the uterus (helped by cilia and muscle). When it reaches the uterus, the embryo sinks into and embeds itself in the thick, blood-rich uterine lining (endometrium) — this is implantation, which happens about 6–10 days after fertilisation. The embryo then continues to develop in the uterus.",
-            markScheme: [
-              "Zygote divides by mitosis → ball of cells / embryo",
-              "Embryo travels down the oviduct to the uterus",
-              "Embryo embeds in the uterine lining / endometrium = implantation",
-              "Occurs in the uterus (allow ~6–10 days after fertilisation)",
-            ],
+            markScheme: ["Zygote divides by mitosis","Forms a ball of cells / embryo","Embryo moves along the oviduct to the uterus (wafted by cilia / pushed by muscle)","Embryo embeds / sinks into the uterine lining (endometrium)"],
             commonError: "Saying the zygote divides by meiosis — it divides by mitosis, which keeps the chromosome number at 46.",
             guideRef: "Human Reproductive Systems",
             difficulty: "core",
@@ -1892,7 +1859,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             id: "bio-reproduction-bq3-07",
             question: "The acrosome of a sperm releases enzymes when it reaches the egg. Explain how this helps fertilisation, and what then happens to ensure only one sperm fertilises the egg. [4 marks]",
             marks: 4,
-            modelAnswer: "The enzymes released from the acrosome digest a path through the jelly coat around the egg, allowing the sperm's head to reach and fuse with the egg cell membrane so its nucleus can enter. Once one sperm has entered, the egg's jelly coat changes and hardens, forming a barrier that prevents any further sperm from getting in. This ensures only one sperm fertilises the egg (prevents polyspermy), so the zygote receives just one set of male chromosomes and has the correct diploid number of 46.",
+            modelAnswer: "The enzymes released from the acrosome digest a path through the jelly coat around the egg, allowing the sperm's head to reach and fuse with the egg cell membrane so its nucleus can enter. Once one sperm has entered, the egg's jelly coat changes and hardens, forming a barrier that prevents any further sperm from getting in. This ensures only one sperm fertilises the egg (prevents polyspermy), so the zygote receives just one set of chromosomes from a sperm and has the correct diploid number of 46.",
             markScheme: [
               "Acrosome enzymes digest a path through the egg's coat/membrane",
               "Allows sperm nucleus to enter and fuse with the egg",
@@ -1935,12 +1902,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             question: "Compare a sperm cell and an egg cell, giving two differences and explaining how each difference relates to its function. [4 marks]",
             marks: 4,
             modelAnswer: "A sperm cell is much smaller and has a tail (flagellum) and many mitochondria, so it can swim actively towards the egg using energy from respiration; the egg cell is much larger and has no tail because it does not move itself — it is wafted along the oviduct. The egg cell contains a large store of food (yolk) in its cytoplasm to nourish the early embryo, whereas the sperm carries almost no food store because it only needs to deliver its nucleus to the egg. (Both are haploid, each carrying 23 chromosomes.)",
-            markScheme: [
-              "Sperm small + tail/mitochondria → swims to egg (egg large, no tail, does not move)",
-              "Egg has large food/yolk store → nourishes embryo (sperm has little food)",
-              "Each difference correctly linked to its function (need two)",
-              "Allow: both haploid / sperm delivers nucleus only",
-            ],
+            markScheme: ["First difference, e.g. sperm has a tail / flagellum, egg has none / sperm has many mitochondria for movement","First difference explained, e.g. sperm can swim to the egg / egg is wafted along the oviduct instead","Second difference, e.g. egg has a large food store / yolk, sperm has almost none / sperm has an acrosome, egg has a jelly coat","Second difference explained, e.g. food store nourishes the early embryo / acrosome enzymes digest a path through the jelly coat"],
             commonError: "Listing differences without linking them to function, or claiming the gametes differ in chromosome number (both are haploid, 23).",
             guideRef: "Human Reproductive Systems",
             difficulty: "core",
@@ -2045,8 +2007,8 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
             marks: 2,
             modelAnswer: "The amniotic fluid cushions and protects the fetus from mechanical shock or knocks. It also helps to maintain a stable, warm temperature around the fetus. (It also allows the fetus to move freely as it develops.)",
             markScheme: [
-              "Protects / cushions the fetus against mechanical shock / knocks",
-              "Maintains a stable temperature / supports / allows movement (any second valid function)",
+              "First function, any one of: cushions the fetus against knocks (mechanical shock); keeps its temperature stable; supports it so that it can move and develop freely",
+              "Second function, a different one of: cushions the fetus against knocks (mechanical shock); keeps its temperature stable; supports it so that it can move and develop freely",
             ],
             commonError: "Confusing the amniotic fluid (protection/cushioning) with the placenta (exchange of substances).",
             guideRef: "The Menstrual Cycle, Pregnancy and the Placenta",
@@ -2075,14 +2037,14 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq4-06",
-            question: "Describe two pieces of ante-natal care advice for a pregnant woman and explain how each helps the developing fetus. [4 marks]",
+            question: "Extension (beyond 4BI1): Describe two pieces of ante-natal care advice for a pregnant woman and explain how each helps the developing fetus. [4 marks]",
             marks: 4,
             modelAnswer: "She should eat a balanced diet containing enough iron, calcium and folic acid: iron is needed to make haemoglobin for both her and the fetus, calcium is needed for the fetus's bones and teeth, and folic acid reduces the risk of defects in the baby's developing spinal cord/neural tube. She should avoid alcohol and not smoke: alcohol can cross the placenta and damage the development of the fetus, and chemicals in tobacco smoke (such as carbon monoxide and nicotine) reduce the oxygen reaching the fetus and can lead to low birth weight. (Other valid advice: regular ante-natal check-ups; avoiding certain infections.)",
             markScheme: [
-              "Balanced diet (named nutrient: iron / calcium / folic acid)",
-              "Explanation of how that nutrient benefits the fetus",
-              "Avoid alcohol / smoking",
-              "Explanation: harmful chemicals cross the placenta / reduce oxygen / damage development",
+              "First piece of advice, e.g. folic acid / iron / calcium in the diet / not drinking alcohol / not smoking / going to check-ups",
+              "How it helps the fetus, e.g. folic acid lowers the risk of spinal cord defects / iron makes haemoglobin / calcium builds bones / harmful chemicals do not cross the placenta",
+              "Second, different piece of advice, e.g. folic acid / iron / calcium in the diet / not drinking alcohol / not smoking / going to check-ups",
+              "How the second one helps the fetus, e.g. folic acid lowers the risk of spinal cord defects / iron makes haemoglobin / calcium builds bones / harmful chemicals do not cross the placenta",
             ],
             commonError: "Giving advice without explaining the benefit to the fetus — both halves are needed for the marks.",
             guideRef: "The Menstrual Cycle, Pregnancy and the Placenta",
@@ -2097,15 +2059,10 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq4-07",
-            question: "Explain how HIV is transmitted and describe two methods that help prevent its spread. [4 marks]",
+            question: "Extension (beyond 4BI1): Explain how HIV is transmitted and describe two methods that help prevent its spread, saying how one of them works. [4 marks]",
             marks: 4,
-            modelAnswer: "HIV is transmitted through the exchange of body fluids: through unprotected sexual intercourse, by sharing contaminated needles (for example during intravenous drug use), through transfusion of infected blood, and from an infected mother to her child during birth or breastfeeding. Methods to prevent its spread include using condoms during sexual intercourse, which act as a barrier to the exchange of body fluids, and not sharing needles or syringes. (Other valid methods: screening donated blood before transfusion; giving antiretroviral drugs to reduce transmission, including mother to child.)",
-            markScheme: [
-              "Transmission via body fluids — named route: unprotected sex / shared needles / infected blood / mother to child (any one+)",
-              "Prevention 1: use of condoms (barrier to body fluids)",
-              "Prevention 2: not sharing needles / screening blood / antiretroviral drugs",
-              "Clear link of a prevention method to how it blocks transmission",
-            ],
+            modelAnswer: "HIV is transmitted through the exchange of body fluids: through unprotected sexual intercourse, by sharing contaminated needles (for example during intravenous drug use), through transfusion of infected blood, and from an infected mother to her child during pregnancy, birth or breastfeeding. Methods to prevent its spread include using condoms during sexual intercourse, which act as a barrier to the exchange of body fluids, and not sharing needles or syringes. (Other valid methods: screening donated blood before transfusion; giving antiretroviral drugs to reduce transmission, including mother to child.)",
+            markScheme: ["Named route of transmission (through body fluids), any one of: unprotected sex / shared needles / infected blood / mother to child","One prevention method, e.g. condoms / not sharing needles / screening donated blood / antiretroviral drugs","A second, different prevention method, e.g. condoms / not sharing needles / screening donated blood / antiretroviral drugs","How one method works, e.g. a condom is a barrier to body fluids / unshared needles carry no infected blood / screening removes infected blood / drugs lower the amount of virus"],
             commonError: "Listing casual-contact routes (handshakes, sharing food) as transmission — HIV is not spread this way.",
             guideRef: "Sex Hormones and Sexually Transmitted Infections",
             difficulty: "core",
@@ -2141,30 +2098,30 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**), but HIV/AIDS
           },
           {
             id: "bio-reproduction-bq4-09",
-            question: "A woman's typical menstrual cycle is 30 days and ovulation occurs about 14 days before the start of her next period. On which day of her cycle (counting day 1 as the first day of her period) does she ovulate? Show your working. [2 marks]",
+            question: "A woman's menstrual cycle usually lasts 30 days. The part of the cycle after ovulation lasts about 14 days, whether the whole cycle is long or short. On which day of her cycle (counting day 1 as the first day of her period) does she ovulate? Show your working. [2 marks]",
             marks: 2,
-            modelAnswer: "Ovulation occurs about 14 days before the next period starts. Her 30-day cycle ends on day 30, so counting back 14 days gives ovulation on day 30 − 14 = day 16 of the cycle (just as a 28-day cycle gives 28 − 14 = day 14).",
+            modelAnswer: "The last 14 days of the cycle come after ovulation. Her cycle ends on day 30, so counting back 14 days gives ovulation on day 30 − 14 = day 16 of the cycle (just as a 28-day cycle gives 28 − 14 = day 14).",
             markScheme: [
               "Working: cycle length − 14 = 30 − 14",
               "Answer: day 16",
             ],
-            commonError: "Assuming ovulation is always on day 14 — the timing is measured back from the NEXT period, so for a 30-day cycle it is around day 16.",
+            commonError: "Assuming ovulation is always on day 14 — count back 14 days from the END of the cycle, so for a 30-day cycle it is around day 16.",
             guideRef: "The Menstrual Cycle, Pregnancy and the Placenta",
             difficulty: "challenge",
             hints: [
-              "Ovulation is counted back from the start of the next period, not forward from day 1.",
+              "Count back from the end of the cycle, not forward from day 1.",
               "On which day does her 30-day cycle end?",
               "Subtract 14 days from that day.",
             ],
-            strategy: "Find the next period's start day, then subtract 14.",
+            strategy: "Find the last day of the cycle, then subtract 14.",
             solutions: [
               {
-                label: "Counting back from the next period",
+                label: "Counting back from the end of the cycle",
                 steps: [
-                  "A 30-day cycle means day 30 is the last day; the next period starts on day 31.",
-                  "Ovulation is about 14 days before the next period: 31 − 14 = 16.",
+                  "The cycle runs from day 1 to day 30.",
+                  "The last 14 days come after ovulation: 30 − 14 = 16.",
                   "So ovulation occurs on day 16 of the cycle.",
-                  "(Check: from day 16 to the next period on day 31 is 31 − 16 = 15… counting day 16 itself as the day of ovulation, there are 14 full days until day 30 ends, consistent with 'about 14 days before'.)",
+                  "Check: days 17 to 30 are the 14 days after ovulation.",
                 ],
               },
             ],

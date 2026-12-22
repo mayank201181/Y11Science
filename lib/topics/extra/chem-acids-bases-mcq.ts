@@ -280,7 +280,7 @@ const p2Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "Each ammonium ion is NH₄⁺ and the sulfate ion is SO₄²⁻, so the formula of ammonium sulfate is (NH₄)₂SO₄, requiring two NH₃ molecules per H₂SO₄: 2NH₃(aq) + H₂SO₄(aq) → (NH₄)₂SO₄(aq). Count the hydrogens on both sides: (2 × 3) + 2 = 8 H atoms, which exactly matches (NH₄)₂SO₄. A common trap is adding H₂O or H₂ as a side product, which unbalances both H and O atoms.",
+      "Each ammonium ion is NH₄⁺ and the sulfate ion is SO₄²⁻, so the formula of ammonium sulfate is (NH₄)₂SO₄, requiring two NH₃ molecules per H₂SO₄: 2NH₃(aq) + H₂SO₄(aq) → (NH₄)₂SO₄(aq). Count the hydrogens on both sides: (2 × 3) + 2 = 8 H atoms, which exactly matches (NH₄)₂SO₄. A common trap is adding H₂O or H₂ as a side product, which leaves the equation unbalanced.",
     difficulty: "core",
     hints: [
       "Check the charges: NH₄⁺ is 1+ and SO₄²⁻ is 2−, so how many NH₄⁺ ions are needed per sulfate ion?",
@@ -426,7 +426,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "CO, NO, and H₂O are the standard IGCSE neutral oxides — they react with neither acids nor alkalis. A very common exam trap is assuming all non-metal oxides are acidic (confusing CO and NO with the acidic oxides CO₂ and NO₂), or confusing neutral oxides with amphoteric oxides (ZnO and Al₂O₃), which react with BOTH acids and alkalis.",
+      "CO, NO, and H₂O are the standard examples of neutral oxides — they react with neither acids nor alkalis. A very common exam trap is assuming all non-metal oxides are acidic (confusing CO and NO with the acidic oxides CO₂ and NO₂), or confusing neutral oxides with amphoteric oxides (ZnO and Al₂O₃), which react with BOTH acids and alkalis.",
     difficulty: "warmup",
     hints: [
       "Neutral means reacting with NEITHER acids nor alkalis — don't confuse this with amphoteric (reacting with BOTH).",
@@ -472,7 +472,7 @@ const p3Extra: MCQ[] = [
     difficulty: "warmup",
     hints: [
       "Which three cations make ALL of their salts soluble in water?",
-      "Think of marble or chalk (calcium carbonate) — does it dissolve in rain or water?",
+      "Think of marble or chalk (calcium carbonate) — does it dissolve in pure water?",
     ],
     strategy: "Apply the Group 1 / ammonium override rule to carbonate solubility",
     guideRef: "Preparing Salts and Gas Tests",
@@ -782,7 +782,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Moles of H₂SO₄ = 0.200 × (15.0 / 1000) = 0.00300 mol. From the 2 : 1 equation ratio, moles of KOH = 2 × 0.00300 = 0.00600 mol. Concentration of KOH = 0.00600 / (25.0 / 1000) = 0.240 mol/dm³. Common traps are forgetting the 2 : 1 ratio (giving 0.120 mol/dm³), dividing by 2 instead of multiplying (giving 0.060 mol/dm³), or swapping the two volumes (0.333 mol/dm³).",
+      "Moles of H₂SO₄ = 0.200 × (15.0 / 1000) = 0.00300 mol. From the 2 : 1 equation ratio, moles of KOH = 2 × 0.00300 = 0.00600 mol. Concentration of KOH = 0.00600 / (25.0 / 1000) = 0.240 mol/dm³. Common traps are forgetting the 2 : 1 ratio (giving 0.120 mol/dm³), dividing by 2 instead of multiplying (giving 0.060 mol/dm³), or swapping the two volumes and also leaving out the ratio (0.333 mol/dm³).",
     difficulty: "challenge",
     hints: [
       "Calculate moles of H₂SO₄ = concentration × volume in dm³.",
@@ -1097,7 +1097,7 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 0,
         explanation:
-          "ALL nitrates are soluble (so lead(II) nitrate is soluble), ALL chlorides except AgCl and PbCl₂ are soluble (so magnesium chloride is soluble), and ALL ammonium salts are soluble (so ammonium carbonate is soluble). Each other list contains one insoluble salt: AgCl, CaCO₃, and BaSO₄ respectively. A classic trap is rejecting lead(II) nitrate (thinking all lead salts are insoluble) or ammonium carbonate (thinking all carbonates are insoluble).",
+          "ALL nitrates are soluble (so lead(II) nitrate is soluble), ALL chlorides except AgCl and PbCl₂ are soluble (so magnesium chloride is soluble), and ALL ammonium salts are soluble (so ammonium carbonate is soluble). Each other list contains one insoluble salt: AgCl, CaCO₃ or BaSO₄. A classic trap is rejecting lead(II) nitrate (thinking all lead salts are insoluble) or ammonium carbonate (thinking all carbonates are insoluble).",
         difficulty: "core",
         hints: [
           "Check each list for any of the key insoluble compounds: AgCl, PbCl₂, BaSO₄, PbSO₄, or insoluble carbonates.",
@@ -1357,7 +1357,7 @@ const extraPapers: Paper<MCQ>[] = [
         difficulty: "core",
         hints: [
           "Compare the balanced equations: NaOH + HCl vs 2NaOH + H₂SO₄.",
-          "If each molecule of H₂SO₄ neutralises TWO molecules of NaOH, do you need half or twice the volume?",
+          "If each mole of H₂SO₄ neutralises TWO moles of NaOH, do you need half or twice the volume?",
         ],
         strategy: "Account for diprotic stoichiometry (H₂SO₄ supplies 2 H⁺ per formula unit)",
         guideRef: "Reactions of Acids",
@@ -1440,7 +1440,7 @@ const extraPapers: Paper<MCQ>[] = [
           "Under the IGCSE solubility rules, calcium sulfate (CaSO₄) is one of the insoluble/sparingly soluble sulfates (alongside BaSO₄ and PbSO₄). As soon as CaCO₃ starts reacting with H₂SO₄, a solid layer of CaSO₄ coats the marble chips and physically prevents more acid from reaching the carbonate underneath. A common trap is thinking sulfuric acid is too weak or that CaCO₃ is unreactive with acids.",
         difficulty: "core",
         hints: [
-          "Check the solubility rule for sulfates — which three sulfates are insoluble/slightly insoluble?",
+          "Check the solubility rule for sulfates — which three sulfates are insoluble or only slightly soluble?",
           "If an insoluble product forms on the surface of a solid chip, what happens to further collisions with the acid?",
         ],
         strategy: "Apply sulfate solubility exceptions (BaSO₄, PbSO₄, CaSO₄) to explain surface coating",
@@ -1593,11 +1593,11 @@ const extraPapers: Paper<MCQ>[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Dissolving in BOTH an acid and an alkali is the defining test of an amphoteric oxide. The two standard IGCSE amphoteric oxides are zinc oxide (ZnO) and aluminium oxide (Al₂O₃), both of which are white insoluble solids that give colourless solutions with H₂SO₄ and NaOH. Common traps are picking basic metal oxides (MgO, CuO — react only with acids), neutral gases (CO, NO), or acidic non-metal oxides (SO₂, P₄O₁₀).",
+          "Dissolving in BOTH an acid and an alkali is the defining test of an amphoteric oxide. The two standard amphoteric oxides are zinc oxide (ZnO) and aluminium oxide (Al₂O₃), both of which are white insoluble solids that give colourless solutions with H₂SO₄ and NaOH. Common traps are picking basic metal oxides (MgO, CuO — react only with acids), neutral gases (CO, NO), or acidic non-metal oxides (SO₂, P₄O₁₀).",
         difficulty: "challenge",
         hints: [
           "What class of oxide reacts with BOTH acids and alkalis?",
-          "Identify the two standard IGCSE examples of that class.",
+          "Identify the two standard examples of that class.",
         ],
         strategy: "Match dual reactivity (acid AND alkali) to amphoteric oxides ZnO and Al₂O₃",
         guideRef: "Classification of Oxides",

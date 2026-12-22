@@ -89,7 +89,7 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm1-15",
     question:
-      "A teacher wants to demagnetise a permanent steel bar magnet using a solenoid and a power supply. Which procedure will successfully demagnetise the steel bar?",
+      "Extension (beyond 4PH1): A teacher wants to demagnetise a permanent steel bar magnet using a solenoid and a power supply. Which procedure will successfully demagnetise the steel bar?",
     options: [
       "Place it inside a solenoid carrying a large steady direct current and leave it still",
       "Place it inside a solenoid carrying a direct current and rapidly switch off the supply",
@@ -110,7 +110,7 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm1-16",
     question:
-      "A permanent steel bar magnet is dropped repeatedly onto a hard concrete floor and then heated strongly in a Bunsen burner flame. What happens to the magnet and why?",
+      "Extension (beyond 4PH1): A permanent steel bar magnet is dropped repeatedly onto a hard concrete floor and then heated strongly in a Bunsen burner flame. What happens to the magnet and why?",
     options: [
       "It loses its magnetism because jolts and thermal vibration jumble the domain alignment",
       "Its north and south poles swap places because heating reverses the magnetic field",
@@ -152,7 +152,7 @@ const p1Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm1-18",
     question:
-      "Which pair of methods will BOTH successfully turn an unmagnetised steel needle into a permanent magnet?",
+      "Extension (beyond 4PH1): Which pair of methods will BOTH successfully turn an unmagnetised steel needle into a permanent magnet?",
     options: [
       "Heating it strongly in a flame, or withdrawing it slowly from an a.c. solenoid",
       "Hammering it on a bench, or stroking it back and forth in both directions",
@@ -602,7 +602,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "A soft-iron core concentrates the magnetic field lines through the coil (increasing the field strength), and curved poles create a radial magnetic field so the coil sides remain nearly perpendicular to the field over more of each rotation, giving a larger and steadier turning effect. Soft iron is magnetically soft so it does not stay permanently magnetised.",
+      "A soft-iron core concentrates the magnetic field lines through the coil (increasing the field strength), and curved poles create a radial magnetic field so the plane of the coil stays parallel to the field lines for more of each rotation and the forces keep acting at their greatest distance from the axle, giving a larger and steadier turning effect. Soft iron is magnetically soft so it does not stay permanently magnetised.",
     difficulty: "challenge",
     hints: [
       "Think about what a soft-iron core does to magnetic field lines inside a coil.",
@@ -633,7 +633,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm4-11",
     question:
-      "When using Fleming's Right-Hand Rule to find the direction of an induced current in a straight conductor moving through a magnetic field, what do the first finger, second finger and thumb represent, in order?",
+      "Extension (beyond 4PH1): When using Fleming's Right-Hand Rule to find the direction of an induced current in a straight conductor moving through a magnetic field, what do the first finger, second finger and thumb represent, in order?",
     options: [
       "Motion of conductor, magnetic Field, induced Current",
       "Induced Current, magnetic Field, Motion of conductor",
@@ -675,7 +675,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm4-13",
     question:
-      "The north pole of a bar magnet is pushed rapidly toward the left end of a solenoid connected in a closed circuit. According to Lenz's law, what pole is induced at the left end of the solenoid, and why?",
+      "Extension (beyond 4PH1): The north pole of a bar magnet is pushed rapidly toward the left end of a solenoid connected in a closed circuit. According to Lenz's law, what pole is induced at the left end of the solenoid, and why?",
     options: [
       "A north pole, to repel the approaching north pole and oppose its inward motion",
       "A south pole, to attract the approaching north pole and speed up its motion",
@@ -696,7 +696,7 @@ const p4Extra: MCQ[] = [
   {
     id: "phys-magnetism-bm4-14",
     question:
-      "A straight horizontal copper rod lies east–west in a uniform magnetic field pointing due north. The rod is moved vertically downward across the field lines. Using Fleming's Right-Hand Rule, in which direction is conventional current induced along the rod?",
+      "Extension (beyond 4PH1): A straight horizontal copper rod lies east–west in a uniform magnetic field pointing due north. The rod is moved vertically downward across the field lines. Using Fleming's Right-Hand Rule, in which direction is conventional current induced along the rod?",
     options: ["Due west", "Due north", "Due east", "Due south"],
     answerIndex: 2,
     explanation:
@@ -795,7 +795,7 @@ const p4Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "A step-up transformer at the power station raises the generated voltage (e.g. 25 kV) to very high transmission voltage (up to 400 kV) to minimise cable heating losses; step-down transformers at substations then reduce the voltage in stages down to a safe 230 V for homes. Students sometimes reverse the two roles, thinking high voltage is needed inside homes rather than on long cables.",
+      "A step-up transformer at the power station raises the generated voltage (e.g. 25 kV) to very high transmission voltage (up to 400 kV) to minimise cable heating losses; step-down transformers at substations then reduce the voltage in stages down to 230 V for homes. Students sometimes reverse the two roles, thinking high voltage is needed inside homes rather than on long cables.",
     difficulty: "challenge",
     hints: [
       "Compare the three voltages in order: 25 kV → 400 kV → 230 V.",
@@ -921,7 +921,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-magnetism-bm5-05",
         question:
-          "When magnetising an unmagnetised steel bar by stroking it with one pole of a permanent magnet, why must you stroke repeatedly in the SAME direction (lifting the magnet away on the return pass) rather than rubbing back and forth?",
+          "Extension (beyond 4PH1): When magnetising an unmagnetised steel bar by stroking it with one pole of a permanent magnet, why must you stroke repeatedly in the SAME direction (lifting the magnet away on the return pass) rather than rubbing back and forth?",
         options: [
           "Rubbing back and forth generates friction heat that melts the surface of the steel bar",
           "Stroking in one direction turns steel into soft iron so it magnetises more quickly",
@@ -1147,7 +1147,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-magnetism-bm5-16",
         question:
-          "Why does it require extra mechanical work to push a bar magnet into a closed coil of wire, whereas almost no resistance is felt when pushing the same magnet into an identical open-circuit coil?",
+          "Extension (beyond 4PH1): Why does it require extra mechanical work to push a bar magnet into a closed coil of wire, whereas almost no resistance is felt when pushing the same magnet into an identical open-circuit coil?",
         options: [
           "Air trapped inside the closed coil pushes back harder than air in an open coil",
           "The permanent magnet gains extra mass when surrounded by a complete copper circuit",
@@ -1225,7 +1225,7 @@ const extraPapers: Paper<MCQ>[] = [
         options: ["500 W", "50 W", "2000 W", "5000 W"],
         answerIndex: 0,
         explanation:
-          "First find the cable current using P = VI: I = 200 000 W / 20 000 V = 10 A. Then find the heating power loss using P_loss = I²R = 10² × 5.0 = 100 × 5.0 = 500 W. Common traps are forgetting to square the current (10 × 5.0 = 50 W) or slipping a power of ten when converting kW and kV (5000 W).",
+          "First find the cable current using P = VI: I = 200 000 W / 20 000 V = 10 A. Then find the heating power loss using P_loss = I²R = 10² × 5.0 = 100 × 5.0 = 500 W. Common traps are forgetting to square the current (10 × 5.0 = 50 W) or making a power-of-ten slip in the final multiplication (5000 W).",
         difficulty: "challenge",
         hints: [
           "Step 1: convert 200 kW and 20 kV to watts and volts, then find the current I = P / V.",
@@ -1529,7 +1529,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-magnetism-bm6-15",
         question:
-          "The south (S) pole of a bar magnet is pulled rapidly AWAY from the right-hand end of a closed solenoid. By Lenz's law and the solenoid end rule, what pole is induced at the right-hand end, and which way does the induced current flow when viewed face-on from the right?",
+          "Extension (beyond 4PH1): The south (S) pole of a bar magnet is pulled rapidly AWAY from the right-hand end of a closed solenoid. By Lenz's law and the solenoid end rule, what pole is induced at the right-hand end, and which way does the induced current flow when viewed face-on from the right?",
         options: [
           "A south pole, with induced current flowing clockwise",
           "A south pole, with induced current flowing anticlockwise",
@@ -1550,7 +1550,7 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "phys-magnetism-bm6-16",
         question:
-          "A straight vertical metal rod is moved horizontally to the right across the page through a uniform magnetic field pointing perpendicularly OUT of the page. Using Fleming's Right-Hand Rule, in which direction is conventional current induced along the rod?",
+          "Extension (beyond 4PH1): A straight vertical metal rod is moved horizontally to the right across the page through a uniform magnetic field pointing perpendicularly OUT of the page. Using Fleming's Right-Hand Rule, in which direction is conventional current induced along the rod?",
         options: [
           "Up the page",
           "Down the page",

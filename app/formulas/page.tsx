@@ -81,17 +81,17 @@ const FORMULA_DATA: Record<SubjectId, FormulaEntry[]> = {
       examNote: "For empirical formula: divide % or mass by Ar (NOT atomic number!), then divide by smallest.",
     },
     {
-      spec: "4CH1 · Yield & Atom Economy",
+      spec: "4CH1 · Yield & Relative Atomic Mass",
       name: "Percentage Yield & Relative Atomic Mass",
       formula: "% Yield = (Actual / Theoretical) × 100  ·  Ar = Σ(% × isotope mass) / 100",
-      units: "Dimensionless / g mol⁻¹",
+      units: "Yield in % · Ar has no units",
       examNote: "Give Chlorine Ar to 1 d.p. (35.5); check significant figures asked in the question.",
     },
     {
       spec: "4CH1 · Energetics",
       name: "Calorimetry & Bond Enthalpy",
       formula: "Q = m × c × ΔT  ·  ΔH = −Q / (1000 × n)  ·  ΔH = Σ(Bonds Broken) − Σ(Bonds Made)",
-      units: "Q in J · m = mass of water/solution (g) · c = 4.18 J/(g °C) · ΔH in kJ/mol",
+      units: "Q in J · m = mass of water/solution (g) · c = 4.2 J/(g °C) · ΔH in kJ/mol",
       examNote: "MEXOBENDO: Breaking bonds is Endothermic (+); Making bonds is Exothermic (−). Add minus sign to ΔH if temperature rose!",
     },
     {

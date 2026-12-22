@@ -103,11 +103,11 @@ const p1Extra: MCQ[] = [
   {
     id: "chem-stoichiometry-bm1-16",
     question:
-      "What is the relative formula mass (Mᵣ) of hydrated copper(II) sulfate, CuSO₄·5H₂O? (Aᵣ: Cu = 64, S = 32, O = 16, H = 1)",
-    options: ["178", "250", "186", "232"],
+      "What is the relative formula mass (Mᵣ) of hydrated copper(II) sulfate, CuSO₄·5H₂O? (Aᵣ: Cu = 63.5, S = 32, O = 16, H = 1)",
+    options: ["177.5", "249.5", "185.5", "231.5"],
     answerIndex: 1,
     explanation:
-      "First calculate Mᵣ(CuSO₄) = 64 + 32 + 4(16) = 160. Each water molecule has Mᵣ(H₂O) = 2(1) + 16 = 18, so 5H₂O contributes 5 × 18 = 90. Total Mᵣ = 160 + 90 = 250. Common traps are adding only one water molecule (160 + 18 = 178) or multiplying only the hydrogen atoms by 5 while leaving one oxygen (160 + 10 + 16 = 186).",
+      "First calculate Mᵣ(CuSO₄) = 63.5 + 32 + 4(16) = 159.5. Each water molecule has Mᵣ(H₂O) = 2(1) + 16 = 18, so 5H₂O contributes 5 × 18 = 90. Total Mᵣ = 159.5 + 90 = 249.5. Common traps are adding only one water molecule (159.5 + 18 = 177.5) or multiplying only the hydrogen atoms by 5 while leaving one oxygen (159.5 + 10 + 16 = 185.5).",
     difficulty: "core",
     hints: [
       "Calculate Mᵣ of the anhydrous part CuSO₄ first.",
@@ -318,14 +318,14 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-stoichiometry-bm2-18",
     question:
-      "4.00 g of copper(II) oxide reacts with excess sulfuric acid: CuO + H₂SO₄ → CuSO₄ + H₂O. After crystallisation and drying, 6.80 g of anhydrous CuSO₄ is collected. What is the percentage yield? (Mᵣ: CuO = 80, CuSO₄ = 160)",
-    options: ["58.8%", "85.0%", "68.0%", "118%"],
+      "4.00 g of copper(II) oxide reacts with excess sulfuric acid: CuO + H₂SO₄ → CuSO₄ + H₂O. The blue crystals made from the solution are heated to constant mass to drive off their water of crystallisation, leaving 6.80 g of anhydrous CuSO₄. What is the percentage yield? (Mᵣ: CuO = 79.5, CuSO₄ = 159.5)",
+    options: ["58.8%", "84.7%", "68.0%", "118%"],
     answerIndex: 1,
     explanation:
-      "First find theoretical yield: n(CuO) = 4.00 / 80 = 0.0500 mol. From the 1 : 1 ratio, theoretical n(CuSO₄) = 0.0500 mol, so theoretical mass = 0.0500 × 160 = 8.00 g. Therefore % yield = (actual / theoretical) × 100 = (6.80 / 8.00) × 100 = 85.0%. Common traps are inverting the formula to theoretical / actual (giving an impossible 118%) or dividing reactant mass by actual mass (4.00 / 6.80 × 100 = 58.8%).",
+      "First find theoretical yield: n(CuO) = 4.00 / 79.5 = 0.0503 mol. From the 1 : 1 ratio, theoretical n(CuSO₄) = 0.0503 mol, so theoretical mass = (4.00 / 79.5) × 159.5 = 8.03 g. Therefore % yield = (actual / theoretical) × 100 = (6.80 / 8.03) × 100 = 84.7%. Common traps are inverting the formula to theoretical / actual (giving 118%) or dividing reactant mass by actual mass (4.00 / 6.80 × 100 = 58.8%).",
     difficulty: "challenge",
     hints: [
-      "Find moles of the limiting solid: n(CuO) = 4.00 / 80.",
+      "Find moles of the limiting solid: n(CuO) = 4.00 / 79.5.",
       "Use the 1 : 1 mole ratio to calculate the theoretical mass of CuSO₄.",
       "Compute (actual yield ÷ theoretical yield) × 100.",
     ],
@@ -335,14 +335,14 @@ const p2Extra: MCQ[] = [
   {
     id: "chem-stoichiometry-bm2-19",
     question:
-      "A 3.20 g sample of impure magnesium reacts completely with excess copper(II) sulfate solution, depositing 6.40 g of copper: Mg + CuSO₄ → MgSO₄ + Cu. Assuming the impurities do not react, what is the percentage purity of the magnesium? (Aᵣ: Mg = 24, Cu = 64)",
-    options: ["75.0%", "50.0%", "37.5%", "80.0%"],
+      "A 3.20 g sample of impure magnesium reacts completely with excess copper(II) sulfate solution, depositing 6.35 g of copper: Mg + CuSO₄ → MgSO₄ + Cu. Assuming the impurities do not react, what is the percentage purity of the magnesium? (Aᵣ: Mg = 24, Cu = 63.5)",
+    options: ["75.0%", "50.4%", "37.8%", "80.0%"],
     answerIndex: 0,
     explanation:
-      "Work back from the measured product: n(Cu) = 6.40 / 64 = 0.100 mol. From the 1 : 1 ratio, n(pure Mg) = 0.100 mol, so mass of pure Mg = 0.100 × 24 = 2.40 g. Therefore % purity = (2.40 / 3.20) × 100 = 75.0%. Common traps are dividing sample mass by copper mass (3.20 / 6.40 × 100 = 50.0%) or dividing pure Mg mass by copper mass instead of total sample mass (37.5%).",
+      "Work back from the measured product: n(Cu) = 6.35 / 63.5 = 0.100 mol. From the 1 : 1 ratio, n(pure Mg) = 0.100 mol, so mass of pure Mg = 0.100 × 24 = 2.40 g. Therefore % purity = (2.40 / 3.20) × 100 = 75.0%. Common traps are dividing sample mass by copper mass (3.20 / 6.35 × 100 = 50.4%) or dividing pure Mg mass by copper mass instead of total sample mass (37.8%).",
     difficulty: "challenge",
     hints: [
-      "Start with the pure product formed: n(Cu) = 6.40 / 64.",
+      "Start with the pure product formed: n(Cu) = 6.35 / 63.5.",
       "Use the 1 : 1 ratio to find moles and then mass of pure Mg that reacted.",
       "Divide the mass of pure Mg by the total impure sample mass (3.20 g) and multiply by 100.",
     ],
@@ -583,17 +583,17 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-stoichiometry-bm4-13",
     question:
-      "A student records four titration titres: Rough = 22.60 cm³, Trial 1 = 21.85 cm³, Trial 2 = 22.25 cm³, Trial 3 = 21.95 cm³. Using only concordant results (within 0.10 cm³), what is the correct mean titre?",
+      "A student records four titration titres: Rough = 22.60 cm³, Trial 1 = 21.85 cm³, Trial 2 = 22.25 cm³, Trial 3 = 21.95 cm³. Using only concordant results (within 0.20 cm³), what is the correct mean titre?",
     options: ["22.16 cm³", "21.90 cm³", "22.02 cm³", "22.10 cm³"],
     answerIndex: 1,
     explanation:
-      "Only Trial 1 (21.85 cm³) and Trial 3 (21.95 cm³) are concordant, differing by exactly 0.10 cm³. Their mean is (21.85 + 21.95) / 2 = 21.90 cm³. Common traps are averaging all three accurate trials including the outlier Trial 2 (giving 22.02 cm³) or averaging all four runs including the rough titre (giving 22.16 cm³).",
+      "Only Trial 1 (21.85 cm³) and Trial 3 (21.95 cm³) are concordant: they differ by 0.10 cm³, while Trial 2 is at least 0.30 cm³ from both. Their mean is (21.85 + 21.95) / 2 = 21.90 cm³. Common traps are averaging all three accurate trials including the outlier Trial 2 (giving 22.02 cm³) or averaging all four runs including the rough titre (giving 22.16 cm³).",
     difficulty: "core",
     hints: [
-      "Discard the rough titre first, then check which remaining titres lie within 0.10 cm³ of one another.",
+      "Discard the rough titre first, then check which remaining titres lie within 0.20 cm³ of one another.",
       "Take the mean of only the concordant pair: Trial 1 and Trial 3.",
     ],
-    strategy: "Select titres within 0.10 cm³, then average only those",
+    strategy: "Select titres within 0.20 cm³, then average only those",
     guideRef: "Concentration, Solutions and Titration Calculations",
   },
   {
@@ -616,19 +616,19 @@ const p4Extra: MCQ[] = [
   {
     id: "chem-stoichiometry-bm4-15",
     question:
-      "8.00 g of anhydrous copper(II) sulfate is dissolved in water and made up to a total volume of 200 cm³. What is the concentration of the solution in mol/dm³? (Mᵣ CuSO₄ = 160)",
+      "7.98 g of anhydrous copper(II) sulfate is dissolved in water and made up to a total volume of 200 cm³. What is the concentration of the solution in mol/dm³? (Mᵣ CuSO₄ = 159.5)",
     options: [
       "0.0100 mol/dm³",
       "0.0500 mol/dm³",
-      "40.0 mol/dm³",
+      "39.9 mol/dm³",
       "0.250 mol/dm³",
     ],
     answerIndex: 3,
     explanation:
-      "Convert mass to moles: n(CuSO₄) = 8.00 / 160 = 0.0500 mol. Convert volume to dm³: V = 200 / 1000 = 0.200 dm³. Thus c = n / V = 0.0500 / 0.200 = 0.250 mol/dm³. Common traps are dividing mass by volume without converting to moles (giving 40.0, which is in g/dm³) or multiplying n × V (giving 0.0100 mol/dm³).",
+      "Convert mass to moles: n(CuSO₄) = 7.98 / 159.5 = 0.0500 mol. Convert volume to dm³: V = 200 / 1000 = 0.200 dm³. Thus c = n / V = 0.0500 / 0.200 = 0.250 mol/dm³. Common traps are dividing mass by volume without converting to moles (giving 39.9, which is in g/dm³) or multiplying n × V (giving 0.0100 mol/dm³).",
     difficulty: "core",
     hints: [
-      "Convert 8.00 g of CuSO₄ to moles: n = 8.00 / 160.",
+      "Convert 7.98 g of CuSO₄ to moles: n = 7.98 / 159.5.",
       "Convert 200 cm³ to dm³ by dividing by 1000.",
       "Compute c = n / V.",
     ],
@@ -1337,14 +1337,14 @@ const extraPapers: Paper<MCQ>[] = [
       {
         id: "chem-stoichiometry-bm6-14",
         question:
-          "9.40 g of anhydrous copper(II) nitrate decomposes completely on heating: 2Cu(NO₃)₂(s) → 2CuO(s) + 4NO₂(g) + O₂(g). What is the total volume of gas (NO₂ + O₂) produced at r.t.p.? (Mᵣ Cu(NO₃)₂ = 188; molar gas volume = 24 dm³/mol)",
+          "9.38 g of anhydrous copper(II) nitrate decomposes completely on heating: 2Cu(NO₃)₂(s) → 2CuO(s) + 4NO₂(g) + O₂(g). What is the total volume of gas (NO₂ + O₂) produced at r.t.p.? (Mᵣ Cu(NO₃)₂ = 187.5; molar gas volume = 24 dm³/mol)",
         options: ["2.40 dm³", "0.600 dm³", "6.00 dm³", "3.00 dm³"],
         answerIndex: 3,
         explanation:
-          "n(Cu(NO₃)₂) = 9.40 / 188 = 0.0500 mol. The equation shows that 2 mol of Cu(NO₃)₂ releases 4 + 1 = 5 mol of gas in total. Therefore n(total gas) = 0.0500 × (5 / 2) = 0.125 mol, occupying 0.125 × 24 = 3.00 dm³. Common traps are forgetting to divide by the coefficient 2 in front of Cu(NO₃)₂ (giving 6.00 dm³) or calculating only NO₂ (2.40 dm³) or only O₂ (0.600 dm³).",
+          "n(Cu(NO₃)₂) = 9.38 / 187.5 = 0.0500 mol. The equation shows that 2 mol of Cu(NO₃)₂ releases 4 + 1 = 5 mol of gas in total. Therefore n(total gas) = 0.0500 × (5 / 2) = 0.125 mol, occupying 0.125 × 24 = 3.00 dm³. Common traps are forgetting to divide by the coefficient 2 in front of Cu(NO₃)₂ (giving 6.00 dm³) or calculating only NO₂ (2.40 dm³) or only O₂ (0.600 dm³).",
         difficulty: "challenge",
         hints: [
-          "Find n(Cu(NO₃)₂) = 9.40 / 188.",
+          "Find n(Cu(NO₃)₂) = 9.38 / 187.5.",
           "Add the stoichiometric coefficients of both gaseous products: 4 NO₂ + 1 O₂ = 5 mol gas per 2 mol Cu(NO₃)₂.",
           "Scale n(Cu(NO₃)₂) by 5/2 and multiply by 24 dm³/mol.",
         ],

@@ -8,7 +8,7 @@ export const bioTransportPlants: Topic = {
   courseOrder: 7,
   icon: "🌳",
   blurb: "Xylem, phloem, transpiration and translocation — how plants move water, minerals and sugars.",
-  intro: "Plants cannot pump blood around a body, yet they manage to lift water dozens of metres against gravity and deliver sugars to every living cell. They do this with two specialised pipe systems — xylem and phloem — powered by nothing more than evaporation at the leaf surface. Understanding how these systems work, and how environmental conditions control water loss, is central to Edexcel IGCSE Biology (4BI1).",
+  intro: "Plants cannot pump blood around a body, yet they manage to lift water dozens of metres against gravity and deliver sugars to every living cell. They do this with two specialised pipe systems: xylem, where evaporation from the leaves pulls the water up, and phloem, which uses energy from respiration to move sugars. Understanding how these systems work, and how environmental conditions control water loss, is central to Edexcel IGCSE Biology (4BI1).",
 
   guide: [
     {
@@ -30,46 +30,29 @@ Phloem is composed of living **sieve tube elements** connected end-to-end throug
       diagrams: [
         {
           caption: "Cross-section of a dicotyledonous stem showing vascular bundle arrangement",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Stem cross-section showing vascular bundles with xylem and phloem labelled">
-  <!-- dark background -->
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Cross-section of a dicot stem: eight vascular bundles in a ring just inside the edge. In every bundle the phloem is on the outer side, towards the cortex, and the xylem is on the inner side, towards the central pith">
   <rect width="320" height="200" fill="#0f172a"/>
-  <!-- stem outline (circle) -->
-  <circle cx="160" cy="100" r="85" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
-  <!-- cortex label -->
-  <text x="160" y="195" text-anchor="middle" fill="#b7bce0" font-size="10">Cortex</text>
-  <!-- pith -->
-  <circle cx="160" cy="100" r="38" fill="#1e3a2f" stroke="#34d399" stroke-width="1" stroke-dasharray="3,2"/>
-  <text x="160" y="103" text-anchor="middle" fill="#34d399" font-size="9">Pith</text>
-  <!-- 6 vascular bundles arranged in a ring -->
-  <!-- bundle 1 top -->
-  <ellipse cx="160" cy="30" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>
-  <ellipse cx="160" cy="33" rx="7" ry="5" fill="#38bdf8"/>
-  <ellipse cx="160" cy="27" rx="7" ry="4" fill="#34d399"/>
-  <!-- bundle 2 top-right -->
-  <ellipse cx="228" cy="57" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(60 228 57)"/>
-  <ellipse cx="225" cy="61" rx="7" ry="5" fill="#38bdf8" transform="rotate(60 225 61)"/>
-  <ellipse cx="231" cy="53" rx="7" ry="4" fill="#34d399" transform="rotate(60 231 53)"/>
-  <!-- bundle 3 bottom-right -->
-  <ellipse cx="228" cy="143" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(-60 228 143)"/>
-  <ellipse cx="225" cy="139" rx="7" ry="5" fill="#38bdf8" transform="rotate(-60 225 139)"/>
-  <ellipse cx="231" cy="147" rx="7" ry="4" fill="#34d399" transform="rotate(-60 231 147)"/>
-  <!-- bundle 4 bottom -->
-  <ellipse cx="160" cy="170" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>
-  <ellipse cx="160" cy="167" rx="7" ry="5" fill="#38bdf8"/>
-  <ellipse cx="160" cy="173" rx="7" ry="4" fill="#34d399"/>
-  <!-- bundle 5 bottom-left -->
-  <ellipse cx="92" cy="143" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(60 92 143)"/>
-  <ellipse cx="95" cy="139" rx="7" ry="5" fill="#38bdf8" transform="rotate(60 95 139)"/>
-  <ellipse cx="89" cy="147" rx="7" ry="4" fill="#34d399" transform="rotate(60 89 147)"/>
-  <!-- bundle 6 top-left -->
-  <ellipse cx="92" cy="57" rx="14" ry="9" fill="#0f172a" stroke="#94a3b8" stroke-width="1" transform="rotate(-60 92 57)"/>
-  <ellipse cx="95" cy="61" rx="7" ry="5" fill="#38bdf8" transform="rotate(-60 95 61)"/>
-  <ellipse cx="89" cy="53" rx="7" ry="4" fill="#34d399" transform="rotate(-60 89 53)"/>
-  <!-- legend -->
-  <rect x="8" y="8" width="12" height="8" fill="#38bdf8" rx="1"/>
-  <text x="23" y="16" fill="#38bdf8" font-size="9">Xylem (inner)</text>
-  <rect x="8" y="20" width="12" height="8" fill="#34d399" rx="1"/>
-  <text x="23" y="28" fill="#34d399" font-size="9">Phloem (outer)</text>
+  <!-- stem: every bundle lies inside the edge; phloem on the outer side, xylem on the inner side -->
+  <circle cx="98" cy="100" r="88" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="98" cy="100" r="35" fill="#334155" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="98" y="103.5" text-anchor="middle" fill="#e2e8f0" font-size="10">Pith</text>
+  <g transform="rotate(0 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(45 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(90 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(135 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(180 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(225 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(270 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <g transform="rotate(315 98 100)"><ellipse cx="98" cy="38" rx="13" ry="18" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/><ellipse cx="98" cy="29" rx="9" ry="6.5" fill="#34d399"/><ellipse cx="98" cy="45" rx="10" ry="8.5" fill="#38bdf8"/></g>
+  <line x1="208" y1="24" x2="127.8" y2="27.9" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="127.8" cy="27.9" r="1.6" fill="#e2e8f0"/>
+  <text x="212" y="27" fill="#e2e8f0" font-size="10">Cortex</text>
+  <line x1="208" y1="82" x2="171" y2="97" stroke="#34d399" stroke-width="1"/>
+  <circle cx="171" cy="97" r="1.6" fill="#34d399"/>
+  <text x="212" y="85" fill="#34d399" font-size="10">Phloem (outer side)</text>
+  <line x1="208" y1="137" x2="153" y2="105" stroke="#38bdf8" stroke-width="1"/>
+  <circle cx="153" cy="105" r="1.6" fill="#38bdf8"/>
+  <text x="212" y="140" fill="#38bdf8" font-size="10">Xylem (inner side)</text>
 </svg>`,
         },
       ],
@@ -95,8 +78,8 @@ Phloem is composed of living **sieve tube elements** connected end-to-end throug
 **Root (dicotyledon)**
 - Xylem forms a central star-shaped core (2–6 arms, usually 4 in exam diagrams)
 - Phloem lies in the spaces between the xylem arms
-- This central arrangement resists the pulling tension as water is drawn upward
-- Surrounded by the endodermis (Casparian strip controls water entry) then cortex
+- This central arrangement resists the pulling force on the root when wind moves the shoot
+- Surrounded by the endodermis, then the cortex (extension, beyond 4BI1: a waterproof Casparian strip in the endodermis controls what enters the xylem)
 
 **Stem (dicotyledon)**
 - Vascular bundles arranged in a ring toward the outside of the stem
@@ -105,51 +88,41 @@ Phloem is composed of living **sieve tube elements** connected end-to-end throug
 
 **Leaf**
 - Vascular tissue runs in the **midrib** and veins
-- In each vein: xylem is on the **upper (adaxial) surface**, phloem on the **lower (abaxial) surface**
+- In each vein: xylem is on the **upper (adaxial) side**, phloem on the **lower (abaxial) side**
 - Thin, branched network maximises delivery to all mesophyll cells
-- Xylem above phloem is easy to remember: water evaporates upward from above`,
+- Xylem above phloem follows from the stem: when a bundle bends outwards into a leaf, its inner side (the xylem) ends up on top`,
       diagrams: [
         {
           caption: "Simplified root cross-section showing central xylem star and phloem between arms",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Root cross-section: central xylem star with phloem in between, endodermis and cortex labelled">
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Cross-section of a dicot root: a four-armed star of xylem in the centre, a group of phloem in each gap between the arms, then a ring of endodermis, then a wide outer cortex">
   <rect width="320" height="200" fill="#0f172a"/>
-  <!-- cortex ring -->
-  <circle cx="160" cy="100" r="80" fill="#1e2d1a" stroke="#94a3b8" stroke-width="1.5"/>
-  <!-- endodermis ring -->
-  <circle cx="160" cy="100" r="55" fill="#172318" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4,2"/>
-  <!-- pericycle -->
-  <circle cx="160" cy="100" r="48" fill="#172318" stroke="#b7bce0" stroke-width="0.8"/>
-  <!-- central xylem star (4-armed) -->
-  <polygon points="160,60 168,92 200,100 168,108 160,140 152,108 120,100 152,92" fill="#38bdf8"/>
-  <!-- phloem patches between arms -->
-  <ellipse cx="183" cy="77" rx="10" ry="8" fill="#34d399"/>
-  <ellipse cx="183" cy="123" rx="10" ry="8" fill="#34d399"/>
-  <ellipse cx="137" cy="77" rx="10" ry="8" fill="#34d399"/>
-  <ellipse cx="137" cy="123" rx="10" ry="8" fill="#34d399"/>
-  <!-- labels -->
-  <text x="160" y="103" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="bold">Xylem</text>
-  <text x="183" y="79" text-anchor="middle" fill="#0f172a" font-size="7">Ph</text>
-  <text x="183" y="125" text-anchor="middle" fill="#0f172a" font-size="7">Ph</text>
-  <text x="137" y="79" text-anchor="middle" fill="#0f172a" font-size="7">Ph</text>
-  <text x="137" y="125" text-anchor="middle" fill="#0f172a" font-size="7">Ph</text>
-  <!-- leader lines -->
-  <line x1="242" y1="60" x2="220" y2="80" stroke="#fbbf24" stroke-width="0.8"/>
-  <text x="245" y="58" fill="#fbbf24" font-size="8">Endodermis</text>
-  <line x1="248" y1="100" x2="242" y2="100" stroke="#94a3b8" stroke-width="0.8"/>
-  <text x="250" y="103" fill="#94a3b8" font-size="8">Cortex</text>
-  <line x1="50" y1="48" x2="120" y2="78" stroke="#38bdf8" stroke-width="0.8"/>
-  <text x="10" y="45" fill="#38bdf8" font-size="8">Xylem (star)</text>
-  <line x1="50" y1="130" x2="132" y2="118" stroke="#34d399" stroke-width="0.8"/>
-  <text x="10" y="134" fill="#34d399" font-size="8">Phloem</text>
+  <!-- cortex, then the endodermis ring, then the vascular tissue in the centre -->
+  <circle cx="160" cy="100" r="86" fill="#1e2d1a" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="160" cy="100" r="52" fill="#172318" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <polygon points="160,56 169,91 204,100 169,109 160,144 151,109 116,100 151,91" fill="#38bdf8"/>
+  <ellipse cx="137" cy="77" rx="10" ry="8.5" fill="#34d399"/>
+  <ellipse cx="137" cy="123" rx="10" ry="8.5" fill="#34d399"/>
+  <ellipse cx="183" cy="77" rx="10" ry="8.5" fill="#34d399"/>
+  <ellipse cx="183" cy="123" rx="10" ry="8.5" fill="#34d399"/>
+  <text x="160" y="103.2" text-anchor="middle" fill="#0f172a" font-size="9.5" font-weight="bold">Xylem</text>
+  <line x1="46" y1="140" x2="130" y2="125" stroke="#34d399" stroke-width="1"/>
+  <circle cx="130" cy="125" r="1.6" fill="#34d399"/>
+  <text x="6" y="144" fill="#34d399" font-size="10">Phloem</text>
+  <line x1="254" y1="48" x2="204.1" y2="72.4" stroke="#fbbf24" stroke-width="1"/>
+  <circle cx="204.1" cy="72.4" r="1.6" fill="#fbbf24"/>
+  <text x="258" y="51" fill="#fbbf24" font-size="10">Endodermis</text>
+  <line x1="254" y1="122" x2="226" y2="114" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="226" cy="114" r="1.6" fill="#e2e8f0"/>
+  <text x="258" y="126" fill="#e2e8f0" font-size="10">Cortex</text>
 </svg>`,
         },
       ],
       keyPoints: [
-        "Root: central xylem star, phloem between arms — resists tension from water uptake.",
+        "Root: central xylem star, phloem between arms — resists being pulled when wind moves the shoot.",
         "Stem: vascular bundles in a ring — xylem inner, phloem outer — resists bending.",
-        "Leaf vein: xylem upper surface, phloem lower surface.",
-        "The endodermis surrounds the vascular tissue in the root and controls water entry via the Casparian strip.",
-        "This arrangement is consistent across dicotyledonous plants; monocots differ but are not required at IGCSE.",
+        "Leaf vein: xylem on the upper side, phloem on the lower side.",
+        "Extension (beyond 4BI1): the endodermis surrounds the vascular tissue in the root and controls water entry via the Casparian strip.",
+        "This arrangement is typical of dicotyledonous plants; monocots differ but are not required at IGCSE.",
       ],
       thinkDeeper: "The Casparian strip is a band of waterproof suberin in the walls of endodermal cells. It forces water moving across the root into the cytoplasm of endodermal cells (symplast route), giving the plant control over which ions enter the xylem. Without it, any ion in the soil water could reach the xylem unchecked.",
     },
@@ -167,7 +140,7 @@ Phloem is composed of living **sieve tube elements** connected end-to-end throug
 - A **partially permeable** cell-surface membrane that allows osmosis and contains the carrier proteins for active transport
 
 **Water uptake — osmosis**
-Water enters root hair cells by osmosis because the cell sap has a lower water potential (higher solute concentration) than the dilute soil water. Water then moves across the root cortex from cell to cell by osmosis (symplast or apoplast pathways) down a water potential gradient into the xylem.
+Water enters root hair cells by osmosis because the cell sap has a lower water potential (higher solute concentration) than the dilute soil water. Water then moves across the root cortex from cell to cell by osmosis, down a water potential gradient, into the xylem. The names of the two routes below are extension (beyond 4BI1).
 
 - **Symplast pathway**: water moves through the cytoplasm and plasmodesmata (living connections between cells)
 - **Apoplast pathway**: water moves through cell walls without entering cells (faster, but blocked at the Casparian strip in the endodermis)
@@ -178,13 +151,13 @@ Mineral ions (e.g. nitrate, magnesium, potassium) are present in the soil in ver
 - Uses carrier proteins in the cell membrane
 - Can move ions against their concentration gradient
 
-**Evidence:** If a plant is deprived of oxygen (or treated with a respiratory inhibitor), mineral ion uptake slows dramatically, but water uptake is unaffected.`,
+**Evidence:** If a plant is deprived of oxygen (or treated with a respiratory inhibitor), mineral ion uptake slows dramatically, but water keeps entering by osmosis, at least at first, because osmosis needs no energy from respiration.`,
       keyPoints: [
         "Root hair cells have a large surface area and thin walls for efficient absorption.",
         "Water enters by osmosis — moving from high to low water potential (soil to root cell sap).",
         "Mineral ions are absorbed by active transport against their concentration gradient.",
-        "Active transport requires ATP from aerobic respiration; it stops in anaerobic conditions.",
-        "Water crosses the cortex via symplast (through cells) and apoplast (through cell walls) pathways.",
+        "Active transport requires ATP, mostly from aerobic respiration; it slows greatly when there is no oxygen.",
+        "Extension (beyond 4BI1): water crosses the cortex via symplast (through cells) and apoplast (through cell walls) pathways.",
       ],
       discovery: {
         problem: "A farmer floods their field for several days. The crop plants begin to look unhealthy — leaves turn yellow and growth stops even though there is plenty of water. The problem is not lack of water. What is missing, and why does flooding cause it?",
@@ -195,7 +168,7 @@ Mineral ions (e.g. nitrate, magnesium, potassium) are present in the soil in ver
 
     {
       heading: "Transpiration — Loss of Water Vapour",
-      body: `**Transpiration** is the loss of water vapour from the aerial parts of a plant, mainly through **stomata** in the leaves.
+      body: `**Transpiration** is the loss of water vapour from the aerial parts of a plant, mainly through **stomata** in the leaves. The 4BI1 specification words it as the evaporation of water from the surface of a plant.
 
 **The mechanism:**
 1. Water evaporates from the moist cell walls of mesophyll cells into the air spaces of the leaf
@@ -204,7 +177,7 @@ Mineral ions (e.g. nitrate, magnesium, potassium) are present in the soil in ver
 4. As mesophyll cells lose water, their water potential falls, and they draw in more water from the xylem by osmosis
 5. This creates tension that pulls the water column upward — the **transpiration stream**
 
-**Stomata** are pores bounded by pairs of **guard cells**. In the light, guard cells take up potassium ions (active transport), become more concentrated, and absorb water by osmosis — swelling and becoming turgid. Because the inner wall of each guard cell is thicker, the guard cells bend outward, opening the pore.
+**Stomata** are pores bounded by pairs of **guard cells**. In the light, guard cells take up potassium ions (active transport), become more concentrated, and absorb water by osmosis — swelling and becoming turgid. Because the inner wall of each guard cell is thicker, the guard cells bend outward, opening the pore. (The potassium detail is extension, beyond 4BI1.)
 
 Most water loss is through stomata; a small amount passes through the waxy cuticle (**cuticular transpiration**).
 
@@ -212,47 +185,74 @@ Most water loss is through stomata; a small amount passes through the waxy cutic
       diagrams: [
         {
           caption: "Water pathway from soil through root hair, across cortex, up xylem to leaf and out via stomata",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Diagram showing water pathway: soil arrow to root hair cell, across cortex, into xylem vessel, up stem, to leaf mesophyll, out through stoma as water vapour">
-  <rect width="320" height="200" fill="#0f172a"/>
-  <!-- soil region -->
-  <rect x="0" y="155" width="320" height="45" fill="#1a1205" rx="0"/>
-  <text x="10" y="185" fill="#b7bce0" font-size="8">Soil (dilute solution)</text>
-  <!-- root outline -->
-  <rect x="140" y="130" width="40" height="60" fill="#1e2d1a" stroke="#94a3b8" stroke-width="1" rx="4"/>
-  <!-- root hair cell -->
-  <ellipse cx="120" cy="170" rx="20" ry="10" fill="#172318" stroke="#34d399" stroke-width="1.5"/>
-  <text x="120" y="172" text-anchor="middle" fill="#34d399" font-size="7">Root hair</text>
-  <!-- arrow: soil to root hair -->
-  <line x1="85" y1="170" x2="100" y2="170" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arr)"/>
-  <text x="38" y="168" fill="#38bdf8" font-size="7">Osmosis</text>
-  <!-- arrow: root hair to cortex/xylem -->
-  <line x1="140" y1="170" x2="141" y2="170" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arr)"/>
-  <!-- xylem in root -->
-  <rect x="152" y="140" width="16" height="40" fill="#38bdf8" rx="2"/>
-  <text x="160" y="165" text-anchor="middle" fill="#0f172a" font-size="7">Xylem</text>
-  <!-- stem xylem column -->
-  <rect x="152" y="80" width="16" height="55" fill="#38bdf8" rx="0"/>
-  <text x="175" y="110" fill="#38bdf8" font-size="7">Stem xylem</text>
-  <!-- leaf outline -->
-  <ellipse cx="200" cy="55" rx="60" ry="28" fill="#1e2d1a" stroke="#94a3b8" stroke-width="1"/>
-  <text x="200" y="52" text-anchor="middle" fill="#b7bce0" font-size="8">Leaf mesophyll</text>
-  <!-- xylem in leaf midrib -->
-  <rect x="152" y="45" width="16" height="38" fill="#38bdf8" rx="0"/>
-  <!-- water vapour arrow out of stoma -->
-  <line x1="210" y1="28" x2="230" y2="10" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arr)"/>
-  <text x="232" y="9" fill="#94a3b8" font-size="8">H2O vapour</text>
-  <text x="232" y="18" fill="#94a3b8" font-size="7">(via stoma)</text>
-  <!-- upward arrow in xylem -->
-  <line x1="160" y1="130" x2="160" y2="90" stroke="#ffffff" stroke-width="1" marker-end="url(#arr)"/>
-  <!-- labels -->
-  <text x="175" y="140" fill="#b7bce0" font-size="7">Active transport</text>
-  <text x="175" y="148" fill="#b7bce0" font-size="7">of ions also here</text>
-  <!-- arrowhead marker -->
-  <defs>
-    <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
-      <path d="M0,0 L6,3 L0,6 Z" fill="#38bdf8"/>
-    </marker>
-  </defs>
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 214" role="img" aria-label="Pathway of water through a plant. 1: water enters a root hair cell from the soil by osmosis. 2: it crosses the root cortex from cell to cell by osmosis. 3: it is pulled up one unbroken xylem tube through the root, stem and leaf vein. 4: it evaporates from the walls of mesophyll cells into the air space. 5: water vapour diffuses out through a stoma on the lower side of the leaf. Mineral ions enter the root hair cell by active transport">
+  <rect width="320" height="214" fill="#0f172a"/>
+  <!-- soil -->
+  <rect x="0" y="142" width="320" height="72" fill="#2b1d0e"/>
+  <!-- root, stem and leaf outlines -->
+  <rect x="62" y="150" width="112" height="46" rx="5" fill="#16241a" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="142" y="92" width="26" height="58" fill="#16241a" stroke="#94a3b8" stroke-width="0.8"/>
+  <rect x="142" y="22" width="172" height="70" rx="5" fill="#16241a" stroke="#94a3b8" stroke-width="0.8"/>
+  <!-- root hair cell and cortex cells -->
+  <path d="M92,156 H66 V167 H36 Q28,172 36,177 H66 V190 H92 Z" fill="#14351f" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="95" y="156" width="21" height="34" rx="2" fill="#1e2d1a" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="119" y="156" width="21" height="34" rx="2" fill="#1e2d1a" stroke="#94a3b8" stroke-width="1"/>
+  <!-- one unbroken xylem tube: root, stem, leaf vein -->
+  <path d="M147,192 V40 H198 V54 H163 V192 Z" fill="#38bdf8"/>
+  <line x1="155" y1="186" x2="155" y2="67.6" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="155,62 158.4,67.9 151.6,67.9" fill="#0f172a"/>
+  <line x1="158" y1="47" x2="186.4" y2="47" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="192,47 186.1,50.4 186.1,43.6" fill="#0f172a"/>
+  <!-- leaf: mesophyll cells round an air space, stoma on the lower side -->
+  <ellipse cx="214" cy="44" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="238" cy="40" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="262" cy="44" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="286" cy="42" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="208" cy="70" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="280" cy="68" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="302" cy="64" rx="10.5" ry="9.5" fill="#14532d" stroke="#34d399" stroke-width="1"/>
+  <rect x="225" y="84" width="38" height="9.5" fill="#0f172a"/>
+  <ellipse cx="233" cy="88" rx="7" ry="5.5" fill="#15803d" stroke="#34d399" stroke-width="1"/>
+  <ellipse cx="255" cy="88" rx="7" ry="5.5" fill="#15803d" stroke="#34d399" stroke-width="1"/>
+  <line x1="239" y1="51" x2="241.9" y2="61.9" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="2.5,1.5"/>
+  <polygon points="243,66 239.4,62.4 244.3,61.1" fill="#e2e8f0"/>
+  <line x1="268" y1="69" x2="254.2" y2="70.5" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="2.5,1.5"/>
+  <polygon points="250,71 254.1,68 254.7,73" fill="#e2e8f0"/>
+  <line x1="244" y1="72" x2="244" y2="110.4" stroke="#e2e8f0" stroke-width="1.8" stroke-dasharray="3.5,2"/>
+  <polygon points="244,116 240.6,110.1 247.4,110.1" fill="#e2e8f0"/>
+  <!-- water into the root hair and across to the xylem -->
+  <line x1="8" y1="172" x2="23.4" y2="172" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="29,172 23.1,175.4 23.1,168.6" fill="#38bdf8"/>
+  <line x1="70" y1="172" x2="140.4" y2="172" stroke="#38bdf8" stroke-width="1.6"/>
+  <polygon points="146,172 140.1,175.4 140.1,168.6" fill="#38bdf8"/>
+  <!-- mineral ions -->
+  <line x1="34" y1="199" x2="43" y2="184.7" stroke="#fbbf24" stroke-width="1.6"/>
+  <polygon points="46,180 45.7,186.8 40,183.2" fill="#fbbf24"/>
+  <circle cx="52" cy="158" r="6" fill="#e2e8f0"/><text x="52" y="160.9" text-anchor="middle" fill="#0f172a" font-size="8" font-weight="bold">1</text>
+  <circle cx="107" cy="146" r="6" fill="#e2e8f0"/><text x="107" y="148.9" text-anchor="middle" fill="#0f172a" font-size="8" font-weight="bold">2</text>
+  <circle cx="177" cy="122" r="6" fill="#e2e8f0"/><text x="177" y="124.9" text-anchor="middle" fill="#0f172a" font-size="8" font-weight="bold">3</text>
+  <circle cx="256" cy="60" r="6" fill="#e2e8f0"/><text x="256" y="62.9" text-anchor="middle" fill="#0f172a" font-size="8" font-weight="bold">4</text>
+  <circle cx="257" cy="108" r="6" fill="#e2e8f0"/><text x="257" y="110.9" text-anchor="middle" fill="#0f172a" font-size="8" font-weight="bold">5</text>
+  <text x="6" y="152" fill="#e2e8f0" font-size="8.5">soil water</text>
+  <text x="6" y="208" fill="#fbbf24" font-size="8.5">mineral ions enter by active transport</text>
+  <text x="180" y="176" fill="#94a3b8" font-size="8.5">root</text>
+  <text x="173" y="138" fill="#94a3b8" font-size="8.5">stem</text>
+  <text x="228" y="16" text-anchor="middle" fill="#94a3b8" font-size="8.5">leaf (cut through)</text>
+  <text x="252" y="124" fill="#e2e8f0" font-size="8.5">water vapour</text>
+  <text x="6" y="14" fill="#e2e8f0" font-size="8.5" font-weight="bold">1</text>
+  <text x="15" y="14" fill="#e2e8f0" font-size="8.5">Water enters the root hair</text>
+  <text x="15" y="25.5" fill="#e2e8f0" font-size="8.5">cell by osmosis</text>
+  <text x="6" y="37" fill="#e2e8f0" font-size="8.5" font-weight="bold">2</text>
+  <text x="15" y="37" fill="#e2e8f0" font-size="8.5">It crosses the cortex, cell</text>
+  <text x="15" y="48.5" fill="#e2e8f0" font-size="8.5">to cell, by osmosis</text>
+  <text x="6" y="60" fill="#e2e8f0" font-size="8.5" font-weight="bold">3</text>
+  <text x="15" y="60" fill="#e2e8f0" font-size="8.5">It is pulled up the xylem</text>
+  <text x="6" y="71.5" fill="#e2e8f0" font-size="8.5" font-weight="bold">4</text>
+  <text x="15" y="71.5" fill="#e2e8f0" font-size="8.5">It evaporates from the walls</text>
+  <text x="15" y="83" fill="#e2e8f0" font-size="8.5">of mesophyll cells</text>
+  <text x="6" y="94.5" fill="#e2e8f0" font-size="8.5" font-weight="bold">5</text>
+  <text x="15" y="94.5" fill="#e2e8f0" font-size="8.5">Water vapour diffuses out</text>
+  <text x="15" y="106" fill="#e2e8f0" font-size="8.5">through a stoma</text>
 </svg>`,
         },
       ],
@@ -263,7 +263,7 @@ Most water loss is through stomata; a small amount passes through the waxy cutic
         "The transpiration stream is the continuous flow of water from roots to leaves driven by evaporation.",
         "Wilting occurs when transpiration rate exceeds water uptake; stomata close when guard cells become flaccid.",
       ],
-      thinkDeeper: "Transpiration is often described as an unavoidable cost of gas exchange: stomata must open for CO2 to enter for photosynthesis, but whenever they open, water vapour escapes. Plants with a thick waxy cuticle (xerophytes) and sunken, hairy or few stomata reduce this cost in dry environments.",
+      thinkDeeper: "Transpiration is often described as an unavoidable cost of gas exchange: stomata must open for CO2 to enter for photosynthesis, but whenever they open, water vapour escapes. Plants adapted to dry places (xerophytes) reduce this cost with a thick waxy cuticle, hairy leaves, and few or sunken stomata.",
       strategies: ["Cause-and-effect chain", "Identify the gradient"],
     },
 
@@ -272,7 +272,7 @@ Most water loss is through stomata; a small amount passes through the waxy cutic
       body: `Four main environmental factors alter how quickly water vapour is lost from leaves.
 
 **Temperature**
-Higher temperature → more kinetic energy → water evaporates faster from mesophyll cell walls → steeper water vapour concentration gradient across the stomata → faster diffusion out. Also, stomata tend to open more widely at higher temperatures.
+Higher temperature → more kinetic energy → water evaporates faster from mesophyll cell walls → steeper water vapour concentration gradient across the stomata → faster diffusion out. In an exam answer, explain temperature with evaporation and diffusion; opening the stomata is the effect to give for light.
 
 **Humidity (water vapour concentration of surrounding air)**
 Higher humidity → the concentration gradient between leaf interior and surrounding air is smaller → slower diffusion of water vapour → lower transpiration rate. In very humid air (near 100% RH) transpiration may effectively stop.
@@ -340,7 +340,7 @@ A shoot in still air moves the bubble 20 mm in 5 min. In a breeze it moves 50 mm
 
     {
       heading: "Transpiration vs Translocation — Don't Confuse Them",
-      body: `These two words sound alike and both involve transport in plants, but they describe completely different processes in different tissues. Examiners frequently set questions that test whether you can keep them apart.
+      body: `These two words sound alike and both involve transport in plants, but they describe completely different processes in different tissues. For plants, the 4BI1 specification does not use the words translocation, source or sink: it asks for the role of phloem in transporting sucrose and amino acids between the leaves and other parts of the plant. Many books do use them, so it helps to know what they mean.
 
 **Transpiration**
 - Loss of **water vapour** from the leaves; this pulls water (and dissolved mineral ions) up the plant in the **transpiration stream**
@@ -361,45 +361,43 @@ A quick test: if a question is about *water* moving *up* in *dead* tubes, it is 
 Note that the same plant carries out both at once: water travels up the xylem in the transpiration stream while sucrose travels through the neighbouring phloem in translocation.`,
       diagrams: [
         {
-          caption: "Side-by-side comparison: water up the xylem (transpiration) vs sucrose source-to-sink in the phloem (translocation)",
-          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Comparison diagram: xylem on the left carries water upward only; phloem on the right carries sucrose both up and down between source and sink">
+          caption: "Side-by-side comparison: water up the xylem (transpiration stream) vs sucrose source-to-sink in the phloem (translocation)",
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Two diagrams side by side. Left: the transpiration stream carries water and mineral ions one way only, up the dead xylem from the roots to the leaves. Right: translocation carries sucrose and amino acids in the living phloem from a source, the leaf, both up to a sink at the growing shoot tip and down to a sink in the root">
   <rect width="320" height="200" fill="#0f172a"/>
-  <!-- titles -->
-  <text x="85" y="18" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">Transpiration</text>
-  <text x="85" y="30" text-anchor="middle" fill="#94a3b8" font-size="8">water in xylem (up only)</text>
-  <text x="235" y="18" text-anchor="middle" fill="#34d399" font-size="11" font-weight="bold">Translocation</text>
-  <text x="235" y="30" text-anchor="middle" fill="#94a3b8" font-size="8">sucrose in phloem (both ways)</text>
-  <!-- divider -->
-  <line x1="160" y1="40" x2="160" y2="190" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
-  <!-- xylem column -->
-  <rect x="70" y="45" width="30" height="140" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" rx="3"/>
-  <text x="85" y="120" text-anchor="middle" fill="#38bdf8" font-size="9" transform="rotate(-90 85 120)">Xylem (dead)</text>
-  <!-- single upward arrow -->
-  <line x1="120" y1="180" x2="120" y2="55" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#up)"/>
-  <text x="128" y="115" fill="#38bdf8" font-size="8">water up</text>
-  <!-- phloem column -->
-  <rect x="220" y="45" width="30" height="140" fill="#1e293b" stroke="#34d399" stroke-width="1.5" rx="3"/>
-  <text x="235" y="120" text-anchor="middle" fill="#34d399" font-size="9" transform="rotate(-90 235 120)">Phloem (living)</text>
-  <!-- source/sink labels -->
-  <text x="270" y="52" fill="#34d399" font-size="8">Source (leaf)</text>
-  <text x="270" y="184" fill="#34d399" font-size="8">Sink (root)</text>
-  <!-- bidirectional arrows -->
-  <line x1="268" y1="60" x2="268" y2="120" stroke="#34d399" stroke-width="2" marker-end="url(#dn)"/>
-  <line x1="278" y1="175" x2="278" y2="115" stroke="#34d399" stroke-width="2" marker-end="url(#upg)"/>
-  <defs>
-    <marker id="up" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto"><path d="M0,7 L3.5,0 L7,7 Z" fill="#38bdf8"/></marker>
-    <marker id="dn" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto"><path d="M0,0 L3.5,7 L7,0 Z" fill="#34d399"/></marker>
-    <marker id="upg" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto"><path d="M0,7 L3.5,0 L7,7 Z" fill="#34d399"/></marker>
-  </defs>
+  <text x="80" y="17" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">Transpiration stream</text>
+  <text x="80" y="29" text-anchor="middle" fill="#94a3b8" font-size="8.5">water and mineral ions, in xylem</text>
+  <text x="240" y="17" text-anchor="middle" fill="#34d399" font-size="11" font-weight="bold">Translocation</text>
+  <text x="240" y="29" text-anchor="middle" fill="#94a3b8" font-size="8.5">sucrose and amino acids, in phloem</text>
+  <line x1="160" y1="40" x2="160" y2="192" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="34" y="42" width="28" height="148" rx="3" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="51.5" y="116" text-anchor="middle" fill="#38bdf8" font-size="9.5" transform="rotate(-90 51.5 116)">Xylem (dead cells)</text>
+  <line x1="82" y1="184" x2="82" y2="55" stroke="#38bdf8" stroke-width="2.5"/>
+  <polygon points="82,48 86.2,55.4 77.8,55.4" fill="#38bdf8"/>
+  <text x="92" y="56" fill="#e2e8f0" font-size="9">to the leaves</text>
+  <text x="92" y="119" fill="#38bdf8" font-size="9.5" font-weight="bold">up only</text>
+  <text x="92" y="186" fill="#e2e8f0" font-size="9">from the roots</text>
+  <rect x="184" y="42" width="28" height="148" rx="3" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="201.5" y="116" text-anchor="middle" fill="#34d399" font-size="9.5" transform="rotate(-90 201.5 116)">Phloem (living cells)</text>
+  <circle cx="232" cy="116" r="4" fill="#34d399"/>
+  <line x1="232" y1="108" x2="232" y2="55" stroke="#34d399" stroke-width="2.5"/>
+  <polygon points="232,48 236.2,55.4 227.8,55.4" fill="#34d399"/>
+  <line x1="232" y1="124" x2="232" y2="177" stroke="#34d399" stroke-width="2.5"/>
+  <polygon points="232,184 227.8,176.6 236.2,176.6" fill="#34d399"/>
+  <text x="243" y="54" fill="#e2e8f0" font-size="9">Sink: growing</text>
+  <text x="243" y="65" fill="#e2e8f0" font-size="9">shoot tip</text>
+  <text x="243" y="119" fill="#e2e8f0" font-size="9" font-weight="bold">Source: leaf</text>
+  <text x="243" y="84" fill="#34d399" font-size="9.5" font-weight="bold">up</text>
+  <text x="243" y="154" fill="#34d399" font-size="9.5" font-weight="bold">and down</text>
+  <text x="243" y="186" fill="#e2e8f0" font-size="9">Sink: root</text>
 </svg>`,
         },
       ],
       keyPoints: [
-        "Transpiration moves water UP the xylem (dead tubes); translocation moves sucrose and amino acids in the phloem (living tubes) BOTH ways.",
+        "The transpiration stream moves water UP the xylem (dead tubes); translocation moves sucrose and amino acids in the phloem (living tubes) BOTH ways.",
         "Transpiration is passive (driven by evaporation); translocation requires energy (ATP) for active loading.",
         "Translocation goes from source (where made/stored) to sink (where used/stored).",
         "Both happen at the same time in the same vascular bundle.",
-        "Keyword cue: water + up + dead = transpiration; sugar + either way + living = translocation.",
+        "Keyword cue: water + up + dead = transpiration stream; sugar + either way + living = translocation.",
       ],
       discovery: {
         problem: "A ring of bark (which contains the phloem but not the xylem) is cut away all the way around a tree trunk — a practice called 'ring-barking'. The leaves above the ring stay healthy and green for weeks, but the tissue just above the ring swells while the roots below eventually starve and the tree dies. Which transport system was cut, and why do the leaves survive but the roots die?",
@@ -416,14 +414,14 @@ Note that the same plant carries out both at once: water travels up the xylem in
       "In a dicot stem, xylem is on the inner side of each vascular bundle; phloem is on the outer side.",
       "In a dicot root, xylem forms a central star shape with phloem between the arms.",
       "Root hair cells absorb water by osmosis and mineral ions by active transport.",
-      "Active transport of mineral ions requires ATP from aerobic respiration — it stops in anaerobic conditions.",
+      "Active transport of mineral ions requires ATP, mostly from aerobic respiration — it slows greatly when there is no oxygen.",
       "Transpiration is the loss of water vapour from leaves mainly through stomata by evaporation and diffusion.",
       "Guard cells open stomata in light by active uptake of K⁺ ions → osmosis → turgid guard cells → pore opens.",
       "The four factors increasing transpiration rate are: higher temperature, lower humidity, higher wind speed, and higher light intensity.",
       "Wilting occurs when transpiration exceeds water uptake; guard cells become flaccid and stomata close.",
       "A potometer measures water uptake rate; the shoot must be connected airtight and cut underwater.",
       "Cohesion of water molecules allows tension from evaporating leaves to pull the water column up the xylem.",
-      "Transpiration (water, xylem, up only, passive) is different from translocation (sucrose and amino acids, phloem, both directions, requires energy).",
+      "The transpiration stream (water, xylem, up only, passive) is different from translocation (sucrose and amino acids, phloem, both directions, requires energy).",
       "Translocation moves organic solutes from a source (where made or stored) to a sink (where used or stored).",
       "Root hair cells are adapted by a long thin projection (large surface area), thin wall (short diffusion distance) and many mitochondria for active transport.",
     ],
@@ -440,7 +438,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
       { front: "In a dicot root cross-section, where is the xylem?", back: "In the centre, forming a star shape (2–6 arms); phloem is in the spaces between the arms." },
       { front: "What property of water allows the transpiration stream to work?", back: "Cohesion — hydrogen bonds hold water molecules together so tension from evaporating leaves is transmitted down the continuous water column." },
       { front: "What is translocation?", back: "The transport of dissolved organic solutes (sucrose and amino acids) through the phloem, from sources (e.g. leaves) to sinks (e.g. roots, growing tips, fruits)." },
-      { front: "Give three differences between transpiration and translocation.", back: "Transpiration: water (+ minerals), in xylem, upward only, passive. Translocation: sucrose and amino acids, in phloem, both directions, requires energy (ATP)." },
+      { front: "Give three differences between the transpiration stream and translocation.", back: "Transpiration stream: water (+ minerals), in xylem, upward only, passive. Translocation: sucrose and amino acids, in phloem, both directions, requires energy (ATP)." },
       { front: "List three adaptations of a root hair cell.", back: "Long thin projection giving a large surface area; thin cell wall/membrane for a short diffusion distance; many mitochondria to supply ATP for active transport of mineral ions (also: large vacuole, no waxy cuticle)." },
     ],
     keyTerms: [
@@ -573,13 +571,13 @@ Note that the same plant carries out both at once: water travels up the xylem in
         id: "bio-transport-plants-qa-q01",
         question: "Describe how water moves from the soil into the xylem of a root. In your answer include the process involved and the structures the water passes through. [5]",
         marks: 5,
-        modelAnswer: "Water enters root hair cells by osmosis. The cell sap of root hair cells has a lower water potential (higher solute concentration) than the dilute soil water, so water moves from the soil into the root hair cell down a water potential gradient through the partially permeable cell membrane. Water then moves across the root cortex, either from cell to cell by osmosis through the cytoplasm (symplast) or along the cell walls (apoplast), always moving towards cells with lower water potential. At the endodermis the Casparian strip (a band of waterproof suberin) blocks the apoplast pathway, forcing water into endodermal cells. Water then passes by osmosis into the xylem, which has the lowest water potential in the root due to the tension created by the transpiration stream.",
+        modelAnswer: "Water enters root hair cells by osmosis. The cell sap of root hair cells has a lower water potential (higher solute concentration) than the dilute soil water, so water moves from the soil into the root hair cell down a water potential gradient through the partially permeable cell membrane. Water then moves across the root cortex, either from cell to cell by osmosis through the cytoplasm (symplast) or along the cell walls (apoplast), always moving towards cells with lower water potential. Extension (beyond 4BI1): at the endodermis the Casparian strip (a band of waterproof suberin) blocks the apoplast pathway, forcing water into endodermal cells. Water then passes by osmosis into the xylem, which has the lowest water potential in the root due to the tension created by the transpiration stream.",
         markScheme: [
           "Water enters root hair cells by osmosis",
           "Root hair cell sap has lower water potential / higher solute concentration than soil water",
           "Water moves down a water potential gradient / from high to low water potential",
-          "Water crosses cortex cell by cell (symplast / apoplast pathway mentioned)",
-          "Casparian strip forces water into endodermal cells / blocks apoplast at endodermis",
+          "Water crosses the cortex from cell to cell (accept: along the cell walls)",
+          "Extension (beyond 4BI1): Casparian strip blocks the cell-wall route / forces water into endodermal cells. Any 5 of these 6 points earn full marks",
           "Water enters xylem (accept 'by osmosis into xylem')",
         ],
         commonError: "Students often say water moves by 'diffusion' rather than 'osmosis', or fail to mention the water potential gradient explicitly. Osmosis must be named.",
@@ -588,14 +586,14 @@ Note that the same plant carries out both at once: water travels up the xylem in
         hints: [
           "Start by naming the process by which water crosses a membrane.",
           "Describe the water potential difference between soil water and root hair cell sap.",
-          "Which structure in the root endodermis controls the apoplast pathway?",
+          "Extension (beyond 4BI1): which strip in the endodermis blocks the cell-wall route?",
           "End with how water gets from the cortex into the xylem vessels.",
         ],
         strategy: "Sequence the pathway step by step; name each process and structure.",
       },
       {
         id: "bio-transport-plants-qa-q02",
-        question: "A student investigates transpiration using a potometer. They record the distance moved by an air bubble in 5 minutes under four conditions: still air (15 mm), humid still air (5 mm), moving air/wind (38 mm), and bright light + still air (22 mm). The capillary tube radius is 0.6 mm.\n(a) Calculate the rate of water uptake in still air. Give your answer in mm³ min⁻¹. [2]\n(b) Explain why the rate was lowest in humid still air. [2]\n(c) Suggest one way the student could improve the reliability of this investigation. [1]",
+        question: "A student investigates transpiration using a potometer. They record the distance moved by an air bubble in 5 minutes under four conditions: still air (15 mm), humid still air (5 mm), moving air/wind (38 mm), and bright light + still air (22 mm). The capillary tube radius is 0.6 mm.\n(a) Calculate the rate of water uptake in still air. Give your answer in mm³ min⁻¹. [2]\n(b) Explain why the rate was lowest in humid still air. [2]\n(c) Suggest one way the student could improve this investigation. [1]",
         marks: 5,
         modelAnswer: "(a) Volume = π × r² × d = π × 0.6² × 15 = π × 0.36 × 15 = 16.96 mm³. Rate = 16.96 / 5 = 3.39 mm³ min⁻¹ (accept 3.4). (b) In humid air, the water vapour concentration of the surrounding air is high. This reduces (or eliminates) the concentration gradient of water vapour between the leaf interior and the outside air. Because diffusion rate depends on the concentration gradient, the rate of diffusion of water vapour out of stomata is reduced, so the rate of transpiration (and thus water uptake) decreases. (c) Any one of: repeat each condition and calculate a mean; use a thermometer to ensure temperature is constant between conditions; allow the shoot to equilibrate for 5 minutes before recording each condition.",
         markScheme: [
@@ -719,7 +717,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             guideRef: "Position of Vascular Tissue in Root, Stem and Leaf",
             difficulty: "core",
             hints: [
-              "Think about what force acts on a root (being pulled by soil) — which position would be strongest?",
+              "Think about what force acts on a root (it is pulled when wind moves the shoot) — which position would be strongest?",
               "The word 'central' is the key: xylem is in the centre of a root."
             ]
           },
@@ -787,7 +785,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             guideRef: "Xylem and Phloem — Structure and Function",
             difficulty: "core",
             hints: [
-              "Sieve tube elements cannot generate their own ATP — which cell assists them?",
+              "Sieve tube elements have no nucleus and few organelles, so they make little ATP — which cell assists them?",
               "Loading sucrose against a concentration gradient requires energy."
             ]
           },
@@ -801,7 +799,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "Cortex"
             ],
             answerIndex: 1,
-            explanation: "In a dicot stem vascular bundle, phloem lies on the outer side (towards the cortex) and xylem on the inner side. This arrangement is consistent across all dicot stems.",
+            explanation: "In a dicot stem vascular bundle, phloem lies on the outer side (towards the cortex) and xylem on the inner side. This is the usual arrangement in dicot stems.",
             guideRef: "Position of Vascular Tissue in Root, Stem and Leaf",
             difficulty: "core",
             hints: [
@@ -944,12 +942,12 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "They have fewer mitochondria than other cells"
             ],
             answerIndex: 0,
-            explanation: "Root hair cells are underground and receive no light. They have no chloroplasts and therefore cannot photosynthesise. They obtain glucose from the phloem and respire it to produce ATP for active transport of ions.",
+            explanation: "Root hair cells are underground and receive no light. They have no chloroplasts and therefore cannot photosynthesise. They receive sucrose from the phloem, convert it to glucose and respire that to release ATP for active transport of ions.",
             guideRef: "Root Hair Cells and Water and Ion Uptake",
             difficulty: "core",
             hints: [
               "Chloroplasts are for photosynthesis. Roots are underground — why would they not need them?",
-              "Energy for active transport comes from respiration of glucose delivered by phloem."
+              "Energy for active transport comes from respiring sugar, which the phloem delivers as sucrose."
             ]
           },
           {
@@ -1019,7 +1017,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "The evaporation of water from the surface of the soil"
             ],
             answerIndex: 1,
-            explanation: "Transpiration is the evaporation and diffusion of water vapour from plant surfaces, predominantly through the stomata in leaves.",
+            explanation: "Transpiration is the evaporation of water from the surfaces of a plant, followed by diffusion of the water vapour out, mostly through the stomata in leaves.",
             guideRef: "Transpiration — Loss of Water Vapour",
             difficulty: "warmup"
           },
@@ -1057,7 +1055,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
           },
           {
             id: "bio-transport-plants-bm3-04",
-            question: "Guard cells become turgid in the light. Which substance accumulates in guard cells in the light and lowers their water potential?",
+            question: "Extension (beyond 4BI1): Guard cells become turgid in the light. Which substance accumulates in guard cells in the light and lowers their water potential?",
             options: [
               "Insoluble starch (stored in granules)",
               "Cellulose (built into cell walls)",
@@ -1371,8 +1369,8 @@ Note that the same plant carries out both at once: water travels up the xylem in
             marks: 2,
             modelAnswer: "Xylem vessels are dead at maturity whereas phloem sieve tubes are living. Xylem vessel walls are lignified (waterproof) whereas phloem sieve tube walls are not lignified. Xylem vessels have no end walls (forming a continuous tube) whereas phloem sieve tubes have perforated sieve plates at their ends.",
             markScheme: [
-              "One mark for each correct structural difference, up to 2 marks.",
-              "Accept: xylem dead / phloem living; xylem lignified / phloem not lignified; xylem no end walls / phloem has sieve plates; xylem no cytoplasm / phloem has cytoplasm."
+              "First structural difference (accept: xylem dead, phloem living / xylem lignified, phloem not lignified / xylem no end walls, phloem sieve plates / xylem no cytoplasm, phloem cytoplasm) — 1 mark.",
+              "A second structural difference, not the first one again (accept: xylem dead, phloem living / xylem lignified, phloem not lignified / xylem no end walls, phloem sieve plates / xylem no cytoplasm, phloem cytoplasm) — 1 mark."
             ],
             commonError: "Confusing the direction or substance transported rather than describing structural features.",
             guideRef: "Xylem and Phloem — Structure and Function",
@@ -1423,7 +1421,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             modelAnswer: "Root hair cells have a long, thin extension that projects into spaces between soil particles, greatly increasing the surface area of the cell in contact with soil water. This large surface area allows a faster rate of osmosis into the cell. The cell sap has a lower water potential than the soil water (because mineral ions have been actively absorbed), so water enters by osmosis down the water potential gradient.",
             markScheme: [
               "Long thin extension / large surface area — 1 mark.",
-              "Large surface area increases rate of osmosis / absorption — 1 mark.",
+              "Large surface area increases rate of osmosis / absorption (accept: thin cell wall gives a short distance for osmosis) — 1 mark.",
               "Lower water potential in cell than soil, so water enters by osmosis — 1 mark."
             ],
             commonError: "Stating that water enters by active transport rather than osmosis.",
@@ -1556,8 +1554,8 @@ Note that the same plant carries out both at once: water travels up the xylem in
             marks: 2,
             modelAnswer: "Transpiration is the loss of water vapour from a plant, mainly through the stomata in the leaves. It involves evaporation of water from the surfaces of mesophyll cells into the air spaces, followed by diffusion of water vapour out through open stomata.",
             markScheme: [
-              "Loss of water vapour from the plant — 1 mark.",
-              "Mainly through stomata — 1 mark."
+              "Evaporation of water / loss of water vapour — 1 mark.",
+              "From the surface of the plant / from the leaves / mainly through stomata — 1 mark."
             ],
             commonError: "Describing transpiration as simply 'sweating' or as the transport of water through xylem (which is the transpiration stream, not transpiration itself).",
             guideRef: "Transpiration — Loss of Water Vapour",
@@ -1569,12 +1567,12 @@ Note that the same plant carries out both at once: water travels up the xylem in
             marks: 4,
             modelAnswer: "In bright light, guard cells actively take up potassium ions (using ATP). This lowers the water potential of the guard cells. Water enters by osmosis from surrounding cells. Guard cells become turgid. Because their inner walls are thicker than their outer walls, they bow outward when turgid, opening the stomatal pore. In darkness, the process reverses: potassium ions leave the guard cells, water potential rises, water leaves by osmosis, guard cells become flaccid, and the pore closes.",
             markScheme: [
-              "Light causes active uptake of potassium ions into guard cells — 1 mark.",
+              "In light, guard cells take in potassium ions / become more concentrated (naming potassium is not needed for 4BI1) — 1 mark.",
               "Lower water potential, water enters by osmosis — 1 mark.",
               "Guard cells become turgid, bow apart — 1 mark.",
               "In dark, reverse: flaccid, pore closes — 1 mark."
             ],
-            commonError: "Saying guard cells become turgid by active transport of water, or not mentioning the starch-sucrose conversion.",
+            commonError: "Saying guard cells become turgid by active transport of water (water only enters by osmosis), or leaving out what happens in the dark.",
             guideRef: "Transpiration — Loss of Water Vapour",
             difficulty: "core",
             hints: [
@@ -1589,7 +1587,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             modelAnswer: "In the dark, guard cells do not actively take up potassium ions. The water potential of guard cells does not fall, so water does not enter by osmosis. Guard cells remain flaccid and stomata are closed. With stomata closed, water vapour cannot diffuse out of the leaf, so transpiration rate is very low. In bright light, stomata open and allow water vapour to escape freely.",
             markScheme: [
               "In dark, stomata closed — 1 mark.",
-              "Because guard cells flaccid (no potassium ion uptake) — 1 mark.",
+              "Because guard cells are flaccid (accept: a sunny windowsill is also warmer, so water evaporates faster) — 1 mark.",
               "Water vapour cannot diffuse out through closed stomata — 1 mark."
             ],
             commonError: "Only stating 'stomata close in the dark' without explaining the mechanism.",
@@ -1657,11 +1655,11 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-07",
             question: "Describe an experiment you could carry out to show that most water is lost through the lower surface of a leaf. Include the method, expected result and conclusion.",
             marks: 4,
-            modelAnswer: "Method: Take two similar leaves. Cover the lower surface of leaf A with petroleum jelly. Cover the upper surface of leaf B with petroleum jelly. Hang both detached leaves side by side in the same conditions. Measure transpiration using cobalt chloride paper placed on each surface, or weigh leaves at intervals. Expected result: Leaf A (lower surface covered) loses much less water than leaf B (upper surface covered). Conclusion: Most water is lost from the lower surface, where stomata are more abundant.",
+            modelAnswer: "Method: Take two similar leaves. Cover the lower surface of leaf A with petroleum jelly. Cover the upper surface of leaf B with petroleum jelly. Hang both detached leaves side by side in the same conditions. Weigh each leaf at the start and again at intervals. (Another valid method: leave a leaf uncoated, use forceps to fix dry blue cobalt chloride paper to both surfaces, and time how long each piece takes to turn pink.) Expected result: Leaf A (lower surface covered) loses much less water than leaf B (upper surface covered). Conclusion: Most water is lost from the lower surface, where stomata are more abundant.",
             markScheme: [
-              "Apply petroleum jelly to one surface — 1 mark.",
+              "Cover one surface with petroleum jelly (accept: fix dry blue cobalt chloride paper to each surface) — 1 mark.",
               "Use a control or compare upper vs lower — 1 mark.",
-              "Measure water loss (cobalt chloride paper / mass loss) — 1 mark.",
+              "Measure water loss (mass loss / time for cobalt chloride paper to turn pink) — 1 mark.",
               "Correct result and conclusion — 1 mark."
             ],
             commonError: "Not including a control or not stating how water loss is measured.",
@@ -1694,10 +1692,10 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq2-09",
             question: "State two ways in which the internal structure of a leaf is adapted to maximise gas exchange.",
             marks: 2,
-            modelAnswer: "Leaves have large internal air spaces in the spongy mesophyll layer, providing a large surface area for gas exchange. They also have thin mesophyll cells, reducing the diffusion distance for gases between the air spaces and the cells.",
+            modelAnswer: "Leaves have large internal air spaces in the spongy mesophyll layer, providing a large surface area for gas exchange. The mesophyll cells also have thin, moist walls, giving gases a short diffusion distance between the air spaces and the cells.",
             markScheme: [
               "Large air spaces (spongy mesophyll) — increases surface area — 1 mark.",
-              "Thin cells / short diffusion distance — 1 mark."
+              "Thin leaf / thin, moist cell walls — short diffusion distance — 1 mark."
             ],
             commonError: "Describing stomata (an external feature) instead of internal structural adaptations.",
             guideRef: "Transpiration — Loss of Water Vapour",
@@ -1710,7 +1708,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             modelAnswer: "Initially (in the dark overnight), stomata are closed and transpiration rate is very low. When moved into bright light, guard cells begin actively taking up potassium ions. This lowers the water potential of guard cells. Water enters by osmosis, guard cells become turgid, and stomata open. As stomata open progressively over the first two hours, water vapour can now diffuse out of the leaf, and transpiration rate increases until stomata are fully open.",
             markScheme: [
               "Initially stomata closed — low transpiration — 1 mark.",
-              "Light causes active uptake of potassium ions by guard cells — 1 mark.",
+              "In light, guard cells take in potassium ions / become more concentrated (naming potassium is not needed for 4BI1) — 1 mark.",
               "Osmosis causes guard cells to become turgid / stomata open — 1 mark.",
               "Transpiration rate increases as stomata open — 1 mark."
             ],
@@ -1750,11 +1748,11 @@ Note that the same plant carries out both at once: water travels up the xylem in
             marks: 3,
             modelAnswer: "Higher temperature provides more kinetic energy to water molecules, increasing the rate of evaporation from mesophyll cell walls into the air spaces inside the leaf. The concentration of water vapour in the air spaces increases, steepening the concentration gradient between the inside and outside of the leaf. Water vapour therefore diffuses out through open stomata more rapidly.",
             markScheme: [
-              "More kinetic energy — faster evaporation — 1 mark.",
-              "Greater water vapour concentration inside leaf — 1 mark.",
-              "Steeper gradient — faster diffusion out — 1 mark."
+              "Water molecules have more kinetic energy — 1 mark.",
+              "Faster evaporation from mesophyll cell walls / more water vapour inside leaf — 1 mark.",
+              "Faster diffusion of water vapour out of the leaf (steeper gradient / faster-moving molecules) — 1 mark."
             ],
-            commonError: "Saying temperature opens stomata (temperature has minimal direct effect on stomatal aperture; it is light that primarily triggers opening).",
+            commonError: "Explaining temperature by saying it opens the stomata. That is the explanation for light; for temperature, give faster evaporation and faster diffusion.",
             guideRef: "Factors Affecting the Rate of Transpiration",
             difficulty: "core",
             hints: [
@@ -1815,7 +1813,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             difficulty: "core",
             hints: [
               "Rate = distance / time. Check your units.",
-              "Higher rate means the bubble moves faster, not that it travels further in the same time."
+              "The bubble covers the same 30 mm each time, so the condition that takes less time has the higher rate."
             ]
           },
           {
@@ -1838,7 +1836,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
           },
           {
             id: "bio-transport-plants-bq3-07",
-            question: "A student wants to find the effect of leaf area on transpiration rate using a potometer. Describe how she should make this a fair test.",
+            question: "A student wants to find the effect of leaf area on transpiration rate using a potometer. Describe how she should set up this investigation as a fair test, and what she should record.",
             marks: 3,
             modelAnswer: "She should use shoots with different total leaf areas (the independent variable) but keep all other variables constant: same species, same light intensity, temperature, humidity and wind speed. She should measure the rate of bubble movement for each shoot. To vary leaf area, she could remove leaves (or use different sized shoots) while keeping all other conditions identical.",
             markScheme: [
@@ -1879,7 +1877,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             modelAnswer: "At night, there is no light for photosynthesis. Guard cells do not actively take up potassium ions, so their water potential does not decrease. Water does not enter guard cells by osmosis, they remain flaccid, and stomata close. With stomata closed, the main route for water vapour diffusion out of the leaf is blocked. Even if it is warm and evaporation from mesophyll cell walls continues, water vapour cannot escape, so transpiration rate is very low.",
             markScheme: [
               "No light — stomata close — 1 mark.",
-              "Mechanism: no potassium ion uptake, guard cells flaccid — 1 mark.",
+              "Mechanism: guard cells lose water / become flaccid (naming potassium is not needed for 4BI1) — 1 mark.",
               "Closed stomata block water vapour from escaping — 1 mark."
             ],
             commonError: "Saying temperature drops at night without addressing the stomatal mechanism.",
@@ -1923,7 +1921,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
               "Transpiration stream: xylem, water and minerals, upward — 1 mark.",
               "Translocation: phloem, sucrose/organic solutes, any direction — 1 mark.",
               "Transpiration driven by evaporation; translocation driven by active loading — 1 mark.",
-              "Xylem dead / phloem living — 1 mark."
+              "Xylem dead / phloem living (accept a similarity: both carry dissolved substances through the plant in vascular tissue) — 1 mark."
             ],
             commonError: "Saying translocation is in xylem or that it only moves upward.",
             guideRef: "Xylem and Phloem — Structure and Function",
@@ -1935,16 +1933,16 @@ Note that the same plant carries out both at once: water travels up the xylem in
           },
           {
             id: "bio-transport-plants-bq4-02",
-            question: "Describe three adaptations of xerophytes that reduce water loss, and for each one explain how it reduces transpiration.",
+            question: "Extension (beyond 4BI1): Describe three adaptations of xerophytes that reduce water loss, and for each one explain how it reduces transpiration.",
             marks: 6,
-            modelAnswer: "1. Thick waxy cuticle: reduces cuticular transpiration by forming an impermeable layer over the leaf surface. 2. Sunken stomata or stomata in pits: creates a humid microclimate around the stomatal pore, reducing the concentration gradient between inside and outside the leaf, so water vapour diffuses out more slowly. 3. Rolled leaves (or reduced leaf area / leaves modified to spines): reduces the total surface area exposed to the atmosphere, reducing overall evaporation. Other valid adaptations: hairs on leaf surface (trap moist air), opening stomata only at night (avoid peak evaporation times during the day).",
+            modelAnswer: "1. Thick waxy cuticle: reduces cuticular transpiration by forming an impermeable layer over the leaf surface. 2. Sunken stomata or stomata in pits: creates a humid microclimate around the stomatal pore, reducing the concentration gradient between inside and outside the leaf, so water vapour diffuses out more slowly. 3. Rolled leaves (or reduced leaf area / leaves modified to spines): reduces the total surface area exposed to the atmosphere, reducing overall evaporation; a rolled leaf also traps humid air inside. Other valid adaptations: hairs on leaf surface (trap moist air), opening stomata only at night (avoid peak evaporation times during the day).",
             markScheme: [
               "Adaptation 1: thick waxy cuticle",
               "Explanation 1: forms an impermeable layer / reduces cuticular transpiration",
               "Adaptation 2: sunken stomata / stomata in pits / leaf hairs",
               "Explanation 2: creates a humid microclimate / reduces concentration gradient / slows diffusion of water vapour",
               "Adaptation 3: rolled leaves / reduced leaf area / spines",
-              "Explanation 3: reduces exposed surface area / reduces overall evaporation",
+              "Explanation 3: reduces exposed surface area / rolled leaf traps humid air inside / reduces overall evaporation",
             ],
             commonError: "Listing adaptations without explaining the mechanism by which each one reduces water loss.",
             guideRef: "Factors Affecting the Rate of Transpiration",
@@ -1981,7 +1979,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             markScheme: [
               "Tracer found in leaves / shoots — 1 mark.",
               "Xylem transports upward toward leaves — 1 mark.",
-              "Xylem transport is unidirectional (driven by transpiration) — 1 mark."
+              "Carried by the transpiration stream / pulled up by evaporation from the leaves — 1 mark."
             ],
             commonError: "Saying the tracer would be found everywhere in the plant equally.",
             guideRef: "Xylem and Phloem — Structure and Function",
@@ -2050,7 +2048,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
           },
           {
             id: "bio-transport-plants-bq4-08",
-            question: "Explain how the adaptations of halophytes (salt-tolerant plants) differ from those of xerophytes. What common challenge do they face?",
+            question: "Extension (beyond 4BI1): Explain how the adaptations of halophytes (salt-tolerant plants) differ from those of xerophytes. What common challenge do they face?",
             marks: 3,
             modelAnswer: "Both halophytes and xerophytes face a problem with water uptake due to a low water potential in their environment (salty soil for halophytes, dry soil for xerophytes). Both must therefore also minimise water loss. Halophytes are adapted to exclude or excrete excess salt (e.g. salt glands in the leaves) and have tissues that can tolerate high ion concentrations. Xerophytes focus on reducing water loss through thick cuticles, sunken stomata, and reduced leaf area. The common challenge is maintaining a water potential gradient to absorb water from a concentrated (low water potential) external solution.",
             markScheme: [
@@ -2073,7 +2071,7 @@ Note that the same plant carries out both at once: water travels up the xylem in
             modelAnswer: "The claim is incorrect. Phloem transports dissolved organic solutes (mainly sucrose) from sources to sinks. Sources are regions of net production (usually leaves) and sinks are regions of net use or storage (roots, growing fruits, developing seeds, root tips). Sucrose can move upward from leaves to growing shoot tips or developing fruits, as well as downward to roots. Therefore phloem transport is bidirectional — from any source to any sink, which may be above or below the source.",
             markScheme: [
               "Claim is incorrect — 1 mark.",
-              "Phloem transports from source to sink — 1 mark.",
+              "Phloem carries sucrose from where it is made or stored (source) to where it is needed (sink) — 1 mark.",
               "Sinks can be above or below leaves (shoot tips and roots) so transport is bidirectional — 1 mark."
             ],
             commonError: "Agreeing with the claim and saying phloem is unidirectional like xylem.",
@@ -2088,19 +2086,19 @@ Note that the same plant carries out both at once: water travels up the xylem in
             id: "bio-transport-plants-bq4-10",
             question: "Stomata open in response to light to allow photosynthesis, but this also causes water loss. Explain how a plant balances the need for photosynthesis against the need to conserve water.",
             marks: 4,
-            modelAnswer: "Plants regulate stomatal opening to balance gas exchange with water conservation. In bright light, stomata open to allow CO2 in for photosynthesis; this inevitably allows water vapour to escape. When water stress occurs (the plant begins to lose more water than it gains), the hormone abscisic acid (ABA) is released, causing guard cells to lose water and stomata to close, reducing transpiration. Additionally, stomata close in darkness (when CO2 is not needed for photosynthesis) and in extreme heat, further limiting water loss. Xerophytic plants have evolved additional anatomical features (sunken stomata, cuticles) to tip this balance further toward water conservation.",
+            modelAnswer: "Plants regulate stomatal opening to balance gas exchange with water conservation. In bright light, stomata open to allow CO2 in for photosynthesis; this inevitably allows water vapour to escape. When water stress occurs (the plant begins to lose more water than it gains), guard cells lose water and become flaccid, so the stomata close, reducing transpiration. (Extension, beyond 4BI1: the hormone abscisic acid, ABA, triggers this.) Additionally, stomata close in darkness (when CO2 is not needed for photosynthesis), further limiting water loss. Xerophytic plants have evolved additional anatomical features (sunken stomata, cuticles) to tip this balance further toward water conservation.",
             markScheme: [
               "Open stomata needed for CO2 / photosynthesis, but causes water loss — 1 mark.",
-              "ABA causes stomatal closure under water stress — 1 mark.",
+              "When water is short, guard cells become flaccid / stomata close (naming the hormone ABA is not needed for 4BI1) — 1 mark.",
               "Stomata close in dark / when photosynthesis not occurring — 1 mark.",
               "Balance: structural adaptations (cuticle, etc.) reduce loss without fully closing stomata — 1 mark."
             ],
-            commonError: "Not mentioning ABA or the water-stress response, giving only the light/dark cycle.",
+            commonError: "Giving only the light/dark cycle and leaving out that stomata also close when the plant is short of water.",
             guideRef: "Transpiration — Loss of Water Vapour",
             difficulty: "challenge",
             hints: [
               "The trade-off: open = CO2 in but water out. Closed = water stays but no photosynthesis.",
-              "ABA is the key hormone for drought response in plants — mention it for a high mark."
+              "What happens to the guard cells, and so to the stomata, when the plant is short of water?"
             ]
           }
         ]

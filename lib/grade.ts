@@ -72,8 +72,26 @@ const SUB_MAP: Record<string, string> = {
   "⁻": "-",
 };
 
+/** Numbers typed different ways compare equal: "63 000", "63,000", "6.3 × 10^4" and "6.3e4" all become 63000. */
+function canonicalNumbers(s: string): string {
+  const plain = (whole: string, a: string, b: string) => {
+    const v = Number(a) * 10 ** Number(b);
+    return Number.isFinite(v) && v >= 1e-6 && v < 1e15 ? String(Number(v.toPrecision(12))) : whole;
+  };
+  return s
+    .replace(/(?<![\d.])\d{1,3}(?:[ ,\u00a0\u202f]\d{3})+(?!\d)/g, (m) => m.replace(/[ ,\u00a0\u202f]/g, ""))
+    .replace(/(\d+(?:\.\d+)?)\s*(?:×|x|\*)\s*10\s*\^\s*\(?([+-]?\d{1,2})\)?/gi, plain)
+    .replace(/(\d+(?:\.\d+)?)e([+-]?\d{1,2})\b/gi, plain);
+}
+
 function normalizeUnicode(s: string): string {
+  return canonicalNumbers(normalizeSymbols(s));
+}
+
+function normalizeSymbols(s: string): string {
   return (s ?? "")
+    .replace(/10([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (_, d: string) => `10^${[...d].map((c) => SUB_MAP[c]).join("")}`)
+    .replace(/10⁻([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (_, d: string) => `10^-${[...d].map((c) => SUB_MAP[c]).join("")}`)
     .replace(/⁻([¹²³⁴⁵⁶⁷⁸⁹])/g, (_, d: string) => `^-${SUB_MAP[d] ?? d}`)
     .replace(/[₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]/g, (ch) => SUB_MAP[ch] ?? ch)
     .replace(/Δ/g, "delta")
@@ -451,7 +469,7 @@ function stripRubricBoilerplate(point: string): { cleaned: string; extraAlts: st
   let s = normalizeUnicode(point);
 
   // Pull "(accept ...)" / "(allow ...)" / "(or ...)" / "(e.g. ...)" into extra alternatives
-  s = s.replace(/\(\s*(?:accept|allow|or|e\.g\.)\b[:\s]*([^)]*)\)/gi, (_, inner: string) => {
+  s = s.replace(/\(\s*(?:(?:accept|allow|or)\b|e\.g\.)[:\s]*([^)]*)\)/gi, (_, inner: string) => {
     if (inner && inner.trim()) {
       for (const piece of inner.split(/\s*\/\s*|\s+or\s+|,\s*/i)) {
         if (piece.trim()) extraAlts.push(piece.trim());
@@ -477,7 +495,7 @@ function stripRubricBoilerplate(point: string): { cleaned: string; extraAlts: st
     .replace(/\bup\s+to\s+\d+\s*marks?\.?/gi, " ")
     .replace(/\(\s*\d+\s*\)/g, " ")
     .replace(/^\s*\([a-d1-9ivx]+\)\s*/i, " ")
-    .replace(/\b(?:s\.f\.|d\.p\.|e\.g\.|i\.e\.)\b/gi, " ")
+    .replace(/\b(?:s\.f\.|d\.p\.|e\.g\.|i\.e\.)/gi, " ")
     .replace(
       /\((?:correctly[^)]*|in this order|both[^)]*|all[^)]*|must\s+match[^)]*|any\s+two[^)]*|one\s+mark[^)]*|start|at start|or equivalent|ora|owtte)\)/gi,
       " ",
@@ -547,6 +565,10 @@ const SYNONYM_MAP: Record<string, string[]> = {
   rectangular: ["rectangle"],
   fixed: ["constant"],
   biodegradable: ["decompose", "decomposes", "rot", "landfill"],
+  thymine: ["t"],
+  guanine: ["g"],
+  cytosine: ["c"],
+  uracil: ["u"],
 };
 
 function tokenMatchesAnswer(answerLower: string, answerWordSet: Set<string>, tok: string): boolean {
@@ -679,6 +701,8 @@ export function gradeAnswer(
   markScheme: string[],
   questionPrompt?: string,
   modelAnswer?: string,
+  /** Marks for the question. "Any two of these three" schemes list more points than marks. */
+  marks?: number,
 ): GradeResult {
   const cleanRaw = normalizeUnicode(answer).trim();
   const alphaCheck = cleanRaw
@@ -722,7 +746,8 @@ export function gradeAnswer(
     }
   }
 
-  const score = markScheme.length ? matched.length / markScheme.length : 0;
+  const outOf = marks && marks > 0 ? Math.min(marks, markScheme.length) : markScheme.length;
+  const score = outOf ? Math.min(1, matched.length / outOf) : 0;
   let verdict: GradeVerdict = "needs-work";
   if (score >= 0.75) verdict = "correct";
   else if (score >= 0.4) verdict = "partial";

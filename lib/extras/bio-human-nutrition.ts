@@ -19,8 +19,8 @@ export const extras: TopicExtras = {
     {
       title: "Emulsification of Fat with Washing-Up Liquid",
       materials: [
-        "Two small clear jars or glasses with lids (or cling film to cover)",
-        "Cooking oil (about 2 tablespoons per jar)",
+        "Two small clear jars with tight screw-top lids",
+        "Cooking oil (about 50 ml per jar)",
         "Water",
         "A drop of washing-up liquid (representing the emulsifying action of bile salts)",
         "Food colouring (optional, to make water visible)"
@@ -31,7 +31,7 @@ export const extras: TopicExtras = {
         "Label one jar 'control' and one jar 'bile model'.",
         "Seal both jars and shake each vigorously for 10 seconds.",
         "Set both jars down and observe for 30 seconds — the oil and water in both will separate, but note how quickly.",
-        "Now add one drop of washing-up liquid to the 'bile model' jar only, seal it, and shake again for 10 seconds.",
+        "Now add one drop of washing-up liquid to the 'bile model' jar only, seal both jars, and shake both again for 10 seconds.",
         "Compare the two jars. The bile-model jar should remain cloudy and milky for much longer as tiny oil droplets stay suspended."
       ],
       science:
@@ -48,7 +48,7 @@ export const extras: TopicExtras = {
         "A heatproof bowl of very hot water from a kettle",
         "A white tile or white plate",
         "Dropper or pipette",
-        "Small test tubes or shot glasses"
+        "Small heatproof test tubes (not glasses you drink from)"
       ],
       steps: [
         "Crush or mash each food sample slightly and place a small amount on separate areas of the white tile.",
@@ -61,7 +61,7 @@ export const extras: TopicExtras = {
       science:
         "Iodine tests for starch because iodine molecules slot into the helical coils of amylose (a component of starch), forming a blue-black complex. Benedict's test detects reducing sugars: glucose reduces the copper(II) ions in the blue Benedict's solution to copper(I) oxide, a brick-red precipitate. Foods with high starch content (potato, bread, pasta) will test positive for starch; ripe apple contains mostly fructose and glucose so will show a strong Benedict's result but little starch.",
       safety:
-        "Iodine will stain skin and fabrics. Use adult supervision when handling hot water. Do not allow boiling water to splash. Benedict's solution is a mild irritant — wash hands if contact occurs."
+        "Do not eat any food you have tested. Wear eye protection. Iodine will stain skin and fabrics. Use adult supervision when handling hot water. Do not allow boiling water to splash. Benedict's solution is a mild irritant — wash hands if contact occurs."
     }
   ]
 };

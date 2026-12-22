@@ -530,7 +530,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 1,
     explanation:
-      "An electric lamp radiates heat as well as light, which would warm the pondweed more at closer distances and confound the results. A transparent water tank acts as a heat shield — letting light pass through while absorbing heat so temperature stays constant. Thinking it filters out red and blue light would actually stop photosynthesis.",
+      "An electric lamp radiates heat as well as light, which would warm the pondweed more at closer distances and confound the results. A transparent water tank acts as a heat shield — letting light pass through while absorbing heat so temperature stays constant. If it did filter out red and blue light, photosynthesis would almost stop.",
     hints: [
       "Besides light, what else does a lamp emit when it is placed very close to a beaker?",
       "Which other limiting factor must be kept constant during a light-intensity test?",
@@ -1148,7 +1148,7 @@ const paper5: Paper<MCQ> = {
     {
       id: "bio-plant-nutrition-bm5-17",
       question:
-        "A crop of cereal plants grows to nearly normal height, but its older leaves turn uniformly yellow and overall grain yield falls. Which deficiency best fits these symptoms, and why does yield drop?",
+        "A crop of cereal plants grows to nearly normal height, but its older leaves turn yellow between the veins and overall grain yield falls. Which deficiency best fits these symptoms, and why does yield drop?",
       options: [
         "Magnesium deficiency; lack of chlorophyll reduces photosynthesis so less glucose is made for grain",
         "Nitrate deficiency; lack of cellulose stops xylem vessels from carrying water to the ears",
@@ -1157,7 +1157,7 @@ const paper5: Paper<MCQ> = {
       ],
       answerIndex: 0,
       explanation:
-        "Uniform yellowing starting in older leaves without severe stunting points to magnesium deficiency. Without Mg²⁺ the plant cannot make enough chlorophyll, lowering light absorption and photosynthesis so less glucose is produced to fill the grain. Nitrate deficiency would also cause marked stunting due to lack of protein synthesis.",
+        "Yellowing between the veins of the older leaves, without severe stunting, points to magnesium deficiency. Without Mg²⁺ the plant cannot make enough chlorophyll, lowering light absorption and photosynthesis so less glucose is produced to fill the grain. Nitrate deficiency would also cause marked stunting due to lack of protein synthesis.",
       hints: [
         "Notice the plants reached nearly normal height rather than being severely stunted.",
         "Which deficiency primarily causes chlorosis due to lack of chlorophyll?",
@@ -1195,7 +1195,7 @@ const paper5: Paper<MCQ> = {
         "Cooling the water freezes the chlorophyll inside the upper epidermis",
         "All carbon dioxide permanently disappeared from water above 40 °C",
         "At 30 °C light intensity becomes zero because the water turns opaque",
-        "Heating to 50 °C permanently denatured the active sites of photosynthetic enzymes",
+        "Heating to 50 °C permanently denatured the enzymes that control photosynthesis",
       ],
       answerIndex: 3,
       explanation:

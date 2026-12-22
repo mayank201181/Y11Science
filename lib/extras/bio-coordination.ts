@@ -4,13 +4,13 @@ export const extras: TopicExtras = {
   topicId: "bio-coordination",
 
   hook:
-    "The nerve impulse hurtling down your sciatic nerve right now travels at up to 120 metres per second — faster than a Formula 1 car — yet it is nothing more than a wave of charged ions sloshing in and out through protein pores in a membrane just 7 nanometres thick. Your entire sense of self, every memory and emotion, emerges from roughly 86 billion of these microscopic electrical events firing in concert.",
+    "The nerve impulse hurtling down your sciatic nerve right now travels at up to 120 metres per second — faster than a Formula 1 car — yet it is nothing more than a wave of charged ions sloshing in and out through protein pores in a membrane just 7 nanometres thick. Your entire sense of self, every memory and emotion, emerges from roughly 86 billion nerve cells passing signals like this one to each other.",
 
   didYouKnow: [
-    "The human brain contains approximately 86 billion neurons, each forming on average 7,000 synaptic connections — giving roughly 100 trillion synapses in total, more than the number of stars in 1,000 Milky Way galaxies.",
+    "The human brain contains approximately 86 billion neurones, each forming thousands of synaptic connections — giving roughly 100 trillion synapses in total, hundreds of times the number of stars in the Milky Way.",
     "Adrenaline (epinephrine) reaches its target organs within seconds of release because it travels in the bloodstream, yet its effects can last 20–30 minutes — far longer than a nerve signal that is over in milliseconds. This illustrates the speed-versus-duration trade-off between nervous and hormonal control.",
-    "Reflex arcs bypass the brain entirely: the signal travels from receptor to spinal cord to effector, which is why you pull your hand away from a hot object before you consciously feel pain. The pain signal arrives in the brain a fraction of a second later.",
-    "The myelin sheath around neurons — made by Schwann cells — acts like insulation on an electrical wire and increases conduction speed up to 100-fold. Multiple sclerosis is caused by the immune system attacking this myelin, slowing or blocking nerve signals.",
+    "Spinal reflex arcs do not wait for the brain: the signal travels from receptor to spinal cord to effector, which is why you pull your hand away from a hot object before you consciously feel pain. The pain signal arrives in the brain a fraction of a second later.",
+    "The myelin sheath around neurones acts like insulation on an electrical wire and increases conduction speed up to 100-fold. In multiple sclerosis the immune system attacks the myelin in the brain and spinal cord, slowing or blocking nerve signals.",
     "Insulin and glucagon are both secreted by the pancreas but have opposite effects: insulin lowers blood glucose and glucagon raises it. This push-pull antagonism is an example of negative feedback — the system constantly corrects itself to maintain a set point near 4–6 mmol/L.",
     "Plants coordinate their responses using hormones too: auxin made in a shoot tip moves away from light, causing cells on the shaded side to elongate more — bending the whole shoot towards the light source. This phototropism can be observed in just a few hours on a windowsill."
   ],
@@ -56,7 +56,7 @@ export const extras: TopicExtras = {
       science:
         "The pupil light reflex is a reflex arc: light hitting the retina (receptor) sends signals along the optic nerve to the brain stem (coordination centre), which sends signals along the oculomotor nerve (motor neurones) to the effectors, the circular and radial muscles of the iris. Circular muscles contract to constrict the pupil; radial muscles relax. The consensual response (both eyes reacting to light in one) occurs because nerve fibres from each eye cross to both sides of the brain stem. This reflex protects the retina from damage by bright light and is one of the first checks doctors perform when assessing brain function.",
       safety:
-        "Never shine the torch directly into the eye at close range. Keep the beam to the side of the face. This activity is entirely safe if light intensity is kept to normal torch levels."
+        "Never shine the torch directly into the eye at close range. Keep the beam to the side of the face. Use an ordinary torch for a second or two only, never a laser or a very bright torch."
     }
   ]
 };

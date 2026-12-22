@@ -24,7 +24,7 @@ export const physSpace: Topic = {
         "- The four **inner planets** (Mercury–Mars) are small, rocky and dense; the four **outer planets** (Jupiter–Neptune) are large, gaseous/icy and far less dense.\n" +
         "- **Distance from the Sun** increases, so the **orbital period (the planet's 'year') increases** and the **orbital speed decreases** (Neptune's year is ~165 Earth years; Mercury's is just 88 days).\n" +
         "- **Surface temperature generally falls** with distance, because the intensity of the Sun's radiation decreases (Venus is an exception — its thick atmosphere traps heat).\n\n" +
-        "**Moons** are natural satellites that orbit planets; Earth has one, while Jupiter and Saturn each have dozens. **Asteroids** are small rocky bodies, most in the asteroid belt. **Comets** are icy bodies ('dirty snowballs') with highly **elliptical (eccentric)** orbits that take them far beyond the planets, then swing in close to the Sun. When heated near the Sun, a comet releases gas and dust that form a bright **tail** — and the tail always points **away from the Sun** (pushed by radiation and the solar wind), so the comet's tail trails behind it on the way in but leads it on the way out. Because gravity is much stronger close to the Sun, a comet moves **fastest at perihelion** (nearest the Sun) and **slowest at aphelion** (farthest away).",
+        "**Moons** are natural satellites that orbit planets; Earth has one, while Jupiter has about 100 known moons and Saturn more than 280 (2026). **Asteroids** are small rocky bodies, most in the asteroid belt. **Comets** are icy bodies ('dirty snowballs') with highly **elliptical (eccentric)** orbits that take them far beyond the planets, then swing in close to the Sun. When heated near the Sun, a comet releases gas and dust that form a bright **tail** — and the tail always points **away from the Sun** (pushed by radiation and the solar wind), so the comet's tail trails behind it on the way in but leads it on the way out. Because gravity is much stronger close to the Sun, a comet moves **fastest at perihelion** (nearest the Sun) and **slowest at aphelion** (farthest away).",
       diagrams: [
         {
           caption: "The Solar System — planets in order from the Sun (not to scale)",
@@ -92,11 +92,11 @@ export const physSpace: Topic = {
         "The orbital speed of a satellite or planet can be calculated from its orbital radius *r* and orbital period *T*:\n\n" +
         "`v = 2πr / T`\n\n" +
         "where *v* is orbital speed (m/s), *r* is orbital radius (m), and *T* is the orbital period (s).\n\n" +
-        "**How radius and period are related:** planets farther from the Sun have larger orbits and — crucially — *slower* orbital speeds and *longer* periods. This is because the gravitational force decreases with distance (F ∝ 1/r²), so less centripetal force is needed and the planet moves more slowly. Kepler's Third Law states that T² ∝ r³ (not required for IGCSE, but the qualitative relationship is).\n\n" +
+        "**How radius and period are related:** planets farther from the Sun have larger orbits and — crucially — *slower* orbital speeds and *longer* periods. This is because the gravitational force decreases with distance (F ∝ 1/r²), so less centripetal force is available and the planet can only stay in orbit at a lower speed. Kepler's Third Law states that T² ∝ r³ (not required for IGCSE, but the qualitative relationship is).\n\n" +
         "**Worked example:** The Moon orbits Earth at a radius of 3.84 × 10⁸ m with a period of 27.3 days.\n" +
         "- Convert period: T = 27.3 × 24 × 3600 = 2.36 × 10⁶ s\n" +
         "- v = 2π × 3.84 × 10⁸ / 2.36 × 10⁶ = 1020 m/s (≈ 1.0 km/s)\n\n" +
-        "Artificial satellites in **low Earth orbit** (~300–500 km altitude) have periods of ~90 minutes. **Geostationary** satellites orbit at ~36 000 km and have a period of exactly 24 hours, so they remain above the same point on Earth.",
+        "Artificial satellites in **low Earth orbit** (~300–500 km altitude) have periods of ~90 minutes. **Geostationary** satellites orbit at an altitude of ~36 000 km and have a period of 24 hours (one turn of the Earth), so they remain above the same point on the equator.",
       diagrams: [
         {
           caption: "Centripetal force and orbital velocity — gravitational attraction acts toward the centre",
@@ -109,7 +109,7 @@ export const physSpace: Topic = {
             '<text x="160" y="104" text-anchor="middle" font-size="8" fill="#0f172a" font-family="sans-serif" font-weight="bold">Sun</text>' +
             // Planet position (top of orbit)
             '<circle cx="160" cy="30" r="7" fill="#38bdf8"/>' +
-            '<text x="178" y="33" font-size="8" fill="#b7bce0" font-family="sans-serif">Planet</text>' +
+            '<text x="160" y="18" text-anchor="middle" font-size="8" fill="#b7bce0" font-family="sans-serif">Planet</text>' +
             // Velocity arrow (tangential, rightward)
             '<line x1="167" y1="30" x2="215" y2="30" stroke="#34d399" stroke-width="2" marker-end="url(#arrowG)"/>' +
             '<text x="220" y="34" font-size="8" fill="#34d399" font-family="sans-serif">v</text>' +
@@ -122,8 +122,8 @@ export const physSpace: Topic = {
             '<marker id="arrowR" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#fb7185"/></marker>' +
             '</defs>' +
             // r label
-            '<line x1="160" y1="100" x2="160" y2="30" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>' +
-            '<text x="143" y="68" font-size="7.5" fill="#94a3b8" font-family="sans-serif">r</text>' +
+            '<line x1="146" y1="100" x2="90" y2="100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>' +
+            '<text x="118" y="95" text-anchor="middle" font-size="7.5" fill="#94a3b8" font-family="sans-serif">r</text><text x="118" y="108" text-anchor="middle" font-size="5.5" fill="#94a3b8" font-family="sans-serif">centre to centre</text>' +
             // Formula
             '<text x="10" y="185" font-size="8.5" fill="#a78bfa" font-family="sans-serif">v = 2&#x03C0;r / T</text>' +
             '</svg>',
@@ -140,7 +140,7 @@ export const physSpace: Topic = {
         problem:
           "Mars orbits the Sun at roughly 1.5 times Earth's orbital radius. Should Mars have a longer or shorter year than Earth, and should it move faster or slower? Try to predict before reading on.",
         idea:
-          "Mars has a longer year (~1.88 Earth years) and moves more slowly (~24 km/s vs Earth's ~30 km/s). A larger orbit means more distance to cover, and the weaker gravity at that radius provides less centripetal force — both effects slow the planet down and lengthen the period.",
+          "Mars has a longer year (~1.88 Earth years) and moves more slowly (~24 km/s vs Earth's ~30 km/s). A larger orbit means more distance to cover, and the weaker gravity at that radius provides less centripetal force — so the planet moves more slowly and has farther to go, and both effects lengthen the period.",
       },
       strategies: ["Use v = 2πr / T; always convert T to seconds first.", "Identify which body provides the centripetal force before calculating."],
       whyItWorks:
@@ -171,15 +171,15 @@ export const physSpace: Topic = {
     {
       heading: "The Life Cycle of a Star",
       body:
-        "All stars form from nebulae and end their lives in ways determined by their **initial mass**. The sequence for a **Sun-like star** and a **massive star** diverges after the red giant/red supergiant stage.\n\n" +
+        "All stars form from nebulae and end their lives in ways determined by their **initial mass**. The sequences for a **Sun-like star** and a **massive star** split after the main sequence: one becomes a red giant, the other a red supergiant.\n\n" +
         "**Nebula → Protostar:** A cloud of gas and dust (nebula) begins to contract under gravity. As material falls inward it heats up, forming a **protostar**. Fusion has not yet begun.\n\n" +
         "**Protostar → Main-sequence star:** When core temperature and pressure are sufficient to ignite hydrogen fusion, the star joins the **main sequence** — a long stable period (billions of years for Sun-like stars, millions for massive stars).\n\n" +
-        "**Main sequence → Red giant / Red supergiant:** When the hydrogen fuel in the core is exhausted, fusion stops. The core contracts and heats up, while the outer layers expand and cool, making the star enormous and red:\n" +
+        "**Main sequence → Red giant / Red supergiant:** When the hydrogen fuel in the core is exhausted, hydrogen fusion in the core stops. The core contracts and heats up, while the outer layers expand and cool, making the star enormous and red:\n" +
         "- Sun-like star → **red giant**\n" +
         "- Massive star → **red supergiant**\n\n" +
         "**End of a Sun-like star:** The red giant expels its outer layers as a **planetary nebula**, leaving a hot dense core — a **white dwarf** — which slowly cools over billions of years.\n\n" +
         "**End of a massive star:** The red supergiant undergoes a violent **supernova** explosion, which:\n" +
-        "- Disperses heavy elements (formed by fusion of heavier elements in the star) into space.\n" +
+        "- Disperses heavy elements (formed by fusing lighter elements inside the star, and in the explosion itself) into space.\n" +
         "- Leaves a **neutron star** (if the remnant core is up to ~3 solar masses) or a **black hole** (if the remnant core is more massive).",
       diagrams: [
         {
@@ -211,8 +211,8 @@ export const physSpace: Topic = {
             '<rect x="270" y="40" width="46" height="24" rx="4" fill="#1e293b" stroke="#fb7185" stroke-width="1.2"/>' +
             '<text x="293" y="55" text-anchor="middle" font-size="7" fill="#fb7185" font-family="sans-serif">Supernova</text>' +
             // Neutron star / black hole (below supernova)
-            '<text x="293" y="75" text-anchor="middle" font-size="6.5" fill="#94a3b8" font-family="sans-serif">Neutron star</text>' +
-            '<text x="293" y="85" text-anchor="middle" font-size="6.5" fill="#94a3b8" font-family="sans-serif">/ Black hole</text>' +
+            '<line x1="293" y1="64" x2="293" y2="77" stroke="#94a3b8" stroke-width="1" marker-end="url(#arr)"/><text x="293" y="85" text-anchor="middle" font-size="6.5" fill="#94a3b8" font-family="sans-serif">Neutron star</text>' +
+            '<text x="293" y="94" text-anchor="middle" font-size="6.5" fill="#94a3b8" font-family="sans-serif">or black hole</text>' +
             // Fork: lower path (Sun-like)
             '<line x1="190" y1="98" x2="200" y2="133" stroke="#94a3b8" stroke-width="1" marker-end="url(#arr)"/>' +
             // Red giant
@@ -225,8 +225,8 @@ export const physSpace: Topic = {
             '<text x="292" y="129" text-anchor="middle" font-size="7" fill="#e2e8f0" font-family="sans-serif">White</text>' +
             '<text x="292" y="139" text-anchor="middle" font-size="7" fill="#e2e8f0" font-family="sans-serif">Dwarf</text>' +
             // Labels on fork
-            '<text x="196" y="75" font-size="6.5" fill="#94a3b8" font-family="sans-serif">Massive</text>' +
-            '<text x="193" y="117" font-size="6.5" fill="#94a3b8" font-family="sans-serif">Sun-like</text>' +
+            '<text x="201" y="78" font-size="6.5" fill="#94a3b8" font-family="sans-serif">Massive</text>' +
+            '<text x="189" y="119" text-anchor="end" font-size="6.5" fill="#94a3b8" font-family="sans-serif">Sun-like</text>' +
             // Arrow marker
             '<defs><marker id="arr" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 L0,5 Z" fill="#94a3b8"/></marker></defs>' +
             '</svg>',
@@ -246,14 +246,14 @@ export const physSpace: Topic = {
           "The Sun's mass is about 2 × 10³⁰ kg, and ~10% is available for fusion in the core. At 4 × 10⁹ kg/s converted: time ≈ (0.1 × 2 × 10³⁰) / (4 × 10⁹) ≈ 5 × 10¹⁹ s ≈ 1600 billion years — if all of that hydrogen mass became energy. In fact only ~0.7% of the fused hydrogen mass becomes energy, so the real figure is about 0.007 × 5 × 10¹⁹ s ≈ 3.5 × 10¹⁷ s ≈ 10 billion years. The key insight: stars are enormously massive, so even a huge rate of consumption is sustainable for billions of years.",
       },
       thinkDeeper:
-        "Heavy elements such as iron, gold, and carbon are forged inside massive stars and scattered by supernovae. This means every atom of iron in your blood was made inside a star that exploded before our Solar System formed. How does this change your understanding of the connection between the life cycles of stars and life on Earth?",
+        "Heavy elements such as iron, oxygen and silicon are forged inside massive stars and scattered by supernovae. This means every atom of iron in your blood was made inside a star that exploded before our Solar System formed. How does this change your understanding of the connection between the life cycles of stars and life on Earth?",
     },
 
     {
       heading: "Galaxies and the Scale of the Universe",
       body:
-        "A **galaxy** is a collection of billions of stars (along with gas, dust, and dark matter) held together by gravity. Our own galaxy — the **Milky Way** — is a barred-spiral galaxy containing an estimated 200–400 billion stars. The Solar System is located about two-thirds of the way from the centre of the Milky Way.\n\n" +
-        "The Universe contains an estimated 2 trillion (2 × 10¹²) galaxies, each containing billions of stars. To express such vast distances astronomers use the **light-year (ly)**: the distance light travels in one year.\n\n" +
+        "A **galaxy** is a collection of billions of stars (along with gas, dust, and dark matter) held together by gravity. Our own galaxy — the **Milky Way** — is a barred-spiral galaxy containing an estimated 200–400 billion stars. The Solar System is about 26 000 light-years from the centre of the Milky Way, roughly halfway out to the edge.\n\n" +
+        "The Universe is a large collection of billions of galaxies, each containing billions of stars (estimates for the observable Universe run from about 200 billion to 2 trillion galaxies). To express such vast distances astronomers use the **light-year (ly)**: the distance light travels in one year.\n\n" +
         "`1 light-year ≈ 9.46 × 10¹⁵ m`\n\n" +
         "Key distances:\n" +
         "- Nearest star to the Sun (Proxima Centauri): ~4.2 ly\n" +
@@ -261,7 +261,7 @@ export const physSpace: Topic = {
         "- Distance to Andromeda Galaxy: ~2.5 million ly\n" +
         "- Diameter of the observable Universe: ~93 billion ly\n\n" +
         "The light-year is used rather than metres because the numbers in metres are too large to be useful. When we observe a galaxy 100 million light-years away, we are seeing it as it was 100 million years ago — we are looking back in time.\n\n" +
-        "**Where the value comes from:** light travels at c = 3.0 × 10⁸ m/s. In one year there are about 3.15 × 10⁷ s, so 1 ly = c × t = (3.0 × 10⁸) × (3.15 × 10⁷) ≈ 9.5 × 10¹⁵ m. The Sun is just one of hundreds of billions of stars in the Milky Way, which is itself just one of around two trillion galaxies — a sense of scale worth holding onto.",
+        "**Where the value comes from:** light travels at c = 3.0 × 10⁸ m/s. In one year there are about 3.15 × 10⁷ s, so 1 ly = c × t = (3.0 × 10⁸) × (3.15 × 10⁷) ≈ 9.5 × 10¹⁵ m. The Sun is just one of hundreds of billions of stars in the Milky Way, which is itself just one of billions of galaxies — a sense of scale worth holding onto.",
       diagrams: [
         {
           caption: "Scale of the Universe — from the Solar System to the observable Universe",
@@ -298,7 +298,7 @@ export const physSpace: Topic = {
         "A galaxy is a collection of billions of stars held together by gravity.",
         "The Milky Way is a barred-spiral galaxy containing ~200–400 billion stars.",
         "A light-year is the distance light travels in one year: ≈ 9.46 × 10¹⁵ m.",
-        "The observable Universe contains an estimated 2 trillion galaxies.",
+        "The Universe is a large collection of billions of galaxies (estimates run from about 200 billion to 2 trillion).",
         "Observing distant objects means looking back in time, because light takes time to travel.",
       ],
       discovery: {
@@ -314,11 +314,11 @@ export const physSpace: Topic = {
       heading: "The Expanding Universe and the Big Bang",
       body:
         "**Evidence for expansion — redshift:** When a light source moves away from an observer, its wavelength is stretched to longer (redder) values — this is the **Doppler effect** applied to light, called **redshift**. Measurements of light from distant galaxies show that their spectral lines are all shifted toward longer wavelengths, meaning they are all moving **away from us**. The more distant the galaxy, the **greater the redshift** and the **faster it is receding**.\n\n" +
-        "This pattern — every galaxy receding, with recession speed proportional to distance — is exactly what you would expect if the entire **Universe is expanding**. There is no special 'centre'; an ant on an expanding balloon sees every other point moving away from it.\n\n" +
+        "This pattern — every distant galaxy receding, with recession speed proportional to distance — is exactly what you would expect if the entire **Universe is expanding**. There is no special 'centre'; an ant on an expanding balloon sees every other point moving away from it.\n\n" +
         "**The Big Bang theory:** If the Universe is expanding, running time backwards implies that everything was once concentrated in an extremely hot, dense state. The **Big Bang** is the name for this beginning, approximately **13.8 billion years ago**. Space itself has been expanding ever since — it is space stretching that carries the galaxies apart, not the galaxies flying through pre-existing space.\n\n" +
         "**Cosmic microwave background radiation (CMBR) — the second key piece of evidence:** Shortly after the Big Bang the whole Universe was filled with very high-energy (short-wavelength) electromagnetic radiation. As the Universe expanded, this radiation was stretched to much longer wavelengths and cooled. Today it is detected as faint **microwave** radiation arriving almost **uniformly from every direction** in the sky — the cooled 'afterglow' of the hot early Universe. The Big Bang theory *predicted* the CMBR before it was found (detected by Penzias and Wilson in 1965), which is why its discovery is such powerful support for the theory. No rival theory (such as the older steady-state model) explains it as naturally.\n\n" +
         "**The two pieces of evidence together:**\n" +
-        "- **Redshift of light from distant galaxies** — all galaxies are moving away, and more distant galaxies recede faster → the Universe is expanding.\n" +
+        "- **Redshift of light from distant galaxies** — all distant galaxies are moving away, and the more distant they are the faster they recede → the Universe is expanding.\n" +
         "- **Cosmic microwave background radiation** — microwaves from all directions, the stretched, cooled remnant of radiation from a hot, dense early Universe.\n\n" +
         "*Syllabus note:* Edexcel 4PH1 (Physics-only content, 8.13P–8.14P) requires both pieces of evidence for the Big Bang — red-shift of light from galaxies and the cosmic microwave background (CMB) radiation — so learn both.",
       diagrams: [
@@ -343,17 +343,17 @@ export const physSpace: Topic = {
             '<text x="10" y="116" font-size="7.5" fill="#b7bce0" font-family="sans-serif">Distant galaxy (receding)</text>' +
             '<rect x="40" y="122" width="240" height="22" fill="url(#spec)"/>' +
             '<rect x="135" y="122" width="2.5" height="22" fill="#0f172a"/>' +
-            '<rect x="190" y="122" width="2.5" height="22" fill="#0f172a"/>' +
+            '<rect x="196" y="122" width="2.5" height="22" fill="#0f172a"/>' +
             // Shift arrows showing lines moved toward red
             '<line x1="97" y1="100" x2="136" y2="118" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#rsArr)"/>' +
-            '<line x1="152" y1="100" x2="191" y2="118" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#rsArr)"/>' +
+            '<line x1="152" y1="100" x2="197" y2="118" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#rsArr)"/>' +
             '<text x="160" y="166" text-anchor="middle" font-size="7.5" fill="#fb7185" font-family="sans-serif">lines shifted toward the red end &#8594; longer wavelength &#8594; moving away</text>' +
             '<text x="160" y="184" text-anchor="middle" font-size="7" fill="#94a3b8" font-family="sans-serif">More distant galaxies show a bigger shift, so they recede faster.</text>' +
             '</svg>',
         },
       ],
       keyPoints: [
-        "Redshift: light from galaxies is shifted to longer wavelengths because the galaxies are moving away.",
+        "Redshift: light from distant galaxies is shifted to longer wavelengths because those galaxies are moving away.",
         "More distant galaxies show greater redshift and recede faster — the Universe is expanding.",
         "Running expansion backward implies the Universe began as a hot, dense point — the Big Bang (~13.8 billion years ago).",
         "Redshift is the main evidence for the expanding Universe and supports the Big Bang theory.",
@@ -362,10 +362,10 @@ export const physSpace: Topic = {
       ],
       strategies: ["Distinguish redshift (moving away / longer wavelength) from blueshift (moving toward / shorter wavelength).", "Link evidence → conclusion: redshift → expansion → Big Bang."],
       whyItWorks:
-        "The Doppler effect: when a source moves away at speed v, the observed wavelength increases by a factor (1 + v/c). For galaxies, v ≪ c, so the fractional redshift z ≈ v/c. Hubble found z (and hence v) proportional to distance d: v = H₀d (Hubble's Law, not required by name in IGCSE but the qualitative relationship is). This directly implies a uniform expansion with no special centre.",
+        "The Doppler effect: when a source moves away at speed v, the observed wavelength increases by a factor (1 + v/c). As long as v is much smaller than c, the fractional redshift z ≈ v/c. Hubble found z (and hence v) proportional to distance d: v = H₀d (Hubble's Law, not required by name in IGCSE but the qualitative relationship is). This directly implies a uniform expansion with no special centre.",
     },
     {
-      heading: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
+      heading: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (8.7–8.8 & Triple 8.11P–8.12P)",
       discovery: {
         problem: "Look up at Orion: Betelgeuse glows orange-red while Rigel blazes blue-white — yet everyday taps label red as 'hot' and blue as 'cold'! In astrophysics, which star is actually hotter, and how can a cool red star still shine 10,000 times brighter than our Sun?",
         idea: "Hotter objects emit shorter-wavelength light, so **blue-white stars (>10,000–30,000 K) are the HOTTEST** and **red stars (~3,000 K) are the COOLEST**! A cool red star can still have huge **luminosity** (low/negative **absolute magnitude**) if its surface area is gigantic — making it a **Red Giant** or **Red Supergiant** in the top-right of the **Hertzsprung–Russell (HR) diagram**."
@@ -392,7 +392,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
       diagrams: [
         {
           caption: "Edexcel 4PH1 Hertzsprung–Russell (HR) Diagram — note Temperature decreases from LEFT (hot blue) to RIGHT (cool red)!",
-          svg: `<svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hertzsprung Russell diagram"><rect x="4" y="4" width="672" height="242" rx="12" fill="#131735" stroke="#2c3366"/><line x1="88" y1="24" x2="88" y2="206" stroke="#b7bce0" stroke-width="2"/><line x1="88" y1="206" x2="640" y2="206" stroke="#b7bce0" stroke-width="2"/><text x="26" y="115" fill="#e2e8f0" font-size="11" font-weight="bold" transform="rotate(-90 26 115)" text-anchor="middle">Luminosity ↑ (Abs Mag −10 at top → +15 at bottom)</text><text x="364" y="236" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">← HOTTER (30,000 K · Blue)     Surface Temperature     COOLER (3,000 K · Red) →</text><path d="M 135 42 Q 345 122 575 190" fill="none" stroke="#38bdf8" stroke-width="18" stroke-opacity="0.28" stroke-linecap="round"/><text x="275" y="102" fill="#38bdf8" font-size="12" font-weight="bold">MAIN SEQUENCE</text><circle cx="362" cy="128" r="6" fill="#fbbf24"/><text x="362" y="146" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">Sun (G, Yellow)</text><ellipse cx="535" cy="52" rx="72" ry="20" fill="#fb7185" fill-opacity="0.25" stroke="#fb7185"/><text x="535" y="56" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="bold">SUPERGIANT STARS</text><ellipse cx="525" cy="98" rx="64" ry="20" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24"/><text x="525" y="102" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">RED GIANTS</text><ellipse cx="205" cy="176" rx="62" ry="18" fill="#e2e8f0" fill-opacity="0.18" stroke="#e2e8f0"/><text x="205" y="180" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">WHITE DWARFS</text></svg>`
+          svg: `<svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hertzsprung Russell diagram"><rect x="4" y="4" width="672" height="242" rx="12" fill="#131735" stroke="#2c3366"/><line x1="88" y1="24" x2="88" y2="206" stroke="#b7bce0" stroke-width="2"/><line x1="88" y1="206" x2="640" y2="206" stroke="#b7bce0" stroke-width="2"/><text x="26" y="115" fill="#e2e8f0" font-size="11" font-weight="bold" transform="rotate(-90 26 115)" text-anchor="middle">Luminosity increases →</text><text x="84" y="33" text-anchor="end" fill="#b7bce0" font-size="9">Abs mag</text><text x="84" y="44" text-anchor="end" fill="#b7bce0" font-size="9">−10</text><text x="84" y="191" text-anchor="end" fill="#b7bce0" font-size="9">Abs mag</text><text x="84" y="202" text-anchor="end" fill="#b7bce0" font-size="9">+15</text><text x="364" y="236" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">← HOTTER (30,000 K · Blue)     Surface Temperature     COOLER (3,000 K · Red) →</text><path d="M 135 42 Q 345 122 575 190" fill="none" stroke="#38bdf8" stroke-width="18" stroke-opacity="0.28" stroke-linecap="round"/><text x="275" y="102" fill="#38bdf8" font-size="12" font-weight="bold">MAIN SEQUENCE</text><circle cx="362" cy="128" r="6" fill="#fbbf24"/><text x="362" y="146" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">Sun (G, Yellow)</text><ellipse cx="535" cy="52" rx="72" ry="20" fill="#fb7185" fill-opacity="0.25" stroke="#fb7185"/><text x="535" y="56" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="bold">SUPERGIANT STARS</text><ellipse cx="525" cy="98" rx="64" ry="20" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24"/><text x="525" y="102" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">RED GIANTS</text><ellipse cx="205" cy="176" rx="62" ry="18" fill="#e2e8f0" fill-opacity="0.18" stroke="#e2e8f0"/><text x="205" y="180" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">WHITE DWARFS</text></svg>`
         }
       ],
       keyPoints: [
@@ -435,7 +435,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
       { front: "What is a supernova?", back: "A violent stellar explosion that occurs at the end of a massive star's life, dispersing heavy elements into space." },
       { front: "Define a light-year.", back: "The distance that light travels through a vacuum in one year; approximately 9.46 × 10¹⁵ m." },
       { front: "What is redshift?", back: "The increase in wavelength (shift toward red end of the spectrum) of light from a source moving away from the observer." },
-      { front: "What does the redshift of distant galaxies tell us about the Universe?", back: "The Universe is expanding — all galaxies are moving away from us, with more distant ones receding faster." },
+      { front: "What does the redshift of distant galaxies tell us about the Universe?", back: "The Universe is expanding — all distant galaxies are moving away from us, and the more distant they are the faster they recede." },
       { front: "What is the Big Bang theory?", back: "The theory that the Universe began ~13.8 billion years ago as an extremely hot, dense point and has been expanding ever since." },
       { front: "What is the cosmic microwave background radiation (CMBR)?", back: "Faint microwave radiation detected uniformly from all directions — the stretched, cooled remnant of high-energy radiation from the hot early Universe. It is a key piece of evidence for the Big Bang." },
       { front: "Why is the CMBR strong evidence for the Big Bang?", back: "The Big Bang theory predicted it before it was found: a hot early Universe would leave radiation that, after expansion stretched its wavelength, would now be detected as cool microwaves from every direction — exactly as observed." },
@@ -555,7 +555,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
         ],
         answerIndex: 1,
         explanation: "White Dwarfs are very hot (left) but tiny so they have low luminosity (bottom-left). Red Giants are cool (right) but enormous in radius so they have high luminosity (top-right).",
-        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
+        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (8.7–8.8 & Triple 8.11P–8.12P)",
         difficulty: "core"
       },
       {
@@ -569,7 +569,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
         ],
         answerIndex: 0,
         explanation: "Δλ / λ₀ = (420 − 400) / 400 = 20 / 400 = 0.05. Using Δλ / λ₀ = v / c gives v = 0.05 × 3.0 × 10⁸ = 1.5 × 10⁷ m/s.",
-        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
+        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (8.7–8.8 & Triple 8.11P–8.12P)",
         difficulty: "core"
       }
   ],
@@ -636,10 +636,10 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
       },
       {
         id: "phys-space-qa-q03",
-        question: "Astronomers observe that light from distant galaxies is redshifted, and that the redshift is greater for more distant galaxies.\n(a) Explain what redshift is and why it occurs for distant galaxies.\n(b) State what this evidence tells us about the Universe.\n(c) Name the theory that this evidence supports.",
+        question: "Astronomers observe that light from distant galaxies is redshifted, and that the redshift is greater for more distant galaxies.\n(a) Explain what redshift is and why it occurs for distant galaxies.\n(b) State what this evidence tells us about the Universe, and how the speed of a galaxy depends on its distance from us.\n(c) Name the theory that this evidence supports.",
         marks: 5,
         modelAnswer:
-          "(a) Redshift is an increase in the observed wavelength of light (shift toward the red end of the spectrum). It occurs because distant galaxies are moving away from us; the Doppler effect stretches the wavelength of light as the source recedes.\n(b) The Universe is expanding — all galaxies are moving away from us, and more distant galaxies are receding faster.\n(c) The Big Bang theory.",
+          "(a) Redshift is an increase in the observed wavelength of light (shift toward the red end of the spectrum). It occurs because distant galaxies are moving away from us; the Doppler effect stretches the wavelength of light as the source recedes.\n(b) The Universe is expanding — all distant galaxies are moving away from us, and the more distant they are the faster they are receding.\n(c) The Big Bang theory.",
         markScheme: [
           "Redshift: observed wavelength longer than expected / shifted toward red end of spectrum [1]",
           "Caused by galaxies moving away from us / Doppler effect for a receding source [1]",
@@ -673,7 +673,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           "v = 1.5 × 10⁷ m/s (accept 1.51 × 10⁷ m/s)"
         ],
         commonError: "Dividing Δλ by the observed wavelength 689 nm instead of the reference laboratory wavelength λ₀ = 656 nm.",
-        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (Triple 8.7–8.8 & 8.11P–8.12P)",
+        guideRef: "Star Colours, Absolute Magnitude & the Hertzsprung–Russell (HR) Diagram (8.7–8.8 & Triple 8.11P–8.12P)",
         difficulty: "challenge"
       }
   ],
@@ -704,7 +704,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           },
           {
             id: "phys-space-bm1-02",
-            question: "Which body provides the centripetal force that keeps a planet in orbit around the Sun?",
+            question: "What provides the centripetal force that keeps a planet in orbit around the Sun?",
             options: [
               "The magnetic field of the Sun",
               "The gravitational attraction of the Sun on the planet",
@@ -739,7 +739,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           },
           {
             id: "phys-space-bm1-04",
-            question: "A moon orbits a planet of radius r with period T. Which expression gives its orbital speed?",
+            question: "A moon moves around a planet in a circular orbit of radius r with period T. Which expression gives its orbital speed?",
             options: ["v = πr / T", "v = 2πr × T", "v = 2πr / T", "v = r / (2πT)"],
             answerIndex: 2,
             explanation:
@@ -919,7 +919,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           {
             id: "phys-space-bm2-04",
             question: "A geostationary satellite must have an orbital period of:",
-            options: ["About 90 minutes", "Exactly 12 hours", "Exactly 24 hours", "Exactly 1 year"],
+            options: ["About 90 minutes", "12 hours", "24 hours", "1 year"],
             answerIndex: 2,
             explanation:
               "A geostationary satellite orbits in the same time Earth takes to rotate once (24 hours), so it stays above the same point on the equator.",
@@ -1004,7 +1004,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           },
           {
             id: "phys-space-bm2-09",
-            question: "Planet P orbits the Sun at four times the radius of planet Q. Using the qualitative relationship for circular orbits, P's orbital speed compared with Q's is:",
+            question: "Planet P orbits the Sun at four times the radius of planet Q. For circular orbits v is proportional to 1/√r. P's orbital speed compared with Q's is:",
             options: [
               "Twice as large",
               "Four times as large",
@@ -1353,7 +1353,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           },
           {
             id: "phys-space-bm4-09",
-            question: "Galaxy A shows twice the redshift of galaxy B. Using the qualitative Hubble relationship, galaxy A is approximately:",
+            question: "Galaxy A shows twice the redshift of galaxy B. Recession speed is proportional to distance, so galaxy A is approximately:",
             options: [
               "Half as far away as B",
               "The same distance as B",
@@ -1406,16 +1406,16 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           {
             id: "phys-space-bq1-01",
             question:
-              "(a) Name the eight planets of the Solar System in order of increasing distance from the Sun.\n(b) State which of these are described as rocky planets and which are gas giants.\n(c) Where in the Solar System is the asteroid belt located?",
+              "(a) Name the eight planets of the Solar System in order of increasing distance from the Sun.\n(b) State which of these are described as rocky planets and which are gas giants, and say which group is closer to the Sun.\n(c) Where in the Solar System is the asteroid belt located?",
             marks: 5,
             modelAnswer:
-              "(a) Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.\n(b) Rocky planets: Mercury, Venus, Earth, Mars (the four inner planets). Gas giants: Jupiter, Saturn, Uranus, Neptune (the four outer planets).\n(c) The asteroid belt lies between the orbits of Mars and Jupiter.",
+              "(a) Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.\n(b) Rocky planets: Mercury, Venus, Earth, Mars (the four inner planets, closer to the Sun). Gas giants: Jupiter, Saturn, Uranus, Neptune (the four outer planets).\n(c) The asteroid belt lies between the orbits of Mars and Jupiter.",
             markScheme: [
               "All eight planets named in the correct order [1]",
               "Rocky planets correctly identified as Mercury, Venus, Earth, Mars [1]",
               "Gas giants correctly identified as Jupiter, Saturn, Uranus, Neptune [1]",
               "Asteroid belt located between Mars and Jupiter [1]",
-              "Clear distinction made between inner (rocky) and outer (gas) groups [1]",
+              "Rocky planets are the inner group, closer to the Sun (or: gas giants are the outer group) [1]",
             ],
             commonError:
               "Swapping the order of Uranus and Neptune, or placing the asteroid belt beyond Neptune instead of between Mars and Jupiter.",
@@ -1512,7 +1512,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           {
             id: "phys-space-bq1-05",
             question:
-              "A geostationary communications satellite orbits Earth at a radius of 4.23 × 10⁷ m (measured from Earth's centre) with a period of exactly 24 hours.\n(a) Calculate its orbital speed. Show your working.\n(b) State one advantage of a geostationary orbit for communications.",
+              "A geostationary communications satellite orbits Earth at a radius of 4.23 × 10⁷ m (measured from Earth's centre) with a period of 24 hours.\n(a) Calculate its orbital speed. Show your working.\n(b) State and explain one advantage of a geostationary orbit for communications.",
             marks: 5,
             modelAnswer:
               "(a) Convert the period to seconds: T = 24 × 3600 = 8.64 × 10⁴ s.\nv = 2πr / T = (2π × 4.23 × 10⁷) / (8.64 × 10⁴) = (2.658 × 10⁸) / (8.64 × 10⁴) ≈ 3.08 × 10³ m/s (about 3.1 × 10³ m/s).\n(b) A geostationary satellite stays above the same point on the Earth's surface, so a ground antenna (e.g. a satellite dish) can be fixed in one direction and does not need to track the satellite.",
@@ -1521,7 +1521,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "Correct substitution into v = 2πr / T [1]",
               "Answer ≈ 3.1 × 10³ m/s (allow 3.0–3.1 × 10³) [1]",
               "Advantage stated: stays above the same point on Earth [1]",
-              "So the receiving dish/antenna can stay fixed / no tracking needed [1]",
+              "So the dish/antenna can stay fixed, with no tracking needed / so the same area always has a signal, day and night [1]",
             ],
             commonError:
               "Forgetting to convert 24 hours into seconds, or using 12 hours instead of 24.",
@@ -1580,8 +1580,8 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "(a) Satellite Y (geostationary, 24-hour period) has the greater orbital radius.\n(b) At a larger orbital radius the Earth's gravitational attraction is weaker (gravity decreases with distance). A weaker gravitational force means a smaller centripetal force is available, so the satellite must orbit at a lower speed. Combining v = 2πr / T, the period is about 16 times longer while the circumference is only about 6 times larger, which also indicates a lower speed.",
             markScheme: [
               "Satellite Y has the greater orbital radius [1]",
-              "At larger radius, gravitational force is weaker [1]",
-              "Weaker / smaller centripetal force available [1]",
+              "At larger radius, gravitational force is weaker (or, using v = 2πr / T: the period is 16 times longer) [1]",
+              "Weaker / smaller centripetal force available (or: but the orbit is only about 6 times longer) [1]",
               "Therefore lower orbital speed [1]",
             ],
             commonError:
@@ -1622,7 +1622,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "(a) v = 2πr / T = (2π × 7.8 × 10¹¹) / (3.7 × 10⁸) = (4.90 × 10¹²) / (3.7 × 10⁸) ≈ 1.3 × 10⁴ m/s.\n(b) Jupiter's orbital speed (~1.3 × 10⁴ m/s) is lower than Earth's (~3.0 × 10⁴ m/s). Jupiter is much farther from the Sun, so the Sun's gravity is weaker there; a smaller centripetal force gives a lower orbital speed.",
             markScheme: [
               "Correct substitution into v = 2πr / T [1]",
-              "Circumference 2πr ≈ 4.9 × 10¹² m [1]",
+              "Circumference 2πr ≈ 4.9 × 10¹² m (accept if the final answer is correct) [1]",
               "Answer ≈ 1.3 × 10⁴ m/s [1]",
               "Jupiter is slower than Earth [1]",
               "Because it is farther out / gravity weaker / less centripetal force [1]",
@@ -1785,7 +1785,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             modelAnswer:
               "(a) E = mc² = (4 × 10⁹) × (3.0 × 10⁸)² = (4 × 10⁹) × (9.0 × 10¹⁶) = 3.6 × 10²⁶ J. So the Sun releases about 3.6 × 10²⁶ joules each second.\n(b) The Sun is enormously massive (about 2 × 10³⁰ kg). Even converting billions of kilograms of mass to energy every second, this is a tiny fraction of its total mass, so its hydrogen fuel supply lasts for billions of years on the main sequence.",
             markScheme: [
-              "c² evaluated correctly: (3.0 × 10⁸)² = 9.0 × 10¹⁶ [1]",
+              "c² evaluated correctly: (3.0 × 10⁸)² = 9.0 × 10¹⁶ (accept if the final answer is correct) [1]",
               "Correct substitution E = (4 × 10⁹) × (9.0 × 10¹⁶) [1]",
               "Answer ≈ 3.6 × 10²⁶ J [1]",
               "Sun is extremely massive [1]",
@@ -1816,7 +1816,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           {
             id: "phys-space-bq2-06",
             question:
-              "Compare the life cycle of a massive star with that of a Sun-like star after they leave the main sequence. Give two differences.",
+              "Compare the life cycle of a massive star with that of a Sun-like star after they leave the main sequence. Include the giant stage, how each star ends and what is left behind.",
             marks: 4,
             modelAnswer:
               "After the main sequence, a Sun-like star becomes a red giant, whereas a massive star becomes a (larger) red supergiant. A Sun-like star then gently ejects its outer layers as a planetary nebula, leaving a white dwarf; a massive star instead explodes violently as a supernova, leaving a neutron star or a black hole. Massive stars also spend much less time on the main sequence because they fuse fuel faster.",
@@ -1833,7 +1833,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "Compare the giant stage: giant vs supergiant.",
               "Compare how each star ends: gentle ejection vs explosion.",
               "Compare the remnants: white dwarf vs neutron star/black hole.",
-              "Pick two clear differences and state both sides.",
+              "Cover all three points, and state both sides each time.",
             ],
             strategy: "Match each stage side by side and highlight the differences.",
             guideRef: "The Life Cycle of a Star",
@@ -1866,7 +1866,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           {
             id: "phys-space-bq2-08",
             question:
-              "A protostar is contracting but is not yet a main-sequence star.\n(a) State what must happen for it to become a main-sequence star.\n(b) Explain why the protostar heats up as it contracts.",
+              "A protostar is contracting but is not yet a main-sequence star.\n(a) State what must happen for it to become a main-sequence star, and the conditions needed in its core.\n(b) Explain why the protostar heats up as it contracts.",
             marks: 4,
             modelAnswer:
               "(a) Hydrogen fusion must begin in the core — this happens when the core becomes hot and dense enough.\n(b) As gravity pulls the gas and dust inward, the material loses gravitational potential energy, which is transferred to kinetic energy of the particles. Faster-moving particles mean a higher temperature, so the protostar heats up as it contracts.",
@@ -1927,7 +1927,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "c² is very large, so a small mass loss gives a large energy release [1]",
             ],
             commonError:
-              "Saying mass is 'lost' or destroyed; it is converted into energy, conserving mass-energy overall.",
+              "Stopping at 'some mass is lost' without saying what happens to it: the lost mass is released as energy, E = mc².",
             difficulty: "challenge",
             hints: [
               "Compare the total mass before and after fusion.",
@@ -1954,7 +1954,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             modelAnswer:
               "(a) A galaxy is a large collection of billions of stars (together with gas and dust) held together by gravity.\n(b) Our galaxy is the Milky Way, which contains roughly 200–400 billion stars (accept 'hundreds of billions').",
             markScheme: [
-              "Galaxy: a (large) collection of billions of stars held together by gravity [1]",
+              "Galaxy: a large collection of billions of stars (allow without 'held together by gravity') [1]",
               "Our galaxy is the Milky Way [1]",
               "Contains hundreds of billions of stars (e.g. ~200–400 billion) [1]",
             ],
@@ -2039,7 +2039,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             modelAnswer:
               "Distances between galaxies are extremely large — typically 10²² m or more — so expressing them in metres gives enormously large, unwieldy numbers that are hard to write and compare. The light-year (≈ 9.46 × 10¹⁵ m) is a much larger unit, so the same distances become manageable numbers, for example '2.5 million light-years to Andromeda'. This makes the values easier to understand and compare.",
             markScheme: [
-              "Intergalactic distances are extremely large in metres [1]",
+              "Distances to galaxies are extremely large [1]",
               "Metres give unwieldy / very large numbers [1]",
               "The light-year scales the numbers down to manageable values [1]",
             ],
@@ -2077,12 +2077,12 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "Place the following in order of increasing size: the Solar System, a galaxy, the observable Universe, a planet. For each step, state roughly how the scale changes.",
             marks: 4,
             modelAnswer:
-              "In order of increasing size: planet → Solar System → galaxy → observable Universe. A planet (e.g. Earth, ~10⁷ m across) is far smaller than the Solar System (light-hours to light-days across). The Solar System is, in turn, tiny compared with a galaxy like the Milky Way (~100 000 light-years across). The galaxy is itself a very small part of the observable Universe (~93 billion light-years across), which contains an estimated 2 trillion galaxies. Each step up represents an enormous increase in scale.",
+              "In order of increasing size: planet → Solar System → galaxy → observable Universe. A planet (e.g. Earth, ~10⁷ m across) is far smaller than the Solar System (light-hours to light-days across). The Solar System is, in turn, tiny compared with a galaxy like the Milky Way (~100 000 light-years across). The galaxy is itself a very small part of the observable Universe (~93 billion light-years across), which contains billions of galaxies (estimates run up to 2 trillion). Each step up represents an enormous increase in scale.",
             markScheme: [
               "Correct order: planet → Solar System → galaxy → observable Universe [1]",
               "Planet much smaller than the Solar System [1]",
               "Solar System much smaller than a galaxy (~100 000 ly) [1]",
-              "Galaxy a tiny part of the observable Universe (~93 billion ly / 2 trillion galaxies) [1]",
+              "Galaxy a tiny part of the observable Universe (~93 billion ly across / contains billions of galaxies) [1]",
             ],
             commonError:
               "Placing the Solar System larger than a galaxy, or treating 'Universe' and 'galaxy' as similar in size.",
@@ -2138,10 +2138,10 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             modelAnswer:
               "Within a galaxy, gravity holds the billions of stars (and gas and dust) together, preventing them from drifting apart and keeping the galaxy bound as a single system. On a larger scale, gravity also holds galaxies together in groups and clusters, binding neighbouring galaxies (such as the Milky Way and Andromeda in the Local Group). In each case, gravitational attraction provides the force that keeps the objects bound rather than dispersing into space.",
             markScheme: [
-              "Gravity holds the stars (and gas/dust) within a galaxy together [1]",
-              "Without it the stars would drift apart [1]",
-              "Gravity holds galaxies together in groups/clusters [1]",
-              "Provides the binding force keeping the systems together [1]",
+              "First thing: the stars (and gas/dust) in a galaxy [1]",
+              "Gravity keeps the stars in orbit around the galaxy's centre / stops them drifting apart [1]",
+              "Second thing: the galaxies in a group or cluster [1]",
+              "Gravity pulls the galaxies towards each other, so the group stays together / does not drift apart [1]",
             ],
             commonError:
               "Describing gravity as only acting between the Sun and its planets, ignoring its role on galactic and intergalactic scales.",
@@ -2196,11 +2196,11 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "A student says: 'The Milky Way is the whole Universe.' Evaluate this statement, referring to the relative scales of galaxies and the Universe.",
             marks: 4,
             modelAnswer:
-              "The statement is incorrect. The Milky Way is just one galaxy, about 100 000 light-years across, containing a few hundred billion stars. The observable Universe is vastly larger — around 93 billion light-years across — and contains an estimated 2 trillion (2 × 10¹²) galaxies, of which the Milky Way is only one. So the Milky Way is an extremely small part of the whole Universe, not the entire Universe.",
+              "The statement is incorrect. The Milky Way is just one galaxy, about 100 000 light-years across, containing a few hundred billion stars. The observable Universe is vastly larger — around 93 billion light-years across — and contains billions of galaxies (estimates run up to 2 trillion, 2 × 10¹²), of which the Milky Way is only one. So the Milky Way is an extremely small part of the whole Universe, not the entire Universe.",
             markScheme: [
               "States the statement is incorrect [1]",
               "Milky Way is a single galaxy (~100 000 ly, hundreds of billions of stars) [1]",
-              "The Universe contains a huge number of galaxies (~2 trillion) [1]",
+              "The Universe contains billions of galaxies (estimates run up to ~2 trillion) [1]",
               "Milky Way is therefore a tiny part of the Universe [1]",
             ],
             commonError:
@@ -2232,7 +2232,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "(a) Redshift is an increase in the observed wavelength of light (a shift toward the red end of the spectrum) compared with the wavelength measured from a stationary laboratory source.\n(b) It tells us that the galaxy is moving away from us (receding).",
             markScheme: [
               "Redshift: increase in observed wavelength / shift to red end of spectrum [1]",
-              "Compared with a stationary (lab) source [1]",
+              "Compared with a stationary (lab) source / from a source moving away from the observer [1]",
               "Means the galaxy is moving away from us [1]",
             ],
             commonError:
@@ -2246,12 +2246,12 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
               "Explain how the redshift of light from distant galaxies provides evidence that the Universe is expanding. Refer to the observation that more distant galaxies have greater redshifts.",
             marks: 4,
             modelAnswer:
-              "Light from distant galaxies is redshifted, which shows that the galaxies are moving away from us. Crucially, the more distant a galaxy, the greater its redshift, meaning it is receding faster. This pattern — every galaxy moving away, with recession speed increasing with distance — is exactly what is expected if the whole of space is expanding and carrying the galaxies apart. There is no special centre; from any galaxy, all the others appear to recede. This is strong evidence that the Universe is expanding.",
+              "Light from distant galaxies is redshifted, which shows that the galaxies are moving away from us. Crucially, the more distant a galaxy, the greater its redshift, meaning it is receding faster. This pattern — every distant galaxy moving away, with recession speed increasing with distance — is exactly what is expected if the whole of space is expanding and carrying the galaxies apart. There is no special centre; from any galaxy, all the others appear to recede. This is strong evidence that the Universe is expanding.",
             markScheme: [
               "Redshift shows galaxies are moving away from us [1]",
               "More distant galaxies have greater redshift / recede faster [1]",
               "This pattern is what an expanding Universe predicts [1]",
-              "No special centre / all galaxies recede from each other [1]",
+              "One more correct point: redshift is an increase in observed wavelength / space itself is stretching / galaxies recede from each other, with no special centre [1]",
             ],
             commonError:
               "Concluding only that galaxies move away, without using the 'farther = faster' pattern that specifically indicates expansion.",
@@ -2317,7 +2317,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
           {
             id: "phys-space-bq4-05",
             question:
-              "Two galaxies, A and B, are observed. Galaxy A shows a much larger redshift than galaxy B.\n(a) State which galaxy is receding faster.\n(b) State which galaxy is farther away, and justify your answer.",
+              "Two galaxies, A and B, are observed. Galaxy A shows a much larger redshift than galaxy B.\n(a) State which galaxy is receding faster, and give a reason.\n(b) State which galaxy is farther away, and justify your answer.",
             marks: 4,
             modelAnswer:
               "(a) Galaxy A is receding faster, because a larger redshift corresponds to a higher recession speed.\n(b) Galaxy A is farther away. In an expanding Universe, recession speed increases with distance (more distant galaxies recede faster), so the faster-receding galaxy A must be the more distant one.",
@@ -2382,7 +2382,7 @@ The HR diagram plots **Luminosity** (increasing upwards; or **Absolute Magnitude
             modelAnswer:
               "As the galaxy moves away, each successive wave crest is emitted from a position slightly farther from us than the previous one. This stretches the waves out, so the wavelength reaching us is longer than it would be from a stationary source. Longer wavelength means the light is shifted toward the red end of the spectrum — a redshift. This is the Doppler effect applied to light.",
             markScheme: [
-              "As the source recedes, successive crests are emitted from farther away [1]",
+              "The source is moving away from the observer, so each crest is emitted from farther away (accept: so the observed frequency falls) [1]",
               "Waves are stretched / wavelength increased [1]",
               "Longer wavelength = shift toward red (redshift) [1]",
             ],

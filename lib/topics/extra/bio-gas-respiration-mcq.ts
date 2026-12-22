@@ -321,7 +321,7 @@ const p2Extra: MCQ[] = [
       "In experimental design, why do we test the starting substance alongside the changed substance?",
       "Flask 1 tests what happens when ordinary room air is bubbled through limewater.",
     ],
-    strategy: "Identify the purpose of a control",
+    strategy: "Ask what you can tell by comparing the two flasks",
     guideRef: "Inspired vs Expired Air & Experimental Tests",
   },
   {
@@ -441,7 +441,7 @@ const p3Extra: MCQ[] = [
     ],
     answerIndex: 3,
     explanation:
-      "Aerobic respiration takes place mainly in the mitochondria — specifically on the cristae (folds of the inner mitochondrial membrane), releasing a large amount of energy as ATP. A frequent student mistake is placing aerobic respiration in the cytoplasm only, which is instead the site of anaerobic respiration.",
+      "Aerobic respiration takes place mainly in the mitochondria. Most of its energy is released on the cristae (folds of the inner mitochondrial membrane), where it is used to make ATP. A frequent student mistake is placing aerobic respiration in the cytoplasm only, which is instead the site of anaerobic respiration.",
     difficulty: "warmup",
     hints: [
       "Identify the organelle specialised for aerobic respiration and ATP production.",
@@ -721,10 +721,10 @@ const p4Extra: MCQ[] = [
       "Every living plant cell needs ATP constantly, so respiration runs 24 hours a day; only photosynthesis depends on light and stops at night. What flips between day and night is the NET direction of gas exchange. Saying 'plants respire at night and photosynthesise in the day' is one of the most common exam-losing traps in GCSE biology.",
     difficulty: "core",
     hints: [
-      "Do living plant cells stop needing ATP energy when the sun comes up?",
+      "Do living plant cells stop needing ATP when the sun comes up?",
       "Which of the two processes requires light energy to take place?",
     ],
-    strategy: "Separate continuous respiration from light-dependent photosynthesis",
+    strategy: "Ask which process needs light and which does not",
     guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
   },
   {
@@ -745,7 +745,7 @@ const p4Extra: MCQ[] = [
       "Ask yourself: if the indicator changed colour even without a plant inside, what would that mean?",
       "An identical setup missing only the living organism tests whether the organism is responsible for the change.",
     ],
-    strategy: "Identify the function of an experimental control",
+    strategy: "Ask what you would conclude if this tube changed colour too",
     guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
   },
   {
@@ -766,7 +766,7 @@ const p4Extra: MCQ[] = [
       "Recall the definition of the compensation point in terms of photosynthesis and respiration rates.",
       "If there is no net uptake or release of CO₂, how does the indicator colour change?",
     ],
-    strategy: "Link compensation point → zero net CO₂ change → indicator colour",
+    strategy: "Recall what 'compensation point' means, then choose the colour",
     guideRef: "Gas Exchange in Plants & the Link to Photosynthesis",
   },
   {
@@ -897,7 +897,7 @@ const paper5Questions: MCQ[] = [
       "Pay close attention to the difference between monoxide (CO) and dioxide (CO₂).",
       "Which poisonous gas from incomplete combustion blocks oxygen-binding sites on haemoglobin for hours?",
     ],
-    strategy: "Distinguish CO from CO₂ precisely",
+    strategy: "Read each gas name right to the end before you choose",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -918,7 +918,7 @@ const paper5Questions: MCQ[] = [
       "Which sticky brown residue coats the bronchi and alveoli of heavy smokers?",
       "Do not confuse the addictive drug with the cancer-causing chemical mixture.",
     ],
-    strategy: "Separate addiction (nicotine) from cancer risk (tar)",
+    strategy: "Separate the cause of addiction from the cause of cancer",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -1017,13 +1017,13 @@ const paper5Questions: MCQ[] = [
     ],
     answerIndex: 2,
     explanation:
-      "Carbon monoxide binds very tightly to maternal haemoglobin, so less oxygen is transported to the fetus; with less oxygen for aerobic respiration, fetal cells release less ATP for protein synthesis and cell division, leading to low birth weight. A frequent mistake is claiming tar physically travels through the blood to coat fetal lungs.",
+      "Carbon monoxide binds very tightly to maternal haemoglobin, so less oxygen is transported to the fetus; with less oxygen for aerobic respiration, fetal cells make less ATP for protein synthesis and cell division, leading to low birth weight. A frequent mistake is claiming tar physically travels through the blood to coat fetal lungs.",
     difficulty: "core",
     hints: [
       "Identify which smoke chemical reduces the oxygen-carrying capacity of blood.",
       "Why does a rapidly growing fetus need a steady supply of oxygen?",
     ],
-    strategy: "Trace CO → reduced O₂ delivery → less respiration → slower growth",
+    strategy: "Trace the chain: smoke → mother's blood → fetus",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -1065,7 +1065,7 @@ const paper5Questions: MCQ[] = [
       "What normally sweeps mucus smoothly up to the throat without coughing?",
       "If that sweeping mechanism is destroyed by tar, how does the body try to shift collected mucus?",
     ],
-    strategy: "Cause and effect of damaged mucociliary escalator",
+    strategy: "Ask what normally clears mucus from the airways",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -1193,7 +1193,7 @@ const paper5Questions: MCQ[] = [
       "Which type of respiration produces that substance when oxygen delivery falls short?",
       "Connect smoking damage in the lungs and blood to oxygen supply during exercise.",
     ],
-    strategy: "Chain lung damage → low O₂ supply → anaerobic lactic acid",
+    strategy: "Trace the chain from the lungs to the leg muscles",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -1236,7 +1236,7 @@ const paper5Questions: MCQ[] = [
       "Recall how tightly carbon monoxide attaches to haemoglobin compared with oxygen.",
       "Compare oxygen's loose, easily reversed binding with carbon monoxide's very tight, slowly reversed binding.",
     ],
-    strategy: "Apply 'very tight, slowly reversed binding' to recovery time",
+    strategy: "Ask what must happen before haemoglobin can carry oxygen again",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -1257,7 +1257,7 @@ const paper5Questions: MCQ[] = [
       "Think about oxygen delivery at two stages: during the jog and during recovery afterwards.",
       "Less oxygen during exercise creates a larger debt; less oxygen after exercise repays that debt more slowly.",
     ],
-    strategy: "Connect reduced O₂ supply to both debt size and repayment speed",
+    strategy: "Look for one cause that explains both observations",
     guideRef: "The Effects of Smoking",
   },
   {
@@ -1344,7 +1344,7 @@ const paper6Questions: MCQ[] = [
       "What condition defines anaerobic respiration?",
       "If air touched the surface of the glucose solution, which gas could dissolve into it?",
     ],
-    strategy: "Identify experimental control of oxygen availability",
+    strategy: "Ask what the oil layer keeps apart",
     guideRef: "Anaerobic Respiration — Humans & Yeast",
   },
   {
@@ -1435,7 +1435,7 @@ const paper6Questions: MCQ[] = [
   {
     id: "bio-gas-respiration-bm6-08",
     question:
-      "Which biological process specifically relies on ATP energy released by respiration to move particles against a concentration gradient?",
+      "Which biological process specifically relies on energy from the ATP made in respiration to move particles against a concentration gradient?",
     options: [
       "Diffusion of oxygen from alveolar air into capillary blood",
       "Active transport of ions across a cell membrane",
@@ -1450,7 +1450,7 @@ const paper6Questions: MCQ[] = [
       "Look for the phrase 'against a concentration gradient'.",
       "Diffusion is always passive (high to low); which transport mechanism requires respiration energy?",
     ],
-    strategy: "Distinguish active transport from passive diffusion",
+    strategy: "Sort the options into passive and energy-using",
     guideRef: "Aerobic Respiration",
   },
   {
