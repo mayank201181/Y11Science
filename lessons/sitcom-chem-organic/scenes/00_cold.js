@@ -73,7 +73,7 @@ scene('cold', S => {
   T(energyPanel, 0, 159, 'Know which force or bond breaks — instant IGCSE marks!', { size: 18.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   const cCell1 = sci11Card(d.fg,
-    '**BIOLOGY–CHEMISTRY BRIDGE:**\n• **Fermentation:** yeast enzyme **zymase** turns glucose into ethanol at **~35 °C** (anaerobic!)\n• **Plastics:** most addition polymers are **non-biodegradable** — persisting in oceans for centuries!',
+    '**BIOLOGY–CHEMISTRY BRIDGE:**\n• **Fermentation:** yeast enzyme **zymase** turns glucose into ethanol at **~30 °C** (anaerobic!)\n• **Plastics:** most addition polymers are **non-biodegradable** — persisting in oceans for centuries!',
     { w: 700, size: 22.5, tab: 'BIO-CHEM BRIDGE', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#56D69B' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 620, 300] })

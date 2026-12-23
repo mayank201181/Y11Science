@@ -62,7 +62,7 @@
     shc: {
       title: 'Specific heat capacity & state changes',
       words: [
-        ['Specific heat capacity', 'energy needed to raise 1 kg of a substance by 1 degree Celsius'],
+        ['Specific heat capacity', 'energy needed to raise the temperature of 1 kg of a substance by 1 degree Celsius'],
         ['SHC formula', 'delta Q equals mass times specific heat capacity times temperature change'],
         ['Lagging insulation', 'insulating wrap around a heated metal block reducing thermal energy loss'],
         ['Heating curve plateau', 'flat constant-temperature section where energy breaks bonds, raising potential energy'],

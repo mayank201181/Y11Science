@@ -123,8 +123,8 @@ scene('immune', S => {
 
   // 7. T-Lymphocytes & HIV/AIDS ('hiv')
   const cHiv = sci11Card(d.fg,
-    '**T-LYMPHOCYTES & HIV / AIDS:**\n• **Cytotoxic T-cells** kill infected cells · **Helper T-cells** coordinate immunity\n• **HIV** infects & **destroys helper T-lymphocytes**\n• Insufficient specific antibodies → mild secondary infections (TB, pneumonia) become fatal (**AIDS**)!',
-    { w: 720, size: 23, tab: 'HIV & AIDS (4BI1)', tabCol: '#BE123C', stroke: '#FB7185', boldFill: '#FFE45C' });
+    '**T-LYMPHOCYTES & HIV / AIDS:**\n• **Cytotoxic T-cells** kill infected cells · **Helper T-cells** coordinate immunity\n• **HIV** infects & **destroys helper T-lymphocytes**\n• Too few specific antibodies → infections such as TB or pneumonia can become fatal (**AIDS**)!',
+    { w: 720, size: 23, tab: 'T-CELLS: BEYOND 4BI1', tabCol: '#BE123C', stroke: '#FB7185', boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })
     .shot(at('phago') - 0.05, { set: 'stage', cast: { cell: { x: 205, y: 475, s: 0.96, mood: 'happy' } } })

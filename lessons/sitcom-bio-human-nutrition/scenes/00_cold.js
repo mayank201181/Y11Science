@@ -64,7 +64,7 @@ scene('cold', S => {
     vd += `Q${x + 16},-72 ${x + 33},-72 Q${x + 50},-72 ${x + 66},12 `;
   }
   const villiWave = E('path', { d: vd, fill: 'rgba(34,197,94,0.2)', stroke: '#56D69B', 'stroke-width': 4.5, 'stroke-linecap': 'round' }, cellG);
-  const courtChip = chip(cellG, 'Ileum Villi Carpet ≈ 200 m² (Tennis Court!)', { size: 21, fill: '#14532D', stroke: '#56D69B', sw: 2.5, color: '#FFFFFF' });
+  const courtChip = chip(cellG, 'Villi Carpet ≈ 30 m² (Half a Badminton Court!)', { size: 21, fill: '#14532D', stroke: '#56D69B', sw: 2.5, color: '#FFFFFF' });
   tr(courtChip, 0, -96);
   const c1 = chip(cellG, 'ZERO human cellulase → Fibre NOT digested', { size: 20, w: 620, fill: '#1E293B', stroke: '#38BDF8', sw: 2.5, color: '#BAE6FD' });
   tr(c1, 0, 74);

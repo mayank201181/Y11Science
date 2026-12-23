@@ -18,7 +18,7 @@ scene('diet', S => {
     ['1. Carbohydrates', 'Main energy fuel', '#F59E0B', -170, -122],
     ['2. Fats (Lipids)', 'Energy store · Membranes', '#FB923C', 170, -122],
     ['3. Proteins', 'Growth · Repair · Enzymes', '#A78BFA', -170, -42],
-    ['4. Vitamins', 'C (collagen) · D (bones)', '#56D69B', 170, -42],
+    ['4. Vitamins', 'A sight · C gums · D bones', '#56D69B', 170, -42],
     ['5. Minerals', 'Calcium · Iron', '#38BDF8', -170, 38],
     ['6. Dietary Fibre', 'Cellulose · Peristalsis', '#F472B6', 170, 38],
     ['7. Water', 'Solvent · Transport · Sweat', '#2DD4BF', 0, 118],
@@ -86,7 +86,7 @@ scene('diet', S => {
   // 4. Fibre & Water Split Panel ('fibre')
   const fwPanel = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, fwPanel);
-  T(fwPanel, 0, -180, 'DIETARY FIBRE & WATER — ZERO ENERGY, VITAL JOBS', { size: 22.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(fwPanel, 0, -180, 'DIETARY FIBRE & WATER — NOT DIGESTED, VITAL JOBS', { size: 22.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left: Fibre
   E('rect', { x: -328, y: -142, width: 314, height: 332, rx: 16, fill: 'rgba(34,197,94,0.12)', stroke: '#56D69B', 'stroke-width': 3 }, fwPanel);
   T(fwPanel, -171, -104, 'DIETARY FIBRE', { size: 23, weight: 800, anchor: 'middle', fill: '#56D69B' });
@@ -113,7 +113,7 @@ scene('diet', S => {
   T(bmrPanel, -306, -16, '• **Age:** Youth need more/kg\n   for growth (falls in old age)\n• **Sex:** Males ↑ muscle & BMR\n• **Body size:** More cells', { size: 18, weight: 700, fill: '#F8FAFC', boldFill: '#FFE45C', font: FB, lh: 29 });
   E('rect', { x: 14, y: -88, width: 312, height: 226, rx: 16, fill: 'rgba(245,183,49,0.10)', stroke: '#F5B731', 'stroke-width': 2.5 }, bmrPanel);
   T(bmrPanel, 170, -54, 'LIFESTYLE & CONDITIONS', { size: 20, weight: 800, anchor: 'middle', fill: '#F5B731' });
-  T(bmrPanel, 34, -16, '• **Activity:** Athletes can\n   exceed **4,000 kcal/day**\n• **Pregnancy:** **+300 kcal/day**\n• **Climate:** Cold ↑ demand', { size: 18, weight: 700, fill: '#F8FAFC', boldFill: '#56D69B', font: FB, lh: 29 });
+  T(bmrPanel, 34, -16, '• **Activity:** Athletes can\n   exceed **4,000 kcal/day**\n• **Late pregnancy:** **+200 kcal**\n• **Climate:** Cold ↑ demand', { size: 18, weight: 700, fill: '#F8FAFC', boldFill: '#56D69B', font: FB, lh: 29 });
   const engBar = meter(bmrPanel, { w: 580, h: 24, color: '#F59E0B', label: 'Desk worker (~2,000 kcal)  →  Endurance athlete (>4,000 kcal)', labelSize: 18, labelFill: '#CBD5E1' });
   tr(engBar, -290, 176);
 

@@ -74,7 +74,7 @@ scene('induction', S => {
   // 5. Lenz's Law + Left Hand (Motor) vs Right Hand (Generator)
   const gLenz = G(d.fg);
   E('rect', { x: -360, y: -230, width: 720, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, gLenz);
-  T(gLenz, 0, -186, "LENZ'S LAW & FLEMING'S RIGHT-HAND RULE", { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gLenz, 0, -186, "LENZ'S LAW & RIGHT-HAND RULE (beyond 4PH1)", { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Top Lenz visual: N approaches -> coil left face becomes N to repel!
   E('rect', { x: -332, y: -150, width: 664, height: 126, rx: 14, fill: 'rgba(167,139,250,0.1)', stroke: '#A78BFA', 'stroke-width': 2.5 }, gLenz);
   const lenzM = magnet(gLenz, 130, 38, { flip: true }); // S left, N right

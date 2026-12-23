@@ -1827,7 +1827,7 @@ export const MEMORY_PITFALLS: Record<string, TopicMemoryVault> = {
         "wrong": "Like sodium, iron forms only one ion, and its compounds are white.",
         "verdict": "Common Exam Slip",
         "why": "One fixed ion charge and white compounds are typical of Groups 1 and 2. When a question says 'with an example', name one for each property.",
-        "right": "Iron forms two ions, Fe²⁺ and Fe³⁺, and its compounds are coloured. (Extension, not in 4CH1: this is typical of transition elements, many of which are also catalysts.)"
+        "right": "Iron forms two ions, Fe²⁺ and Fe³⁺, and its compounds are coloured. (4CH1 needs these two ions and their sodium hydroxide tests. The rest is extension: this is typical of transition elements, many of which are also catalysts.)"
       },
       {
         "spec": "Edexcel 4CH1 · Structured QA",

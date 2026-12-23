@@ -17,7 +17,7 @@ scene('respiration', S => {
   const colSpecs = [
     {
       cx: -228, col: '#56D69B', bg: 'rgba(20,83,45,0.34)', title: 'AEROBIC',
-      sub: 'Mitochondria (cristae)', o2: 'O₂: YES (complete)',
+      sub: 'Mitochondria (mainly)', o2: 'O₂: YES (complete)',
       eq1: 'glucose + oxygen →', eq2: 'CO₂ + water', sym: 'C₆H₁₂O₆ + 6O₂ →\n6CO₂ + 6H₂O',
       en: 'HIGH (~2,870 kJ/mol)',
     },
@@ -50,7 +50,7 @@ scene('respiration', S => {
   });
   // Bottom rule banner inside comparator
   E('rect', { x: -332, y: 168, width: 664, height: 50, rx: 12, fill: 'rgba(153,27,27,0.45)', stroke: '#FFE45C', 'stroke-width': 2.5 }, eqG);
-  const eqFoot = T(eqG, 0, 199, 'EXOTHERMIC REACTION: RELEASES energy as ATP + heat — NEVER "creates" energy!', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
+  const eqFoot = T(eqG, 0, 199, 'EXOTHERMIC REACTION: RELEASES energy for ATP + heat — NEVER "creates" energy!', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   // Slamming stamp over comparator during 'notbreath'
   const nbStamp = sci11Stamp(eqG, 'RESPIRATION ≠ BREATHING!', '#EF4444');
@@ -59,7 +59,7 @@ scene('respiration', S => {
   // 2. Five Essential ATP Energy Uses Hub ('uses')
   const useG = G(d.fg);
   E('rect', { x: -360, y: -235, width: 720, height: 470, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, useG);
-  T(useG, 0, -194, 'FIVE CELL JOBS POWERED BY RELEASED ATP ENERGY', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(useG, 0, -194, 'FIVE JOBS POWERED BY THE ATP + HEAT PRODUCED', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const atpHub = G(useG); tr(atpHub, 0, 14);
   E('circle', { r: 62, fill: ball('#F59E0B', '#92400E'), stroke: '#FFE45C', 'stroke-width': 4 }, atpHub);
   const hubBolt = bolt(atpHub, 0.56); tr(hubBolt, 0, -12, 0.56);
@@ -151,12 +151,12 @@ scene('respiration', S => {
         eqCols.forEach(c => op(c, 0.3));
         nbStamp.set(P(t, at('notbreath') + 0.12, 0.35, linear));
         setText(eqTitle, 'EXOTHERMIC CELL REACTION — RELEASES ENERGY!');
-        setText(eqFoot, 'NEVER write "creates" or "makes" energy — write RELEASES energy (ATP + heat)!');
+        setText(eqFoot, 'NEVER write "creates" or "makes" energy — write RELEASES energy (for ATP + heat)!');
       } else if (inAer) {
         op(nbStamp, 0);
         op(eqCols[0], 1); op(eqCols[1], 0.32); op(eqCols[2], 0.32);
         setText(eqTitle, '1. AEROBIC RESPIRATION — COMPLETE OXIDATION');
-        setText(eqFoot, 'C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O · Mitochondria cristae · ~2,870 kJ/mol!');
+        setText(eqFoot, 'C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O · In mitochondria · ~2,870 kJ/mol!');
       } else if (inHum) {
         op(nbStamp, 0);
         op(eqCols[0], 0.32); op(eqCols[1], 1); op(eqCols[2], 0.32);

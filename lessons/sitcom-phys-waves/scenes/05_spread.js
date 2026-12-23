@@ -19,7 +19,7 @@ scene('spread', S => {
   // 1 & 2. Bespoke Ripple-Tank Diffraction Gap (diff + gap)
   const gDiff = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, gDiff);
-  T(gDiff, 0, -182, 'RIPPLE-TANK DIFFRACTION · GAP WIDTH vs WAVELENGTH λ', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gDiff, 0, -182, 'DIFFRACTION (BEYOND 4PH1) · GAP WIDTH vs WAVELENGTH λ', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Tank viewport (clipped)
   const dfClipId = 'dfclip32';
@@ -71,13 +71,13 @@ scene('spread', S => {
 
   // 7 ROYGBIV rays refracting inside prism and fanning out right face to screen at x = 192
   const ROY = [
-    ['Red', '#EF4444', -14, -46],
-    ['Orange', '#F97316', -6, -18],
-    ['Yellow', '#EAB308', 2, 10],
-    ['Green', '#22C55E', 10, 38],
-    ['Blue', '#3B82F6', 18, 66],
-    ['Indigo', '#6366F1', 26, 94],
-    ['Violet', '#A855F7', 34, 122],
+    ['Red', '#EF4444', -6, 44],
+    ['Orange', '#F97316', -2, 58],
+    ['Yellow', '#EAB308', 2, 72],
+    ['Green', '#22C55E', 6, 86],
+    ['Blue', '#3B82F6', 10, 100],
+    ['Indigo', '#6366F1', 14, 114],
+    ['Violet', '#A855F7', 18, 128],
   ];
   const royLines = ROY.map(([name, col, yFace, yOut]) => {
     const xFace = -65 + (yFace - (-128)) / 1.76;
@@ -87,9 +87,9 @@ scene('spread', S => {
   });
   // Right screen bar + Red/Violet callouts cleanly inside 355 border
   E('rect', { x: 192, y: -62, width: 10, height: 202, rx: 4, fill: '#334155', stroke: '#94A3B8', 'stroke-width': 2 }, gDisp);
-  T(gDisp, 212, -40, 'RED (least)', { size: 16, weight: 800, fill: '#FCA5A5' });
-  T(gDisp, 212, 42, 'ROYGBIV', { size: 16, weight: 800, fill: '#CBD5E1' });
-  T(gDisp, 212, 126, 'VIOLET (most!)', { size: 16, weight: 800, fill: '#D8B4FE' });
+  T(gDisp, 212, 47, 'RED (least)', { size: 16, weight: 800, fill: '#FCA5A5' });
+  T(gDisp, 212, 89, 'ROYGBIV', { size: 16, weight: 800, fill: '#CBD5E1' });
+  T(gDisp, 212, 131, 'VIOLET (most!)', { size: 16, weight: 800, fill: '#D8B4FE' });
 
   T(gDisp, 0, 178, 'Shorter λ (**violet**) travels slower in glass (higher **n**) → refracts **MOST**!', { size: 19, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
 

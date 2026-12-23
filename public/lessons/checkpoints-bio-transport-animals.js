@@ -10,7 +10,7 @@
         ['Capillary wall', 'one cell thick for short diffusion distance between blood and tissues'],
         ['Phagocytes vs lymphocytes', 'phagocytes engulf pathogens; lymphocytes produce specific antibodies'],
         ['Passive heart valves', 'opened and shut purely by blood pressure differences, never muscles'],
-        ['Cardiac output', 'heart rate multiplied by stroke volume per beat']
+        ['Cardiac output', 'heart rate multiplied by stroke volume, the volume per beat (beyond 4BI1)']
       ],
       qs: [
         { q: 'Which blood vessel carries oxygenated blood from the lungs back to the heart?', o: ['Pulmonary artery', 'Pulmonary vein', 'Vena cava', 'Coronary vein'], a: 1, e: 'Veins visit the heart; the pulmonary vein brings freshly oxygenated blood back from the lungs.' },
@@ -38,10 +38,10 @@
         ['Atrioventricular (AV) valves', 'tricuspid and bicuspid valves shut during ventricular systole, preventing backflow to atria'],
         ['Semilunar valves', 'close when ventricles relax, preventing backflow from aorta and pulmonary artery'],
         ['Lub-dub heart sounds', 'lub is AV valves shutting; dub is semilunar valves shutting'],
-        ['Sino-atrial node (SAN)', 'natural pacemaker in right atrium wall sending electrical impulses to start beats']
+        ['Sino-atrial node (SAN)', 'natural pacemaker in right atrium wall sending electrical impulses to start beats (beyond 4BI1)']
       ],
       qs: [
-        { q: 'Where is the heart’s natural pacemaker (the sino-atrial node, SAN) located?', o: ['In the thick wall of the left ventricle', 'Inside the septum between ventricles', 'At the entrance of the pulmonary vein', 'In the wall of the right atrium'], a: 3, e: 'The SAN sits in the right atrium wall and initiates each beat with an electrical impulse.' },
+        { q: 'Where is the heart’s natural pacemaker (the sino-atrial node, SAN) located?', o: ['In the thick wall of the left ventricle', 'Inside the septum between ventricles', 'At the entrance of the pulmonary vein', 'In the wall of the right atrium'], a: 3, e: 'The SAN sits in the right atrium wall and initiates each beat with an electrical impulse. (Beyond 4BI1.)' },
         { q: 'A trained athlete has a resting heart rate of 48 beats per minute. How long does one complete cardiac cycle last?', o: ['0.80 s', '1.25 s', '0.48 s', '2.08 s'], a: 1, e: 'Cycle duration = 60 ÷ heart rate = 60 ÷ 48 = 1.25 s (1.3 s to 2 s.f.).' }
       ]
     },
@@ -52,12 +52,12 @@
         ['Veins', 'thin walls, wide lumen, pocket valves preventing backflow of low-pressure blood'],
         ['Capillaries', 'one-cell-thick permeable walls and tiny lumen forcing red blood cells single-file'],
         ['Organ vessel sequence', 'artery to arteriole to capillary to venule to vein'],
-        ['Tissue fluid', 'formed by pressure filtration at arterial capillary end; bathes cells for diffusion'],
-        ['Lymph vessels', 'drain excess tissue fluid back to blood, preventing swelling (oedema)']
+        ['Tissue fluid', 'formed by pressure filtration at arterial capillary end; bathes cells for diffusion (beyond 4BI1)'],
+        ['Lymph vessels', 'drain excess tissue fluid back to blood, preventing swelling, oedema (beyond 4BI1)']
       ],
       qs: [
         { q: 'Which features best match a vein carrying low-pressure blood back to the heart?', o: ['Thick elastic wall, narrow lumen, no valves', 'One-cell-thick wall, tiny lumen, high pressure', 'Thin wall, wide lumen, pocket valves present', 'Thick muscular wall, wide lumen, no valves'], a: 2, e: 'Veins carry low-pressure blood, so they have thin walls, wide lumens for low resistance, and pocket valves preventing backflow.' },
-        { q: 'At the venous end of a capillary, why does most water return from tissue fluid into the blood?', o: ['Remaining plasma proteins lower blood water potential, drawing water back by osmosis', 'Ventricular systole directly sucks fluid through pocket valves', 'Red blood cells actively pump water using haemoglobin', 'Arterial pressure rises higher at the venous end than the arterial end'], a: 0, e: 'Large plasma proteins stay inside capillaries, keeping blood water potential lower so water returns by osmosis once pressure drops.' }
+        { q: 'At the venous end of a capillary, why does most water return from tissue fluid into the blood?', o: ['Remaining plasma proteins lower blood water potential, drawing water back by osmosis', 'Ventricular systole directly sucks fluid through pocket valves', 'Red blood cells actively pump water using haemoglobin', 'Arterial pressure rises higher at the venous end than the arterial end'], a: 0, e: 'Large plasma proteins stay inside capillaries, keeping blood water potential lower so water returns by osmosis once pressure drops. (Beyond 4BI1.)' }
       ]
     },
     blood: {
@@ -71,7 +71,7 @@
       ],
       qs: [
         { q: 'How is most carbon dioxide transported in human blood?', o: ['Bound inside platelets as fibrin threads', 'Dissolved in blood plasma as hydrogencarbonate ions (HCO₃⁻)', 'Converted into urea inside red blood cells', 'Bound to antibodies released by lymphocytes'], a: 1, e: 'Most CO₂ travels dissolved in blood plasma as hydrogencarbonate ions (HCO₃⁻).' },
-        { q: 'During blood clotting at a skin cut, which protein conversion forms the mesh that traps red blood cells?', o: ['Insoluble fibrin turns into soluble fibrinogen', 'Oxyhaemoglobin converts into insoluble collagen', 'Antibodies hydrolyse platelets into plasma', 'Soluble fibrinogen converts into insoluble fibrin threads'], a: 3, e: 'Platelets and clotting factors (with Ca²⁺ and vitamin K) convert soluble fibrinogen into an insoluble fibrin mesh.' }
+        { q: 'During blood clotting at a skin cut, which protein conversion forms the mesh that traps red blood cells?', o: ['Insoluble fibrin turns into soluble fibrinogen', 'Oxyhaemoglobin converts into insoluble collagen', 'Antibodies hydrolyse platelets into plasma', 'Soluble fibrinogen converts into insoluble fibrin threads'], a: 3, e: 'Platelets and clotting factors (with Ca²⁺) convert soluble fibrinogen into an insoluble fibrin mesh.' }
       ]
     },
     chd: {
@@ -80,13 +80,13 @@
         ['Coronary heart disease (CHD)', 'fatty atherosclerotic plaques narrow coronary arteries, cutting oxygen supply to heart muscle'],
         ['Angina vs heart attack', 'narrowing causes exertion chest pain; clot blockage kills oxygen-starved heart muscle'],
         ['CHD risk factors', 'saturated fat diet, smoking, lack of exercise, stress and genetics'],
-        ['Prevention vs treatment', 'diet, exercise and statins prevent CHD; stents and bypass surgery treat blockages'],
-        ['Exercise heart control', 'rising carbon dioxide alerts chemoreceptors and medulla to speed SAN; adrenaline also acts'],
-        ['Cardiac output', 'heart rate times stroke volume; divide cubic centimetres by 1,000 for cubic decimetres']
+        ['Prevention vs treatment', 'diet, exercise and statins prevent CHD; stents and bypass surgery treat blockages (beyond 4BI1)'],
+        ['Exercise heart control', 'rising carbon dioxide alerts chemoreceptors and medulla to speed the heart (SAN: beyond 4BI1); adrenaline also acts'],
+        ['Cardiac output', 'heart rate times stroke volume; divide cubic centimetres by 1,000 for cubic decimetres (beyond 4BI1)']
       ],
       qs: [
-        { q: 'Which option correctly lists two medical TREATMENTS for already-narrowed coronary arteries rather than preventative measures?', o: ['Stents and coronary bypass surgery', 'Stopping smoking and eating less saturated fat', 'Regular aerobic exercise and stress reduction', 'Taking statins before any narrowing occurs and eating more fibre'], a: 0, e: 'Stents prop narrowed arteries open and bypass surgery grafts a vessel around a blockage; lifestyle changes and statins prevent CHD.' },
-        { q: 'An athlete rests at 50 bpm with a stroke volume of 100 cm³. What is their cardiac output in dm³ per min?', o: ['0.5 dm³ per min', '500 dm³ per min', '5.0 dm³ per min', '50 dm³ per min'], a: 2, e: 'CO = 50 × 100 = 5,000 cm³ per min; divide by 1,000 to convert to 5.0 dm³ per min.' }
+        { q: 'Which option correctly lists two medical TREATMENTS for already-narrowed coronary arteries rather than preventative measures?', o: ['Stents and coronary bypass surgery', 'Stopping smoking and eating less saturated fat', 'Regular aerobic exercise and stress reduction', 'Taking statins before any narrowing occurs and eating more fibre'], a: 0, e: 'Stents prop narrowed arteries open and bypass surgery grafts a vessel around a blockage; lifestyle changes and statins prevent CHD. (Treatments are beyond 4BI1.)' },
+        { q: 'An athlete rests at 50 bpm with a stroke volume of 100 cm³. What is their cardiac output in dm³ per min?', o: ['0.5 dm³ per min', '500 dm³ per min', '5.0 dm³ per min', '50 dm³ per min'], a: 2, e: 'CO = 50 × 100 = 5,000 cm³ per min; divide by 1,000 to convert to 5.0 dm³ per min. (Cardiac output is beyond 4BI1.)' }
       ]
     }
   };

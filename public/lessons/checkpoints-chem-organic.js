@@ -9,7 +9,7 @@
         ['Bromine water test', 'unsaturated alkenes turn orange bromine water colourless, never write clear'],
         ['Dispersion forces', 'weak intermolecular attractions overcome when hydrocarbons boil, leaving covalent bonds intact'],
         ['Cracking', 'thermal decomposition at 600–700 °C breaking strong C–C bonds in long alkanes'],
-        ['Zymase', 'yeast enzyme that ferments glucose into ethanol at around 35 °C']
+        ['Zymase', 'yeast enzyme that ferments glucose into ethanol at about 30 °C']
       ],
       qs: [
         { q: 'What exact colour change must you write when ethene is shaken with bromine water?', o: ['Orange to clear', 'Orange to colourless', 'Colourless to orange', 'Orange to green'], a: 1, e: 'Always write orange to colourless; clear only means transparent, which orange bromine water already is.' },
@@ -23,7 +23,7 @@
         ['Crude oil', 'finite non-renewable mixture of hydrocarbons separated physically by fractional distillation'],
         ['Fractional distillation', 'separating liquids by boiling point in a column hot below, cool above'],
         ['Viscosity', 'how thick and slow-flowing a liquid is; increases down the column'],
-        ['Bitumen', 'longest-chain residue collected above 400 °C for surfacing roads and roofing']
+        ['Bitumen', 'longest-chain residue, boiling above 400 °C, used for surfacing roads and roofing']
       ],
       qs: [
         { q: 'Which property DECREASES as you go down a fractionating column towards longer chains?', o: ['Boiling point', 'Viscosity', 'Chain length', 'Flammability'], a: 3, e: 'Going down the column, chain length, boiling point and viscosity increase, while flammability decreases.' },
@@ -63,14 +63,14 @@
       title: 'Alcohols, carboxylic acids & esters',
       words: [
         ['Hydroxyl group (–OH)', 'functional group of alcohols such as ethanol, C₂H₅OH'],
-        ['Fermentation', 'anaerobic breakdown of glucose by yeast zymase at ~30–37 °C into ethanol'],
+        ['Fermentation', 'anaerobic breakdown of glucose by yeast zymase at about 30 °C into ethanol and carbon dioxide'],
         ['Catalytic hydration', 'ethene plus steam with H₃PO₄ catalyst at ~300 °C and ~60 atm'],
         ['Carboxylic acid (–COOH)', 'weak acid that partially ionises in water, such as ethanoic acid'],
         ['Oxidation of ethanol', 'converts ethanol to ethanoic acid using dichromate(VI) orange to green, or air'],
         ['Esterification', 'reversible reaction of acid and alcohol with conc. H₂SO₄ forming ester and water']
       ],
       qs: [
-        { q: 'Which row correctly states the conditions for making ethanol by fermentation?', o: ['Ethene + steam, H₃PO₄ catalyst, 300 °C, 60 atm', 'Glucose + yeast, ~30–37 °C, anaerobic (no air)', 'Glucose + nickel catalyst, 150 °C, excess oxygen', 'Ethanoic acid + yeast, conc. H₂SO₄, 35 °C'], a: 1, e: 'Fermentation uses aqueous glucose and yeast (zymase) at ~30–37 °C under anaerobic conditions.' },
+        { q: 'Which row correctly states the conditions for making ethanol by fermentation?', o: ['Ethene + steam, H₃PO₄ catalyst, 300 °C, 60 atm', 'Glucose + yeast, ~30 °C, anaerobic (no air)', 'Glucose + nickel catalyst, 150 °C, excess oxygen', 'Ethanoic acid + yeast, conc. H₂SO₄, 35 °C'], a: 1, e: 'Fermentation uses aqueous glucose and yeast (zymase) at ~30 °C under anaerobic conditions.' },
         { q: 'Methanol is gently warmed with propanoic acid and a concentrated sulfuric acid catalyst. What ester forms?', o: ['Propyl methanoate', 'Ethyl propanoate', 'Propanoic methanol', 'Methyl propanoate'], a: 3, e: 'Name the alcohol part first (-yl → methyl) and the carboxylic acid part second (-anoate → propanoate).' }
       ]
     },
@@ -78,7 +78,7 @@
       title: 'Addition vs condensation polymers',
       words: [
         ['Addition polymerisation', 'unsaturated C=C monomers join into a polymer chain with no other product'],
-        ['Repeat unit', 'smallest repeating group drawn in square brackets with crossing bonds and subscript n'],
+        ['Repeat unit', 'smallest repeating group, drawn with a bond at each end (brackets and n show the whole polymer)'],
         ['Condensation polymerisation', 'monomers with two functional groups join, eliminating a small molecule like water'],
         ['PET and nylon', 'condensation polymers formed with ester (–COO–) or amide (–CO–NH–) links losing H₂O'],
         ['Non-biodegradable', 'chemically inert plastics that microorganisms cannot break down naturally'],

@@ -113,7 +113,7 @@ scene('crude', S => {
 
   // Right: Long chain (C8)
   E('rect', { x: 28, y: -146, width: 298, height: 248, rx: 16, fill: 'rgba(180,83,9,0.25)', stroke: '#FB923C', 'stroke-width': 3 }, forcesPanel);
-  T(forcesPanel, 177, -112, 'LONG CHAIN (e.g. C₈)', { size: 19, weight: 800, anchor: 'middle', fill: '#FDBA74' });
+  T(forcesPanel, 177, -112, 'LONG CHAIN (e.g. C₇)', { size: 19, weight: 800, anchor: 'middle', fill: '#FDBA74' });
   const lgTop = G(forcesPanel), lgBot = G(forcesPanel);
   for (let k = 0; k < 7; k++) {
     const dx = -108 + k * 36;

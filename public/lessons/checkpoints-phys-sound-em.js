@@ -52,7 +52,7 @@
         ['Ultrasound', 'longitudinal sound waves with frequencies above 20 kHz, beyond human hearing'],
         ['Sonar depth formula', 'depth equals wave speed times round-trip echo time divided by two'],
         ['Cavitation', 'rapid formation and violent collapse of microscopic bubbles used in ultrasonic cleaning'],
-        ['Doppler effect', 'apparent change in observed frequency and wavelength when a wave source moves'],
+        ['Doppler effect', 'apparent change in observed frequency and wavelength when a wave source moves relative to an observer'],
         ['Doppler constant speed', 'wave speed in air stays constant while moving wavefronts bunch or stretch']
       ],
       qs: [
@@ -81,7 +81,7 @@
         ['Infrared uses and hazard', 'TV remotes, thermal imaging and heaters; high intensity causes skin burns'],
         ['Ultraviolet hazard', 'ionising surface-cell damage causing sunburn, skin cancer, and eye cataracts'],
         ['X-ray uses', 'medical bone imaging and airport security bag scanning'],
-        ['Gamma ray uses and shielding', 'radiotherapy and medical sterilisation; shielded by thick lead, screens and film-badge dosimeters']
+        ['Gamma ray uses and shielding', 'radiotherapy and medical sterilisation; shielded by thick lead and lead screens; film badges only record the dose']
       ],
       qs: [
         { q: 'Which three regions of the electromagnetic spectrum are ionising radiation capable of damaging DNA?', o: ['Radio waves, microwaves, and infrared', 'Infrared, visible light, and ultraviolet', 'Ultraviolet, X-rays, and gamma rays', 'Microwaves, X-rays, and gamma rays'], a: 2, e: 'Only the highest-frequency bands — UV, X-rays, and gamma rays — carry enough energy per wave to ionise atoms and mutate DNA.' },

@@ -33,7 +33,7 @@
     barriers: {
       title: 'Body’s non-specific defences',
       words: [
-        ['Non-specific defences', 'physical and chemical barriers blocking all pathogens equally before immune targeting'],
+        ['Non-specific defences', 'physical and chemical barriers that work the same way whichever pathogen arrives'],
         ['Skin and sebum', 'tough keratinised physical barrier plus slightly acidic sebum inhibiting microbes'],
         ['Lysozyme', 'antibacterial enzyme in tears, saliva and nasal secretions digesting bacterial walls'],
         ['Mucociliary escalator', 'goblet-cell mucus traps pathogens; beating cilia sweep mucus upward to be swallowed'],
@@ -52,7 +52,7 @@
         ['Complementary binding', 'antibody binding site matches one specific antigen shape like lock and key'],
         ['Clonal expansion', 'matching B-lymphocyte divides rapidly into antibody-secreting plasma cells and memory cells'],
         ['Antibody actions', 'agglutinate (clump) pathogens, neutralise toxins and flag targets for phagocytosis'],
-        ['Helper T-cells and HIV', 'HIV destroys helper T-lymphocytes, crippling immunity so secondary infections turn fatal (AIDS)']
+        ['Helper T-cells and HIV', 'HIV destroys helper T-lymphocytes, crippling immunity so other infections can turn fatal (AIDS); T-cells are beyond 4BI1']
       ],
       qs: [
         { q: 'How do phagocytes destroy invading bacteria during phagocytosis?', o: ['By secreting Y-shaped antibodies that turn bacteria into fibrin', 'By engulfing them into a phagosome where lysosomes digest them with enzymes', 'By pumping hydrochloric acid across the capillary wall', 'By releasing penicillin from their nucleus'], a: 1, e: 'Phagocytes act non-specifically: they engulf pathogens into a phagosome and lysosomes digest them with enzymes.' },
@@ -63,10 +63,10 @@
       title: 'Immunity, vaccination & graphs',
       words: [
         ['Active immunity', 'own lymphocytes make antibodies and memory cells; slower start, long-lasting protection'],
-        ['Passive immunity', 'ready-made donor antibodies give immediate short-lived protection with no memory cells'],
+        ['Passive immunity', 'ready-made donor antibodies give immediate short-lived protection with no memory cells (beyond 4BI1)'],
         ['Vaccination', 'weakened, killed or fragmented antigens stimulate artificial active immunity without disease'],
         ['Secondary immune response', 'memory cells trigger shorter lag, steeper rise, higher peak and longer persistence'],
-        ['Herd immunity', 'high immune fraction breaks transmission chains, protecting newborns and immunocompromised people']
+        ['Herd immunity', 'high immune fraction breaks transmission chains, protecting newborns and immunocompromised people (beyond 4BI1)']
       ],
       qs: [
         { q: 'Which type of immunity is provided by a vaccine containing killed (inactivated) pathogens?', o: ['Natural passive immunity', 'Artificial passive immunity', 'Artificial active immunity', 'Natural active immunity'], a: 2, e: 'Even inactivated vaccines display antigens so YOUR lymphocytes make antibodies and memory cells — artificial active immunity.' },

@@ -52,12 +52,12 @@
         ['Adrenaline', 'from adrenal glands for fight or flight: faster heart, breathing and raised glucose'],
         ['Negative feedback', 'corrective response opposes the initial change to restore the normal set point'],
         ['Insulin', 'pancreatic hormone lowering blood glucose by storing glucose as glycogen in liver'],
-        ['Glucagon', 'pancreatic hormone raising blood glucose by breaking liver glycogen back to glucose'],
-        ['Type 1 vs Type 2 diabetes', 'Type 1 lacks insulin (needs injections); Type 2 has insulin-resistant body cells']
+        ['Glucagon', 'pancreatic hormone that raises blood glucose by breaking down liver glycogen (beyond 4BI1)'],
+        ['Type 1 vs Type 2 diabetes', 'Type 1 lacks insulin (needs injections); Type 2 cells resist insulin (beyond 4BI1)']
       ],
       qs: [
-        { q: 'Which statement accurately distinguishes glycogen from glucagon?', o: ['Both are hormones made by the liver to destroy excess glucose', 'Glycogen is a hormone raising glucose; glucagon is a storage carbohydrate', 'Glycogen is a storage carbohydrate in liver and muscles; glucagon is a pancreatic hormone', 'Glycogen is injected for Type 1 diabetes; glucagon digests protein'], a: 2, e: 'Glucagon (hormone released when glucose is gone) makes the liver convert stored glycogen back into glucose.' },
-        { q: 'Why must a patient with Type 1 diabetes inject insulin rather than swallow insulin tablets?', o: ['Insulin is a protein hormone that digestive proteases in the gut would break down', 'Insulin cannot cross capillary walls from the small intestine', 'Stomach acid converts insulin directly into glucagon', 'Tablets only work on insulin-resistant Type 2 muscle cells'], a: 0, e: 'Proteases like pepsin and trypsin would digest swallowed protein hormones before they could enter blood intact.' }
+        { q: 'Which statement accurately distinguishes glycogen from glucagon (beyond 4BI1)?', o: ['Both are hormones made by the liver to destroy excess glucose', 'Glycogen is a hormone raising glucose; glucagon is a storage carbohydrate', 'Glycogen is a storage carbohydrate in liver and muscles; glucagon is a pancreatic hormone', 'Glycogen is injected for Type 1 diabetes; glucagon digests protein'], a: 2, e: 'Glucagon (hormone released when glucose is gone) makes the liver convert stored glycogen back into glucose.' },
+        { q: 'Beyond 4BI1: why must a patient with Type 1 diabetes inject insulin rather than swallow insulin tablets?', o: ['Insulin is a protein hormone that digestive proteases in the gut would break down', 'Insulin cannot cross capillary walls from the small intestine', 'Stomach acid converts insulin directly into glucagon', 'Tablets only work on insulin-resistant Type 2 muscle cells'], a: 0, e: 'Proteases like pepsin and trypsin would digest swallowed protein hormones before they could enter blood intact.' }
       ]
     },
     homeostasis: {
@@ -65,7 +65,7 @@
       words: [
         ['Thermoregulation (37 °C)', 'hypothalamus keeps core near enzyme optimum via vasodilation, sweating, vasoconstriction and shivering'],
         ['Vasodilation', 'skin arterioles widen so more blood flows near surface to radiate heat'],
-        ['Ultrafiltration', 'high pressure at Bowman’s capsule filters small solutes while plasma proteins stay'],
+        ['Ultrafiltration', 'high pressure in the glomerulus forces small molecules into Bowman’s capsule; proteins stay in the blood'],
         ['Selective reabsorption (PCT)', 'proximal convoluted tubule actively reabsorbs 100% of glucose back into blood'],
         ['ADH osmoregulation', 'pituitary releases more ADH when dehydrated, raising collecting duct permeability for osmosis']
       ],
@@ -81,7 +81,7 @@
         ['Auxin in shoots', 'made at shoot tip; migrates to shaded side, promoting cell elongation'],
         ['Auxin in horizontal roots', 'collects on lower side and inhibits elongation, bending the root downward'],
         ['Mica and agar proofs', 'impermeable mica stops bending; off-centre auxin agar bends tipless shoots in dark'],
-        ['Commercial synthetic auxins', 'rooting powder clones stem cuttings; 2,4-D kills broad-leaved weeds selectively']
+        ['Commercial synthetic auxins', 'rooting powder clones cuttings; 2,4-D kills broad-leaved weeds only (beyond 4BI1)']
       ],
       qs: [
         { q: 'When light shines on one side of a plant shoot, why does the shoot bend towards the light?', o: ['Auxin migrates to the shaded side and promotes faster cell elongation there', 'Light destroys auxin on the lit side so cells shrink', 'Auxin causes rapid mitosis only on the lit side', 'Gravity pulls water out of cells on the shaded side'], a: 0, e: 'Auxin accumulates on the shaded side (never destroyed by light) and promotes cell elongation, bending the shoot towards light.' },

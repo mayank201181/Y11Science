@@ -50,7 +50,7 @@ scene('smoking', S => {
   const smkCols = [
     {
       cx: -228, col: '#F59E0B', bg: 'rgba(120,53,15,0.38)', title: 'TAR',
-      tag: 'Sticky Carcinogen',
+      tag: 'Sticky mix with carcinogens',
       lines: '• Paralyses & destroys\n  airway **cilia**\n• Mucus & bacteria\n  → **bronchitis**\n• Carcinogens mutate\n  DNA → **lung cancer**',
     },
     {

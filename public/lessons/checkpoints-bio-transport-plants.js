@@ -21,10 +21,10 @@
       title: 'Xylem, phloem & vascular layout',
       words: [
         ['Lignin', 'waterproof polymer strengthening dead xylem walls against suction collapse'],
-        ['Translocation', 'active phloem transport of sucrose and amino acids from source to sink'],
+        ['Translocation', 'movement of sucrose and amino acids in phloem, source to sink, using ATP (word is beyond 4BI1)'],
         ['Sieve tubes and companion cells', 'living phloem tubes with sieve plates; companion cells supply ATP'],
         ['Root and stem layout', 'root has central xylem star; stem ring has xylem inner, phloem outer'],
-        ['Leaf vein layout', 'xylem sits on the upper surface and phloem on the lower surface'],
+        ['Leaf vein layout', 'in each vein, xylem is on the upper side and phloem on the lower side'],
         ['Ring-barking', 'removes outer phloem, leaving inner xylem intact so roots starve of sugar']
       ],
       qs: [
@@ -37,9 +37,9 @@
       words: [
         ['Root hair adaptations', 'long extension increases surface area; thin walls and no cuticle speed absorption'],
         ['Root water uptake', 'water enters by osmosis from higher soil water potential to lower sap potential'],
-        ['Casparian strip', 'waterproof suberin band in endodermis forcing water through living cells into xylem'],
+        ['Casparian strip', 'waterproof suberin band in endodermis forcing water through living cells (beyond 4BI1)'],
         ['Root active transport', 'membrane carrier proteins pump mineral ions uphill using mitochondrial ATP'],
-        ['Waterlogged soil', 'lacks oxygen, reducing aerobic respiration and ATP so active ion uptake stalls']
+        ['Waterlogged soil', 'lacks oxygen, reducing aerobic respiration and ATP so active ion uptake slows greatly']
       ],
       qs: [
         { q: 'Why do root hair cells contain many mitochondria but zero chloroplasts?', o: ['Mitochondria perform photosynthesis in dark soil', 'Chloroplasts block water moving by osmosis', 'Mitochondria produce lignin for the root hair wall', 'Underground roots get no light, and mitochondria release ATP for active transport of ions'], a: 3, e: 'No light reaches underground soil, while mitochondria supply ATP for active mineral ion uptake.' },
@@ -52,12 +52,12 @@
         ['Transpiration', 'loss of water vapour from aerial parts, mainly stomata, by evaporation and diffusion'],
         ['Transpiration stream', 'continuous upward water flow from soil through roots and xylem to leaves'],
         ['Cohesion and adhesion', 'water molecules stick together by hydrogen bonds and grip xylem walls'],
-        ['Stomatal opening', 'in light, guard cells absorb potassium ions, gain water by osmosis and turn turgid'],
+        ['Stomatal opening', 'in light, guard cells absorb ions (K⁺, beyond 4BI1), gain water by osmosis and turn turgid'],
         ['Wilting', 'drooping when transpiration exceeds water uptake, making cells flaccid and closing stomata']
       ],
       qs: [
         { q: 'Which property of water enables evaporation from leaves to pull an unbroken column up a 30-metre tree?', o: ['Active pumping by dead xylem walls', 'High solubility of sucrose in xylem', 'Cohesion between water molecules due to hydrogen bonds', 'Peristalsis in the stem cortex'], a: 2, e: 'Cohesion (hydrogen bonds between water molecules) transmits tension continuously down the xylem column.' },
-        { q: 'In bright light, how do guard cells cause a stomatal pore to open?', o: ['They actively absorb potassium ions, water enters by osmosis, and turgid cells bow outward', 'They pump water molecules directly out of the pore using ATP', 'They lose potassium ions and shrink flat to pull the pore wide', 'Water evaporates from the waxy cuticle, stretching the epidermis'], a: 0, e: 'Active uptake of K⁺ lowers water potential inside guard cells, so water enters by osmosis and turgid cells bow apart.' }
+        { q: 'In bright light, how do guard cells cause a stomatal pore to open?', o: ['They actively absorb potassium ions, water enters by osmosis, and turgid cells bow outward', 'They pump water molecules directly out of the pore using ATP', 'They lose potassium ions and shrink flat to pull the pore wide', 'Water evaporates from the waxy cuticle, stretching the epidermis'], a: 0, e: 'Active uptake of K⁺ lowers water potential inside guard cells, so water enters by osmosis and turgid cells bow apart. (Naming K⁺ is beyond 4BI1.)' }
       ]
     },
     factors: {
@@ -67,11 +67,11 @@
         ['Temperature effect', 'higher kinetic energy speeds evaporation, steepening the water vapour concentration gradient'],
         ['Humidity effect', 'sole inverse factor: humid air shrinks the concentration gradient, slowing diffusion'],
         ['Wind effect', 'sweeps away the humid boundary layer outside stomata, restoring a steep gradient'],
-        ['Xerophyte adaptations', 'thick cuticle, sunken stomata, leaf hairs and spines reduce water loss']
+        ['Xerophyte adaptations', 'thick cuticle, sunken stomata, leaf hairs and spines reduce water loss (beyond 4BI1)']
       ],
       qs: [
         { q: 'Which single environmental change DECREASES the rate of transpiration?', o: ['Increasing temperature', 'Increasing air humidity', 'Increasing wind speed', 'Increasing light intensity'], a: 1, e: 'High humidity reduces the water vapour concentration gradient between the leaf air spaces and outside air.' },
-        { q: 'How do sunken stomata in pits and leaf hairs help desert xerophytes conserve water?', o: ['They stop xylem cohesion from pulling water upward', 'They prevent sunlight from reaching the palisade layer', 'They pump water vapour back into the spongy mesophyll', 'They trap a humid microclimate around stomata, shrinking the concentration gradient'], a: 3, e: 'Trapped humid air right outside sunken stomata reduces the water vapour concentration gradient and slows diffusion.' }
+        { q: 'How do sunken stomata in pits and leaf hairs help desert xerophytes conserve water?', o: ['They stop xylem cohesion from pulling water upward', 'They prevent sunlight from reaching the palisade layer', 'They pump water vapour back into the spongy mesophyll', 'They trap a humid microclimate around stomata, shrinking the concentration gradient'], a: 3, e: 'Trapped humid air right outside sunken stomata reduces the water vapour concentration gradient and slows diffusion. (Xerophytes are beyond 4BI1.)' }
       ]
     },
     potometer: {

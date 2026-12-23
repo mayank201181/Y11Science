@@ -24,7 +24,7 @@ scene('hooke', S => {
 
   // 1. Hooke's Law equation card
   const cLaw = sci11Card(d.fg,
-    "**HOOKE'S LAW:  F = k x**\n• **Extension x** (m) is directly proportional to **Force F** (N), up to the **limit of proportionality**.\n• **k** = **spring constant** (stiffness, in **N/m**) — stiffer spring = larger **k**!",
+    "**HOOKE'S LAW:  F = k x**\n• **Extension x** (m) is directly proportional to **Force F** (N), up to the **limit of proportionality**.\n• **k** = **spring constant** (**N/m**, beyond 4PH1) — stiffer spring = larger **k**!",
     { w: 720, size: 26, tab: "HOOKE'S LAW", tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 1: Animated Spring + Ruler + Eye-level Pointer (shared by prac & trap)
@@ -56,7 +56,7 @@ scene('hooke', S => {
 
   // Right panels inside gPrac: prac steps vs trap calculation
   const pracCard = sci11Card(gPrac,
-    '**REQUIRED PRACTICAL:**\n1. Measure **original length** first\n2. Read pointer at **eye level** (avoids **parallax error**)\n3. Add **1 N** slotted masses\n4. **x = new − original**',
+    '**REQUIRED PRACTICAL:**\n1. Measure **original length** first\n2. Read pointer at **eye level** (avoids **parallax error**)\n3. Add **1 N** slotted weights\n4. **x = new − original**',
     { w: 350, size: 21, stroke: SCI11.accent, boldFill: '#FFE45C' });
   tr(pracCard, 165, 6);
 
@@ -105,7 +105,7 @@ scene('hooke', S => {
   // 5. Shaded Area = Elastic Potential Energy = ½kx²
   const gEpe = G(d.fg);
   E('rect', { x: -360, y: -220, width: 720, height: 440, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, gEpe);
-  T(gEpe, 0, -174, 'AREA UNDER F–x GRAPH = ELASTIC POTENTIAL ENERGY', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gEpe, 0, -174, 'F–x AREA = ELASTIC POTENTIAL ENERGY (beyond 4PH1)', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('line', { x1: -275, y1: 108, x2: 18, y2: 108, stroke: '#CBD5E1', 'stroke-width': 3.5 }, gEpe);
   E('line', { x1: -275, y1: 108, x2: -275, y2: -118, stroke: '#CBD5E1', 'stroke-width': 3.5 }, gEpe);
   const areaTri = E('polygon', { points: '-275,108 -30,108 -30,-88', fill: 'rgba(245,183,49,0.34)', stroke: '#FFE45C', 'stroke-width': 3 }, gEpe);

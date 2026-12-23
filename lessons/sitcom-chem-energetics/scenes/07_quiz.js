@@ -26,7 +26,7 @@ scene('quiz', S => {
 
   const score = chip(panel, 'BENDO/MEXO  ·  m = WATER  ·  SIGNS LOCKED!', { size: 20, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFFFFF' });
   tr(score, 0, 82);
-  const sub = T(panel, 0, 148, '"Melting ice = endothermic (+ΔH), lid cuts heat loss!" — Rohan', { size: 18, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
+  const sub = T(panel, 0, 148, '"Melting ice = endothermic (+ΔH), lid cuts heat gain!" — Rohan', { size: 18, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   const base = sci11QuizScene(S, {
     accent: SCI11.gold,

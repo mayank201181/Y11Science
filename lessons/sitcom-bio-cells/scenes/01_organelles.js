@@ -47,7 +47,7 @@ scene('organelles', S => {
   const sp2 = spark(mitoCard, 20, { color: '#FFE45C', seed: 4 });
   const sp3 = spark(mitoCard, 18, { color: '#56D69B', seed: 7 });
   T(mitoCard, 0, 112, 'Folded **cristae** increase surface area for ATP enzymes', { size: 20, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
-  T(mitoCard, 0, 154, 'Glucose + O₂ → **RELEASES ATP energy** (NEVER "makes" energy!)', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B', boldFill: '#FFE45C', font: FB });
+  T(mitoCard, 0, 154, 'Glucose + O₂ → **RELEASES energy as ATP** (NEVER "makes" energy!)', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B', boldFill: '#FFE45C', font: FB });
 
   // 3. Bespoke Plant Cell Blueprint (CCV + plant + chloro)
   const plantPanel = G(d.fg);

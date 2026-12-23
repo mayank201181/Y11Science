@@ -137,7 +137,7 @@ scene('halflife', S => {
   // 5. Two Exam Traps Side-by-Side ('examples')
   const trapComp = sci11Compare(d.fg,
     {
-      title: 'COUNT HALVINGS (NEVER ÷ n!)',
+      title: 'COUNT HALVINGS (NEVER RATE ÷ n!)',
       col: SCI11.sky,
       body: '**640 → 80 counts/min** in **30 min**:\n640 → 320 → 160 → 80 = **3 halvings**\n\n**t½ = 30 ÷ 3 = 10 minutes**\n(NEVER do 640 ÷ 3!)',
     },

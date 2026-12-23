@@ -23,19 +23,19 @@ scene('graphs', S => {
   // 4 segments: flat stationary -> straight slope -> accelerating curve -> decelerating curve
   E('line', { x1: -280, y1: 90, x2: -170, y2: 90, stroke: '#38BDF8', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
   T(gDT, -225, 72, 'Stationary', { size: 17, weight: 800, anchor: 'middle', fill: '#38BDF8' });
-  E('line', { x1: -170, y1: 90, x2: -45, y2: 8, stroke: '#56D69B', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
-  T(gDT, -118, 16, 'Constant\nspeed', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', lh: 20 });
-  E('path', { d: 'M-45,8 Q45,-12 125,-105', fill: 'none', stroke: '#FFE45C', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
-  T(gDT, 24, -74, 'Accelerating\n(steeper)', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C', lh: 20 });
-  E('path', { d: 'M125,-105 Q205,-124 285,-130', fill: 'none', stroke: '#F06A8A', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
-  T(gDT, 222, -96, 'Decelerating\n(shallower)', { size: 17, weight: 800, anchor: 'middle', fill: '#F06A8A', lh: 20 });
+  E('line', { x1: -170, y1: 90, x2: -60, y2: 68, stroke: '#56D69B', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
+  T(gDT, -118, 34, 'Constant\nspeed', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', lh: 20 });
+  E('path', { d: 'M-60,68 Q25,51 110,-36', fill: 'none', stroke: '#FFE45C', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
+  T(gDT, 12, -46, 'Accelerating\n(steeper)', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C', lh: 20 });
+  E('path', { d: 'M110,-36 Q197,-125 285,-130', fill: 'none', stroke: '#F06A8A', 'stroke-width': 6, 'stroke-linecap': 'round' }, gDT);
+  T(gDT, 245, -66, 'Decelerating\n(shallower)', { size: 17, weight: 800, anchor: 'middle', fill: '#F06A8A', lh: 20 });
   // Tangent + large rise/run triangle overlay (revealed on 'tangent')
   const tanG = G(gDT);
-  E('line', { x1: -22, y1: 68, x2: 145, y2: -140, stroke: '#FFFFFF', 'stroke-width': 3.5, 'stroke-dasharray': '10 6' }, tanG);
-  E('polygon', { points: '5,34 115,34 115,-103', fill: 'rgba(255,228,92,0.16)', stroke: '#FFE45C', 'stroke-width': 2.5 }, tanG);
-  E('circle', { cx: 60, cy: -34, r: 8, fill: '#FFFFFF', stroke: '#FFE45C', 'stroke-width': 3 }, tanG);
-  T(tanG, 128, -32, 'rise\nΔd', { size: 17, weight: 800, anchor: 'start', fill: '#FFE45C', lh: 19 });
-  T(tanG, 60, 58, 'run Δt', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  E('line', { x1: -22, y1: 73, x2: 145, y2: -57, stroke: '#FFFFFF', 'stroke-width': 3.5, 'stroke-dasharray': '10 6' }, tanG);
+  E('polygon', { points: '5,52 115,52 115,-34', fill: 'rgba(255,228,92,0.16)', stroke: '#FFE45C', 'stroke-width': 2.5 }, tanG);
+  E('circle', { cx: 60, cy: 9, r: 8, fill: '#FFFFFF', stroke: '#FFE45C', 'stroke-width': 3 }, tanG);
+  T(tanG, 124, 4, 'rise\nΔd', { size: 17, weight: 800, anchor: 'start', fill: '#FFE45C', lh: 19 });
+  T(tanG, 60, 72, 'run Δt', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const tanChip = chip(tanG, 'Tangent gradient = instantaneous speed!', { size: 19, fill: '#1E293B', stroke: '#FFE45C', sw: 2.5, color: '#FFE45C' });
   tr(tanChip, 10, 194);
   const dtFoot = T(gDT, 0, 198, 'Speed = **gradient = Δdistance ÷ Δtime**', { size: 21, weight: 800, anchor: 'middle', fill: '#F8FAFC', boldFill: '#56D69B', font: FB });

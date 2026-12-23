@@ -12,7 +12,7 @@ scene('vaccines', S => {
   // 1. Bespoke Active vs Passive 4-Row Comparison Matrix (actpass + active + passive)
   const matG = G(d.fg);
   E('rect', { x: -360, y: -235, width: 720, height: 470, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, matG);
-  T(matG, 0, -194, 'ACTIVE vs PASSIVE IMMUNITY — MASTER TABLE', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(matG, 0, -194, 'ACTIVE vs PASSIVE IMMUNITY (beyond 4BI1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Column headers
   E('rect', { x: -336, y: -162, width: 196, height: 42, rx: 8, fill: '#1E293B' }, matG);
@@ -105,7 +105,7 @@ scene('vaccines', S => {
   // 4. Bespoke Herd Immunity Network ('herd')
   const herdG = G(d.fg);
   E('rect', { x: -360, y: -235, width: 720, height: 470, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, herdG);
-  T(herdG, 0, -194, 'HERD IMMUNITY — BREAKING TRANSMISSION CHAINS', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(herdG, 0, -194, 'HERD IMMUNITY (beyond 4BI1): BREAKING CHAINS', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Grid of community nodes: 1 infected (red), mostly immune (green), 2 vulnerable protected (blue)
   const nodes = [

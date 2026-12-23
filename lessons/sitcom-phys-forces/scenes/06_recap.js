@@ -20,7 +20,7 @@ scene('recap', S => {
     ['t2', 'TRAP 2', '✗  Swapping mass & weight, or saying speed affects only braking distance\n✓  **Mass (kg)** constant · **Weight W = mg (N)** · Speed raises **BOTH** (×2 & ×4)!'],
     ['t3', 'TRAP 3', '✗  Dividing by total spring length, or merging limit of proportionality & elastic limit\n✓  **x = new − original** (in m!) · Limit of prop = curves · Elastic limit = permanent stretch!'],
     ['t4', 'TRAP 4', '✗  Forgetting perpendicular distance, writing N/m, or missing an existing weight\n✓  **M = F × d⊥ (N m)** · Sum **ALL** existing CW and ACW moments!'],
-    ['t5', 'TRAP 5', '✗  Claiming constant-speed circular motion has zero resultant force\n✓  Direction changes → inward **centripetal force** · Lose grip → straight **tangent**!'],
+    ['t5', 'TRAP 5', '✗  Claiming steady circular motion has zero resultant force (beyond 4PH1)\n✓  Direction changes → inward **centripetal force** · Lose grip → straight **tangent**!'],
     ['t6', 'TRAP 6', '✗  Writing that crumple zones, airbags or seatbelts "absorb momentum"\n✓  **SAME Δp**, **LONGER collision time Δt** → smaller rate of Δp / **smaller force F**!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 715, size: 24, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 

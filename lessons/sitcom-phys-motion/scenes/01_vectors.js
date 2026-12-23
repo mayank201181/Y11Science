@@ -69,7 +69,7 @@ scene('vectors', S => {
   // 4. Bespoke Circular Motion Rotating Velocity Vector Spinner (lines circle + circfix)
   const gCirc = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.rose, 'stroke-width': 4 }, gCirc);
-  T(gCirc, 0, -180, 'CIRCULAR MOTION AT CONSTANT SPEED (5 m/s)', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gCirc, 0, -180, 'CIRCULAR MOTION AT 5 m/s (beyond 4PH1)', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('circle', { cx: -120, cy: 12, r: 108, fill: 'none', stroke: 'rgba(56,189,248,0.45)', 'stroke-width': 6, 'stroke-dasharray': '12 8' }, gCirc);
   E('circle', { cx: -120, cy: 12, r: 6, fill: '#94A3B8' }, gCirc);
   const orbG = G(gCirc);

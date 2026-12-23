@@ -14,7 +14,7 @@ scene('empirical', S => {
   // 1. Empirical vs Molecular Compare ('defs')
   const cDefs = sci11Compare(d.fg,
     { title: 'EMPIRICAL FORMULA', col: '#38BDF8', body: '**Simplest whole-number ratio** of atoms in a compound.\n\nExample: **CH₂O** (ratio 1 : 2 : 1)' },
-    { title: 'MOLECULAR FORMULA', col: '#56D69B', body: '**Actual number of atoms** in one molecule — always a whole-number multiple.\n\nExample: **C₆H₁₂O₆** = 6 × CH₂O' },
+    { title: 'MOLECULAR FORMULA', col: '#56D69B', body: '**Actual number of atoms of each element** in one molecule — a whole-number multiple of the empirical formula.\n\nExample: **C₆H₁₂O₆** = 6 × CH₂O' },
     { w: 720 });
 
   // 2. SHOWPIECE: 4-Row Empirical Formula Animated Table ('table1' + 'table2')
@@ -71,7 +71,7 @@ scene('empirical', S => {
   // 4. MgO Crucible Practical Panel ('cruc1' + 'cruc2')
   const crucPanel = G(d.fg);
   E('rect', { x: -358, y: -236, width: 716, height: 472, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, crucPanel);
-  T(crucPanel, 0, -194, 'MgO CRUCIBLE PRACTICAL — EDEXCEL 1.33', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(crucPanel, 0, -194, 'MgO CRUCIBLE PRACTICAL — EDEXCEL 1.36', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left apparatus: tripod + crucible + lifting lid + white MgO smoke + live Bunsen flame!
   const appG = G(crucPanel); tr(appG, -190, 26);
@@ -121,9 +121,9 @@ scene('empirical', S => {
   // 6. CuSO4.5H2O Worked Example ('hydex')
   const hydSteps = sci11Steps(d.fg, 'HYDRATED SALT — FIND x IN CuSO₄·xH₂O', [
     ['WATER LOST', '6.25 g − 4.00 g  =  **2.25 g H₂O** driven off'],
-    ['n(CuSO₄)', '4.00 ÷ 160  =  **0.0250 mol** anhydrous salt'],
+    ['n(CuSO₄)', '4.00 ÷ 159.5  =  **0.0251 mol** anhydrous salt'],
     ['n(H₂O)', '2.25 ÷ 18  =  **0.125 mol** water'],
-    ['RATIO', '0.0250 : 0.125 = **1 : 5**  →  **CuSO₄·5H₂O** ✓'],
+    ['RATIO', '0.0251 : 0.125 ≈ **1 : 5**  →  **CuSO₄·5H₂O** ✓'],
   ], { w: 720, stroke: SCI11.sky });
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

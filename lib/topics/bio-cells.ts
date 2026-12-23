@@ -668,7 +668,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
         markScheme: [
           "Streamlined head — reduces water resistance / aids swimming; OR haploid nucleus — so the fertilised egg gets the full number of chromosomes",
           "Acrosome contains enzymes — to digest / break down egg cell coat / zona pellucida",
-          "Many mitochondria (in midpiece) — for aerobic respiration / release of ATP energy",
+          "Many mitochondria (in midpiece) — for aerobic respiration / release of energy (ATP)",
           "Flagellum / tail — for propulsion / swimming to the egg"
         ],
         commonError: "Describing the midpiece as 'containing chloroplasts' — chloroplasts are plant organelles; sperm use mitochondria for energy.",
@@ -1103,7 +1103,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             question: "A ciliated epithelial cell in the windpipe is rich in mitochondria. Why?",
             options: [
               "To store oxygen gas before it diffuses into the blood in the lungs",
-              "To provide ATP energy to power the constant beating of the cilia",
+              "To provide ATP to power the constant beating of the cilia",
               "To carry out photosynthesis and release extra oxygen into the airway",
               "To synthesise and secrete the sticky mucus that traps dust particles",
             ],
@@ -1204,7 +1204,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             ],
             answerIndex: 1,
             explanation:
-              "Mitochondria are the site of aerobic respiration (releasing ATP energy), while chloroplasts are the site of photosynthesis (trapping light energy). Chloroplasts are only in plant/algal cells, and neither organelle is found in bacteria.",
+              "Mitochondria are the site of aerobic respiration (releasing energy and making ATP), while chloroplasts are the site of photosynthesis (trapping light energy). Chloroplasts are only in plant/algal cells, and neither organelle is found in bacteria.",
             difficulty: "core",
             hints: [
               "Match each organelle to its process.",
@@ -1737,7 +1737,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "(a) Chloroplast: the site of photosynthesis — it traps light energy using chlorophyll to make glucose.\n(b) Mitochondrion: the site of aerobic respiration — it releases energy as ATP from glucose and oxygen.\n(c) Ribosome: the site of protein synthesis — it translates mRNA to build proteins.",
             markScheme: [
               "(a) Photosynthesis / traps light energy (using chlorophyll) [1]",
-              "(b) Aerobic respiration / releases ATP energy from glucose and oxygen [1]",
+              "(b) Aerobic respiration / releases energy / makes ATP from glucose and oxygen [1]",
               "(c) Protein synthesis / makes proteins [1]",
             ],
             commonError:
@@ -1767,10 +1767,10 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
             question: "Explain how the structure of a sperm cell is adapted to its function of reaching and fertilising an egg cell. [4]",
             marks: 4,
             modelAnswer:
-              "The sperm cell has a long flagellum (tail) that beats to propel the cell, allowing it to swim towards the egg. The midpiece is packed with many mitochondria, which carry out aerobic respiration to release the ATP energy needed to power the flagellum. The head is streamlined to reduce resistance while swimming, and it contains an acrosome with digestive enzymes that break down the outer layer of the egg so the sperm can enter and fertilise it.",
+              "The sperm cell has a long flagellum (tail) that beats to propel the cell, allowing it to swim towards the egg. The midpiece is packed with many mitochondria, which carry out aerobic respiration to release energy and make the ATP needed to power the flagellum. The head is streamlined to reduce resistance while swimming, and it contains an acrosome with digestive enzymes that break down the outer layer of the egg so the sperm can enter and fertilise it.",
             markScheme: [
               "Flagellum / tail — for swimming / propulsion towards the egg [1]",
-              "Many mitochondria — release ATP energy for movement (aerobic respiration) [1]",
+              "Many mitochondria — release energy / make ATP for movement (aerobic respiration) [1]",
               "Streamlined head — reduces resistance / aids swimming; OR haploid nucleus — so the fertilised egg gets the full number of chromosomes [1]",
               "Acrosome contains enzymes — digest / break down egg coat to allow entry [1]",
             ],
@@ -1831,7 +1831,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "Red blood cell: biconcave shape — large surface area for oxygen diffusion [1]",
               "Red blood cell: no nucleus — more space for haemoglobin/oxygen [1]",
               "Ciliated cell: cilia beat to move mucus / trapped particles [1]",
-              "Ciliated cell: many mitochondria — provide ATP energy for cilia movement [1]",
+              "Ciliated cell: many mitochondria — provide ATP for cilia movement [1]",
             ],
             commonError:
               "Saying the red blood cell 'has no nucleus so it can divide faster' — in fact it cannot divide; the benefit is more space for haemoglobin.",
@@ -2130,7 +2130,7 @@ All living organisms share **eight** life processes (notice Edexcel adds **Contr
               "All three cells carry out processes that require a lot of energy: muscle cells must contract, sperm cells must swim using their flagellum, and ciliated epithelial cells must beat their cilia continuously. Movement of this kind needs a constant supply of ATP. Mitochondria are the site of aerobic respiration, which releases this ATP, so all three cells contain many mitochondria to meet their high energy demand.",
             markScheme: [
               "All three carry out energy-demanding movement (contraction / swimming / cilia beating) [1]",
-              "Movement requires ATP energy [1]",
+              "Movement requires energy (ATP) [1]",
               "Mitochondria release ATP by aerobic respiration, so many are needed [1]",
             ],
             commonError:

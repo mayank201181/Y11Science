@@ -13,7 +13,7 @@ scene('purity', S => {
   // 1. Everyday vs Chemical Pure ('puredef')
   const pureComp = sci11Compare(d.fg,
     { title: 'EVERYDAY "PURE"', col: '#EF4444', body: '"Pure orange juice" is still a **mixture** of water, sugars, citric acid & vitamins.\n\nNOT chemically pure!' },
-    { title: 'CHEMICAL PURE SUBSTANCE', col: '#56D69B', body: 'Contains **only ONE type of particle** (one element or one compound).\n\nVital in **medicines, food & catalysts**!' },
+    { title: 'CHEMICAL PURE SUBSTANCE', col: '#56D69B', body: 'Contains **only ONE element or ONE compound** (nothing else mixed in).\n\nVital in **medicines, food & catalysts**!' },
     { w: 716 });
 
   // 2. SHOWPIECE 1: Aspirin Melting-Point & Water Purity Comparator ('mpbp', 'waterchk')

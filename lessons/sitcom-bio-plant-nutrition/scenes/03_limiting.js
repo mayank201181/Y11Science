@@ -60,7 +60,7 @@ scene('limiting', S => {
   // 4. SHOWPIECE 3C: Inverse-Square Law Lamp ('invsq')
   const invPanel = G(d.fg);
   E('rect', { x: -355, y: -230, width: 710, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, invPanel);
-  T(invPanel, 0, -184, 'INVERSE-SQUARE LAW:  INTENSITY ∝ 1 ÷ DISTANCE²', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(invPanel, 0, -184, 'INVERSE-SQUARE (beyond 4BI1): INTENSITY ∝ 1 ÷ d²', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Lamp icon on left + expanding light cone
   const lampS = sun(invPanel, 28); tr(lampS, -265, -24);
   E('polygon', { points: '-235,-36 225,-128 225,84 -235,-12', fill: 'rgba(255,228,92,0.12)', stroke: 'rgba(255,228,92,0.35)', 'stroke-width': 2 }, invPanel);
@@ -74,7 +74,7 @@ scene('limiting', S => {
   E('line', { x1: 172, y1: -102, x2: 172, y2: 50, stroke: '#F5B731', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, sq2);
   E('line', { x1: 96, y1: -26, x2: 248, y2: -26, stroke: '#F5B731', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, sq2);
   T(sq2, 172, -114, '20 cm (2× distance → 4× area!)', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(sq2, 172, 78, '1/4 intensity → 40 ÷ 4 = 10/min!', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(sq2, 172, 78, 'If light limits: 40 ÷ 4 = 10/min!', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Distance arrow
   arrow(invPanel, -265, 114, 172, 114, { color: '#CBD5E1', width: 3.5, head: 10 });
   T(invPanel, 0, 168, 'Doubling distance cuts intensity to **ONE QUARTER (1 ÷ 2²)** — NOT half!', { size: 20, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });

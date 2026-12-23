@@ -15,12 +15,12 @@ scene('biotech', S => {
 
   // 1. Sustainable Resource Use card (sustain)
   const cSust = sci11Card(d.fg,
-    '**SUSTAINABLE DEVELOPMENT:** Meet today\'s needs without compromising future generations!\n• **Fishing:** Catch quotas, **larger mesh sizes** (young fish breed), closed seasons\n• **Forestry:** Replanting & selective cutting (protects habitats & soil)\n• **Recycling:** Paper, metals & glass save limited ores & extraction energy',
+    '**SUSTAINABILITY (beyond 4BI1):** Meet today\'s needs without harming future generations!\n• **Fishing:** Catch quotas, **larger mesh sizes** (young fish breed), closed seasons\n• **Forestry:** Replanting & selective cutting (protects habitats & soil)\n• **Recycling:** Paper, metals & glass save limited ores & extraction energy',
     { w: 720, size: 22.5, tab: 'SUSTAINABILITY', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#FFE45C' });
 
   // 2. Glasshouses & Limiting Factors card (glass)
   const cGlass = sci11Card(d.fg,
-    '**GLASSHOUSES & POLYTHENE TUNNELS — BOOST CROP YIELD**\n• **Heaters:** Raise temperature toward enzyme optimum (more kinetic energy)\n• **Paraffin burners:** Double win — add heat AND **CO₂** above **0.04%** air limit!\n• **Artificial lights & NPK fertilisers:** NO₃⁻ (amino acids/proteins), Mg²⁺ (chlorophyll)',
+    '**GLASSHOUSES & POLYTHENE TUNNELS — BOOST CROP YIELD**\n• **Heaters:** Raise temperature toward enzyme optimum (more kinetic energy)\n• **Paraffin burners:** Double win — add heat AND **CO₂** above **0.04%** air limit!\n• **Artificial lights & NPK fertilisers:** NO₃⁻ (amino acids), PO₄³⁻ (DNA), K⁺ (enzymes)',
     { w: 720, size: 22.5, tab: 'LIMITING FACTORS', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   // 3. Pest Control compare (pest)
@@ -76,7 +76,7 @@ scene('biotech', S => {
   E('rect', { x: -64, y: -140, width: 388, height: 94, rx: 12, fill: 'rgba(139,92,246,0.18)', stroke: '#A78BFA', 'stroke-width': 2.5 }, bYeast);
   T(bYeast, 130, -110, 'YEAST & WASHING POWDERS', { size: 18, weight: 800, anchor: 'middle', fill: '#C4B5FD' });
   T(bYeast, 130, -82, 'Glucose → **Ethanol + CO₂** (bread rises, brewing)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });
-  T(bYeast, 130, -58, 'Bio washing powders: proteases, lipases, amylases', { size: 15, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(bYeast, 130, -58, 'Washing powder: protease, lipase (beyond 4BI1)', { size: 15, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   const bYog = G(fermPanel);
   E('rect', { x: -64, y: -32, width: 388, height: 102, rx: 12, fill: 'rgba(34,197,94,0.16)', stroke: '#56D69B', 'stroke-width': 2.5 }, bYog);

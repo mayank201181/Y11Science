@@ -12,7 +12,7 @@ scene('recap', S => {
 
   const hk1 = sci11Card(d.fg, '**Triangle A / Z / (A−Z):** Z = protons · Neutrons = **A − Z**', { w: 720, size: 21, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
   const hk2 = sci11Card(d.fg, '**Reverse Ar Hack:** Let isotopes = **x%** and **(100 − x)%**!', { w: 720, size: 21, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
-  const hk3 = sci11Card(d.fg, '**Shells = Period · Last digit = Group** (caps **2, 8, 8, 2**)', { w: 720, size: 20.5, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
+  const hk3 = sci11Card(d.fg, '**Shells = Period · Last digit = Group (1–7)** (caps **2, 8, 8, 2**)', { w: 720, size: 20.5, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
   const hk4 = sci11Card(d.fg, '**3+ Cation = LOST 3 electrons** · **PROTONS NEVER MOVE!**', { w: 720, size: 20.5, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
 
   const TRAPS = [

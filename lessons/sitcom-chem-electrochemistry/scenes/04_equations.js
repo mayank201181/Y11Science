@@ -14,7 +14,7 @@ scene('equations', S => {
   // 1. SHOWPIECE 4: CuSO4(aq) Inert Carbon vs Active Copper Split Tank ('split' + 'inert_cu' + 'active_cu')
   const spG = G(d.fg);
   E('rect', { x: -358, y: -242, width: 716, height: 484, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, spG);
-  T(spG, 0, -202, 'CuSO₄(aq) SPLIT TANK — INERT CARBON vs ACTIVE COPPER', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(spG, 0, -202, 'CuSO₄(aq) — CARBON (4CH1) vs COPPER (BEYOND 4CH1)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // LEFT TANK: Inert Carbon Electrodes
   const leftBox = E('rect', { x: -340, y: -166, width: 332, height: 394, rx: 16, fill: 'rgba(56,189,248,0.08)', stroke: '#38BDF8', 'stroke-width': 2.8 }, spG);
@@ -96,7 +96,7 @@ scene('equations', S => {
     T(r, 314, y + 7, rhs, { size: 17, weight: 800, anchor: 'end', fill: '#FFFFFF', font: FB });
     return r;
   });
-  T(ohG, 0, 200, 'Electrons on RIGHT = Oxidation (OIL) · Memorise this equation cold!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(ohG, 0, 200, 'Electrons on RIGHT = Oxidation · Also right: 2H₂O → O₂ + 4H⁺ + 4e⁻', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // 5. Electron-Cancelling Combiner ('combine')
   const cbG = G(d.fg);

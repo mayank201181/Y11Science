@@ -23,7 +23,7 @@
         ['Coulomb', 'SI unit of charge; charge carried by one ampere in one second'],
         ['Potential difference', 'energy transferred from the circuit per coulomb by a component'],
         ['Ammeter and voltmeter', 'ammeter wired in series, voltmeter wired in parallel across a component'],
-        ['Static induction', 'charged object attracts neutral paper by separating near opposite charges']
+        ['Static induction', 'charged object shifts the electrons in neutral paper, so the near side is oppositely charged and attracted']
       ],
       qs: [
         { q: 'How must an ammeter and a voltmeter be connected to measure a lamp in a circuit?', o: ['Both in series with the lamp', 'Both in parallel with the lamp', 'Ammeter in series and voltmeter in parallel across the lamp', 'Ammeter in parallel and voltmeter in series with the lamp'], a: 2, e: 'An ammeter (low resistance) goes in series so the same current passes through it; a voltmeter (high resistance) goes in parallel across the component.' },
@@ -83,7 +83,7 @@
       ],
       qs: [
         { q: 'Why must both the fuse and the switch be wired in the LIVE wire rather than the neutral wire?', o: ['The neutral wire carries zero current during normal use', 'So breaking the circuit completely isolates the appliance from lethal 230 V', 'Fuses cannot melt in blue-insulated copper wire', 'The earth wire only connects to the neutral pin'], a: 1, e: 'If a fuse blew in the neutral wire, the appliance would remain connected to the 230 V live supply and could still shock a user.' },
-        { q: 'A 1,200 W kettle runs on 230 V mains. Which standard fuse (3 A, 5 A, or 13 A) should be fitted?', o: ['3 A fuse', '5 A fuse', '13 A fuse', 'No fuse is needed if it has an earth wire'], a: 2, e: 'Normal current I = P ÷ V = 1,200 ÷ 230 ≈ 5.2 A, which would blow a 5 A fuse immediately — pick 13 A, just above 5.2 A.' }
+        { q: 'A 1,200 W kettle runs on 230 V mains. Which standard fuse (3 A, 5 A, or 13 A) should be fitted?', o: ['3 A fuse', '5 A fuse', '13 A fuse', 'No fuse is needed if it has an earth wire'], a: 2, e: 'Normal current I = P ÷ V = 1,200 ÷ 230 ≈ 5.2 A, which is too much for a 5 A fuse — pick 13 A, just above 5.2 A.' }
       ]
     }
   };

@@ -12,7 +12,7 @@ scene('evolution', S => {
   // 1. Continuous vs Discontinuous Variation Graphs ('vary')
   const varPanel = G(d.fg);
   E('rect', { x: -355, y: -230, width: 710, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, varPanel);
-  T(varPanel, 0, -184, 'TWO PATTERNS OF VARIATION', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(varPanel, 0, -184, 'VARIATION PATTERNS (NAMES BEYOND 4BI1)', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('line', { x1: 0, y1: -148, x2: 0, y2: 148, stroke: '#334155', 'stroke-width': 3, 'stroke-dasharray': '8 6' }, varPanel);
 
   // Left: Continuous bell curve
@@ -27,7 +27,7 @@ scene('evolution', S => {
   T(varPanel, 176, -132, 'DISCONTINUOUS', { size: 22, weight: 800, anchor: 'middle', fill: '#F5B731' });
   E('line', { x1: 46, y1: 56, x2: 310, y2: 56, stroke: '#94A3B8', 'stroke-width': 3 }, varPanel);
   E('line', { x1: 46, y1: 56, x2: 46, y2: -94, stroke: '#94A3B8', 'stroke-width': 3 }, varPanel);
-  const barData = [['A', 105, '#38BDF8'], ['B', 132, '#A78BFA'], ['AB', 62, '#56D69B'], ['O', 86, '#F5B731']];
+  const barData = [['A', 72, '#38BDF8'], ['B', 74, '#A78BFA'], ['AB', 18, '#56D69B'], ['O', 132, '#F5B731']];
   const bars = barData.map(([lbl, h, col], i) => {
     const bx = 70 + i * 58;
     const r = E('rect', { x: bx, y: 56 - h, width: 38, height: h, rx: 5, fill: col }, varPanel);
@@ -53,7 +53,7 @@ scene('evolution', S => {
   E('rect', { x: -330, y: 68, width: 660, height: 128, rx: 16, fill: 'rgba(245,183,49,0.14)', stroke: SCI11.gold, 'stroke-width': 3 }, mutG);
   T(mutG, 0, 102, 'MUTAGENS: Ionising radiation (X-rays, gamma, UV) · Tobacco tar', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
   T(mutG, 0, 136, 'Body-cell mutation → uncontrolled division (**cancer**) — NOT inherited', { size: 17.5, weight: 700, anchor: 'middle', fill: '#FCA5A5', boldFill: '#FFFFFF', font: FB });
-  T(mutG, 0, 170, '✓  **ONLY GAMETE MUTATIONS** are passed to offspring!', { size: 19, weight: 800, anchor: 'middle', fill: '#56D69B', boldFill: '#FFE45C' });
+  T(mutG, 0, 170, '✓  In humans, **ONLY GAMETE MUTATIONS** pass to offspring!', { size: 19, weight: 800, anchor: 'middle', fill: '#56D69B', boldFill: '#FFE45C' });
 
   // 3. SHOWPIECE PART 1: 5-Step Natural Selection Chain ('darwin')
   const natSteps = sci11Steps(d.fg, '5-STEP NATURAL SELECTION CHAIN (DARWIN, 1859)', [

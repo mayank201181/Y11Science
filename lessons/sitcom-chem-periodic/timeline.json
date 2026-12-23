@@ -244,54 +244,54 @@
    "short": "Displacement & redox",
    "card": true,
    "start": 373.045,
-   "end": 476.412,
+   "end": 476.071,
    "lines": [
     {
      "id": "rule",
      "start": 374.845,
-     "end": 388.989,
-     "cap": "**Mole:** Meet the **Halogen Muggers**! In a **displacement reaction**, a **more reactive halogen** pushes out a **less reactive halide ion** from salt solution: **Cl₂ > Br₂ > I₂** (with hazardous **F₂** on top)!",
+     "end": 388.648,
+     "cap": "**Mole:** Meet the **Halogen Muggers**! In a **displacement reaction**, a **more reactive halogen** pushes out a **less reactive halogen** from its salt solution: **Cl₂ > Br₂ > I₂** (with hazardous **F₂** on top)!",
      "who": "mole"
     },
     {
      "id": "matrix1",
-     "start": 389.269,
-     "end": 402.133,
+     "start": 388.928,
+     "end": 401.792,
      "cap": "**Rohan:** First, **chlorine water (Cl₂)**: **KCl** → **no reaction** (never displaces itself!). **KBr** → **2KCl + Br₂** (**orange-brown**!). **KI** → **2KCl + I₂** (**dark brown**!).",
      "who": "rohan"
     },
     {
      "id": "matrix2",
-     "start": 402.413,
-     "end": 416.771,
+     "start": 402.072,
+     "end": 416.43,
      "cap": "**Mole:** Next, **bromine water (Br₂)**: **KCl** → **NO REACTION** (stays orange — Br₂ < Cl₂!). **KBr** → **NO REACTION**! Only **KI** turns **dark brown** (**I₂**). **I₂** displaces **none**!",
      "who": "mole"
     },
     {
      "id": "ionic",
-     "start": 417.051,
-     "end": 431.109,
+     "start": 416.71,
+     "end": 430.768,
      "cap": "**Dr Patel:** Cancel **spectator ions (K⁺)** (unchanged both sides): **Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq)** and **Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)**. Keep **(aq)** state symbols!",
      "who": "dr_patel"
     },
     {
      "id": "redox",
-     "start": 431.389,
-     "end": 444.381,
+     "start": 431.048,
+     "end": 444.04,
      "cap": "**Joule:** Displacement is **redox** (reduction + oxidation)! **OIL RIG**: **O**xidation **I**s **L**oss, **R**eduction **I**s **G**ain of e⁻! **Cl₂ → 2Cl⁻** (**reduced**); **2Br⁻ → Br₂** (**oxidised**)!",
      "who": "joule"
     },
     {
      "id": "puzzle",
-     "start": 444.661,
-     "end": 459.829,
+     "start": 444.32,
+     "end": 459.488,
      "cap": "**Rohan:** Mystery tubes! **Bromine water** finds **KI** (dark brown). **Chlorine water** then finds **KBr** (orange-brown). Because **KCl** shows no change, confirm chloride positively with **acidified silver nitrate** (white precipitate)!",
      "who": "rohan"
     },
     {
      "id": "molecalc",
-     "start": 460.109,
-     "end": 475.512,
+     "start": 459.768,
+     "end": 475.171,
      "cap": "**Cell:** Mole trap! **0.020 mol Cl₂** + excess **KI** gives **0.020 mol I₂** (1:1). Iodine is **diatomic I₂**, so **Mr = 2 × 127 = 254** → **0.020 × 254 = 5.08 g**!",
      "who": "cell"
     }
@@ -302,55 +302,55 @@
    "title": "Group 0 noble gases & transitions",
    "short": "Group 0 & transitions",
    "card": true,
-   "start": 476.412,
-   "end": 576.472,
+   "start": 476.071,
+   "end": 576.558,
    "lines": [
     {
      "id": "noble",
-     "start": 478.212,
-     "end": 490.799,
+     "start": 477.871,
+     "end": 490.458,
      "cap": "**Dr Patel:** **Group 0 noble gases** (**He, Ne, Ar, Kr, Xe, Rn**) have **full outer shells** (**He: 2; Ne, Ar: 8**) — no tendency to gain, lose, or share e⁻, so **chemically inert** and **monatomic**!",
      "who": "dr_patel"
     },
     {
      "id": "bp0",
-     "start": 491.079,
-     "end": 504.817,
+     "start": 490.738,
+     "end": 504.476,
      "cap": "**Joule:** Boiling points **increase** down Group 0 (**He −269 °C → Ne −246 °C → Ar −186 °C → Kr −153 °C**): more electrons give stronger weak intermolecular forces between atoms — no chemical bonds break!",
      "who": "joule"
     },
     {
      "id": "uses",
-     "start": 505.097,
-     "end": 523.209,
-     "cap": "**Cell:** Uses exploit inertness! **Helium**: balloons (**low density, non-flammable**) & cooling magnets. **Neon**: red-orange signs. **Argon**: light bulbs (stops oxidation, slows evaporation) & welding!",
+     "start": 504.756,
+     "end": 523.295,
+     "cap": "**Cell:** Most uses rely on inertness! **Helium**: balloons (**low density, non-flammable**) & cooling magnets. **Neon**: red-orange signs. **Argon**: light bulbs (stops oxidation, slows evaporation) & welding!",
      "who": "cell"
     },
     {
      "id": "trans",
-     "start": 523.489,
-     "end": 537.164,
+     "start": 523.575,
+     "end": 537.25,
      "cap": "**Mole:** Central d-block **Transition elements** (**Fe, Cu, Cr, Mn, Ni, Co**): four properties, **always with a named example**! 1. **High MP, density & hardness**: **iron melts at 1538 °C** vs sodium (**98 °C**)!",
      "who": "mole"
     },
     {
      "id": "varcol",
-     "start": 537.444,
-     "end": 551.652,
+     "start": 537.53,
+     "end": 551.738,
      "cap": "**Dr Patel:** 2. **Variable oxidation states**: **Fe²⁺/Fe³⁺**, **Cu⁺/Cu²⁺**, **MnO₄⁻ (+7)**. 3. **Coloured compounds**: **Cu²⁺** blue, **Fe²⁺** pale green, **Fe³⁺** yellow-brown, **Cr³⁺** green, **MnO₄⁻** purple!",
      "who": "dr_patel"
     },
     {
      "id": "cat",
-     "start": 551.932,
-     "end": 563.921,
+     "start": 552.018,
+     "end": 564.007,
      "cap": "**Joule:** 4. **Catalysts** (speed up reactions, not used up): **Fe** in **Haber** (**N₂ + 3H₂ ⇌ 2NH₃**), **V₂O₅** in **Contact** (**H₂SO₄**), **Ni** for margarine, and **MnO₂** decomposing **H₂O₂**!",
      "who": "joule"
     },
     {
      "id": "zn",
-     "start": 564.201,
-     "end": 575.572,
+     "start": 564.287,
+     "end": 575.658,
      "cap": "**Rohan:** **Zinc (Zn)** exception! Zinc sits in the d-block and is hard and dense, **but** forms ONLY **Zn²⁺** and **white/colourless compounds** — lacking variable oxidation states and coloured ions!",
      "who": "rohan"
     }
@@ -361,62 +361,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 576.472,
-   "end": 676.172,
+   "start": 576.558,
+   "end": 675.981,
    "lines": [
     {
      "id": "intro",
-     "start": 578.272,
-     "end": 584.587,
+     "start": 578.358,
+     "end": 584.673,
      "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 examiner traps — lock these in to guard every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 584.867,
-     "end": 600.717,
+     "start": 584.953,
+     "end": 600.803,
      "cap": "**Rohan:** **Period = Shells · Group = Outer e⁻**! **Same weaker pull** (G1 ↑, G7 ↓)! **Cl₂ gas → Br₂ liq → I₂/At₂ solid** · **No Water = No H⁺**! **Transition 4-Pack + Examples**!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 600.997,
-     "end": 613.904,
+     "start": 601.083,
+     "end": 613.99,
      "cap": "**Mole:** Trap 1: saying **hydrogen gas** makes Group I water alkaline! Hydrogen bubbles off — **hydroxide ions (OH⁻)** turn universal indicator **purple (pH 13–14)**!",
      "who": "mole"
     },
     {
      "id": "t2",
-     "start": 614.184,
-     "end": 623.421,
+     "start": 614.27,
+     "end": 623.507,
      "cap": "**Dr Patel:** Trap 2: explaining reactivity by just saying 'bigger atom'! Always state **more shells**, **greater distance**, AND **more shielding** → **weaker electrostatic attraction**!",
      "who": "dr_patel"
     },
     {
      "id": "t3",
-     "start": 623.701,
-     "end": 635.733,
-     "cap": "**Joule:** Trap 3: saying **Br₂ displaces Cl⁻** or reacts with **KBr**! Only a **more reactive halogen** displaces a less reactive halide (**Cl₂ > Br₂ > I₂**), and never itself!",
+     "start": 623.787,
+     "end": 635.542,
+     "cap": "**Joule:** Trap 3: saying **Br₂ displaces Cl⁻** or reacts with **KBr**! Only a **more reactive halogen** displaces a less reactive one (**Cl₂ > Br₂ > I₂**), and never itself!",
      "who": "joule"
     },
     {
      "id": "t4",
-     "start": 636.013,
-     "end": 651.224,
+     "start": 635.822,
+     "end": 651.033,
      "cap": "**Cell:** Trap 4: claiming **SO₂** makes alkaline rain, or calling **Al₂O₃** neutral! Metal oxides = **basic**, **Al₂O₃** = **amphoteric**, non-metal oxides (**SO₂**) = **acidic**!",
      "who": "cell"
     },
     {
      "id": "t5",
-     "start": 651.504,
-     "end": 663.109,
+     "start": 651.313,
+     "end": 662.918,
      "cap": "**Rohan:** Trap 5: saying boiling iodine breaks **covalent bonds**, or noble gases **have no electrons**! Boiling overcomes **intermolecular forces**; noble gases have **full outer shells**!",
      "who": "rohan"
     },
     {
      "id": "t6",
-     "start": 663.389,
-     "end": 675.272,
+     "start": 663.198,
+     "end": 675.081,
      "cap": "**Mole:** Trap 6: listing transition properties **without named examples** — or giving **zinc** coloured compounds! Pair every property with an example, and keep zinc white (**Zn²⁺ only**)!",
      "who": "mole"
     }
@@ -427,109 +427,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 676.172,
-   "end": 813.553,
+   "start": 675.981,
+   "end": 813.362,
    "lines": [
     {
      "id": "intro",
-     "start": 677.972,
-     "end": 683.839,
+     "start": 677.781,
+     "end": 683.648,
      "cap": "**Rohan:** Five rapid Periodic Table questions! Call out each answer before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 684.119,
-     "end": 687.959,
+     "start": 683.928,
+     "end": 687.768,
      "cap": "**Mole:** Question 1: Why is **potassium** more reactive than **lithium**?",
      "who": "mole"
     },
     {
      "id": "a1",
-     "start": 692.239,
-     "end": 701.625,
+     "start": 692.048,
+     "end": 701.434,
      "cap": "**Mole:** **More shells** → outer electron **further from the nucleus** + **more shielding** → **weaker electrostatic attraction** → **lost more easily**!",
      "who": "mole"
     },
     {
      "id": "q2",
-     "start": 701.905,
-     "end": 710.204,
+     "start": 701.714,
+     "end": 710.013,
      "cap": "**Dr Patel:** Question 2: Bromine water is added to **KCl**, **KBr**, and **KI**. Which reacts, what colour appears, and what is the ionic equation?",
      "who": "dr_patel"
     },
     {
      "id": "a2",
-     "start": 714.484,
-     "end": 727.22,
+     "start": 714.293,
+     "end": 727.029,
      "cap": "**Rohan:** Only **KI** turns **dark brown** (**I₂** forms)! **Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)** (no reaction with KCl or KBr)!",
      "who": "rohan"
     },
     {
      "id": "q3",
-     "start": 727.5,
-     "end": 735.82,
+     "start": 727.309,
+     "end": 735.629,
      "cap": "**Joule:** Question 3: In **Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂**, which is **reduced** and which **oxidised**?",
      "who": "joule"
     },
     {
      "id": "a3",
-     "start": 740.1,
-     "end": 747.716,
+     "start": 739.909,
+     "end": 747.525,
      "cap": "**Joule:** **Cl₂** is **reduced** (gains e⁻); **Br⁻** is **oxidised** (loses e⁻) — **OIL RIG**!",
      "who": "joule"
     },
     {
      "id": "q4",
-     "start": 747.996,
-     "end": 753.5,
+     "start": 747.805,
+     "end": 753.309,
      "cap": "**Cell:** Question 4: Why is **HCl** acidic in **water**, yet NOT in **methylbenzene**?",
      "who": "cell"
     },
     {
      "id": "a4",
-     "start": 757.78,
-     "end": 768.767,
+     "start": 757.589,
+     "end": 768.576,
      "cap": "**Cell:** In **water**, HCl **ionises** into mobile **H⁺(aq) + Cl⁻(aq)**; in **methylbenzene**, it stays neutral covalent molecules — no **H⁺**!",
      "who": "cell"
     },
     {
      "id": "q5",
-     "start": 769.047,
-     "end": 773.591,
+     "start": 768.856,
+     "end": 773.4,
      "cap": "**Dr Patel:** Question 5: Give **four** transition metal properties with **one named example** each!",
      "who": "dr_patel"
     },
     {
      "id": "a5",
-     "start": 777.871,
-     "end": 791.844,
+     "start": 777.68,
+     "end": 791.653,
      "cap": "**Rohan:** **High MP** (iron **1538 °C**), **variable oxidation states** (**Fe²⁺/Fe³⁺**), **coloured ions** (**Cu²⁺** blue), and **catalysts** (**iron** Haber / **V₂O₅** Contact / **Ni** oils)!",
      "who": "rohan"
     },
     {
      "id": "outro",
-     "start": 792.124,
-     "end": 797.927,
+     "start": 791.933,
+     "end": 797.736,
      "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 798.207,
-     "end": 805.759,
+     "start": 798.016,
+     "end": 805.568,
      "cap": "**Mole:** Five out of five and zero red-pen slips, Rohan! Here is your official **Group 0 Full-Shell Unbothered Pass**!",
      "who": "mole"
     },
     {
      "id": "sting2",
-     "start": 806.039,
-     "end": 812.353,
+     "start": 805.848,
+     "end": 812.162,
      "cap": "**Rohan:** YES! I'm as calm and inert as **argon** — well, until potassium hits water and lights up **lilac**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 813.553
+ "total": 813.362
 }

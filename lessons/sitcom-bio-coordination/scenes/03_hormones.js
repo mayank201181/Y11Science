@@ -33,8 +33,8 @@ scene('hormones', S => {
   tr(adrFuel, 0, 56);
   const beatSpark = spark(adrPanel, 18, { color: '#FF6B6B', seed: 3 }); tr(beatSpark, -285, -182);
   E('rect', { x: -322, y: 108, width: 644, height: 84, rx: 14, fill: 'rgba(30,41,59,0.9)', stroke: '#2DD4BF', 'stroke-width': 2.5 }, adrPanel);
-  T(adrPanel, 0, 140, 'TRIPLE PAPER 2 OTHER KEY HORMONES:', { size: 17.5, weight: 800, anchor: 'middle', fill: '#2DD4BF' });
-  T(adrPanel, 0, 172, 'Oestrogen · Progesterone · Testosterone · Pituitary FSH, LH & ADH', { size: 19, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
+  T(adrPanel, 0, 140, 'OTHER KEY HORMONES (*TRIPLE ONLY):', { size: 17.5, weight: 800, anchor: 'middle', fill: '#2DD4BF' });
+  T(adrPanel, 0, 172, 'Oestrogen · Progesterone · Testosterone · *Pituitary FSH, LH, ADH', { size: 19, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   // 3. SHOWPIECE: Animated Negative-Feedback Blood Glucose Loop (covers 'gluc' and 'low')
   const loopPanel = G(d.fg);
@@ -75,8 +75,8 @@ scene('hormones', S => {
 
   // 4. Type 1 vs Type 2 Diabetes card
   const cDiab = sci11Compare(d.fg,
-    { title: 'TYPE 1 DIABETES', col: SCI11.bad, body: '• Pancreas **cannot make insulin**\n• Blood glucose spikes → spills into urine\n• Treat: monitor + **inject insulin**\n• Never tablets — **proteases digest protein!**' },
-    { title: 'TYPE 2 DIABETES', col: SCI11.gold, body: '• Body cells become **resistant** (less responsive) to insulin\n• Blood glucose stays elevated\n• Managed with diet, exercise & medication' },
+    { title: 'TYPE 1 DIABETES (extra)', col: SCI11.bad, body: '• Pancreas **cannot make insulin**\n• Blood glucose spikes → spills into urine\n• Treat: monitor + **inject insulin**\n• Never tablets — **proteases digest protein!**' },
+    { title: 'TYPE 2 DIABETES (extra)', col: SCI11.gold, body: '• Body cells become **resistant** (less responsive) to insulin\n• Blood glucose stays elevated\n• Managed with diet, exercise & medication' },
     { w: 720 });
 
   d.shot(0, { set: 'stage', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })
@@ -100,7 +100,7 @@ scene('hormones', S => {
       op(topLoop, onLow ? 0.32 : 1);
       op(botLoop, onLow ? 1 : 0.28);
       op(spellBar, onLow ? 1 : 0.35);
-      setText(loopTitle, onLow ? 'LOW GLUCOSE → GLUCAGON (GLYCOGENOLYSIS)' : 'HIGH GLUCOSE → INSULIN (GLYCOGENESIS)');
+      setText(loopTitle, onLow ? 'LOW GLUCOSE → GLUCAGON (BEYOND 4BI1)' : 'HIGH GLUCOSE → INSULIN (GLYCOGENESIS)');
     }
   };
 });

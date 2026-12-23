@@ -72,7 +72,7 @@ scene('division', S => {
   // Bottom bar dynamically highlights variation engines on 'vary'
   const varyBar = G(splitPanel);
   E('rect', { x: -330, y: 152, width: 660, height: 64, rx: 14, fill: 'rgba(109,40,217,0.32)', stroke: '#C4B5FD', 'stroke-width': 2.5 }, varyBar);
-  T(varyBar, 0, 178, 'MEIOSIS VARIATION ENGINES:', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(varyBar, 0, 178, 'VARIATION ENGINES (BEYOND 4BI1):', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(varyBar, 0, 204, '**Crossing over** (DNA swap)  +  **Independent assortment** (random order)', { size: 17, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB });
 
   const splitFoot = T(splitPanel, 0, 192, 'DNA copies once → divides ONCE → 2 genetically identical diploid cells', { size: 17, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB });

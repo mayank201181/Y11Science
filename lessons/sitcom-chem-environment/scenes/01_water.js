@@ -68,7 +68,7 @@ scene('water', S => {
   // 2. Domestic Water Treatment Pipeline ('treat')
   const treatPanel = G(d.fg);
   E('rect', { x: -355, y: -210, width: 710, height: 420, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, treatPanel);
-  T(treatPanel, 0, -164, 'DOMESTIC WATER TREATMENT → POTABLE WATER', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(treatPanel, 0, -164, 'WATER TREATMENT → POTABLE WATER (BEYOND 4CH1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Stage 1: Sand & Gravel Filtration
   const st1 = G(treatPanel);
@@ -107,7 +107,7 @@ scene('water', S => {
 
   // 4. Why Not Distillation ('distill')
   const cDist = sci11Card(d.fg,
-    '**WHY NOT DISTILLATION FOR CITY WATER?**\n• Distillation DOES produce very pure, bacteria-free water\n• **Problem:** Boiling huge volumes uses far too much **energy** and is far too **expensive** at large scale\n• **Winner:** **Filtration + Chlorination** is fast, practical, and affordable!',
+    '**WHY NOT DISTILLATION FOR CITY WATER?**\n• Distillation DOES produce very pure, bacteria-free water\n• **Problem:** Boiling huge volumes takes huge **energy** and money, so mainly dry places like the Gulf do it\n• **Winner:** **Filtration + Chlorination** is fast, practical, and affordable!',
     { w: 712, size: 23, tab: 'SCALE & ENERGY COST', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'stage', cast: { mole: { x: 205, y: 470, s: 0.96, mood: 'happy' } } })

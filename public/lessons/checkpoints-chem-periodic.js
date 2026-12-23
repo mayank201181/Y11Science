@@ -199,7 +199,7 @@
           "words": [
               [
                   "Halogen displacement",
-                  "More reactive halogen pushes out less reactive halide ion (Cl₂ > Br₂ > I₂)"
+                  "More reactive halogen pushes a less reactive halogen out of its salt (Cl₂ > Br₂ > I₂)"
               ],
               [
                   "Spectator ion",

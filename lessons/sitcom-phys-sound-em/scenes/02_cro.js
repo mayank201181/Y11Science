@@ -59,8 +59,8 @@ scene('cro', S => {
   T(gFour, 0, -180, 'OSCILLOSCOPE TRACES · SAME TIME-BASE & Y-GAIN!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const panels = [
-    { x: -168, y: -64, title: 'Low pitch · Quiet', sub: 'Wide λ · Short peak', amp: 16, wl: 136, col: '#34D399' },
-    { x: 168,  y: -64, title: 'Low pitch · LOUD',  sub: 'Wide λ · TALL peak', amp: 38, wl: 136, col: '#38BDF8' },
+    { x: -168, y: -64, title: 'Low pitch · Quiet', sub: 'Long T · Short peak', amp: 16, wl: 136, col: '#34D399' },
+    { x: 168,  y: -64, title: 'Low pitch · LOUD',  sub: 'Long T · TALL peak', amp: 38, wl: 136, col: '#38BDF8' },
     { x: -168, y: 106, title: 'HIGH pitch · Quiet', sub: 'Close waves · Short', amp: 16, wl: 68,  col: '#FBBF24' },
     { x: 168,  y: 106, title: 'HIGH pitch · LOUD',  sub: 'Close waves · TALL',  amp: 38, wl: 68,  col: '#FB7185' },
   ];

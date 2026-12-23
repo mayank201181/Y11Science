@@ -289,7 +289,7 @@
    "short": "Selection & GM",
    "card": true,
    "start": 434.055,
-   "end": 562.308,
+   "end": 563.012,
    "lines": [
     {
      "id": "vary",
@@ -301,49 +301,49 @@
     {
      "id": "mutagens",
      "start": 448.808,
-     "end": 467.155,
-     "cap": "**Mole:** A **mutation** is a random DNA change: **gene** (sickle-cell **Hbˢ**) or **chromosomal** (**Down's syndrome**: three chromosome 21s). **Mutagens** (**ionising radiation**, **tobacco tar**) can cause **cancer**, yet **ONLY gamete mutations are inherited**!",
+     "end": 467.859,
+     "cap": "**Mole:** A **mutation** is a random DNA change: **gene** (sickle-cell **Hbˢ**) or **chromosomal** (**Down's syndrome**: three chromosome 21s). **Mutagens** (**ionising radiation**, **tobacco tar**) can cause **cancer**, yet in humans **ONLY gamete mutations are inherited**!",
      "who": "mole"
     },
     {
      "id": "darwin",
-     "start": 467.415,
-     "end": 484.119,
+     "start": 468.119,
+     "end": 484.823,
      "cap": "**Dr Patel:** **Evolution** shifts **allele frequency** over generations (Darwin, 1859). Five **natural selection** steps: **1. Random mutation → 2. Variation → 3. Selection pressure → 4. Better-adapted survive & reproduce → 5. Alleles pass on, frequency rises!**",
      "who": "dr_patel"
     },
     {
      "id": "abx",
-     "start": 484.379,
-     "end": 498.139,
+     "start": 485.083,
+     "end": 498.843,
      "cap": "**Joule:** **Antibiotic-resistant bacteria**: a pre-existing **random mutation** gives resistance; the antibiotic (**selection pressure**) kills sensitive cells; resistant bacteria survive, divide rapidly, and spread the allele. **NO INTENTIONAL MUTATIONS!**",
      "who": "joule"
     },
     {
      "id": "moth",
-     "start": 498.399,
-     "end": 510.665,
+     "start": 499.103,
+     "end": 511.369,
      "cap": "**Cell:** **Peppered moths (Biston betularia)**: pale moths hid on clean lichen bark; soot blackened bark so **dark (melanic) moths** evaded birds and bred — then clean-air laws let pale moths recover!",
      "who": "cell"
     },
     {
      "id": "selbreed",
-     "start": 510.925,
-     "end": 523.384,
+     "start": 511.629,
+     "end": 524.088,
      "cap": "**Rohan:** **Selective breeding** (artificial selection) puts **humans** in charge instead of nature — picking high-yield crops, milky cattle, or dogs over generations. It is slow, stays within one species, and lowers diversity!",
      "who": "rohan"
     },
     {
      "id": "gm",
-     "start": 523.644,
-     "end": 543.313,
+     "start": 524.348,
+     "end": 544.017,
      "cap": "**Mole:** **Genetic modification (GM)** moves genes across species! **Human insulin**: 1. Cut gene with **restriction enzyme**. 2. Cut bacterial **plasmid vector** with SAME enzyme. 3. Join with **DNA ligase** (**recombinant DNA**). 4. Grow in **fermenters**!",
      "who": "mole"
     },
     {
      "id": "clone",
-     "start": 543.573,
-     "end": 561.408,
+     "start": 544.277,
+     "end": 562.112,
      "cap": "**Dr Patel:** GM also yields pest-resistant crops and **golden rice** (weigh benefits vs ecological/ethical risks). **Cloning** — plant **cuttings / tissue culture**, animal **nuclear transfer** (**Dolly, 1996**) — gives identical copies, but **low variation** risks one disease wiping them out!",
      "who": "dr_patel"
     }
@@ -354,62 +354,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 562.308,
-   "end": 660.225,
+   "start": 563.012,
+   "end": 660.929,
    "lines": [
     {
      "id": "intro",
-     "start": 564.108,
-     "end": 570.124,
+     "start": 564.812,
+     "end": 570.828,
      "cap": "**Dr Patel:** Four high-yield memory hooks and six Edexcel 4BI1 examiner traps — guard every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 570.384,
-     "end": 588.368,
+     "start": 571.088,
+     "end": 589.072,
      "cap": "**Rohan:** **C before L** (TransCription → TransLation). **2 Diploid (46) vs 4 Haploid (23)**. **Hidden Iᴼ = 25% O** and **XX × XY = ALWAYS 50%**. **Blood = Genes Only; Height = Genes + Diet** plus the **5-step selection chain**!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 588.628,
-     "end": 599.892,
+     "start": 589.332,
+     "end": 600.596,
      "cap": "**Cell:** Trap 1: calling a gene a chromosome made of amino acids. Zero marks! A **gene** is a **section of DNA** (nucleotides) coding for a **specific protein**!",
      "who": "cell"
     },
     {
      "id": "t2",
-     "start": 600.152,
-     "end": 609.667,
+     "start": 600.856,
+     "end": 610.371,
      "cap": "**Dr Patel:** Trap 2: saying amino acids pair with mRNA codons! **tRNA anticodons** pair with mRNA codons; tRNA **carries** the amino acid!",
      "who": "dr_patel"
     },
     {
      "id": "t3",
-     "start": 609.927,
-     "end": 623.367,
+     "start": 610.631,
+     "end": 624.071,
      "cap": "**Cell:** Trap 3: mixing up **mitosis** and **meiosis**! Mitosis = **1 division → 2 identical diploid (46)** cells; meiosis = **2 divisions → 4 varied haploid (23)** gametes!",
      "who": "cell"
     },
     {
      "id": "t4",
-     "start": 623.627,
-     "end": 634.613,
+     "start": 624.331,
+     "end": 635.317,
      "cap": "**Mole:** Trap 4: the **gambler's fallacy** on sex! Three sons do NOT mean 87.5% girl next — every pregnancy is **independent: ALWAYS 50%**!",
      "who": "mole"
     },
     {
      "id": "t5",
-     "start": 634.873,
-     "end": 647.844,
+     "start": 635.577,
+     "end": 648.548,
      "cap": "**Rohan:** Trap 5: forgetting **BB** vs **Bb**, or dropping **X** on sex-linked crosses! Write **XᴴXʰ** and **XʰY**, and check **sons only (50%)** vs **all children (25%)**!",
      "who": "rohan"
     },
     {
      "id": "t6",
-     "start": 648.104,
-     "end": 659.325,
+     "start": 648.808,
+     "end": 660.029,
      "cap": "**Joule:** Trap 6: saying bacteria **choose to mutate** or antibiotics **cause mutations**! Random mutation comes **first**; antibiotic is only the **selection pressure** — **NO INTENTIONAL MUTATIONS!**",
      "who": "joule"
     }
@@ -420,109 +420,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 660.225,
-   "end": 800.76,
+   "start": 660.929,
+   "end": 801.464,
    "lines": [
     {
      "id": "intro",
-     "start": 662.025,
-     "end": 667.7,
+     "start": 662.729,
+     "end": 668.404,
      "cap": "**Rohan:** Five rapid Genetics questions! Say each answer out loud before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 667.96,
-     "end": 677.923,
+     "start": 668.664,
+     "end": 678.627,
      "cap": "**Cell:** Question 1: DNA template reads **TAC GGA CTT**. What complementary **mRNA** sequence forms during transcription?",
      "who": "cell"
     },
     {
      "id": "a1",
-     "start": 682.183,
-     "end": 690.055,
+     "start": 682.887,
+     "end": 690.759,
      "cap": "**Cell:** **AUG CCU GAA** — RNA uses **Uracil (U)** instead of Thymine, so DNA A pairs with **U**!",
      "who": "cell"
     },
     {
      "id": "q2",
-     "start": 690.315,
-     "end": 698.016,
+     "start": 691.019,
+     "end": 698.72,
      "cap": "**Dr Patel:** Question 2: Starting from **46 chromosomes**, how many cells and chromosomes per cell result from **mitosis** versus **meiosis**?",
      "who": "dr_patel"
     },
     {
      "id": "a2",
-     "start": 702.276,
-     "end": 710.276,
+     "start": 702.98,
+     "end": 710.98,
      "cap": "**Rohan:** **Mitosis:** **2** identical diploid cells (**46** each). **Meiosis:** **4** varied haploid gametes (**23** each)!",
      "who": "rohan"
     },
     {
      "id": "q3",
-     "start": 710.536,
-     "end": 721.075,
+     "start": 711.24,
+     "end": 721.779,
      "cap": "**Mole:** Question 3: Cross **Bb × Bb** (black dominant over white). Give the **genotype ratio**, **phenotype ratio**, and chance of white (**bb**)!",
      "who": "mole"
     },
     {
      "id": "a3",
-     "start": 725.335,
-     "end": 733.569,
+     "start": 726.039,
+     "end": 734.273,
      "cap": "**Mole:** Genotype **1 BB : 2 Bb : 1 bb** (**1:2:1**); phenotype **3 black : 1 white** (**3:1**); white (**bb**) = **1/4 = 25%**!",
      "who": "mole"
     },
     {
      "id": "q4",
-     "start": 733.829,
-     "end": 741.211,
+     "start": 734.533,
+     "end": 741.915,
      "cap": "**Dr Patel:** Question 4: Can Blood Group **A** and **B** parents have a **Group O** baby — and after three sons, what is the chance baby four is a girl?",
      "who": "dr_patel"
     },
     {
      "id": "a4",
-     "start": 745.471,
-     "end": 754.623,
+     "start": 746.175,
+     "end": 755.327,
      "cap": "**Rohan:** **Yes** — if **IᴬIᴼ × IᴮIᴼ**, **25%** chance of **IᴼIᴼ** (Group O)! And baby four is STILL **50%** girl — independent event!",
      "who": "rohan"
     },
     {
      "id": "q5",
-     "start": 754.883,
-     "end": 764.077,
+     "start": 755.587,
+     "end": 764.781,
      "cap": "**Joule:** Question 5: Name the two enzymes used to insert the insulin gene into a plasmid, and explain why bacteria NEVER 'choose' antibiotic resistance!",
      "who": "joule"
     },
     {
      "id": "a5",
-     "start": 768.337,
-     "end": 778.001,
+     "start": 769.041,
+     "end": 778.705,
      "cap": "**Joule:** **Restriction enzyme** cuts; **DNA ligase** joins! Resistance starts from **random pre-existing mutations** — the antibiotic is only the **selection pressure**!",
      "who": "joule"
     },
     {
      "id": "outro",
-     "start": 778.261,
-     "end": 784.064,
+     "start": 778.965,
+     "end": 784.768,
      "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 784.324,
-     "end": 792.58,
+     "start": 785.028,
+     "end": 793.284,
      "cap": "**Cell:** Five out of five, Rohan! Zero photo-album sperm, zero intentional mutations — welcome to the Grade-9 Gene Pool!",
      "who": "cell"
     },
     {
      "id": "sting2",
-     "start": 792.84,
-     "end": 799.56,
+     "start": 793.544,
+     "end": 800.264,
      "cap": "**Rohan:** YES! My brain literally chose to mutate for— wait, NO! **Zero intentional mutations**, just pure revision!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 800.76
+ "total": 801.464
 }

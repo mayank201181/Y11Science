@@ -21,7 +21,7 @@ scene('recap', S => {
     ['t3', 'TRAP 3', '✗  Blaming a filament lamp I–V curve on alternating current\n✓  Higher current heats filament → **ions vibrate more** → more collisions → **R INCREASES**!'],
     ['t4', 'TRAP 4', '✗  Thinking a parallel branch raises total R, or dividing supply V by one series R\n✓  Parallel paths **LOWER total R**; in series, **add R₁ + R₂ first** before V ÷ R!'],
     ['t5', 'TRAP 5', '✗  Fitting a 5 A fuse on a 1,200 W kettle (5.2 A!), or putting a fuse in neutral\n✓  Fit **13 A in the LIVE wire**; double-insulated plastic appliances need **NO earth wire**!'],
-    ['t6', 'TRAP 6', '✗  Leaving minutes in Q = It or E = Pt, or forgetting W → kW on electricity bills\n✓  Use **seconds** for coulombs and joules, and **kW × hours** for **kWh** bills!'],
+    ['t6', 'TRAP 6', '✗  Leaving minutes in Q = It or E = Pt, or forgetting W → kW on electricity bills\n✓  Use **seconds** for coulombs and joules, and **kW × hours** for **kWh** bills (beyond 4PH1)!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 718, size: 21, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

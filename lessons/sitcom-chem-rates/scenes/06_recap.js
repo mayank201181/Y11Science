@@ -18,7 +18,7 @@ scene('recap', S => {
   const TRAPS = [
     ['t1', 'TRAP 1', '✗  "Particles have more collisions" (or omitting energy for temperature)\n✓  Say **more FREQUENT successful collisions** — and for temperature stress a **greater proportion have energy ≥ Ea**!'],
     ['t2', 'TRAP 2', '✗  "Powder, heat, or a catalyst produces MORE gas or MORE sulfur"\n✓  Rate factors only make curves **steeper** — ONLY **moles of limiting reactant** change the final plateau!'],
-    ['t3', 'TRAP 3', '✗  Dividing **72 cm³** by recording time **120 s**, or writing "stir" / "add more acid"\n✓  Divide by **finish time (72 ÷ 100 = 0.72 cm³/s)**! Extra volume at the SAME concentration does NOT raise rate!'],
+    ['t3', 'TRAP 3', '✗  Dividing **72 cm³** by recording time **120 s**, or writing "add more acid"\n✓  Divide by **finish time (72 ÷ 100 = 0.72 cm³/s)**! Extra volume at the SAME concentration does NOT raise rate!'],
     ['t4', 'TRAP 4', '✗  "At equilibrium, reactions STOP and concentrations are EQUAL"\n✓  **DOUBLE EQUILIBRIUM SIN!** Both continue at **EQUAL RATES**, and concentrations stay **CONSTANT**!'],
     ['t5', 'TRAP 5', '✗  "Iron catalyst (or high temperature in Haber) increases % yield of NH₃"\n✓  Catalysts give **ZERO shift** in position! High temperature **LOWERS** exothermic yield (favours reverse endo)!'],
     ['t6', 'TRAP 6', '✗  Counting non-gases for P, Contact "equal moles", or hot enzymes "dying"\n✓  Count **GAS moles only** · Contact (**3 → 2**) uses 1–2 atm because yield is already **~98%** · Enzymes **DENATURE**!'],

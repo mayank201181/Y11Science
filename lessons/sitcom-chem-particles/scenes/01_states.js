@@ -64,7 +64,7 @@ scene('states', S => {
   const gDots = [];
   for (let i = 0; i < 6; i++) {
     gDots.push({
-      el: E('circle', { r: 12.5, fill: ball('#FBBF24', '#D97706') }, bGas.inner),
+      el: E('circle', { r: 15, fill: ball('#FBBF24', '#D97706') }, bGas.inner),
       x0: -66 + rrG() * 132, y0: -78 + rrG() * 132,
       vx: (rrG() > 0.5 ? 1 : -1) * (95 + rrG() * 75),
       vy: (rrG() > 0.5 ? 1 : -1) * (95 + rrG() * 75),
@@ -118,7 +118,7 @@ scene('states', S => {
   // 4. Density comparison panel ('density_q' + 'density')
   const densG = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, densG);
-  T(densG, 0, -180, 'DENSITY ORDER: SOLID > LIQUID >> GAS', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(densG, 0, -180, 'USUAL DENSITY ORDER: SOLID > LIQUID >> GAS', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const drawCube = (cx, label, col, pts) => {
     const cg = G(densG); tr(cg, cx, -18);
     E('rect', { x: -78, y: -78, width: 156, height: 156, rx: 12, fill: '#0A1926', stroke: col, 'stroke-width': 3 }, cg);

@@ -64,7 +64,7 @@
               ],
               [
                   "Carrying capacity",
-                  "Maximum population an environment supports where birth rate equals death rate"
+                  "Maximum population an environment supports: birth rate equals death rate (beyond 4BI1)"
               ],
               [
                   "Belt transect",
@@ -81,7 +81,7 @@
                       "Extinction phase"
                   ],
                   "a": 2,
-                  "e": "At the stationary phase plateau, the population reaches carrying capacity and birth rate equals death rate."
+                  "e": "At the stationary phase plateau, the population reaches carrying capacity and birth rate equals death rate. (Growth curves are beyond 4BI1.)"
               },
               {
                   "q": "A 100 m² meadow is sampled with 0.25 m² quadrats, giving a mean of 5 daisies per quadrat. What is the estimated daisy population?",
@@ -150,7 +150,7 @@
               ],
               [
                   "Nitrogen-fixing bacteria",
-                  "Rhizobium in legume root nodules converting N₂ gas into ammonium ions"
+                  "In legume root nodules; convert N₂ gas into ammonium ions (Latin names not needed for 4BI1)"
               ],
               [
                   "Nitrifying bacteria",
@@ -199,7 +199,7 @@
               ],
               [
                   "Greenhouse gases",
-                  "CO₂, methane (CH₄), and water vapour absorb and re-radiate outgoing infrared"
+                  "CO₂, methane, water vapour, nitrous oxide and CFCs: absorb and re-radiate outgoing infrared"
               ],
               [
                   "Acid rain",
@@ -240,7 +240,7 @@
           "words": [
               [
                   "Sustainable resource use",
-                  "Meeting today's needs without preventing future generations meeting theirs"
+                  "Meeting today's needs without preventing future generations meeting theirs (beyond 4BI1)"
               ],
               [
                   "Biological control",

@@ -57,7 +57,7 @@ scene('workpower', S => {
 
   // 3. Power P = W/t = E/t & P = Fv ('power')
   const powCard = sci11Card(d.fg,
-    '**POWER = RATE OF ENERGY TRANSFER:**\n• **P = W ÷ t = E ÷ t**   (unit: **watt, W**; **1 W = 1 J/s**)\n• At constant force & constant speed: **P = F × v**\n\nExample: **800 N** driving force at steady **25 m/s**:\n**P = 800 × 25 = 20,000 W = 20 kW**!',
+    '**POWER = RATE OF ENERGY TRANSFER:**\n• **P = W ÷ t = E ÷ t**   (unit: **watt, W**; **1 W = 1 J/s**)\n• At constant force & speed: **P = F × v** (beyond 4PH1)\n\nExample: **800 N** driving force at steady **25 m/s**:\n**P = 800 × 25 = 20,000 W = 20 kW**!',
     { w: 712, size: 23.5, tab: 'POWER (WATTS)', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   // 4. SHOWPIECE: Live Power-Watt Meter & SI Unit Converter ('heater')

@@ -52,7 +52,7 @@ scene('hr', S => {
   // 2. Apparent Brightness vs Absolute Magnitude Compare
   const cMag = sci11Compare(d.fg,
     { title: 'APPARENT BRIGHTNESS', body: '• How bright a star **looks from Earth**\n• Depends strongly on **distance**\n• A close dim torch beats a far lighthouse!\n• Does NOT tell you true power output', col: '#F59E0B' },
-    { title: 'ABSOLUTE MAGNITUDE', body: '• Brightness at a **STANDARD distance**\n  (**10 parsecs** ≈ **32.6 light-years**)\n• Measures true **LUMINOSITY** (power)\n• **MORE NEGATIVE = BRIGHTER** (**−5** > **+10**)!', col: '#56D69B' },
+    { title: 'ABSOLUTE MAGNITUDE', body: '• Brightness at a **STANDARD distance**\n  (**10 parsecs** ≈ **32.6 light-years**)\n• Measures true **LUMINOSITY** (power)\n• **MORE NEGATIVE = BRIGHTER** (**−5** beats **+10**)!', col: '#56D69B' },
     { w: 725 });
 
   // 3. SHOWPIECE: Animated Hertzsprung-Russell (HR) Diagram (hrintro + hrseq + hrgiants + hrdwarfs)

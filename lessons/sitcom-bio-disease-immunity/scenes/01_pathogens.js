@@ -60,7 +60,7 @@ scene('pathogens', S => {
   const dirBox = G(trPanel);
   E('rect', { x: -336, y: -162, width: 324, height: 244, rx: 16, fill: 'rgba(245,183,49,0.10)', stroke: '#F5B731', 'stroke-width': 3 }, dirBox);
   T(dirBox, -174, -126, 'DIRECT TRANSMISSION', { size: 21, weight: 800, anchor: 'middle', fill: '#F5B731' });
-  T(dirBox, -318, -86, '• **Contact:** skin, wounds, fluids\n   (ringworm, HIV)\n• **Droplets:** coughs & sneezes\n   (influenza, COVID-19, TB)\n• **Sexual:** bodily fluids\n   (HIV, gonorrhoea)', { size: 17.5, weight: 700, fill: '#F8FAFC', boldFill: '#FFE45C', font: FB, lh: 25 });
+  T(dirBox, -318, -86, '• **Contact:** skin (ringworm);\n   blood into body (HIV)\n• **Droplets:** coughs & sneezes\n   (influenza, COVID-19, TB)\n• **Sexual:** bodily fluids\n   (HIV, gonorrhoea)', { size: 17.5, weight: 700, fill: '#F8FAFC', boldFill: '#FFE45C', font: FB, lh: 25 });
 
   const indBox = G(trPanel);
   E('rect', { x: 12, y: -162, width: 324, height: 244, rx: 16, fill: 'rgba(167,139,250,0.12)', stroke: '#A78BFA', 'stroke-width': 3 }, indBox);

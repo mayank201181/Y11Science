@@ -13,7 +13,7 @@ scene('starch', S => {
 
   // 1. Destarching + Why Iodine card ('why')
   const cWhy = sci11Card(d.fg,
-    '**STEP 1: DESTARCH BEFORE ANY EXPERIMENT!**\n• Keep plant in **complete darkness for 24–48 hours** so existing starch is used up\n• Any starch found afterwards MUST come from the experiment!\n• **Iodine** fits starch helical coils → **BLUE-BLACK** (no starch → **ORANGE-BROWN**)',
+    '**STEP 1: DESTARCH BEFORE ANY EXPERIMENT!**\n• Keep plant in **complete darkness for 24–48 hours** so existing starch is used up\n• Then **hours of bright light**: any starch found was made in the test!\n• **Iodine** fits starch helical coils → **BLUE-BLACK** (no starch → **ORANGE-BROWN**)',
     { w: 710, size: 23, tab: 'STEP 1 · DESTARCH', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 4A: Animated Water-Bath Safety Bench ('steps1' + 'safety' + 'steps2')

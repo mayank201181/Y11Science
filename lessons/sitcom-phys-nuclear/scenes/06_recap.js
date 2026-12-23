@@ -16,9 +16,9 @@ scene('recap', S => {
   const hk4 = sci11Card(d.fg, '**Reactor Core:** **Moderator** = Speed Bump (**SLOWS**) · **Boron Control Rods** = Sponge (**ABSORB**)!', { w: 724, size: 17.5, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const TRAPS = [
-    ['t1', 'TRAP 1', '✗  Saying electrons repel alphas in gold foil or sit inside the nucleus\n✓  **Tiny, dense, positive nucleus** repels positive alphas; electrons orbit OUTSIDE!'],
+    ['t1', 'TRAP 1', '✗  Saying electrons repel alphas (beyond 4PH1) or sit in the nucleus\n✓  **Tiny, dense, positive nucleus** repels positive alphas; electrons orbit OUTSIDE!'],
     ['t2', 'TRAP 2', '✗  Claiming beta comes from outer shells, or writing ¹⁴₆C → ¹⁴₅B\n✓  **Nuclear neutron → proton + electron**, so **Z rises by +1** (**¹⁴₆C → ¹⁴₇N + ⁰₋₁e**)!'],
-    ['t3', 'TRAP 3', '✗  Saying lead completely stops gamma, or alpha and beta bend equally\n✓  Lead only **reduces** gamma; lightweight **beta** bends **far more** than heavy alpha!'],
+    ['t3', 'TRAP 3', '✗  Saying lead stops gamma, or α and β bend equally (beyond 4PH1)\n✓  Lead only **reduces** gamma; lightweight **beta** bends **far more** than heavy alpha!'],
     ['t4', 'TRAP 4', '✗  Halving without subtracting background, or dividing count rate by n\n✓  Subtract **40** first (**1,640 → 1,600**), halve **3×** (**200**), then **+ 40 = 240**!'],
     ['t5', 'TRAP 5', '✗  Thinking irradiated food/syringes turn radioactive, or injecting an alpha tracer\n✓  Irradiation leaves **zero radioactive atoms**; tracers need **gamma + short half-life**!'],
     ['t6', 'TRAP 6', '✗  Swapping moderator & control rods, or reversing fission and fusion\n✓  Graphite **moderator slows**; boron **rods absorb**; **fission splits heavy**, **fusion joins light**!'],

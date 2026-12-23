@@ -164,7 +164,7 @@ scene('punnett', S => {
         setText(punTitle, 'SEX DETERMINATION: XX × XY (50% GIRL : 50% BOY)');
         gSex.boxes.forEach((b, i) => op(b, P(t, mid('sex1', 0.12 + i * 0.14), 0.35, pop)));
       } else if (onTest) {
-        setText(punTitle, 'TEST CROSS: Bb × bb (1 : 1 RATIO)');
+        setText(punTitle, 'TEST CROSS (NAME BEYOND 4BI1): Bb × bb');
         gTest.boxes.forEach((b, i) => op(b, P(t, mid('test', 0.12 + i * 0.14), 0.35, pop)));
       } else {
         setText(punTitle, onG2 ? 'MONOHYBRID CROSS: Bb × Bb (1:2:1 vs 3:1)' : 'PUNNETT SQUARE SETUP: Bb × Bb');

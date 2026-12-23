@@ -32,7 +32,7 @@ scene('gaslaws', S => {
   E('line', { x1: -295, y1: 88, x2: -45, y2: 88, stroke: '#CBD5E1', 'stroke-width': 3 }, gBG);
   T(gBG, -310, -104, 'p', { size: 20, weight: 800, anchor: 'end', fill: '#FFE45C' });
   T(gBG, -45, 114, 'V', { size: 20, weight: 800, anchor: 'end', fill: '#38BDF8' });
-  E('path', { d: 'M-276,-96 Q-248,46 -58,72', fill: 'none', stroke: '#F5B731', 'stroke-width': 5, 'stroke-linecap': 'round' }, gBG);
+  E('path', { d: 'M-270,-96 L-268,-82.4 L-265,-65.3 L-261,-47.3 L-256,-29.9 L-250,-14.2 L-243,-0.5 L-234,12.6 L-223,24.1 L-209,34.5 L-191,43.8 L-169,51.5 L-140,58.3 L-105,63.8 L-58,68.6', fill: 'none', stroke: '#F5B731', 'stroke-width': 5, 'stroke-linecap': 'round' }, gBG);
   T(gBG, -170, -80, 'pV = constant\n(curved hyperbola)', { size: 17, weight: 700, anchor: 'middle', fill: '#FDE68A', font: FB, lh: 22 });
   // Right graph: p vs 1/V straight line through origin
   E('line', { x1: 60, y1: -110, x2: 60, y2: 88, stroke: '#CBD5E1', 'stroke-width': 3 }, gBG);

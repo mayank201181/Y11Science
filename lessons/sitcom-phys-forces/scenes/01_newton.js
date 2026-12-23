@@ -41,7 +41,7 @@ scene('newton', S => {
 
   // Right sub-panel: Perpendicular 3-4-5 N
   E('rect', { x: 14, y: -148, width: 318, height: 318, rx: 16, fill: 'rgba(255,255,255,0.04)', stroke: '#334155', 'stroke-width': 2.5 }, gVec);
-  T(gVec, 173, -112, 'PERPENDICULAR (90°)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gVec, 173, -112, 'AT 90° (beyond 4PH1)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const aEast = arrow(gVec, 96, 56, 224, 56, { color: '#38BDF8', width: 5, head: 14 });
   const aNorth = arrow(gVec, 224, 56, 224, -64, { color: '#A78BFA', width: 5, head: 14 });
   const aHyp = arrow(gVec, 96, 56, 224, -64, { color: '#FFE45C', width: 6, head: 16 });

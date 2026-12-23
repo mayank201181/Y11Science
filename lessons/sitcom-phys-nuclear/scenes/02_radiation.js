@@ -72,7 +72,7 @@ scene('radiation', S => {
   // 3. Field Deflection & Unknown Source Absorption Test ('fields')
   const fldPanel = G(d.fg);
   E('rect', { x: -358, y: -222, width: 716, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, fldPanel);
-  T(fldPanel, 0, -178, 'FIELD DEFLECTION  &  UNKNOWN-SOURCE ABSORPTION TEST', { size: 19.5, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  T(fldPanel, 0, -178, 'FIELD DEFLECTION (BEYOND 4PH1)  &  ABSORPTION TEST', { size: 19.5, weight: 800, anchor: 'middle', fill: '#38BDF8' });
 
   // Top: Electric plates deflection
   E('rect', { x: -328, y: -144, width: 656, height: 186, rx: 14, fill: 'rgba(255,255,255,0.04)', stroke: '#38BDF8', 'stroke-width': 2 }, fldPanel);

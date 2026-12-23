@@ -130,7 +130,7 @@ scene('refract', S => {
   pracPts.forEach((txt, i) => {
     T(gPrac, 52, -110 + i * 40, txt, { size: 19, weight: 700, fill: '#F8FAFC', boldFill: '#56D69B', font: FB });
   });
-  T(gPrac, 0, 174, 'Precision: thin single slit + sharp pencil + eye straight above pins!', { size: 19, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
+  T(gPrac, 0, 174, 'Precision: thin single slit + sharp pencil + eye in line with the pins!', { size: 19, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   // 7. Animated sin i vs sin r Straight-Line Graph (graph)
   const gGraph = G(d.fg);

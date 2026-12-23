@@ -13,13 +13,13 @@ scene('recap', S => {
   const hk1 = sci11Card(d.fg, '**Separation/Rf:** Close BPs → **column** · **Rf = spot ÷ front** (pencil, 0..1)', { w: 720, size: 18, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
   const hk2 = sci11Card(d.fg, '**Cations:** **Li red · Na yellow · K lilac · Ca orange-red · Cu blue-green**', { w: 720, size: 18, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
   const hk3 = sci11Card(d.fg, '**Anions:** **CASH IN** · **HCl+BaCl₂** (SO₄²⁻) · **HNO₃+AgNO₃** (**Milk·Cream·Butter**)', { w: 720, size: 18, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
-  const hk4 = sci11Card(d.fg, '**Gases & Machines:** pop · relights · milky · bleaches · blue · **4 instrument pros**', { w: 720, size: 18, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
+  const hk4 = sci11Card(d.fg, '**Gases & Machines:** pop · relights · milky · bleaches · blue · 4 instrument pros (extension)', { w: 720, size: 18, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
 
   const TRAPS = [
     ['t1', 'TRAP 1', '✗  Pen baseline, solvent above baseline, or measuring from the solvent surface\n✓  **PENCIL baseline** (insoluble graphite), **solvent BELOW line**, and **0 ≤ Rf ≤ 1**!'],
     ['t2', 'TRAP 2', '✗  Swapping residue/filtrate, evaporating to dryness, or simple distillation for ethanol/water\n✓  **Residue** on paper · **filtrate** through · **cool slowly** · **fractional column** for close BPs!'],
     ['t3', 'TRAP 3', '✗  Acidifying AgNO₃ with HCl, BaCl₂ with H₂SO₄, or skipping acidification\n✓  **Dilute HNO₃ + AgNO₃** for halides · **Dilute HCl + BaCl₂** for sulfates!'],
-    ['t4', 'TRAP 4', '✗  Swapping Fe²⁺/Fe³⁺, saying Al³⁺ dissolves in excess NH₃, or cold/dry NH₄⁺ test\n✓  **Fe²⁺ green · Fe³⁺ red-brown** · only **Zn²⁺** dissolves in excess NH₃ · **WARM NaOH + DAMP litmus**!'],
+    ['t4', 'TRAP 4 · Al³⁺/Zn²⁺: EXTENSION', '✗  Swapping Fe²⁺/Fe³⁺, saying Al³⁺ dissolves in excess NH₃, or cold/dry NH₄⁺ test\n✓  **Fe²⁺ green · Fe³⁺ red-brown** · only **Zn²⁺** dissolves in excess NH₃ · **WARM NaOH + DAMP litmus**!'],
     ['t5', 'TRAP 5', '✗  Using dry litmus for Cl₂/NH₃, or swapping lit vs glowing splints\n✓  **H₂ = LIT splint pop** · **O₂ = GLOWING relights** · **DAMP** litmus for **Cl₂** (white) & **NH₃** (blue)!'],
     ['t6', 'TRAP 6', '✗  Saying CuSO₄ proves pure water, or claiming impurities raise melting points\n✓  Impurities **depress & broaden** melting points and **raise** boiling points (**0 °C / 100 °C** = pure)!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 718, size: 21.5, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);

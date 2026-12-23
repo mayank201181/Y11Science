@@ -20,7 +20,7 @@
     lockkey: {
       title: 'Catalysts & the lock-and-key model',
       words: [
-        ['Activation energy', 'minimum energy barrier to react; enzymes lower it without supplying energy'],
+        ['Activation energy', 'minimum energy barrier to react; enzymes lower it without supplying energy (4CH1, not 4BI1)'],
         ['Active site', 'precise 3-D pocket on an enzyme complementary to its specific substrate'],
         ['Enzyme–substrate complex', 'temporary binding of substrate to active site before products are released'],
         ['Specificity', 'each enzyme catalyses one reaction because only a complementary substrate fits'],
@@ -37,8 +37,8 @@
         ['Below optimum', 'higher temperature increases kinetic energy, giving more frequent successful collisions'],
         ['Optimum temperature', 'temperature giving maximum rate, around 37 °C for most human enzymes'],
         ['Thermal denaturation', 'heat breaks hydrogen and ionic bonds, permanently changing active-site shape'],
-        ['Thermophilic bacteria', 'hot-spring bacteria whose enzymes have optimum temperatures above 70 °C'],
-        ['Q₁₀ value', 'rate at T plus 10 °C divided by rate at T, usually about 2']
+        ['Thermophilic bacteria', 'heat-loving bacteria whose enzymes have optimum temperatures of about 50 to 80 °C'],
+        ['Q₁₀ value', 'rate at T plus 10 °C divided by rate at T, usually about 2 (beyond 4BI1)']
       ],
       qs: [
         { q: 'What causes the sharp fall in enzyme activity above the optimum temperature?', o: ['Hydrogen and ionic bonds break, permanently changing the active-site shape', 'Substrate molecules lose all kinetic energy and freeze', 'The enzyme is consumed by excess collisions', 'Water evaporates and lowers substrate concentration'], a: 0, e: 'Excessive heat breaks bonds maintaining the 3-D shape, so the active site denatures irreversibly.' },
@@ -50,7 +50,7 @@
       words: [
         ['Optimum pH', 'pH giving maximum activity; pepsin peaks at 2, amylase 7, trypsin 8'],
         ['pH denaturation', 'acid H⁺ or alkali OH⁻ ions alter side-chain charges and warp active sites'],
-        ['Substrate plateau', 'rate rises then levels off without falling because substrate never denatures enzymes'],
+        ['Substrate plateau', 'rate rises, then levels off once all active sites are full; it does not fall (beyond 4BI1)'],
         ['Saturation', 'every active site is occupied so enzyme concentration becomes the limiting factor']
       ],
       qs: [

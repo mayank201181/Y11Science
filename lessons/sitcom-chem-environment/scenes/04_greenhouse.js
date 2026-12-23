@@ -12,7 +12,7 @@ scene('greenhouse', S => {
   // 1. Natural vs Enhanced Contrast ('natural')
   const natComp = sci11Compare(d.fg,
     { title: 'WITHOUT GREENHOUSE GASES', col: '#38BDF8', body: 'Earth average surface temp:\n\n**−18 °C** (frozen planet!)\n\nThe **natural** greenhouse effect is essential for life!' },
-    { title: 'NATURAL vs ENHANCED', col: '#F59E0B', body: 'Natural GHGs keep Earth at **+15 °C**.\n\nHuman emissions raise CO₂ & CH₄ → **enhanced greenhouse effect** → climate change!' },
+    { title: 'NATURAL vs ENHANCED (4BI1)', col: '#F59E0B', body: 'Natural GHGs keep Earth at **+15 °C**.\n\nHuman emissions raise CO₂ & CH₄ → **enhanced greenhouse effect** → climate change!' },
     { w: 720 });
 
   // 2. SHOWPIECE: Short-Wave Solar vs Long-Wave IR Bounce Diagram + NOT THE OZONE LAYER! ('irmech', 'ozonetrap')
@@ -82,7 +82,7 @@ scene('greenhouse', S => {
   // 5. Animated Carbon Cycle Balance Loop ('ccycle')
   const ccPanel = G(d.fg);
   E('rect', { x: -355, y: -222, width: 710, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#56D69B', 'stroke-width': 4 }, ccPanel);
-  T(ccPanel, 0, -178, 'THE CARBON CYCLE — SINKS vs SOURCES', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ccPanel, 0, -178, 'THE CARBON CYCLE (4BI1) — SINKS vs SOURCES', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Top box: Atmospheric CO2
   E('rect', { x: -165, y: -148, width: 330, height: 56, rx: 14, fill: '#1E3A5F', stroke: '#38BDF8', 'stroke-width': 3 }, ccPanel);
@@ -95,7 +95,7 @@ scene('greenhouse', S => {
   T(ccRem, -177, 26, '1. Photosynthesis:', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
   T(ccRem, -177, 54, '6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂', { size: 15.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
   T(ccRem, -177, 94, '2. Dissolving in oceans', { size: 17.5, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB });
-  T(ccRem, -177, 134, '(Slower fixed natural rate)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(ccRem, -177, 134, '(Cannot take up all extra CO₂)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   const arrDown = arrow(ccPanel, -120, -90, -175, -46, { color: '#56D69B', width: 6 });
 
   // Right (ADDS CO2)
@@ -112,7 +112,7 @@ scene('greenhouse', S => {
   // 6. Climate Impacts & Strategies ('climate')
   const climSteps = sci11Steps(d.fg, 'CUTTING EMISSIONS (CLIMATE STRATEGIES)', [
     ['Renewables', 'Solar, wind, hydro — **no combustion, no CO₂**'],
-    ['CCS', '**Carbon capture & storage** traps plant CO₂'],
+    ['CCS', '**Carbon capture & storage** traps power-station CO₂'],
     ['Carbon Sinks', '**Reforestation** removes CO₂ by photosynthesis'],
     ['Cut CH₄', 'Livestock diet tweaks & **landfill gas capture**'],
   ], { w: 726, stroke: '#56D69B' });

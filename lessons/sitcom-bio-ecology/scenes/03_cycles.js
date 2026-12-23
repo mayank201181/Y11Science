@@ -29,7 +29,7 @@ scene('cycles', S => {
   // 4 reservoirs
   const cPlant = chip(cPanel, 'Plants & Algae', { size: 20, w: 185, h: 48, fill: '#14532D', stroke: '#56D69B', sw: 3 }); tr(cPlant, -220, 4);
   const cAnim = chip(cPanel, 'Animals', { size: 20, w: 145, h: 48, fill: '#1E3A8A', stroke: '#60A5FA', sw: 3 }); tr(cAnim, 10, 4);
-  const cDec = chip(cPanel, 'Decomposers', { size: 20, w: 175, h: 48, fill: '#451A03', stroke: '#F5B731', sw: 3 }); tr(cDec, -110, 128);
+  const cDec = chip(cPanel, 'Dead matter', { size: 20, w: 175, h: 48, fill: '#451A03', stroke: '#F5B731', sw: 3 }); tr(cDec, -110, 128);
   const cFoss = chip(cPanel, 'Fossil Fuels', { size: 20, w: 175, h: 48, fill: '#3B0764', stroke: '#FB7185', sw: 3 }); tr(cFoss, 210, 128);
   // ONE green downward arrow: Photosynthesis
   const arrPhoto = arrow(cPanel, -105, -106, -218, -22, { color: '#56D69B', width: 7, head: 18 });

@@ -80,7 +80,7 @@ scene('charge', S => {
   tr(vChip, 0, -110);
   // Two-column compare: e.m.f. vs p.d.
   E('rect', { x: -332, y: -56, width: 316, height: 224, rx: 16, fill: 'rgba(14,116,144,0.28)', stroke: '#38BDF8', 'stroke-width': 3 }, voltPanel);
-  T(voltPanel, -174, -18, 'e.m.f. (SOURCE INPUT)', { size: 19, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  T(voltPanel, -174, -18, 'e.m.f. (beyond 4PH1)', { size: 19, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(voltPanel, -174, 20, 'Energy transferred TO the\ncircuit per coulomb by a\nbattery or generator.', { size: 17.5, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB });
   T(voltPanel, -174, 128, 'Loads up each coulomb\nwith joule parcels!', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
@@ -135,7 +135,7 @@ scene('charge', S => {
 
   // Left: Uniform Parallel-Plate Electric Field (+ to -)
   E('rect', { x: -332, y: -132, width: 316, height: 312, rx: 16, fill: 'rgba(255,255,255,0.04)', stroke: '#38BDF8', 'stroke-width': 2.5 }, fieldPanel);
-  T(fieldPanel, -174, -96, 'UNIFORM ELECTRIC FIELD', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(fieldPanel, -174, -96, 'FIELD LINES (beyond 4PH1)', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -302, y: -62, width: 22, height: 164, rx: 4, fill: '#EF4444' }, fieldPanel);
   T(fieldPanel, -291, -70, '+', { size: 22, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   E('rect', { x: -68, y: -62, width: 22, height: 164, rx: 4, fill: '#38BDF8' }, fieldPanel);
@@ -156,7 +156,7 @@ scene('charge', S => {
   T(paper, 0, -8, '+   +   +', { size: 18, weight: 800, anchor: 'middle', fill: '#DC2626' });
   T(paper, 0, 20, '−   −   −', { size: 18, weight: 800, anchor: 'middle', fill: '#0284C7' });
   tr(paper, 174, 54);
-  T(fieldPanel, 174, 134, 'Near + pulled closer!', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
+  T(fieldPanel, 174, 134, 'e⁻ pushed down: top is +!', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(fieldPanel, 174, 158, 'Net force = ATTRACTION!', { size: 15, weight: 700, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // 7. Static Uses (Spray Painting) vs Dangers (Refuelling Earthing) ('uses')

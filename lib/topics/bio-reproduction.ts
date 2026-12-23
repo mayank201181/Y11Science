@@ -1058,7 +1058,7 @@ Other STIs exist too (e.g. the bacterial infection **gonorrhoea**). HIV is the o
             id: "bio-reproduction-bm3-05",
             question: "What is the function of the acrosome in a sperm cell?",
             options: [
-              "To release ATP energy by aerobic respiration to beat the tail",
+              "To release energy by aerobic respiration to beat the tail",
               "To release enzymes that digest a path through the egg's coat",
               "To store large yolk food reserves for the developing embryo",
               "To carry the full set of diploid female chromosomes safely",

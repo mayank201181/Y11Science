@@ -14,7 +14,7 @@ scene('waterdna', S => {
   // === PANEL A: POLAR WATER MOLECULES ('polar' & 'solv') ===
   const waterPanel = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, waterPanel);
-  const wTitle = T(waterPanel, 0, -180, 'WATER (H₂O): 60–80% OF EVERY LIVING CELL', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const wTitle = T(waterPanel, 0, -180, 'WATER (H₂O): 60–80% OF MOST LIVING CELLS', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const drawPolarWater = (parent, x, y, rot) => {
     const g = G(parent); tr(g, x, y, 1, rot || 0);
@@ -57,8 +57,8 @@ scene('waterdna', S => {
   const heatSteps = sci11Steps(d.fg, "WATER'S BIOLOGICAL SUPERPOWERS", [
     ['HEAT CAP.', '**High specific heat capacity** → buffers temp'],
     ['COOLING', '**High latent heat** → sweating & transpiration'],
-    ['COHESION', 'H-bonds pull water columns up **xylem**'],
-    ['HABITAT', 'Ice floats (**4 °C**) · **Reactant** in hydrolysis'],
+    ['COHESION', 'H-bonds hold **xylem** water columns together'],
+    ['HABITAT', 'Ice floats (**less dense**) · **Reactant** in hydrolysis'],
   ], { w: 720, stroke: SCI11.sky });
 
   // === PANEL C: DNA NUCLEOTIDE & DOUBLE HELIX ('dnabuild', 'helix', 'code') ===

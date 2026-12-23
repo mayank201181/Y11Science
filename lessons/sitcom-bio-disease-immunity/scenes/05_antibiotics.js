@@ -86,7 +86,7 @@ scene('antibiotics', S => {
     { w: 720, size: 22, tab: 'STOP SUPERBUGS', tabCol: '#B91C1C', stroke: SCI11.gold, boldFill: '#56D69B' });
 
   // 5. 4-Rule Aseptic Lab Checklist ('aseptic')
-  const asepSteps = sci11Steps(d.fg, 'ASEPTIC TECHNIQUE — SCHOOL MICROBIOLOGY', [
+  const asepSteps = sci11Steps(d.fg, 'ASEPTIC AGAR PLATES (beyond 4BI1)', [
     ['STERILISE', 'Sterilise apparatus & agar medium beforehand'],
     ['FLAME',     'Flame bottle necks & inoculating loop'],
     ['TAPE LID',  'Lift slightly & **tape** (not airtight — no **anaerobes**)'],

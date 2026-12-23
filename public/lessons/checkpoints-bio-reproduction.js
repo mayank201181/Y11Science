@@ -26,7 +26,7 @@
         ['Sexual advantage', 'variation allows some offspring to survive changing environments via natural selection']
       ],
       qs: [
-        { q: 'Which process produces haploid gametes with over 8 million allele combinations in humans?', o: ['Mitosis', 'Binary fission', 'Budding', 'Meiosis'], a: 3, e: 'Meiosis halves the chromosome number to haploid and shuffles alleles via crossing over and independent assortment.' },
+        { q: 'Which process produces haploid gametes with over 8 million allele combinations in humans?', o: ['Mitosis', 'Binary fission', 'Budding', 'Meiosis'], a: 3, e: 'Meiosis halves the chromosome number to haploid and shuffles alleles by crossing over and independent assortment (both beyond 4BI1).' },
         { q: 'A blight disease wipes out an entire field of identical potato plants grown from tubers. Why did none survive?', o: ['Tubers reproduce sexually so every plant had different weak alleles', 'Asexual clones are genetically identical, so all shared the same disease susceptibility', 'Potato plants cannot absorb water by osmosis once infected', 'Mitosis destroys all resistance genes in every generation'], a: 1, e: 'Clones lack genetic variation; if one plant is susceptible to a new pathogen, every clone is vulnerable.' }
       ]
     },
@@ -37,7 +37,7 @@
         ['Insect vs wind flowers', 'insect: bright, scented, sticky pollen; wind: dull, dangling anthers, smooth pollen, feathery stigma'],
         ['Pollen tube and fertilisation', 'tube grows down style to micropyle; male nucleus fuses with egg nucleus'],
         ['Post-fertilisation fate', 'ovule becomes the seed; ovary wall becomes the fruit'],
-        ['Seed dispersal', 'wind, animal hooks, eaten fruit, water or explosive pods reduce parent-offspring competition']
+        ['Seed dispersal', 'wind, animals, water or exploding pods reduce competition with the parent (beyond 4BI1)']
       ],
       qs: [
         { q: 'After fertilisation inside a flower, what do the ovule and the ovary wall each develop into?', o: ['Ovule becomes the seed; ovary wall becomes the fruit', 'Ovule becomes the fruit; ovary wall becomes the seed', 'Ovule becomes the pollen tube; ovary wall becomes petals', 'Both become the stigma and style'], a: 0, e: 'The fertilised ovule develops into the seed containing the embryo, while the ovary wall forms the fruit.' },
@@ -65,7 +65,7 @@
         ['Ovarian oestrogen and progesterone', 'oestrogen thickens uterine lining; corpus luteum progesterone maintains it and inhibits FSH, LH'],
         ['Ovulation timing rule', 'occurs about 14 days before the next period (Day 16 in 30-day cycle)'],
         ['Placental exchange', 'O₂, glucose, amino acids, antibodies to fetus; CO₂ and urea to mother'],
-        ['Amniotic fluid and birth', 'fluid cushions fetus; falling progesterone plus oxytocin drive contractions and cervix dilation']
+        ['Amniotic fluid and birth', 'fluid cushions the fetus; falling progesterone and rising oxytocin start birth (birth: beyond 4BI1)']
       ],
       qs: [
         { q: 'Which gland secretes LH, and what key event does the LH surge trigger in the menstrual cycle?', o: ['Ovary; triggers menstruation', 'Corpus luteum; thickens the endometrium', 'Pituitary gland; triggers ovulation and corpus luteum formation', 'Placenta; breaks down the uterine lining'], a: 2, e: 'Acronyms (FSH, LH) come from the pituitary gland; the Day 13–14 LH surge triggers ovulation.' },
@@ -75,15 +75,15 @@
     fertility: {
       title: 'Fertility, contraception & HIV/AIDS',
       words: [
-        ['Fertility drugs and IVF', 'FSH and LH mature eggs and trigger ovulation; IVF fertilises eggs outside body'],
-        ['Contraceptive pill', 'oestrogen and progesterone inhibit FSH and suppress LH surge, stopping ovulation'],
-        ['Condom dual role', 'barrier method physically blocking sperm and preventing body-fluid STI spread'],
-        ['HIV transmission', 'body fluids only: unprotected sex, shared needles, infected blood, mother to child'],
+        ['Fertility drugs and IVF', 'FSH and LH mature eggs and trigger ovulation; IVF fertilises eggs outside the body (beyond 4BI1)'],
+        ['Contraceptive pill', 'oestrogen and progesterone inhibit FSH and the LH surge, stopping ovulation (beyond 4BI1)'],
+        ['Condom dual role', 'barrier method that blocks sperm and reduces the spread of STIs (beyond 4BI1)'],
+        ['HIV transmission', 'body fluids only: unprotected sex, shared needles, infected blood, mother to child (beyond 4BI1)'],
         ['HIV and AIDS', 'HIV destroys T-helper lymphocytes, causing AIDS where opportunistic infections turn fatal']
       ],
       qs: [
-        { q: 'Which contraceptive method prevents pregnancy AND also reduces the spread of sexually transmitted infections like HIV?', o: ['Contraceptive hormone pill', 'Surgical vasectomy', 'Rhythm method', 'Condom'], a: 3, e: 'Condoms act as a physical barrier stopping both sperm and exchange of infectious body fluids.' },
-        { q: 'How can hormones be used in fertility drugs to help a woman conceive, yet also in the contraceptive pill to prevent pregnancy?', o: ['Both give progesterone to dissolve the egg’s jelly coat', 'Fertility drugs give FSH and LH to trigger ovulation; the pill gives oestrogen and progesterone to inhibit FSH and stop ovulation', 'The pill supplies FSH while fertility drugs block the pituitary', 'Fertility drugs only thicken the uterus while the pill destroys sperm chemically'], a: 1, e: 'Raising pituitary FSH and LH switches ovulation on, whereas raising ovarian oestrogen and progesterone inhibits FSH and LH to switch ovulation off.' }
+        { q: 'Beyond 4BI1: which contraceptive method prevents pregnancy AND also reduces the spread of sexually transmitted infections like HIV?', o: ['Contraceptive hormone pill', 'Surgical vasectomy', 'Rhythm method', 'Condom'], a: 3, e: 'Condoms act as a physical barrier stopping both sperm and exchange of infectious body fluids.' },
+        { q: 'Beyond 4BI1: how can hormones be used in fertility drugs to help a woman conceive, yet also in the contraceptive pill to prevent pregnancy?', o: ['Both give progesterone to dissolve the egg’s jelly coat', 'Fertility drugs give FSH and LH to trigger ovulation; the pill gives oestrogen and progesterone to inhibit FSH and stop ovulation', 'The pill supplies FSH while fertility drugs block the pituitary', 'Fertility drugs only thicken the uterus while the pill destroys sperm chemically'], a: 1, e: 'Raising pituitary FSH and LH switches ovulation on, whereas raising ovarian oestrogen and progesterone inhibits FSH and LH to switch ovulation off.' }
       ]
     }
   };

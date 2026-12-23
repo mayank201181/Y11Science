@@ -78,7 +78,7 @@
         ['Free fall', 'motion under gravity alone with no air resistance, accelerating at 10 m/s²'],
         ['Air resistance (drag)', 'upward resistive fluid force opposing downward motion and increasing with speed'],
         ['Resultant force', 'overall net force found by combining all forces on an object'],
-        ['Terminal velocity', 'constant maximum speed when upward drag equals downward weight, giving zero acceleration'],
+        ['Terminal velocity', 'constant speed reached when upward drag equals downward weight, giving zero acceleration'],
         ['Parachute deceleration', 'drag exceeds weight, creating upward resultant force that slows downward fall']
       ],
       qs: [

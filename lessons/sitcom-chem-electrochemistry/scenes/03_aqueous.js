@@ -25,7 +25,7 @@ scene('aqueous', S => {
   T(watG, 169, -6, 'AT ANODE (+)', { size: 20, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(watG, 169, 44, 'Non-metal ion (X⁻)\nvs  OH⁻  from water', { size: 21, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
   T(watG, 169, 114, 'Selective discharge!', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(watG, 0, 182, 'Always list ALL 4 ions present before predicting products!', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(watG, 0, 182, 'Always list ALL the ions present before predicting products!', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   // 2. SHOWPIECE 3A: Cathode (-) Priority Traffic Light ('cath_rule')
   const catG = G(d.fg);
@@ -40,7 +40,7 @@ scene('aqueous', S => {
 
   // Top box: More reactive than H -> H2 gas
   E('rect', { x: -214, y: -158, width: 548, height: 128, rx: 16, fill: 'rgba(239,68,68,0.14)', stroke: '#EF4444', 'stroke-width': 2.8 }, catG);
-  T(catG, -192, -122, 'ABOVE HYDROGEN:  K · Na · Ca · Mg · Al · Zn · Fe', { size: 17.5, weight: 800, fill: '#FCA5A5' });
+  T(catG, -192, -122, 'WELL ABOVE HYDROGEN:  K · Na · Ca · Mg · Al', { size: 17.5, weight: 800, fill: '#FCA5A5' });
   T(catG, -192, -88, 'Metal stays in solution as ion → HYDROGEN GAS forms!', { size: 18, weight: 700, fill: '#FFFFFF', font: FB });
   T(catG, -192, -52, '2H⁺ + 2e⁻ → H₂   (NEVER K or Na metal in water!)', { size: 18.5, weight: 800, fill: '#FFE45C' });
 
@@ -51,7 +51,7 @@ scene('aqueous', S => {
 
   // Bottom box: Less reactive than H -> Metal deposited
   E('rect', { x: -214, y: 24, width: 548, height: 122, rx: 16, fill: 'rgba(34,197,94,0.14)', stroke: '#22C55E', 'stroke-width': 2.8 }, catG);
-  T(catG, -192, 60, 'BELOW HYDROGEN:  Cu²⁺ · Ag⁺ · Au', { size: 18.5, weight: 800, fill: '#86EFAC' });
+  T(catG, -192, 60, 'BELOW HYDROGEN:  Cu · Ag · Au', { size: 18.5, weight: 800, fill: '#86EFAC' });
   T(catG, -192, 92, 'Metal ion is discharged → METAL DEPOSITED on cathode!', { size: 18, weight: 700, fill: '#FFFFFF', font: FB });
   T(catG, -192, 126, 'e.g.  Cu²⁺ + 2e⁻ → Cu   ·   Ag⁺ + e⁻ → Ag', { size: 18.5, weight: 800, fill: '#56D69B' });
 
@@ -68,21 +68,21 @@ scene('aqueous', S => {
   const aLightAmb = E('circle', { cx: -278, cy: 70, r: 30, fill: '#F59E0B', stroke: '#FDE68A', 'stroke-width': 3 }, anG);
 
   E('rect', { x: -214, y: -146, width: 548, height: 134, rx: 16, fill: 'rgba(56,189,248,0.14)', stroke: '#38BDF8', 'stroke-width': 2.8 }, anG);
-  T(anG, -192, -108, 'PRIORITY 1:  CONCENTRATED HALIDE  (Cl⁻, Br⁻, I⁻)', { size: 18, weight: 800, fill: '#38BDF8' });
+  T(anG, -192, -108, 'PRIORITY 1:  HALIDE PRESENT  (Cl⁻, Br⁻, I⁻)', { size: 18, weight: 800, fill: '#38BDF8' });
   T(anG, -192, -74, 'Halide discharges → HALOGEN EVOLVED!', { size: 18.5, weight: 700, fill: '#FFFFFF', font: FB });
   T(anG, -192, -36, '2Cl⁻ → Cl₂ + 2e⁻    ·    2Br⁻ → Br₂ + 2e⁻', { size: 19, weight: 800, fill: '#FFE45C' });
 
   E('rect', { x: -214, y: 8, width: 548, height: 134, rx: 16, fill: 'rgba(245,183,49,0.14)', stroke: '#F5B731', 'stroke-width': 2.8 }, anG);
-  T(anG, -192, 46, 'PRIORITY 2:  ALL OTHER CASES  (SO₄²⁻, NO₃⁻, DILUTE HALIDE)', { size: 16.5, weight: 800, fill: '#FDE68A' });
+  T(anG, -192, 46, 'PRIORITY 2:  NO HALIDE  (ONLY SO₄²⁻, NO₃⁻, OH⁻)', { size: 16.5, weight: 800, fill: '#FDE68A' });
   T(anG, -192, 80, 'Hydroxide from water discharges → OXYGEN EVOLVED!', { size: 18, weight: 700, fill: '#FFFFFF', font: FB });
-  T(anG, -192, 118, '4OH⁻ → O₂ + 2H₂O + 4e⁻   (MEMORISE COLD!)', { size: 19, weight: 800, fill: '#56D69B' });
+  T(anG, -192, 118, '4OH⁻ → O₂ + 2H₂O + 4e⁻   or  2H₂O → O₂ + 4H⁺ + 4e⁻', { size: 19, weight: 800, fill: '#56D69B' });
 
-  const anNote = chip(anG, 'Active same-metal anode? Anode dissolves instead (M → Mⁿ⁺ + ne⁻)!', { size: 16.5, fill: '#312E81', stroke: '#A78BFA', sw: 2.5, color: '#FFFFFF' });
+  const anNote = chip(anG, 'Beyond 4CH1: an active same-metal anode dissolves (M → Mⁿ⁺ + ne⁻)!', { size: 16.5, fill: '#312E81', stroke: '#A78BFA', sw: 2.5, color: '#FFFFFF' });
   tr(anNote, 0, 192);
 
   // 4. Dilute vs Concentrated NaCl(aq) ('conc')
   const concCmp = sci11Compare(d.fg,
-    { title: 'DILUTE NaCl(aq) → O₂', col: SCI11.gold, body: '• **OH⁻** is easier to oxidise than Cl⁻\n• Low **[Cl⁻]** → OH⁻ wins at anode\n• **4OH⁻ → O₂ + 2H₂O + 4e⁻**\n• NEVER say solution "runs out" of halide!' },
+    { title: 'VERY DILUTE NaCl(aq) → O₂', col: SCI11.gold, body: '• **OH⁻** is easier to oxidise than Cl⁻\n• Low **[Cl⁻]** → OH⁻ wins at anode\n• **4OH⁻ → O₂ + 2H₂O + 4e⁻**\n• NEVER say solution "runs out" of halide!' },
     { title: 'CONCENTRATED NaCl(aq) → Cl₂', col: SCI11.sky, body: '• Huge number of **Cl⁻** ions crowd the anode surface\n• Outcompete OH⁻ by **preferential discharge**\n• **2Cl⁻ → Cl₂ + 2e⁻** (chlor-alkali!)' },
     { w: 720 });
 
@@ -132,7 +132,7 @@ scene('aqueous', S => {
   // 7. Chlor-Alkali Uses 3-Column Board ('uses')
   const useG = G(d.fg);
   E('rect', { x: -358, y: -222, width: 716, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, useG);
-  T(useG, 0, -176, 'CHLOR-ALKALI PROCESS — 3 PRODUCTS & INDUSTRIAL USES', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(useG, 0, -176, 'CHLOR-ALKALI — 3 PRODUCTS (USES: BEYOND 4CH1)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const cols = [
     [-228, 'CHLORINE (Cl₂)', '#BEF264', '• Water treatment\n  (pools & drinking)\n• Making bleach\n• Making HCl\n• Making PVC plastic'],
     [0, 'HYDROGEN (H₂)', '#38BDF8', '• Making ammonia\n  (Haber process)\n• Making margarine\n  (hydrogenation)\n• Clean fuel'],

@@ -31,7 +31,7 @@ scene('particles', S => {
   // 2. Brownian Motion Microscope Cell
   const gBrown = G(d.fg);
   E('rect', { x: -355, y: -215, width: 710, height: 430, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, gBrown);
-  T(gBrown, 0, -170, 'BROWNIAN MOTION — DIRECT KINETIC PROOF', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gBrown, 0, -170, 'BROWNIAN MOTION — PROOF (BEYOND 4PH1)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('circle', { cx: -145, cy: 5, r: 122, fill: '#07131E', stroke: '#2DD4BF', 'stroke-width': 5 }, gBrown);
   const trailPts = [[-190, 45], [-165, -20], [-115, 18], [-148, -52], [-95, -18], [-155, 58], [-125, -5]];
   E('polyline', { points: trailPts.map(p => p.join(',')).join(' '), fill: 'none', stroke: '#FFE45C', 'stroke-width': 2.5, 'stroke-dasharray': '5 4', opacity: 0.7 }, gBrown);
@@ -53,7 +53,7 @@ scene('particles', S => {
   // 3. Thermal Expansion & Bimetallic Strip
   const gExp = G(d.fg);
   E('rect', { x: -355, y: -220, width: 710, height: 440, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, gExp);
-  T(gExp, 0, -174, 'THERMAL EXPANSION — SEPARATION GROWS, NOT ATOMS!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gExp, 0, -174, 'EXPANSION (BEYOND 4PH1): GAPS GROW, NOT ATOMS!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const cOrder = chip(gExp, 'Expansion:   GASES  >  LIQUIDS  >  SOLIDS', { size: 22, fill: '#1E293B', stroke: '#38BDF8', sw: 3, color: '#38BDF8' });
   tr(cOrder, 0, -116);
   // Bimetallic strip demo on left

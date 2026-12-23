@@ -12,13 +12,13 @@ scene('strength', S => {
 
   // 1. Strength Definition ('strdef')
   const cDef = sci11Card(d.fg,
-    '**ACID STRENGTH = DEGREE OF DISSOCIATION (IONISATION)**\n• The **fraction** of acid molecules that split into ions in water.\n• NOT how corrosive it is — and **NOT** its concentration (**mol/dm³**)!',
+    '**BEYOND 4CH1: ACID STRENGTH = DEGREE OF DISSOCIATION**\n• The **fraction** of acid molecules that split into ions in water.\n• NOT how corrosive it is — and **NOT** its concentration (**mol/dm³**)!',
     { w: 710, size: 24, tab: 'STRENGTH ≠ CONCENTRATION', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE: Dual Strong-vs-Weak Ionisation Beakers ('strongbk' + 'weakbk')
   const ionPanel = G(d.fg);
   E('rect', { x: -358, y: -232, width: 716, height: 464, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, ionPanel);
-  T(ionPanel, 0, -190, 'STRONG vs WEAK ACIDS — IONISATION BEAKERS', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ionPanel, 0, -190, 'STRONG vs WEAK ACIDS (BEYOND 4CH1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left: Strong Acid Beaker
   const strongG = G(ionPanel);
@@ -79,7 +79,7 @@ scene('strength', S => {
   T(gridPanel, -315, -52, 'CONC.\nHigh\nmol/dm³', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C', lh: 21 });
   T(gridPanel, -315, 112, 'DILUTE\nLow\nmol/dm³', { size: 16, weight: 800, anchor: 'middle', fill: '#94A3B8', lh: 21 });
   const cells22 = [
-    { x: -265, y: -132, w: 280, h: 152, title: 'CONC. STRONG', sub: 'Many moles, all split\n(e.g. 2 mol/dm³ HCl)', col: '#EF4444', dots: 12, split: true },
+    { x: -265, y: -132, w: 280, h: 152, title: 'CONC. STRONG', sub: 'Many moles, all split\n(e.g. 10 mol/dm³ HCl)', col: '#EF4444', dots: 12, split: true },
     { x: 45, y: -132, w: 280, h: 152, title: 'CONC. WEAK ★', sub: 'Many moles, few split!\n(glacial CH₃COOH)', col: '#F59E0B', dots: 12, split: false },
     { x: -265, y: 40, w: 280, h: 152, title: 'DILUTE STRONG ★', sub: 'Few moles, ALL split!\n(0.01 mol/dm³ HCl)', col: '#2DD4BF', dots: 4, split: true },
     { x: 45, y: 40, w: 280, h: 152, title: 'DILUTE WEAK', sub: 'Few moles, tiny split\n(dilute vinegar)', col: '#38BDF8', dots: 4, split: false },

@@ -36,7 +36,7 @@ scene('oxides', S => {
   // 3. SHOWPIECE: Amphoteric Staircase Rebels Panel ('amph')
   const amphPanel = G(d.fg);
   E('rect', { x: -358, y: -222, width: 716, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, amphPanel);
-  T(amphPanel, 0, -178, 'AMPHOTERIC OXIDES — REACT WITH BOTH ACID & ALKALI!', { size: 20.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(amphPanel, 0, -178, 'AMPHOTERIC (BEYOND 4CH1): REACT WITH ACID & ALKALI!', { size: 20.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // ZnO block
   E('rect', { x: -332, y: -144, width: 664, height: 146, rx: 16, fill: 'rgba(139,92,246,0.18)', stroke: '#A78BFA', 'stroke-width': 3 }, amphPanel);
   T(amphPanel, -252, -64, 'ZnO', { size: 34, weight: 800, anchor: 'middle', fill: '#C4B5FD' });
@@ -52,7 +52,7 @@ scene('oxides', S => {
 
   // 4. Neutral Oxides & Non-Metal Trap ('neutral')
   const cNeut = sci11Card(d.fg,
-    '**NEUTRAL OXIDES — REACT WITH NEITHER ACID NOR ALKALI:**\n• Memorise the trio: **CO** (carbon monoxide) · **H₂O** (water) · **NO** (nitrogen monoxide)\n• **TRAP:** **CO** is a non-metal oxide, yet it is **NEUTRAL** — NEVER call it acidic!',
+    '**NEUTRAL OXIDES (BEYOND 4CH1) — REACT WITH NEITHER:**\n• Memorise the trio: **CO** (carbon monoxide) · **H₂O** (water) · **NO** (nitrogen monoxide)\n• **TRAP:** **CO** is a non-metal oxide, yet it is **NEUTRAL** — NEVER call it acidic!',
     { w: 710, size: 23.5, tab: 'NEUTRAL OXIDE TRAP', tabCol: '#B91C1C', stroke: '#94A3B8', boldFill: '#FFE45C' });
 
   // 5. SHOWPIECE: 5-Gas Rack Part 1 (H2, O2, CO2) ('gas1')

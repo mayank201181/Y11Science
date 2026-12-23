@@ -80,7 +80,7 @@ scene('gases', S => {
   // 3. Instrumental Methods 4-Advantage Dashboard + Trade-Off ('instpro', 'instcon')
   const instPanel = G(d.fg);
   E('rect', { x: -358, y: -242, width: 716, height: 484, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, instPanel);
-  T(instPanel, 0, -200, 'INSTRUMENTAL ANALYSIS (MASS SPEC & SPECTROSCOPY)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(instPanel, 0, -200, 'INSTRUMENTAL ANALYSIS (BEYOND 4CH1)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const PROS = [
     [-168, -110, '1. MORE SENSITIVE', 'Detects tiny trace amounts', '#56D69B'],

@@ -109,7 +109,7 @@
               ],
               [
                   "Percentage yield",
-                  "(actual yield ÷ theoretical yield) × 100%, always at most 100%"
+                  "(actual yield ÷ theoretical yield) × 100%; over 100% means a wet or impure product"
               ],
               [
                   "Percentage purity",
@@ -154,7 +154,7 @@
               ],
               [
                   "Molecular formula",
-                  "Actual atoms per molecule; empirical formula multiplied by Mr ÷ EFM"
+                  "Actual number of atoms of each element in one molecule; empirical formula × (Mr ÷ EFM)"
               ],
               [
                   "Crucible lid method",
@@ -178,7 +178,7 @@
                   "e": "Multiplier n = 180 ÷ 30 = 6, so CH₂O × 6 gives C₆H₁₂O₆ (glucose)."
               },
               {
-                  "q": "Heating 6.25 g hydrated CuSO₄·xH₂O leaves 4.00 g anhydrous CuSO₄ (Mr = 160; H₂O Mr = 18). What is x?",
+                  "q": "Heating 6.25 g hydrated CuSO₄·xH₂O leaves 4.00 g anhydrous CuSO₄ (Mr = 159.5; H₂O Mr = 18). What is x?",
                   "o": [
                       "2",
                       "3",
@@ -186,7 +186,7 @@
                       "7"
                   ],
                   "a": 2,
-                  "e": "Water lost = 2.25 g (0.125 mol); anhydrous CuSO₄ = 4.00 ÷ 160 = 0.025 mol; 0.125 ÷ 0.025 = 5."
+                  "e": "Water lost = 2.25 g (0.125 mol); anhydrous CuSO₄ = 4.00 ÷ 159.5 = 0.0251 mol; 0.125 ÷ 0.0251 = 4.98, so x = 5."
               }
           ]
       },
@@ -256,7 +256,7 @@
               ],
               [
                   "Concordant titres",
-                  "Repeat burette readings within 0.10 cm³ averaged after discarding rough titre"
+                  "Repeat titres within 0.20 cm³ of each other, averaged after discarding the rough titre"
               ],
               [
                   "Back-titration",

@@ -6,7 +6,7 @@
     cold: {
       title: 'Pen-Line Forensics',
       words: [
-        ['Pure substance', 'only one type of particle, melting and boiling at sharp fixed temperatures'],
+        ['Pure substance', 'one element or one compound with nothing else mixed in; melts and boils at fixed temperatures'],
         ['Pencil baseline', 'insoluble graphite line that will not dissolve and run in chromatography solvent'],
         ['Acid-guarded halide test', 'acidify with dilute nitric acid before silver nitrate, never hydrochloric acid'],
         ['Damp litmus paper', 'moistened indicator paper needed so chlorine or ammonia gas dissolves and reacts']
@@ -38,7 +38,7 @@
         ['Mobile phase', 'solvent rising by capillary action that carries dissolved substances upward'],
         ['Solvent level rule', 'start solvent below the pencil baseline so sample spots do not wash off'],
         ['Rf value', 'distance moved by spot divided by distance moved by solvent front, no units'],
-        ['Locating agent', 'ninhydrin spray or ultraviolet lamp used to reveal colourless spots like amino acids']
+        ['Locating agent', 'ninhydrin spray or ultraviolet lamp used to reveal colourless spots like amino acids (beyond 4CH1)']
       ],
       qs: [
         { q: 'On a paper chromatogram, how many spots does a single pure substance produce?', o: ['Zero spots', 'One single spot', 'Always two spots', 'A continuous smear to the top'], a: 1, e: 'A pure substance contains only one component and produces one single spot; mixtures give multiple spots.' },
@@ -53,11 +53,11 @@
         ['Precipitate', 'an insoluble solid formed when two aqueous solutions are mixed together'],
         ['NaOH coloured precipitates', 'Cu²⁺ gives blue, Fe²⁺ gives green, and Fe³⁺ gives red-brown hydroxide precipitates'],
         ['Ammonium test', 'warm with aqueous sodium hydroxide to release ammonia turning damp red litmus blue'],
-        ['Amphoteric hydroxide', 'Al(OH)₃ and Zn(OH)₂ dissolve in excess NaOH; only Zn²⁺ dissolves in excess ammonia']
+        ['Amphoteric hydroxide', 'Al(OH)₃ and Zn(OH)₂ dissolve in excess NaOH; only Zn²⁺ dissolves in excess ammonia (beyond 4CH1)']
       ],
       qs: [
         { q: 'Which flame test colour confirms potassium ions (K⁺), and which precipitate colour confirms Fe³⁺ with NaOH(aq)?', o: ['Yellow flame and green precipitate', 'Lilac flame and red-brown precipitate', 'Blue-green flame and blue precipitate', 'Orange-red flame and white precipitate'], a: 1, e: 'K⁺ produces a lilac flame, and Fe³⁺ forms a red-brown precipitate of Fe(OH)₃ with NaOH(aq).' },
-        { q: 'An unknown solution gives a white precipitate with NaOH(aq) that dissolves in excess NaOH, and also dissolves in excess NH₃(aq). Which cation is present?', o: ['Ca²⁺', 'Al³⁺', 'Zn²⁺', 'Cu²⁺'], a: 2, e: 'Both Al³⁺ and Zn²⁺ dissolve in excess NaOH, but only Zn²⁺ also dissolves in excess aqueous ammonia.' }
+        { q: 'An unknown solution gives a white precipitate with NaOH(aq) that dissolves in excess NaOH, and also dissolves in excess NH₃(aq). Which cation is present?', o: ['Ca²⁺', 'Al³⁺', 'Zn²⁺', 'Cu²⁺'], a: 2, e: 'Both Al³⁺ and Zn²⁺ dissolve in excess NaOH, but only Zn²⁺ also dissolves in excess aqueous ammonia. (Beyond 4CH1.)' }
       ]
     },
     anions: {
@@ -67,7 +67,7 @@
         ['Acidifying first', 'dilute acid destroys interfering carbonate or sulfite ions to prevent false-positive white precipitates'],
         ['Sulfate test', 'acidify with dilute HCl then add barium chloride for white barium sulfate precipitate'],
         ['Halide tests', 'acidify with dilute HNO₃ then add AgNO₃: Cl⁻ white, Br⁻ cream, I⁻ yellow'],
-        ['Nitrate test', 'warm with aqueous sodium hydroxide and aluminium powder to release alkaline ammonia gas']
+        ['Nitrate test', 'warm with aqueous sodium hydroxide and aluminium powder to release alkaline ammonia gas (beyond 4CH1)']
       ],
       qs: [
         { q: 'Which reagents confirm sulfate ions (SO₄²⁻) in solution?', o: ['Dilute sulfuric acid followed by barium chloride', 'Dilute hydrochloric acid followed by barium chloride solution', 'Dilute nitric acid followed by silver nitrate solution', 'Warm sodium hydroxide with aluminium powder'], a: 1, e: 'Acidify with dilute HCl (never H₂SO₄) to remove interferents, then add BaCl₂(aq) for white BaSO₄ precipitate.' },
@@ -82,11 +82,11 @@
         ['Carbon dioxide test', 'bubbling the gas through limewater turns it milky with white calcium carbonate'],
         ['Chlorine test', 'turns damp blue litmus paper red and then bleaches it white'],
         ['Ammonia test', 'turns damp red litmus paper blue because ammonia is an alkaline gas'],
-        ['Instrumental analysis', 'electronic methods like mass spectrometry: more sensitive, more accurate, faster, tiny sample']
+        ['Instrumental analysis', 'electronic methods like mass spectrometry: more sensitive, more accurate, faster, tiny sample (beyond 4CH1)']
       ],
       qs: [
         { q: 'Which pair of test and positive observation correctly identifies oxygen gas (O₂)?', o: ['Lit splint gives a squeaky pop', 'Glowing splint relights', 'Damp blue litmus paper bleaches white', 'Limewater turns milky'], a: 1, e: 'Oxygen sustains combustion and relights a glowing splint; hydrogen pops with a lit splint.' },
-        { q: 'Why do forensic laboratories often prefer mass spectrometry or atomic emission spectroscopy over test-tube tests?', o: ['The machines are cheap and need no trained operators', 'They are more sensitive, more accurate, faster, and need only a tiny sample', 'They work without electricity or calibration', 'They turn damp litmus paper blue automatically'], a: 1, e: 'Instrumental methods detect trace amounts electronically with higher accuracy and speed from tiny samples.' }
+        { q: 'Why do forensic laboratories often prefer mass spectrometry or atomic emission spectroscopy over test-tube tests?', o: ['The machines are cheap and need no trained operators', 'They are more sensitive, more accurate, faster, and need only a tiny sample', 'They work without electricity or calibration', 'They turn damp litmus paper blue automatically'], a: 1, e: 'Instrumental methods detect trace amounts electronically with higher accuracy and speed from tiny samples. (Beyond 4CH1.)' }
       ]
     }
   };

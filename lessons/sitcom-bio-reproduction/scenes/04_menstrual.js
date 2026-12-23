@@ -155,7 +155,7 @@ scene('menstrual', S => {
   // 6. Amniotic Fluid & 40-Week Antenatal Care ('amnio')
   const amnG = G(d.fg);
   E('rect', { x: -355, y: -220, width: 710, height: 440, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, amnG);
-  T(amnG, 0, -174, 'AMNIOTIC FLUID  &  40-WEEK ANTENATAL CARE', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(amnG, 0, -174, 'AMNIOTIC FLUID  ·  BEYOND 4BI1: ANTENATAL CARE', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left fluid cushion graphic
   E('circle', { cx: -185, cy: -8, r: 96, fill: 'rgba(56,189,248,0.22)', stroke: '#38BDF8', 'stroke-width': 5 }, amnG);
   E('circle', { cx: -185, cy: -8, r: 58, fill: 'rgba(240,106,138,0.3)', stroke: '#FDA4AF', 'stroke-width': 3 }, amnG);
@@ -174,11 +174,11 @@ scene('menstrual', S => {
   });
 
   // 7. Birth / Labour Sequence ('birth')
-  const birthG = sci11Steps(d.fg, 'BIRTH (LABOUR) — 4-STEP SEQUENCE', [
+  const birthG = sci11Steps(d.fg, 'BIRTH (BEYOND 4BI1) — 4-STEP SEQUENCE', [
     ['HORMONES', '**Progesterone falls** + **oxytocin** rises'],
     ['CONTRACT', 'Muscular uterus wall contracts rhythmically'],
     ['DILATE', '**Cervix dilates** (widens) & amniotic sac breaks'],
-    ['DELIVER', 'Baby pushed out → placenta delivered as **afterbirth**'],
+    ['DELIVER', 'Baby is born → then the placenta (**afterbirth**)'],
   ], { w: 710, stroke: SCI11.rose });
 
   d.shot(0, { set: 'stage', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

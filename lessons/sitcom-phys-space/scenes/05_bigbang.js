@@ -21,7 +21,7 @@ scene('bigbang', S => {
     ['Solar\nSystem', 'Sun + 8 planets', -266, 118, '#F59E0B'],
     ['Milky Way', '200–400B stars\n~100,000 ly', -110, 166, '#38BDF8'],
     ['Andromeda', 'Nearest spiral\n~2.5M ly', 62, 148, '#56D69B'],
-    ['Observable\nUniverse', '~2 trillion galaxies\n~93 billion ly', 236, 174, '#A78BFA'],
+    ['Observable\nUniverse', 'Billions of galaxies\n~93 billion ly', 236, 174, '#A78BFA'],
   ];
   scales.forEach(([title, sub, sx, sw, col]) => {
     E('rect', { x: sx - sw / 2, y: -144, width: sw, height: 130, rx: 12, fill: 'rgba(255,255,255,0.06)', stroke: col, 'stroke-width': 2.5 }, gScale);

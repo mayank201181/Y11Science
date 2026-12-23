@@ -24,7 +24,7 @@
         ['Wavelength', 'distance between two successive in-phase points, crest to next crest, in metres'],
         ['Amplitude', 'maximum displacement from rest equilibrium to crest, never peak to trough'],
         ['Wave equation', 'wave speed equals frequency times wavelength, and period equals one over frequency'],
-        ['Doppler effect', 'shift in observed wavelength and frequency from a moving source at constant speed']
+        ['Doppler effect', 'shift in observed wavelength and frequency when a source moves relative to the observer; wave speed stays constant']
       ],
       qs: [
         { q: 'Which wave is longitudinal and travels by compressions and rarefactions?', o: ['Visible light in air', 'Water surface ripples', 'Sound waves in air', 'Waves along a guitar string'], a: 2, e: 'Sound in air is longitudinal, with air molecules oscillating parallel to the direction of travel.' },
@@ -83,7 +83,7 @@
       ],
       qs: [
         { q: 'When white light passes through a glass prism, which visible colour is refracted (deviated) the most?', o: ['Red', 'Yellow', 'Green', 'Violet'], a: 3, e: 'Violet has the shortest visible wavelength and highest refractive index in glass, so it bends the most.' },
-        { q: 'An object 2.0 cm tall is 30 cm from a converging lens and forms a real image 15 cm away. What is the image height?', o: ['0.5 cm', '1.0 cm', '2.0 cm', '4.0 cm'], a: 1, e: 'Magnification = 15 ÷ 30 = 0.5, so image height = 0.5 × 2.0 cm = 1.0 cm.' }
+        { q: 'Extension (beyond 4PH1): an object 2.0 cm tall is 30 cm from a converging lens and forms a real image 15 cm away. What is the image height?', o: ['0.5 cm', '1.0 cm', '2.0 cm', '4.0 cm'], a: 1, e: 'Magnification = 15 ÷ 30 = 0.5, so image height = 0.5 × 2.0 cm = 1.0 cm.' }
       ]
     }
   };

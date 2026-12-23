@@ -10,7 +10,7 @@ scene('recap', S => {
     '**SAVE YOURSELF SOME MARKS**\nFour Chemistry memory hooks + six Edexcel 4CH1 examiner traps',
     { w: 720, size: 29, stroke: SCI11.gold, boldFill: '#FFE45C' });
 
-  const hk1 = sci11Card(d.fg, '**Flat heating plateaus:** overcome **intermolecular forces** (NEVER covalent bonds!)', { w: 720, size: 19, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
+  const hk1 = sci11Card(d.fg, '**Water heating plateaus:** overcome **intermolecular forces** (NEVER covalent bonds!)', { w: 720, size: 19, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
   const hk2 = sci11Card(d.fg, '**Flat cooling plateau:** freezing forms attractions → **exothermic** heat release!', { w: 720, size: 19, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
   const hk3 = sci11Card(d.fg, '**NH₃ vs HCl race:** light **NH₃ (Mr 17)** beats **HCl (Mr 36.5)** → ring nearer HCl!', { w: 720, size: 19, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
   const hk4 = sci11Card(d.fg, '**40 °C solubility:** Saturated → Filter → Evaporate to constant mass → **× 100**!', { w: 720, size: 19, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
@@ -20,7 +20,7 @@ scene('recap', S => {
     ['t2', 'TRAP 2', '✗  Drawing liquid particles with big gaps or saying "no fixed volume"\n✓  Liquid particles are **close and touching** (irregular) with a **fixed volume**!'],
     ['t3', 'TRAP 3', '✗  Saying gas particles swell bigger when heated or shrink when compressed\n✓  Particle size NEVER changes — only **speed** (T) or **empty space** (P) changes!'],
     ['t4', 'TRAP 4', '✗  Putting the NH₄Cl ring nearer NH₃, or blaming "smaller size fitting gaps"\n✓  Lower **Mr (17 vs 36.5)** gives faster speed → ring forms **closer to HCl**!'],
-    ['t5', 'TRAP 5', '✗  Calling visible Brownian specks molecules, or calling solid particles "heavier"\n✓  **Invisible** molecules hit visible specks · Density comes from **spacing**, not mass!'],
+    ['t5', 'TRAP 5', '✗  Calling visible Brownian specks molecules, or calling solid particles "heavier"\n✓  **Invisible** molecules hit visible specks · A gas is less dense because its particles are **further apart**, not lighter!'],
     ['t6', 'TRAP 6', '✗  Forgetting flat state-change plateaus, or claiming dissolving loses salt mass\n✓  Pure state changes stay **flat** · Dissolving conserves mass (**10 + 100 = 110 g**)!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 24, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 

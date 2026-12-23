@@ -7,13 +7,13 @@ scene('recap', S => {
   d.who('rohan'); d.who('dr_patel'); d.who('cell'); d.who('mole'); d.who('joule');
 
   const banner = sci11Card(d.fg,
-    '**SAVE YOURSELF SOME MARKS**\nFour IGCSE memory hooks + six Edexcel 4BI1 examiner traps',
+    '**SAVE YOURSELF SOME MARKS**\nHooks + traps (DCPIP, sucrose, alpha/beta bonds: beyond 4BI1)',
     { w: 720, size: 30, stroke: SCI11.gold, boldFill: '#FFE45C' });
 
-  const hk1 = sci11Card(d.fg, '**CHON:** Only **Proteins** invite **Nitrogen (N)** — Carbs & Lipids = C, H, O!', { w: 720, size: 22, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
+  const hk1 = sci11Card(d.fg, '**CHON:** Of the foods, only **Proteins** have **Nitrogen (N)** — Carbs & Lipids = C, H, O!', { w: 720, size: 22, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
   const hk2 = sci11Card(d.fg, "**ONLY BENEDICT'S GETS THE HOT TUB:** 80 °C bath · all others = NO heat!", { w: 720, size: 22, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
   const hk3 = sci11Card(d.fg, '**DNA BASE PAIRS:** **A–T** (2 H-bonds) & **C–G** (3 H-bonds) — NEVER write **U**!', { w: 720, size: 22, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
-  const hk4 = sci11Card(d.fg, '**DCPIP VITAMIN C:** **Fewer drops** (blue → colourless) = **MORE vitamin C**!', { w: 720, size: 22, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
+  const hk4 = sci11Card(d.fg, '**DCPIP VITAMIN C:** **Fewer drops of juice** (blue → colourless) = **MORE vitamin C**!', { w: 720, size: 22, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
 
   const TRAPS = [
     ['t1', 'TRAP 1', "✗  Boiling Biuret or swapping Biuret with Benedict's\n✓  **Biuret** (NO heat) → **purple/violet** (protein) · **Benedict's** (+80 °C) → **brick-red**!"],
@@ -21,7 +21,7 @@ scene('recap', S => {
     ['t3', 'TRAP 3', '✗  Saying iodine turns "purple", adding N to carbs/fats, or 3 glycerols + 1 fatty acid\n✓  Iodine: **orange-brown → blue-black** · Triglyceride = **1 glycerol + 3 fatty acids**!'],
     ['t4', 'TRAP 4', '✗  Forgetting WHY humans digest starch but cannot digest cellulose\n✓  Starch = **alpha bonds** (amylase) · Cellulose = **beta bonds** (humans lack **cellulase**)!'],
     ['t5', 'TRAP 5', '✗  Saying "zero sugar" from blue Benedict’s, or writing **U** in DNA\n✓  **Sucrose** is non-reducing (boil HCl + **neutralise NaHCO₃** first) · DNA uses **T**, not U!'],
-    ['t6', 'TRAP 6', '✗  Saying 20 DCPIP drops means "zero vitamin C", or n waters for n monomers\n✓  20 drops still decolourised = **lower concentration** · Condensation chain releases **(n − 1) H₂O**!'],
+    ['t6', 'TRAP 6', '✗  Saying 20 drops of juice means "zero vitamin C", or n waters for n monomers\n✓  20 drops still decolourised = **lower concentration** · Condensation chain releases **(n − 1) H₂O**!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 25, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

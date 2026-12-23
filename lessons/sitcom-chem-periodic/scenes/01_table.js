@@ -147,7 +147,7 @@ scene('table', S => {
   T(oxG, 223, -88, 'ACIDIC OXIDES', { size: 20, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   T(oxG, 223, -44, 'SiO₂·P₄O₁₀·SO₂', { size: 20, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(oxG, 223, 2, 'Non-metal oxides', { size: 18, weight: 700, anchor: 'middle', fill: '#FEE2E2', font: FB });
-  T(oxG, 223, 36, 'Form ACIDS (pH < 7)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
+  T(oxG, 223, 36, 'React with BASES', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
   T(oxG, 223, 72, 'SO₂ = ACID RAIN!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
   T(oxG, 0, 152, 'NEVER call Al₂O₃ neutral · NEVER call SO₂ alkaline!', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 

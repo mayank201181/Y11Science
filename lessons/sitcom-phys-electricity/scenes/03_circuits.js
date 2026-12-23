@@ -101,7 +101,7 @@ scene('circuits', S => {
   E('rect', { x: 60, y: -34, width: 232, height: 26, rx: 7, fill: '#1E293B', stroke: '#56D69B', 'stroke-width': 2 }, dropPanel);
   T(dropPanel, 176, 18, 'Extra path → LOWER R, MORE I!', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
-  const parEq = chip(dropPanel, '1 ÷ R_T = 1 ÷ R₁ + 1 ÷ R₂     (2 resistors: R₁R₂ ÷ (R₁ + R₂))', { size: 18, fill: '#0F2433', stroke: SCI11.gold, sw: 3, color: '#FFE45C' });
+  const parEq = chip(dropPanel, '1/R_T = 1/R₁ + 1/R₂  or  R_T = R₁R₂ ÷ (R₁ + R₂)  (beyond 4PH1)', { size: 18, fill: '#0F2433', stroke: SCI11.gold, sw: 3, color: '#FFE45C' });
   tr(parEq, 0, 88);
   const dropStmp = chip(dropPanel, 'ADDING A PARALLEL BRANCH DECREASES TOTAL R!', { size: 18, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFFFFF' });
   tr(dropStmp, 0, 156);

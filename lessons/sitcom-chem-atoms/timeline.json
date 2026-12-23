@@ -220,7 +220,7 @@
    "short": "2,8,8,2 shells",
    "card": true,
    "start": 289.596,
-   "end": 381.061,
+   "end": 381.231,
    "lines": [
     {
      "id": "caps",
@@ -267,14 +267,14 @@
     {
      "id": "sim",
      "start": 357.652,
-     "end": 368.831,
-     "cap": "**Joule:** Same group means same chemistry! Sodium (**2,8,1**) and potassium (**2,8,8,1**) both have **1 valence electron**, so both lose one electron to form 1+ ions.",
+     "end": 369.001,
+     "cap": "**Joule:** Same group means similar chemistry! Sodium (**2,8,1**) and potassium (**2,8,8,1**) both have **1 valence electron**, so both lose one electron to form 1+ ions.",
      "who": "joule"
     },
     {
      "id": "sulphur",
-     "start": 369.111,
-     "end": 380.161,
+     "start": 369.281,
+     "end": 380.331,
      "cap": "**Rohan:** Decode **2,8,6**! Three shells = **Period 3**. Last digit 6 = **Group 6** (never read the first digit!). Total **2 + 8 + 6 = 16** → **sulphur (S, Z = 16)**!",
      "who": "rohan"
     }
@@ -285,62 +285,62 @@
    "title": "Ion formation & nuclear symbol counting",
    "short": "Ions & vault rule",
    "card": true,
-   "start": 381.061,
-   "end": 499.705,
+   "start": 381.231,
+   "end": 499.875,
    "lines": [
     {
      "id": "def",
-     "start": 382.861,
-     "end": 391.267,
+     "start": 383.031,
+     "end": 391.437,
      "cap": "**Dr Patel:** An **ion** is a charged particle formed when an atom **loses or gains electrons** to reach a stable full outer shell — a **noble gas configuration**.",
      "who": "dr_patel"
     },
     {
      "id": "vault",
-     "start": 391.547,
-     "end": 407.867,
+     "start": 391.717,
+     "end": 408.037,
      "cap": "**Mole:** Behold the Electron-Transfer Ion Vault! The nucleus stays sealed — **PROTONS NEVER MOVE!** Sodium (**2,8,1**) transfers one electron to chlorine (**2,8,7**), forming **Na⁺ (2,8)** and **Cl⁻ (2,8,8)**!",
      "who": "mole"
     },
     {
      "id": "cat",
-     "start": 408.147,
-     "end": 426.643,
+     "start": 408.317,
+     "end": 426.813,
      "cap": "**Mole:** **Metals** lose outer electrons to form **positive cations**: **Na⁺** (10e⁻), **Mg²⁺** (12p, 10e⁻), **Al³⁺** (13p, 10e⁻). For charge **n+**, **electrons = Z − n**!",
      "who": "mole"
     },
     {
      "id": "an",
-     "start": 426.923,
-     "end": 442.645,
+     "start": 427.093,
+     "end": 442.815,
      "cap": "**Joule:** **Non-metals** gain electrons to form **negative anions**: **Cl⁻** (**17 + 1 = 18e⁻**, **2,8,8**) and **O²⁻** (**8 + 2 = 10e⁻**, **2,8**). For **n−**, **electrons = Z + n**, and **charge = protons − electrons**!",
      "who": "joule"
     },
     {
      "id": "iso",
-     "start": 442.925,
-     "end": 455.405,
+     "start": 443.095,
+     "end": 455.575,
      "cap": "**Dr Patel:** Same electron count means **isoelectronic** — like **S²⁻** (**16 + 2 = 18e⁻**) and **argon** (**18e⁻**), both **2,8,8**. Never call them isotopes: protons differ (16 vs 18)!",
      "who": "dr_patel"
     },
     {
      "id": "fe2",
-     "start": 455.685,
-     "end": 469.253,
+     "start": 455.855,
+     "end": 469.423,
      "cap": "**Rohan:** Three-row nuclear table on **⁵⁶₂₆Fe²⁺**! **Protons = 26**. **Neutrons = 56 − 26 = 30**. The **2+** charge means 2 lost → **electrons = 26 − 2 = 24**!",
      "who": "rohan"
     },
     {
      "id": "p3",
-     "start": 469.533,
-     "end": 483.805,
+     "start": 469.703,
+     "end": 483.975,
      "cap": "**Cell:** Now **³¹₁₅P³⁻**! **Protons = 15**. **Neutrons = 31 − 15 = 16**. The **3−** charge means 3 gained → **electrons = 15 + 3 = 18** (**2,8,8**, matching argon)!",
      "who": "cell"
     },
     {
      "id": "al3",
-     "start": 484.085,
-     "end": 498.805,
+     "start": 484.255,
+     "end": 498.975,
      "cap": "**Mole:** Bonus check on **²⁷₁₃Al³⁺**: **13 protons**, **27 − 13 = 14 neutrons**, **13 − 3 = 10 electrons** (**2,8**, like neon). Three-plus cation = LOST 3 negative electrons!",
      "who": "mole"
     }
@@ -351,62 +351,62 @@
    "title": "Elements, compounds & mixtures",
    "short": "Matter types",
    "card": true,
-   "start": 499.705,
-   "end": 593.987,
+   "start": 499.875,
+   "end": 594.157,
    "lines": [
     {
      "id": "intro",
-     "start": 501.505,
-     "end": 508.076,
+     "start": 501.675,
+     "end": 508.246,
      "cap": "**Dr Patel:** Finally, atoms build three classes of matter: **elements**, **compounds**, and **mixtures** — classic exam-question gold.",
      "who": "dr_patel"
     },
     {
      "id": "elem",
-     "start": 508.356,
-     "end": 518.084,
+     "start": 508.526,
+     "end": 518.254,
      "cap": "**Mole:** An **element** contains only **one type of atom** (same **Z**) and cannot be broken down chemically into anything simpler — like iron (**Fe**), sodium (**Na**), and helium (**He**).",
      "who": "mole"
     },
     {
      "id": "mol",
-     "start": 518.364,
-     "end": 527.729,
+     "start": 518.534,
+     "end": 527.899,
      "cap": "**Dr Patel:** Watch the **molecule** trap! A **molecule** is two or more bonded atoms. **O₂** and **S₈** contain only **one type of atom**, so both are still **elements**, NOT compounds!",
      "who": "dr_patel"
     },
     {
      "id": "comp",
-     "start": 528.009,
-     "end": 545.076,
+     "start": 528.179,
+     "end": 545.246,
      "cap": "**Mole:** A **compound** has **two or more different elements chemically bonded** in a **fixed ratio**, with **new properties** — liquid **H₂O** from two gases, or safe **NaCl** from reactive sodium plus poisonous chlorine! Separate ONLY by **chemical reaction**, like electrolysis.",
      "who": "mole"
     },
     {
      "id": "mix",
-     "start": 545.356,
-     "end": 562.145,
+     "start": 545.526,
+     "end": 562.315,
      "cap": "**Cell:** A **mixture** has **two or more substances** mixed **NOT chemically bonded**, in **any proportion**. Parts keep their properties and separate **physically** (filtration, distillation, crystallisation, chromatography) — like **air**, **sea water**, and **alloys** (**steel**, **brass**)!",
      "who": "cell"
     },
     {
      "id": "fesm1",
-     "start": 562.425,
-     "end": 571.897,
+     "start": 562.595,
+     "end": 572.067,
      "cap": "**Joule:** Lab test! Stir iron filings with yellow sulphur powder: it's a **mixture** — zero bonds, so iron keeps its magnetism and a **magnet** pulls it right out!",
      "who": "joule"
     },
     {
      "id": "fesm2",
-     "start": 572.177,
-     "end": 583.911,
+     "start": 572.347,
+     "end": 584.081,
      "cap": "**Mole:** Heat them strongly over a Bunsen flame and they react into grey **iron(II) sulphide (FeS)** — a **compound** bonded in a fixed ratio whose new properties ignore the magnet!",
      "who": "mole"
     },
     {
      "id": "flow",
-     "start": 584.191,
-     "end": 593.087,
+     "start": 584.361,
+     "end": 593.257,
      "cap": "**Rohan:** Two-question check! More than one atom type? No → **element**. Chemically bonded in a fixed ratio? Yes → **compound**; no → **mixture**!",
      "who": "rohan"
     }
@@ -417,62 +417,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 593.987,
-   "end": 678.305,
+   "start": 594.157,
+   "end": 680.118,
    "lines": [
     {
      "id": "intro",
-     "start": 595.787,
-     "end": 602.251,
+     "start": 595.957,
+     "end": 602.421,
      "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4CH1 examiner traps — lock these in to protect every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 602.531,
-     "end": 617.229,
-     "cap": "**Rohan:** **Triangle A / Z / (A−Z)**! **Hack x & (100 − x)** for reverse Ar! **Shells = Period, last digit = Group** (**2,8,8,2**)! **3+ cation = LOST 3 electrons** — **PROTONS NEVER MOVE!**",
+     "start": 602.701,
+     "end": 619.042,
+     "cap": "**Rohan:** **Triangle A / Z / (A−Z)**! **Hack x & (100 − x)** for reverse Ar! **Shells = Period, last digit = Group for Groups 1–7** (**2,8,8,2**)! **3+ cation = LOST 3 electrons** — **PROTONS NEVER MOVE!**",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 617.509,
-     "end": 628.411,
+     "start": 619.322,
+     "end": 630.224,
      "cap": "**Mole:** Trap 1: saying isotopes have same neutrons and different protons. Change protons = **different element**! Isotopes have **same protons**, **different neutrons**.",
      "who": "mole"
     },
     {
      "id": "t2",
-     "start": 628.691,
-     "end": 639.293,
+     "start": 630.504,
+     "end": 641.106,
      "cap": "**Dr Patel:** Trap 2: claiming isotopes have different chemical properties! They share **identical chemical properties** (same electron configuration); only mass-based physical properties differ.",
      "who": "dr_patel"
     },
     {
      "id": "t3",
-     "start": 639.573,
-     "end": 646.891,
+     "start": 641.386,
+     "end": 648.704,
      "cap": "**Joule:** Trap 3: giving an electron a relative **mass** of −1! Minus 1 is its **charge**; relative mass is **negligible (1/1836)**!",
      "who": "joule"
     },
     {
      "id": "t4",
-     "start": 647.171,
-     "end": 656.749,
+     "start": 648.984,
+     "end": 658.562,
      "cap": "**Rohan:** Trap 4: skipping **÷ 100** in Ar — or dividing by 3! Always use **Σ(mass × % abundance) ÷ 100**!",
      "who": "rohan"
     },
     {
      "id": "t5",
-     "start": 657.029,
-     "end": 666.181,
+     "start": 658.842,
+     "end": 667.994,
      "cap": "**Mole:** Trap 5: writing potassium (**Z = 19**) as **2,8,9**! Shell three caps at **8** — write **2,8,8,1**, Group 1, Period 4!",
      "who": "mole"
     },
     {
      "id": "t6",
-     "start": 666.461,
-     "end": 677.405,
+     "start": 668.274,
+     "end": 679.218,
      "cap": "**Cell:** Trap 6: changing protons to make an ion — or calling **O₂** a compound! Ions change **ONLY electrons**, and **O₂** has one atom type, so it's an **element**!",
      "who": "cell"
     }
@@ -483,109 +483,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 678.305,
-   "end": 801.244,
+   "start": 680.118,
+   "end": 803.057,
    "lines": [
     {
      "id": "intro",
-     "start": 680.105,
-     "end": 685.887,
+     "start": 681.918,
+     "end": 687.7,
      "cap": "**Rohan:** Five rapid Atomic Structure questions! Call out each answer before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 686.167,
-     "end": 693.847,
+     "start": 687.98,
+     "end": 695.66,
      "cap": "**Mole:** Question 1: State the protons, neutrons, and electrons in **²⁷₁₃Al³⁺**.",
      "who": "mole"
     },
     {
      "id": "a1",
-     "start": 698.127,
-     "end": 708.303,
+     "start": 699.94,
+     "end": 710.116,
      "cap": "**Mole:** **13 protons**, **27 − 13 = 14 neutrons**, **13 − 3 = 10 electrons** (**2,8**) — protons never move!",
      "who": "mole"
     },
     {
      "id": "q2",
-     "start": 708.583,
-     "end": 714.471,
+     "start": 710.396,
+     "end": 716.284,
      "cap": "**Dr Patel:** Question 2: Why do **³⁵Cl** and **³⁷Cl** have **identical chemical properties**?",
      "who": "dr_patel"
     },
     {
      "id": "a2",
-     "start": 718.751,
-     "end": 723.764,
+     "start": 720.564,
+     "end": 725.577,
      "cap": "**Dr Patel:** Both have the **same electron arrangement** (**2,8,7**), which governs chemical reactions!",
      "who": "dr_patel"
     },
     {
      "id": "q3",
-     "start": 724.044,
-     "end": 730.807,
+     "start": 725.857,
+     "end": 732.62,
      "cap": "**Joule:** Question 3: Boron is **20.0% ¹⁰B** and **80.0% ¹¹B**. Calculate its **Ar**!",
      "who": "joule"
     },
     {
      "id": "a3",
-     "start": 735.087,
-     "end": 746.436,
+     "start": 736.9,
+     "end": 748.249,
      "cap": "**Rohan:** **(10×20 + 11×80) ÷ 100 = (200 + 880) ÷ 100 = 1,080 ÷ 100 = 10.8**!",
      "who": "rohan"
     },
     {
      "id": "q4",
-     "start": 746.716,
-     "end": 752.817,
+     "start": 748.529,
+     "end": 754.63,
      "cap": "**Mole:** Question 4: Configuration **2,8,8,1** — state its **Period**, **Group**, and element!",
      "who": "mole"
     },
     {
      "id": "a4",
-     "start": 757.097,
-     "end": 763.988,
+     "start": 758.91,
+     "end": 765.801,
      "cap": "**Rohan:** Four shells = **Period 4**, one outer electron = **Group 1**, 19 electrons = **Potassium (K)**!",
      "who": "rohan"
     },
     {
      "id": "q5",
-     "start": 764.268,
-     "end": 768.513,
+     "start": 766.081,
+     "end": 770.326,
      "cap": "**Cell:** Question 5: Is **O₂** an **element**, **compound**, or **mixture** — and why?",
      "who": "cell"
     },
     {
      "id": "a5",
-     "start": 772.793,
-     "end": 778.276,
+     "start": 774.606,
+     "end": 780.089,
      "cap": "**Cell:** An **element** — a molecule of bonded atoms containing only **one type of atom** (oxygen)!",
      "who": "cell"
     },
     {
      "id": "outro",
-     "start": 778.556,
-     "end": 784.359,
+     "start": 780.369,
+     "end": 786.172,
      "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 784.639,
-     "end": 793.172,
+     "start": 786.452,
+     "end": 794.985,
      "cap": "**Mole:** Five out of five and the Nucleus Vault stayed sealed, Rohan! Welcome to the **2, 8, 8** Full-Outer-Shell VIP Club!",
      "who": "mole"
     },
     {
      "id": "sting2",
-     "start": 793.452,
-     "end": 800.044,
+     "start": 795.265,
+     "end": 801.857,
      "cap": "**Rohan:** YES! I feel so positive right now I must have gained two protons — wait, **LOST two negative electrons**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 801.244
+ "total": 803.057
 }

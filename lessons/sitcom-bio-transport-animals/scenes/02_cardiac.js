@@ -34,8 +34,8 @@ scene('cardiac', S => {
   T(gVents, 52, 60, 'L. Ventricle', { size: 13, weight: 800, anchor: 'middle', fill: '#FFE4E6' });
 
   // Outlet arteries top centre
-  E('rect', { x: -20, y: -140, width: 16, height: 64, rx: 4, fill: '#1D4ED8', stroke: '#93C5FD', 'stroke-width': 2 }, gPump);
-  E('rect', { x: 4, y: -140, width: 16, height: 64, rx: 4, fill: '#DC2626', stroke: '#FDA4AF', 'stroke-width': 2 }, gPump);
+  E('rect', { x: -20, y: -140, width: 16, height: 174, rx: 4, fill: '#1D4ED8', stroke: '#93C5FD', 'stroke-width': 2 }, gPump);
+  E('rect', { x: 4, y: -140, width: 16, height: 174, rx: 4, fill: '#DC2626', stroke: '#FDA4AF', 'stroke-width': 2 }, gPump);
   T(gPump, -54, -124, 'PA', { size: 13, weight: 800, anchor: 'middle', fill: '#93C5FD' });
   T(gPump, 54, -124, 'Aorta', { size: 13, weight: 800, anchor: 'middle', fill: '#FDA4AF' });
 
@@ -46,8 +46,8 @@ scene('cardiac', S => {
   const avR2 = E('line', { x1: 74, y1: -14, x2: 52, y2: -14, stroke: '#C4B5FD', 'stroke-width': 5, 'stroke-linecap': 'round' }, gPump);
 
   // Animated Semilunar Valve gates (at y = -94)
-  const slL = E('line', { x1: -20, y1: -94, x2: -4, y2: -94, stroke: '#56D69B', 'stroke-width': 5, 'stroke-linecap': 'round' }, gPump);
-  const slR = E('line', { x1: 4, y1: -94, x2: 20, y2: -94, stroke: '#56D69B', 'stroke-width': 5, 'stroke-linecap': 'round' }, gPump);
+  const slL = E('line', { x1: -20, y1: 8, x2: -4, y2: 8, stroke: '#56D69B', 'stroke-width': 5, 'stroke-linecap': 'round' }, gPump);
+  const slR = E('line', { x1: 4, y1: 8, x2: 20, y2: 8, stroke: '#56D69B', 'stroke-width': 5, 'stroke-linecap': 'round' }, gPump);
 
   // Acoustic LUB & DUB bursts (compact so chamber labels stay 100% unobstructed)
   const lubTag = chip(gPump, 'LUB! (AV shut)', { size: 12.5, fill: '#6D28D9', stroke: '#DDD6FE', sw: 2 }); tr(lubTag, 0, -14);
@@ -78,7 +78,7 @@ scene('cardiac', S => {
   // 2. SHOWPIECE 2B: SAN -> AVN -> Bundle of His & Purkinje Electrical Pathway + Athlete Maths ('san'..'artpace')
   const sanPanel = G(d.fg);
   E('rect', { x: -355, y: -245, width: 710, height: 490, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, sanPanel);
-  T(sanPanel, 0, -206, 'ELECTRICAL COORDINATION — SAN PACEMAKER & CONDUCTION', { size: 20.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(sanPanel, 0, -206, 'SAN PACEMAKER & CONDUCTION (extra: beyond 4BI1)', { size: 20.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Heart silhouette left (-165, 6)
   const gElec = G(sanPanel); tr(gElec, -168, 12);
@@ -161,8 +161,8 @@ scene('cardiac', S => {
       attr(avL, 'y2', avY); attr(avR, 'y2', avY);
       attr(avL2, 'y2', avY); attr(avR2, 'y2', avY);
       // Semilunar flaps open upward when ejecting
-      attr(slL, 'y2', slOpen ? -112 : -94);
-      attr(slR, 'y1', slOpen ? -112 : -94);
+      attr(slL, 'y2', slOpen ? -10 : 8);
+      attr(slR, 'y1', slOpen ? -10 : 8);
 
       op(lubTag, (sLub || (isVen && !sDia && !sAtr)) ? (sLub ? 0.4 + 0.6 * wave(t, 1.2) : 0.9) : 0);
       op(dubTag, (sLub || (!isVen && ph >= 0.84)) ? (sLub ? 0.4 + 0.6 * wave(t, 1.2, 0.5) : 0.9) : 0);

@@ -15,7 +15,7 @@ scene('shc', S => {
   T(gDef, 0, -174, 'SPECIFIC HEAT CAPACITY (c) — ΔQ = m c ΔT', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const eqQ = chip(gDef, 'ΔQ  =  m × c × ΔT', { size: 34, w: 380, h: 66, fill: '#451A03', stroke: '#F5B731', sw: 3.5, color: '#FFE45C' });
   tr(eqQ, 0, -110);
-  T(gDef, 0, -52, 'Energy to raise **1 kg** by **1 °C (or 1 K)**   ·   Unit: **J/(kg K)**', { size: 19, weight: 700, anchor: 'middle', fill: '#E2E8F0', boldFill: '#56D69B', font: FB });
+  T(gDef, 0, -52, 'Energy to raise **1 kg** by **1 °C (or 1 K)**   ·   **J/(kg °C)** = **J/(kg K)**', { size: 19, weight: 700, anchor: 'middle', fill: '#E2E8F0', boldFill: '#56D69B', font: FB });
   // Water vs Sand boxes
   E('rect', { x: -325, y: -22, width: 305, height: 195, rx: 16, fill: 'rgba(56,189,248,0.12)', stroke: '#38BDF8', 'stroke-width': 3 }, gDef);
   T(gDef, -172, 12, 'WATER (HIGH c)', { size: 21, weight: 800, anchor: 'middle', fill: '#38BDF8' });
@@ -93,7 +93,7 @@ scene('shc', S => {
 
   // 5. Latent Heat Extension Card
   const cLatent = sci11Card(d.fg,
-    '**EXTENSION — SPECIFIC LATENT HEAT (E = m L)**\nEnergy to change state of **1 kg** at constant temperature:\n• Water **fusion (L_f):** **3.34 × 10⁵ J/kg** (0.50 kg ice → **1.67 × 10⁵ J**)\n• Water **vaporisation (L_v):** **2.26 × 10⁶ J/kg** (~7× bigger — breaks EVERY bond!)',
+    '**EXTENSION — SPECIFIC LATENT HEAT (E = m L)**\nEnergy to change state of **1 kg** at constant temperature:\n• Water **fusion (L_f):** **3.34 × 10⁵ J/kg** (0.50 kg ice → **1.67 × 10⁵ J**)\n• Water **vaporisation (L_v):** **2.26 × 10⁶ J/kg** (~7× bigger — molecules fully separate!)',
     { w: 720, size: 23, tab: 'EXTENSION · E = mL', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   // 6. Evaporative Cooling Beaker Animation

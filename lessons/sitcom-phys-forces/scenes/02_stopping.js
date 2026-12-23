@@ -75,7 +75,7 @@ scene('stopping', S => {
   // 4. SHOWPIECE: Circular Motion Orbit Arena (shared by circ & centri)
   const gCirc = G(d.fg);
   E('rect', { x: -360, y: -230, width: 720, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, gCirc);
-  T(gCirc, 0, -184, 'CIRCULAR MOTION AT CONSTANT SPEED', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gCirc, 0, -184, 'CIRCULAR MOTION (beyond 4PH1)', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const ox = -152, oy = 18, rad = 94;
   E('circle', { cx: ox, cy: oy, r: rad, fill: 'none', stroke: '#64748B', 'stroke-width': 4, 'stroke-dasharray': '10 8' }, gCirc);
   E('circle', { cx: ox, cy: oy, r: 8, fill: '#A78BFA' }, gCirc);

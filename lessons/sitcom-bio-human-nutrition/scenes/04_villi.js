@@ -29,8 +29,8 @@ scene('villi', S => {
   arrow(areaPanel, -120, -82, -100, -82, { color: '#FFE45C', width: 4, head: 11 });
   arrow(areaPanel, 100, -82, 120, -82, { color: '#FFE45C', width: 4, head: 11 });
   E('rect', { x: -305, y: 12, width: 610, height: 116, rx: 18, fill: 'rgba(20,83,45,0.55)', stroke: '#56D69B', 'stroke-width': 3.5 }, areaPanel);
-  T(areaPanel, 0, 62, '≈ 200 m² ABSORPTIVE SURFACE AREA', { size: 30, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(areaPanel, 0, 102, 'Size of a tennis court — **400×** a smooth 0.5 m² tube!', { size: 20, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB });
+  T(areaPanel, 0, 62, '≈ 30 m² ABSORPTIVE SURFACE AREA', { size: 30, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(areaPanel, 0, 102, 'Half a badminton court — **60×** a smooth 0.5 m² tube!', { size: 20, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB });
   T(areaPanel, 0, 178, 'Huge surface area → far faster diffusion & active transport of a meal', { size: 18.5, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB });
 
   // 2. Showpiece 1: Cross-Section of an Ileum Villus ('villus', 'blood', 'lacteal')

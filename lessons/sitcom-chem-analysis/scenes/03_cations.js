@@ -109,7 +109,7 @@ scene('cations', S => {
   // 4. White-Precipitate Tie-Breaker & Excess NH3 ('whiteppt', 'nh3tie')
   const tiePanel = G(d.fg);
   E('rect', { x: -358, y: -236, width: 716, height: 472, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, tiePanel);
-  T(tiePanel, 0, -192, 'SPLITTING WHITE PRECIPITATES: EXCESS NaOH vs EXCESS NH₃', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(tiePanel, 0, -192, 'BEYOND 4CH1: WHITE PRECIPITATES, EXCESS NaOH vs NH₃', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Column headers
   const hdrs = [[-254, 'ION'], [-110, 'NaOH(aq)'], [64, 'EXCESS NaOH'], [246, 'EXCESS NH₃(aq)']];

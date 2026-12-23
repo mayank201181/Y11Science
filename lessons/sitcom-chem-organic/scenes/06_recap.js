@@ -19,7 +19,7 @@ scene('recap', S => {
     ['t1', 'TRAP 1', '✗  "Crude oil is a compound" or "boiling breaks covalent bonds"\n✓  Hydrocarbon = C & H **ONLY** · Crude oil = **MIXTURE** · Boiling overcomes **intermolecular dispersion forces**!'],
     ['t2', 'TRAP 2', '✗  "Alkenes turn orange bromine water CLEAR" (or omitting "in the dark")\n✓  Always write **decolourises from orange to COLOURLESS** (alkenes) and **no change** (alkanes) **in the dark**!'],
     ['t3', 'TRAP 3', '✗  Confusing cracking with polymerisation, or miscounting H atoms\n✓  Cracking breaks long alkanes (**600–700 °C, silica/alumina**) into shorter alkane + alkene (**C₁₀H₂₂ → C₈H₁₈ + C₂H₄**)!'],
-    ['t4', 'TRAP 4', '✗  Mixing fermentation & hydration conditions, or omitting ANAEROBIC\n✓  **Fermentation:** glucose + yeast, **~35 °C, anaerobic**, renewable · **Hydration:** ethene + steam, **H₃PO₄, 300 °C, 60 atm**!'],
+    ['t4', 'TRAP 4', '✗  Mixing fermentation & hydration conditions, or omitting ANAEROBIC\n✓  **Fermentation:** glucose + yeast, **~30 °C, anaerobic**, renewable · **Hydration:** ethene + steam, **H₃PO₄, 300 °C, 60 atm**!'],
     ['t5', 'TRAP 5', '✗  "Methanol + propanoic acid → propyl methanoate" or calling weak acid "dilute"\n✓  Alcohol **-yl** FIRST → **METHYL PROPANOATE**! Weak acid means **partially ionised** (**CH₃COOH ⇌ CH₃COO⁻ + H⁺**)!'],
     ['t6', 'TRAP 6', '✗  Keeping **C=C** inside a polymer repeat unit or dropping crossing bonds\n✓  Single **C–C ONLY** in repeat unit with crossing bonds + **n** · Burning **PVC** releases **toxic, corrosive HCl gas**!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 22, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);

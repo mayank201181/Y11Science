@@ -8,7 +8,7 @@
       words: [
         ['Bile', 'made in liver, stored in gall bladder; emulsifies fats and neutralises acid'],
         ['Dietary fibre', 'plant cellulose undigested by humans; adds bulk rather than supplying glucose'],
-        ['Ileum villi', 'microscopic folds giving about 200 square metres for rapid nutrient absorption'],
+        ['Ileum villi', 'tiny finger-like projections giving about 30 square metres for rapid nutrient absorption'],
         ['Egestion vs excretion', 'egestion expels undigested faeces; excretion removes metabolic wastes like urea']
       ],
       qs: [
@@ -23,8 +23,8 @@
         ['Vitamin C and scurvy', 'needed for collagen; lack causes bleeding gums and slow wound healing'],
         ['Vitamin D and rickets', 'aids calcium absorption for bones; lack causes soft, deformed bones'],
         ['Iron and anaemia', 'builds haemoglobin for oxygen transport; lack causes tiredness and breathlessness'],
-        ['Basal metabolic rate (BMR)', 'resting energy demand, rising with growth, muscle mass, activity, cold and pregnancy'],
-        ['Malnutrition', 'any unbalanced diet: undernutrition (kwashiorkor, marasmus) or overnutrition (obesity, heart disease)']
+        ['Basal metabolic rate (BMR)', 'energy used at rest; total energy need rises with growth, muscle mass, activity, cold and pregnancy'],
+        ['Malnutrition', 'any unbalanced diet: undernutrition (kwashiorkor, marasmus: names beyond 4BI1) or overnutrition (obesity, heart disease)']
       ],
       qs: [
         { q: 'Which deficiency disease is caused by a lack of vitamin D and poor calcium absorption?', o: ['Scurvy', 'Anaemia', 'Kwashiorkor', 'Rickets'], a: 3, e: 'Vitamin D enables calcium absorption for bone mineralisation; deficiency causes soft, deformed bones (rickets).' },
@@ -64,7 +64,7 @@
       title: 'Ileum villi, absorption & the liver',
       words: [
         ['Villus adaptations', 'microvilli boost surface area; single-cell wall shortens diffusion; capillaries keep steep gradient'],
-        ['Blood capillaries vs lacteal', 'capillaries absorb glucose and amino acids; central lacteal absorbs fats as chylomicrons'],
+        ['Blood capillaries vs lacteal', 'capillaries absorb glucose and amino acids; central lacteal absorbs fatty acids and glycerol'],
         ['Hepatic portal vein', 'carries absorbed glucose and amino acids from ileum straight to the liver'],
         ['Assimilation', 'body cells take up absorbed nutrients and use them for respiration or growth'],
         ['Liver glycogen storage', 'stores excess glucose as insoluble branched glycogen aided by insulin'],
@@ -81,8 +81,8 @@
         ['Water energy formula', 'energy in joules equals water mass times 4.2 times temperature rise'],
         ['Energy per gram', 'divide joules transferred by dry food mass burnt for fair comparisons'],
         ['Two calorimetry errors', 'heat lost to air and glass, plus incomplete combustion leaving black soot'],
-        ['Improving accuracy', 'use an insulated foil draught shield, lid, stirring and repeated trials'],
-        ['Bomb calorimeter', 'sealed insulated apparatus with pure oxygen used for accurate packet energy labels']
+        ['Improving accuracy', 'use an insulated foil draught shield, lid and stirring; repeated trials improve reliability'],
+        ['Bomb calorimeter', 'sealed insulated apparatus with pure oxygen inside, the source of the energy factors used for packet labels']
       ],
       qs: [
         { q: 'Why must you divide the thermal energy gained by water by the mass of food burnt?', o: ['Because water has a density of 4.2 grams per cm³', 'To subtract the heat absorbed by the mounted needle', 'To calculate joules per gram so foods of different sizes can be compared fairly', 'To convert temperature from Celsius into kilojoules'], a: 2, e: 'Dividing by food mass gives energy per gram (J per g), making comparisons between samples of different masses fair.' },

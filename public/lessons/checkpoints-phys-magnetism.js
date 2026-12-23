@@ -9,7 +9,7 @@
         ['Transformer AC rule', 'requires alternating current to create changing flux in the soft-iron core'],
         ['Magnetic materials', 'only iron, steel, nickel and cobalt are magnetic; copper and aluminium are not'],
         ["Fleming's Left-Hand Rule", 'left hand gives motor-effect force direction using Field, Current and Motion'],
-        ['Electromagnetic induction', 'voltage is induced only when magnetic field lines are cut by motion']
+        ['Electromagnetic induction', 'voltage is induced when a conductor cuts field lines or the field through a coil changes']
       ],
       qs: [
         { q: 'Why does wiring a 12 V DC car battery to a step-up transformer produce zero continuous output voltage?', o: ['DC melts the copper windings immediately', 'Steady DC creates a constant magnetic field with no changing flux', 'Soft iron blocks all direct current from entering the core', 'Transformers only step down voltage, never up'], a: 1, e: 'A transformer relies on a continuously changing magnetic flux, which only alternating current (AC) produces.' },
@@ -28,7 +28,7 @@
       ],
       qs: [
         { q: 'Why is soft iron chosen for electromagnet and transformer cores instead of hard steel?', o: ['Soft iron cannot be magnetised by an electric current', 'Soft iron magnetises strongly and demagnetises easily when current stops', 'Soft iron keeps its magnetism permanently after switching off', 'Hard steel is non-magnetic like copper and aluminium'], a: 1, e: 'Electromagnets and transformers need switchable or reversing magnetism; magnetically soft iron demagnetises easily.' },
-        { q: 'You have two identical-looking steel bars: one is a permanent magnet and one is unmagnetised. Which observation proves both bars are magnets?', o: ['The ends attract each other strongly', 'Both bars feel warm when held close', 'One end of a bar repels an end of the other bar', 'Both bars attract a copper coin'], a: 2, e: 'Unmagnetised iron or steel is attracted by induced magnetism, so only repulsion conclusively proves a bar is already a magnet.' }
+        { q: 'You have two identical-looking steel bars: each may or may not be a magnet. Which observation proves both bars are magnets?', o: ['The ends attract each other strongly', 'Both bars feel warm when held close', 'One end of a bar repels an end of the other bar', 'Both bars attract a copper coin'], a: 2, e: 'Unmagnetised iron or steel is attracted by induced magnetism, so only repulsion conclusively proves a bar is already a magnet.' }
       ]
     },
     electromag: {

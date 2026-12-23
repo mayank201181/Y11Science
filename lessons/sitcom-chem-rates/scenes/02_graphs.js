@@ -162,9 +162,9 @@ scene('graphs', S => {
   const pathB = E('path', { d: openPath(ptsB), fill: 'none', stroke: '#56D69B', 'stroke-width': 5, 'stroke-dasharray': '10 6', 'clip-path': 'url(#crClipB)' }, gComp);
   const ptsC = [[0,0],[15,18],[30,27],[50,33],[75,36],[120,36]].map(([s,v]) => [gx(s), gy(v)]);
   const pathC = E('path', { d: openPath(ptsC), fill: 'none', stroke: '#FF6B6B', 'stroke-width': 5, 'stroke-dasharray': '10 6', 'clip-path': 'url(#crClipC)' }, gComp);
-  T(gComp, gx(56), gy(79), '2 g POWDER: steeper, SAME 72 cm³!', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(gComp, gx(86), gy(43), '1 g HALVED limiting: 36 cm³!', { size: 16, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
-  T(gComp, gx(82), gy(62), '2 g lumps (72 cm³)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  T(gComp, gx(56), gy(79), '0.30 g POWDER: steeper, SAME 72 cm³!', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(gComp, gx(86), gy(43), '0.15 g HALVED limiting: 36 cm³!', { size: 16, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
+  T(gComp, gx(82), gy(62), '0.30 g lumps (72 cm³)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#38BDF8' });
 
   // Bottom readout bar inside gPanel
   E('rect', { x: -332, y: 166, width: 664, height: 62, rx: 13, fill: 'rgba(15,23,42,0.92)', stroke: SCI11.gold, 'stroke-width': 2.5 }, gPanel);
@@ -236,7 +236,7 @@ scene('graphs', S => {
       }
       if (inMean) {
         setText(gTitle, 'MEAN RATE = ΔQUANTITY ÷ TIME (FINISH TIME!)');
-        setText(gFoot1, 'First 20 s: 48 ÷ 20 = 2.4 cm³/s   ·   Overall: 72 ÷ 100 = 0.72 cm³/s ✓');
+        setText(gFoot1, 'First 20 s: 44 ÷ 20 = 2.2 cm³/s   ·   Overall: 72 ÷ 100 = 0.72 cm³/s ✓');
         setText(gFoot2, 'TRAP: Reaction finished at 100 s — NEVER divide by recording time 120 s!');
       } else if (inTan) {
         setText(gTitle, 'INSTANTANEOUS RATE = TANGENT GRADIENT (Δy ÷ Δx)');
@@ -244,8 +244,8 @@ scene('graphs', S => {
         setText(gFoot2, 'Gradient = (68 − 20) ÷ (40 − 0) = 48 ÷ 40 = 1.2 cm³/s!');
       } else if (inComp) {
         setText(gTitle, 'COMPARING CURVES: POWDER vs LUMP vs HALVED LIMITING');
-        setText(gFoot1, '2 g Powder: STEEPER curve, SAME 72 cm³ plateau (same limiting moles!)');
-        setText(gFoot2, '1 g Marble (halved limiting reactant): HALF plateau = 36 cm³!');
+        setText(gFoot1, '0.30 g powder: STEEPER, SAME 72 cm³ plateau (same limiting moles!)');
+        setText(gFoot2, '0.15 g marble (halved limiting reactant): HALF plateau = 36 cm³!');
       } else {
         setText(gTitle, 'GAS-VOLUME vs TIME CURVE — 3 STAGES');
         setText(gFoot1, 'Steepest at t = 0 → gets shallower → horizontal plateau (rate = 0)!');

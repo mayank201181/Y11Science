@@ -74,7 +74,7 @@
    "short": "Three states",
    "card": true,
    "start": 64.761,
-   "end": 136.469,
+   "end": 137.728,
    "lines": [
     {
      "id": "kpt",
@@ -121,8 +121,8 @@
     {
      "id": "density",
      "start": 124.135,
-     "end": 135.569,
-     "cap": "**Mole:** Never! Every particle has the exact same mass! Density order **solid > liquid >> gas** comes from **spacing** — far more particles packed per unit volume!",
+     "end": 136.828,
+     "cap": "**Mole:** Never! In one substance, every particle has the same mass! The usual density order, **solid > liquid >> gas**, comes from **spacing** — far more particles packed per unit volume!",
      "who": "mole"
     }
    ]
@@ -132,76 +132,76 @@
    "title": "Changes of state & heating curves",
    "short": "Heating curves",
    "card": true,
-   "start": 136.469,
-   "end": 268.153,
+   "start": 137.728,
+   "end": 269.412,
    "lines": [
     {
      "id": "changes",
-     "start": 138.269,
-     "end": 148.744,
+     "start": 139.528,
+     "end": 150.003,
      "cap": "**Dr Patel:** **Melting** is solid to liquid; **freezing** is liquid to solid at the same temperature for a pure substance. **Boiling** and **evaporation** form gas; **condensation** reverses gas to liquid.",
      "who": "dr_patel"
     },
     {
      "id": "subdep",
-     "start": 149.024,
-     "end": 165.109,
+     "start": 150.283,
+     "end": 166.368,
      "cap": "**Mole:** **Sublimation** skips liquid, turning solid straight to gas — like purple **iodine** vapour or **dry ice**, solid CO₂, whose white mist is condensed water droplets from cold air. The reverse, gas straight to solid, is **deposition**, like frost.",
      "who": "mole"
     },
     {
      "id": "endoexo",
-     "start": 165.389,
-     "end": 177.827,
+     "start": 166.648,
+     "end": 179.086,
      "cap": "**Joule:** **Endothermic** changes **absorb** energy to break forces: **melting, boiling, evaporation, sublimation**. **Exothermic** changes **release** energy as forces reform: **freezing, condensation, deposition**.",
      "who": "joule"
     },
     {
      "id": "evap",
-     "start": 178.107,
-     "end": 194.149,
+     "start": 179.366,
+     "end": 195.408,
      "cap": "**Cell:** **Boiling** happens throughout the bulk liquid at one **boiling point**; **evaporation** happens **at the surface only** below it. Only the **fastest** surface particles escape, lowering **average kinetic energy** so the liquid cools — and blowing removes vapour, speeding cooling!",
      "who": "cell"
     },
     {
      "id": "curve",
-     "start": 194.429,
-     "end": 207.976,
+     "start": 195.688,
+     "end": 209.235,
      "cap": "**Dr Patel:** On a pure water **heating curve**: solid rises to a **flat melting plateau at 0 °C** (solid plus liquid), liquid rises to a **flat boiling plateau at 100 °C** (liquid plus gas), then gas rises.",
      "who": "dr_patel"
     },
     {
      "id": "plateau",
-     "start": 208.256,
-     "end": 220.16,
+     "start": 209.515,
+     "end": 221.419,
      "cap": "**Joule:** Why are plateaus flat? Temperature tracks **average kinetic energy**. During state changes, supplied energy — **latent heat** — **overcomes intermolecular forces of attraction**, NOT raising kinetic energy!",
      "who": "joule"
     },
     {
      "id": "nocov",
-     "start": 220.44,
-     "end": 232.813,
+     "start": 221.699,
+     "end": 234.072,
      "cap": "**Mole:** Stamp it in neon: **NO COVALENT BONDS BROKEN!** Boiling H₂O overcomes weak **intermolecular forces** between molecules — strong covalent O–H bonds inside stay untouched!",
      "who": "mole"
     },
     {
      "id": "longer",
-     "start": 233.093,
-     "end": 244.315,
+     "start": 234.352,
+     "end": 245.574,
      "cap": "**Rohan:** And the **boiling plateau is longer** because **latent heat of vaporisation** exceeds **latent heat of fusion** — fully separating particles into gas overcomes ALL intermolecular forces!",
      "who": "rohan"
     },
     {
      "id": "cooling",
-     "start": 244.595,
-     "end": 258.781,
+     "start": 245.854,
+     "end": 260.04,
      "cap": "**Mole:** **Cooling curves** mirror this! Liquid **stearic acid** freezes flat at **69 °C** because forming intermolecular attractions is **exothermic**, releasing heat at the exact rate heat is lost to the room!",
      "who": "mole"
     },
     {
      "id": "purity",
-     "start": 259.061,
-     "end": 267.253,
+     "start": 260.32,
+     "end": 268.512,
      "cap": "**Dr Patel:** **Pure substances** give sharp, flat plateaus, while **impure substances** or mixtures melt over a **lower, sloped range** — a classic purity test.",
      "who": "dr_patel"
     }
@@ -212,56 +212,56 @@
    "title": "Gas pressure, temperature & volume",
    "short": "Gas behaviour",
    "card": true,
-   "start": 268.153,
-   "end": 337.365,
+   "start": 269.412,
+   "end": 339.051,
    "lines": [
     {
      "id": "wall",
-     "start": 269.953,
-     "end": 277.975,
+     "start": 271.212,
+     "end": 279.234,
      "cap": "**Joule:** **Gas pressure** is NOT caused by gas weight — fast particles constantly **collide with container walls**, exerting a total **force per unit area**.",
      "who": "joule"
     },
     {
      "id": "temp_p",
-     "start": 278.255,
-     "end": 287.556,
+     "start": 279.514,
+     "end": 288.815,
      "cap": "**Joule:** Heat a gas at **constant volume** — like a sealed rigid flask or motorway car tyre. Faster particles hit walls **more often and harder**, so **pressure increases**.",
      "who": "joule"
     },
     {
      "id": "noswell_q",
-     "start": 287.836,
-     "end": 292.828,
+     "start": 289.095,
+     "end": 294.087,
      "cap": "**Rohan:** Hang on — so heated particles do NOT swell up, and compressed particles do NOT shrink?",
      "who": "rohan"
     },
     {
      "id": "noswell",
-     "start": 293.108,
-     "end": 299.743,
+     "start": 294.367,
+     "end": 301.002,
      "cap": "**Joule:** Never! Particle size and count stay fixed — heating only raises **speed**, and compression only cuts **empty space**!",
      "who": "joule"
     },
     {
      "id": "temp_v",
-     "start": 300.023,
-     "end": 310.348,
+     "start": 301.282,
+     "end": 311.607,
      "cap": "**Dr Patel:** Heat a gas at **constant pressure** — like a free-plunger syringe in hot water. Harder wall collisions push the piston out so **volume increases**; put a balloon in a freezer and it shrinks!",
      "who": "dr_patel"
     },
     {
      "id": "press_v",
-     "start": 310.628,
-     "end": 327.865,
+     "start": 311.887,
+     "end": 329.124,
      "cap": "**Mole:** Raise **pressure at constant temperature**: pushing a syringe plunger forces particles closer, so **volume decreases** — inversely proportional (**Boyle's law** qualitatively). At constant temperature, particle **speed is unchanged**: double the volume and pressure **halves**!",
      "who": "mole"
     },
     {
      "id": "summary",
-     "start": 328.145,
-     "end": 336.465,
-     "cap": "**Joule:** All three IGCSE gas links are qualitative: fix one variable, then explain via **wall collision frequency and force**.",
+     "start": 329.404,
+     "end": 338.151,
+     "cap": "**Joule:** In Chemistry, explain all three gas links in words (Physics adds sums): fix one variable, then use **wall collision frequency and force**.",
      "who": "joule"
     }
    ]
@@ -271,62 +271,62 @@
    "title": "Diffusion, NH₃ + HCl & Brownian motion",
    "short": "Diffusion & Mr",
    "card": true,
-   "start": 337.365,
-   "end": 457.247,
+   "start": 339.051,
+   "end": 458.933,
    "lines": [
     {
      "id": "def",
-     "start": 339.165,
-     "end": 348.68,
+     "start": 340.851,
+     "end": 350.366,
      "cap": "**Cell:** **Diffusion** is the **net movement of particles from higher to lower concentration**, down a **concentration gradient**, by **random motion** until uniform.",
      "who": "cell"
     },
     {
      "id": "demos",
-     "start": 348.96,
-     "end": 364.917,
+     "start": 350.646,
+     "end": 366.603,
      "cap": "**Mole:** Brown **bromine gas** spreads upward into colourless air while air spreads down until even. Purple **potassium manganate(VII)** crystals spread slowly in cold water — far slower in liquids because closer particles collide constantly!",
      "who": "mole"
     },
     {
      "id": "factors",
-     "start": 365.197,
-     "end": 383.352,
+     "start": 366.883,
+     "end": 385.038,
      "cap": "**Dr Patel:** Higher **temperature** speeds diffusion via higher kinetic energy. Lower **relative molecular mass (Mr)** — mass of one molecule relative to one-twelfth of carbon-12 — also diffuses faster! Same temperature means equal average kinetic energy, so **lighter molecules move faster** — NOT 'fitting through gaps'!",
      "who": "dr_patel"
     },
     {
      "id": "tube_setup",
-     "start": 383.632,
-     "end": 399.867,
+     "start": 385.318,
+     "end": 401.553,
      "cap": "**Mole:** Classic glass tube: left cotton wool holds **ammonia (NH₃)**, right holds **hydrochloric acid (HCl)**. Their vapours react: **NH₃(g) + HCl(g) → NH₄Cl(s)** — a **white ring of ammonium chloride**!",
      "who": "mole"
     },
     {
      "id": "tube_mr",
-     "start": 400.147,
-     "end": 423.165,
+     "start": 401.833,
+     "end": 424.851,
      "cap": "**Mole:** Exact **Mr** maths: **NH₃** is 14 plus 3 equals **17**; **HCl** is 1 plus 35.5 equals **36.5**. Lighter **NH₃** diffuses faster and travels further — roughly **36 cm vs 24 cm** in a 60 cm tube — so the white ring forms **CLOSER TO HCl**!",
      "who": "mole"
     },
     {
      "id": "tube_traps",
-     "start": 423.445,
-     "end": 434.347,
+     "start": 425.131,
+     "end": 436.033,
      "cap": "**Dr Patel:** Why the several-minute delay? Molecules keep **colliding with air particles** along a zig-zag path! And at a **higher temperature**, both move faster so the ring forms **sooner**, at the **same relative spot**!",
      "who": "dr_patel"
     },
     {
      "id": "brownian",
-     "start": 434.627,
-     "end": 444.867,
+     "start": 436.313,
+     "end": 446.553,
      "cap": "**Cell:** Second proof: **Brownian motion**! Under a microscope, visible **smoke particles in air** or **pollen grains in water** jiggle in continuous, jerky, random paths.",
      "who": "cell"
     },
     {
      "id": "brown_why",
-     "start": 445.147,
-     "end": 456.347,
+     "start": 446.833,
+     "end": 458.033,
      "cap": "**Rohan:** Those visible specks are NOT molecules! They are bombarded unevenly by far smaller, fast-moving, **invisible** fluid molecules — direct evidence for kinetic particle theory!",
      "who": "rohan"
     }
@@ -337,48 +337,48 @@
    "title": "Dissolving, saturation & solubility",
    "short": "Solutions & 40 °C",
    "card": true,
-   "start": 457.247,
-   "end": 551.565,
+   "start": 458.933,
+   "end": 553.337,
    "lines": [
     {
      "id": "vocab",
-     "start": 459.047,
-     "end": 471.1,
+     "start": 460.733,
+     "end": 472.786,
      "cap": "**Dr Patel:** Exam vocabulary: the **solute** dissolves in the **solvent** to form a uniform, transparent **solution**. **Soluble** dissolves, **insoluble** will not, and water as solvent gives an **aqueous** solution, **(aq)**.",
      "who": "dr_patel"
     },
     {
      "id": "mass",
-     "start": 471.38,
-     "end": 489.556,
+     "start": 473.066,
+     "end": 491.242,
      "cap": "**Mole:** Stir **10 g of salt** into **100 g of water**. Solute particles mix evenly among water particles — **mass is conserved**: **10 + 100 = 110 g**! Dissolving is a reversible **physical change**; evaporate the water to recover the salt.",
      "who": "mole"
     },
     {
      "id": "sat",
-     "start": 489.836,
-     "end": 501.463,
+     "start": 491.522,
+     "end": 503.149,
      "cap": "**Rohan:** A **saturated solution** holds the **maximum dissolved solute** possible at that temperature — extra solid stays undissolved. Heating usually lets water dissolve **more** solid!",
      "who": "rohan"
     },
     {
      "id": "prac1",
-     "start": 501.743,
-     "end": 517.721,
-     "cap": "**Dr Patel:** Edexcel practical: find **solubility** in **g per 100 g of water** at **40 °C**. Hold a 40 °C water bath, stir excess ammonium chloride until **undissolved solid remains** (**saturated**), then **filter** off excess.",
+     "start": 503.429,
+     "end": 519.493,
+     "cap": "**Dr Patel:** Edexcel practical: find **solubility** in **g per 100 g of water** at **40 °C**. Hold a 40 °C water bath, stir excess potassium chloride until **undissolved solid remains** (**saturated**), then **filter** off excess.",
      "who": "dr_patel"
     },
     {
      "id": "prac2",
-     "start": 518.001,
-     "end": 531.036,
+     "start": 519.773,
+     "end": 532.808,
      "cap": "**Mole:** Weigh an empty **evaporating basin**, add filtered solution and reweigh, heat to **constant mass** until dry, then compute **(mass of dry solid ÷ mass of water lost) × 100**!",
      "who": "mole"
     },
     {
      "id": "calc",
-     "start": 531.316,
-     "end": 550.665,
+     "start": 533.088,
+     "end": 552.437,
      "cap": "**Mole:** Numbers check: if **10 g** of dry solid remains after **25 g** of water evaporates, **10 ÷ 25 × 100 = 40 g per 100 g water**! Cool a saturated solution and solubility drops, so excess solid **crystallises out**.",
      "who": "mole"
     }
@@ -389,62 +389,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 551.565,
-   "end": 649.729,
+   "start": 553.337,
+   "end": 651.928,
    "lines": [
     {
      "id": "intro",
-     "start": 553.365,
-     "end": 558.507,
+     "start": 555.137,
+     "end": 560.279,
      "cap": "**Dr Patel:** Four Chemistry memory hooks and six Edexcel 4CH1 traps — lock these in.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 558.787,
-     "end": 580.717,
-     "cap": "**Mole:** **Heating plateaus:** overcome **intermolecular forces**, NEVER covalent bonds! **Cooling plateau:** freezing forms attractions — **exothermic**! **Smoke-ring race:** **NH₃ (17)** beats **HCl (36.5)**! **40 °C Solubility:** Saturated → Filter → Evaporate to constant mass → Scale to 100 g!",
+     "start": 560.559,
+     "end": 582.916,
+     "cap": "**Mole:** **Heating plateaus in water:** overcome **intermolecular forces**, NEVER covalent bonds! **Cooling plateau:** freezing forms attractions — **exothermic**! **Smoke-ring race:** **NH₃ (17)** beats **HCl (36.5)**! **40 °C Solubility:** Saturated → Filter → Evaporate to constant mass → Scale to 100 g!",
      "who": "mole"
     },
     {
      "id": "t1",
-     "start": 580.997,
-     "end": 592.048,
+     "start": 583.196,
+     "end": 594.247,
      "cap": "**Mole:** Trap 1: saying boiling water breaks **covalent O–H bonds**. No — only weak **intermolecular forces** between intact H₂O molecules are overcome!",
      "who": "mole"
     },
     {
      "id": "t2",
-     "start": 592.328,
-     "end": 599.56,
+     "start": 594.527,
+     "end": 601.759,
      "cap": "**Dr Patel:** Trap 2: drawing **liquid particles** with big gaps or no fixed volume! Liquid particles stay **close and touching** with a **fixed volume**.",
      "who": "dr_patel"
     },
     {
      "id": "t3",
-     "start": 599.84,
-     "end": 608.224,
+     "start": 602.039,
+     "end": 610.423,
      "cap": "**Joule:** Trap 3: saying particles **swell** when heated or **shrink** when compressed! Particle size is constant — only **speed** or **empty space** changes.",
      "who": "joule"
     },
     {
      "id": "t4",
-     "start": 608.504,
-     "end": 622.563,
+     "start": 610.703,
+     "end": 624.762,
      "cap": "**Mole:** Trap 4: placing the **NH₄Cl** ring nearer **NH₃** or blaming 'smaller size'. Lower **Mr (17 vs 36.5)** means faster speed — ring forms **closer to HCl**!",
      "who": "mole"
     },
     {
      "id": "t5",
-     "start": 622.843,
-     "end": 635.579,
+     "start": 625.042,
+     "end": 637.778,
      "cap": "**Cell:** Trap 5: calling visible smoke specks in **Brownian motion** molecules, or calling solid particles 'heavier'! **Invisible** molecules hit the specks; density is **spacing**, not particle mass.",
      "who": "cell"
     },
     {
      "id": "t6",
-     "start": 635.859,
-     "end": 648.829,
+     "start": 638.058,
+     "end": 651.028,
      "cap": "**Rohan:** Trap 6: forgetting **flat plateaus** during pure state changes, or claiming salt loses mass when dissolved! Dissolving **conserves mass**: **10 g + 100 g = 110 g**!",
      "who": "rohan"
     }
@@ -455,109 +455,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 649.729,
-   "end": 795.729,
+   "start": 651.928,
+   "end": 797.928,
    "lines": [
     {
      "id": "intro",
-     "start": 651.529,
-     "end": 657.545,
+     "start": 653.728,
+     "end": 659.744,
      "cap": "**Mole:** Five rapid States of Matter questions! Call out each answer before the timer ring closes.",
      "who": "mole"
     },
     {
      "id": "q1",
-     "start": 657.825,
-     "end": 666.423,
+     "start": 660.024,
+     "end": 668.622,
      "cap": "**Mole:** Question 1: Why does temperature stay flat while pure water boils at **100 °C**, and which forces are overcome?",
      "who": "mole"
     },
     {
      "id": "a1",
-     "start": 670.703,
-     "end": 683.759,
+     "start": 672.902,
+     "end": 685.958,
      "cap": "**Mole:** Supplied energy (**latent heat of vaporisation**) overcomes weak **intermolecular forces** between H₂O molecules, NOT raising kinetic energy — **covalent O–H bonds stay intact**!",
      "who": "mole"
     },
     {
      "id": "q2",
-     "start": 684.039,
-     "end": 693.063,
+     "start": 686.238,
+     "end": 695.262,
      "cap": "**Dr Patel:** Question 2: Give the balanced equation with state symbols for the white ring in the **NH₃ + HCl** tube, and state which end it forms closer to and why!",
      "who": "dr_patel"
     },
     {
      "id": "a2",
-     "start": 697.343,
-     "end": 710.505,
+     "start": 699.542,
+     "end": 712.704,
      "cap": "**Dr Patel:** **NH₃(g) + HCl(g) → NH₄Cl(s)** — closer to **HCl** because **NH₃ has lower Mr (17 vs 36.5)**, so it diffuses faster and travels further!",
      "who": "dr_patel"
     },
     {
      "id": "q3",
-     "start": 710.785,
-     "end": 719.233,
+     "start": 712.984,
+     "end": 721.432,
      "cap": "**Joule:** Question 3: A rigid sealed flask of gas is heated from 20 °C to 80 °C. What happens to pressure, and why?",
      "who": "joule"
     },
     {
      "id": "a3",
-     "start": 723.513,
-     "end": 730.852,
+     "start": 725.712,
+     "end": 733.051,
      "cap": "**Rohan:** **Pressure increases!** Particles gain kinetic energy, move **faster**, and hit the fixed walls **more often and with greater force**!",
      "who": "rohan"
     },
     {
      "id": "q4",
-     "start": 731.132,
-     "end": 737.148,
+     "start": 733.331,
+     "end": 739.347,
      "cap": "**Cell:** Question 4: Explain why **evaporation** cools the liquid left behind below its boiling point.",
      "who": "cell"
     },
     {
      "id": "a4",
-     "start": 741.428,
-     "end": 750.004,
+     "start": 743.627,
+     "end": 752.203,
      "cap": "**Cell:** Only the **fastest, highest-energy** surface particles escape, lowering the **average kinetic energy** — and temperature — of the remaining liquid!",
      "who": "cell"
     },
     {
      "id": "q5",
-     "start": 750.284,
-     "end": 761.185,
+     "start": 752.483,
+     "end": 763.384,
      "cap": "**Mole:** Question 5: Stir **10 g** of salt into **100 g** of water. What is the solution's mass, and how do you prove saturation at 40 °C?",
      "who": "mole"
     },
     {
      "id": "a5",
-     "start": 765.465,
-     "end": 772.975,
+     "start": 767.664,
+     "end": 775.174,
      "cap": "**Rohan:** **110 g** — mass is conserved! And keep adding solid with stirring until **undissolved solid remains**!",
      "who": "rohan"
     },
     {
      "id": "outro",
-     "start": 773.255,
-     "end": 779.057,
+     "start": 775.454,
+     "end": 781.256,
      "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 779.337,
-     "end": 786.719,
-     "cap": "**Mole:** Five out of five and zero snapped water molecules, Rohan! Here is your **Lab S1 Kettle License** back.",
+     "start": 781.536,
+     "end": 788.918,
+     "cap": "**Mole:** Five out of five and zero snapped water molecules, Rohan! Here is your **Lab S1 Kettle Licence** back.",
      "who": "mole"
     },
     {
      "id": "sting2",
-     "start": 786.999,
-     "end": 794.529,
+     "start": 789.198,
+     "end": 796.728,
      "cap": "**Rohan:** YES! Time to boil tea and snap— wait, **overcome weak intermolecular forces between intact H₂O molecules**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 795.729
+ "total": 797.928
 }

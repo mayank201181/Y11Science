@@ -20,7 +20,7 @@ scene('recap', S => {
     ['t2', 'TRAP 2', '✗  Writing that "amino acids pair with mRNA codons"\n✓  **tRNA anticodons** pair with mRNA codons; tRNA **carries** the amino acid!'],
     ['t3', 'TRAP 3', '✗  Confusing mitosis and meiosis divisions or chromosome numbers\n✓  **Mitosis:** 1 div → 2 diploid (46) · **Meiosis:** 2 divs → 4 varied haploid (23)!'],
     ['t4', 'TRAP 4', '✗  Claiming three sons make baby four 87.5% likely to be a girl\n✓  Each pregnancy is **INDEPENDENT**: probability is **ALWAYS 50%**!'],
-    ['t5', 'TRAP 5', '✗  Forgetting BB vs Bb, or dropping X on sex-linked genotypes\n✓  Write **XᴴXʰ / XʰY** · Check **sons only (50%)** vs **all children (25%)**!'],
+    ['t5', 'TRAP 5', '✗  Forgetting BB vs Bb, or dropping X in sex-linked crosses (beyond 4BI1)\n✓  Write **XᴴXʰ / XʰY** · Check **sons only (50%)** vs **all children (25%)**!'],
     ['t6', 'TRAP 6', '✗  Saying bacteria "choose to mutate" or antibiotics cause mutations\n✓  **Random mutation FIRST** → antibiotic = **selection pressure**!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 25, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 

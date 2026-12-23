@@ -5,7 +5,7 @@ scene('quiz', S => {
   const stg = G(S.root);
   const panel = G(stg);
   E('rect', { x: -345, y: -185, width: 690, height: 370, rx: 24, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, panel);
-  T(panel, 0, -124, 'LAB S1 KETTLE LICENSE — REINSTATED!', { size: 24, weight: 800, anchor: 'middle', fill: SCI11.gold, ls: 1 });
+  T(panel, 0, -124, 'LAB S1 KETTLE LICENCE — REINSTATED!', { size: 24, weight: 800, anchor: 'middle', fill: SCI11.gold, ls: 1 });
   const pass = T(panel, 0, -24, 'ZERO H₂O BONDS HARMED', { size: 46, weight: 800, anchor: 'middle', fill: '#56D69B' });
   const score = chip(panel, '5 / 5  ·  CERTIFIED PARTICLE PRO', { size: 23, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFFFFF' });
   tr(score, 0, 44);

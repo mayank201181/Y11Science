@@ -20,7 +20,7 @@ scene('kelvin', S => {
   // 2. Thermometric Properties Panel
   const gProp = G(d.fg);
   E('rect', { x: -355, y: -220, width: 710, height: 440, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, gProp);
-  T(gProp, 0, -172, 'THERMOMETRIC PROPERTIES — STEADY & REPRODUCIBLE', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gProp, 0, -172, 'THERMOMETRIC PROPERTIES (BEYOND 4PH1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const props = [
     ['LIQUID VOLUME', 'Mercury or alcohol expands\nalong a glass capillary tube', -172, -62, '#FB7185'],
     ['THERMISTOR', 'Resistance DROPS sharply as\ntemperature rises (digital)', 172, -62, '#38BDF8'],
@@ -36,7 +36,7 @@ scene('kelvin', S => {
   // 3. Calibration & Fixed Points Thermometer
   const gCal = G(d.fg);
   E('rect', { x: -355, y: -220, width: 710, height: 440, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, gCal);
-  T(gCal, 0, -174, 'CALIBRATING A THERMOMETER — TWO FIXED POINTS', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gCal, 0, -174, 'CALIBRATING A THERMOMETER (BEYOND 4PH1)', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const thCal = thermometer(gCal, 230, '#FB7185');
   tr(thCal, -225, 118);
   // Fixed point markers

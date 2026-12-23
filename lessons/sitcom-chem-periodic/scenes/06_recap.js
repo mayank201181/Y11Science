@@ -18,10 +18,10 @@ scene('recap', S => {
   const TRAPS = [
     ['t1', 'TRAP 1', '✗  Saying hydrogen gas makes Group I + water alkaline\n✓  Hydrogen bubbles off · **OH⁻(aq)** ions turn indicator **purple (pH 13–14)**!'],
     ['t2', 'TRAP 2', '✗  Explaining reactivity trends by just saying "the atom is bigger"\n✓  State **more shells**, **greater distance**, AND **more shielding** → **weaker attraction**!'],
-    ['t3', 'TRAP 3', '✗  Predicting Br₂ displaces Cl⁻ or reacts with KBr\n✓  Only a **more reactive halogen** displaces a less reactive halide (**Cl₂ > Br₂ > I₂**)!'],
+    ['t3', 'TRAP 3', '✗  Predicting Br₂ displaces Cl⁻ or reacts with KBr\n✓  Only a **more reactive halogen** displaces a less reactive halogen (**Cl₂ > Br₂ > I₂**)!'],
     ['t4', 'TRAP 4', '✗  Claiming SO₂ makes alkaline rain, or calling Al₂O₃ neutral\n✓  Metal oxides = **basic** · **Al₂O₃** = **amphoteric** · Non-metal oxides (**SO₂**) = **acidic**!'],
     ['t5', 'TRAP 5', '✗  Saying boiling iodine breaks covalent bonds, or noble gases have zero e⁻\n✓  Boiling overcomes **intermolecular forces** · Noble gases have **full outer shells**!'],
-    ['t6', 'TRAP 6', '✗  Listing transition properties without named examples, or giving Zn colour\n✓  Always pair each property with an **example** · **Zinc** is white (**Zn²⁺ only**)!'],
+    ['t6', 'TRAP 6 · EXTENSION', '✗  Listing transition properties without named examples, or giving Zn colour\n✓  Always pair each property with an **example** · **Zinc** is white (**Zn²⁺ only**)!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 715, size: 23, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

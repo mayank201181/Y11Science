@@ -101,7 +101,7 @@ scene('stars', S => {
 
   // 4. Heavy Elements Factory Card (Mole)
   const cHeavy = sci11Card(d.fg,
-    '**WHERE DO HEAVY ELEMENTS COME FROM?**\n• **Big Bang** produced mainly **hydrogen & helium**\n• Fusion in massive stars & **supernovae** forges **carbon, iron & gold**\n• Supernovae scatter heavy elements into **new nebulae** → build planets like **Earth**!',
+    '**WHERE DO HEAVY ELEMENTS COME FROM?**\n• **Big Bang** produced mainly **hydrogen & helium**\n• Fusion in massive stars forges **carbon & iron**; **supernovae** make **gold**\n• Supernovae scatter heavy elements into **new nebulae** → build planets like **Earth**!',
     { w: 710, size: 23, tab: 'SUPERNOVA FACTORY', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'stage', cast: { joule: { x: 205, y: 475, s: 0.98, mood: 'happy' } } })

@@ -149,7 +149,7 @@ scene('safety', S => {
   // 7. Circuit Breaker vs RCD ('breakers')
   const brkComp = sci11Compare(d.fg,
     { title: 'CIRCUIT BREAKER', col: '#38BDF8', body: '• **Electromagnetic switch** trips on excess current\n• **CAN BE RESET** (reusable — unlike a blown fuse!)\n• Protects wiring & circuits fast' },
-    { title: 'RCD (RESIDUAL CURRENT)', col: '#56D69B', body: '• Spots tiny **~30 mA imbalance** between live & neutral wires\n• Cuts power in **MILLISECONDS**\n• Protects **PEOPLE** from lethal shock — far faster than a fuse!' },
+    { title: 'RCD (beyond 4PH1)', col: '#56D69B', body: '• Spots tiny **~30 mA imbalance** between live & neutral wires\n• Cuts power in **MILLISECONDS**\n• Protects **PEOPLE** from lethal shock — far faster than a fuse!' },
     { w: 724 }
   );
 

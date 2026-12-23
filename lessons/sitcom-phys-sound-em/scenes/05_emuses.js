@@ -23,14 +23,14 @@ scene('emuses', S => {
   // Left box: Radio
   E('rect', { x: -328, y: -144, width: 314, height: 226, rx: 14, fill: 'rgba(148,163,184,0.1)', stroke: '#94A3B8', 'stroke-width': 2.5 }, gRM);
   T(gRM, -171, -108, 'RADIO WAVES', { size: 22, weight: 800, anchor: 'middle', fill: '#E2E8F0' });
-  T(gRM, -171, -64, '• Radio & TV broadcasting\n• Wi-Fi & communications\n• MRI scanners', { size: 19, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB, lh: 28 });
+  T(gRM, -171, -64, '• Radio & TV broadcasting\n• Radio communications\n• MRI scanners', { size: 19, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB, lh: 28 });
   const radSafe = chip(gRM, 'Hazard: None at normal levels', { size: 16, w: 282, fill: '#14532D', stroke: '#56D69B', sw: 2, color: '#A7F3D0' });
   tr(radSafe, -171, 46);
 
   // Right box: Microwaves + animated wiggling water molecules
   E('rect', { x: 14, y: -144, width: 314, height: 226, rx: 14, fill: 'rgba(59,130,246,0.12)', stroke: '#60A5FA', 'stroke-width': 2.5 }, gRM);
   T(gRM, 171, -108, 'MICROWAVES', { size: 22, weight: 800, anchor: 'middle', fill: '#93C5FD' });
-  T(gRM, 171, -72, 'Ovens · Satellites · Mobiles', { size: 18, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB });
+  T(gRM, 171, -72, 'Ovens · Satellites · Wi-Fi', { size: 18, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB });
   // 3 tiny H2O molecules jiggling as microwaves heat them
   const h2os = [
     { g: molH2O(gRM, 11), x: 96, y: -22, ph: 0 },
@@ -129,7 +129,7 @@ scene('emuses', S => {
 
   // 6. Clean Exam Hazard Split Summary Card (matrix)
   const sMat = sci11Steps(d.fg, 'EXAM HAZARD SPLIT · NON-IONISING vs IONISING', [
-    ['RADIO', 'Broadcasting / Wi-Fi / MRI  →  **No normal hazard**'],
+    ['RADIO', 'Broadcasting / comms / MRI  →  **No normal hazard**'],
     ['MICRO · IR', 'Microwaves: **internal heating**  ·  IR: **skin burns**'],
     ['VISIBLE', 'Vision / photo / fibres  →  **Retina damage** (intense)'],
     ['UV · X · γ', '**IONISING!** Damages **DNA** → cancer / lethal'],

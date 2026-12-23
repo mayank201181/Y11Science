@@ -57,7 +57,7 @@ scene('osmosis', S => {
   // 3. Bespoke Water Potential Number Line (wp + numline)
   const gWP = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, gWP);
-  const wpHead = T(gWP, 0, -178, 'WATER POTENTIAL (Ψ, kPa) — PURE WATER = 0 kPa', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const wpHead = T(gWP, 0, -178, 'WATER POTENTIAL (Ψ AND kPa ARE BEYOND 4BI1)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Sloped number line from top-left (0 kPa) down to bottom-right (-800 kPa)
   E('line', { x1: -275, y1: -72, x2: 275, y2: 52, stroke: '#94A3B8', 'stroke-width': 6, 'stroke-linecap': 'round' }, gWP);
   const marks = [
@@ -152,7 +152,7 @@ scene('osmosis', S => {
       op(wpFlowArr, onNum ? 1 : 0.35);
       op(mythBadge, onNum ? 1 : 0);
       op(wpFoot, onNum ? 0 : 1);
-      setText(wpHead, onNum ? 'NEGATIVE NUMBERS: −400 kPa IS HIGHER THAN −800 kPa!' : 'WATER POTENTIAL (Ψ, kPa) — PURE WATER = 0 kPa');
+      setText(wpHead, onNum ? 'NEGATIVE NUMBERS: −400 kPa IS HIGHER THAN −800 kPa!' : 'WATER POTENTIAL (Ψ AND kPa ARE BEYOND 4BI1)');
     }
     if (t >= at('visking') && t <= end('rise') + 0.3) {
       const pRise = P(t, at('rise') - 0.1, 2.8, ease);

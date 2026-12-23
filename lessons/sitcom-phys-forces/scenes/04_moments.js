@@ -71,7 +71,7 @@ scene('moments', S => {
   // 4. Centre of mass & stability visual
   const gStab = G(d.fg);
   E('rect', { x: -360, y: -220, width: 720, height: 440, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, gStab);
-  T(gStab, 0, -174, 'CENTRE OF MASS & STABILITY', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gStab, 0, -174, 'STABILITY (beyond 4PH1)', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left: Wide base, low CoM (stable)
   E('rect', { x: -332, y: -136, width: 318, height: 294, rx: 16, fill: 'rgba(20,83,45,0.28)', stroke: '#56D69B', 'stroke-width': 3 }, gStab);
   T(gStab, -173, -100, '✓ VERY STABLE', { size: 21, weight: 800, anchor: 'middle', fill: '#56D69B' });
@@ -93,14 +93,14 @@ scene('moments', S => {
   E('circle', { cx: 0, cy: -94, r: 9, fill: '#FFE45C' }, tBlk);
   T(tBlk, 0, -68, 'High\nCoM', { size: 14, weight: 800, anchor: 'middle', fill: '#FFE45C', lh: 16 });
   T(gStab, 173, 132, 'Narrow base + high CoM\nWeight line OUTSIDE base!', { size: 17, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB, lh: 21 });
-  T(gStab, 0, 194, '**Centre of mass** = single point where whole weight effectively acts.', { size: 20, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
+  T(gStab, 0, 194, '**Centre of gravity** (= centre of mass, IN 4PH1): where weight acts.', { size: 20, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
 
   // 5. Solid pressure p = F / A
   const gSolP = G(d.fg);
   const eqSol = chip(gSolP, 'PRESSURE  p = F ÷ A   ·   1 Pa = 1 N/m²  (use m²!)', { size: 21, fill: '#0F2433', stroke: SCI11.gold, sw: 3, color: '#FFE45C' });
   tr(eqSol, 0, -172);
   const cmpP = sci11Compare(gSolP,
-    { title: 'HIGH PRESSURE (TINY AREA)', col: SCI11.bad, body: '• **Sharp knife** blade\n• Tiny contact area → cuts easily\n• Check: **60 N ÷ 0.02 m² = 3,000 Pa**' },
+    { title: 'HIGH PRESSURE (TINY AREA)', col: SCI11.bad, body: '• **Sharp knife** blade\n• Tiny contact area → cuts easily\n• Check: **60 N ÷ 0.00002 m² = 3,000,000 Pa**' },
     { title: 'LOW PRESSURE (WIDE AREA)', col: SCI11.good, body: '• **Snowshoes** spread weight\n• Large contact area → low pressure\n• Prevents sinking into snow!' },
     { w: 720 });
   tr(cmpP, 0, 22);
@@ -129,7 +129,7 @@ scene('moments', S => {
   T(gFluP, -186, 146, 'Acts EQUALLY in all directions!', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B' });
   // Worked calculation card on right
   const fluidCard = sci11Card(gFluP,
-    '**WORKED EXAMPLE:**\n• ρ = **1,000 kg/m³** (water)\n• g = **10 N/kg**,  h = **5 m**\n• p = 1,000 × 10 × 5\n  = **50,000 Pa (50 kPa)**\n• Transmits unchanged → **hydraulics**!',
+    '**WORKED EXAMPLE:**\n• ρ = **1,000 kg/m³** (water)\n• g = **10 N/kg**,  h = **5 m**\n• p = 1,000 × 10 × 5\n  = **50,000 Pa (50 kPa)**\n• **Hydraulics**: beyond 4PH1',
     { w: 356, size: 21, stroke: SCI11.gold, boldFill: '#FFE45C' });
   tr(fluidCard, 152, 16);
 

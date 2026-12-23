@@ -20,13 +20,13 @@
       title: 'Water tests, purity & domestic treatment',
       words: [
         ['Anhydrous CuSO₄', 'white powder without water that turns blue when water is added'],
-        ['Cobalt(II) chloride paper', 'dry blue indicator paper that turns pink in the presence of water'],
+        ['Cobalt(II) chloride paper', 'dry blue indicator paper that turns pink in the presence of water (beyond 4CH1)'],
         ['Purity test', 'pure water melts at exactly 0 °C and boils at exactly 100 °C'],
         ['Filtration', 'passing water through sand and gravel removes suspended solids, not bacteria'],
-        ['Chlorination', 'adding a controlled chlorine dose kills harmful bacteria to make potable water']
+        ['Chlorination', 'adding a controlled chlorine dose kills harmful bacteria to make potable water (beyond 4CH1)']
       ],
       qs: [
-        { q: 'What colour change occurs when water is added to dry cobalt(II) chloride paper?', o: ['White to blue', 'Pink to blue', 'Blue to pink', 'Blue to white'], a: 2, e: 'Dry cobalt(II) chloride paper is blue and turns pink with water.' },
+        { q: 'What colour change occurs when water is added to dry cobalt(II) chloride paper?', o: ['White to blue', 'Pink to blue', 'Blue to pink', 'Blue to white'], a: 2, e: 'Dry cobalt(II) chloride paper is blue and turns pink with water. (Extra: 4CH1 uses anhydrous CuSO₄.)' },
         { q: 'A clear liquid turns anhydrous CuSO₄ blue and boils at 102 °C at 1 atm. What can you conclude?', o: ['It is chemically pure water', 'It contains water but has dissolved impurities', 'It contains no water at all', 'Filtering it will lower the boiling point to 100 °C'], a: 1, e: 'Blue CuSO₄ confirms water is present; boiling above 100 °C proves dissolved solutes are present.' }
       ]
     },
@@ -37,7 +37,7 @@
         ['Nitrogen triple bond', 'strong N≡N bond makes N₂ unreactive at room temperature'],
         ['Copper-syringe practical', 'heated excess copper removes only oxygen: 2Cu + O₂ → 2CuO'],
         ['Cool before reading', 'hot gas expands, so reading early gives a smaller apparent % O₂'],
-        ['CO₂ fire extinguishers', 'CO₂ is denser than air and non-flammable, smothering oxygen']
+        ['CO₂ fire extinguishers', 'CO₂ is denser than air and non-flammable, smothering oxygen (beyond 4CH1)']
       ],
       qs: [
         { q: 'Approximately what percentage of clean dry air is carbon dioxide?', o: ['4%', '0.4%', '0.04%', '1%'], a: 2, e: 'Carbon dioxide makes up about 0.04% of clean dry air.' },
@@ -51,11 +51,11 @@
         ['Carbon monoxide (CO)', 'binds strongly to haemoglobin forming carboxyhaemoglobin, reducing blood oxygen transport'],
         ['Sulfur dioxide (SO₂)', 'from sulfur impurities in fossil fuels; causes acid rain and lung damage'],
         ['Oxides of nitrogen (NOₓ)', 'air N₂ and O₂ react in hot engines; causes acid rain and smog'],
-        ['Catalytic converter', 'Pt/Rh catalyst converts toxic exhaust gases: 2CO + 2NO → 2CO₂ + N₂'],
+        ['Catalytic converter', 'Pt/Rh catalyst converts toxic exhaust gases: 2CO + 2NO → 2CO₂ + N₂ (beyond 4CH1)'],
         ['Acid rain', 'rain below pH 5.6; forms H₂SO₄ or HNO₃, killing fish and dissolving limestone']
       ],
       qs: [
-        { q: 'Which balanced equation occurs inside a car catalytic converter?', o: ['N₂ + O₂ → 2NO', '2CO + 2NO → 2CO₂ + N₂', 'S + O₂ → SO₂', 'CaO + SO₂ → CaSO₃'], a: 1, e: 'Catalytic converters convert toxic CO and NO into harmless CO₂ and N₂.' },
+        { q: 'Which balanced equation occurs inside a car catalytic converter?', o: ['N₂ + O₂ → 2NO', '2CO + 2NO → 2CO₂ + N₂', 'S + O₂ → SO₂', 'CaO + SO₂ → CaSO₃'], a: 1, e: 'Catalytic converters convert toxic CO and NO into less harmful CO₂ and N₂. (Beyond 4CH1.)' },
         { q: 'A city bans petrol and diesel cars but keeps coal-fired power stations. Which acid-rain gas stays high?', o: ['Carbon monoxide', 'Oxides of nitrogen', 'Sulfur dioxide', 'Argon'], a: 2, e: 'Coal contains sulfur impurities, which still burn to form SO₂ and sulfuric acid rain.' }
       ]
     },
@@ -65,7 +65,7 @@
         ['Greenhouse gases', 'CO₂ and CH₄ absorb and re-radiate outgoing long-wavelength infrared radiation'],
         ['Natural greenhouse effect', 'keeps Earth habitable at +15 °C instead of −18 °C'],
         ['Deforestation', 'adds CO₂ when trees burn and removes photosynthesis carbon sinks'],
-        ['Carbon cycle', 'photosynthesis and oceans remove CO₂; respiration, combustion and decomposition add it'],
+        ['Carbon cycle', 'photosynthesis and oceans remove CO₂; respiration, combustion and decomposition add it (4BI1, not 4CH1)'],
         ['Carbon capture and storage', 'trapping CO₂ from power stations and storing it underground']
       ],
       qs: [
@@ -77,14 +77,14 @@
       title: 'Eutrophication & rusting prevention',
       words: [
         ['Leaching', 'rainwater dissolving and washing excess nitrates and phosphates into waterways'],
-        ['Eutrophication', 'algal blooms block light, plants die, and decomposing bacteria deplete dissolved oxygen'],
+        ['Eutrophication', 'algal blooms block light, plants die, and decomposing bacteria deplete dissolved oxygen (4BI1, not 4CH1)'],
         ['Rusting', 'oxidation of iron needing both water and oxygen to form hydrated iron(III) oxide'],
         ['Barrier methods', 'paint, oil, plastic or tin block water and oxygen but fail if scratched'],
         ['Sacrificial protection', 'a more reactive metal like zinc or magnesium corrodes instead of iron'],
         ['Galvanising', 'coating steel with zinc gives both barrier and sacrificial protection']
       ],
       qs: [
-        { q: 'In eutrophication, what is the immediate cause of fish dying?', o: ['Direct poisoning by nitrate ions', 'Depletion of dissolved oxygen by aerobic decomposing bacteria', 'Acidification from chlorine gas', 'Excess sunlight heating the pond'], a: 1, e: 'Aerobic bacteria decomposing dead plants consume dissolved oxygen, so fish suffocate.' },
+        { q: 'In eutrophication, what is the immediate cause of fish dying?', o: ['Direct poisoning by nitrate ions', 'Depletion of dissolved oxygen by aerobic decomposing bacteria', 'Acidification from chlorine gas', 'Excess sunlight heating the pond'], a: 1, e: 'Aerobic bacteria decomposing dead plants consume dissolved oxygen, so fish suffocate. (4BI1, not 4CH1.)' },
         { q: 'Why does galvanised steel stay rust-free even when scratched, unlike tin-plated steel?', o: ['Zinc is more reactive than iron, so it sacrifices itself', 'Zinc is less reactive than iron', 'Tin dissolves in oil', 'Zinc turns into stainless steel when wet'], a: 0, e: 'Zinc is more reactive than iron and oxidises in preference to it; tin is less reactive.' }
       ]
     }

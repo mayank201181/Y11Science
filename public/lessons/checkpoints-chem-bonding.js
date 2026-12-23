@@ -158,7 +158,7 @@
               ],
               [
                   "Graphite",
-                  "Giant hexagonal layers; 3 bonds per carbon, 1 delocalised electron, soft conductor"
+                  "Giant hexagonal layers; each carbon bonded to 3 others, 1 delocalised electron, soft conductor"
               ],
               [
                   "Buckminsterfullerene (C₆₀)",
@@ -211,7 +211,7 @@
               ],
               [
                   "Alloy",
-                  "Mixture with different-sized atoms distorting regular metal layers so they jam"
+                  "Mixture of a metal with other elements; their different-sized atoms distort the layers so they jam"
               ]
           ],
           "qs": [
@@ -248,7 +248,7 @@
               ],
               [
                   "Simple molecular fingerprint",
-                  "Low melting point; never conducts electricity in any state"
+                  "Low melting point; does not usually conduct electricity"
               ],
               [
                   "Giant covalent fingerprint",

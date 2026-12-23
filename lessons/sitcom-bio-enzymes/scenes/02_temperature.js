@@ -77,7 +77,7 @@ scene('temperature', S => {
 
   // Phase callout pills overlaid cleanly below graph
   const pRise = chip(gTemp, 'KE ↑ → More frequent successful collisions!', { size: 18, fill: '#0C4A6E', stroke: '#38BDF8', sw: 2.5, color: '#FFFFFF' }); tr(pRise, 25, 218);
-  const pOpt = chip(gTemp, 'Human ~37 °C  ·  Thermophilic bacteria > 70 °C!', { size: 18, fill: '#451A03', stroke: '#F5B731', sw: 2.5, color: '#FFE45C' }); tr(pOpt, 25, 218);
+  const pOpt = chip(gTemp, 'Human ~37 °C  ·  Some hot-spring bacteria > 70 °C!', { size: 18, fill: '#451A03', stroke: '#F5B731', sw: 2.5, color: '#FFE45C' }); tr(pOpt, 25, 218);
   const pDen = chip(gTemp, 'Bonds break → Active site changes → DENATURED!', { size: 18, fill: '#7F1D1D', stroke: '#FF6B6B', sw: 2.5, color: '#FFFFFF' }); tr(pDen, 25, 218);
 
   const stmpKill = sci11Stamp(d.fg, 'DENATURED · NEVER KILLED!', '#EF4444');
@@ -91,7 +91,7 @@ scene('temperature', S => {
   // 4. Q10 definition card
   const cQ10 = sci11Card(d.fg,
     '**Q₁₀ = Rate at (T + 10 °C)  ÷  Rate at T**\n• Measures how fast rate increases per **10 °C** temperature rise.\n• For many enzymes below optimum: **Q₁₀ ≈ 2** (rate roughly **doubles** every 10 °C!).',
-    { w: 720, size: 26, tab: 'Q₁₀ RULE', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
+    { w: 720, size: 26, tab: 'Q₁₀ · BEYOND 4BI1', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   // 5. Q10 worked calculation (6 units at 20 C -> 12 at 30 C -> 24 at 40 C)
   const sQ10 = sci11Steps(d.fg, 'WORKED EXAMPLE: Q₁₀ = 2 (TWO 10 °C STEPS)', [

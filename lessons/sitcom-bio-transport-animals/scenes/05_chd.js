@@ -79,7 +79,7 @@ scene('chd', S => {
 
   // Right: Treatment (Stent + Coronary Bypass diagrams)
   E('rect', { x: -24, y: -164, width: 354, height: 356, rx: 16, fill: 'rgba(12,74,110,0.38)', stroke: '#38BDF8', 'stroke-width': 3 }, trPanel);
-  T(trPanel, 153, -132, 'TREATMENT (ALREADY NARROWED)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
+  T(trPanel, 153, -132, 'TREATMENT (beyond 4BI1)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
 
   // Stent mini-diagram
   E('rect', { x: -4, y: -108, width: 314, height: 112, rx: 12, fill: 'rgba(15,23,42,0.9)', stroke: '#FFE45C', 'stroke-width': 2.2 }, trPanel);
@@ -109,7 +109,7 @@ scene('chd', S => {
   // Top Band: Exercise Reflex Chain ('exercise')
   const gEx = G(exPanel);
   E('rect', { x: -332, y: -178, width: 664, height: 134, rx: 14, fill: 'rgba(20,83,45,0.34)', stroke: '#56D69B', 'stroke-width': 2.8 }, gEx);
-  T(gEx, 0, -152, 'WHY HEART RATE RISES DURING EXERCISE (FULL-MARK CHAIN)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(gEx, 0, -152, 'WHY HEART RATE RISES DURING EXERCISE (SAN: beyond 4BI1)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
   const chain = [
     ['Muscles\n↑ CO₂ (↓ pH)', -262],
     ['Chemo-\nreceptors', -132],
@@ -127,7 +127,7 @@ scene('chd', S => {
   // Middle Row: Formula & Adult Rest Calculation ('co1')
   const gCo1 = G(exPanel);
   E('rect', { x: -332, y: -30, width: 664, height: 100, rx: 14, fill: 'rgba(12,74,110,0.42)', stroke: '#38BDF8', 'stroke-width': 2.8 }, gCo1);
-  T(gCo1, -314, -4, '1. CARDIAC OUTPUT  =  Heart Rate (HR)  ×  Stroke Volume (SV)', { size: 16.5, weight: 800, fill: '#7DD3FC' });
+  T(gCo1, -314, -4, '1. CARDIAC OUTPUT (beyond 4BI1) = Heart Rate × Stroke Volume', { size: 16.5, weight: 800, fill: '#7DD3FC' });
   T(gCo1, -314, 24, 'Adult rest:  70 beats/min × 70 cm³  =  **4,900 cm³/min**', { size: 16.5, weight: 700, fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });
   T(gCo1, -314, 52, 'Convert to dm³ (÷ 1,000):  4,900 ÷ 1,000  =  **4.9 dm³ per minute**', { size: 17, weight: 800, fill: '#E0F2FE', boldFill: '#56D69B', font: FB });
 
@@ -180,9 +180,9 @@ scene('chd', S => {
       op(gEx, sEx ? 1 : 0.45);
       op(gCo1, sC1 ? 1 : (sEx ? 0.25 : 0.55));
       op(gCo2, sC2 ? 1 : 0.25);
-      if (sEx) setText(exFoot, 'Mention CO₂, chemoreceptors, medulla, SAN AND adrenaline for full exam marks!');
+      if (sEx) setText(exFoot, '4BI1 needs: more O₂ & glucose to muscles, CO₂ removed faster, and adrenaline!');
       else if (sC1) setText(exFoot, 'Always convert cm³ to dm³ by dividing by 1,000 — and include units (dm³/min)!');
-      else setText(exFoot, 'Always explain athlete low resting HR via higher stroke volume & cardiac hypertrophy!');
+      else setText(exFoot, 'Athlete’s low resting HR = more blood pumped per beat (terms beyond 4BI1)');
     }
   };
 });

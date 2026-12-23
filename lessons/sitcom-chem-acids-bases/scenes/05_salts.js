@@ -77,7 +77,7 @@ scene('salts', S => {
   // 4. SHOWPIECE Route 2: Titration Burette Rig ('route2')
   const r2Panel = G(d.fg);
   E('rect', { x: -358, y: -228, width: 716, height: 456, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#EC4899', 'stroke-width': 4 }, r2Panel);
-  T(r2Panel, 0, -184, 'ROUTE 2: TITRATION (SOLUBLE SNAP SALTS)', { size: 22, weight: 800, anchor: 'middle', fill: '#F472B6' });
+  T(r2Panel, 0, -184, 'ROUTE 2: TITRATION (Na⁺, K⁺, NH₄⁺ SALTS)', { size: 22, weight: 800, anchor: 'middle', fill: '#F472B6' });
   T(r2Panel, 0, -150, 'Soluble alkali + acid  ·  NaOH + HCl → NaCl + H₂O   or   KOH + HNO₃ → KNO₃ + H₂O', { size: 16.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   // Left: Animated Burette + Conical Flask snapping pink -> colourless!
@@ -137,7 +137,7 @@ scene('salts', S => {
   T(r3Panel, 0, 80, 'AgNO₃(aq) + NaCl(aq) → **AgCl(s)** + NaNO₃(aq)   (white)', { size: 18, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });
   T(r3Panel, 0, 116, 'Pb(NO₃)₂(aq) + 2KI(aq) → **PbI₂(s)** + 2KNO₃(aq)   (bright yellow!)', { size: 18, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FACC15', font: FB });
 
-  const r3Foot = chip(r3Panel, 'MIX → FILTER → WASH WITH DISTILLED WATER → DRY!', { size: 18.5, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFFFFF' });
+  const r3Foot = chip(r3Panel, 'FILTER → WASH (DISTILLED WATER) → DRY (WARM OVEN)!', { size: 18.5, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFFFFF' });
   tr(r3Foot, 0, 180);
 
   // 7. Hydrated vs Anhydrous CuSO4·5H2O Panel ('hydrate')

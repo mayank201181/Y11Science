@@ -1642,8 +1642,8 @@
       fillStrokeRR(ctx, 28, 78, 350, 224, 14, "#131d3b", "#34d399", 2);
       ctx.fillStyle = "#34d399"; ctx.font = "900 13.5px Inter, sans-serif"; ctx.fillText("SANKEY EFFICIENCY (Width ∝ Joules)", 46, 104);
       fillStrokeRR(ctx, 56, 142, 130, 64, 4, "#38bdf8", null, 0); // 100 J in
-      fillStrokeRR(ctx, 182, 142, 152, 42, 4, "#34d399", null, 0); // 75 J useful
-      fillStrokeRR(ctx, 182, 184, 32, 86, 4, "#fb7185", null, 0);  // 25 J thermal dissipated
+      fillStrokeRR(ctx, 182, 142, 152, 48, 4, "#34d399", null, 0); // 75 J useful: 48/64 of the input's width
+      fillStrokeRR(ctx, 182, 190, 16, 80, 4, "#fb7185", null, 0);  // 25 J thermal dissipated: 16/64
       ctx.fillStyle = "#090d16"; ctx.font = "900 12px Inter, sans-serif"; ctx.fillText("100 J In", 74, 178); ctx.fillText("75 J Useful", 208, 168);
       ctx.fillStyle = "#fda4af"; ctx.fillText("25 J Dissipated (Heat)", 224, 248);
 
@@ -1808,7 +1808,7 @@
       [
         "👍 ThuMb     = Motion / Force",
         "👆 First     = Field (North → South)",
-        "🖕 seCond    = Current (+ to −)",
+        "✌️ seCond    = Current (+ to −)",
         "🔄 Split-Ring Commutator flips current",
         "   every 180° half-turn → continuous spin!"
       ].forEach(function(r, i) {

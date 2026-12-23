@@ -41,7 +41,7 @@ scene('suvat', S => {
     ['NO s', '**v = u + at**'],
     ['NO a', '**s = ½(u + v) × t**  (average velocity × time)'],
     ['NO t', '**v² = u² + 2as**  (Edexcel: speed² form!)'],
-    ['NO v', '**s = ut + ½at²**'],
+    ['NO v', '**s = ut + ½at²**  (beyond 4PH1)'],
   ], { w: 730, stroke: SCI11.accent });
 
   // 3. Worked Example 1 (8 -> 20 m/s over 56 m -> a = 3.0 m/s²)
@@ -85,7 +85,7 @@ scene('suvat', S => {
   ];
 
   // 5. Worked Example 3 (Train from rest: s = ut + ½at² = 400 m)
-  const sTrain = sci11Steps(d.fg, 'WORKED EXAMPLE 3: FIND DISTANCE (s = ut + ½at²)', [
+  const sTrain = sci11Steps(d.fg, 'EXAMPLE 3 (beyond 4PH1): USING s = ut + ½at²', [
     ['GIVEN', 'u = **0 m/s**, a = **0.5 m/s²**, t = **40 s**'],
     ['SUBST', 's = 0 + ½ × 0.5 × **40²**  (square t!)'],
     ['EVAL', 's = 0.25 × **1,600** = **400 m**'],

@@ -13,7 +13,7 @@ scene('displace', S => {
 
   // 1. Displacement rule intro ('rule')
   const cRule = sci11Card(d.fg,
-    '**HALOGEN DISPLACEMENT RULE**\n• A **more reactive halogen** pushes out (displaces) a **less reactive halide ion** from aqueous salt solution\n• Reactivity order:  **F₂ (hazardous)  >  Cl₂  >  Br₂  >  I₂**\n• Less reactive halogen? → **NO REACTION!**',
+    '**HALOGEN DISPLACEMENT RULE**\n• A **more reactive halogen** pushes out (displaces) a **less reactive halogen** from a solution of its salt\n• Reactivity order:  **F₂ (hazardous)  >  Cl₂  >  Br₂  >  I₂**\n• Less reactive halogen? → **NO REACTION!**',
     { w: 710, size: 23.5, tab: 'THE MUGGER RULE', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 1: 3x3 Displacement Matrix ('matrix1', 'matrix2')

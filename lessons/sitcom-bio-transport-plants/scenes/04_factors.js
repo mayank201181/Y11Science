@@ -66,7 +66,7 @@ scene('factors', S => {
   // 3. SHOWPIECE 4B: Desert Xerophyte Adaptations ('xero1'..'xero2')
   const xeroPanel = G(d.fg);
   E('rect', { x: -355, y: -232, width: 710, height: 464, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, xeroPanel);
-  T(xeroPanel, 0, -190, 'DESERT XEROPHYTES — CUTTING WATER LOSS', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(xeroPanel, 0, -190, 'DESERT XEROPHYTES (beyond 4BI1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left: Sunken stoma pit & waxy cuticle cross-section + mini cactus
   const gPit = G(xeroPanel);

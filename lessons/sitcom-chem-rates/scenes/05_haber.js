@@ -18,7 +18,7 @@ scene('haber', S => {
   // 2. SHOWPIECE: Haber Process Reactor & 4 mol → 2 mol Counter ('habereq'..'recycle')
   const hPanel = G(d.fg);
   E('rect', { x: -358, y: -244, width: 716, height: 488, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, hPanel);
-  const hTitle = T(hPanel, 0, -200, 'HABER PROCESS: AMMONIA & 4 → 2 GAS COUNTER', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const hTitle = T(hPanel, 0, -200, 'HABER PROCESS (EXTRA) · 4 → 2 GAS RULE (IN 4CH1)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Equation + persistent 4 mol -> 2 mol Gas Counter bar
   E('rect', { x: -332, y: -176, width: 664, height: 74, rx: 14, fill: 'rgba(15,23,42,0.92)', stroke: '#38BDF8', 'stroke-width': 3 }, hPanel);
   T(hPanel, 0, -144, 'N₂(g)  +  3H₂(g)   ⇌   2NH₃(g)      ΔH = −92 kJ/mol (EXO)', { size: 20, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
@@ -41,9 +41,9 @@ scene('haber', S => {
   const gTemp = G(hPanel);
   T(gTemp, 0, -66, 'EQUILIBRIUM NH₃ YIELD AT 200 atm (EXOTHERMIC FORWARD)', { size: 17, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   [
-    [-216, '350 °C', '38%', 'Too SLOW!', '#38BDF8', 88],
-    [0, '450 °C ✓', '19%', 'COMPROMISE!', '#56D69B', 50],
-    [216, '550 °C', '10%', 'Yield too low!', '#FF6B6B', 30],
+    [-216, '350 °C', '51%', 'Too SLOW!', '#38BDF8', 88],
+    [0, '450 °C ✓', '27%', 'COMPROMISE!', '#56D69B', 47],
+    [216, '550 °C', '13%', 'Yield too low!', '#FF6B6B', 22],
   ].forEach(([cx, deg, pct, note, col, bh]) => {
     E('rect', { x: cx - 78, y: 78 - bh, width: 156, height: bh, rx: 10, fill: col, opacity: 0.85, stroke: '#FFFFFF', 'stroke-width': 2.5 }, gTemp);
     T(gTemp, cx, 70 - bh, pct, { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
@@ -101,7 +101,7 @@ scene('haber', S => {
   // 3. Contact Process panel ('contact')
   const ctPanel = G(d.fg);
   E('rect', { x: -355, y: -222, width: 710, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, ctPanel);
-  T(ctPanel, 0, -178, 'CONTACT PROCESS (SULFURIC ACID) — SPOT THE DIFFERENCE!', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ctPanel, 0, -178, 'CONTACT PROCESS (EXTRA TO 4CH1) — SPOT THE DIFFERENCE!', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -324, y: -148, width: 648, height: 58, rx: 12, fill: 'rgba(15,23,42,0.92)', stroke: '#C084FC', 'stroke-width': 3 }, ctPanel);
   T(ctPanel, 0, -112, '2SO₂(g) + O₂(g)  ⇌  2SO₃(g)    ΔH = −196 kJ/mol  (3 → 2 mol gas)', { size: 18, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   const ctRows = [
@@ -143,13 +143,13 @@ scene('haber', S => {
       op(gCat, m === 3 ? 1 : 0);
       op(gRec, m === 4 ? 1 : 0);
       if (m === 0) {
-        setText(hTitle, 'HABER PROCESS: AMMONIA & 4 → 2 GAS COUNTER');
+        setText(hTitle, 'HABER PROCESS (EXTRA) · 4 → 2 GAS RULE (IN 4CH1)');
         setText(hFoot1, 'Haber conditions: ~450 °C  ·  ~200 atm  ·  Iron catalyst!');
         setText(hFoot2, 'N₂ from liquid air · H₂ from natural gas (methane) via steam reforming!');
       } else if (m === 1) {
         setText(hTitle, 'TEMPERATURE COMPROMISE (~450 °C): YIELD vs RATE');
         setText(hFoot1, 'Low T raises yield (exothermic) but slows rate — 450 °C is the COMPROMISE!');
-        setText(hFoot2, 'Single-pass yield ~15–25% (19% at 450 °C & 200 atm) at an economic rate!');
+        setText(hFoot2, '27% at equilibrium (450 °C, 200 atm); ~15–25% per pass at an economic rate!');
       } else if (m === 2) {
         setText(hTitle, 'PRESSURE COMPROMISE (~200 atm): 4 → 2 GAS MOLES');
         setText(hFoot1, 'Higher pressure increases BOTH rate (frequency) AND yield (4 → 2 gas moles)!');

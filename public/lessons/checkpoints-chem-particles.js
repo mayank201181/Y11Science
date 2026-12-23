@@ -68,7 +68,7 @@
               ],
               [
                   "Compressibility",
-                  "Reducing volume under pressure, possible in gases due to empty space"
+                  "How easily pressure can reduce the volume of a substance: high in gases, which are mostly empty space"
               ]
           ],
           "qs": [

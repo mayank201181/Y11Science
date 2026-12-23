@@ -101,7 +101,7 @@
           "words": [
               [
                   "Molten PbBr₂ products",
-                  "Silvery liquid lead at cathode; orange-brown Br₂ vapour at anode"
+                  "Silvery liquid lead at cathode; brown Br₂ vapour at anode"
               ],
               [
                   "Diatomic halogen rule",
@@ -109,7 +109,7 @@
               ],
               [
                   "Cryolite (Na₃AlF₆)",
-                  "Molten solvent lowering Al₂O₃ temperature from ~2050 °C to ~950 °C"
+                  "Molten solvent lowering Al₂O₃ temperature from ~2050 °C to ~950 °C (beyond 4CH1)"
               ],
               [
                   "Aluminium half-equations",
@@ -122,7 +122,7 @@
           ],
           "qs": [
               {
-                  "q": "Why is purified aluminium oxide (Al₂O₃) dissolved in molten cryolite before electrolysis?",
+                  "q": "Beyond 4CH1: why is purified aluminium oxide (Al₂O₃) dissolved in molten cryolite before electrolysis?",
                   "o": [
                       "To stop aluminium from melting inside the tank",
                       "To prevent oxygen gas from forming at the anode",
@@ -154,11 +154,11 @@
               ],
               [
                   "Cathode rule",
-                  "Metals below H deposit; above H gives H₂ (2H⁺ + 2e⁻ → H₂)"
+                  "Metals below H deposit; well above H gives H₂ (2H⁺ + 2e⁻ → H₂)"
               ],
               [
                   "Inert anode rule",
-                  "Concentrated halide gives halogen; dilute halide or non-halide gives O₂"
+                  "A halide gives the halogen; no halide (or a very dilute one) gives O₂"
               ],
               [
                   "Chlor-alkali brine trio",
@@ -182,15 +182,15 @@
                   "e": "Na is above H so H₂ forms at cathode; concentrated Cl⁻ gives Cl₂ at anode; Na⁺ and OH⁻ remain as NaOH(aq)."
               },
               {
-                  "q": "Why does dilute NaCl(aq) give oxygen at an inert carbon anode instead of chlorine?",
+                  "q": "Beyond 4CH1: why does very dilute NaCl(aq) give oxygen at an inert anode instead of chlorine?",
                   "o": [
-                      "Dilute NaCl contains no chloride ions at all",
+                      "Very dilute NaCl contains no chloride ions at all",
                       "OH⁻ is easier to oxidise, so it is preferentially discharged when [Cl⁻] is low",
                       "Water reacts with chlorine before bubbles can escape",
                       "Sodium ions block chloride ions from moving"
                   ],
                   "a": 1,
-                  "e": "OH⁻ is easier to oxidise than Cl⁻; only crowded high-concentration Cl⁻ overwhelms it to give Cl₂."
+                  "e": "OH⁻ is easier to oxidise than Cl⁻, but it only wins when Cl⁻ is very dilute: ordinary NaCl(aq) gives Cl₂."
               }
           ]
       },
@@ -203,7 +203,7 @@
               ],
               [
                   "CuSO₄ (active copper)",
-                  "Cathode grows copper, anode dissolves (Cu → Cu²⁺ + 2e⁻); blue stays constant"
+                  "Cathode grows copper, anode dissolves (Cu → Cu²⁺ + 2e⁻); blue stays constant (beyond 4CH1)"
               ],
               [
                   "Half-equation rules",
@@ -211,7 +211,7 @@
               ],
               [
                   "Hydroxide oxidation",
-                  "4OH⁻ → O₂ + 2H₂O + 4e⁻ (total charge −4 both sides)"
+                  "4OH⁻ → O₂ + 2H₂O + 4e⁻ (or 2H₂O → O₂ + 4H⁺ + 4e⁻)"
               ]
           ],
           "qs": [
@@ -224,7 +224,7 @@
                       "Turns darker blue with carbon electrodes"
                   ],
                   "a": 0,
-                  "e": "Carbon removes Cu²⁺ (fades); an active copper anode dissolves (Cu → Cu²⁺ + 2e⁻), keeping [Cu²⁺] constant."
+                  "e": "Carbon removes Cu²⁺ (fades); an active copper anode dissolves (Cu → Cu²⁺ + 2e⁻), keeping [Cu²⁺] constant. (Copper electrodes are beyond 4CH1.)"
               },
               {
                   "q": "Which overall ionic equation combines 2Cu²⁺ + 4e⁻ → 2Cu and 4OH⁻ → O₂ + 2H₂O + 4e⁻?",
@@ -244,11 +244,11 @@
           "words": [
               [
                   "Electroplating setup",
-                  "Object is negative cathode; plating metal is positive anode in metal-salt electrolyte"
+                  "Object is negative cathode; plating metal is positive anode in metal-salt electrolyte (beyond 4CH1)"
               ],
               [
                   "Copper purification",
-                  "Impure Cu anode dissolves; pure Cu grows on cathode in CuSO₄(aq)"
+                  "Impure Cu anode dissolves; pure Cu grows on cathode in CuSO₄(aq) (beyond 4CH1)"
               ],
               [
                   "Anode sludge",
@@ -256,7 +256,7 @@
               ],
               [
                   "H₂–O₂ fuel cell",
-                  "Converts chemical energy directly to electricity: 2H₂ + O₂ → 2H₂O"
+                  "Converts chemical energy directly to electricity: 2H₂ + O₂ → 2H₂O (beyond 4CH1)"
               ]
           ],
           "qs": [
@@ -269,7 +269,7 @@
                       "Spoon as anode (+), carbon rod as cathode (−), AgNO₃(aq) electrolyte"
                   ],
                   "a": 1,
-                  "e": "The object to be plated is always the negative cathode, the plating metal is the anode, in its salt solution."
+                  "e": "The object to be plated is always the negative cathode, the plating metal is the anode, in its salt solution. (Beyond 4CH1.)"
               },
               {
                   "q": "Which pair states one true advantage and one true disadvantage of the hydrogen–oxygen fuel cell?",
@@ -280,7 +280,7 @@
                       "Advantage: only product is water; disadvantage: H₂ is flammable/hard to store and platinum is costly"
                   ],
                   "a": 3,
-                  "e": "Fuel cells run cleanly (~60% efficient, only H₂O produced) but need costly Pt catalysts and H₂ storage."
+                  "e": "Fuel cells run cleanly (~60% efficient, only H₂O produced) but need costly Pt catalysts and H₂ storage. (Beyond 4CH1.)"
               }
           ]
       }

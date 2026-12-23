@@ -108,7 +108,7 @@ scene('vessels', S => {
   T(ordPanel, 0, 118, 'EDEXCEL NAMED ORGAN VESSELS (4BI1 · 2.69)', { size: 16.5, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
   const nv = [
     ['LUNGS', 'Pulmonary artery / vein', -216, '#FDA4AF'],
-    ['LIVER', 'Hepatic artery + portal vein', 0, '#56D69B'],
+    ['LIVER', 'Hepatic artery / vein + portal vein', 0, '#56D69B'],
     ['KIDNEYS', 'Renal artery / vein', 216, '#FFE45C'],
   ];
   nv.forEach(([org, ves, xx, col]) => {
@@ -119,7 +119,7 @@ scene('vessels', S => {
   // 3. SHOWPIECE 3C: Animated Capillary Bed & Tissue Fluid Exchange ('tissue1'..'tissue2')
   const tfPanel = G(d.fg);
   E('rect', { x: -355, y: -242, width: 710, height: 484, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, tfPanel);
-  T(tfPanel, 0, -204, 'CAPILLARY EXCHANGE — TISSUE FLUID & LYMPH', { size: 21.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(tfPanel, 0, -204, 'TISSUE FLUID & LYMPH (extra: beyond 4BI1)', { size: 21.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Capillary tube across upper middle (y = -116..-46)
   E('rect', { x: -305, y: -116, width: 610, height: 70, rx: 16, fill: '#7F1D1D', stroke: '#FB7185', 'stroke-width': 3.5 }, tfPanel);
@@ -143,7 +143,7 @@ scene('vessels', S => {
     E('circle', { cx, cy, r: 6.5, fill: '#DDD6FE' }, gCells);
   });
   T(gCells, -42, 164, 'Body cells in tissue fluid', { size: 14, weight: 800, anchor: 'middle', fill: '#DDD6FE', font: FB });
-  T(gCells, -42, 184, 'O₂ & glucose IN · CO₂ & urea OUT', { size: 13.5, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
+  T(gCells, -42, 184, 'O₂ & glucose IN · CO₂ & waste OUT', { size: 13.5, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   // Venous osmosis return arrows IN (right) + Lymph drain
   const gRet = G(tfPanel);
@@ -212,7 +212,7 @@ scene('vessels', S => {
       });
       setText(tfFoot, s2
         ? 'Venous end: low pressure + remaining plasma proteins pull water back by osmosis'
-        : 'Tissue fluid = plasma minus blood cells and large plasma proteins!');
+        : 'Tissue fluid = plasma without its large proteins (beyond 4BI1)!');
     }
   };
 });

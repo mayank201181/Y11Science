@@ -7,7 +7,7 @@ scene('recap', S => {
   d.who('rohan'); d.who('dr_patel'); d.who('cell'); d.who('mole'); d.who('joule');
 
   const banner = sci11Card(d.fg,
-    '**SAVE YOURSELF SOME MARKS**\nFour Environmental Chemistry hooks + six Edexcel 4CH1 traps',
+    '**SAVE YOURSELF SOME MARKS**\nFour Environmental Chemistry hooks + six common traps (trap 5 is 4BI1, not 4CH1)',
     { w: 720, size: 27, stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const hk1 = sci11Card(d.fg, '**Water:** CuSO₄ white→blue, CoCl₂ blue→pink = presence · **0 °C / 100 °C** = purity', { w: 720, size: 19, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });

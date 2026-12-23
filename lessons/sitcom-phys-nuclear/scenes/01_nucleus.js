@@ -35,7 +35,7 @@ scene('nucleus', S => {
   // 2. SHOWPIECE: Animated Rutherford Gold-Foil Scattering Rig ('ruth')
   const ruthPanel = G(d.fg);
   E('rect', { x: -358, y: -232, width: 716, height: 464, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, ruthPanel);
-  T(ruthPanel, 0, -190, 'GEIGER–MARSDEN (RUTHERFORD) GOLD-FOIL SCATTERING', { size: 20, weight: 800, anchor: 'middle', fill: '#2DD4BF' });
+  T(ruthPanel, 0, -190, 'RUTHERFORD GOLD-FOIL SCATTERING (BEYOND 4PH1)', { size: 20, weight: 800, anchor: 'middle', fill: '#2DD4BF' });
 
   // Rotating zinc-sulfide detector arc
   E('path', { d: 'M-150,-116 A168,148 0 1,1 -150,116', fill: 'none', stroke: '#34D399', 'stroke-width': 7, 'stroke-dasharray': '12 7', opacity: 0.75 }, ruthPanel);

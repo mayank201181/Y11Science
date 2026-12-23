@@ -195,7 +195,7 @@ scene('thermal', S => {
   const loftBox = G(flaskPanel);
   E('rect', { x: -332, y: 120, width: 664, height: 92, rx: 14, fill: 'rgba(20,83,45,0.52)', stroke: '#56D69B', 'stroke-width': 3 }, loftBox);
   T(loftBox, 0, 150, 'LOFT INSULATION HOOK (EDEXCEL 4.6–4.10):', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(loftBox, 0, 180, 'Fibreglass traps air (stops conduction & convection) · Shiny foil reflects IR!', { size: 15, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
+  T(loftBox, 0, 180, 'Fibreglass traps air (cuts conduction & convection) · Shiny foil reflects IR!', { size: 15, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   d.shot(0, { set: 'stage', cast: { mole: { x: 205, y: 475, s: 0.96, mood: 'happy' } } })
     .shot(at('conv') - 0.05, { set: 'stage', cast: { joule: { x: 205, y: 470, s: 0.96, mood: 'happy' } } })

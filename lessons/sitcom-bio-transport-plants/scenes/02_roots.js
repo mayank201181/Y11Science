@@ -121,7 +121,7 @@ scene('roots', S => {
   const o2Chip = chip(gFlood, '✗  NO OXYGEN (ANAEROBIC)', { size: 16, fill: '#7F1D1D', stroke: '#FF6B6B', sw: 2 }); tr(o2Chip, -170, -68);
   T(gFlood, -170, -24, '↓ Aerobic respiration\n↓ **ATP** production', { size: 18, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
   arrow(gFlood, -170, 26, -170, 62, { color: '#FB7185', width: 4, head: 10 });
-  T(gFlood, -170, 92, '**Active transport of ions**\n**STALLS!**', { size: 18, weight: 800, anchor: 'middle', fill: '#FCA5A5', boldFill: '#FFE45C', font: FB });
+  T(gFlood, -170, 92, '**Active transport of ions**\n**SLOWS!**', { size: 18, weight: 800, anchor: 'middle', fill: '#FCA5A5', boldFill: '#FFE45C', font: FB });
   T(gFlood, -170, 152, 'Yellow mineral-deficient leaves', { size: 16, weight: 700, anchor: 'middle', fill: '#FDE047', font: FB });
 
   // Right: Excess Fertiliser / Salty Soil
@@ -172,7 +172,7 @@ scene('roots', S => {
       attr(ionDot, 'cy', 52);
       op(ionDot, Math.sin(ip * Math.PI));
       if (sOsm) setText(pathFoot, 'OSMOSIS: water enters down water potential gradient (NEVER "diffusion"!)');
-      else if (sCor) setText(pathFoot, 'Casparian strip (suberin) blocks apoplast → forces water into endodermal cells');
+      else if (sCor) setText(pathFoot, 'Beyond 4BI1: Casparian strip blocks apoplast → water enters endodermal cells');
       else setText(pathFoot, 'ACTIVE TRANSPORT: carrier proteins + ATP pump mineral ions AGAINST gradient!');
     }
     if (t >= at('flood') && t <= end('salty') + 0.3) {

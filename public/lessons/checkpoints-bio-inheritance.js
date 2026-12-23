@@ -15,7 +15,7 @@
               ],
               [
                   "Mutation",
-                  "Random change in DNA base sequence, never caused intentionally by organisms"
+                  "Rare, random change in genetic material that can be inherited; never chosen by the organism"
               ],
               [
                   "Sex determination",
@@ -105,11 +105,11 @@
               ],
               [
                   "Meiosis",
-                  "Two reduction divisions producing four genetically different haploid gametes"
+                  "Two divisions that halve the chromosome number, giving four genetically different haploid gametes"
               ],
               [
                   "Gamete",
-                  "Haploid sex cell (sperm, egg, or pollen) containing 23 chromosomes in humans"
+                  "Haploid sex cell (sperm, egg, or the male nucleus in pollen); 23 chromosomes in humans"
               ],
               [
                   "Fertilisation",
@@ -203,7 +203,7 @@
               ],
               [
                   "X-linked recessive",
-                  "Gene carried on the X chromosome; males (XY) cannot be carriers"
+                  "Gene carried on the X chromosome; males (XY) cannot be carriers (beyond 4BI1)"
               ],
               [
                   "Carrier",
@@ -224,10 +224,10 @@
                       "It must be carried only on the Y chromosome"
                   ],
                   "a": 1,
-                  "e": "Unaffected parents can only hide and pass on an affected allele if the condition is recessive."
+                  "e": "Unaffected parents can only hide and pass on the allele if it is recessive. Both are then carriers (except in X-linked traits, where the father is not)."
               },
               {
-                  "q": "A carrier female for X-linked haemophilia (XᴴXʰ) and an unaffected male (XᴴY) have a son. What is the chance the son has haemophilia?",
+                  "q": "Beyond 4BI1: a carrier female for X-linked haemophilia (XᴴXʰ) and an unaffected male (XᴴY) have a son. What is the chance the son has haemophilia?",
                   "o": [
                       "0%",
                       "25%",
@@ -244,11 +244,11 @@
           "words": [
               [
                   "Continuous variation",
-                  "Smooth range like height controlled by many genes and environment"
+                  "Smooth range, like height: many genes and environment (name beyond 4BI1)"
               ],
               [
                   "Discontinuous variation",
-                  "Distinct categories like ABO blood group controlled by few genes"
+                  "Distinct categories, like ABO blood group: few genes (name beyond 4BI1)"
               ],
               [
                   "Natural selection",

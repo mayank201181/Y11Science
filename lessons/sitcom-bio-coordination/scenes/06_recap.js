@@ -18,7 +18,7 @@ scene('recap', S => {
   const TRAPS = [
     ['t1', 'TRAP 1', '✗  Saying electricity "jumps" across a synapse\n✓  Electrical along neurones · **Chemical neurotransmitters diffuse** across the cleft!'],
     ['t2', 'TRAP 2', '✗  Claiming suspensory ligaments "contract" or flipping near and far\n✓  Ligaments are cables · Near = **ciliary contract**, ligaments **slacken**, lens **fat**!'],
-    ['t3', 'TRAP 3', '✗  Mixing up glycogen & glucagon, or saying insulin "destroys" glucose\n✓  **Insulin** stores glucose as **glycogen** · **Glucagon** breaks glycogen → glucose!'],
+    ['t3', 'TRAP 3', '✗  Mixing up glycogen & glucagon (extra), or saying insulin "destroys" glucose\n✓  **Insulin** stores glucose as **glycogen** · **Glucagon** breaks glycogen → glucose!'],
     ['t4', 'TRAP 4', '✗  Claiming blood vessels "move closer to skin" when overheating\n✓  Capillaries stay fixed · **Arterioles widen (vasodilation)** for more surface flow!'],
     ['t5', 'TRAP 5', '✗  Saying kidneys make ADH, ADH hits PCT, or faeces = excretion\n✓  **Pituitary** ADH → **collecting duct** · **PCT** 100% glucose · Faeces = **egestion**!'],
     ['t6', 'TRAP 6', '✗  Saying light destroys auxin, bends by mitosis, or promotes root growth\n✓  Auxin moves to **shaded** side → **cell elongation** in shoots (**inhibits** in roots)!'],

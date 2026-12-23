@@ -53,7 +53,7 @@
     displacement: {
       title: 'Displacement & ionic redox',
       words: [
-        ['Displacement reaction', 'More reactive metal pushes out a less reactive metal from its salt or oxide'],
+        ['Displacement reaction', 'More reactive element takes the place of a less reactive one in its compound, e.g. Zn in CuSO₄'],
         ['Spectator ion', 'Ion appearing unchanged on both sides of an equation, cancelled in the ionic equation'],
         ['Redox reaction', 'Reaction where oxidation and reduction happen together through electron transfer (OIL RIG)'],
         ['Reducing agent', 'Substance that donates electrons to reduce another species and is itself oxidised'],
@@ -82,7 +82,7 @@
         ['Thermal decomposition', 'Breaking down a compound using heat, such as CaCO₃ → CaO + CO₂'],
         ['Slag', 'Molten calcium silicate waste, CaSiO₃, formed when CaO removes acidic silica impurities'],
         ['Electrolysis', 'Breaking down a molten or dissolved ionic compound using direct electric current'],
-        ['Cryolite', 'Molten Na₃AlF₆ solvent that lowers aluminium oxide melting point from ~2072 °C to ~970 °C']
+        ['Cryolite', 'Na₃AlF₆, melted to dissolve aluminium oxide, so the mixture is liquid at ~970 °C, not ~2072 °C']
       ],
       qs: [
         {

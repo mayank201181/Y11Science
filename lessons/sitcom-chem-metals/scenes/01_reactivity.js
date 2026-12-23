@@ -61,6 +61,7 @@ scene('reactivity', S => {
   const RUNGS = [
     ['K', 'Potassium', '#FB7185', false],
     ['Na', 'Sodium', '#FB7185', false],
+    ['Li', 'Lithium', '#FB7185', false],
     ['Ca', 'Calcium', '#FB7185', false],
     ['Mg', 'Magnesium', '#F5B731', false],
     ['Al', 'Aluminium', '#F5B731', false],
@@ -73,7 +74,7 @@ scene('reactivity', S => {
     ['Au', 'Gold', '#FDE047', false],
   ];
   const rungEls = RUNGS.map(([sym, name, col, ref], i) => {
-    const y = -164 + i * 32.5;
+    const y = -164 + i * 29.8;
     const rg = G(ladG);
     E('line', { x1: -260, y1: y, x2: -64, y2: y, stroke: col, 'stroke-width': ref ? 3.5 : 2.5, 'stroke-dasharray': ref ? '8 5' : 'none' }, rg);
     if (ref) {
@@ -94,18 +95,18 @@ scene('reactivity', S => {
   T(cZone, 152, -90, '• Oxides too stable for carbon', { size: 15.5, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB });
   T(cZone, 152, -60, '• MUST extract by **ELECTROLYSIS**', { size: 16, weight: 800, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });
 
-  const cLine = E('line', { x1: -64, y1: -1.5, x2: 338, y2: -1.5, stroke: '#C084FC', 'stroke-width': 3.5, 'stroke-dasharray': '9 5' }, ladG);
-  E('rect', { x: 24, y: -14, width: 256, height: 24, rx: 8, fill: '#0C1826', stroke: '#C084FC', 'stroke-width': 1.8 }, ladG);
-  T(ladG, 152, 3, 'CARBON EXTRACTION CUTOFF', { size: 13.5, weight: 800, anchor: 'middle', fill: '#E9D5FF' });
+  const cLine = E('line', { x1: -64, y1: 14.8, x2: 338, y2: 14.8, stroke: '#C084FC', 'stroke-width': 3.5, 'stroke-dasharray': '9 5' }, ladG);
+  E('rect', { x: 24, y: 2.8, width: 256, height: 24, rx: 8, fill: '#0C1826', stroke: '#C084FC', 'stroke-width': 1.8 }, ladG);
+  T(ladG, 152, 19.5, 'CARBON EXTRACTION CUTOFF', { size: 13.5, weight: 800, anchor: 'middle', fill: '#E9D5FF' });
 
   const midZone = G(ladG);
-  E('rect', { x: -34, y: 20, width: 372, height: 58, rx: 12, fill: 'rgba(86,214,155,0.12)', stroke: '#56D69B', 'stroke-width': 2.5 }, midZone);
-  T(midZone, 152, 43, 'BELOW C · ABOVE H (Zn, Fe)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(midZone, 152, 66, 'Reduce with **C / CO** · Fizz dilute acid', { size: 14.5, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
+  E('rect', { x: -34, y: 31, width: 372, height: 57, rx: 12, fill: 'rgba(86,214,155,0.12)', stroke: '#56D69B', 'stroke-width': 2.5 }, midZone);
+  T(midZone, 152, 54, 'BELOW C · ABOVE H (Zn, Fe)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(midZone, 152, 77, 'Reduce with **C / CO** · Fizz dilute acid', { size: 14.5, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
 
-  const hLine = E('line', { x1: -64, y1: 96, x2: 338, y2: 96, stroke: '#38BDF8', 'stroke-width': 3.5, 'stroke-dasharray': '9 5' }, ladG);
-  E('rect', { x: 18, y: 84, width: 268, height: 24, rx: 8, fill: '#0C1826', stroke: '#38BDF8', 'stroke-width': 1.8 }, ladG);
-  T(ladG, 152, 101, 'HYDROGEN DILUTE ACID CUTOFF', { size: 13.5, weight: 800, anchor: 'middle', fill: '#BAE6FD' });
+  const hLine = E('line', { x1: -64, y1: 104.2, x2: 338, y2: 104.2, stroke: '#38BDF8', 'stroke-width': 3.5, 'stroke-dasharray': '9 5' }, ladG);
+  E('rect', { x: 18, y: 92.2, width: 268, height: 24, rx: 8, fill: '#0C1826', stroke: '#38BDF8', 'stroke-width': 1.8 }, ladG);
+  T(ladG, 152, 109, 'HYDROGEN DILUTE ACID CUTOFF', { size: 13.5, weight: 800, anchor: 'middle', fill: '#BAE6FD' });
 
   const lowZone = G(ladG);
   E('rect', { x: -34, y: 122, width: 372, height: 88, rx: 12, fill: 'rgba(96,165,250,0.12)', stroke: '#60A5FA', 'stroke-width': 2.5 }, lowZone);
@@ -148,7 +149,7 @@ scene('reactivity', S => {
 
   // 4. Steam vs Cold Water Trap ('steam')
   const stCmp = sci11Compare(d.fg,
-    { title: 'COLD WATER (K, Na, Ca)', col: SCI11.sky, body: 'Forms **METAL HYDROXIDE + H₂**\n• **2Na + 2H₂O → 2NaOH + H₂**\n• **Ca + 2H₂O → Ca(OH)₂ + H₂**\n• Mg reacts VERY slowly cold' },
+    { title: 'COLD WATER (K, Na, Li, Ca)', col: SCI11.sky, body: 'Forms **METAL HYDROXIDE + H₂**\n• **2Na + 2H₂O → 2NaOH + H₂**\n• **Ca + 2H₂O → Ca(OH)₂ + H₂**\n• Mg reacts VERY slowly cold' },
     { title: 'STEAM (Mg, Zn, Fe)', col: SCI11.gold, body: 'Forms **METAL OXIDE + H₂**!\n• **Mg(s) + H₂O(g) → MgO(s) + H₂(g)**\n• **3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂**\n• Cu, Ag, Au: **NO REACTION**!' },
     { w: 720 });
   const oxStamp = sci11Stamp(d.fg, 'OXIDE, NOT HYDROXIDE!', '#F5B731');
@@ -180,13 +181,13 @@ scene('reactivity', S => {
   });
   E('rect', { x: -322, y: 126, width: 644, height: 86, rx: 14, fill: 'rgba(255,255,255,0.06)', stroke: '#38BDF8', 'stroke-width': 2.5 }, acG);
   T(acG, 0, 158, 'Gas test: **H₂ burns with a SQUEAKY POP** (NEVER say carbon dioxide!)', { size: 18, weight: 800, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C' });
-  T(acG, 0, 192, 'K, Na, Ca are too violently dangerous · Cu, Ag, Au sit below H → ZERO reaction!', { size: 16, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  T(acG, 0, 192, 'K, Na, Li are too dangerous to test · Cu, Ag, Au sit below H → ZERO reaction!', { size: 16, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
 
   // 6. Oxygen Reactions Card ('oxygen')
   const cOx = sci11Steps(d.fg, 'HEATED IN OXYGEN: METAL + O₂ → METAL OXIDE', [
     ['Mg + O₂', '**2Mg + O₂ → 2MgO** (brilliant white flame)'],
     ['Cu + O₂', '**2Cu + O₂ → 2CuO** (turns black, no flame)'],
-    ['Fe + O₂', '**4Fe + 3O₂ → 2Fe₂O₃** (slow oxidation)'],
+    ['Fe + O₂', '**3Fe + 2O₂ → Fe₃O₄** (glows and sparks)'],
     ['Au & Pt', 'Do **NOT** react — never tarnish!'],
   ], { w: 716, stroke: SCI11.gold });
 

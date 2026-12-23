@@ -256,7 +256,7 @@ scene('sound', S => {
         op(el, alive * 0.85);
         if (alive) { attr(el, 'cx', ax + Math.sin(t * 5 + ph) * 6); attr(el, 'cy', ay + Math.cos(t * 4.3 + ph) * 6); }
       });
-      setText(jarStatus, airLevel > 0.25 ? 'Pumping air out… sound fading!' : 'VACUUM (0 kPa) · SILENT (0 dB)!');
+      setText(jarStatus, airLevel > 0.25 ? 'Pumping air out… sound fading!' : 'VACUUM (0 kPa) · NO SOUND AT ALL!');
       jarStatus.setAttribute('fill', airLevel > 0.25 ? '#FFE45C' : '#FCA5A5');
     }
     if (t >= at('speeds') && t <= end('speeds') + 0.3) {

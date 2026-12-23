@@ -13,7 +13,7 @@ scene('active', S => {
 
   // 1. Definition card ('def')
   const cDef = sci11Card(d.fg,
-    '**ACTIVE TRANSPORT — EXACT DEFINITION**\nMovement of molecules or ions across a cell membrane **AGAINST** their concentration gradient (**LOW → HIGH** concentration).',
+    '**ACTIVE TRANSPORT — EXACT DEFINITION**\nMovement of molecules or ions across a cell membrane **AGAINST** their concentration gradient (**LOW → HIGH**), using **energy from respiration**.',
     { w: 710, size: 27, tab: 'UPHILL MOVEMENT', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   // 2. Bespoke Animated Carrier Protein Pump + Cyanide Inhibitor Switch ('pump' + 'inhib')
@@ -46,7 +46,7 @@ scene('active', S => {
   const atpLbl = T(gPump, 96, 152, 'ATP', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Passive diffusion bypass lane (visible on 'inhib' to prove diffusion is unaffected!)
   const inhibG = G(gPump);
-  const stopStamp = chip(inhibG, 'CYANIDE / NO O₂ → PUMP STOPS!', { size: 18, fill: '#7F1D1D', stroke: '#FF6B6B', sw: 3, color: '#FCA5A5' });
+  const stopStamp = chip(inhibG, 'CYANIDE / NO O₂ → PUMP SLOWS!', { size: 18, fill: '#7F1D1D', stroke: '#FF6B6B', sw: 3, color: '#FCA5A5' });
   tr(stopStamp, -125, 146);
   const diffDot = E('circle', { r: 8, fill: '#38BDF8', stroke: '#FFFFFF', 'stroke-width': 2 }, inhibG);
   T(inhibG, 0, -90, 'Passive diffusion → STILL FLOWS!', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B' });
@@ -129,7 +129,7 @@ scene('active', S => {
         attr(diffDot, 'cx', lerp(120, -120, df));
         attr(diffDot, 'cy', -72);
         setText(pumpHead, 'RESPIRATORY INHIBITOR TEST (CYANIDE / NO O₂)');
-        setText(pumpFoot, 'ATP stops → active transport HALTS · Diffusion continues unaffected!');
+        setText(pumpFoot, 'Less ATP → active transport SLOWS or stops · Diffusion continues!');
       }
     }
     if (t >= at('lanes') && t <= end('lanes') + 0.3) {

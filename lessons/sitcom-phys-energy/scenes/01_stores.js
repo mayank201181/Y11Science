@@ -50,7 +50,7 @@ scene('stores', S => {
     ['1. Mechanical Work', 'Force acting over a distance (W = Fd)', '#34D399'],
     ['2. Electrical Working', 'Charge flowing through a potential difference', '#F5B731'],
     ['3. Heating', 'Thermal energy flowing from hot to cooler', '#FF8A3D'],
-    ['4. Waves (Radiation)', 'Electromagnetic (light, IR) & sound waves', '#A78BFA'],
+    ['4. Radiation (Waves)', 'Electromagnetic (light, IR) & sound waves', '#A78BFA'],
   ];
   const pathRows = PATH_DATA.map(([name, desc, col], i) => {
     const r = G(pathPanel); tr(r, 0, -108 + i * 68);
@@ -99,7 +99,7 @@ scene('stores', S => {
   const dissPanel = G(d.fg);
   E('rect', { x: -355, y: -195, width: 710, height: 390, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#EF4444', 'stroke-width': 4 }, dissPanel);
   T(dissPanel, 0, -148, 'DISSIPATION — ENERGY IS NEVER DESTROYED!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(dissPanel, 0, -108, 'Example: a 25% efficient filament lamp', { size: 19, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(dissPanel, 0, -108, 'Example: a 25% efficient lamp', { size: 19, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   E('rect', { x: -326, y: -76, width: 304, height: 158, rx: 16, fill: 'rgba(127,29,29,0.52)', stroke: '#EF4444', 'stroke-width': 3 }, dissPanel);
   T(dissPanel, -174, -36, '✗ BANNED WORDING', { size: 19, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
   T(dissPanel, -174, 8, '"75% is used up /', { size: 22, weight: 800, anchor: 'middle', fill: '#FCA5A5' });

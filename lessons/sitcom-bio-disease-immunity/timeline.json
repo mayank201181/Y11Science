@@ -67,7 +67,7 @@
    "short": "Pathogens & spread",
    "card": true,
    "start": 64.012,
-   "end": 179.328,
+   "end": 180.224,
    "lines": [
     {
      "id": "def",
@@ -93,35 +93,35 @@
     {
      "id": "direct",
      "start": 110.193,
-     "end": 124.444,
-     "cap": "**Rohan:** **Direct transmission**: touching infected skin, wounds, or fluids (ringworm, HIV); breathing coughing **droplets** (influenza, COVID-19, tuberculosis); or sexual contact (HIV, gonorrhoea).",
+     "end": 125.34,
+     "cap": "**Rohan:** **Direct transmission**: touching infected skin (ringworm); infected blood getting into the body (HIV); breathing coughing **droplets** (influenza, COVID-19, tuberculosis); or sexual contact (HIV, gonorrhoea).",
      "who": "rohan"
     },
     {
      "id": "indirect",
-     "start": 124.724,
-     "end": 137.183,
+     "start": 125.62,
+     "end": 138.079,
      "cap": "**Mole:** **Indirect transmission**: contaminated **food and water** (Salmonella in undercooked poultry, cholera in sewage water), contaminated surfaces called **fomites**, or living **vectors**.",
      "who": "mole"
     },
     {
      "id": "vector",
-     "start": 137.463,
-     "end": 148.193,
+     "start": 138.359,
+     "end": 149.089,
      "cap": "**Dr Patel:** Never confuse **pathogen** and **vector**! A vector carries a pathogen without being harmed: the **Anopheles mosquito** (vector) injects **Plasmodium** sporozoites (pathogen) in its saliva.",
      "who": "dr_patel"
     },
     {
      "id": "control1",
-     "start": 148.473,
-     "end": 165.071,
+     "start": 149.369,
+     "end": 165.967,
      "cap": "**Cell:** Break the transmission chain! **Hygiene**: soap removes bacteria and disrupts lipid-enveloped viruses, covering coughs cuts droplets, sterilising kit stops hospital spread. **Sewage treatment**, filtration, and **chlorination** stop cholera and typhoid.",
      "who": "cell"
     },
     {
      "id": "control2",
-     "start": 165.351,
-     "end": 178.428,
+     "start": 166.247,
+     "end": 179.324,
      "cap": "**Rohan:** **Food safety**: thorough cooking, refrigeration, separating raw and cooked foods, and **pasteurising** milk. **Vector control**: insecticide bed nets, spraying, and draining standing water. Combined measures work best!",
      "who": "rohan"
     }
@@ -132,55 +132,55 @@
    "title": "Body's non-specific defences",
    "short": "First-line barriers",
    "card": true,
-   "start": 179.328,
-   "end": 268.273,
+   "start": 180.224,
+   "end": 270.129,
    "lines": [
     {
      "id": "first",
-     "start": 181.128,
-     "end": 191.987,
-     "cap": "**Dr Patel:** **Non-specific defences** are always-on physical and chemical barriers blocking ALL pathogens equally. Intact **skin** is a tough, keratinised physical barrier, aided by acidic **sebum**.",
+     "start": 182.024,
+     "end": 193.843,
+     "cap": "**Dr Patel:** **Non-specific defences** are always-on physical and chemical barriers that work the same way whichever pathogen arrives. Intact **skin** is a tough, keratinised physical barrier, aided by acidic **sebum**.",
      "who": "dr_patel"
     },
     {
      "id": "nose",
-     "start": 192.267,
-     "end": 204.192,
+     "start": 194.123,
+     "end": 206.048,
      "cap": "**Cell:** **Nose hairs** filter large inhaled particles. **Lysozyme** — an antibacterial enzyme in tears, saliva, and nasal secretions — chemically digests bacterial cell walls.",
      "who": "cell"
     },
     {
      "id": "mucus",
-     "start": 204.472,
-     "end": 216.675,
+     "start": 206.328,
+     "end": 218.531,
      "cap": "**Cell:** In the trachea, **goblet cells** secrete sticky **mucus** trapping pathogens and dust. Hair-like **cilia** beat rhythmically upward — the **mucociliary escalator** — sweeping mucus to the throat to be swallowed.",
      "who": "cell"
     },
     {
      "id": "acid",
-     "start": 216.955,
-     "end": 228.176,
+     "start": 218.811,
+     "end": 230.032,
      "cap": "**Mole:** Swallowed pathogens drop straight into **stomach acid** — **hydrochloric acid at pH 1–2** — which denatures their proteins, killing most before the intestines!",
      "who": "mole"
     },
     {
      "id": "trapbar",
-     "start": 228.456,
-     "end": 241.128,
+     "start": 230.312,
+     "end": 242.984,
      "cap": "**Rohan:** Exam trap! **Mucus traps** and **cilia sweep** — never swap them; damaged cilia increase lung infections. And for non-specific airway barriers, credit mucus, cilia, and stomach acid — NOT white blood cells!",
      "who": "rohan"
     },
     {
      "id": "clot1",
-     "start": 241.408,
-     "end": 256.512,
+     "start": 243.264,
+     "end": 258.368,
      "cap": "**Dr Patel:** If skin is cut, **blood clotting** seals the breach via a rapid, localised cascade — clotting only at wounds, not across the bloodstream: **platelets** and damaged tissue release **clotting factors**, converting soluble plasma **fibrinogen** into insoluble **fibrin** threads.",
      "who": "dr_patel"
     },
     {
      "id": "clot2",
-     "start": 256.792,
-     "end": 267.373,
+     "start": 258.648,
+     "end": 269.229,
      "cap": "**Mole:** That **fibrin mesh** traps red blood cells into a **clot**, drying into a **scab** that stops blood loss and pathogen entry. Missing a clotting factor causes **haemophilia**.",
      "who": "mole"
     }
@@ -191,56 +191,56 @@
    "title": "Phagocytes, lymphocytes & antibodies",
    "short": "Immune response",
    "card": true,
-   "start": 268.273,
-   "end": 368.056,
+   "start": 270.129,
+   "end": 370.552,
    "lines": [
     {
      "id": "wbc",
-     "start": 270.073,
-     "end": 279.14,
+     "start": 271.929,
+     "end": 280.996,
      "cap": "**Dr Patel:** Beyond those barriers, two types of white blood cell (**leucocytes**) fight back: **phagocytes** act **non-specifically**, while **lymphocytes** mount a **specific** targeted response.",
      "who": "dr_patel"
     },
     {
      "id": "phago",
-     "start": 279.42,
-     "end": 294.823,
+     "start": 281.276,
+     "end": 296.679,
      "cap": "**Cell:** **Phagocytosis** in three steps: one, detect any foreign pathogen; two, **engulf** the pathogen into a **phagosome** (vacuole); three, **lysosomes** fuse and digest it with enzymes — then display antigens to alert lymphocytes.",
      "who": "cell"
     },
     {
      "id": "anti",
-     "start": 295.103,
-     "end": 308.031,
+     "start": 296.959,
+     "end": 309.887,
      "cap": "**Cell:** **Antigens** are unique surface proteins on a pathogen recognised as foreign. **Antibodies** are Y-shaped proteins with binding sites (**paratopes**) **complementary in shape** to one specific antigen.",
      "who": "cell"
     },
     {
      "id": "bcell",
-     "start": 308.311,
-     "end": 320.663,
+     "start": 310.167,
+     "end": 322.519,
      "cap": "**Dr Patel:** Your body holds a vast repertoire of **B-lymphocytes**. The one matching a pathogen's antigen binds and divides rapidly — **clonal expansion** — producing antibody-secreting **plasma cells** and long-lived **memory cells**.",
      "who": "dr_patel"
     },
     {
      "id": "lock",
-     "start": 320.943,
-     "end": 337.007,
+     "start": 322.799,
+     "end": 338.863,
      "cap": "**Mole:** Like lock-and-key, only a matching **complementary** shape can bind — different antigens give **NO FIT**! Antibodies never 'eat' germs: they **agglutinate** (clump) pathogens for phagocytes, neutralise toxins, and flag targets (**opsonisation**).",
      "who": "mole"
     },
     {
      "id": "mutate",
-     "start": 337.287,
-     "end": 349.404,
+     "start": 339.143,
+     "end": 351.26,
      "cap": "**Rohan:** If influenza mutates so its **surface antigens change shape**, old antibodies and memory cells no longer fit — forcing a slow new primary response! That is why flu vaccines update yearly.",
      "who": "rohan"
     },
     {
      "id": "hiv",
-     "start": 349.684,
-     "end": 367.156,
-     "cap": "**Dr Patel:** **T-lymphocytes** include cytotoxic T-cells (destroying infected cells) and **helper T-cells** (coordinating immunity). **HIV** destroys helper T-lymphocytes, crippling specific antibody production so mild secondary infections like TB or pneumonia turn fatal (**AIDS**).",
+     "start": 351.54,
+     "end": 369.652,
+     "cap": "**Dr Patel:** **T-lymphocytes** include cytotoxic T-cells (destroying infected cells) and **helper T-cells** (coordinating immunity). **HIV** destroys helper T-lymphocytes, crippling specific antibody production so infections the body would normally fight off, such as TB or pneumonia, can become fatal (**AIDS**).",
      "who": "dr_patel"
     }
    ]
@@ -250,55 +250,55 @@
    "title": "Immunity, vaccination & graphs",
    "short": "Immunity & vaccines",
    "card": true,
-   "start": 368.056,
-   "end": 473.001,
+   "start": 370.552,
+   "end": 475.497,
    "lines": [
     {
      "id": "actpass",
-     "start": 369.856,
-     "end": 378.325,
+     "start": 372.352,
+     "end": 380.821,
      "cap": "**Dr Patel:** **Immunity** (ability to resist a pathogen) splits into **active** versus **passive**. Check two tests: who made the antibodies, and were **memory cells** formed?",
      "who": "dr_patel"
     },
     {
      "id": "active",
-     "start": 378.605,
-     "end": 394.179,
+     "start": 381.101,
+     "end": 396.675,
      "cap": "**Cell:** **Active immunity**: YOUR lymphocytes make antibodies and **memory cells** — slower start (days–weeks), **long-lasting** (years). Infection is **natural active**; **vaccination** is **artificial active** — even dead-pathogen vaccines are ACTIVE!",
      "who": "cell"
     },
     {
      "id": "passive",
-     "start": 394.459,
-     "end": 414.661,
+     "start": 396.955,
+     "end": 417.157,
      "cap": "**Mole:** **Passive immunity**: ready-made donor antibodies — **immediate**, **short-lived** (weeks–months), **NO memory cells**! Maternal IgG across the **placenta** and IgA in **breast milk** (colostrum) protect newborns naturally; snake **antivenom** or tetanus **antiserum** is artificial passive for fast-acting toxins!",
      "who": "mole"
     },
     {
      "id": "vaxhow",
-     "start": 414.941,
-     "end": 428.488,
+     "start": 417.437,
+     "end": 430.984,
      "cap": "**Rohan:** **Vaccination** introduces a **weakened** (attenuated), **killed** (inactivated), or fragmented pathogen — or its **antigens** — sparking active immunity **without disease**. Never just say 'teaches the body': name **memory cells**!",
      "who": "rohan"
     },
     {
      "id": "graph1",
-     "start": 428.768,
-     "end": 439.968,
+     "start": 431.264,
+     "end": 442.464,
      "cap": "**Joule:** Study the **antibody graph**! On **1st exposure** (primary response): a **lag period** of days while naive B-cells expand, a slow rise, a **low peak**, then levels fall — yet **memory cells stay**!",
      "who": "joule"
     },
     {
      "id": "graph2",
-     "start": 440.248,
-     "end": 454.477,
+     "start": 442.744,
+     "end": 456.973,
      "cap": "**Joule:** On **2nd exposure** (secondary response), memory cells fire instantly! Four upgrades: **shorter lag** (1–2 days), **steeper rise**, **much higher peak** above threshold, and **longer persistence** — clearing pathogens before symptoms, even years later!",
      "who": "joule"
     },
     {
      "id": "herd",
-     "start": 454.757,
-     "end": 472.101,
+     "start": 457.253,
+     "end": 474.597,
      "cap": "**Dr Patel:** **Herd immunity** (~95% for measles, ~80–85% for polio) breaks transmission chains, protecting infants too young for MMR or immunocompromised patients. Drop from 90% to 70% below an 85% threshold, and outbreaks return!",
      "who": "dr_patel"
     }
@@ -309,48 +309,48 @@
    "title": "Antibiotics, resistance & aseptic lab",
    "short": "Antibiotics & MRSA",
    "card": true,
-   "start": 473.001,
-   "end": 570.947,
+   "start": 475.497,
+   "end": 573.443,
    "lines": [
     {
      "id": "abx",
-     "start": 474.801,
-     "end": 495.665,
+     "start": 477.297,
+     "end": 498.161,
      "cap": "**Mole:** Vaccination prevents disease; **antibiotics** treat bacterial infections by killing or stopping bacteria inside the body without harming human cells. Fleming discovered **penicillin** in **1928** from **Penicillium** mould — it disrupts bacterial **cell walls** so they burst; others block bacterial protein synthesis.",
      "who": "mole"
     },
     {
      "id": "virusno",
-     "start": 495.945,
-     "end": 508.916,
+     "start": 498.441,
+     "end": 511.412,
      "cap": "**Cell:** Antibiotics NEVER work on **viruses** like colds or **influenza**! Viruses are non-cellular — **NO cell wall**, **NO ribosomes**, replicating **inside host cells** — zero bacterial target!",
      "who": "cell"
     },
     {
      "id": "resist1",
-     "start": 509.196,
-     "end": 522.807,
+     "start": 511.692,
+     "end": 525.303,
      "cap": "**Dr Patel:** **Antibiotic resistance** is **natural selection**! First, **random mutation** gives a few bacteria a resistance allele BEFORE the drug arrives. Bacteria never 'want' to mutate, and **BACTERIA** become resistant — never 'people becoming immune'!",
      "who": "dr_patel"
     },
     {
      "id": "resist2",
-     "start": 523.087,
-     "end": 536.377,
+     "start": 525.583,
+     "end": 538.873,
      "cap": "**Joule:** Next, the antibiotic creates **selection pressure**, killing non-resistant bacteria while resistant mutants **survive** and **reproduce** rapidly, passing the allele (and sharing **plasmids**) — creating hospital superbugs like **MRSA**!",
      "who": "joule"
     },
     {
      "id": "course",
-     "start": 536.657,
-     "end": 551.057,
+     "start": 539.153,
+     "end": 553.553,
      "cap": "**Rohan:** Stopping a 10-day course on **Day 3** when you feel fine leaves the hardiest partly-resistant bacteria alive to multiply! **Finish the full course**, skip antibiotics for viruses, cut farming use, and enforce **hospital hygiene**!",
      "who": "rohan"
     },
     {
      "id": "aseptic",
-     "start": 551.337,
-     "end": 570.047,
+     "start": 553.833,
+     "end": 572.543,
      "cap": "**Mole:** **Aseptic technique** keeps cultures uncontaminated: sterilise gear and agar, **flame** bottle necks and loop, lift the lid slightly and **tape** (never seal airtight, blocking harmful **anaerobes**), and incubate at **25 °C or lower** in schools so human pathogens are not favoured!",
      "who": "mole"
     }
@@ -361,62 +361,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 570.947,
-   "end": 664.055,
+   "start": 573.443,
+   "end": 666.551,
    "lines": [
     {
      "id": "intro",
-     "start": 572.747,
-     "end": 578.933,
+     "start": 575.243,
+     "end": 581.429,
      "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 examiner traps — lock these in and guard every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 579.213,
-     "end": 595.128,
+     "start": 581.709,
+     "end": 597.624,
      "cap": "**Rohan:** **3-A Shield** (Antigen · Antibody · Antibiotic). **Mucus Escalator** (mucus traps → cilia sweep → HCl). **Memory-Cell Turbo** (vaccine → active → fast secondary peak). **Selection 4-Step** (random mutation → filter → survive & divide → MRSA)!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 595.408,
-     "end": 606.373,
+     "start": 597.904,
+     "end": 608.869,
      "cap": "**Dr Patel:** Trap 1: calling a **pathogen** 'a disease', or calling the mosquito the malaria pathogen. Pathogens are **disease-causing organisms**; the mosquito is the **vector** for protoctist **Plasmodium**!",
      "who": "dr_patel"
     },
     {
      "id": "t2",
-     "start": 606.653,
-     "end": 618.237,
+     "start": 609.149,
+     "end": 620.733,
      "cap": "**Cell:** Trap 2: crediting white blood cells for **non-specific barriers**, or swapping mucus and cilia. **Mucus traps**, **cilia sweep** upward, and **stomach HCl (pH 1–2)** kills!",
      "who": "cell"
     },
     {
      "id": "t3",
-     "start": 618.517,
-     "end": 631.509,
+     "start": 621.013,
+     "end": 634.005,
      "cap": "**Cell:** Trap 3: swapping **phagocytes** and **lymphocytes**, or saying antibodies 'eat' germs! Phagocytes **engulf and digest**; lymphocytes make **complementary antibodies** that clump and neutralise toxins!",
      "who": "cell"
     },
     {
      "id": "t4",
-     "start": 631.789,
-     "end": 641.901,
+     "start": 634.285,
+     "end": 644.397,
      "cap": "**Joule:** Trap 4: calling dead vaccines **passive**, or crediting leftover blood antibodies for the secondary spike! Vaccines give **artificial ACTIVE immunity** via **memory CELLS**!",
      "who": "joule"
     },
     {
      "id": "t5",
-     "start": 642.181,
-     "end": 653.915,
+     "start": 644.677,
+     "end": 656.411,
      "cap": "**Mole:** Trap 5: taking **antibiotics for flu**, or saying 'people become immune to antibiotics'. Viruses have **no cell walls** and **no ribosomes** — and **BACTERIA** become **resistant**!",
      "who": "mole"
     },
     {
      "id": "t6",
-     "start": 654.195,
-     "end": 663.155,
+     "start": 656.691,
+     "end": 665.651,
      "cap": "**Rohan:** Trap 6: claiming bacteria mutate 'because they want to survive'! Mutations are **RANDOM**; the antibiotic only acts as a **selection pressure**!",
      "who": "rohan"
     }
@@ -427,109 +427,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 664.055,
-   "end": 794.311,
+   "start": 666.551,
+   "end": 796.807,
    "lines": [
     {
      "id": "intro",
-     "start": 665.855,
-     "end": 671.871,
+     "start": 668.351,
+     "end": 674.367,
      "cap": "**Rohan:** Five rapid Diseases & Immunity questions! Call out each answer before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 672.151,
-     "end": 678.956,
+     "start": 674.647,
+     "end": 681.452,
      "cap": "**Dr Patel:** Question 1: In malaria, which organism is the **pathogen**, which is the **vector**, and which pathogen group does it belong to?",
      "who": "dr_patel"
     },
     {
      "id": "a1",
-     "start": 683.236,
-     "end": 688.377,
+     "start": 685.732,
+     "end": 690.873,
      "cap": "**Dr Patel:** **Plasmodium** is the **pathogen** (a **protoctist**); the **Anopheles mosquito** is the **vector**!",
      "who": "dr_patel"
     },
     {
      "id": "q2",
-     "start": 688.657,
-     "end": 695.356,
+     "start": 691.153,
+     "end": 697.852,
      "cap": "**Mole:** Question 2: In blood clotting, what soluble plasma protein converts into what insoluble mesh?",
      "who": "mole"
     },
     {
      "id": "a2",
-     "start": 699.636,
-     "end": 707.849,
+     "start": 702.132,
+     "end": 710.345,
      "cap": "**Mole:** Soluble **fibrinogen** converts via platelets and clotting factors into insoluble **fibrin** threads forming a clot and scab!",
      "who": "mole"
     },
     {
      "id": "q3",
-     "start": 708.129,
-     "end": 717.324,
-     "cap": "**Cell:** Question 3: A snake-bite victim gets injected with ready-made antivenom antibodies. Name the immunity type and whether memory cells form.",
+     "start": 710.625,
+     "end": 719.82,
+     "cap": "**Cell:** Question 3 (beyond 4BI1): A snake-bite victim gets injected with ready-made antivenom antibodies. Name the immunity type and whether memory cells form.",
      "who": "cell"
     },
     {
      "id": "a3",
-     "start": 721.604,
-     "end": 727.215,
+     "start": 724.1,
+     "end": 729.711,
      "cap": "**Cell:** **Artificial passive immunity** — immediate, short-lived protection, and **NO memory cells** form!",
      "who": "cell"
     },
     {
      "id": "q4",
-     "start": 727.495,
-     "end": 735.068,
+     "start": 729.991,
+     "end": 737.564,
      "cap": "**Joule:** Question 4: Why is the secondary antibody response after vaccination faster and far higher than the primary response?",
      "who": "joule"
     },
     {
      "id": "a4",
-     "start": 739.348,
-     "end": 747.711,
+     "start": 741.844,
+     "end": 750.207,
      "cap": "**Rohan:** Long-lived **memory cells** recognise the antigen immediately and rapidly divide to produce huge amounts of **complementary antibodies**!",
      "who": "rohan"
     },
     {
      "id": "q5",
-     "start": 747.991,
-     "end": 753.772,
+     "start": 750.487,
+     "end": 756.268,
      "cap": "**Dr Patel:** Question 5: Why can penicillin never cure influenza, and how does MRSA evolve?",
      "who": "dr_patel"
     },
     {
      "id": "a5",
-     "start": 758.052,
-     "end": 770.02,
+     "start": 760.548,
+     "end": 772.516,
      "cap": "**Rohan:** Influenza is a **virus** with no cell wall or ribosomes; **MRSA** evolves by **natural selection** — random mutation, selection pressure, and resistant survivors reproducing!",
      "who": "rohan"
     },
     {
      "id": "outro",
-     "start": 770.3,
-     "end": 776.081,
+     "start": 772.796,
+     "end": 778.577,
      "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 776.361,
-     "end": 783.508,
+     "start": 778.857,
+     "end": 786.004,
      "cap": "**Dr Patel:** Five out of five, Rohan! Hand over that leftover penicillin — here are tissues, water, and Lab S1's Gold Immune Badge.",
      "who": "dr_patel"
     },
     {
      "id": "sting2",
-     "start": 783.788,
-     "end": 793.111,
+     "start": 786.284,
+     "end": 795.607,
      "cap": "**Rohan:** YES! My flu virus is trembling before my antibiotics— wait, before my **B-lymphocytes' complementary antibodies and long-lived memory cells**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 794.311
+ "total": 796.807
 }

@@ -23,7 +23,7 @@ scene('quiz', S => {
   E('rect', { x: -110, y: -62, width: 220, height: 114, rx: 16, fill: '#0F172A', stroke: '#38BDF8', 'stroke-width': 3.5 }, gmG);
   E('rect', { x: -88, y: -42, width: 176, height: 48, rx: 8, fill: '#064E3B', stroke: '#34D399', 'stroke-width': 2 }, gmG);
   T(gmG, 0, -10, '40 counts/min', { size: 22, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(gmG, 0, 32, 'PURE BACKGROUND RADON!', { size: 14, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gmG, 0, 32, 'JUST THE BACKGROUND!', { size: 14, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const score = chip(panel, '5 / 5  ·  IRRADIATED, NOT CONTAMINATED!', { size: 19, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFFFFF' });
   tr(score, 0, 86);

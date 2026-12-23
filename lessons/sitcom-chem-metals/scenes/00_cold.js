@@ -24,7 +24,7 @@ scene('cold', S => {
   E('rect', { x: -350, y: -195, width: 700, height: 390, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, mCon);
   T(mCon, 0, -150, 'THE REACTIVITY SERIES — TWO ANCHOR BOUNDARIES', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const mBands = [
-    [-92, 'K · Na · Ca · Mg · Al', 'Above Carbon → ELECTROLYSIS', '#FB7185'],
+    [-92, 'K · Na · Li · Ca · Mg · Al', 'Above Carbon → ELECTROLYSIS', '#FB7185'],
     [-28, '( CARBON · C )', 'EXTRACTION BOUNDARY', '#C084FC'],
     [34, 'Zn · Fe', 'Below C, Above H → C/CO + Acid fizz', '#56D69B'],
     [94, '( HYDROGEN · H )', 'DILUTE ACID BOUNDARY', '#38BDF8'],

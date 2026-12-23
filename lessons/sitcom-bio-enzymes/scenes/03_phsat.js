@@ -78,7 +78,7 @@ scene('phsat', S => {
   // 4. SHOWPIECE: Substrate Concentration Curve + Supermarket-Till Saturation Panel (active across subintro & tills)
   const gSub = G(d.fg);
   E('rect', { x: -355, y: -230, width: 710, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, gSub);
-  T(gSub, 0, -184, 'SUBSTRATE CONCENTRATION: RISE THEN PLATEAU', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gSub, 0, -184, 'SUBSTRATE: RISE THEN PLATEAU (BEYOND 4BI1)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left half: Rise-then-plateau graph (x: -310..20, y: -120..120)
   E('line', { x1: -310, y1: 115, x2: 18, y2: 115, stroke: '#94A3B8', 'stroke-width': 3 }, gSub);
   E('line', { x1: -310, y1: 115, x2: -310, y2: -130, stroke: '#94A3B8', 'stroke-width': 3 }, gSub);

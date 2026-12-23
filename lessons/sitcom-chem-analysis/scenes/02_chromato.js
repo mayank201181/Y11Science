@@ -130,7 +130,7 @@ scene('chromato', S => {
   // 3. Locating Agents ('locate')
   const locPanel = G(d.fg);
   E('rect', { x: -355, y: -206, width: 710, height: 412, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, locPanel);
-  T(locPanel, 0, -162, 'LOCATING AGENTS FOR COLOURLESS SPOTS (e.g. AMINO ACIDS)', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(locPanel, 0, -162, 'LOCATING AGENTS (BEYOND 4CH1) FOR COLOURLESS SPOTS', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left: Ninhydrin spray + purple-brown spots
   E('rect', { x: -330, y: -130, width: 314, height: 294, rx: 16, fill: 'rgba(109,40,217,0.25)', stroke: '#C084FC', 'stroke-width': 3 }, locPanel);

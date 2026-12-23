@@ -180,7 +180,7 @@ scene('fields', S => {
 
   // 7. Magnetise vs Demagnetise
   const gMD = G(d.fg);
-  const topMD = chip(gMD, 'ALIGNING vs JUMBLING MAGNETIC DOMAINS', { size: 21, fill: '#0F2433', stroke: SCI11.gold, sw: 3, color: '#FFE45C' });
+  const topMD = chip(gMD, 'MAGNETISING & DEMAGNETISING (beyond 4PH1)', { size: 21, fill: '#0F2433', stroke: SCI11.gold, sw: 3, color: '#FFE45C' });
   tr(topMD, 0, -172);
   const cmpMD = sci11Compare(gMD,
     { title: 'MAGNETISE STEEL', col: SCI11.good, body: 'Align domains:\n• **Stroke** one way with\n  one magnet pole\n• Place inside a **DC**\n  **solenoid** (large current)' },

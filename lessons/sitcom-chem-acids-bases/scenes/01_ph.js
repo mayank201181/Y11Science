@@ -63,7 +63,7 @@ scene('ph', S => {
   // 4. SHOWPIECE: pH 0-14 Log-10 Ladder ('phscale' + 'phlog')
   const phPanel = G(d.fg);
   E('rect', { x: -358, y: -232, width: 716, height: 464, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, phPanel);
-  T(phPanel, 0, -188, 'THE pH 0–14 LOGARITHMIC LADDER (×10 PER UNIT)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(phPanel, 0, -188, 'THE pH 0–14 LADDER (×10 PER UNIT: BEYOND 4CH1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const PH_COLS = ['#991B1B', '#DC2626', '#EF4444', '#EA580C', '#F97316', '#EAB308', '#FACC15', '#22C55E', '#10B981', '#0EA5E9', '#3B82F6', '#6366F1', '#7C3AED', '#9333EA', '#6B21A8'];
   const barX0 = -322, cellW = 43;
   const cells = [];
@@ -108,7 +108,7 @@ scene('ph', S => {
   // 5. SHOWPIECE: 3 Sharp-Endpoint Indicators Bench ('ind3')
   const indPanel = G(d.fg);
   E('rect', { x: -358, y: -224, width: 716, height: 448, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#F472B6', 'stroke-width': 4 }, indPanel);
-  T(indPanel, 0, -180, '3 SHARP-ENDPOINT INDICATORS BENCH', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(indPanel, 0, -180, '3 COMMON INDICATORS BENCH', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const indCols = [
     { cx: -222, name: 'LITMUS', acidC: '#EF4444', alkC: '#3B82F6', acidT: 'RED', alkT: 'BLUE', note: 'Purple at neutral\nAcid vs alkali test', stroke: '#94A3B8' },
     { cx: 0, name: 'PHENOLPHTHALEIN', acidC: '#94A3B8', alkC: '#EC4899', acidT: 'COLOURLESS', alkT: 'HOT PINK', note: 'Colourless in acid/neutral\n★ Titration star!', stroke: '#EC4899' },

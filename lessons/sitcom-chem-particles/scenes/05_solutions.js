@@ -68,7 +68,7 @@ scene('solutions', S => {
   T(pracG, 0, -190, 'MEASURING SOLUBILITY AT 40 °C (g PER 100 g WATER)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const pTiles = [
     ['STEP 1', '40 °C Water Bath', 'Stir excess solid\nuntil undissolved\n(SATURATED)', '#38BDF8'],
-    ['STEP 2', 'Filter Excess', 'Filter off\nundissolved\nNH₄Cl solid', '#34D399'],
+    ['STEP 2', 'Filter Excess', 'Filter off\nundissolved\nKCl solid', '#34D399'],
     ['STEP 3', 'Evaporate Dry', 'Weigh basin + sol.\nHeat to CONSTANT\nMASS (all H₂O off)', '#FB923C'],
     ['STEP 4', 'Scale to 100 g', 'Dry solid ÷\nwater lost\n× 100', '#C084FC'],
   ].map(([num, title, desc, col], i) => {

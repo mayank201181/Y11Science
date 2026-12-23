@@ -53,7 +53,7 @@ scene('reflect', S => {
   const normStamp = sci11Stamp(d.fg, 'MEASURE FROM THE NORMAL!', '#EF4444');
 
   // 3. Plane Mirror Image 5 Properties (mirror)
-  const sMirror = sci11Steps(d.fg, 'PLANE MIRROR IMAGE — FIVE MARK-SCHEME TICKS', [
+  const sMirror = sci11Steps(d.fg, 'PLANE MIRROR IMAGE — FIVE FACTS', [
     ['VIRTUAL', 'No real light behind mirror; cannot hit a screen'],
     ['UPRIGHT', 'Right way up (not inverted top-to-bottom)'],
     ['SAME SIZE', 'Exact same height as the real object'],

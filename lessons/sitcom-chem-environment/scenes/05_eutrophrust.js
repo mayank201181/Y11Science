@@ -11,13 +11,13 @@ scene('eutrophrust', S => {
 
   // 1. NPK Fertilisers & Leaching ('npk')
   const cNPK = sci11Card(d.fg,
-    '**NPK FERTILISERS & LEACHING:**\n• Crops need **N**itrogen, **P**hosphorus, and **K**alium (potassium)\n• Common N fertilisers: **NH₄NO₃**, **(NH₄)₂SO₄**, **urea**\n• **Leaching:** rainwater dissolves excess nitrates/phosphates and washes them into rivers → triggers **eutrophication**!',
+    '**NPK FERTILISERS & LEACHING (4BI1, NOT 4CH1):**\n• Crops need **N**itrogen, **P**hosphorus, and **K**alium (potassium)\n• Common N fertilisers: **NH₄NO₃**, **(NH₄)₂SO₄**, **urea**\n• **Leaching:** rainwater dissolves excess nitrates/phosphates and washes them into rivers → triggers **eutrophication**!',
     { w: 714, size: 22.5, tab: 'NPK & LEACHING', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 1: 5-Stage Eutrophication Pond & O2 Crash Meter ('eutro')
   const pondPanel = G(d.fg);
   E('rect', { x: -358, y: -234, width: 716, height: 468, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#22C55E', 'stroke-width': 4 }, pondPanel);
-  T(pondPanel, 0, -190, 'EUTROPHICATION — THE 5-STEP OXYGEN CRASH', { size: 21.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(pondPanel, 0, -190, 'EUTROPHICATION (4BI1) — THE 5-STEP OXYGEN CRASH', { size: 21.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left: Animated cross-section of lake (-330..+40, y: -146..+72)
   E('rect', { x: -332, y: -146, width: 374, height: 220, rx: 14, fill: '#0C4A6E', stroke: '#38BDF8', 'stroke-width': 3 }, pondPanel);

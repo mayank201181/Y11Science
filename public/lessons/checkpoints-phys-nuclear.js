@@ -25,7 +25,7 @@
         ['Isotopes', 'same proton number and identical chemistry, different neutron number and stability']
       ],
       qs: [
-        { q: 'In the Geiger–Marsden gold-foil experiment, what did the rare back-scatter of alpha particles prove?', o: ['Electrons sit inside the nucleus and repel alpha particles', 'Positive charge is spread evenly throughout the whole atom', 'Almost all mass and all positive charge sit in a tiny, dense central nucleus', 'Gold atoms contain no empty space between particles'], a: 2, e: 'Only a tiny, dense, positively charged nucleus can exert enough repulsive Coulomb force to bounce positive alpha particles straight back.' },
+        { q: 'Beyond 4PH1: in the Geiger–Marsden gold-foil experiment, what did the rare back-scatter of alpha particles prove?', o: ['Electrons sit inside the nucleus and repel alpha particles', 'Positive charge is spread evenly throughout the whole atom', 'Almost all mass and all positive charge sit in a tiny, dense central nucleus', 'Gold atoms contain no empty space between particles'], a: 2, e: 'Only a tiny, dense, positively charged nucleus can exert enough repulsive Coulomb force to bounce positive alpha particles straight back.' },
         { q: 'How many neutrons are inside a nucleus of uranium-235 (proton number 92)?', o: ['92', '143', '146', '235'], a: 1, e: 'Neutron number N = A − Z = 235 − 92 = 143 neutrons.' }
       ]
     },

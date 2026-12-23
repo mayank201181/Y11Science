@@ -43,7 +43,7 @@ scene('plants', S => {
   labelLine(partsG, 152, -102, 16, 0, 'Stigma (sticky)', { size: 19, fill: '#FDE68A', line: '#FBBF24', anchor: 'start' });
   labelLine(partsG, 152, -38, 10, 32, 'Style', { size: 19, fill: '#FDE68A', line: '#FBBF24', anchor: 'start' });
   labelLine(partsG, 152, 34, 42, 82, 'Ovary', { size: 19, fill: '#FDE68A', line: '#FBBF24', anchor: 'start' });
-  labelLine(partsG, 152, 104, 18, 90, 'Ovule (egg cell)', { size: 19, fill: '#DDD6FE', line: '#A78BFA', anchor: 'start' });
+  labelLine(partsG, 152, 104, 18, 90, 'Ovule (holds egg)', { size: 19, fill: '#DDD6FE', line: '#A78BFA', anchor: 'start' });
   T(partsG, -225, -148, '♂ STAMEN', { size: 19, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(partsG, 225, -148, '♀ CARPEL', { size: 19, weight: 800, anchor: 'middle', fill: '#FBBF24' });
 
@@ -179,7 +179,7 @@ scene('plants', S => {
   // 6. Seed Dispersal 5-Method Board ('disp')
   const dispG = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, dispG);
-  T(dispG, 0, -182, 'SEED DISPERSAL — CUTS COMPETITION & COLONISES', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(dispG, 0, -182, 'SEED DISPERSAL (BEYOND 4BI1) — CUTS COMPETITION', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(dispG, 0, -144, 'Avoids parent competition for **light, water, minerals & space**', { size: 19, weight: 700, anchor: 'middle', fill: '#BAE6FD', boldFill: '#56D69B', font: FB });
   const dCards = [
     ['WIND', 'Wings (sycamore)\nParachutes (dandelion)', '#38BDF8', -222, -46],

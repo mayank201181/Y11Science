@@ -38,7 +38,7 @@ scene('cold', S => {
   // Bespoke PANIC + OIL RIG Console for Mole ('mole1')
   const mCon = G(d.fg);
   E('rect', { x: -350, y: -186, width: 700, height: 372, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, mCon);
-  T(mCon, 0, -142, 'TWO GOLDEN MNEMONICS FOR EVERY CELL', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(mCon, 0, -142, 'TWO GOLDEN MNEMONICS FOR ELECTROLYSIS', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -324, y: -102, width: 312, height: 246, rx: 16, fill: 'rgba(56,189,248,0.10)', stroke: '#38BDF8', 'stroke-width': 3 }, mCon);
   T(mCon, -168, -60, 'P · A · N · I · C', { size: 28, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(mCon, -168, -8, '**Positive** is **Anode** (+)', { size: 20, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });

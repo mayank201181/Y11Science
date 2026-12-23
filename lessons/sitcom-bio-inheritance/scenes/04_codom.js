@@ -82,7 +82,7 @@ scene('codom', S => {
   // 3. X-Linked Recessive Panel ('xlink' + 'haem')
   const xlPanel = G(d.fg);
   E('rect', { x: -355, y: -235, width: 710, height: 470, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, xlPanel);
-  const xlTitle = T(xlPanel, 0, -192, 'X-LINKED RECESSIVE — WHY MALES ARE HIT HARDER', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const xlTitle = T(xlPanel, 0, -192, 'X-LINKED RECESSIVE TRAITS (BEYOND 4BI1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Sub-layer A: X vs Y Chromosome visual ('xlink')
   const xyG = G(xlPanel);
@@ -103,7 +103,7 @@ scene('codom', S => {
   T(xyG, 123, 24, 'FEMALES (XX) — TWO Xs!', { size: 19, weight: 800, anchor: 'middle', fill: '#F9A8D4' });
   T(xyG, 123, 56, 'Heterozygous XᴴXʰ = unaffected **carrier**!\n**Colour blindness (Xⁿ)** & **haemophilia (Xʰ)**', { size: 16, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB, lh: 24 });
 
-  const xRule = chip(xyG, 'EXAM RULE: ALWAYS ATTACH ALLELES TO X (XᴴXʰ, XʰY)!', { size: 18.5, fill: '#78350F', stroke: '#FFE45C', sw: 3, color: '#FFFFFF' });
+  const xRule = chip(xyG, 'RULE: ALWAYS ATTACH ALLELES TO X (XᴴXʰ, XʰY)!', { size: 18.5, fill: '#78350F', stroke: '#FFE45C', sw: 3, color: '#FFFFFF' });
   tr(xRule, 0, 174);
 
   // Sub-layer B: Haemophilia Cross X^H X^h x X^H Y ('haem')
@@ -206,7 +206,7 @@ scene('codom', S => {
       const onHm = t >= at('haem') - 0.05;
       op(xyG, onHm ? 0 : 1);
       op(hmG, onHm ? 1 : 0);
-      setText(xlTitle, onHm ? 'HAEMOPHILIA CROSS: XᴴXʰ × XᴴY' : 'X-LINKED RECESSIVE — WHY MALES ARE HIT HARDER');
+      setText(xlTitle, onHm ? 'HAEMOPHILIA CROSS (BEYOND 4BI1): XᴴXʰ × XᴴY' : 'X-LINKED RECESSIVE TRAITS (BEYOND 4BI1)');
       hmBoxes.forEach((b, i) => op(b, onHm ? P(t, at('haem') + 0.15 + i * 0.25, 0.35, pop) : 0));
     }
     if (t >= at('pedigree') && t <= end('pedigree') + 0.3) {

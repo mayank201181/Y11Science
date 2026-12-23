@@ -56,7 +56,7 @@ scene('cold', S => {
     { w: 695, size: 24, tab: 'ENERGY & RADIATION', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const cCell1 = sci11Card(d.fg,
-    '**BIOLOGY IN THE ENVIRONMENT:**\n• **CO** binds haemoglobin → stops **O₂** transport\n• **Photosynthesis** removes CO₂; **eutrophication** crashes lake O₂!',
+    '**BIOLOGY IN THE ENVIRONMENT:**\n• **CO** binds haemoglobin → blood carries less **O₂**\n• **Photosynthesis** removes CO₂; **eutrophication** crashes lake O₂!',
     { w: 695, size: 24, tab: 'BIO-CHEM BRIDGE', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#56D69B' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 620, 300] })

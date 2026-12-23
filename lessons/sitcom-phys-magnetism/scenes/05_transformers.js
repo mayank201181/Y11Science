@@ -116,13 +116,13 @@ scene('transformers', S => {
   // Stage 4: Step-Down Transformer
   E('rect', { x: 146, y: -32, width: 100, height: 80, rx: 10, fill: '#4C1D95', stroke: '#A78BFA', 'stroke-width': 3 }, gGrid);
   T(gGrid, 196, 2, 'STEP-DOWN\nSUBSTAT.', { size: 14, weight: 800, anchor: 'middle', fill: '#DDD6FE', lh: 19 });
-  T(gGrid, 196, 38, '↓ V safe', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(gGrid, 196, 38, '↓ to 230 V', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Stage 5: Homes (230 V)
   E('path', { d: 'M258,-2 L294,-38 L330,-2 L330,48 L258,48 Z', fill: '#0F766E', stroke: '#99F6E4', 'stroke-width': 3 }, gGrid);
   T(gGrid, 294, 12, 'HOMES', { size: 15, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(gGrid, 294, 36, '230 V', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(gGrid, 0, 114, 'Step **UP** near power station → low cable current → **high efficiency!**', { size: 20, weight: 800, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB });
-  T(gGrid, 0, 154, 'Step **DOWN** in stages near towns → **safe 230 V AC** supply!', { size: 20, weight: 800, anchor: 'middle', fill: '#E2E8F0', boldFill: '#FFE45C', font: FB });
+  T(gGrid, 0, 154, 'Step **DOWN** in stages near towns → **230 V AC** (can still kill!)', { size: 20, weight: 800, anchor: 'middle', fill: '#E2E8F0', boldFill: '#FFE45C', font: FB });
 
   // 7. Equation Cascade: P = VI -> P_loss = I²R
   const gLoss = G(d.fg);
@@ -141,13 +141,13 @@ scene('transformers', S => {
   T(gNum, 0, -186, 'PROOF: 1 MW SENT THROUGH 10 Ω CABLES', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Bar 1: Low Voltage 1,000 V -> 10 MW LOST!
   E('rect', { x: -328, y: -138, width: 656, height: 122, rx: 14, fill: 'rgba(239,68,68,0.12)', stroke: '#FF6B6B', 'stroke-width': 3 }, gNum);
-  T(gNum, -304, -104, 'AT 1,000 V:  I = 1,000 A  →  P_loss = 1,000² × 10 = **10 MW LOST!**', { size: 19, weight: 800, fill: '#FFFFFF', boldFill: '#FF6B6B', font: FB });
+  T(gNum, -304, -104, 'AT 10,000 V:  I = 100 A  →  P_loss = 100² × 10 = **100 kW LOST!**', { size: 19, weight: 800, fill: '#FFFFFF', boldFill: '#FF6B6B', font: FB });
   const barBad = meter(gNum, { w: 590, h: 30, color: '#EF4444' }); tr(barBad, -304, -74);
   // Bar 2: High Voltage 100,000 V -> 1 kW LOST!
   E('rect', { x: -328, y: 8, width: 656, height: 122, rx: 14, fill: 'rgba(34,197,94,0.12)', stroke: '#56D69B', 'stroke-width': 3 }, gNum);
-  T(gNum, -304, 42, 'AT 100,000 V (×100):  I = 10 A  →  P_loss = 10² × 10 = **1,000 W (1 kW)!**', { size: 19, weight: 800, fill: '#FFFFFF', boldFill: '#56D69B', font: FB });
+  T(gNum, -304, 42, 'AT 100,000 V (×10):  I = 10 A  →  P_loss = 10² × 10 = **1,000 W (1 kW)!**', { size: 19, weight: 800, fill: '#FFFFFF', boldFill: '#56D69B', font: FB });
   const barGood = meter(gNum, { w: 590, h: 30, color: '#56D69B' }); tr(barGood, -304, 72);
-  const saveChip = chip(gNum, '100× HIGHER VOLTAGE  →  10,000× LESS WASTED HEAT!', { size: 21, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFE45C' });
+  const saveChip = chip(gNum, '10× HIGHER VOLTAGE  →  100× LESS WASTED HEAT!', { size: 21, fill: '#14532D', stroke: '#56D69B', sw: 3, color: '#FFE45C' });
   tr(saveChip, 0, 178);
 
   d.shot(0, { set: 'stage', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

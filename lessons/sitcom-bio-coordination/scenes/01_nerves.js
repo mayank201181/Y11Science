@@ -50,8 +50,8 @@ scene('nerves', S => {
 
   // 3. Voluntary vs Involuntary comparison
   const cVol = sci11Compare(d.fg,
-    { title: 'VOLUNTARY ACTION', col: SCI11.sky, body: '• Consciously decided by **brain**\n• More synapses & processing\n• Example: lifting a pen\n• Slower (**~500 ms**)' },
-    { title: 'INVOLUNTARY / REFLEX', col: SCI11.emerald, body: '• **Automatic** — bypasses conscious brain\n• Routed via **spinal cord** (fewer synapses)\n• Protective (withdraw, blink)\n• Rapid (**~80 ms**)' },
+    { title: 'VOLUNTARY ACTION', col: SCI11.sky, body: '• Consciously decided by **brain**\n• More synapses & processing\n• Example: lifting a pen\n• Slower (**~250 ms**)' },
+    { title: 'INVOLUNTARY / REFLEX', col: SCI11.emerald, body: '• **Automatic** — bypasses conscious brain\n• **Spinal cord** or brain stem (few synapses)\n• Protective (withdraw, blink)\n• Rapid (**~80 ms**)' },
     { w: 720 });
 
   // 4. SHOWPIECE 1: Animated 7-Step Reflex Arc diagram

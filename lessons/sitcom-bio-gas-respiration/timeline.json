@@ -185,54 +185,54 @@
    "short": "Aerobic & anaerobic",
    "card": true,
    "start": 282.692,
-   "end": 386.805,
+   "end": 387.168,
    "lines": [
     {
      "id": "notbreath",
      "start": 284.492,
-     "end": 296.737,
-     "cap": "**Dr Patel:** Stamp it: **RESPIRATION ≠ BREATHING!** Respiration is an **exothermic** reaction releasing energy inside living cells. NEVER write 'creates' energy — write **RELEASES energy** from glucose as **ATP** and heat.",
+     "end": 297.271,
+     "cap": "**Dr Patel:** Stamp it: **RESPIRATION ≠ BREATHING!** Respiration is an **exothermic** reaction releasing energy inside living cells. NEVER write 'creates' energy — write **RELEASES energy** from glucose to make **ATP**, plus heat.",
      "who": "dr_patel"
     },
     {
      "id": "aerobic",
-     "start": 297.017,
-     "end": 317.391,
-     "cap": "**Mole:** **Aerobic respiration** completely oxidises glucose with oxygen on mitochondrial **cristae**: **glucose + oxygen → carbon dioxide + water**, balanced as **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O**, releasing **~2,870 kJ per mole**.",
+     "start": 297.551,
+     "end": 317.37,
+     "cap": "**Mole:** **Aerobic respiration** completely oxidises glucose with oxygen in the **mitochondria**: **glucose + oxygen → carbon dioxide + water**, balanced as **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O**, releasing **~2,870 kJ per mole**.",
      "who": "mole"
     },
     {
      "id": "uses",
-     "start": 317.671,
-     "end": 328.039,
-     "cap": "**Cell:** Released **ATP** fuels five jobs: **muscle contraction**, **active transport**, **protein synthesis**, **cell division** for growth, and **maintaining body temperature**.",
+     "start": 317.65,
+     "end": 328.402,
+     "cap": "**Cell:** The **ATP** and heat produced power five jobs: **muscle contraction**, **active transport**, **protein synthesis**, **cell division** for growth, and **maintaining body temperature**.",
      "who": "cell"
     },
     {
      "id": "humanan",
-     "start": 328.319,
-     "end": 342.505,
+     "start": 328.682,
+     "end": 342.868,
      "cap": "**Rohan:** During a sprint when oxygen runs short, muscles run **anaerobic respiration** — partial glucose breakdown **without oxygen** in the **cytoplasm**, low energy: **glucose → lactic acid**! Zero CO₂ — causing leg burn!",
      "who": "rohan"
     },
     {
      "id": "debt",
-     "start": 342.785,
-     "end": 355.436,
+     "start": 343.148,
+     "end": 355.799,
      "cap": "**Joule:** After sprinting, fast breathing and pulse repay **oxygen debt** — extra O₂ oxidising lactic acid or rebuilding glucose in the **liver**. Complete aerobic breakdown yields far more energy per glucose.",
      "who": "joule"
     },
     {
      "id": "yeast",
-     "start": 355.716,
-     "end": 373.956,
+     "start": 356.079,
+     "end": 374.319,
      "cap": "**Mole:** In **yeast**, anaerobic **fermentation** in cytoplasm gives low energy: **glucose → ethanol + carbon dioxide**, **C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂** — used in **brewing**, **baking** (CO₂ raises dough), and **biofuel**.",
      "who": "mole"
     },
     {
      "id": "oiltest",
-     "start": 374.236,
-     "end": 385.905,
+     "start": 374.599,
+     "end": 386.268,
      "cap": "**Dr Patel:** Yeast tube test: **Tube A** under an **oil layer** (fermentation) yields **2 CO₂** per glucose; open **Tube B** (aerobic) yields **6 CO₂** — **3 times** more CO₂ per glucose.",
      "who": "dr_patel"
     }
@@ -243,48 +243,48 @@
    "title": "Plant gas exchange & indicator",
    "short": "Leaves & indicator",
    "card": true,
-   "start": 386.805,
-   "end": 468.281,
+   "start": 387.168,
+   "end": 468.644,
    "lines": [
     {
      "id": "always",
-     "start": 388.605,
-     "end": 401.683,
+     "start": 388.968,
+     "end": 402.046,
      "cap": "**Cell:** Plant trap: NEVER write 'plants only respire at night'! Living plant cells **respire 24/7**, using O₂ and releasing CO₂. In light they **also photosynthesise**, giving a **NET balance**.",
      "who": "cell"
     },
     {
      "id": "stomata",
-     "start": 401.963,
-     "end": 414.549,
+     "start": 402.326,
+     "end": 414.912,
      "cap": "**Dr Patel:** Gases cross leaves via **stomata** (singular: **stoma**), mainly on the shaded **lower epidermis** cutting water loss, controlled by **guard cells**. Moist **spongy mesophyll** air spaces speed diffusion beneath the waxy **cuticle**.",
      "who": "dr_patel"
     },
     {
      "id": "three",
-     "start": 414.829,
-     "end": 429.229,
+     "start": 415.192,
+     "end": 429.592,
      "cap": "**Joule:** Three regimes: **darkness** (respiration only) → **net O₂ in, CO₂ out**; **compensation point** (dim light, photosynthesis equals respiration) → **zero net exchange**; **bright light** (photosynthesis > respiration) → **net CO₂ in, O₂ out**.",
      "who": "joule"
     },
     {
      "id": "indicol",
-     "start": 429.509,
-     "end": 443.312,
+     "start": 429.872,
+     "end": 443.675,
      "cap": "**Mole:** **Hydrogencarbonate indicator** tracks CO₂ via pH (CO₂ forms weak acid): **purple** at **low CO₂** (alkaline), **orange-red** at atmospheric CO₂, **yellow** at **high CO₂** (acidic).",
      "who": "mole"
     },
     {
      "id": "tubes",
-     "start": 443.592,
-     "end": 455.645,
+     "start": 443.955,
+     "end": 456.008,
      "cap": "**Rohan:** Four pondweed tubes: **bright light** → **purple**; **foil dark** → **yellow**; **dim compensation point** → **orange-red** (still respiring, zero net change); **no-plant control** → stays orange-red!",
      "who": "rohan"
     },
     {
      "id": "mathnet",
-     "start": 455.925,
-     "end": 467.381,
+     "start": 456.288,
+     "end": 467.744,
      "cap": "**Dr Patel:** Dim-light maths: photosynthesis makes **4 units** O₂/min while respiration uses **6 units** → **4 − 6 = −2**, a **net uptake of 2 units O₂/min**.",
      "who": "dr_patel"
     }
@@ -295,48 +295,48 @@
    "title": "Smoking, recovery & emphysema",
    "short": "Smoking & recovery",
    "card": true,
-   "start": 468.281,
-   "end": 557.459,
+   "start": 468.644,
+   "end": 558.547,
    "lines": [
     {
      "id": "liver",
-     "start": 470.081,
-     "end": 487.084,
+     "start": 470.444,
+     "end": 487.447,
      "cap": "**Cell:** Finish track recovery: blood carries **lactic acid** to the **liver**, where extra **O₂** (**oxygen debt**) oxidises it or rebuilds glucose. Fitter athletes supply O₂ faster → less lactic acid → smaller debt → faster pulse recovery.",
      "who": "cell"
     },
     {
      "id": "tar",
-     "start": 487.364,
-     "end": 498.713,
+     "start": 487.727,
+     "end": 499.076,
      "cap": "**Dr Patel:** For **smoking**, name the chemical and mechanism: **tar** **paralyses and destroys cilia** → mucus and bacteria cause **smoker's cough** and **bronchitis** — AND tar holds **carcinogens** causing **lung cancer**.",
      "who": "dr_patel"
     },
     {
      "id": "nicotine",
-     "start": 498.993,
-     "end": 511.153,
+     "start": 499.356,
+     "end": 511.516,
      "cap": "**Mole:** **Nicotine** is the **addictive** stimulant raising **heart rate**, **blood pressure**, and **vasoconstriction** — driving **atherosclerosis** (fatty artery deposits), clots, **coronary heart disease**, and strokes.",
      "who": "mole"
     },
     {
      "id": "co",
-     "start": 511.433,
-     "end": 526.303,
+     "start": 511.796,
+     "end": 526.666,
      "cap": "**Mole:** **Carbon monoxide (CO)** binds **~200 times stronger** than O₂ — almost irreversibly — to **haemoglobin**, forming **carboxyhaemoglobin**. Blood carries **less oxygen**, straining the heart and causing **low birth weight**.",
      "who": "mole"
     },
     {
      "id": "emphysema",
-     "start": 526.583,
-     "end": 542.455,
-     "cap": "**Joule:** Smoke **particulates** irritate airways; coughing destroys alveolar walls — **emphysema**. Small alveoli merge into giant sacs, slashing **surface area** in **Fick's Law** → **breathless at rest**. Bronchitis + emphysema = **COPD**.",
+     "start": 526.946,
+     "end": 543.543,
+     "cap": "**Joule:** Smoke **particulates** irritate airways; chemicals in the smoke break down alveolar walls — **emphysema**. Small alveoli merge into giant sacs, slashing **surface area** in **Fick's Law** → **breathless at rest**. Bronchitis + emphysema = **COPD**.",
      "who": "joule"
     },
     {
      "id": "swaptrap",
-     "start": 542.735,
-     "end": 556.559,
+     "start": 543.823,
+     "end": 557.647,
      "cap": "**Rohan:** Zero swaps! **Tar** = dead cilia + cancer. **CO** = carboxyhaemoglobin (less O₂). **Nicotine** = addiction + ↑ HR/BP. **Emphysema** = lost surface area!",
      "who": "rohan"
     }
@@ -347,62 +347,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 557.459,
-   "end": 644.465,
+   "start": 558.547,
+   "end": 645.767,
    "lines": [
     {
      "id": "intro",
-     "start": 559.259,
-     "end": 564.059,
+     "start": 560.347,
+     "end": 565.147,
      "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 traps — guard every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 564.339,
-     "end": 581.853,
-     "cap": "**Rohan:** **Expand = Drop Pressure** (V ↑, P ↓ → air in). **16% O₂ + 4% CO₂ + Steam** (N₂ = 78%). **Fick's 3 Levers** (Area × Gradient ÷ Distance). **P-O-Y Indicator** (Purple low, Orange-red neutral, Yellow high CO₂)!",
+     "start": 565.427,
+     "end": 583.155,
+     "cap": "**Rohan:** **Expand = Drop Pressure** (V ↑, P ↓ → air in). **16% O₂ + 4% CO₂ + Water vapour** (N₂ = 78%). **Fick's 3 Levers** (Area × Gradient ÷ Distance). **P-O-Y Indicator** (Purple low, Orange-red normal air, Yellow high CO₂)!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 582.133,
-     "end": 590.517,
+     "start": 583.435,
+     "end": 591.819,
      "cap": "**Dr Patel:** Trap 1: confusing **respiration** with **breathing**, or writing **'creates energy'**. Respiration is an exothermic cell reaction **RELEASING** energy.",
      "who": "dr_patel"
     },
     {
      "id": "t2",
-     "start": 590.797,
-     "end": 598.691,
+     "start": 592.099,
+     "end": 599.993,
      "cap": "**Joule:** Trap 2: saying **'lungs expand themselves'** or muscles contract to exhale at rest. Lungs have **NO muscle**; rest expiration is **passive**.",
      "who": "joule"
     },
     {
      "id": "t3",
-     "start": 598.971,
-     "end": 609.189,
+     "start": 600.273,
+     "end": 610.491,
      "cap": "**Mole:** Trap 3: saying human anaerobic respiration makes **CO₂** or **ethanol**. Humans make **lactic acid ONLY**; **yeast** makes **ethanol + CO₂**.",
      "who": "mole"
     },
     {
      "id": "t4",
-     "start": 609.469,
-     "end": 622.227,
+     "start": 610.771,
+     "end": 623.529,
      "cap": "**Cell:** Trap 4: crediting low O₂ as main trigger, or swapping **bronchi** and **bronchioles**. Chemoreceptors sense **CO₂ / pH ↓**; trachea → **bronchi** → **bronchioles** → alveoli.",
      "who": "cell"
     },
     {
      "id": "t5",
-     "start": 622.507,
-     "end": 630.72,
+     "start": 623.809,
+     "end": 632.022,
      "cap": "**Cell:** Trap 5: claiming **'plants only respire at night'**. Plants respire **24/7**; bright light gives **net CO₂ uptake**.",
      "who": "cell"
     },
     {
      "id": "t6",
-     "start": 631.0,
-     "end": 643.565,
+     "start": 632.302,
+     "end": 644.867,
      "cap": "**Rohan:** Trap 6: swapping **tar** and **CO**, or skipping **disinfectant** on boiled control peas. **Tar** = cancer/cilia; **CO** = carboxyhaemoglobin; **disinfectant** kills microbes!",
      "who": "rohan"
     }
@@ -413,109 +413,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 644.465,
-   "end": 773.911,
+   "start": 645.767,
+   "end": 775.213,
    "lines": [
     {
      "id": "intro",
-     "start": 646.265,
-     "end": 652.537,
+     "start": 647.567,
+     "end": 653.839,
      "cap": "**Rohan:** Five rapid Gas Exchange & Respiration questions! Call out each answer before the ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 652.817,
-     "end": 658.727,
+     "start": 654.119,
+     "end": 660.029,
      "cap": "**Joule:** Question 1: During **inspiration**, what happens to the **diaphragm**, **thoracic volume**, **pressure**, and airflow?",
      "who": "joule"
     },
     {
      "id": "a1",
-     "start": 663.007,
-     "end": 671.156,
+     "start": 664.309,
+     "end": 672.458,
      "cap": "**Joule:** Diaphragm **contracts & flattens** (external intercostals raise ribs) → **volume rises** → **pressure falls below atmospheric** → air flows **IN**.",
      "who": "joule"
     },
     {
      "id": "q2",
-     "start": 671.436,
-     "end": 677.665,
+     "start": 672.738,
+     "end": 678.967,
      "cap": "**Mole:** Question 2: Give the **balanced symbol equation** for **aerobic respiration**, and its main organelle.",
      "who": "mole"
     },
     {
      "id": "a2",
-     "start": 681.945,
-     "end": 689.924,
+     "start": 683.247,
+     "end": 691.226,
      "cap": "**Mole:** **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O**, mainly inside **mitochondria**.",
      "who": "mole"
     },
     {
      "id": "q3",
-     "start": 690.204,
-     "end": 696.86,
+     "start": 691.506,
+     "end": 698.162,
      "cap": "**Cell:** Question 3: Contrast anaerobic products in **human muscles** vs **yeast**, and define **oxygen debt**.",
      "who": "cell"
     },
     {
      "id": "a3",
-     "start": 701.14,
-     "end": 712.041,
+     "start": 702.442,
+     "end": 713.343,
      "cap": "**Rohan:** Human muscles make **lactic acid**; yeast makes **ethanol + CO₂**. **Oxygen debt** is extra O₂ needed after exercise to remove lactic acid in the liver!",
      "who": "rohan"
     },
     {
      "id": "q4",
-     "start": 712.321,
-     "end": 719.596,
+     "start": 713.623,
+     "end": 720.898,
      "cap": "**Dr Patel:** Question 4: Give **hydrogencarbonate indicator** colours for pondweed in bright light, darkness, and at the compensation point.",
      "who": "dr_patel"
     },
     {
      "id": "a4",
-     "start": 723.876,
-     "end": 732.132,
+     "start": 725.178,
+     "end": 733.434,
      "cap": "**Rohan:** Bright light: **purple** (low CO₂); darkness: **yellow** (high CO₂); compensation point: **orange-red** (no net change)!",
      "who": "rohan"
     },
     {
      "id": "q5",
-     "start": 732.412,
-     "end": 739.772,
+     "start": 733.714,
+     "end": 741.074,
      "cap": "**Dr Patel:** Question 5: Which smoke chemical cuts oxygen transport, what molecule does it form, and how does **emphysema** cut diffusion?",
      "who": "dr_patel"
     },
     {
      "id": "a5",
-     "start": 744.052,
-     "end": 752.543,
+     "start": 745.354,
+     "end": 753.845,
      "cap": "**Mole:** **Carbon monoxide** forms **carboxyhaemoglobin**; **emphysema** destroys alveolar walls, slashing **surface area** in Fick's Law.",
      "who": "mole"
     },
     {
      "id": "outro",
-     "start": 752.823,
-     "end": 758.241,
+     "start": 754.125,
+     "end": 759.543,
      "cap": "**Dr Patel:** Sharp work. Open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 758.521,
-     "end": 763.983,
+     "start": 759.823,
+     "end": 765.285,
      "cap": "**Dr Patel:** Five out of five, Rohan! Oxygen debt repaid — here is our lab's Gold Alveolus Badge.",
      "who": "dr_patel"
     },
     {
      "id": "sting2",
-     "start": 764.263,
-     "end": 772.711,
+     "start": 765.565,
+     "end": 774.013,
      "cap": "**Rohan:** YES! I just sighed because my lungs expanded— no, because my **diaphragm flattened, volume rose, and pressure dropped below atmospheric**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 773.911
+ "total": 775.213
 }

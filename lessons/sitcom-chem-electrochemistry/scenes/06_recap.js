@@ -7,7 +7,7 @@ scene('recap', S => {
   d.who('rohan'); d.who('dr_patel'); d.who('cell'); d.who('mole'); d.who('joule');
 
   const banner = sci11Card(d.fg,
-    '**SAVE YOURSELF SOME MARKS**\nFour IGCSE memory hooks + six Edexcel 4CH1 examiner traps',
+    '**SAVE YOURSELF SOME MARKS**\nFour IGCSE memory hooks + six common traps (5 & most of 6: beyond 4CH1)',
     { w: 720, size: 29, stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const hk1 = sci11Card(d.fg, '**PANIC & OIL RIG!** Positive Anode (Loss) · Negative Cathode (Gain)', { w: 720, size: 19.5, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
@@ -19,7 +19,7 @@ scene('recap', S => {
     ['t1', 'TRAP 1', '✗  "Electrons swim through the molten or aqueous electrolyte"\n✓  Electrons move **ONLY in external wires & electrodes** · Mobile **IONS** carry charge in the liquid!'],
     ['t2', 'TRAP 2', '✗  "Solid ionic compounds have no ions"\n✓  Solid ionic compounds **DO have ions** — they are simply **fixed in the lattice** until molten or dissolved!'],
     ['t3', 'TRAP 3', '✗  "Aqueous KBr or NaCl deposits potassium or sodium metal at the cathode"\n✓  K and Na are above H in reactivity — **H₂ gas** forms instead (**2H⁺ + 2e⁻ → H₂**)!'],
-    ['t4', 'TRAP 4', '✗  "Br⁻ → Br + e⁻" or saying dilute KBr "runs out" of bromide\n✓  Halogens are **diatomic** (**2Br⁻ → Br₂ + 2e⁻**) · Dilute halide gives O₂ via **preferential discharge of OH⁻**!'],
+    ['t4', 'TRAP 4', '✗  "Br⁻ → Br + e⁻" or saying dilute KBr "runs out" of bromide\n✓  Halogens are **diatomic** (**2Br⁻ → Br₂ + 2e⁻**) · Only very dilute halide gives O₂ via **preferential discharge of OH⁻**!'],
     ['t5', 'TRAP 5', '✗  Forgetting **cryolite** or **anode replacement** in aluminium extraction\n✓  Cryolite lowers temperature (**~2050 °C → ~950 °C**) to save energy · Hot O₂ burns carbon anodes (**C + O₂ → CO₂**)!'],
     ['t6', 'TRAP 6', '✗  "Put the spoon on one electrode" or muddling **CuSO₄(aq)** colour change\n✓  Specify **spoon = cathode (−)** · Blue CuSO₄ **fades** with carbon electrodes, stays **constant** with copper!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 23, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);

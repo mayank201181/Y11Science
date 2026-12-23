@@ -179,7 +179,7 @@
                       "H⁺(aq) + OH⁻(aq) → H₂O(l)"
                   ],
                   "a": 3,
-                  "e": "Cancelling unchanged spectator ions leaves H⁺(aq) + OH⁻(aq) → H₂O(l) for every strong-acid neutralisation."
+                  "e": "Cancelling unchanged spectator ions leaves H⁺(aq) + OH⁻(aq) → H₂O(l) for every strong acid + strong alkali."
               },
               {
                   "q": "What is formed when dilute sulfuric acid reacts with aqueous ammonia?",
@@ -228,7 +228,7 @@
                       "CuO and MgO"
                   ],
                   "a": 1,
-                  "e": "ZnO and Al₂O₃ are the two key IGCSE amphoteric oxides reacting with both acids and alkalis."
+                  "e": "ZnO and Al₂O₃ react with both acids and alkalis, so they are amphoteric (beyond 4CH1)."
               },
               {
                   "q": "Both CO₂ and Cl₂ are acidic gases that turn damp blue litmus paper red. How does damp litmus distinguish chlorine?",
@@ -248,19 +248,19 @@
           "words": [
               [
                   "Solubility rules",
-                  "All nitrates and SNAP (Na⁺, K⁺, NH₄⁺) soluble; carbonates/hydroxides insoluble except SNAP"
+                  "All nitrates and SNAP (Na⁺, K⁺, NH₄⁺) soluble; carbonates/hydroxides insoluble except SNAP (Ca(OH)₂ slightly soluble)"
               ],
               [
                   "Route 1: excess base",
-                  "Warm acid, add excess insoluble CuO, filter, heat to crystallisation, pat dry"
+                  "Warm acid, add excess insoluble CuO, filter, heat to crystallisation point, cool, filter, pat dry"
               ],
               [
                   "Route 2: titration",
-                  "For soluble SNAP alkalis; titrate with indicator, repeat dye-free, then crystallise"
+                  "For Na⁺, K⁺, NH₄⁺ salts: titrate with indicator, repeat without it, then crystallise"
               ],
               [
                   "Route 3: precipitation",
-                  "Mix two soluble solutions for insoluble salt, filter, wash with distilled water, dry"
+                  "Mix two soluble solutions for insoluble salt, filter, wash with distilled water, dry in a warm oven"
               ],
               [
                   "Water of crystallisation",

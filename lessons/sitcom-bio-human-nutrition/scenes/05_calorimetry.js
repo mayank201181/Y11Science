@@ -107,8 +107,8 @@ scene('calorimetry', S => {
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, upPanel);
   T(upPanel, 0, -180, 'IMPROVING ACCURACY — LAB UPGRADES vs BOMB CALORIMETER', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const upCmp = sci11Compare(upPanel,
-    { title: 'SCHOOL LAB UPGRADES', col: '#38BDF8', body: '• **Foil / mineral-wool draught shield** around boiling tube\n• **Lid** around thermometer\n• **Stir** before peak reading\n• **Repeat** for a mean' },
-    { title: 'BOMB CALORIMETER', col: '#56D69B', body: '• Sealed steel chamber\n• Supplied with **pure O₂** (complete combustion!)\n• Insulated **water jacket**\n• Used for food labels' },
+    { title: 'SCHOOL LAB UPGRADES', col: '#38BDF8', body: '• **Foil / mineral-wool draught shield** around boiling tube\n• **Lid** around thermometer\n• **Stir** before peak reading\n• **Repeat** for reliability (mean)' },
+    { title: 'BOMB CALORIMETER', col: '#56D69B', body: '• Sealed steel chamber\n• Supplied with **pure O₂** (complete combustion!)\n• Insulated **water jacket**\n• Source of label energy factors' },
     { w: 676 });
   tr(upCmp, 0, 22);
 

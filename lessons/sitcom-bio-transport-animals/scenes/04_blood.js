@@ -152,7 +152,7 @@ scene('blood', S => {
 
   // 3 Cascade Step Boxes below vessel
   const cSteps = [
-    ['1. PLATELETS CLUMP', 'Cell fragments (no nucleus) stick & release clotting factors (+ Ca²⁺, Vit K)', -222, '#C4B5FD'],
+    ['1. PLATELETS CLUMP', 'Cell fragments (no nucleus) stick & release clotting factors (+ Ca²⁺)', -222, '#C4B5FD'],
     ['2. FIBRINOGEN → FIBRIN', 'Soluble **fibrinogen** converts to insoluble **fibrin** threads!', 0, '#FFE45C'],
     ['3. CLOT → SCAB', '**Fibrin mesh** traps RBCs → stops blood loss & blocks pathogens!', 222, '#56D69B'],
   ];
@@ -163,7 +163,7 @@ scene('blood', S => {
   });
 
   // Thrombosis warning bar at bottom (illuminates on 'why')
-  const thromBar = chip(clotPanel, 'THROMBOSIS: Clot inside an INTACT coronary artery causes a heart attack!', { size: 15.5, fill: '#7F1D1D', stroke: '#FB7185', sw: 2.5, color: '#FFFFFF' });
+  const thromBar = chip(clotPanel, 'THROMBOSIS: a clot where a plaque bursts in a coronary artery → heart attack!', { size: 15.5, fill: '#7F1D1D', stroke: '#FB7185', sw: 2.5, color: '#FFFFFF' });
   tr(thromBar, 0, 174);
   const clotFoot = T(clotPanel, 0, 218, '', { size: 15.5, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
 
@@ -217,7 +217,7 @@ scene('blood', S => {
       op(thromBar, sWhy ? 1 : 0.35);
       setText(clotFoot, sWhy
         ? 'Stops blood loss & pathogen entry · Always soluble fibrinogen → insoluble fibrin!'
-        : 'Platelets + Ca²⁺ + Vitamin K → soluble fibrinogen converts to insoluble fibrin mesh');
+        : 'Platelets + clotting factors → soluble fibrinogen converts to insoluble fibrin mesh');
     }
   };
 });

@@ -12,12 +12,12 @@ scene('recap', S => {
     { w: 720, size: 30, stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const hk1 = sci11Card(d.fg, '**Expand = Drop Pressure:** Diaphragm flat + ribs up/out → V ↑, P ↓ → air IN!', { w: 720, size: 17.5, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
-  const hk2 = sci11Card(d.fg, '**16% O₂ + 4% CO₂ + Steam:** Less O₂, 100× more CO₂, N₂ stays 78%!', { w: 720, size: 17.5, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
+  const hk2 = sci11Card(d.fg, '**16% O₂ + 4% CO₂ + Water vapour:** Less O₂, 100× more CO₂, N₂ stays 78%!', { w: 720, size: 17.5, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
   const hk3 = sci11Card(d.fg, "**Fick's 3 Levers:** Bigger Area × Steeper Gradient ÷ Shorter Distance (1–2 µm)", { w: 720, size: 17, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
-  const hk4 = sci11Card(d.fg, '**P-O-Y Indicator:** Purple = low CO₂ · Orange-red = neutral · Yellow = high CO₂', { w: 720, size: 17, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
+  const hk4 = sci11Card(d.fg, '**P-O-Y Indicator:** Purple = low CO₂ · Orange-red = normal air · Yellow = high CO₂', { w: 720, size: 17, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
 
   const TRAPS = [
-    ['t1', 'TRAP 1', '✗  Confusing respiration with breathing, or writing respiration "creates" energy\n✓  Respiration is an exothermic cell reaction **RELEASING** energy (ATP + heat)!'],
+    ['t1', 'TRAP 1', '✗  Confusing respiration with breathing, or writing respiration "creates" energy\n✓  Respiration is an exothermic cell reaction **RELEASING** energy (for ATP + heat)!'],
     ['t2', 'TRAP 2', '✗  Claiming "the lungs expand themselves", or muscles contract to exhale at rest\n✓  Lungs have **NO muscle** · Rest expiration is **passive** (diaphragm & ext. intercostals relax)!'],
     ['t3', 'TRAP 3', '✗  Saying human muscle anaerobic respiration produces CO₂ & water or ethanol\n✓  Humans make **lactic acid ONLY** · **Yeast** fermentation makes **ethanol + CO₂**!'],
     ['t4', 'TRAP 4', '✗  Crediting low O₂ as main breathing trigger, or swapping bronchi & bronchioles\n✓  Chemoreceptors sense **rising CO₂ / pH ↓** · Order: trachea → **bronchi** → **bronchioles** → alveoli!'],

@@ -69,7 +69,7 @@ scene('cold', S => {
     { w: 690, size: 23.5, tab: 'BLOOD PRECISION', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   const cJoule = sci11Card(d.fg,
-    '**PRESSURE, DOUBLE PUMP & CARDIAC MATHS:**\n• Valves are **100% passive** — pressure differences ONLY (zero muscles!)\n• **Double circulation** + thick **left ventricle** · **Cardiac output = HR × SV**!',
+    '**PRESSURE, DOUBLE PUMP & CARDIAC MATHS:**\n• Valves are **100% passive** — pressure differences ONLY (zero muscles!)\n• **Double circulation** + thick **left ventricle** · **Cardiac output = HR × SV** (extra)!',
     { w: 690, size: 23.5, tab: 'PRESSURE & MATHS', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 620, 300] })

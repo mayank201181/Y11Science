@@ -192,7 +192,7 @@ scene('alveoli', S => {
       });
       const onW = t >= at('warmwet') - 0.05;
       attr(mirBox, 'stroke', onW ? '#FFE45C' : '#38BDF8');
-      setText(compTitle, onW ? 'EXPIRED AIR: WARMER (~37 °C) & SATURATED STEAM' : 'INSPIRED vs EXPIRED AIR COMPOSITION');
+      setText(compTitle, onW ? 'EXPIRED AIR: WARMER (~37 °C) & MORE WATER VAPOUR' : 'INSPIRED vs EXPIRED AIR COMPOSITION');
       setText(mirT1, onW ? 'COLD MIRROR TEST: MIST = CONDENSED WATER VAPOUR!' : 'Compare O₂ (↓), CO₂ (↑ 100×), and N₂ (unchanged at 78%)');
       setText(mirT2, onW ? 'Air warms to ~37 °C & saturates over moist lungs — NEVER call mist CO₂!' : 'Next: check expired air temperature and water vapour saturation');
     }

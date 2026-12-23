@@ -13,7 +13,7 @@ scene('apps', S => {
   // 1. Electroplating 3-Part Setup Rule ('plate')
   const cPlate = sci11Card(d.fg,
     '**ELECTROPLATING:** deposit a thin metal coating to improve appearance, stop corrosion, or cut cost.\n• **Object to plate** = **CATHODE (−)**  (ALWAYS specify cathode!)\n• **Plating metal** = **ANODE (+)** (active electrode)\n• **Electrolyte** = **salt solution** of the plating metal',
-    { w: 710, size: 23.5, tab: 'ELECTROPLATING RULE', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
+    { w: 710, size: 23.5, tab: 'ELECTROPLATING (BEYOND 4CH1)', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 5A: Animated Silver-Plating a Steel Spoon ('spoon')
   const spnG = G(d.fg);
@@ -56,7 +56,7 @@ scene('apps', S => {
   // 3. SHOWPIECE 5B: Copper Purification Cell + Anode Sludge ('purify')
   const purG = G(d.fg);
   E('rect', { x: -358, y: -240, width: 716, height: 480, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, purG);
-  T(purG, 0, -200, 'COPPER PURIFICATION (REFINING) & ANODE SLUDGE', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(purG, 0, -200, 'COPPER PURIFICATION & SLUDGE (BEYOND 4CH1)', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const pWire = wire(purG, [[-142, -74], [-142, -148], [142, -148], [142, -74]], { color: '#CBD5E1', dotColor: '#FFE45C', spacing: 46 });
   const pBat = cellSym(purG, { cells: 2 }); tr(pBat, 0, -148, 0.70);

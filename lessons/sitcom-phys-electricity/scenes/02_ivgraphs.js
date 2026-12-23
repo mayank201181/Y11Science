@@ -19,14 +19,14 @@ scene('ivgraphs', S => {
 
   // Wire length & CSA visual
   E('rect', { x: -326, y: -24, width: 310, height: 186, rx: 14, fill: 'rgba(255,255,255,0.05)', stroke: '#38BDF8', 'stroke-width': 2.5 }, ohmPanel);
-  T(ohmPanel, -171, 10, 'WIRE LENGTH  (R ∝ L)', { size: 17, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  T(ohmPanel, -171, 10, 'WIRE LENGTH (beyond 4PH1)', { size: 17, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   E('rect', { x: -296, y: 36, width: 110, height: 14, rx: 7, fill: '#F59E0B' }, ohmPanel);
   T(ohmPanel, -152, 48, 'Short → Low R', { size: 15, weight: 700, fill: '#CBD5E1', font: FB });
   E('rect', { x: -296, y: 80, width: 250, height: 14, rx: 7, fill: '#EF4444' }, ohmPanel);
   T(ohmPanel, -171, 126, 'Longer = more collisions → HIGHER R!', { size: 14, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   E('rect', { x: 16, y: -24, width: 310, height: 186, rx: 14, fill: 'rgba(255,255,255,0.05)', stroke: '#56D69B', 'stroke-width': 2.5 }, ohmPanel);
-  T(ohmPanel, 171, 10, 'CROSS-SECTION (R ∝ 1/CSA)', { size: 16.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(ohmPanel, 171, 10, 'CROSS-SECTION (beyond 4PH1)', { size: 16.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
   E('rect', { x: 48, y: 36, width: 130, height: 10, rx: 5, fill: '#EF4444' }, ohmPanel);
   T(ohmPanel, 194, 46, 'Thin → High R', { size: 15, weight: 700, fill: '#CBD5E1', font: FB });
   E('rect', { x: 48, y: 74, width: 130, height: 28, rx: 10, fill: '#22C55E' }, ohmPanel);
@@ -122,7 +122,7 @@ scene('ivgraphs', S => {
   // 4. Potential Divider Worked Circuit ('divider')
   const divPanel = G(d.fg);
   E('rect', { x: -358, y: -222, width: 716, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, divPanel);
-  T(divPanel, 0, -176, 'POTENTIAL DIVIDER: V_out = V_s × R₂ ÷ (R₁ + R₂)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(divPanel, 0, -176, 'DIVIDER (sums: 4PH1 2.19): V_out = V_s × R₂ ÷ (R₁ + R₂)', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Vertical potential divider schematic on left
   E('line', { x1: -230, y1: -116, x2: -230, y2: 140, stroke: '#F2F7FA', 'stroke-width': 4 }, divPanel);

@@ -67,7 +67,7 @@
    "short": "Xylem & phloem",
    "card": true,
    "start": 67.203,
-   "end": 172.677,
+   "end": 175.087,
    "lines": [
     {
      "id": "intro",
@@ -93,35 +93,35 @@
     {
      "id": "transloc",
      "start": 107.228,
-     "end": 124.039,
-     "cap": "**Mole:** Phloem carries **sucrose and amino acids** — NEVER glucose — in **translocation**: active transport moving **both up and down** from a **source** (like a photosynthesising leaf) to a **sink** (growing root tips, shoot tips, fruits, or storage organs)!",
+     "end": 124.956,
+     "cap": "**Mole:** Phloem carries **sucrose and amino acids** — NEVER glucose — in **translocation**: a process that needs energy and moves them **both up and down** from a **source** (like a photosynthesising leaf) to a **sink** (growing root tips, shoot tips, fruits, or storage organs)! (The words translocation, source and sink are beyond 4BI1.)",
      "who": "mole"
     },
     {
      "id": "rootstem",
-     "start": 124.379,
-     "end": 137.541,
+     "start": 125.296,
+     "end": 138.458,
      "cap": "**Dr Patel:** Map each dicot organ! **Root**: central **xylem star** (resisting pulling tension) with phloem between its arms, ringed by the **endodermis**. **Stem**: outer **ring** of bundles resisting bending — **xylem inner**, **phloem outer**!",
      "who": "dr_patel"
     },
     {
      "id": "leafvein",
-     "start": 137.881,
-     "end": 147.289,
-     "cap": "**Rohan:** Inside a leaf's **midrib and veins**, **xylem** sits on the **upper surface** and **phloem** on the **lower surface** — easy hook: water evaporates upward from above!",
+     "start": 138.798,
+     "end": 149.699,
+     "cap": "**Rohan:** Inside a leaf's **midrib and veins**, **xylem** is on the **upper side** and **phloem** on the **lower side** — easy hook: the stem bundle bends outwards, so its inner xylem ends up on top!",
      "who": "rohan"
     },
     {
      "id": "ringbark",
-     "start": 147.629,
-     "end": 160.003,
+     "start": 150.039,
+     "end": 162.413,
      "cap": "**Mole:** **Ring-barking** strips outer bark and **phloem** around a trunk, leaving inner **xylem** intact! Water still keeps leaves green, while **sucrose** swells above the cut until sugar-starved roots die!",
      "who": "mole"
     },
     {
      "id": "compare",
-     "start": 160.343,
-     "end": 171.777,
+     "start": 162.753,
+     "end": 174.187,
      "cap": "**Dr Patel:** Quick test: **water + up + dead + passive** = **transpiration stream (xylem)**; **sucrose and amino acids + both ways + living + ATP** = **translocation (phloem)** — both running at once!",
      "who": "dr_patel"
     }
@@ -132,55 +132,55 @@
    "title": "Root hair uptake: osmosis & ATP",
    "short": "Root hair uptake",
    "card": true,
-   "start": 172.677,
-   "end": 264.628,
+   "start": 175.087,
+   "end": 267.038,
    "lines": [
     {
      "id": "adapt",
-     "start": 174.477,
-     "end": 186.851,
+     "start": 176.887,
+     "end": 189.261,
      "cap": "**Cell:** **Root hair cells** are epidermal extensions with a long thin projection giving a huge **surface area**, thin walls for a **short diffusion distance**, **no waxy cuticle**, and a **large vacuole**!",
      "who": "cell"
     },
     {
      "id": "nochloro",
-     "start": 187.191,
-     "end": 197.004,
+     "start": 189.601,
+     "end": 199.414,
      "cap": "**Rohan:** So underground root hair cells have **NO chloroplasts** — pitch darkness! — and **MANY mitochondria** releasing **ATP** by aerobic respiration instead!",
      "who": "rohan"
     },
     {
      "id": "osmosis",
-     "start": 197.344,
-     "end": 210.187,
+     "start": 199.754,
+     "end": 212.597,
      "cap": "**Dr Patel:** Water enters by **osmosis** — net movement of water through a partially permeable membrane from **higher water potential** (dilute soil) to **lower water potential** (cell sap). Never call water uptake diffusion!",
      "who": "dr_patel"
     },
     {
      "id": "cortex",
-     "start": 210.527,
-     "end": 225.545,
-     "cap": "**Cell:** Water crosses the root **cortex** via **symplast** (living cytoplasm) or **apoplast** (cell walls), until the waterproof **Casparian strip** of suberin in the endodermis forces water through endodermal cells into xylem!",
+     "start": 212.937,
+     "end": 227.955,
+     "cap": "**Cell:** (Beyond 4BI1.) Water crosses the root **cortex** via **symplast** (living cytoplasm) or **apoplast** (cell walls), until the waterproof **Casparian strip** of suberin in the endodermis forces water through endodermal cells into xylem!",
      "who": "cell"
     },
     {
      "id": "active",
-     "start": 225.885,
-     "end": 240.584,
+     "start": 228.295,
+     "end": 242.994,
      "cap": "**Mole:** Soil **nitrate, magnesium, and potassium ions** sit at lower concentrations than root cells, so membrane **carrier proteins** pump them uphill against the gradient by **active transport** using **ATP**!",
      "who": "mole"
     },
     {
      "id": "flood",
-     "start": 240.924,
-     "end": 252.615,
-     "cap": "**Dr Patel:** **Flooded, waterlogged soil** drives out **oxygen**! Anaerobic roots make far less **ATP**, so **active transport of ions stalls** — causing yellow deficiency leaves despite abundant water!",
+     "start": 243.334,
+     "end": 255.025,
+     "cap": "**Dr Patel:** **Flooded, waterlogged soil** drives out **oxygen**! Anaerobic roots make far less **ATP**, so **active transport of ions slows right down** — causing yellow deficiency leaves despite abundant water!",
      "who": "dr_patel"
     },
     {
      "id": "salty",
-     "start": 252.955,
-     "end": 263.728,
+     "start": 255.365,
+     "end": 266.138,
      "cap": "**Mole:** **Excess fertiliser or salty soil** drops soil water potential **below** root cells! Water **leaves** roots by osmosis, causing plasmolysis and wilting!",
      "who": "mole"
     }
@@ -191,55 +191,55 @@
    "title": "Transpiration stream & stomata",
    "short": "Transpiration stream",
    "card": true,
-   "start": 264.628,
-   "end": 363.491,
+   "start": 267.038,
+   "end": 365.901,
    "lines": [
     {
      "id": "def",
-     "start": 266.428,
-     "end": 280.615,
+     "start": 268.838,
+     "end": 283.025,
      "cap": "**Dr Patel:** **Transpiration** is the loss of **water vapour** from aerial parts, mainly through **stomata**: **evaporation** from moist mesophyll cell walls into air spaces, then **diffusion** out down a **concentration gradient** — never evaporating out of roots!",
      "who": "dr_patel"
     },
     {
      "id": "stream",
-     "start": 280.955,
-     "end": 295.717,
+     "start": 283.365,
+     "end": 298.127,
      "cap": "**Cell:** Losing water lowers mesophyll water potential, drawing replacement water from xylem by **osmosis** — driving the **transpiration stream** straight from soil, through root hair, cortex, xylem, and mesophyll, out through stomata!",
      "who": "cell"
     },
     {
      "id": "cohesion",
-     "start": 296.057,
-     "end": 309.583,
+     "start": 298.467,
+     "end": 311.993,
      "cap": "**Joule:** How does a **30-metre tree** lift water with no pump? **Cohesion**! Hydrogen bonds stick water molecules together while **adhesion** grips xylem walls, so leaf evaporation creates **tension** pulling one unbroken column upward!",
      "who": "joule"
     },
     {
      "id": "lower",
-     "start": 309.923,
-     "end": 323.299,
+     "start": 312.333,
+     "end": 325.709,
      "cap": "**Rohan:** Nearly all stomata sit on the **cooler, shaded lower epidermis** — like 0 per mm² on top vs 180 underneath — reducing evaporation while opening by day for **CO₂** intake!",
      "who": "rohan"
     },
     {
      "id": "openstoma",
-     "start": 323.639,
-     "end": 338.529,
-     "cap": "**Cell:** Two **guard cells** frame each stoma. In **light**, guard cells actively absorb **potassium ions (K⁺)** → water enters by **osmosis** → guard cells swell **turgid** → thicker inner walls bow outward, **opening** the pore!",
+     "start": 326.049,
+     "end": 340.939,
+     "cap": "**Cell:** Two **guard cells** frame each stoma. In **light**, guard cells actively absorb **potassium ions (K⁺)** (name not needed for 4BI1) → water enters by **osmosis** → guard cells swell **turgid** → thicker inner walls bow outward, **opening** the pore!",
      "who": "cell"
     },
     {
      "id": "closestoma",
-     "start": 338.869,
-     "end": 351.093,
+     "start": 341.279,
+     "end": 353.503,
      "cap": "**Dr Patel:** In **darkness** or drought, potassium leaves and water exits passively by **osmosis** — NEVER say guard cells pump water out! Flaccid cells **close** the pore, leaving only tiny **cuticular transpiration**.",
      "who": "dr_patel"
     },
     {
      "id": "wilt",
-     "start": 351.433,
-     "end": 362.591,
+     "start": 353.843,
+     "end": 365.001,
      "cap": "**Rohan:** **Wilting** strikes when **transpiration exceeds water uptake** — cells lose **turgor pressure** and turn flaccid so the stem droops, while flaccid guard cells close stomata to save water!",
      "who": "rohan"
     }
@@ -250,55 +250,55 @@
    "title": "Four factors & desert xerophytes",
    "short": "4 factors & cacti",
    "card": true,
-   "start": 363.491,
-   "end": 458.236,
+   "start": 365.901,
+   "end": 460.646,
    "lines": [
     {
      "id": "hwlt",
-     "start": 365.291,
-     "end": 379.755,
+     "start": 367.701,
+     "end": 382.165,
      "cap": "**Dr Patel:** Four environmental factors control transpiration — **HWLT**: **Humidity** down raises rate; **Wind**, **Light**, and **Temperature** up all raise rate! Leaf area and cuticle thickness are plant features, not environmental variables.",
      "who": "dr_patel"
     },
     {
      "id": "temp",
-     "start": 380.095,
-     "end": 391.209,
+     "start": 382.505,
+     "end": 393.619,
      "cap": "**Joule:** Factor 1 — **Temperature UP → rate UP**! Higher **kinetic energy** speeds evaporation from mesophyll cell walls, steepening the water vapour concentration gradient for faster diffusion out!",
      "who": "joule"
     },
     {
      "id": "humid",
-     "start": 391.549,
-     "end": 407.635,
+     "start": 393.959,
+     "end": 410.045,
      "cap": "**Mole:** Factor 2 — **Humidity UP → rate DOWN**, the sole inverse factor! Humid outside air creates a **smaller concentration gradient**, slowing diffusion — near 100% humidity it nearly stops! Always explain the **gradient**!",
      "who": "mole"
     },
     {
      "id": "wind",
-     "start": 407.975,
-     "end": 420.092,
+     "start": 410.385,
+     "end": 422.502,
      "cap": "**Joule:** Factor 3 — **Wind UP → rate UP**, Rohan! Still air builds a damp **boundary layer** around stomata. Wind sweeps it away, restoring a **steep gradient** for faster diffusion — levelling off once fully cleared!",
      "who": "joule"
     },
     {
      "id": "light",
-     "start": 420.432,
-     "end": 433.637,
+     "start": 422.842,
+     "end": 436.047,
      "cap": "**Cell:** Factor 4 — **Light UP → rate UP**! Light triggers guard cells to take up potassium and turn turgid, **opening stomata wider** for faster diffusion — while darkness closes pores even on a warm night!",
      "who": "cell"
     },
     {
      "id": "xero1",
-     "start": 433.977,
-     "end": 447.012,
-     "cap": "**Cell:** Desert **xerophytes** — dry-habitat plants — use a **thick waxy cuticle** to cut cuticular loss, plus **sunken stomata in pits** and **leaf hairs** trapping a humid microclimate that shrinks the gradient!",
+     "start": 436.387,
+     "end": 449.422,
+     "cap": "**Cell:** Desert **xerophytes** (dry-habitat plants, beyond 4BI1) use a **thick waxy cuticle** to cut cuticular loss, plus **sunken stomata in pits** and **leaf hairs** trapping a humid microclimate that shrinks the gradient!",
      "who": "cell"
     },
     {
      "id": "xero2",
-     "start": 447.352,
-     "end": 457.336,
+     "start": 449.762,
+     "end": 459.746,
      "cap": "**Rohan:** Plus **rolled leaves** or **spines** slash exposed **surface area**, and cacti open stomata only **at night** when cooler! Spines, wax, and sunken pits!",
      "who": "rohan"
     }
@@ -309,55 +309,55 @@
    "title": "Potometer setup & uptake maths",
    "short": "Potometer lab",
    "card": true,
-   "start": 458.236,
-   "end": 563.349,
+   "start": 460.646,
+   "end": 565.759,
    "lines": [
     {
      "id": "what",
-     "start": 460.036,
-     "end": 471.748,
+     "start": 462.446,
+     "end": 474.158,
      "cap": "**Dr Patel:** A **potometer** measures **rate of water uptake** by a leafy shoot — an **estimate** of transpiration, NOT direct water loss! Around **1%** of absorbed water feeds **photosynthesis** and cell turgor.",
      "who": "dr_patel"
     },
     {
      "id": "setup",
-     "start": 472.088,
-     "end": 483.437,
+     "start": 474.498,
+     "end": 485.847,
      "cap": "**Rohan:** Two precautions I'll never skip: **cut and connect the shoot underwater** to prevent xylem **airlocks**, and seal every joint **airtight** with **petroleum jelly** so zero air leaks in!",
      "who": "rohan"
     },
     {
      "id": "control",
-     "start": 483.777,
-     "end": 494.999,
+     "start": 486.187,
+     "end": 497.409,
      "cap": "**Dr Patel:** Trap one **air bubble** on the capillary scale, use the **reservoir tap** to reset it, change **ONE variable** at a time keeping temperature, light, and humidity constant, equilibrate, and **repeat for a mean**!",
      "who": "dr_patel"
     },
     {
      "id": "distmath",
-     "start": 495.339,
-     "end": 512.64,
+     "start": 497.749,
+     "end": 515.05,
      "cap": "**Joule:** Worked data! **Still air**: bubble moves **20 mm in 5 min** → **20 ÷ 5 = 4 mm/min**. **Fan breeze**: **50 mm in 5 min** → **50 ÷ 5 = 10 mm/min** — **2.5 times faster**! Never divide time by distance!",
      "who": "joule"
     },
     {
      "id": "volmath1",
-     "start": 512.98,
-     "end": 533.332,
+     "start": 515.39,
+     "end": 535.742,
      "cap": "**Joule:** Convert to volume! Capillary radius **r = 0.5 mm**, so **r² = 0.25 mm²**. Still-air volume = **π × 0.25 × 20 ≈ 15.71 mm³**. Divide by **5 min** → **3.1 mm³/min**!",
      "who": "joule"
     },
     {
      "id": "volmath2",
-     "start": 533.672,
-     "end": 554.195,
+     "start": 536.082,
+     "end": 556.605,
      "cap": "**Mole:** Breeze volume = **π × 0.25 × 50 ≈ 39.27 mm³**. Divide by **5 min** → **7.9 mm³/min**! Check the factor: **50 ÷ 20 = 2.5×** faster in the breeze!",
      "who": "mole"
     },
     {
      "id": "mathwarn",
-     "start": 554.535,
-     "end": 562.449,
+     "start": 556.945,
+     "end": 564.859,
      "cap": "**Dr Patel:** Guard three maths marks: NEVER stop at total volume — **divide by time** for rate! Check you used **radius** (not diameter) and **squared r**!",
      "who": "dr_patel"
     }
@@ -368,62 +368,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 563.349,
-   "end": 663.875,
+   "start": 565.759,
+   "end": 666.285,
    "lines": [
     {
      "id": "intro",
-     "start": 565.149,
-     "end": 571.933,
+     "start": 567.559,
+     "end": 574.343,
      "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 traps — lock these in and guard every plant transport mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 572.273,
-     "end": 589.233,
+     "start": 574.683,
+     "end": 591.643,
      "cap": "**Rohan:** **Dead Lignin Straw UP vs Living Sucrose Lift UP & DOWN**. **Root Hair = Osmosis + ATP Active Transport**. **HWLT + Spines, Wax & Sunken Pits**. **Cut Underwater + Airtight + π r² d ÷ time**!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 589.573,
-     "end": 600.027,
+     "start": 591.983,
+     "end": 602.437,
      "cap": "**Mole:** Trap 1: saying phloem carries **glucose** or only down! Phloem carries **sucrose and amino acids** **both ways** (source to sink) by **translocation**!",
      "who": "mole"
     },
     {
      "id": "t2",
-     "start": 600.367,
-     "end": 614.084,
+     "start": 602.777,
+     "end": 616.494,
      "cap": "**Cell:** Trap 2: putting **chloroplasts** in root hairs or calling water uptake diffusion! Root hairs have **NO chloroplasts**, **many mitochondria**; water enters by **osmosis**, ions by **active transport**!",
      "who": "cell"
     },
     {
      "id": "t3",
-     "start": 614.424,
-     "end": 625.539,
+     "start": 616.834,
+     "end": 627.949,
      "cap": "**Dr Patel:** Trap 3: saying transpiration happens in roots or xylem! **Transpiration** is **evaporation** from mesophyll plus **diffusion** out through **stomata**; xylem flow is the **transpiration stream**!",
      "who": "dr_patel"
     },
     {
      "id": "t4",
-     "start": 625.879,
-     "end": 637.271,
+     "start": 628.289,
+     "end": 639.681,
      "cap": "**Joule:** Trap 4: claiming **wind slows transpiration** or **guard cells pump water out**! Wind sweeps away the humid **boundary layer** (**increases** rate); guard cells lose water passively by **osmosis**!",
      "who": "joule"
     },
     {
      "id": "t5",
-     "start": 637.611,
-     "end": 649.877,
+     "start": 640.021,
+     "end": 652.287,
      "cap": "**Rohan:** Trap 5: calling potometer readings direct transpiration, or cutting in air! It measures **water uptake** (~1% used in photosynthesis and turgor) — **cut underwater** and seal **airtight**!",
      "who": "rohan"
     },
     {
      "id": "t6",
-     "start": 650.217,
-     "end": 662.975,
+     "start": 652.627,
+     "end": 665.385,
      "cap": "**Dr Patel:** Trap 6: giving **total volume** instead of **rate**, or writing 'less evaporation' for humidity! Always **divide by time** (**mm³/min**), and link humidity to a **smaller concentration gradient**!",
      "who": "dr_patel"
     }
@@ -434,109 +434,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 663.875,
-   "end": 825.183,
+   "start": 666.285,
+   "end": 827.849,
    "lines": [
     {
      "id": "intro",
-     "start": 665.675,
-     "end": 673.717,
+     "start": 668.085,
+     "end": 676.127,
      "cap": "**Rohan:** Five rapid IGCSE Transport in Plants questions! Say each answer out loud before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 674.057,
-     "end": 680.5,
+     "start": 676.467,
+     "end": 682.91,
      "cap": "**Cell:** Question 1: Give **three differences** between **xylem** and **phloem** — cells, substances, and direction.",
      "who": "cell"
     },
     {
      "id": "a1",
-     "start": 684.84,
-     "end": 697.832,
+     "start": 687.25,
+     "end": 700.242,
      "cap": "**Rohan:** **Xylem** = dead, hollow, lignified tubes carrying **water and mineral ions upward only**; **phloem** = living sieve tubes + companion cells carrying **sucrose and amino acids both ways**!",
      "who": "rohan"
     },
     {
      "id": "q2",
-     "start": 698.172,
-     "end": 707.047,
-     "cap": "**Mole:** Question 2: How do **root hair cells** absorb **water** vs **nitrate ions**, and why does flooded soil halt ion uptake?",
+     "start": 700.582,
+     "end": 709.713,
+     "cap": "**Mole:** Question 2: How do **root hair cells** absorb **water** vs **nitrate ions**, and why does flooded soil slow down ion uptake?",
      "who": "mole"
     },
     {
      "id": "a2",
-     "start": 711.387,
-     "end": 722.843,
+     "start": 714.053,
+     "end": 725.509,
      "cap": "**Mole:** Water by **osmosis**; nitrates by **active transport**! Flooded soil lacks **oxygen**, cutting aerobic respiration and **ATP** needed by carrier proteins!",
      "who": "mole"
     },
     {
      "id": "q3",
-     "start": 723.183,
-     "end": 730.756,
+     "start": 725.849,
+     "end": 733.422,
      "cap": "**Dr Patel:** Question 3: Define **transpiration** and name the water property letting a 30-metre tree pull one continuous xylem column.",
      "who": "dr_patel"
     },
     {
      "id": "a3",
-     "start": 735.096,
-     "end": 746.253,
+     "start": 737.762,
+     "end": 748.919,
      "cap": "**Cell:** Loss of **water vapour** from aerial parts (mainly stomata) by **evaporation** and **diffusion** — pulled unbroken by **cohesion** (hydrogen bonds between water molecules)!",
      "who": "cell"
     },
     {
      "id": "q4",
-     "start": 746.593,
-     "end": 752.567,
+     "start": 749.259,
+     "end": 755.233,
      "cap": "**Joule:** Question 4: State and explain how **high humidity** and **high wind speed** affect transpiration rate!",
      "who": "joule"
     },
     {
      "id": "a4",
-     "start": 756.907,
-     "end": 766.827,
+     "start": 759.573,
+     "end": 769.493,
      "cap": "**Joule:** High humidity **decreases** rate (smaller concentration gradient); high wind **increases** rate (sweeps away the humid **boundary layer**, steepening the gradient)!",
      "who": "joule"
     },
     {
      "id": "q5",
-     "start": 767.167,
-     "end": 779.817,
+     "start": 769.833,
+     "end": 782.483,
      "cap": "**Dr Patel:** Question 5: A potometer bubble travels **20 mm in 5 min** (radius **0.5 mm**). Give its speed in **mm/min**, and why it's only an estimate of transpiration.",
      "who": "dr_patel"
     },
     {
      "id": "a5",
-     "start": 784.157,
-     "end": 796.595,
+     "start": 786.823,
+     "end": 799.261,
      "cap": "**Rohan:** **20 ÷ 5 = 4 mm/min** (about **3.1 mm³/min**); a potometer measures **water uptake**, and a tiny fraction feeds **photosynthesis and turgor**!",
      "who": "rohan"
     },
     {
      "id": "outro",
-     "start": 796.935,
-     "end": 804.316,
+     "start": 799.601,
+     "end": 806.982,
      "cap": "**Dr Patel:** Crisp mark-scheme precision! Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions.",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 804.656,
-     "end": 812.037,
+     "start": 807.322,
+     "end": 814.703,
      "cap": "**Dr Patel:** Five out of five, Rohan — airtight petroleum-jelly seal, zero xylem airlocks, and not a single underground chloroplast!",
      "who": "dr_patel"
     },
     {
      "id": "sting2",
-     "start": 812.377,
-     "end": 823.983,
+     "start": 815.043,
+     "end": 826.649,
      "cap": "**Rohan:** YES! My celery stalk is pumping glucose straight down its xyle— uh, **pulling cohesive water up dead lignified xylem while living phloem translocates sucrose both ways**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 825.183
+ "total": 827.849
 }

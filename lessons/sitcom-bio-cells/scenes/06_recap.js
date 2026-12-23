@@ -21,7 +21,7 @@ scene('recap', S => {
     ['t3', 'TRAP 3', '✗  Saying Mucor stores starch or "eats" decaying bread\n✓  Fungi have **chitin** walls, store **glycogen**, & secrete **extracellular enzymes**!'],
     ['t4', 'TRAP 4', '✗  Swapping the cell wall and cell membrane\n✓  **Cellulose wall** supports & stops bursting · **Membrane** controls transport!'],
     ['t5', 'TRAP 5', '✗  Calling similar cells an organ, or saying RBCs lose nuclei to divide\n✓  **Tissue** = similar cells · **Organ** = 2+ tissues · RBC = **haemoglobin space**!'],
-    ['t6', 'TRAP 6', '✗  Dividing mm by µm directly, or blaming magnification for blurry ribosomes\n✓  **× 1,000 first** to match units · Ribosomes (25 nm) need higher **resolution**!'],
+    ['t6', 'TRAP 6', '✗  Dividing mm by µm directly, or blaming magnification for blurry ribosomes\n✓  **× 1,000 first** to match units · Blurry ribosomes = **resolution** (beyond 4BI1)'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 26, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

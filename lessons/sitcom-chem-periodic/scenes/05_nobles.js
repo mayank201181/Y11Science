@@ -63,10 +63,10 @@ scene('nobles', S => {
   T(bp0Layer, 0, 182, 'More energy needed to separate atoms → BP rises (no chemical bonds break!)', { size: 17, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB });
 
   // 2. Noble gas uses ('uses')
-  const usesCard = sci11Steps(d.fg, 'NOBLE GAS USES — ALL EXPLOIT INERTNESS!', [
-    ['HELIUM', 'Balloons/airships (**low density + non-flammable**); cooling magnets'],
-    ['NEON',   'Red-orange **discharge signs** (excited by current, no reaction)'],
-    ['ARGON',  '**Light bulbs** (stops filament oxidising & slows evaporation); welding'],
+  const usesCard = sci11Steps(d.fg, 'NOBLE GAS USES — MOST RELY ON INERTNESS', [
+    ['HELIUM', 'Balloons (**low density, inert**); cooling magnets'],
+    ['NEON',   'Red-orange **discharge signs** (no reaction)'],
+    ['ARGON',  '**Light bulbs** (stops oxidation); shields welding'],
   ], { w: 715, stroke: SCI11.emerald });
 
   // 3. Transition Metal Property 1: Na vs Fe comparison ('trans')
@@ -80,7 +80,7 @@ scene('nobles', S => {
   // 4. SHOWPIECE 2: Coloured Transition Metal Ions & Variable States ('varcol')
   const colG = G(d.fg);
   E('rect', { x: -355, y: -232, width: 710, height: 464, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, colG);
-  T(colG, 0, -190, 'TRANSITION METALS — VARIABLE OXIDATION STATES & COLOURS', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(colG, 0, -190, 'TRANSITION IONS: 4CH1 NEEDS Cu²⁺, Fe²⁺, Fe³⁺ · REST EXTRA', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const tubes = [
     { ion: 'Cu²⁺', col: '#0284C7', name: 'Blue',         extra: 'Cu⁺ / Cu²⁺', x: -240 },

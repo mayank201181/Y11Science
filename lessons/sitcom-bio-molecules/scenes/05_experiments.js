@@ -13,7 +13,7 @@ scene('experiments', S => {
   // === PANEL A: NON-REDUCING SUGAR (SUCROSE) TRAP & 3-STEP RESCUE ('suc1', 'suc2') ===
   const sucPanel = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, sucPanel);
-  T(sucPanel, 0, -180, 'THE NON-REDUCING SUGAR TRAP: SUCROSE', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(sucPanel, 0, -180, 'NON-REDUCING SUGAR: SUCROSE (BEYOND 4BI1)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // View 1: Normal Benedict's stays blue ('suc1')
   const sucTrapView = G(sucPanel);
@@ -45,7 +45,7 @@ scene('experiments', S => {
   // === PANEL B: VITAMIN C DCPIP TEST & LIVE DROP-COUNTER ('dcpip', 'drops') ===
   const dcpPanel = G(d.fg);
   E('rect', { x: -355, y: -230, width: 710, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, dcpPanel);
-  const dcpTitle = T(dcpPanel, 0, -184, 'TEST 5: VITAMIN C — DCPIP DROP-COUNTER (NO HEAT)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const dcpTitle = T(dcpPanel, 0, -184, 'TEST 5: VITAMIN C — DCPIP, NO HEAT (BEYOND 4BI1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left tube: Fresh juice (8 drops)
   T(dcpPanel, -165, -134, 'FRESH ORANGE JUICE', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B' });

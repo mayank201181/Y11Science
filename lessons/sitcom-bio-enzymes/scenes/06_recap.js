@@ -19,7 +19,7 @@ scene('recap', S => {
     ['t1', 'TRAP 1', '✗  Saying high temperature "kills" the enzyme\n✓  Proteins are not alive! Write **DENATURED** — **active site changes shape**!'],
     ['t2', 'TRAP 2', '✗  Saying substrate has the "same" shape or the enzyme "chooses" it\n✓  Substrate has a **COMPLEMENTARY shape** to the active site!'],
     ['t3', 'TRAP 3', '✗  Claiming cold/freezing denatures enzymes, or enzymes are "used up"\n✓  Cold slows collisions **reversibly** · Catalysts are **regenerated unchanged**!'],
-    ['t4', 'TRAP 4', '✗  Claiming every enzyme peaks at 37 °C and pH 7\n✓  Thermophiles peak **> 70 °C** · **Pepsin = pH 2** · **Trypsin = pH 8**!'],
+    ['t4', 'TRAP 4', '✗  Claiming every enzyme peaks at 37 °C and pH 7\n✓  Some thermophiles **> 70 °C** · **Pepsin = pH 2** · **Trypsin = pH 8**!'],
     ['t5', 'TRAP 5', '✗  Blaming denaturation for every flat plateau\n✓  High substrate = **SATURATED** · Flat O₂-vs-time = **substrate ran out**!'],
     ['t6', 'TRAP 6', '✗  Confusing time taken with rate, or saying iodine reacts with amylase\n✓  Iodine detects **STARCH** · **Rate ∝ 1 ÷ time** (shorter time = faster)!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 25, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);

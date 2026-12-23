@@ -123,7 +123,7 @@ scene('impacts', S => {
   T(ghgPanel, 0, -184, 'THE ENHANCED GREENHOUSE EFFECT', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Greenhouse gas atmospheric layer
   E('rect', { x: -315, y: -122, width: 630, height: 58, rx: 28, fill: 'rgba(240,106,138,0.22)', stroke: '#FB7185', 'stroke-width': 3, 'stroke-dasharray': '10 6' }, ghgPanel);
-  T(ghgPanel, 0, -86, 'GREENHOUSE GASES: CO₂  ·  Methane (CH₄)  ·  H₂O vapour', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ghgPanel, 0, -86, 'GREENHOUSE GASES: CO₂ · CH₄ · N₂O · CFCs · H₂O vapour', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Earth's surface
   E('path', { d: 'M-315,96 Q0,48 315,96 L315,134 L-315,134 Z', fill: '#15803D', stroke: '#56D69B', 'stroke-width': 3 }, ghgPanel);
   T(ghgPanel, 0, 114, "EARTH'S SURFACE (warms up)", { size: 20, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
@@ -140,7 +140,7 @@ scene('impacts', S => {
   // 4. Acid Rain vs Micro-Plastics Compare (acid + plastic)
   const cPoll = sci11Compare(d.fg,
     { title: 'ACID RAIN (SO₂ & NOₓ)', col: SCI11.gold, body: '• **Sulfur dioxide (SO₂)** & **nitrogen oxides (NOₓ)** dissolve in rain\n• **NOT mainly CO₂!**\n• Damages soils, lakes & buildings' },
-    { title: 'PLASTIC POLLUTION', col: SCI11.violet, body: '• **Non-biodegradable** — persists for centuries\n• **Micro-plastics** ingested by fish & marine mammals\n• **Accumulate** up food chains!' },
+    { title: 'PLASTIC POLLUTION', col: SCI11.violet, body: '• **Non-biodegradable** — persists for centuries\n• **Micro-plastics** ingested by fish & marine mammals\n• Can **pass along** food chains!' },
     { w: 720 });
 
   d.shot(0, { set: 'stage', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

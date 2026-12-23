@@ -55,7 +55,7 @@ scene('orbits', S => {
   // 2. Qualitative Radius vs Speed/Period Compare (Earth vs Mars)
   const cRad = sci11Compare(d.fg,
     { title: 'INNER ORBIT (EARTH)', body: '• Radius: **1.50 × 10¹¹ m**\n• Stronger Sun gravity (**F ∝ 1 ÷ r²**)\n• Faster speed: **~30 km/s**\n• Shorter period: **1.00 Earth year**', col: '#38BDF8' },
-    { title: 'OUTER ORBIT (MARS)', body: '• Radius: **~1.5× Earth radius**\n• Weaker gravity → less centripetal pull\n• Slower speed: **~24 km/s**\n• Longer period: **1.88 Earth years**', col: '#FB7185' },
+    { title: 'OUTER ORBIT (MARS)', body: '• Radius: **~1.5× Earth’s orbit**\n• Weaker gravity → less centripetal pull\n• Slower speed: **~24 km/s**\n• Longer period: **1.88 Earth years**', col: '#FB7185' },
     { w: 720 });
 
   // 3. Moon Worked Example Steps

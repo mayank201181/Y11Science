@@ -22,7 +22,7 @@
         ['Carbohydrates vs lipids', 'both have C, H, O; carbohydrates have a 2:1 H-to-O ratio'],
         ['Condensation reaction', 'joins monomers together and releases one water molecule per bond formed'],
         ['Hydrolysis', 'adds water to break polymers back into smaller monomers during digestion'],
-        ['Bond counting rule', 'joining n monomers forms n minus 1 bonds and releases n minus 1 waters'],
+        ['Bond counting rule', 'joining n monomers forms n minus 1 bonds and releases n minus 1 waters (beyond 4BI1)'],
         ['Carbohydrate tiers', 'monosaccharides (glucose), disaccharides (maltose, sucrose, lactose) and polysaccharides (starch, glycogen, cellulose)']
       ],
       qs: [
@@ -75,9 +75,9 @@
     experiments: {
       title: 'Sucrose, DCPIP & fair testing',
       words: [
-        ['Non-reducing sugar (sucrose)', 'stays blue with Benedict’s until boiled with dilute HCl and neutralised'],
+        ['Non-reducing sugar (sucrose)', 'stays blue with Benedict’s until boiled with dilute HCl and neutralised (beyond 4BI1)'],
         ['Neutralisation step', 'add sodium hydrogencarbonate after acid hydrolysis because Benedict’s requires alkaline conditions'],
-        ['DCPIP test (vitamin C)', 'no heat; vitamin C decolourises blue DCPIP dye to colourless'],
+        ['DCPIP test (vitamin C)', 'no heat; vitamin C decolourises blue DCPIP dye to colourless (beyond 4BI1)'],
         ['DCPIP concentration rule', 'fewer drops needed to decolourise DCPIP means more concentrated vitamin C'],
         ['Positive and negative controls', 'known sample proves reagent works; distilled water checks for false positives']
       ],

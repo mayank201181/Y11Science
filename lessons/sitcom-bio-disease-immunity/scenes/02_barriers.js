@@ -12,7 +12,7 @@ scene('barriers', S => {
 
   // 1. Skin & non-specific intro
   const cFirst = sci11Card(d.fg,
-    '**Non-specific defences** act immediately against **ALL pathogens** equally.\n• **Skin:** tough, keratinised intact epidermis blocks entry (physical barrier)\n• **Sebum:** slightly acidic oil from sebaceous glands inhibits microbe growth',
+    '**Non-specific defences** act at once, in the same way, **whichever pathogen** arrives.\n• **Skin:** tough, keratinised intact epidermis blocks entry (physical barrier)\n• **Sebum:** slightly acidic oil from sebaceous glands inhibits microbe growth',
     { w: 720, size: 24, tab: 'FIRST LINE OF DEFENCE', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. Nose hairs & lysozyme
@@ -149,7 +149,7 @@ scene('barriers', S => {
       op(deadPath, onAcid ? (0.45 + 0.55 * wave(t, 1.1)) : 0.15);
       op(acidChip, onAcid ? P(t, at('acid') + 0.35, 0.35, pop) : 0);
       setText(mucFoot, onAcid
-        ? 'Hydrochloric acid (pH 1–2) denatures pathogen proteins — killing most before the gut!'
+        ? 'Hydrochloric acid (pH 1–2) denatures pathogen proteins — killing most before the intestines!'
         : 'Goblet cells secrete mucus trapping pathogens · Beating cilia sweep upward to throat');
     }
     if (t >= at('clot1') && t <= end('clot2') + 0.35) {

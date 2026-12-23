@@ -12,7 +12,7 @@ scene('fertility', S => {
   // 1. Rohan's Hormone Paradox ('opposite')
   const cOpp = sci11Card(d.fg,
     '**HORMONE PARADOX?!**\nHow can hormones BOTH **treat infertility** AND **prevent pregnancy** inside the contraceptive pill — when both act on the ovary?',
-    { w: 700, size: 27, tab: 'EXAM DISCOVERY', tabCol: '#0284C7', stroke: SCI11.sky, boldFill: '#FFE45C' });
+    { w: 700, size: 27, tab: 'BEYOND 4BI1', tabCol: '#0284C7', stroke: SCI11.sky, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 1: Hormone Lever Split ('lever' + 'pill')
   const levG = G(d.fg);
@@ -40,9 +40,9 @@ scene('fertility', S => {
   // 3. 4-Group Contraception Grid ('contra')
   const conG = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, conG);
-  T(conG, 0, -180, 'FOUR CONTRACEPTION GROUPS', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(conG, 0, -180, 'FOUR CONTRACEPTION GROUPS (BEYOND 4BI1)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const groups = [
-    ['NATURAL', 'Abstinence or rhythm method\n(avoiding ovulation · less reliable)', '#38BDF8', -170, -68],
+    ['NATURAL', 'Abstinence or rhythm method\n(rhythm method is less reliable)', '#38BDF8', -170, -68],
     ['BARRIER (★ STI SHIELD)', 'Condom or diaphragm blocks sperm\nCondoms ALSO reduce STIs!', '#56D69B', 170, -68],
     ['CHEMICAL / HORMONAL', 'Spermicides kill/immobilise sperm\nPill, implant, injection stop ovulation', '#F59E0B', -170, 96],
     ['SURGICAL (STERILISATION)', 'Cutting & tying sperm ducts\nor oviducts (usually permanent)', '#A78BFA', 170, 96],
@@ -55,14 +55,14 @@ scene('fertility', S => {
 
   // 4. HIV Transmission vs Casual Contact Myth ('hiv')
   const hivCmp = sci11Compare(d.fg,
-    { title: 'HIV SPREADS VIA BODY FLUIDS', col: SCI11.bad, body: '• Unprotected sexual intercourse\n• Sharing contaminated needles\n• Infected blood transfusion\n• Mother → child (birth / breast milk)' },
+    { title: 'HIV SPREADS VIA BODY FLUIDS', col: SCI11.bad, body: '• Unprotected sexual intercourse\n• Sharing contaminated needles\n• Infected blood transfusion\n• Mother → child (pregnancy, birth, breast milk)' },
     { title: 'NEVER CASUAL CONTACT!', col: SCI11.good, body: '• **NOT** handshakes or hugging\n• **NOT** sharing food or drinks\n• **NOT** toilet seats or insects\n• Other STI example: **gonorrhoea** (bacterial)' },
     { w: 720 });
 
   // 5. SHOWPIECE 2: HIV vs T-Helper Lymphocytes + Prevention Shield ('aids')
   const aidsG = G(d.fg);
   E('rect', { x: -355, y: -230, width: 710, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.rose, 'stroke-width': 4 }, aidsG);
-  T(aidsG, 0, -184, 'HIV  →  T-HELPER COLLAPSE  →  AIDS', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(aidsG, 0, -184, 'HIV  →  T-HELPER COLLAPSE  →  AIDS  (BEYOND 4BI1)', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // T-helper bar meter
   const tMeter = meter(aidsG, { w: 460, h: 32, color: '#56D69B', label: 'T-Helper Lymphocyte Count (Immune Coordinator)' });
   tr(tMeter, -230, -96);

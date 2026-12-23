@@ -77,7 +77,7 @@ scene('power', S => {
   // 5. Digital Home kWh Meter ('kwh')
   const kwhPanel = G(d.fg);
   E('rect', { x: -358, y: -214, width: 716, height: 428, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, kwhPanel);
-  T(kwhPanel, 0, -168, 'THE KILOWATT-HOUR (kWh)  &  ELECTRICITY COST', { size: 20.5, weight: 800, anchor: 'middle', fill: '#C4B5FD' });
+  T(kwhPanel, 0, -168, 'KILOWATT-HOUR (kWh) & COST  (beyond 4PH1)', { size: 20.5, weight: 800, anchor: 'middle', fill: '#C4B5FD' });
   // Stylized digital meter box
   E('rect', { x: -240, y: -128, width: 480, height: 122, rx: 16, fill: '#1E293B', stroke: '#94A3B8', 'stroke-width': 3.5 }, kwhPanel);
   E('rect', { x: -210, y: -102, width: 420, height: 68, rx: 8, fill: '#064E3B', stroke: '#34D399', 'stroke-width': 2.5 }, kwhPanel);

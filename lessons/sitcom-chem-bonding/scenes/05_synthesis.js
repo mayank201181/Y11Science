@@ -22,7 +22,7 @@ scene('synthesis', S => {
 
   const mRows = [
     ['Ionic', 'Strong electrostatic', 'High', 'NO', 'YES (ions)', '#38BDF8', -78],
-    ['Simple Mol.', 'Weak IMFs', 'Low', 'NO', 'NO', '#F5B731', 4],
+    ['Simple Mol.', 'Weak IMFs', 'Low', 'NO', 'MOSTLY NO', '#F5B731', 4],
     ['Giant Cov.', 'Strong covalent', 'Very high', 'NO (Graphite ✓)', 'NO', '#56D69B', 86],
     ['Metallic', 'Strong metallic', 'High', 'YES (e⁻)', 'YES (e⁻)', '#A78BFA', 168],
   ].map(([type, force, mp, sol, liq, col, y]) => {

@@ -12,7 +12,7 @@
         ['Chemical store', 'energy stored in chemical bonds of food, fuels and batteries']
       ],
       qs: [
-        { q: 'Why does a hot drink cool faster in a matte-black mug than in a shiny silver mug?', o: ['Matte black destroys thermal energy inside the drink', 'Matte black is the best emitter of infrared radiation', 'Matte black stops all conduction through the lid', 'Shiny silver absorbs more heat from the room air'], a: 1, e: 'Matte black surfaces have high emissivity and emit infrared radiation fastest, whereas shiny silver reflects it.' },
+        { q: 'Why does a hot drink cool faster in a matte-black mug than in a shiny silver mug?', o: ['Matte black destroys thermal energy inside the drink', 'Matte black is the best emitter of infrared radiation', 'Matte black stops all conduction through the lid', 'Shiny silver absorbs more heat from the room air'], a: 1, e: 'Matte black surfaces have high emissivity and emit infrared radiation fastest, whereas shiny silver is the worst emitter.' },
         { q: 'A 500 W heater runs for 4 minutes. Why is 500 × 4 = 2,000 J wrong?', o: ['Power must be divided by time, not multiplied', 'Watts must be divided by 60 first', 'Time must be converted to seconds: 4 × 60 = 240 s', 'Energy is measured in watts rather than joules'], a: 2, e: 'SI unit of time is seconds (s), so E = P × t = 500 × 240 = 120,000 J.' }
       ]
     },
@@ -20,7 +20,7 @@
       title: 'Stores, pathways, efficiency & Sankey',
       words: [
         ['Eight energy stores', 'kinetic, GPE, chemical, elastic, nuclear, internal thermal, electrostatic and magnetic'],
-        ['Four transfer pathways', 'mechanical work, electrical working, heating and waves, never called stores'],
+        ['Four transfer pathways', 'mechanical work, electrical working, heating and radiation, never called stores'],
         ['Dissipation', 'wasted energy spreading into the thermal store of the surroundings'],
         ['Efficiency', 'useful output divided by total input times 100%, always 100% or less'],
         ['Sankey diagram', 'flow chart whose arrow widths are proportional to energy amounts']
@@ -37,7 +37,7 @@
         ['Convection current', 'heated fluid becomes less dense and rises while cooler denser fluid sinks'],
         ['Infrared radiation', 'electromagnetic wave transfer needing no particles, working across a vacuum'],
         ['Vacuum flask walls', 'vacuum stops conduction and convection; silvered walls reflect infrared radiation'],
-        ['Loft fibreglass and foil', 'trapped air stops conduction and convection; shiny foil reflects infrared radiation']
+        ['Loft fibreglass and foil', 'trapped air reduces conduction and convection; shiny foil reflects infrared radiation']
       ],
       qs: [
         { q: 'Which thermal transfer mechanism is the ONLY one that can travel across a vacuum?', o: ['Conduction by lattice vibration', 'Convection currents', 'Infrared radiation', 'Free-electron conduction'], a: 2, e: 'Infrared radiation is an electromagnetic wave and needs no particles, so it travels through the vacuum of space.' },
@@ -82,7 +82,7 @@
       ],
       qs: [
         { q: 'Which renewable energy resource does NOT ultimately trace its energy back to the Sun?', o: ['Wind turbines', 'Hydroelectric power', 'Biofuel', 'Tidal power'], a: 3, e: 'Tidal energy comes from the gravitational pull of the Moon and Earth rotation, not solar radiation.' },
-        { q: 'A power supply has generator efficiency 40%, transformer 98%, and cables 97%. What is its overall efficiency?', o: ['About 38%', 'About 78%', 'About 97%', 'About 235%'], a: 0, e: 'Multiply stage efficiencies as decimals: 0.40 × 0.98 × 0.97 ≈ 0.38 = 38%, always less than every single stage.' }
+        { q: 'An electricity supply has power station efficiency 40%, transformer 98%, and cables 97%. What is its overall efficiency?', o: ['About 38%', 'About 78%', 'About 97%', 'About 235%'], a: 0, e: 'Multiply stage efficiencies as decimals: 0.40 × 0.98 × 0.97 ≈ 0.38 = 38%, always less than every single stage.' }
       ]
     }
   };

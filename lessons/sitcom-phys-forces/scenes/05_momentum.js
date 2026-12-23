@@ -12,7 +12,7 @@ scene('momentum', S => {
 
   // 1. Momentum definition + conservation card
   const cDef = sci11Card(d.fg,
-    '**MOMENTUM:  p = m v**   (unit: **kg m/s** or **N s** · **VECTOR**: + right / − left!)\n• **Conservation (closed system):** total p before = total p after\n  **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**   (from Newton\'s 3rd Law)\n• **Elastic:** KE conserved · **Inelastic:** KE lost to heat & sound',
+    '**MOMENTUM:  p = m v**   (unit: **kg m/s** or **N s** · **VECTOR**: + right / − left!)\n• **Conservation (closed system):** total p before = total p after\n  **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**   (from Newton\'s 3rd Law)\n• **Elastic:** KE conserved · **Inelastic:** some KE lost (beyond 4PH1)',
     { w: 720, size: 24, tab: 'MOMENTUM p = mv', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   // 2. Animated Trolley Collision Track (2 kg @ 4 m/s + stationary 3 kg -> 5 kg @ 1.6 m/s)

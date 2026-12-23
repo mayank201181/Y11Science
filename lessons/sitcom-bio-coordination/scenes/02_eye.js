@@ -44,7 +44,7 @@ scene('eye', S => {
   labelLine(lRet, 144, -98, 74, -76, 'Retina (rods & cones)', { size: 16.5, fill: '#56D69B', line: '#56D69B', anchor: 'start' });
   labelLine(lRet, 144, -22, 104, -6, 'Fovea (packed cones)', { size: 16.5, fill: '#FFE45C', line: '#FFE45C', anchor: 'start' });
   labelLine(lRet, 144, 44, 158, 52, 'Optic nerve → brain', { size: 16.5, fill: '#FB7185', line: '#FB7185', anchor: 'start' });
-  labelLine(lRet, 144, 102, 95, 38, 'Blind spot (0 cells)', { size: 16.5, fill: '#FF6B6B', line: '#FF6B6B', anchor: 'start' });
+  labelLine(lRet, 144, 102, 95, 38, 'Blind spot (0 receptors)', { size: 16.5, fill: '#FF6B6B', line: '#FF6B6B', anchor: 'start' });
   const eyeFoot = T(eyePanel, 0, 188, '', { size: 16, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
 
   // 2. SHOWPIECE 2: Animated Bright vs Dim Antagonistic Iris Reflex

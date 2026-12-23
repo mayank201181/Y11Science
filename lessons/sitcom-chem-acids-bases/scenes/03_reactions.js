@@ -71,7 +71,7 @@ scene('reactions', S => {
   // 5. SHOWPIECE Glowing Universal Neutralisation Ionic Banner ('ionic')
   const ionBanner = G(d.fg);
   E('rect', { x: -358, y: -210, width: 716, height: 420, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, ionBanner);
-  T(ionBanner, 0, -162, 'UNIVERSAL NEUTRALISATION IONIC EQUATION', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ionBanner, 0, -162, 'ACID + ALKALI: THE IONIC EQUATION', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Positioned ion tokens so spectator strike-through bars hit Na+(aq) and Cl-(aq) with pixel precision!
   const tokY = -112;
   [
@@ -115,7 +115,7 @@ scene('reactions', S => {
   const bubCO2 = bubbles(d3Panel, 226, -78, 40, 118, { n: 10, r: 4.5, speed: 0.55, seed: 61 });
   T(d3Panel, 246, 98, 'Limewater Ca(OH)₂', { size: 15.5, weight: 800, anchor: 'middle', fill: '#CBD5E1' });
   T(d3Panel, 246, 124, 'TURNS MILKY!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  const d3Chip = chip(d3Panel, 'CO₂ + Ca(OH)₂(aq) → CaCO₃(s) + H₂O(l)', { size: 17.5, fill: '#422006', stroke: '#F5B731', sw: 2.5, color: '#FFE45C' });
+  const d3Chip = chip(d3Panel, 'CO₂(g) + Ca(OH)₂(aq) → CaCO₃(s) + H₂O(l)', { size: 17.5, fill: '#422006', stroke: '#F5B731', sw: 2.5, color: '#FFE45C' });
   tr(d3Chip, -92, 146);
 
   // 7. SHOWPIECE Door 4: Acid + Ammonia -> Ammonium Salt ONLY ('door4')

@@ -90,7 +90,7 @@ scene('diffusion', S => {
   const bioRows = [
     ['O₂ IN', '#38BDF8', -86, 'Leaf air spaces → mesophyll cells  ·  Lung alveoli → blood'],
     ['CO₂ OUT', '#F5B731', 12, 'Respiring cells → blood plasma  (or air → photosynthesising leaf)'],
-    ['UREA OUT', '#A78BFA', 110, 'Liver / body cells → blood plasma for kidney removal'],
+    ['UREA OUT', '#A78BFA', 110, 'Liver cells → blood plasma for kidney removal'],
   ];
   bioRows.forEach(([tag, col, y, desc]) => {
     E('rect', { x: -322, y: y - 34, width: 644, height: 74, rx: 14, fill: 'rgba(255,255,255,0.05)', stroke: col, 'stroke-width': 2.5 }, gBio);

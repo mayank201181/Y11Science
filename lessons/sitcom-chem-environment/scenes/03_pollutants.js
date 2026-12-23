@@ -46,7 +46,7 @@ scene('pollutants', S => {
   // 3. SO2 & Particulates Dashboard ('so2')
   const so2Comp = sci11Compare(d.fg,
     { title: 'SULFUR DIOXIDE (SO₂)', col: '#F59E0B', body: '**Source:** Sulfur impurities inside fossil fuels (coal, oil).\n\n**S + O₂ → SO₂**\n\n**Effect:** Causes **acid rain** & irritates lungs!' },
-    { title: 'PARTICULATES (PM2.5)', col: '#94A3B8', body: '**Source:** Incomplete combustion (diesel soot, wood, dust).\n\n**Effect:** Tiny particles (<2.5 µm) lodge deep in lungs → **respiratory & heart disease**!' },
+    { title: 'PARTICULATES (BEYOND 4CH1)', col: '#94A3B8', body: '**Source:** Incomplete combustion (diesel soot, wood, dust).\n\n**Effect:** Tiny particles (<2.5 µm) lodge deep in lungs → **respiratory & heart disease**!' },
     { w: 720 });
 
   // 4. NOx Engine Chamber + Stamp ('nox')
@@ -56,7 +56,7 @@ scene('pollutants', S => {
   // Engine piston chamber box
   E('rect', { x: -318, y: -140, width: 636, height: 152, rx: 16, fill: 'rgba(154,52,18,0.34)', stroke: '#FB923C', 'stroke-width': 3 }, noxPanel);
   T(noxPanel, 0, -104, 'CAR ENGINE (> 2000 °C)  OR  LIGHTNING STRIKE', { size: 18, weight: 800, anchor: 'middle', fill: '#FDBA74' });
-  T(noxPanel, 0, -56, 'N₂ (air)  +  O₂ (air)   →   2NO    →    2NO₂', { size: 25, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
+  T(noxPanel, 0, -56, 'N₂ + O₂ (from air) → 2NO · 2NO + O₂ → 2NO₂', { size: 25, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(noxPanel, 0, -14, 'High temperature overcomes the huge N≡N activation energy!', { size: 16.5, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB });
 
   // Effects row
@@ -73,7 +73,7 @@ scene('pollutants', S => {
   // 5. SHOWPIECE 2: Animated Pt/Rh Catalytic Converter Chamber ('catconv')
   const catPanel = G(d.fg);
   E('rect', { x: -358, y: -222, width: 716, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#56D69B', 'stroke-width': 4 }, catPanel);
-  T(catPanel, 0, -176, 'CATALYTIC CONVERTER (PLATINUM & RHODIUM)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(catPanel, 0, -176, 'CATALYTIC CONVERTER: Pt & Rh (BEYOND 4CH1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Exhaust pipe left -> Honeycomb catalyst -> Clean tailpipe right
   E('rect', { x: -326, y: -90, width: 174, height: 68, rx: 8, fill: 'rgba(127,29,29,0.45)', stroke: '#EF4444', 'stroke-width': 3 }, catPanel);
@@ -83,7 +83,7 @@ scene('pollutants', S => {
   T(catPanel, 0, -64, 'Pt / Rh CATALYST', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(catPanel, 0, -34, 'Honeycomb surface', { size: 15.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   E('rect', { x: 152, y: -90, width: 174, height: 68, rx: 8, fill: 'rgba(20,83,45,0.52)', stroke: '#56D69B', 'stroke-width': 3 }, catPanel);
-  T(catPanel, 239, -104, 'HARMLESS GASES OUT', { size: 15, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(catPanel, 239, -104, 'LESS HARMFUL GASES OUT', { size: 15, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
   // Flowing gas chips
   const inGas = chip(catPanel, '2CO + 2NO', { size: 18, fill: '#991B1B', stroke: '#FF6B6B', sw: 2, color: '#FFFFFF' });
@@ -94,20 +94,20 @@ scene('pollutants', S => {
   T(catPanel, 0, 62, '2CO  +  2NO   →   2CO₂  +  N₂', { size: 25, weight: 800, anchor: 'middle', fill: '#56D69B' });
   T(catPanel, 0, 106, 'Volume Ratio (CO : N₂ = 2 : 1):   48 dm³ CO  →  48 ÷ 2 = 24 dm³ N₂!', { size: 18, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
   T(catPanel, 0, 146, 'TRAP: Converters cut CO & NOₓ — they do NOT cut CO₂!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
-  T(catPanel, 0, 176, '(Need ~300 °C warm engine to activate)', { size: 15, weight: 700, anchor: 'middle', fill: '#94A3B8', font: FB });
+  T(catPanel, 0, 176, '(Catalyst must reach ~300 °C to work)', { size: 15, weight: 700, anchor: 'middle', fill: '#94A3B8', font: FB });
 
   // 6. Acid Rain Formation ('acidform')
   const acidSteps = sci11Steps(d.fg, 'ACID RAIN (pH < 5.6) — TWO PATHWAYS', [
     ['Sulfur 1', '**S + O₂ → SO₂**  (sulfur in coal/oil)'],
     ['Sulfur 2', '**2SO₂ + O₂ → 2SO₃** · **SO₃ + H₂O → H₂SO₄**'],
     ['Direct Slip', 'SO₂ + H₂O directly → weaker **H₂SO₃**'],
-    ['Nitrogen', '**N₂ + O₂ → 2NO → 2NO₂ → HNO₃** (nitric)'],
+    ['Nitrogen', '**N₂ + O₂ → 2NO** · **2NO + O₂ → 2NO₂** · then **HNO₃**'],
   ], { w: 726, stroke: '#FF6B6B' });
 
   // 7. Acid Rain Effects & Remedies ('acideff')
   const effComp = sci11Compare(d.fg,
     { title: 'ACID RAIN DAMAGE', col: '#EF4444', body: '• **Lakes:** low pH & leached **Al³⁺** kill fish\n• **Forests:** leaches **Mg²⁺ / Ca²⁺** from soil\n• **Limestone:** **CaCO₃ + H₂SO₄ → CaSO₄ + H₂O + CO₂**' },
-    { title: 'REMEDIES & FGD', col: '#56D69B', body: '• **Low-sulfur fuel** & **FGD**: **CaO + SO₂ → CaSO₃**\n• **Catalytic converters** & **liming** lakes\n• Banning cars alone leaves coal **SO₂**!' },
+    { title: 'REMEDIES (BEYOND 4CH1)', col: '#56D69B', body: '• **Low-sulfur fuel** & **FGD**: **CaO + SO₂ → CaSO₃**\n• **Catalytic converters** & **liming** lakes\n• Banning cars alone leaves coal **SO₂**!' },
     { w: 724 });
 
   d.shot(0, { set: 'stage', cast: { joule: { x: 205, y: 470, s: 0.96, mood: 'happy' } } })

@@ -17,7 +17,7 @@ scene('extraction', S => {
   T(cBound, 0, -178, 'CHOOSING THE EXTRACTION METHOD — CARBON BOUNDARY', { size: 19.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(cBound, 0, -142, 'Ore = rock containing enough metal compound to extract economically', { size: 16.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   const bRows = [
-    [-78, 'ABOVE CARBON', 'K · Na · Ca · Mg · Al  →  **ELECTROLYSIS**', '#FB7185'],
+    [-78, 'ABOVE CARBON', 'K · Na · Li · Ca · Mg · Al  →  **ELECTROLYSIS**', '#FB7185'],
     [16, 'BELOW CARBON', 'Zn · Fe  →  **REDUCTION with C / CO**', '#56D69B'],
     [110, 'UNREACTIVE', 'Cu · Ag · Au  →  often found **NATIVE**!', '#38BDF8'],
   ];
@@ -31,7 +31,7 @@ scene('extraction', S => {
   // 2. SHOWPIECE 3A: Animated Blast Furnace Cross-Section ('bf_raw' .. 'bf_slag')
   const bfG = G(d.fg);
   E('rect', { x: -358, y: -242, width: 716, height: 484, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#F97316', 'stroke-width': 4 }, bfG);
-  const bfHead = T(bfG, 0, -204, 'BLAST FURNACE — EXTRACTING IRON FROM HAEMATITE (Fe₂O₃)', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const bfHead = T(bfG, 0, -204, 'BLAST FURNACE (BACKGROUND FOR 4CH1) — IRON FROM Fe₂O₃', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Furnace tower body (left side: cx = -168)
   // Top hopper
@@ -89,7 +89,7 @@ scene('extraction', S => {
   // 3. SHOWPIECE 3B: Cryolite Aluminium Electrolysis Cell ('al_cryo' + 'al_elec')
   const alG = G(d.fg);
   E('rect', { x: -358, y: -242, width: 716, height: 484, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, alG);
-  const alHead = T(alG, 0, -202, 'ALUMINIUM EXTRACTION — BAUXITE (Al₂O₃) IN MOLTEN CRYOLITE', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const alHead = T(alG, 0, -202, 'ALUMINIUM (BACKGROUND FOR 4CH1) — BAUXITE IN CRYOLITE', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Steel tank + graphite cathode lining (left x: -322..96)
   E('rect', { x: -318, y: -96, width: 414, height: 222, rx: 14, fill: '#334155', stroke: '#94A3B8', 'stroke-width': 3.5 }, alG);
@@ -171,7 +171,7 @@ scene('extraction', S => {
         ? 'LIMESTONE REMOVES SANDY SILICA (SiO₂) AS FLOATING SLAG!'
         : (stepIdx === 2 ? 'UPPER ZONE REDUCTION:  Fe₂O₃ + 3CO → 2Fe + 3CO₂'
         : (stepIdx === 1 ? 'COKE BURNS FOR HEAT & GENERATES CARBON MONOXIDE (CO)'
-                         : 'BLAST FURNACE — EXTRACTING IRON FROM HAEMATITE (Fe₂O₃)')));
+                         : 'BLAST FURNACE (BACKGROUND FOR 4CH1) — IRON FROM Fe₂O₃')));
     }
     if (t >= at('al_cryo') && t <= end('al_elec') + 0.3) {
       const inElec = t >= at('al_elec') - 0.05;
@@ -194,7 +194,7 @@ scene('extraction', S => {
       attr(alPool, 'opacity', inElec ? 1 : 0.68);
       setText(alHead, inElec
         ? 'ELECTRODES & BURNING CARBON ANODES (C + O₂ → CO₂)'
-        : 'ALUMINIUM EXTRACTION — BAUXITE (Al₂O₃) IN MOLTEN CRYOLITE');
+        : 'ALUMINIUM (BACKGROUND FOR 4CH1) — BAUXITE IN CRYOLITE');
     }
   };
 });

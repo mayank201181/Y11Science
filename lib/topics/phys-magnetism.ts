@@ -409,7 +409,7 @@ The power lost as heat in the transmission cables is given by **P_loss = I²R**,
 - Because the loss depends on the **square** of the current (P_loss ∝ I²), the wasted power falls by a bigger factor than the current does. Halving the current cuts the heating loss to a quarter.
 - This is why power is transmitted at high voltage / low current, then stepped down to safer levels at the point of use.
 
-**Example:** Transmitting 1 MW at 1000 V through 10 Ω of cable: I = 1 000 000 / 1000 = 1000 A; P_loss = 1000² × 10 = 10 MW — more than the actual power! Stepping up to 100 000 V: I = 10 A; P_loss = 10² × 10 = 1000 W. The saving is dramatic.`,
+**Example:** Transmitting 1 MW at 10 000 V through 10 Ω of cable: I = 1 000 000 / 10 000 = 100 A; P_loss = 100² × 10 = 100 000 W, so a tenth of the power is wasted! Stepping up to 100 000 V: I = 10 A; P_loss = 10² × 10 = 1000 W, which is 100 times less.`,
       diagrams: [
         {
           caption: "Transformer construction — primary and secondary coils on a shared soft-iron core",

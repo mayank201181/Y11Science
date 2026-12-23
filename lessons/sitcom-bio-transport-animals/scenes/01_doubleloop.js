@@ -100,15 +100,15 @@ scene('doubleloop', S => {
   T(gHeart, -158, -74, 'Vena cava', { size: 13.5, weight: 800, anchor: 'middle', fill: '#93C5FD', font: FB });
 
   // Pulmonary artery exiting Right Ventricle upward (blue!)
-  E('path', { d: 'M-46,-96 L-46,-156 L-18,-156 L-18,-96 Z', fill: '#1D4ED8', stroke: '#93C5FD', 'stroke-width': 2.5 }, gHeart);
+  E('path', { d: 'M-32,-96 L-32,-156 L-12,-156 L-12,-96 Z', fill: '#1D4ED8', stroke: '#93C5FD', 'stroke-width': 2.5 }, gHeart);
   T(gHeart, -108, -142, 'Pulmonary\nartery (Deoxy)', { size: 13, weight: 800, anchor: 'middle', fill: '#93C5FD', font: FB });
 
   // Pulmonary vein entering Left Atrium (top-right of diagram, red!)
   E('path', { d: 'M82,-66 L146,-66 L146,-42 L82,-42 Z', fill: '#DC2626', stroke: '#FDA4AF', 'stroke-width': 2.5 }, gHeart);
-  T(gHeart, 134, -84, 'Pulmonary\nvein (Oxy)', { size: 12.5, weight: 800, anchor: 'middle', fill: '#FDA4AF', font: FB });
+  T(gHeart, 154, -84, 'Pulmonary\nvein (Oxy)', { size: 12.5, weight: 800, anchor: 'middle', fill: '#FDA4AF', font: FB });
 
   // Aorta arching out from Left Ventricle (red!)
-  E('path', { d: 'M18,-96 L18,-156 L50,-156 L50,-96 Z', fill: '#DC2626', stroke: '#FDA4AF', 'stroke-width': 2.5 }, gHeart);
+  E('path', { d: 'M12,-96 L12,-156 L32,-156 L32,-96 Z', fill: '#DC2626', stroke: '#FDA4AF', 'stroke-width': 2.5 }, gHeart);
   T(gHeart, 96, -142, 'Aorta\n(to body)', { size: 13.5, weight: 800, anchor: 'middle', fill: '#FDA4AF', font: FB });
 
   // Four chambers
@@ -142,8 +142,10 @@ scene('doubleloop', S => {
   T(gHeart, -156, 4, 'Tricuspid\n(R AV)', { size: 12, weight: 700, anchor: 'middle', fill: '#DDD6FE', font: FB });
   T(gHeart, 162, 6, 'Bicuspid\n(L AV)', { size: 12, weight: 700, anchor: 'middle', fill: '#DDD6FE', font: FB });
   // Semilunar valve markers at bases of pulmonary artery & aorta
-  E('line', { x1: -44, y1: -98, x2: -20, y2: -98, stroke: '#56D69B', 'stroke-width': 4.5 }, gHeart);
-  E('line', { x1: 20, y1: -98, x2: 48, y2: -98, stroke: '#56D69B', 'stroke-width': 4.5 }, gHeart);
+  E('path', { d: 'M-32,22 L-32,-156 L-12,-156 L-12,40 Z', fill: '#1D4ED8', stroke: '#93C5FD', 'stroke-width': 2.5 }, gHeart);
+  E('line', { x1: -31, y1: 16, x2: -13, y2: 16, stroke: '#56D69B', 'stroke-width': 4.5 }, gHeart);
+  E('path', { d: 'M12,40 L12,-156 L32,-156 L32,22 Z', fill: '#DC2626', stroke: '#FDA4AF', 'stroke-width': 2.5 }, gHeart);
+  E('line', { x1: 13, y1: 16, x2: 31, y2: 16, stroke: '#56D69B', 'stroke-width': 4.5 }, gHeart);
 
   // Branching Coronary Arteries wrapping heart surface (lit during 'coronary')
   const gCoron = G(gHeart);
@@ -153,8 +155,8 @@ scene('doubleloop', S => {
   // Route tracer bead
   const routeBead = E('circle', { r: 8, fill: '#FFE45C', stroke: '#0F172A', 'stroke-width': 2.5 }, gHeart);
   const routeWaypoints = [
-    [-142, -54], [-56, -52], [-56, -4], [-54, 48], [-32, -98], [-32, -148],
-    [138, -54], [56, -52], [52, -4], [48, 48], [34, -98], [34, -148],
+    [-142, -54], [-56, -52], [-56, -4], [-54, 48], [-22, 16], [-22, -148],
+    [138, -54], [56, -52], [52, -4], [48, 48], [22, 16], [22, -148],
   ];
 
   // Right-side dynamic callout stack (x: 138..340)

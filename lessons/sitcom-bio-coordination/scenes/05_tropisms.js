@@ -107,8 +107,8 @@ scene('tropisms', S => {
 
   // 5. Commercial uses of synthetic auxins ('comm')
   const cComm = sci11Compare(d.fg,
-    { title: 'ROOTING POWDER', col: SCI11.emerald, body: '• Synthetic auxin on cut stems\n• Stimulates rapid **adventitious roots**\n• Clones desirable plants quickly without seeds' },
-    { title: 'WEEDKILLERS (2,4-D)', col: SCI11.gold, body: '• High-dose synthetic auxin spray\n• **Broad-leaved weeds (dicots)** grow uncontrollably & die\n• Narrow-leaved **grasses & crops** spared!' },
+    { title: 'ROOTING POWDER (extra)', col: SCI11.emerald, body: '• Synthetic auxin on cut stems\n• Stimulates rapid **adventitious roots**\n• Clones desirable plants quickly without seeds' },
+    { title: 'WEEDKILLERS (extra)', col: SCI11.gold, body: '• High-dose synthetic auxin spray\n• **Broad-leaved weeds (dicots)** grow uncontrollably & die\n• Narrow-leaved **grasses & crops** spared!' },
     { w: 720 });
 
   d.shot(0, { set: 'stage', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

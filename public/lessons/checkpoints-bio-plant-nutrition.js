@@ -52,11 +52,11 @@
         ['Limiting factor', 'factor in shortest supply capping rate: light, carbon dioxide or temperature'],
         ['Light graph plateau', 'flat line showing carbon dioxide or temperature is now limiting rate'],
         ['Temperature graph shape', 'rises to 35 to 40 °C optimum, then falls sharply as enzymes denature'],
-        ['Inverse-square law', 'light intensity is proportional to 1 divided by distance squared'],
+        ['Inverse-square law', 'light intensity is proportional to 1 divided by distance squared (beyond 4BI1)'],
         ['Gas syringe improvement', 'measures oxygen volume accurately because pondweed bubbles vary in size']
       ],
       qs: [
-        { q: 'How does a photosynthesis rate-versus-temperature graph differ from a light-intensity graph?', o: ['Temperature stays flat at zero until 40 °C', 'Temperature plateaus indefinitely at high values', 'Temperature peaks at an optimum then falls sharply as enzymes denature', 'Temperature drops linearly as kinetic energy rises'], a: 2, e: 'Unlike light and CO₂ graphs that plateau, excessive heat denatures photosynthetic enzymes so rate drops sharply.' },
+        { q: 'How does a photosynthesis rate-versus-temperature graph differ from a light-intensity graph?', o: ['The rate stays flat at zero until 40 °C', 'The rate plateaus indefinitely at high temperatures', 'The rate peaks at an optimum temperature then falls sharply as enzymes denature', 'The rate drops linearly as kinetic energy rises'], a: 2, e: 'Unlike light and CO₂ graphs that plateau, excessive heat denatures photosynthetic enzymes so rate drops sharply.' },
         { q: 'Pondweed produces 40 bubbles per minute at 10 cm from a lamp, with light limiting. What rate is predicted at 20 cm?', o: ['10 bubbles per minute', '20 bubbles per minute', '80 bubbles per minute', '5 bubbles per minute'], a: 0, e: 'Doubling distance quarters light intensity (1 ÷ 2² = one quarter), so 40 ÷ 4 = 10 bubbles per minute.' }
       ]
     },

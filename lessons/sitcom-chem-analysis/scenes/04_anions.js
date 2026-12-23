@@ -95,7 +95,7 @@ scene('anions', S => {
 
   const HALS = [
     { x: -222, ion: 'Cl⁻ (Chloride)', pptCol: '#FFFFFF', label: 'WHITE', hook: 'MILK', form: 'AgCl(s)', nh3: 'Soluble in dilute NH₃', txtCol: '#FFFFFF' },
-    { x: 0,    ion: 'Br⁻ (Bromide)',  pptCol: '#FDE68A', label: 'CREAM', hook: 'CREAM', form: 'AgBr(s)', nh3: 'Partly in conc. NH₃', txtCol: '#FDE68A' },
+    { x: 0,    ion: 'Br⁻ (Bromide)',  pptCol: '#FDE68A', label: 'CREAM', hook: 'CREAM', form: 'AgBr(s)', nh3: 'Soluble in conc. NH₃', txtCol: '#FDE68A' },
     { x: 222,  ion: 'I⁻ (Iodide)',    pptCol: '#FACC15', label: 'YELLOW', hook: 'BUTTER', form: 'AgI(s)', nh3: 'Insoluble in NH₃', txtCol: '#FACC15' },
   ];
   const halObjs = HALS.map(h => {
@@ -113,7 +113,7 @@ scene('anions', S => {
   // 5. Nitrate Test + CASH IN Mnemonic ('nitrate')
   const nitPanel = G(d.fg);
   E('rect', { x: -358, y: -236, width: 716, height: 472, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.emerald, 'stroke-width': 4 }, nitPanel);
-  T(nitPanel, 0, -194, 'NITRATE TEST (NO₃⁻) & THE "CASH IN" MASTER KEY', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(nitPanel, 0, -194, 'NITRATE (BEYOND 4CH1) & THE "CASH IN" MASTER KEY', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left: Nitrate tube with Al + NaOH + warm -> damp red litmus blue
   E('rect', { x: -332, y: -158, width: 254, height: 368, rx: 16, fill: 'rgba(15,23,42,0.88)', stroke: '#38BDF8', 'stroke-width': 2.5 }, nitPanel);

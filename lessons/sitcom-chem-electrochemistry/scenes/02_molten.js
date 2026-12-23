@@ -55,7 +55,7 @@ scene('molten', S => {
   // Equation boxes bottom left & right
   E('rect', { x: -336, y: 150, width: 324, height: 72, rx: 12, fill: 'rgba(234,88,12,0.16)', stroke: '#FB923C', 'stroke-width': 2.5 }, pbG);
   T(pbG, -174, 178, 'ANODE (+):  2Br⁻ → Br₂ + 2e⁻', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FDBA74' });
-  T(pbG, -174, 206, 'Orange-brown bromine gas', { size: 16, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
+  T(pbG, -174, 206, 'Brown bromine gas', { size: 16, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
 
   E('rect', { x: 12, y: 150, width: 324, height: 72, rx: 12, fill: 'rgba(86,214,155,0.14)', stroke: '#56D69B', 'stroke-width': 2.5 }, pbG);
   T(pbG, 174, 178, 'CATHODE (−):  Pb²⁺ + 2e⁻ → Pb', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
@@ -86,7 +86,7 @@ scene('molten', S => {
   // 5. SHOWPIECE 2B/2C: Industrial Hall-Heroult Al2O3 + Cryolite Cell ('cryo' + 'al_eq' + 'burn')
   const alG = G(d.fg);
   E('rect', { x: -358, y: -240, width: 716, height: 480, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, alG);
-  const alHead = T(alG, 0, -200, 'ALUMINIUM EXTRACTION — Al₂O₃ DISSOLVED IN MOLTEN CRYOLITE', { size: 18.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const alHead = T(alG, 0, -200, 'ALUMINIUM CELL (DETAIL BEYOND 4CH1) — Al₂O₃ IN CRYOLITE', { size: 18.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Industrial Steel Shell + Carbon Cathode Lining (left/center area: x -320..120)
   E('rect', { x: -316, y: -96, width: 416, height: 224, rx: 14, fill: '#334155', stroke: '#94A3B8', 'stroke-width': 3.5 }, alG);
@@ -226,7 +226,7 @@ scene('molten', S => {
       setText(alHead, inBurn
         ? 'WHY CARBON ANODES MUST BE REPLACED REGULARLY!'
         : (inAl ? 'HALL-HÉROULT CELL — CATHODE & ANODE HALF-EQUATIONS'
-                : 'ALUMINIUM EXTRACTION — Al₂O₃ DISSOLVED IN MOLTEN CRYOLITE'));
+                : 'ALUMINIUM CELL (DETAIL BEYOND 4CH1) — Al₂O₃ IN CRYOLITE'));
       attr(alPool, 'opacity', inAl ? 1 : 0.65);
     }
   };

@@ -122,7 +122,7 @@
           ],
           "qs": [
               {
-                  "q": "An energy level diagram has reactants at 80, peak at 200, and products at 120 kJ mol⁻¹. What are Ea and ΔH?",
+                  "q": "A reaction profile has reactants at 80, peak at 200, and products at 120 kJ mol⁻¹. What are Ea and ΔH?",
                   "o": [
                       "Ea = 200 kJ mol⁻¹, ΔH = +40 kJ mol⁻¹",
                       "Ea = 120 kJ mol⁻¹, ΔH = −40 kJ mol⁻¹",
@@ -133,7 +133,7 @@
                   "e": "Both start from reactants: Ea = 200 − 80 = 120 kJ mol⁻¹; ΔH = 120 − 80 = +40 kJ mol⁻¹."
               },
               {
-                  "q": "How does adding a catalyst change an energy level diagram?",
+                  "q": "How does adding a catalyst change a reaction profile?",
                   "o": [
                       "Lowers the peak (lower Ea), leaving reactant level, product level, and ΔH unchanged",
                       "Lowers both Ea and ΔH by equal amounts",

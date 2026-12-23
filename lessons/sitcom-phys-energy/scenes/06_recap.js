@@ -11,7 +11,7 @@ scene('recap', S => {
     { w: 720, size: 28, stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const hk1 = sci11Card(d.fg, '**Law:** 8 Stores, 4 Pathways · **Dissipated, NEVER Destroyed** · Eff ≤ 100%', { w: 720, size: 18, icon: 'tick', stroke: SCI11.sky, boldFill: '#38BDF8' });
-  const hk2 = sci11Card(d.fg, '**Thermal:** Trapped air stops Cond/Conv · **Shiny foil reflects IR**', { w: 720, size: 18, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
+  const hk2 = sci11Card(d.fg, '**Thermal:** Trapped air cuts Cond/Conv · **Shiny foil reflects IR**', { w: 720, size: 18, icon: 'tick', stroke: SCI11.violet, boldFill: '#C4B5FD' });
   const hk3 = sci11Card(d.fg, '**Free Fall:** **KE = ½mv²** (square ONLY v!) · **v = √(2gh)**!', { w: 720, size: 18, icon: 'tick', stroke: SCI11.emerald, boldFill: '#56D69B' });
   const hk4 = sci11Card(d.fg, '**Power:** **Useful mgh ÷ Input Pt = % Eff** · Convert **min → s**!', { w: 720, size: 18, icon: 'tick', stroke: SCI11.gold, boldFill: '#FFE45C' });
 

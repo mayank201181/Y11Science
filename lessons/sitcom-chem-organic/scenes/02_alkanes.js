@@ -168,7 +168,7 @@ scene('alkanes', S => {
       op(brStem, pBr); op(brC, pBr);
       const onPos = t >= at('posiso') - 0.05;
       setText(isoTitle, onPos
-        ? 'POSITION ISOMERS — MOVE THE FUNCTIONAL GROUP!'
+        ? 'TOP: CHAIN ISOMERS · BELOW: POSITION ISOMERS'
         : 'STRUCTURAL ISOMERS OF C₄H₁₀ — SAME FORMULA, DIFFERENT SHAPE!');
       setText(isoFoot1, onPos
         ? 'Alkene double bond position:  but-1-ene  vs  but-2-ene!'

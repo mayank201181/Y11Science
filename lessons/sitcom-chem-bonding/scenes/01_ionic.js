@@ -13,7 +13,7 @@ scene('ionic', S => {
 
   // 1. Definition card ('def')
   const cDef = sci11Card(d.fg,
-    '**IONIC BONDING:** electrons **transferred** from **metal** → **non-metal**.\n• Metal loses e⁻ → positive **cation** (+)\n• Non-metal gains e⁻ → negative **anion** (−)\n• Held by **strong electrostatic attraction** (opposite charges pull)',
+    '**IONIC BONDING:** strong **electrostatic attraction** between **oppositely charged ions**.\n• Metal loses e⁻ → positive **cation** (+)\n• Non-metal gains e⁻ → negative **anion** (−)\n• Electron **transfer** makes the ions; the **attraction** is the bond',
     { w: 710, size: 24, tab: 'IONIC BONDING', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 1A: Animated NaCl Dot-and-Cross Electron Transfer ('dnc')

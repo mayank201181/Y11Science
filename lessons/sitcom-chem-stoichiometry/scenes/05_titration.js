@@ -73,11 +73,11 @@ scene('titration', S => {
   // Falling acid drop
   const drop = E('path', { d: 'M0,-8 Q6,2 0,8 Q-6,2 0,-8 Z', fill: '#38BDF8' }, appT);
   // Conical flask from kit.js!
-  const cFlask = flask(appT, 0.74, { level: 0.42, liquid: '#2DD4BF' });
+  const cFlask = flask(appT, 0.74, { level: 0.42, liquid: '#FDE047' });
   tr(cFlask, 0, 96);
   T(appT, 44, -126, 'Burette', { size: 16, weight: 800, fill: '#7DD3FC' });
   T(appT, 44, -106, '(HCl)', { size: 15, weight: 700, fill: '#CBD5E1', font: FB });
-  T(appT, 0, 198, 'NaOH + indicator', { size: 16, weight: 800, anchor: 'middle', fill: '#F9A8D4' });
+  T(appT, 0, 198, 'NaOH + methyl orange', { size: 16, weight: 800, anchor: 'middle', fill: '#FDE047' });
 
   // Right dynamic display area (x = -76..332, width = 408)
   const titStageBox = G(titPanel);
@@ -88,14 +88,14 @@ scene('titration', S => {
   T(modeA, 130, -118, 'HOW TITRATION WORKS', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(modeA, -52, -74, '1. Known standard acid in burette', { size: 18, weight: 700, fill: '#FFFFFF', font: FB });
   T(modeA, -52, -32, '2. Measured alkali in conical flask', { size: 18, weight: 700, fill: '#FFFFFF', font: FB });
-  T(modeA, -52, 10, '3. Drip until indicator changes colour', { size: 18, weight: 700, fill: '#F9A8D4', font: FB });
+  T(modeA, -52, 10, '3. Stop when yellow just turns orange', { size: 18, weight: 700, fill: '#FDBA74', font: FB });
   E('rect', { x: -52, y: 42, width: 364, height: 96, rx: 12, fill: 'rgba(240,106,138,0.2)', stroke: '#F06A8A', 'stroke-width': 2.5 }, modeA);
   T(modeA, 130, 80, 'EQUIVALENCE POINT:', { size: 18, weight: 800, anchor: 'middle', fill: '#F9A8D4' });
   T(modeA, 130, 114, 'Exact complete neutralisation!', { size: 19, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
   // Mode B: Concordant Results Table ('concord')
   const modeB = G(titStageBox);
-  T(modeB, 130, -118, 'CONCORDANT TITRES (≤ 0.10 cm³)', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(modeB, 130, -118, 'CONCORDANT TITRES (≤ 0.20 cm³)', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   [
     ['Rough', '19.40 cm³', '✗ DISCARD', '#FF6B6B', -66],
     ['Run 1', '18.60 cm³', '✓ CONCORDANT', '#56D69B', -10],
@@ -180,7 +180,7 @@ scene('titration', S => {
       op(drop, Math.sin(dp * Math.PI));
       // Flask fills slightly & shifts to pink once past equivalence point (mid titdef)
       const isPink = t >= mid('titdef', 0.6);
-      cFlask.set(0.42 + prog * 0.16, isPink ? '#F472B6' : '#2DD4BF');
+      cFlask.set(0.42 + prog * 0.16, isPink ? '#FB923C' : '#FDE047');
 
       const onConc = t >= at('concord') - 0.05 && t < at('hcl1') - 0.05;
       const onH1 = t >= at('hcl1') - 0.05;

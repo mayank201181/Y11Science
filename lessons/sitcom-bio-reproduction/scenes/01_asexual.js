@@ -57,7 +57,7 @@ scene('asexual', S => {
   T(zygG, 0, -6, 'ZYGOTE', { size: 22, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(zygG, 0, 20, 'Diploid (2n)', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(sexG, 0, 114, 'Two **haploid gametes** fuse → **diploid zygote** (two sets of chromosomes)', { size: 19, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#56D69B', font: FB });
-  T(sexG, 0, 156, 'Offspring inherit alleles from BOTH parents → **GENETIC VARIATION!**', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C', boldFill: '#38BDF8', font: FB });
+  T(sexG, 0, 156, 'Offspring inherit alleles from BOTH gametes → **GENETIC VARIATION!**', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C', boldFill: '#38BDF8', font: FB });
 
   // 3. Meiosis 8-Million Allele Shuffle ('meio')
   const meioG = G(d.fg);
@@ -70,7 +70,7 @@ scene('asexual', S => {
   // Swapped tips representing crossing over
   E('rect', { x: -42, y: 26, width: 24, height: 48, rx: 10, fill: '#F06A8A' }, chrG);
   E('rect', { x: 18, y: 26, width: 24, height: 48, rx: 10, fill: '#38BDF8' }, chrG);
-  T(chrG, 0, 102, 'Crossing over &\nassortment', { size: 18, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB, lh: 22 });
+  T(chrG, 0, 102, 'Crossing over etc.\n(beyond 4BI1)', { size: 18, weight: 700, anchor: 'middle', fill: '#BAE6FD', font: FB, lh: 22 });
   arrow(meioG, -120, -24, -22, -24, { color: '#FFE45C', width: 5, head: 14 });
   // 4 varied gamete circles on right
   const gCols = ['#38BDF8', '#F06A8A', '#56D69B', '#F59E0B'];
@@ -130,12 +130,12 @@ scene('asexual', S => {
   // 6. Compare Card ('insure')
   const cmp = sci11Compare(d.fg,
     { title: 'ASEXUAL (Clones)', col: SCI11.sky, body: '• **1 parent**, mitosis, 0 gametes\n• **Fast** · no mate needed\n• **Zero variation** → wiped out if disease or climate shifts' },
-    { title: 'SEXUAL (Variation)', col: SCI11.emerald, body: '• **2 parents**, meiosis + fusion\n• Slower · only females give birth\n• **Genetic variation** → natural selection & adaptation!' },
+    { title: 'SEXUAL (Variation)', col: SCI11.emerald, body: '• **Usually 2 parents**, meiosis + fusion\n• Slower · only females give birth\n• **Genetic variation** → natural selection & adaptation!' },
     { w: 720 });
 
   // 7. Hook + Exam Trap ('hook')
   const cHook = sci11Card(d.fg,
-    '**CLONES LOCK PERFECTION — SEX BUYS PLAGUE INSURANCE!**\n• **Exam trap:** Writing "clones" AND "genetically identical" counts as **ONE difference only**!\n• Pair: (1) Number of parents/gametes + (2) Presence of variation.',
+    '**CLONES LOCK PERFECTION — SEX BUYS PLAGUE INSURANCE!**\n• **Exam trap:** Writing "clones" AND "genetically identical" counts as **ONE difference only**!\n• Pair: (1) Gametes fuse or not + (2) Offspring vary or not.',
     { w: 710, size: 24, tab: 'MEMORY HOOK', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

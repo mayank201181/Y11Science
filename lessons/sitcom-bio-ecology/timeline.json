@@ -94,14 +94,14 @@
      "id": "niche",
      "start": 92.453,
      "end": 103.931,
-     "cap": "**Cell:** A **niche** is an organism's role — its occupation. A rocky shore is a limpet's habitat; grazing algae at high tide is its niche. No two species share identical niches!",
+     "cap": "**Cell:** A **niche** is an organism's role — its occupation (beyond 4BI1). A rocky shore is a limpet's habitat; grazing algae at high tide is its niche. No two species share identical niches!",
      "who": "cell"
     },
     {
      "id": "sigmoid",
      "start": 104.171,
      "end": 111.68,
-     "cap": "**Dr Patel:** Populations follow a **sigmoid** (S-shaped) curve: slow **lag phase**, rapid **log** (exponential) phase, then a flat **stationary phase**.",
+     "cap": "**Dr Patel:** Populations follow a **sigmoid** (S-shaped) curve (beyond 4BI1): slow **lag phase**, rapid **log** (exponential) phase, then a flat **stationary phase**.",
      "who": "dr_patel"
     },
     {
@@ -227,7 +227,7 @@
    "short": "Nutrient cycles",
    "card": true,
    "start": 287.067,
-   "end": 381.841,
+   "end": 382.907,
    "lines": [
     {
      "id": "matter",
@@ -260,35 +260,35 @@
     {
      "id": "nfix",
      "start": 327.544,
-     "end": 340.579,
-     "cap": "**Mole:** Squad 1: **nitrogen-fixing bacteria** — **Rhizobium** in legume root nodules like clover, plus free-living **Azotobacter** — convert **N₂ → ammonium (NH₄⁺)**! **Lightning** also fixes nitrates.",
+     "end": 341.645,
+     "cap": "**Mole:** Squad 1: **nitrogen-fixing bacteria** — **Rhizobium** in legume root nodules like clover, plus free-living **Azotobacter** — convert **N₂ → ammonium (NH₄⁺)**! **Lightning** also fixes nitrogen as nitrates.",
      "who": "mole"
     },
     {
      "id": "ndecomp",
-     "start": 340.819,
-     "end": 351.101,
+     "start": 341.885,
+     "end": 352.167,
      "cap": "**Cell:** Squad 2: **decomposers** (putrefying bacteria and fungi) convert proteins and urea in dead matter into **ammonium ions** (**ammonification**).",
      "who": "cell"
     },
     {
      "id": "nnit",
-     "start": 351.341,
-     "end": 359.256,
+     "start": 352.407,
+     "end": 360.322,
      "cap": "**Mole:** Squad 3: **nitrifying bacteria** in aerated soil oxidise **ammonium → nitrites → nitrates (NO₃⁻)** for roots!",
      "who": "mole"
     },
     {
      "id": "ndenit",
-     "start": 359.496,
-     "end": 371.059,
+     "start": 360.562,
+     "end": 372.125,
      "cap": "**Rohan:** Villain Squad 4: **denitrifying bacteria** in **waterlogged, anaerobic soil** convert **nitrates → N₂ gas**, cutting soil fertility — so farmers drain and plough fields!",
      "who": "rohan"
     },
     {
      "id": "water",
-     "start": 371.299,
-     "end": 380.941,
+     "start": 372.365,
+     "end": 382.007,
      "cap": "**Joule:** **Water Cycle**: **evaporation** plus leaf **transpiration** → clouds (**condensation**) → rain (**precipitation**) → **run-off** and soil **percolation** back to sea!",
      "who": "joule"
     }
@@ -299,70 +299,70 @@
    "title": "Eutrophication, climate & deforestation",
    "short": "Human impact",
    "card": true,
-   "start": 381.841,
-   "end": 481.288,
+   "start": 382.907,
+   "end": 482.418,
    "lines": [
     {
      "id": "eut1",
-     "start": 383.641,
-     "end": 394.372,
+     "start": 384.707,
+     "end": 395.438,
      "cap": "**Dr Patel:** **Eutrophication** — mineral enrichment causing deoxygenation — is a strict **6-step** chain! Step 1: excess **fertilisers** (nitrates, phosphates) wash into lakes by **leaching / run-off**.",
      "who": "dr_patel"
     },
     {
      "id": "eut2",
-     "start": 394.612,
-     "end": 403.956,
+     "start": 395.678,
+     "end": 405.022,
      "cap": "**Cell:** Step 2: extra minerals trigger a dense surface **algal bloom**. Step 3: this green blanket **blocks sunlight** from reaching submerged water plants.",
      "who": "cell"
     },
     {
      "id": "eut3",
-     "start": 404.196,
-     "end": 418.084,
+     "start": 405.262,
+     "end": 419.15,
      "cap": "**Cell:** Step 4: unable to photosynthesise, **submerged plants die**. Step 5: **aerobic decomposing bacteria** multiply rapidly decomposing them, **respiring aerobically** and depleting dissolved **O₂**!",
      "who": "cell"
     },
     {
      "id": "eut4",
-     "start": 418.324,
-     "end": 428.265,
+     "start": 419.39,
+     "end": 429.331,
      "cap": "**Rohan:** Step 6: **deoxygenation** — **fish suffocate and die**! NEVER write fertiliser poisons fish or algae eat oxygen — blame **decomposing bacteria**!",
      "who": "rohan"
     },
     {
      "id": "defo",
-     "start": 428.505,
-     "end": 440.388,
+     "start": 429.571,
+     "end": 441.454,
      "cap": "**Dr Patel:** **Deforestation** has four impacts: **CO₂ rises** (burning/decay + lost photosynthesis sink), **soil erosion and leaching**, **less transpiration** disrupting rain, and **biodiversity loss**!",
      "who": "dr_patel"
     },
     {
      "id": "ghg",
-     "start": 440.628,
-     "end": 453.193,
-     "cap": "**Joule:** **Greenhouse gases** — **CO₂**, **methane (CH₄)** from cattle and rice paddies, and **water vapour** (NOT O₂/N₂) — absorb **outgoing infrared radiation** and re-radiate it back, warming Earth.",
+     "start": 441.694,
+     "end": 454.259,
+     "cap": "**Joule:** **Greenhouse gases** — **CO₂**, **methane (CH₄)** from cattle and rice paddies, and **water vapour** (plus nitrous oxide and CFCs; NOT O₂/N₂) — absorb **outgoing infrared radiation** and re-radiate it back, warming Earth.",
      "who": "joule"
     },
     {
      "id": "ghgtrap",
-     "start": 453.433,
-     "end": 461.86,
+     "start": 454.499,
+     "end": 462.926,
      "cap": "**Dr Patel:** Fossil fuels and deforestation **enhance** this effect, driving warming, extreme weather, and rising seas — NEVER confuse it with the **ozone hole**!",
      "who": "dr_patel"
     },
     {
      "id": "acid",
-     "start": 462.1,
-     "end": 472.169,
+     "start": 463.166,
+     "end": 473.235,
      "cap": "**Mole:** **Acid rain** comes from **sulfur dioxide (SO₂)** and **nitrogen oxides (NOₓ)** dissolving in rain — NOT CO₂ — harming soils, lakes, and stonework.",
      "who": "mole"
     },
     {
      "id": "plastic",
-     "start": 472.409,
-     "end": 480.388,
-     "cap": "**Cell:** Non-biodegradable **plastics** last centuries; **micro-plastics** are ingested by wildlife and accumulate up food chains!",
+     "start": 473.475,
+     "end": 481.518,
+     "cap": "**Cell:** Non-biodegradable **plastics** last centuries; **micro-plastics** are ingested by wildlife and can pass along food chains!",
      "who": "cell"
     }
    ]
@@ -372,76 +372,76 @@
    "title": "Sustainability, farming & GM biotech",
    "short": "Farming & GM biotech",
    "card": true,
-   "start": 481.288,
-   "end": 616.943,
+   "start": 482.418,
+   "end": 618.52,
    "lines": [
     {
      "id": "sustain",
-     "start": 483.088,
-     "end": 495.035,
-     "cap": "**Dr Patel:** **Sustainable development** meets today's needs without harming future generations: fishing **quotas**, **larger net mesh sizes**, **closed seasons**; forestry **replanting** and **selective cutting**; plus **recycling**!",
+     "start": 484.218,
+     "end": 496.165,
+     "cap": "**Dr Patel:** (Beyond 4BI1.) **Sustainable development** meets today's needs without harming future generations: fishing **quotas**, **larger net mesh sizes**, **closed seasons**; forestry **replanting** and **selective cutting**; plus **recycling**!",
      "who": "dr_patel"
     },
     {
      "id": "glass",
-     "start": 495.275,
-     "end": 508.16,
+     "start": 496.405,
+     "end": 509.29,
      "cap": "**Joule:** **Glasshouses** lift photosynthesis limits: heaters raise **temperature** toward enzyme optimum; paraffin burners add heat and **CO₂** above **0.04%**; plus lights and **NPK fertilisers**!",
      "who": "joule"
     },
     {
      "id": "pest",
-     "start": 508.4,
-     "end": 524.272,
+     "start": 509.53,
+     "end": 525.402,
      "cap": "**Cell:** **Chemical pesticides** act fast, but harm pollinators, **bioaccumulate**, and breed **resistance**. **Biological control** (ladybirds eating aphids) is **species-specific** and self-sustaining with zero toxic residue, though slower.",
      "who": "cell"
     },
     {
      "id": "fish",
-     "start": 524.512,
-     "end": 540.107,
+     "start": 525.642,
+     "end": 541.237,
      "cap": "**Rohan:** **Fish farming** six pillars: aerate **O₂**; stop **INTRAspecific** cannibalism by **sorting sizes**; stop **INTERspecific** birds/seals with **nets**; antibiotics or **cleaner wrasse**; flush waste; frequent high-protein feed and selective breeding!",
      "who": "rohan"
     },
     {
      "id": "yeast",
-     "start": 540.347,
-     "end": 553.168,
-     "cap": "**Mole:** **Yeast** ferments glucose anaerobically into **ethanol + CO₂** (bread, brewing). **Biological washing powders** use **proteases, lipases, and amylases** at low temperatures.",
+     "start": 541.477,
+     "end": 554.298,
+     "cap": "**Mole:** **Yeast** ferments glucose anaerobically into **ethanol + CO₂** (bread, brewing). **Biological washing powders** (beyond 4BI1) use **proteases, lipases, and amylases** at low temperatures.",
      "who": "mole"
     },
     {
      "id": "yoghurt",
-     "start": 553.408,
-     "end": 566.72,
+     "start": 554.538,
+     "end": 567.85,
      "cap": "**Cell:** **Yoghurt**: pasteurise milk at **85–90 °C**, **cool to ~45 °C**, add **Lactobacillus** to convert **lactose → lactic acid**, lowering pH to thicken proteins!",
      "who": "cell"
     },
     {
      "id": "ferm",
-     "start": 566.96,
-     "end": 576.155,
+     "start": 568.09,
+     "end": 577.285,
      "cap": "**Joule:** **Industrial fermenters** provide sterile air, paddles, pH control, and a **water cooling jacket** removing respiration heat so enzymes never denature!",
      "who": "joule"
     },
     {
      "id": "gmins",
-     "start": 576.395,
-     "end": 588.149,
+     "start": 577.525,
+     "end": 589.279,
      "cap": "**Dr Patel:** **Genetic modification (GM)** moves genes between species! For **human insulin**, cut the insulin gene AND a bacterial **plasmid** with the **SAME restriction enzyme**, creating complementary **sticky ends**.",
      "who": "dr_patel"
     },
     {
      "id": "gmlig",
-     "start": 588.389,
-     "end": 603.579,
-     "cap": "**Mole:** **DNA ligase** joins them into a **recombinant plasmid** inside **E. coli** grown in fermenters! Transgenic cloning puts a GM diploid nucleus into an **enucleated egg** + **electric shock** → **surrogate**!",
+     "start": 589.519,
+     "end": 605.156,
+     "cap": "**Mole:** **DNA ligase** joins them into a **recombinant plasmid** which goes into **E. coli** grown in fermenters! Transgenic cloning puts a GM diploid nucleus into an **enucleated egg** + **electric shock** → **surrogate**!",
      "who": "mole"
     },
     {
      "id": "gmcrop",
-     "start": 603.819,
-     "end": 616.043,
+     "start": 605.396,
+     "end": 617.62,
      "cap": "**Rohan:** **GM crops** (**Bt** pest resistance, **golden rice**): balance **benefits** (yield, less pesticide, nutrition) against **concerns** (biodiversity loss, superweeds, gene escape, ethics)!",
      "who": "rohan"
     }
@@ -452,62 +452,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 616.943,
-   "end": 703.051,
+   "start": 618.52,
+   "end": 704.628,
    "lines": [
     {
      "id": "intro",
-     "start": 618.743,
-     "end": 624.247,
+     "start": 620.32,
+     "end": 625.824,
      "cap": "**Dr Patel:** Four ecology memory hooks and six Edexcel 4BI1 examiner traps — lock them in!",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 624.487,
-     "end": 640.551,
+     "start": 626.064,
+     "end": 642.128,
      "cap": "**Rohan:** **10% Tax** per arrow (Energy Pyramid ALWAYS upright). **Nitrogen 4-Bacteria Squad**: Fix, Decompose, Nitrify, Denitrify. **6-Step Eutrophication** (bacteria eat O₂!). **Cut–Glue–Grow GM** & **90 → 45 °C** yoghurt!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 640.791,
-     "end": 649.729,
+     "start": 642.368,
+     "end": 651.306,
      "cap": "**Dr Patel:** Trap 1: throwing a quadrat over your shoulder! Use **X–Y tapes + random numbers**; scale **mean × (total area ÷ quadrat area)**.",
      "who": "dr_patel"
     },
     {
      "id": "t2",
-     "start": 649.969,
-     "end": 660.529,
+     "start": 651.546,
+     "end": 662.106,
      "cap": "**Cell:** Trap 2: reversing food-chain arrows or calling producers TL0! Arrows show **energy transfer** (**food → feeder**); producers are **TL1**.",
      "who": "cell"
     },
     {
      "id": "t3",
-     "start": 660.769,
-     "end": 670.305,
+     "start": 662.346,
+     "end": 671.882,
      "cap": "**Joule:** Trap 3: applying **10%** once! Apply 10% at **EACH arrow** — four steps from **200,000 kJ** gives **20 kJ**, NOT 20,000!",
      "who": "joule"
     },
     {
      "id": "t4",
-     "start": 670.545,
-     "end": 680.913,
+     "start": 672.122,
+     "end": 682.49,
      "cap": "**Cell:** Trap 4: blaming **algae** for oxygen loss or toxic fertiliser! **Aerobic decomposing bacteria** breaking down dead plants deplete dissolved **O₂**.",
      "who": "cell"
     },
     {
      "id": "t5",
-     "start": 681.153,
-     "end": 690.028,
+     "start": 682.73,
+     "end": 691.605,
      "cap": "**Rohan:** Trap 5: mixing **population** (ONE species) vs **community** (MANY), or **intraspecific** (sort sizes) vs **interspecific** (nets)!",
      "who": "rohan"
     },
     {
      "id": "t6",
-     "start": 690.268,
-     "end": 702.151,
+     "start": 691.845,
+     "end": 703.728,
      "cap": "**Mole:** Trap 6: swapping **restriction enzymes** (CUT) with **DNA ligase** (JOINS) — and blaming **CO₂** for acid rain instead of **SO₂ and NOₓ**!",
      "who": "mole"
     }
@@ -518,109 +518,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 703.051,
-   "end": 838.419,
+   "start": 704.628,
+   "end": 839.996,
    "lines": [
     {
      "id": "intro",
-     "start": 704.851,
-     "end": 710.141,
+     "start": 706.428,
+     "end": 711.718,
      "cap": "**Rohan:** Five rapid Ecology questions! Call out each answer before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 710.381,
-     "end": 719.64,
+     "start": 711.958,
+     "end": 721.217,
      "cap": "**Joule:** Question 1: Mean **4 plantains** per **0.25 m²** quadrat in a **50 m × 30 m** field. Estimate the total population!",
      "who": "joule"
     },
     {
      "id": "a1",
-     "start": 723.88,
-     "end": 738.941,
+     "start": 725.457,
+     "end": 740.518,
      "cap": "**Rohan:** Area = **50 × 30 = 1,500 m²**. Quadrats = **1,500 ÷ 0.25 = 6,000**. Total = **4 × 6,000 = 24,000 plantains**!",
      "who": "rohan"
     },
     {
      "id": "q2",
-     "start": 739.181,
-     "end": 748.013,
+     "start": 740.758,
+     "end": 749.59,
      "cap": "**Joule:** Question 2: Producers hold **50,000 kJ**. At **10% transfer** per step, how much reaches **secondary consumers (TL3)**?",
      "who": "joule"
     },
     {
      "id": "a2",
-     "start": 752.253,
-     "end": 758.013,
+     "start": 753.83,
+     "end": 759.59,
      "cap": "**Joule:** Primary consumers get **50,000 × 0.1 = 5,000 kJ**; secondary consumers get **5,000 × 0.1 = 500 kJ**!",
      "who": "joule"
     },
     {
      "id": "q3",
-     "start": 758.253,
-     "end": 765.315,
+     "start": 759.83,
+     "end": 766.892,
      "cap": "**Mole:** Question 3: Which bacteria in **waterlogged, anaerobic soil** convert nitrates back into **N₂ gas**?",
      "who": "mole"
     },
     {
      "id": "a3",
-     "start": 769.555,
-     "end": 777.555,
+     "start": 771.132,
+     "end": 779.132,
      "cap": "**Mole:** **Denitrifying bacteria**! (Nitrifying bacteria convert ammonium → nitrites → nitrates in aerated soil.)",
      "who": "mole"
     },
     {
      "id": "q4",
-     "start": 777.795,
-     "end": 783.704,
+     "start": 779.372,
+     "end": 785.281,
      "cap": "**Cell:** Question 4: In eutrophication, what immediately kills the fish — and which organisms cause it?",
      "who": "cell"
     },
     {
      "id": "a4",
-     "start": 787.944,
-     "end": 796.712,
+     "start": 789.521,
+     "end": 798.289,
      "cap": "**Cell:** **Deoxygenation** (lack of dissolved O₂) caused by **aerobic decomposing bacteria** respiring as they decompose dead plants!",
      "who": "cell"
     },
     {
      "id": "q5",
-     "start": 796.952,
-     "end": 803.672,
+     "start": 798.529,
+     "end": 805.249,
      "cap": "**Dr Patel:** Question 5: Name the **two enzymes** used to cut out the human insulin gene and join it into a bacterial plasmid!",
      "who": "dr_patel"
     },
     {
      "id": "a5",
-     "start": 807.912,
-     "end": 814.888,
+     "start": 809.489,
+     "end": 816.465,
      "cap": "**Dr Patel:** **Restriction enzyme** (cuts DNA and plasmid for sticky ends) and **DNA ligase** (joins the recombinant plasmid)!",
      "who": "dr_patel"
     },
     {
      "id": "outro",
-     "start": 815.128,
-     "end": 821.464,
+     "start": 816.705,
+     "end": 823.041,
      "cap": "**Dr Patel:** Top-tier fieldwork! Now open **Practise** for the Quick check, flashcards, drills, and AI-marked ecology questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 821.704,
-     "end": 827.656,
+     "start": 823.281,
+     "end": 829.233,
      "cap": "**Dr Patel:** Five out of five, Rohan! Here is your quadrat back — plus two tape measures and a random-number generator.",
      "who": "dr_patel"
     },
     {
      "id": "sting2",
-     "start": 827.896,
-     "end": 837.219,
+     "start": 829.473,
+     "end": 838.796,
      "cap": "**Rohan:** Legend! Off to count daisies — zero shoulder throws, arrows food to feeder, and if a lake turns green I'm blaming **aerobic decomposing bacteria**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 838.419
+ "total": 839.996
 }

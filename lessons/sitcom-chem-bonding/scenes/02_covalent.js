@@ -234,7 +234,7 @@ scene('covalent', S => {
 
   // 7. No Conductivity card ('nocond')
   const cNoCond = sci11Card(d.fg,
-    '**SIMPLE MOLECULAR ELECTRICAL CONDUCTIVITY: ZERO!**\n• All electrons are **localised** (fixed) inside covalent bonds\n• **No free ions** and **no delocalised electrons**\n• Cannot conduct in solid, liquid, or gas state!',
+    '**SIMPLE MOLECULES DO NOT USUALLY CONDUCT ELECTRICITY**\n• All electrons are **localised** (fixed) inside covalent bonds\n• **No free ions** and **no delocalised electrons**\n• Exception: **HCl** forms ions **in water**, so HCl(aq) conducts',
     { w: 705, size: 24, icon: 'cross', tab: 'INSULATOR IN ALL STATES', tabCol: '#B91C1C', stroke: SCI11.bad, boldFill: '#FFE45C' });
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

@@ -36,7 +36,7 @@ scene('practical', S => {
   // Left: Water bath beaker + test tube
   const wb = beaker(gTile, 165, 175, { level: 0.72, liquid: '#38BDF8', opacity: 0.45 }); tr(wb, -225, 12);
   const tt = testTube(gTile, 44, 155, { level: 0.65, liquid: '#FDE68A', opacity: 0.85 }); tr(tt, -225, -18);
-  T(gTile, -225, 134, 'Water bath (37 °C)\n+ Buffer + Amylase\n+ Starch', { size: 17, weight: 800, anchor: 'middle', fill: '#99F6E4', font: FB, lh: 21 });
+  T(gTile, -225, 134, 'Water bath (37 °C)\nAmylase, starch apart\n5 min, THEN mix', { size: 17, weight: 800, anchor: 'middle', fill: '#99F6E4', font: FB, lh: 21 });
 
   // Right: White porcelain spotting tile with 6 wells (2 rows x 3 cols)
   E('rect', { x: -85, y: -115, width: 410, height: 250, rx: 18, fill: '#E2E8F0', stroke: '#94A3B8', 'stroke-width': 4 }, gTile);

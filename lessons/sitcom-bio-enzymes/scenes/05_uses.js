@@ -12,7 +12,7 @@ scene('uses', S => {
 
   // 1. Why industry uses enzymes
   const cWhy = sci11Card(d.fg,
-    '**WHY INDUSTRY & HOMES USE ENZYMES:**\n• **Fast & specific** — target one exact reaction cleanly.\n• **Reused in tiny amounts** — biological catalysts are not consumed.\n• Work in **mild conditions** (low temperature, no harsh strong acids or alkalis).',
+    '**WHY WE USE ENZYMES (BEYOND 4BI1):**\n• **Fast & specific** — target one exact reaction cleanly.\n• **Reused in tiny amounts** — biological catalysts are not consumed.\n• Work in **mild conditions** (low temperature, no harsh strong acids or alkalis).',
     { w: 720, size: 25, tab: 'MILD CATALYSIS', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE: Animated 35 C Cool Wash vs 90 C Boil Wash Drums
@@ -44,8 +44,8 @@ scene('uses', S => {
 
   // 3. Advantages vs Limitations compare
   const cWashPros = sci11Compare(d.fg,
-    { title: 'ADVANTAGES', col: '#56D69B', body: '• Digest insoluble protein & fat stains into **soluble** products.\n• Work at **30–40 °C** → save electricity, money & delicate fabrics!' },
-    { title: 'LIMITATIONS', col: '#FF6B6B', body: '• **Denatured** by very hot washes (e.g. **90 °C**).\n• Can trigger **skin allergies**.\n• Less effective in **very hard water**.' },
+    { title: 'ADVANTAGES', col: '#56D69B', body: '• Digest insoluble protein & fat stains into **soluble** products.\n• Work at **30–40 °C** → save electricity & money, colours fade less!' },
+    { title: 'LIMITATIONS', col: '#FF6B6B', body: '• **Denatured** by very hot washes (e.g. **90 °C**).\n• Can trigger **skin allergies**.\n• Proteases damage **wool and silk**.' },
     { w: 730 });
 
   // 4. Food & Drink Gallery 1 (Pectinase & Lactase)

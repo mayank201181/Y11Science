@@ -60,7 +60,7 @@ scene('molehub', S => {
 
   // 3. Ar & Mr Definitions ('armr')
   const cArMr = sci11Card(d.fg,
-    '**Relative Atomic Mass (Ar):**\nWeighted mean mass of an atom relative to **1/12 of carbon-12** (no units — read from Periodic Table).\n**Relative Formula Mass (Mr):**\nSum of all **Ar** values in **ONE** formula unit.',
+    '**Relative Atomic Mass (Ar):**\nWeighted mean mass of an atom relative to **1/12 the mass of a carbon-12 atom** (no units — read from Periodic Table).\n**Relative Formula Mass (Mr):**\nSum of all **Ar** values in **ONE** formula unit.',
     { w: 710, size: 24, tab: 'Ar & Mr DEFINITIONS', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 4. Mr Bracket Breakdown ('mrcalc')

@@ -38,12 +38,12 @@ scene('ecosystems', S => {
   // 3. Habitat vs Niche card (niche)
   const cNiche = sci11Card(d.fg,
     '**HABITAT = Address**  vs  **NICHE = Occupation (Role)**\n• What it eats, where & when it is active, how it interacts\n• Example: Rocky shore = limpet **habitat**; grazing algae at high tide = its **niche**\n• **No two species** can occupy the exact same niche!',
-    { w: 710, size: 24, tab: 'HABITAT vs NICHE', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#FFE45C' });
+    { w: 710, size: 24, tab: 'NICHE: BEYOND 4BI1', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#FFE45C' });
 
   // 4. Bespoke Animated Sigmoid Population Growth Curve (sigmoid + carry)
   const sigPanel = G(d.fg);
   E('rect', { x: -355, y: -230, width: 710, height: 460, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.accent, 'stroke-width': 4 }, sigPanel);
-  T(sigPanel, 0, -184, 'SIGMOID (S-SHAPED) POPULATION GROWTH CURVE', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(sigPanel, 0, -184, 'SIGMOID (S-SHAPED) CURVE (beyond 4BI1)', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Axes
   E('line', { x1: -260, y1: 125, x2: 290, y2: 125, stroke: '#CBD5E1', 'stroke-width': 3.5 }, sigPanel);
   E('line', { x1: -260, y1: 125, x2: -260, y2: -135, stroke: '#CBD5E1', 'stroke-width': 3.5 }, sigPanel);

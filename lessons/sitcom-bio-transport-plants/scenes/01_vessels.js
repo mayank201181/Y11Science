@@ -216,7 +216,7 @@ scene('vessels', S => {
       });
       if (sXy) setText(pipeFoot, 'Lignin stops xylem collapsing under suction · Pits allow sideways flow');
       else if (sPh) setText(pipeFoot, 'Companion cells supply ATP energy for active loading into sieve tubes');
-      else setText(pipeFoot, 'Translocation: sucrose & amino acids travel BOTH ways (source → sink)');
+      else setText(pipeFoot, 'Phloem: sucrose & amino acids BOTH ways (translocation: beyond 4BI1)');
     }
     if (t >= at('rootstem') && t <= end('leafvein') + 0.3) {
       const sLeaf = t >= at('leafvein') - 0.05;
@@ -224,8 +224,8 @@ scene('vessels', S => {
       op(bStem, sLeaf ? 0.42 : 1);
       op(bLeaf, sLeaf ? 1 : 0.45);
       setText(mapFoot, sLeaf
-        ? 'Leaf vein: Xylem UPPER, Phloem LOWER — water evaporates upward from above!'
-        : 'Root: central star (resists tension) · Stem: outer ring (resists bending)');
+        ? 'Leaf vein: Xylem UPPER, Phloem LOWER — the inner xylem ends up on top!'
+        : 'Root: central star (resists pulling) · Stem: outer ring (resists bending)');
     }
   };
 });

@@ -20,8 +20,8 @@ scene('recap', S => {
     ['t2', 'TRAP 2', '✗  Multiplying Mr by the balancing coefficient (Mr(2H₂O) = 36) or editing subscripts\n✓  Mr is for **ONE formula unit only** (**Mr(H₂O) = 18**)!'],
     ['t3', 'TRAP 3', '✗  Picking the limiting reactant by smaller gram mass\n✓  Convert to moles and divide **moles ÷ coefficient** — **smallest wins**!'],
     ['t4', 'TRAP 4', '✗  Dividing by Mr(O₂) = 32 in empirical formulae, or missing the 2nd N in NH₄NO₃\n✓  Use **Ar(O) = 16**  ·  NH₄NO₃ has **2 N atoms** (**28 ÷ 80 = 35.0%**)!'],
-    ['t5', 'TRAP 5', '✗  Using a 1 : 1 ratio for diprotic H₂SO₄ + 2NaOH, or averaging the rough titre\n✓  Use **1 : 2** ratio and average ONLY **concordant titres** within **0.10 cm³**!'],
-    ['t6', 'TRAP 6', '✗  Flipping % yield upside down to get over 100%\n✓  **% yield = (actual ÷ theoretical) × 100%** — always **≤ 100%**!'],
+    ['t5', 'TRAP 5', '✗  Using a 1 : 1 ratio for diprotic H₂SO₄ + 2NaOH, or averaging the rough titre\n✓  Use **1 : 2** ratio and average ONLY **concordant titres** within **0.20 cm³**!'],
+    ['t6', 'TRAP 6', '✗  Flipping % yield upside down to get over 100%\n✓  **% yield = (actual ÷ theoretical) × 100%** — over 100% means a wet or impure product!'],
   ].map(([id, tab, text]) => [id, sci11Card(d.fg, text, { w: 710, size: 23, tab, tabCol: '#C62828', stroke: SCI11.gold, boldFill: '#56D69B' })]);
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'happy' } } })

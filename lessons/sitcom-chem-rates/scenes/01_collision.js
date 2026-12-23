@@ -18,7 +18,7 @@ scene('collision', S => {
   // 2. H2 + I2 room-temp collision bounce box ('h2i2')
   const bouncePanel = G(d.fg);
   E('rect', { x: -355, y: -215, width: 710, height: 430, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.violet, 'stroke-width': 4 }, bouncePanel);
-  T(bouncePanel, 0, -172, 'H₂ + I₂ AT ROOM TEMP — TRILLIONS OF BOUNCES!', { size: 21.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(bouncePanel, 0, -172, 'H₂ + I₂ AT ROOM TEMP — BILLIONS OF BOUNCES!', { size: 21.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Left chamber: Unsuccessful (E < Ea)
   E('rect', { x: -322, y: -138, width: 300, height: 245, rx: 14, fill: 'rgba(127,29,29,0.28)', stroke: '#FF6B6B', 'stroke-width': 3 }, bouncePanel);
   T(bouncePanel, -172, -106, 'E < Ea  →  BOUNCE OFF!', { size: 18, weight: 800, anchor: 'middle', fill: '#FCA5A5' });

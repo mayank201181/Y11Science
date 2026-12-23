@@ -20,7 +20,7 @@
       title: 'Animal, plant & bacterial cells',
       words: [
         ['Eukaryote', 'cell with a true membrane-bound nucleus, like animals and plants'],
-        ['Cristae', 'folded inner mitochondrial membranes increasing surface area for ATP enzymes'],
+        ['Cristae', 'folds of the inner membrane of a mitochondrion: more surface for enzymes (beyond 4BI1)'],
         ['Ribosome', 'non-membrane organelle carrying out protein synthesis by translating mRNA'],
         ['C-C-V plant structures', 'cellulose cell wall, chloroplasts and permanent sap vacuole'],
         ['Plasmid', 'small ring of extra bacterial DNA often carrying antibiotic-resistance genes'],
@@ -28,7 +28,7 @@
       ],
       qs: [
         { q: 'Which three structures are found in ALL animal, plant and bacterial cells?', o: ['Cell membrane, cytoplasm and ribosomes', 'Nucleus, cytoplasm and cell membrane', 'Cell wall, cytoplasm and mitochondria', 'Nucleus, plasmids and ribosomes'], a: 0, e: 'Bacteria lack a nucleus and mitochondria, while animal cells lack a cell wall; all three share membrane, cytoplasm and ribosomes.' },
-        { q: 'Why can certain antibiotics kill bacteria without damaging human cells?', o: ['Human cells have thick cellulose walls that block drugs', 'Bacteria have nuclei that break down antibiotics', 'Human cells lack ribosomes and cell membranes', 'Antibiotics target bacterial murein walls or smaller 70S ribosomes'], a: 3, e: 'Human cells have no cell wall and use 80S ribosomes, whereas bacteria have murein walls and 70S ribosomes.' }
+        { q: 'Why can certain antibiotics kill bacteria without damaging human cells?', o: ['Human cells have thick cellulose walls that block drugs', 'Bacteria have nuclei that break down antibiotics', 'Human cells lack ribosomes and cell membranes', 'Antibiotics target bacterial murein walls or smaller 70S ribosomes'], a: 3, e: 'Human cells have no cell wall and use 80S ribosomes, whereas bacteria have murein walls and 70S ribosomes. (70S and 80S are beyond 4BI1.)' }
       ]
     },
     specialised: {
@@ -66,7 +66,7 @@
         ['Micrometre and nanometre', '1 mm equals 1,000 µm, and 1 µm equals 1,000 nm'],
         ['Magnification formula', 'M equals I divided by A, with matching units first'],
         ['Total magnification', 'eyepiece lens magnification multiplied by objective lens magnification'],
-        ['Resolution', 'smallest distance between two points still seen as separate'],
+        ['Resolution', 'smallest distance between two points still seen as separate (beyond 4BI1)'],
         ['Electron microscope', 'uses shorter wavelengths for higher resolution, revealing 25 nm ribosomes']
       ],
       qs: [

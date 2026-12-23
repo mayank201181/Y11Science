@@ -23,7 +23,7 @@ scene('elements', S => {
   E('rect', { x: -325, y: -125, width: 305, height: 225, rx: 16, fill: 'rgba(56,189,248,0.12)', stroke: '#38BDF8', 'stroke-width': 3 }, ratioG);
   T(ratioG, -172, -88, 'CARBOHYDRATES', { size: 22, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(ratioG, -172, -52, 'H : O ratio = 2 : 1', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(ratioG, -172, -18, 'Formula: (CH₂O)n', { size: 21, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
+  T(ratioG, -172, -18, 'Simple sugars: (CH₂O)n', { size: 21, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
   const mCarb = meter(ratioG, { w: 230, h: 24, color: '#38BDF8', label: 'Energy per gram (1×)', labelSize: 19, labelFill: '#BAE6FD' });
   tr(mCarb, -287, 45);
   // Right box: Lipids

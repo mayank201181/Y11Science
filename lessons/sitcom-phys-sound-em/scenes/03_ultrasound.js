@@ -45,7 +45,7 @@ scene('ultrasound', S => {
 
   // 2. Pre-natal Ultrasound Scanning Visual (prenatal)
   const cPre = sci11Card(d.fg,
-    '**USE 1: PRE-NATAL (FOETAL) SCANNING**\n• Probe sends ultrasound pulses into the body\n• At each **tissue density boundary**, part **reflects** & part transmits\n• Echo time delays calculate depth → **2-D / 3-D image**\n• **NON-IONISING** (safe for foetal DNA — unlike X-rays!)\n• **Shorter wavelength** than audible sound → sharper **resolution**!',
+    '**USE 1 (BEYOND 4PH1): PRE-NATAL SCANNING**\n• Probe sends ultrasound pulses into the body\n• At each **tissue density boundary**, part **reflects** & part transmits\n• Echo time delays calculate depth → **2-D / 3-D image**\n• **NON-IONISING** (safe for foetal DNA — unlike X-rays!)\n• **Shorter wavelength** than audible sound → sharper **resolution**!',
     { w: 720, size: 22.5, tab: 'NON-IONISING SAFE', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#56D69B' });
 
   // 3. Bespoke Animated Ship Sonar Echo-Sounding Diagram (sonar)
@@ -87,7 +87,7 @@ scene('ultrasound', S => {
 
   // 4. Industrial Cleaning & Kidney-Stone Check (clean)
   const cClean = sci11Card(d.fg,
-    '**USE 3: INDUSTRIAL CLEANING & MEDICAL CHECK**\n• **Ultrasonic bath:** rapid pressure swings form & collapse tiny bubbles (**cavitation**) → blasts dirt off jewellery & surgical tools!\n• **Kidney-stone echo** (**v = 1,540 m/s**, **t = 80 × 10⁻⁶ s**):\n  Total = **0.1232 m** → **depth = 0.1232 ÷ 2 = 0.0616 m ≈ 6.2 cm**!',
+    '**USE 3 (BEYOND 4PH1): CLEANING & MEDICAL CHECK**\n• **Ultrasonic bath:** rapid pressure swings form & collapse tiny bubbles (**cavitation**) → blasts dirt off jewellery & surgical tools!\n• **Kidney-stone echo** (**v = 1,540 m/s**, **t = 80 × 10⁻⁶ s**):\n  Total = **0.1232 m** → **depth = 0.1232 ÷ 2 = 0.0616 m ≈ 6.2 cm**!',
     { w: 720, size: 22.5, tab: 'CAVITATION & ECHOES', tabCol: '#6D28D9', stroke: SCI11.violet, boldFill: '#FFE45C' });
 
   // 5. Bespoke Animated Moving Ambulance Doppler Wavefronts (doppler + doprule + doptrap)

@@ -102,18 +102,18 @@ scene('tir', S => {
   // Left panel: 90 deg periscope prism
   E('rect', { x: -332, y: -144, width: 320, height: 290, rx: 14, fill: 'rgba(255,255,255,0.04)', stroke: '#38BDF8', 'stroke-width': 2.5 }, gPrism);
   T(gPrism, -172, -114, '90° TURN (Periscope)', { size: 19, weight: 800, anchor: 'middle', fill: '#38BDF8' });
-  E('polygon', { points: '-245,-70 -95,-70 -245,80', fill: 'rgba(56,189,248,0.25)', stroke: '#38BDF8', 'stroke-width': 3.5 }, gPrism);
-  const p90a = arrow(gPrism, -295, -20, -195, -20, { color: '#FFE45C', width: 4.5, head: 13 });
-  const p90b = arrow(gPrism, -195, -20, -195, 118, { color: '#56D69B', width: 4.5, head: 13 });
-  T(gPrism, -138, 36, 'i = 45° > 42°', { size: 16, weight: 800, fill: '#FFE45C' });
+  E('polygon', { points: '-245,-70 -95,80 -245,80', fill: 'rgba(56,189,248,0.25)', stroke: '#38BDF8', 'stroke-width': 3.5 }, gPrism);
+  const p90a = arrow(gPrism, -295, 5, -170, 5, { color: '#FFE45C', width: 4.5, head: 13 });
+  const p90b = arrow(gPrism, -170, 5, -170, 118, { color: '#56D69B', width: 4.5, head: 13 });
+  T(gPrism, -126, 20, 'i = 45° > 42°', { size: 16, weight: 800, fill: '#FFE45C' });
 
   // Right panel: 180 deg binocular / SLR prism
   E('rect', { x: 12, y: -144, width: 320, height: 290, rx: 14, fill: 'rgba(255,255,255,0.04)', stroke: '#56D69B', 'stroke-width': 2.5 }, gPrism);
-  T(gPrism, 172, -114, '180° U-TURN (Binoculars / SLR)', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  E('polygon', { points: '85,-65 255,-65 170,85', fill: 'rgba(56,189,248,0.25)', stroke: '#38BDF8', 'stroke-width': 3.5 }, gPrism);
-  const p180a = arrow(gPrism, 130, -104, 130, 14, { color: '#FFE45C', width: 4.5, head: 13 });
-  const p180b = arrow(gPrism, 130, 14, 210, 14, { color: '#FFE45C', width: 4.5, head: 13 });
-  const p180c = arrow(gPrism, 210, 14, 210, -104, { color: '#56D69B', width: 4.5, head: 13 });
+  T(gPrism, 172, -114, '180° U-TURN (Binoculars)', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  E('polygon', { points: '57,-65 287,-65 172,50', fill: 'rgba(56,189,248,0.25)', stroke: '#38BDF8', 'stroke-width': 3.5 }, gPrism);
+  const p180a = arrow(gPrism, 122, -104, 122, 0, { color: '#FFE45C', width: 4.5, head: 13 });
+  const p180b = arrow(gPrism, 122, 0, 222, 0, { color: '#FFE45C', width: 4.5, head: 13 });
+  const p180c = arrow(gPrism, 222, 0, 222, -104, { color: '#56D69B', width: 4.5, head: 13 });
   T(gPrism, 172, 116, 'Two 45° TIR bounces!', { size: 16, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   T(gPrism, 0, 180, 'Prisms reflect **100%** cleanly — no silvered mirror tarnishing or double ghosts!', { size: 19, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#56D69B', font: FB });

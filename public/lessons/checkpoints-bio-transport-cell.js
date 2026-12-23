@@ -6,8 +6,8 @@
     cold: {
       title: 'Shrivelled Fries & The ATP Escalator',
       words: [
-        ['Diffusion', 'random passive spread of particles from higher to lower concentration'],
-        ['Osmosis', 'passive movement of water molecules only through a partially permeable membrane'],
+        ['Diffusion', 'net movement of particles from higher to lower concentration, by random motion'],
+        ['Osmosis', 'net movement of water molecules from higher to lower water potential through a partially permeable membrane'],
         ['Water potential', 'highest at 0 kPa in pure water; solutes make it lower'],
         ['Active transport', 'uphill transport using ATP released by respiration, never making energy']
       ],
@@ -33,7 +33,7 @@
       title: 'Osmosis & water potential',
       words: [
         ['Partially permeable membrane', 'membrane with tiny pores letting water pass while blocking large solutes'],
-        ['Water potential (Ψ)', 'tendency of water to move, measured in kPa; pure water is 0 kPa'],
+        ['Water potential (Ψ)', 'tendency of water to move; highest in pure water (kPa values are beyond 4BI1)'],
         ['Visking tubing', 'dialysis tubing modelling a partially permeable membrane in osmosis experiments'],
         ['Root hair osmosis', 'soil water has higher water potential than cell sap, so water enters']
       ],
@@ -62,7 +62,7 @@
       words: [
         ['Active transport', 'moves substances against a concentration gradient using ATP and carrier proteins'],
         ['Carrier protein', 'membrane pump that binds cargo and changes shape using ATP'],
-        ['Respiratory inhibitor', 'blocks respiration and ATP release, halting active transport while diffusion continues'],
+        ['Respiratory inhibitor', 'blocks respiration, so less ATP: active transport slows or stops while diffusion continues'],
         ['Root hair active uptake', 'pumps nitrate and potassium ions uphill from dilute soil water'],
         ['Gut and kidney glucose', 'actively absorbed against the gradient so healthy urine contains zero glucose']
       ],

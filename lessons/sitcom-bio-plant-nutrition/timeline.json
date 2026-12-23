@@ -199,7 +199,7 @@
    "short": "Limiting factors",
    "card": true,
    "start": 267.293,
-   "end": 390.432,
+   "end": 391.819,
    "lines": [
     {
      "id": "def",
@@ -232,28 +232,28 @@
     {
      "id": "invsq",
      "start": 325.045,
-     "end": 341.109,
-     "cap": "**Joule:** **Inverse-square law**: **light intensity ∝ 1 ÷ distance²**! Doubling lamp distance from **10 cm to 20 cm** cuts intensity to **one quarter** (1 ÷ 2²), NOT half — so **40 bubbles/min** drops to **10 bubbles/min**!",
+     "end": 342.496,
+     "cap": "**Joule:** **Inverse-square law**: **light intensity ∝ 1 ÷ distance²**! Doubling lamp distance from **10 cm to 20 cm** cuts intensity to **one quarter** (1 ÷ 2²), NOT half — so, **if light is limiting**, **40 bubbles/min** drops to **10 bubbles/min**!",
      "who": "joule"
     },
     {
      "id": "elodea",
-     "start": 341.449,
-     "end": 355.871,
+     "start": 342.836,
+     "end": 357.258,
      "cap": "**Rohan:** **Elodea** pondweed data: **80 cm = 10**, **40 cm = 22**, **20 cm = 40**, **10 cm = 40 bubbles/min**! Intensity quadrupled from 20 to 10 cm, yet rate held at 40 — a **plateau**!",
      "who": "rohan"
     },
     {
      "id": "nahco3",
-     "start": 356.211,
-     "end": 376.712,
+     "start": 357.598,
+     "end": 378.099,
      "cap": "**Mole:** Test if CO₂ limited at 10 cm by adding **sodium hydrogencarbonate (NaHCO₃)** to supply CO₂! Oxygen rises from **0.5 cm³ in 5 min (0.1 cm³/min)** to **1.5 cm³ in 5 min (0.3 cm³/min)** — triple the rate!",
      "who": "mole"
     },
     {
      "id": "syringe",
-     "start": 377.052,
-     "end": 389.532,
+     "start": 378.439,
+     "end": 390.919,
      "cap": "**Dr Patel:** Two practical marks: bubbles **vary in size** — collect **gas volume (cm³/min)** in a **gas syringe** instead! And add a **heat shield or water bath** so lamp heat doesn't change temperature.",
      "who": "dr_patel"
     }
@@ -264,55 +264,55 @@
    "title": "Starch test & controlled experiments",
    "short": "Starch test",
    "card": true,
-   "start": 390.432,
-   "end": 481.636,
+   "start": 391.819,
+   "end": 484.943,
    "lines": [
     {
      "id": "why",
-     "start": 392.232,
-     "end": 405.949,
+     "start": 393.619,
+     "end": 407.336,
      "cap": "**Dr Patel:** Iodine fits inside the helical coils of starch, turning **blue-black** (stays **orange-brown** without starch). Step 1 before ANY test: **destarch** the plant in darkness for **24–48 hours** to use up existing starch!",
      "who": "dr_patel"
     },
     {
      "id": "steps1",
-     "start": 406.289,
-     "end": 419.196,
-     "cap": "**Rohan:** Step 2: dip the leaf in **boiling water** (~30 s) to **kill** it and stop enzymes. Step 3: soak in **hot ethanol** to **decolourise** it — removing green chlorophyll so iodine shows clearly!",
+     "start": 407.676,
+     "end": 422.503,
+     "cap": "**Rohan:** After **several hours in bright light**, step 2: dip the leaf in **boiling water** (~30 s) to **kill** it and stop enzymes. Step 3: soak in **hot ethanol** to **decolourise** it — removing green chlorophyll so iodine shows clearly!",
      "who": "rohan"
     },
     {
      "id": "safety",
-     "start": 419.536,
-     "end": 429.563,
+     "start": 422.843,
+     "end": 432.87,
      "cap": "**Joule:** Safety lock! **Ethanol is highly flammable!** Switch the Bunsen **OFF** and heat ethanol in a **hot water bath** — never over a naked flame! Use forceps and wear goggles.",
      "who": "joule"
     },
     {
      "id": "steps2",
-     "start": 429.903,
-     "end": 440.505,
+     "start": 433.21,
+     "end": 443.812,
      "cap": "**Cell:** Step 4: **rinse** the brittle leaf in cold water to soften it. Step 5: add **iodine** — **blue-black** = starch present; **orange-brown** = no starch!",
      "who": "cell"
     },
     {
      "id": "foil",
-     "start": 440.845,
-     "end": 451.981,
+     "start": 444.152,
+     "end": 455.288,
      "cap": "**Rohan:** Test 1 — **light needed**: cover half a destarched leaf in **opaque foil**. Uncovered control turns **blue-black**; foil strip stays **orange-brown** — an instant **foil tan-line**!",
      "who": "rohan"
     },
     {
      "id": "varieg",
-     "start": 452.321,
-     "end": 463.671,
+     "start": 455.628,
+     "end": 466.978,
      "cap": "**Cell:** Test 2 — **chlorophyll needed**: use a destarched **variegated leaf** (draw green and white patches first!). Only **green** areas turn **blue-black**; white stays **orange-brown**!",
      "who": "cell"
     },
     {
      "id": "naoh",
-     "start": 464.011,
-     "end": 480.736,
+     "start": 467.318,
+     "end": 484.043,
      "cap": "**Mole:** Test 3 — **CO₂ needed**: seal a destarched leaf with **sodium hydroxide (NaOH)** to **absorb CO₂** (control: water or NaHCO₃). No CO₂ → stays **orange-brown**! Change **ONE variable** at a time!",
      "who": "mole"
     }
@@ -323,55 +323,55 @@
    "title": "Mineral ions: nitrate & magnesium",
    "short": "Mineral ions",
    "card": true,
-   "start": 481.636,
-   "end": 568.147,
+   "start": 484.943,
+   "end": 571.454,
    "lines": [
     {
      "id": "uptake",
-     "start": 483.436,
-     "end": 496.705,
+     "start": 486.743,
+     "end": 500.012,
      "cap": "**Dr Patel:** Soil **mineral ions** are more concentrated inside root cells than in soil, so roots absorb them against the gradient by **active transport**, using **ATP energy from respiration** — never diffusion or osmosis!",
      "who": "dr_patel"
     },
     {
      "id": "nitrate",
-     "start": 497.045,
-     "end": 509.013,
+     "start": 500.352,
+     "end": 512.32,
      "cap": "**Mole:** **Nitrate ions (NO₃⁻)** supply nitrogen to combine with glucose skeletons into **amino acids**, forming **proteins** for growth, new cells, and enzymes!",
      "who": "mole"
     },
     {
      "id": "ndef",
-     "start": 509.353,
-     "end": 520.212,
+     "start": 512.66,
+     "end": 523.519,
      "cap": "**Cell:** Nitrate deficiency causes **stunted growth** (small, pale plant) plus **yellowing (chlorosis) of older leaves**, as scarce nitrogen moves to younger shoots!",
      "who": "cell"
     },
     {
      "id": "mag",
-     "start": 520.552,
-     "end": 531.411,
+     "start": 523.859,
+     "end": 534.718,
      "cap": "**Mole:** **Magnesium ions (Mg²⁺)** sit as the **central atom** inside every **chlorophyll** molecule — without magnesium, chlorophyll cannot be made!",
      "who": "mole"
     },
     {
      "id": "mdef",
-     "start": 531.751,
-     "end": 543.847,
+     "start": 535.058,
+     "end": 547.154,
      "cap": "**Cell:** Magnesium deficiency causes **yellowing of leaves (chlorosis)** and weak photosynthesis, yet growth is **less severely stunted** than without nitrate since proteins can still be made!",
      "who": "cell"
     },
     {
      "id": "dist",
-     "start": 544.187,
-     "end": 554.64,
+     "start": 547.494,
+     "end": 557.947,
      "cap": "**Dr Patel:** Exam rule: **Nitrate = Tall Protein; Magnesium = Green Chlorophyll!** **Yellow + stunted → nitrate**; **yellow + near-normal height → magnesium**!",
      "who": "dr_patel"
     },
     {
      "id": "culture",
-     "start": 554.98,
-     "end": 567.247,
+     "start": 558.287,
+     "end": 570.554,
      "cap": "**Rohan:** Water-culture test (same light and temperature): **Culture A** complete control (tall, green); **Culture B** no nitrate (stunted, yellow); **Culture C** no magnesium (near-normal height, yellow)!",
      "who": "rohan"
     }
@@ -382,62 +382,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 568.147,
-   "end": 667.605,
+   "start": 571.454,
+   "end": 670.912,
    "lines": [
     {
      "id": "intro",
-     "start": 569.947,
-     "end": 575.856,
+     "start": 573.254,
+     "end": 579.163,
      "cap": "**Dr Patel:** Four memory hooks and six Edexcel 4BI1 traps — lock these in and guard every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 576.196,
-     "end": 594.073,
+     "start": 579.503,
+     "end": 597.38,
      "cap": "**Rohan:** **6–6–1–6** (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂). **Waterproof top + Clear window + Solar palisade + Airy sponge**. **Measure cm³ in a syringe**. **Nitrate = Tall Protein; Magnesium = Green Chlorophyll**!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 594.413,
-     "end": 605.037,
+     "start": 597.72,
+     "end": 608.344,
      "cap": "**Cell:** Trap 1: saying plants **stop respiring in sunlight**. Plants respire **24/7** — in bright light, photosynthesis simply outpaces respiration!",
      "who": "cell"
     },
     {
      "id": "t2",
-     "start": 605.377,
-     "end": 617.537,
+     "start": 608.684,
+     "end": 620.844,
      "cap": "**Mole:** Trap 2: calling **light** or **chlorophyll** reactants, or saying chlorophyll makes energy or absorbs green. They are **conditions**; chlorophyll absorbs **red and blue** and **reflects green**!",
      "who": "mole"
     },
     {
      "id": "t3",
-     "start": 617.877,
-     "end": 625.579,
+     "start": 621.184,
+     "end": 628.886,
      "cap": "**Dr Patel:** Trap 3: writing that the cuticle **prevents all water loss**. It **reduces** evaporation, and stomata sit on the cooler **underside**!",
      "who": "dr_patel"
     },
     {
      "id": "t4",
-     "start": 625.919,
-     "end": 640.895,
+     "start": 629.226,
+     "end": 644.202,
      "cap": "**Joule:** Trap 4: calling a **plateau** a tired plant, cutting rate in half when distance doubles, or saying enzymes are **killed**. Plateau = **another factor limiting**; double distance = **quarter intensity**; above 40 °C enzymes **denature**!",
      "who": "joule"
     },
     {
      "id": "t5",
-     "start": 641.235,
-     "end": 651.603,
+     "start": 644.542,
+     "end": 654.91,
      "cap": "**Rohan:** Trap 5: forgetting to **destarch (24–48 h dark)** or heating **ethanol over a flame**! Switch Bunsen **OFF** and use a **hot water bath**!",
      "who": "rohan"
     },
     {
      "id": "t6",
-     "start": 651.943,
-     "end": 666.705,
+     "start": 655.25,
+     "end": 670.012,
      "cap": "**Cell:** Trap 6: swapping **nitrate** and **magnesium**, or claiming roots absorb minerals by **osmosis**! Nitrate → **proteins** (stunted + yellow); magnesium → **chlorophyll** (yellow); uptake = **active transport**!",
      "who": "cell"
     }
@@ -448,109 +448,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 667.605,
-   "end": 799.921,
+   "start": 670.912,
+   "end": 804.145,
    "lines": [
     {
      "id": "intro",
-     "start": 669.405,
-     "end": 677.064,
+     "start": 672.712,
+     "end": 680.371,
      "cap": "**Rohan:** Five rapid IGCSE Plant Nutrition questions! Say each answer out loud before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 677.404,
-     "end": 683.911,
+     "start": 680.711,
+     "end": 687.218,
      "cap": "**Mole:** Question 1: State the **balanced symbol equation** for photosynthesis and its two **conditions**.",
      "who": "mole"
     },
     {
      "id": "a1",
-     "start": 688.251,
-     "end": 697.275,
+     "start": 691.558,
+     "end": 700.582,
      "cap": "**Rohan:** **6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂**; conditions: **light energy** and **chlorophyll**!",
      "who": "rohan"
     },
     {
      "id": "q2",
-     "start": 697.615,
-     "end": 703.503,
+     "start": 700.922,
+     "end": 706.81,
      "cap": "**Cell:** Question 2: Why do plants store carbohydrate as **starch** instead of dissolved **glucose**?",
      "who": "cell"
     },
     {
      "id": "a2",
-     "start": 707.843,
-     "end": 714.712,
+     "start": 711.15,
+     "end": 718.019,
      "cap": "**Cell:** **Starch is insoluble** (and compact), so it does **not affect water potential** or draw water in by osmosis!",
      "who": "cell"
     },
     {
      "id": "q3",
-     "start": 715.052,
-     "end": 719.98,
+     "start": 718.359,
+     "end": 723.287,
      "cap": "**Dr Patel:** Question 3: What does a **plateau** on a light graph mean, and how does a **temperature** graph differ?",
      "who": "dr_patel"
     },
     {
      "id": "a3",
-     "start": 724.32,
-     "end": 735.883,
-     "cap": "**Rohan:** Plateau = **another factor (CO₂ or temperature)** is limiting; temperature peaks at **~35–40 °C** then **falls sharply** as enzymes **denature**!",
+     "start": 727.627,
+     "end": 740.107,
+     "cap": "**Rohan:** Plateau = **another factor (CO₂ or temperature)** is limiting; the temperature graph peaks at **~35–40 °C**, then the rate **falls sharply** as enzymes **denature**!",
      "who": "rohan"
     },
     {
      "id": "q4",
-     "start": 736.223,
-     "end": 743.775,
+     "start": 740.447,
+     "end": 747.999,
      "cap": "**Joule:** Question 4: Elodea gives **40 bubbles/min** at **10 cm**. With light limiting, predict the rate at **20 cm**!",
      "who": "joule"
     },
     {
      "id": "a4",
-     "start": 748.115,
-     "end": 755.688,
+     "start": 752.339,
+     "end": 759.912,
      "cap": "**Joule:** Doubling distance quarters intensity (1 ÷ 2² = 1/4), so **40 ÷ 4 = 10 bubbles per minute**!",
      "who": "joule"
     },
     {
      "id": "q5",
-     "start": 756.028,
-     "end": 764.775,
+     "start": 760.252,
+     "end": 768.999,
      "cap": "**Cell:** Question 5: A seedling has **yellow older leaves** AND **stunted growth**. Name the missing ion, its role, and its uptake process.",
      "who": "cell"
     },
     {
      "id": "a5",
-     "start": 769.115,
-     "end": 777.051,
+     "start": 773.339,
+     "end": 781.275,
      "cap": "**Dr Patel:** **Nitrate ions (NO₃⁻)** — build **amino acids and proteins** for growth — absorbed by **active transport** using ATP!",
      "who": "dr_patel"
     },
     {
      "id": "outro",
-     "start": 777.391,
-     "end": 783.407,
+     "start": 781.615,
+     "end": 787.631,
      "cap": "**Dr Patel:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 783.747,
-     "end": 790.189,
+     "start": 787.971,
+     "end": 794.413,
      "cap": "**Dr Patel:** Five out of five, Rohan — zero Bunsen fires, zero tired plants, and a crisp blue-black foil tan-line!",
      "who": "dr_patel"
     },
     {
      "id": "sting2",
-     "start": 790.529,
-     "end": 798.721,
+     "start": 794.753,
+     "end": 802.945,
      "cap": "**Rohan:** YES! My leaf's chlorophyll is literally making— uh, **absorbing red and blue light energy while respiring 24/7**!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 799.921
+ "total": 804.145
 }

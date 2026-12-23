@@ -129,7 +129,7 @@ scene('basics', S => {
   // 7. Inert vs Active Electrodes preview ('inert')
   const inCmp = sci11Compare(d.fg,
     { title: 'INERT ELECTRODES', col: SCI11.accent, body: '• **Carbon (graphite)** or **platinum**\n• Conduct current cleanly\n• Do **NOT react** with electrolyte or products' },
-    { title: 'ACTIVE ELECTRODES', col: SCI11.gold, body: '• Same metal as cation in solution (e.g. **Cu in CuSO₄**)\n• **Anode dissolves** into solution\n• Used in **electroplating** & **refining**' },
+    { title: 'ACTIVE ELECTRODES', col: SCI11.gold, body: '• Same metal as cation in solution (e.g. **Cu in CuSO₄**)\n• **Anode dissolves** into solution\n• **Plating** & **refining**: beyond 4CH1' },
     { w: 720 });
 
   d.shot(0, { set: 'room', cast: { dr_patel: { x: 205, y: 495, s: 0.95, mood: 'neutral' } } })

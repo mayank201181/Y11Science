@@ -14,7 +14,7 @@ scene('air', S => {
   const airPanel = G(d.fg);
   E('rect', { x: -355, y: -222, width: 710, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.sky, 'stroke-width': 4 }, airPanel);
   T(airPanel, 0, -176, 'COMPOSITION OF CLEAN DRY AIR (BY VOLUME)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(airPanel, 0, -148, 'Water vapour (1–4% in real air) removed first!', { size: 17, weight: 700, anchor: 'middle', fill: '#94A3B8', font: FB });
+  T(airPanel, 0, -148, 'Water vapour (0–4% in real air) removed first!', { size: 17, weight: 700, anchor: 'middle', fill: '#94A3B8', font: FB });
 
   // Left: Clean SVG Donut ring centred at (-190, 12), r=86
   const donut = G(airPanel); tr(donut, -195, 16);

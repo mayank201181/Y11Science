@@ -116,7 +116,7 @@ scene('fissionfusion', S => {
   // 4. SHOWPIECE #2: Solar Core Nuclear Fusion Clash ('fusion')
   const fusPanel = G(d.fg);
   E('rect', { x: -358, y: -222, width: 716, height: 444, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: '#F59E0B', 'stroke-width': 4 }, fusPanel);
-  T(fusPanel, 0, -178, 'SOLAR CORE NUCLEAR FUSION — JOINING LIGHT NUCLEI', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(fusPanel, 0, -178, 'FUSION IN TEST REACTORS — JOINING LIGHT NUCLEI', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Glowing solar core backdrop
   const sunHalo = E('circle', { cx: 0, cy: -42, r: 118, fill: glow('#F59E0B'), opacity: 0.7 }, fusPanel);

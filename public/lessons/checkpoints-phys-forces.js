@@ -64,7 +64,7 @@
       words: [
         ['Moment (M = F × d)', 'force times perpendicular distance from pivot, measured in newton-metres (N m)'],
         ['Principle of Moments', 'for a balanced object, total clockwise moment equals total anticlockwise moment'],
-        ['Centre of mass', "single point where an object's whole weight effectively acts"],
+        ['Centre of mass', "also called centre of gravity (the 4PH1 name): point where an object's whole weight effectively acts"],
         ['Stability', 'improved by a wider base area and a lower centre of mass'],
         ['Solid pressure (p = F ÷ A)', 'perpendicular force divided by contact area in m², measured in pascals'],
         ['Liquid pressure (p = ρgh)', 'fluid density times g times depth; acts equally in all directions']

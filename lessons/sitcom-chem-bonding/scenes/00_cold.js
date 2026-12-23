@@ -46,7 +46,7 @@ scene('cold', S => {
     { w: 700, size: 24, tab: 'ENERGY & CHARGE RULE', tabCol: '#B45309', stroke: SCI11.gold, boldFill: '#FFE45C' });
 
   const cCell = sci11Card(d.fg,
-    '**ONE ELEMENT — PURE CARBON (C)**\n• **Diamond** (4 bonds, drill-hard) · **Graphite** (3 bonds, conducts)\n• **C₆₀** (simple molecular football) · **CO₂ & CH₄** (simple gases)',
+    '**ONE ELEMENT — PURE CARBON (C)**\n• **Diamond** (4 bonds, drill-hard) · **Graphite** (3 bonds, conducts)\n• **C₆₀** (simple molecular football) · in compounds: **CO₂ & CH₄**',
     { w: 700, size: 24, tab: 'CARBON VERSATILITY', tabCol: '#15803D', stroke: SCI11.emerald, boldFill: '#56D69B' });
 
   d.shot(0, { set: 'room', cam: [1, 1.05, 620, 300] })

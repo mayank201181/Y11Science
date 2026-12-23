@@ -12,13 +12,13 @@ scene('profiles', S => {
 
   // 1. Definitions ('diagram')
   const cDef = sci11Card(d.fg,
-    '**ENERGY LEVEL DIAGRAM (REACTION PATHWAY):**\n• Plots **Energy** (y-axis) vs **Reaction pathway** (x-axis)\n• Peak = **Transition state** (highest energy point)\n• **Activation energy (Ea):** minimum collision energy to react!',
-    { w: 715, size: 24, tab: 'REACTION PATHWAY', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
+    '**REACTION PROFILE DIAGRAM:**\n• Plots **Energy** (y-axis) vs **Reaction pathway** (x-axis)\n• Peak = **Transition state** (highest energy point)\n• **Activation energy (Ea):** minimum collision energy to react!',
+    { w: 715, size: 24, tab: 'REACTION PROFILE', tabCol: '#0F766E', stroke: SCI11.accent, boldFill: '#FFE45C' });
 
   // 2. SHOWPIECE 1: Exothermic & Endothermic Reaction Pathway Rollercoaster ('exoprof'..'eatrap')
   const profPanel = G(d.fg);
   E('rect', { x: -358, y: -242, width: 716, height: 484, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, profPanel);
-  const profTitle = T(profPanel, 0, -198, 'EXOTHERMIC ENERGY LEVEL DIAGRAM', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  const profTitle = T(profPanel, 0, -198, 'EXOTHERMIC REACTION PROFILE', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Axes (origin of plot at x=-265, y=108; plot width 530, height 270 -> y=-162..108)
   E('line', { x1: -265, y1: -158, x2: -265, y2: 112, stroke: '#94A3B8', 'stroke-width': 3.5 }, profPanel);
@@ -146,7 +146,7 @@ scene('profiles', S => {
       op(gExo, isEndo ? 0 : 1);
       op(gEndo, isEndo ? 1 : 0);
       if (!isEndo) {
-        setText(profTitle, 'EXOTHERMIC ENERGY LEVEL DIAGRAM');
+        setText(profTitle, 'EXOTHERMIC REACTION PROFILE');
         exoEaArr.set(P(t, at('exoprof') + 0.5, 0.7, easeOut));
         op(exoEaLbl, P(t, mid('exoprof', 0.45), 0.3));
         const onDh = t >= at('exodh') - 0.05;
@@ -156,7 +156,7 @@ scene('profiles', S => {
           ? 'ΔH = Products − Reactants = 60 − 120 = −60 kJ mol⁻¹  (EXOTHERMIC)'
           : 'Ea = Peak − Reactants = 300 − 120 = 180 kJ mol⁻¹  (Single-headed UP!)');
       } else {
-        setText(profTitle, isTrap ? 'TRAP CHECK: ALWAYS MEASURE FROM REACTANTS!' : 'ENDOTHERMIC ENERGY LEVEL DIAGRAM');
+        setText(profTitle, isTrap ? 'TRAP CHECK: ALWAYS MEASURE FROM REACTANTS!' : 'ENDOTHERMIC REACTION PROFILE');
         endoEaArr.set(P(t, at('endoprof') + 0.3, 0.65, easeOut));
         op(endoEaLbl, P(t, mid('endoprof', 0.3), 0.3));
         endoDhArr.set(P(t, mid('endoprof', 0.48), 0.65, easeOut));

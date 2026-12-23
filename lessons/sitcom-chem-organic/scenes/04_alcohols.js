@@ -28,7 +28,7 @@ scene('alcohols', S => {
   const fermBub = bubbles(fermBox, -206, -98, 66, 76, { n: 8, r: 5, color: '#FEF08A', speed: 0.55, seed: 44 });
   T(fermBox, -173, 28, 'C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(fermBox, -173, 62, '• Glucose + yeast (zymase)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
-  T(fermBox, -173, 88, '• ~30–37 °C · ANAEROBIC (no air)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
+  T(fermBox, -173, 88, '• ~30 °C · ANAEROBIC (no air)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB });
   T(fermBox, -173, 122, '✓ Renewable · Low energy', { size: 16, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
   T(fermBox, -173, 150, '✗ Slow batch · ~15% impure', { size: 16, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
   T(fermBox, -173, 176, '(needs fractional distillation!)', { size: 14.5, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });

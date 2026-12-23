@@ -251,7 +251,7 @@
    "short": "Active transport",
    "card": true,
    "start": 351.16,
-   "end": 433.853,
+   "end": 435.304,
    "lines": [
     {
      "id": "def",
@@ -270,28 +270,28 @@
     {
      "id": "inhib",
      "start": 374.845,
-     "end": 388.605,
-     "cap": "**Mole:** Introduce a **respiratory inhibitor** like **cyanide**, or remove **oxygen**! Respiration halts, **ATP** stops, and **active transport stops** — while **passive diffusion** keeps flowing unaffected!",
+     "end": 390.056,
+     "cap": "**Mole:** Introduce a **respiratory inhibitor** like **cyanide**, or remove **oxygen**! Respiration drops, **ATP** runs short, and **active transport slows or stops** — while **passive diffusion** keeps flowing unaffected!",
      "who": "mole"
     },
     {
      "id": "roots",
-     "start": 388.945,
-     "end": 404.476,
+     "start": 390.396,
+     "end": 405.927,
      "cap": "**Cell:** Examples: **root hair cells** pump **nitrate** and **potassium** uphill from dilute soil; **gut epithelial cells** (dense **mitochondria** + **microvilli**) actively absorb remaining **glucose**!",
      "who": "cell"
     },
     {
      "id": "kidney",
-     "start": 404.816,
-     "end": 416.315,
+     "start": 406.267,
+     "end": 417.766,
      "cap": "**Rohan:** Third example: **kidney nephron tubule cells** actively reabsorb all remaining **glucose** from filtrate back into blood against the gradient — so healthy urine contains **zero glucose**!",
      "who": "rohan"
     },
     {
      "id": "lanes",
-     "start": 416.655,
-     "end": 432.953,
+     "start": 418.106,
+     "end": 434.404,
      "cap": "**Dr Patel:** Three lanes! **Diffusion**: particles down gradient (passive). **Osmosis**: water down WP across a PPM (passive). **Active transport**: ions/sugars **against** gradient (**carrier proteins + ATP**)!",
      "who": "dr_patel"
     }
@@ -302,55 +302,55 @@
    "title": "Potato core graph & SA:V ratio",
    "short": "Potato & SA:V",
    "card": true,
-   "start": 433.853,
-   "end": 563.073,
+   "start": 435.304,
+   "end": 564.524,
    "lines": [
     {
      "id": "method",
-     "start": 435.653,
-     "end": 453.424,
+     "start": 437.104,
+     "end": 454.875,
      "cap": "**Dr Patel:** Potato osmosis practical: cut five equal cylinders, **blot dry**, weigh each (**4.0 g**), and soak **30 minutes** at constant temperature in **0.0, 0.2, 0.4, 0.6, and 0.8 mol/dm³** sucrose.",
      "who": "dr_patel"
     },
     {
      "id": "controls",
-     "start": 453.764,
-     "end": 464.26,
+     "start": 455.215,
+     "end": 465.711,
      "cap": "**Dr Patel:** Control every other variable — **temperature**, **time**, **solution volume**, and **cylinder size** — because higher temperature raises water molecules' kinetic energy and speeds osmosis!",
      "who": "dr_patel"
     },
     {
      "id": "calc",
-     "start": 464.6,
-     "end": 484.248,
+     "start": 466.051,
+     "end": 485.699,
      "cap": "**Joule:** Blot dry and calculate **% change = (final − initial) ÷ initial × 100** to compare starting sizes fairly! **4.5 g** gives **+12.5%**; **3.4 g** gives **−15.0%** — ALWAYS divide by initial and keep the minus sign!",
      "who": "joule"
     },
     {
      "id": "graph",
-     "start": 484.588,
-     "end": 502.785,
+     "start": 486.039,
+     "end": 504.236,
      "cap": "**Rohan:** Plot **% change** (+12.5%, +5.0%, 0%, −7.5%, −15.0%) vs sucrose conc. Crossing **0%** at **0.4 mol/dm³** means **no net osmosis** — the **isotonic point**, matching potato water potential!",
      "who": "rohan"
     },
     {
      "id": "sav",
-     "start": 503.125,
-     "end": 519.936,
+     "start": 504.576,
+     "end": 521.387,
      "cap": "**Joule:** **Surface-area-to-volume ratio** (**SA:V**) equals **6l² ÷ l³ = 6 ÷ l** for a cube of side **l**. Doubling side length halves SA:V: **1 cm → 6:1**, **2 cm → 3:1**, **4 cm → 1.5:1**!",
      "who": "joule"
     },
     {
      "id": "agar",
-     "start": 520.276,
-     "end": 544.383,
+     "start": 521.727,
+     "end": 545.834,
      "cap": "**Mole:** In acid, a **1 cm** pink agar cube (**6:1**) clears far faster than a **3 cm** cube (**SA 54 cm²**, **V 27 cm³**, **2:1**) — BOTH **larger SA:V** AND **shorter distance** (**0.5 cm** vs **1.5 cm**)!",
      "who": "mole"
     },
     {
      "id": "organs",
-     "start": 544.723,
-     "end": 562.173,
+     "start": 546.174,
+     "end": 563.624,
      "cap": "**Cell:** Large organisms have low SA:V because volume outgrows surface area — so they need **alveoli**, **villi and microvilli**, **gill lamellae**, **root hair cells**, plus transport systems!",
      "who": "cell"
     }
@@ -361,62 +361,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 563.073,
-   "end": 652.505,
+   "start": 564.524,
+   "end": 653.956,
    "lines": [
     {
      "id": "intro",
-     "start": 564.873,
-     "end": 570.868,
+     "start": 566.324,
+     "end": 572.319,
      "cap": "**Dr Patel:** Three memory hooks and six IGCSE examiner traps — lock these in and guard every mark.",
      "who": "dr_patel"
     },
     {
      "id": "hooks",
-     "start": 571.208,
-     "end": 584.093,
+     "start": 572.659,
+     "end": 585.544,
      "cap": "**Rohan:** **Passive Water Slide vs Paid ATP Escalator**. **Inflated Vacuoles Press Firm Against Cellulose Walls**. And **Bigger SA:V + Shorter Trek = Faster Diffusion**!",
      "who": "rohan"
     },
     {
      "id": "t1",
-     "start": 584.433,
-     "end": 594.567,
+     "start": 585.884,
+     "end": 596.018,
      "cap": "**Cell:** Trap 1: saying **osmosis** moves glucose or salt, or omitting **water molecules** and **partially permeable membrane**. Osmosis moves WATER ONLY!",
      "who": "cell"
     },
     {
      "id": "t2",
-     "start": 594.907,
-     "end": 609.648,
+     "start": 596.358,
+     "end": 611.099,
      "cap": "**Mole:** Trap 2: writing 'salt attracts water' or thinking **−700 kPa** is higher than **−350 kPa**! Water moves from **higher (less negative) to lower water potential**.",
      "who": "mole"
     },
     {
      "id": "t3",
-     "start": 609.988,
-     "end": 618.927,
+     "start": 611.439,
+     "end": 620.378,
      "cap": "**Dr Patel:** Trap 3: dropping the word **net** in diffusion, or saying particles stop moving at **equilibrium**. Net movement hits zero; random motion continues!",
      "who": "dr_patel"
     },
     {
      "id": "t4",
-     "start": 619.267,
-     "end": 630.125,
+     "start": 620.718,
+     "end": 631.576,
      "cap": "**Joule:** Trap 4: saying active transport **makes energy** or goes downhill. It pumps **against** the gradient using **ATP released by respiration** and **carrier proteins**!",
      "who": "joule"
     },
     {
      "id": "t5",
-     "start": 630.465,
-     "end": 639.553,
+     "start": 631.916,
+     "end": 641.004,
      "cap": "**Rohan:** Trap 5: potato practical slips! Always **blot dry**, divide by **initial** mass (never final), and keep the **minus sign** on mass loss!",
      "who": "rohan"
     },
     {
      "id": "t6",
-     "start": 639.893,
-     "end": 651.605,
+     "start": 641.344,
+     "end": 653.056,
      "cap": "**Cell:** Trap 6: naming a diffusion factor without its **direction** — or explaining the 1 cm agar cube with SA:V alone while forgetting the **shorter diffusion distance**!",
      "who": "cell"
     }
@@ -427,109 +427,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 652.505,
-   "end": 802.421,
+   "start": 653.956,
+   "end": 803.872,
    "lines": [
     {
      "id": "intro",
-     "start": 654.305,
-     "end": 661.58,
+     "start": 655.756,
+     "end": 663.031,
      "cap": "**Rohan:** Five rapid IGCSE Cell Transport questions! Call out each answer before the timer ring closes.",
      "who": "rohan"
     },
     {
      "id": "q1",
-     "start": 661.92,
-     "end": 667.744,
+     "start": 663.371,
+     "end": 669.195,
      "cap": "**Cell:** Question 1: Give the full three-part IGCSE definition of **osmosis**.",
      "who": "cell"
     },
     {
      "id": "a1",
-     "start": 672.084,
-     "end": 679.743,
+     "start": 673.535,
+     "end": 681.194,
      "cap": "**Cell:** **Net movement of water molecules** from **higher water potential** to **lower water potential**, through a **partially permeable membrane**!",
      "who": "cell"
     },
     {
      "id": "q2",
-     "start": 680.083,
-     "end": 685.672,
+     "start": 681.534,
+     "end": 687.123,
      "cap": "**Dr Patel:** Question 2: What happens to a **red blood cell** in pure water, and why does a **plant cell** survive?",
      "who": "dr_patel"
     },
     {
      "id": "a2",
-     "start": 690.012,
-     "end": 698.481,
+     "start": 691.463,
+     "end": 699.932,
      "cap": "**Dr Patel:** The red blood cell swells and bursts (**haemolysis**); a plant cell has a rigid **cellulose cell wall** resisting swelling so it stays **turgid**!",
      "who": "dr_patel"
     },
     {
      "id": "q3",
-     "start": 698.821,
-     "end": 711.899,
+     "start": 700.272,
+     "end": 713.35,
      "cap": "**Joule:** Question 3: A **4.0 g** potato cylinder ends at **3.4 g** in **0.8 mol/dm³** sucrose. Calculate the exact **% change in mass**, with its sign!",
      "who": "joule"
     },
     {
      "id": "a3",
-     "start": 716.239,
-     "end": 727.908,
+     "start": 717.69,
+     "end": 729.359,
      "cap": "**Rohan:** **(3.4 − 4.0) ÷ 4.0 × 100 = −15%** — water left the potato cells by osmosis!",
      "who": "rohan"
     },
     {
      "id": "q4",
-     "start": 728.248,
-     "end": 736.803,
+     "start": 729.699,
+     "end": 738.254,
      "cap": "**Mole:** Question 4: Cyanide stops nitrate uptake into root hair cells from dilute soil. Which process stopped, and why?",
      "who": "mole"
     },
     {
      "id": "a4",
-     "start": 741.143,
-     "end": 749.911,
+     "start": 742.594,
+     "end": 751.362,
      "cap": "**Mole:** **Active transport** — nitrate moves against its gradient using **carrier proteins** and **ATP released by respiration**!",
      "who": "mole"
     },
     {
      "id": "q5",
-     "start": 750.251,
-     "end": 757.099,
+     "start": 751.702,
+     "end": 758.55,
      "cap": "**Joule:** Question 5: Compare the **SA:V ratio** of a **1 cm** cube and a **3 cm** cube (SA:V = 6 ÷ l).",
      "who": "joule"
     },
     {
      "id": "a5",
-     "start": 761.439,
-     "end": 774.751,
+     "start": 762.89,
+     "end": 776.202,
      "cap": "**Rohan:** **1 cm** cube = **6:1** (6 ÷ 1); **3 cm** cube = **2:1** (54 ÷ 27) — three times smaller SA:V and a longer diffusion pathway!",
      "who": "rohan"
     },
     {
      "id": "outro",
-     "start": 775.091,
-     "end": 781.747,
+     "start": 776.542,
+     "end": 783.198,
      "cap": "**Dr Patel:** Spot-on biology. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked exam questions!",
      "who": "dr_patel"
     },
     {
      "id": "sting1",
-     "start": 782.087,
-     "end": 792.049,
+     "start": 783.538,
+     "end": 793.5,
      "cap": "**Cell:** Five out of five and zero glucose-osmosis felonies, Rohan! Here is your Golden VIP Pass to the **ATP Escalator**!",
      "who": "cell"
     },
     {
      "id": "sting2",
-     "start": 792.389,
-     "end": 801.221,
+     "start": 793.84,
+     "end": 802.672,
      "cap": "**Rohan:** YES! Now to rescue my fries — salt totally sucked... uh, **lowered the external water potential**, driving net osmosis out of their cells!",
      "who": "rohan"
     }
    ]
   }
  ],
- "total": 802.421
+ "total": 803.872
 }

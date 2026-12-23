@@ -96,7 +96,7 @@ scene('resources', S => {
   // 5. SHOWPIECE: Cosmic Origin Map — Sun vs Moon/Earth ('origin')
   const origPanel = G(d.fg);
   E('rect', { x: -358, y: -236, width: 716, height: 472, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, origPanel);
-  T(origPanel, 0, -196, 'ULTIMATE ENERGY SOURCE — THE SUN vs EXCEPTIONS!', { size: 20.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(origPanel, 0, -196, 'ULTIMATE SOURCE — SUN vs EXCEPTIONS (beyond 4PH1)', { size: 20.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Left: SUN box
   E('rect', { x: -332, y: -158, width: 356, height: 368, rx: 18, fill: 'rgba(245,158,11,0.12)', stroke: '#FBBF24', 'stroke-width': 3 }, origPanel);
@@ -136,11 +136,11 @@ scene('resources', S => {
   // 6. Multi-Stage Efficiency & CHP ('stages')
   const stgPanel = G(d.fg);
   E('rect', { x: -358, y: -215, width: 716, height: 430, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI11.gold, 'stroke-width': 4 }, stgPanel);
-  T(stgPanel, 0, -168, 'OVERALL STAGE EFFICIENCY & CHP PLANTS', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(stgPanel, 0, -168, 'STAGE EFFICIENCY & CHP (beyond 4PH1)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(stgPanel, 0, -124, 'Multiply stage efficiencies as DECIMALS:   η_total = η₁ × η₂ × η₃', { size: 19, weight: 700, anchor: 'middle', fill: '#38BDF8', font: FB });
   // 3 stage boxes
   [
-    [-232, 'Generator', '40% → 0.40', '#F59E0B'],
+    [-232, 'Power station', '40% → 0.40', '#F59E0B'],
     [0, 'Transformer', '98% → 0.98', '#38BDF8'],
     [232, 'Cables', '97% → 0.97', '#A78BFA'],
   ].forEach(([cx, h, b, col]) => {

@@ -127,7 +127,7 @@ scene('safety', S => {
   E('line', { x1: -216, y1: 100, x2: -216, y2: 148, stroke: '#34D399', 'stroke-width': 3.5, 'stroke-dasharray': '5 3' }, foilBox);
   E('rect', { x: -232, y: 152, width: 32, height: 18, rx: 4, fill: '#0F766E' }, foilBox);
   T(foilBox, -166, 98, '• α blocked 100%; γ passes unchanged', { size: 15.5, weight: 700, fill: '#E2E8F0', font: FB });
-  T(foilBox, -166, 128, '• β⁻ partly absorbed → count tracks mm thickness', { size: 15.5, weight: 700, fill: '#56D69B', font: FB });
+  T(foilBox, -166, 128, '• β⁻ partly absorbed → count tracks foil thickness', { size: 15.5, weight: 700, fill: '#56D69B', font: FB });
   T(foilBox, -166, 158, '• Thicker foil → lower count → rollers press harder!', { size: 15.5, weight: 700, fill: '#FFE45C', font: FB });
 
   // 5. Lab S1 Safety Precautions ('precautions')
