@@ -9,6 +9,7 @@ import { useStore } from "@/lib/store";
 import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { Inline, Markdown } from "./Markdown";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
+import { PhotoAnswerButton } from "./PhotoAnswerButton";
 
 // A timed challenge over a topic's challenge-difficulty questions. MCQs auto-mark;
 // written questions are marked via /api/mark with automatic keyword fallback.
@@ -285,13 +286,21 @@ function QaChallenge({
         disabled={revealed || marking}
       />
       {!revealed && (
-        <VoiceAnswerButton
+        <PhotoAnswerButton
           value={answerText}
           onText={setAnswerText}
+          question={q.question}
           disabled={marking}
-          hidden={shouldHideVoiceAnswer(q)}
           resetKey={q.id}
-        />
+        >
+          <VoiceAnswerButton
+            value={answerText}
+            onText={setAnswerText}
+            disabled={marking}
+            hidden={shouldHideVoiceAnswer(q)}
+            resetKey={q.id}
+          />
+        </PhotoAnswerButton>
       )}
       {!revealed && answerText.length > 0 && (
         <p

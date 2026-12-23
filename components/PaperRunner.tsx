@@ -11,6 +11,7 @@ import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
 import { Inline, Markdown } from "./Markdown";
 import { AskAI } from "./AskAI";
 import { VoiceAnswerButton } from "./VoiceAnswerButton";
+import { PhotoAnswerButton } from "./PhotoAnswerButton";
 
 export type QItem = { kind: "mcq"; q: MCQ } | { kind: "qa"; q: QA };
 
@@ -502,13 +503,21 @@ function QaBody({
         disabled={st.revealed || marking}
       />
       {!st.revealed && (
-        <VoiceAnswerButton
+        <PhotoAnswerButton
           value={answerText}
           onText={(next) => setSt({ answerText: next })}
+          question={q.question}
           disabled={marking}
-          hidden={shouldHideVoiceAnswer(q)}
           resetKey={q.id}
-        />
+        >
+          <VoiceAnswerButton
+            value={answerText}
+            onText={(next) => setSt({ answerText: next })}
+            disabled={marking}
+            hidden={shouldHideVoiceAnswer(q)}
+            resetKey={q.id}
+          />
+        </PhotoAnswerButton>
       )}
       {!st.revealed && answerText.length > 0 && (
         <p
